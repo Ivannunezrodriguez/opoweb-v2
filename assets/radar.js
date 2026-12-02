@@ -33,6 +33,26 @@ function readLocalTracking(){
  }catch{return {};}
 }
 let localTracking=readLocalTracking();
+const DISMISSED_KEY='opoweb-radar-dismissed-v1';
+function readDismissed(){
+ try{const value=JSON.parse(localStorage.getItem(DISMISSED_KEY)||'[]');
+ return new Set(Array.isArray(value)?value.filter(x=>typeof x==='string'&&x.length>0):[]);
+ }catch{return new Set();}
+}
+let dismissedIds=readDismissed();
+let dismissalMessage='';
+window.addEventListener('storage',event=>{
+ if(event.key===DISMISSED_KEY||event.key===null){dismissedIds=readDismissed();render();}
+});
+const isDismissed=o=>o.id!=null&&dismissedIds.has(String(o.id));
+function toggleDismissed(id){
+ const next=new Set(dismissedIds);
+ if(next.has(id))next.delete(id);else next.add(id);
+ try{localStorage.setItem(DISMISSED_KEY,JSON.stringify([...next]));}
+ catch{dismissalMessage='No se ha podido guardar el cambio en este navegador.';return;}
+ dismissalMessage=next.has(id)?'Oferta descartada. Puedes recuperarla en Descartadas.':'Oferta recuperada.';
+ dismissedIds=next;
+}
 function saveLocalTracking(id,state){
  if(!id || !TRACKING_OPTIONS.some(x=>x[0]===state))return;
  if(state)localTracking[id]=state;
@@ -63,6 +83,8 @@ function stateLabel(v){
 }
 function matchView(o){
  const asOf=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'});
+ if(filters.view==='DESCARTADAS')return isDismissed(o);
+ if(isDismissed(o))return false;
  if(filters.view==='MIS_PROCESOS')return !!o.trackedCall;
  if(filters.view==='CADUCADAS')return o.state==='CERRADA'||o.state==='CIERRE_PROBABLE';
  if(filters.view==='OEP_FUTURAS')return o.offerWithoutCall===true;
@@ -164,6 +186,7 @@ function card(o){
      : 'No se ha podido extraer ni una fecha de cierre ni una regla de plazo. Consulta las bases oficiales antes de solicitar.';
  const alert=deadlineAlert(o,new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'}));
  const tags=[
+  isDismissed(o)?'<span class="radar-tag closed">Descartada por ti</span>':'',
   trackingTag,
   alert?'<span class="radar-tag urgent">'+esc(alert)+'</span>':'',
   oldTag,
@@ -193,7 +216,7 @@ function card(o){
   additionalRequirementsMarkup(o)+
   admissionReviewMarkup(o)+
   trackControl+
-  '<div class="radar-actions">'+official+'</div>'+
+  '<div class="radar-actions">'+official+(o.id!=null?'<button type="button" class="btn secondary" data-radar-dismiss="'+esc(o.id)+'">'+(isDismissed(o)?'Recuperar oferta':'Descartar oferta')+'</button>':'')+'</div>'+
   '<div class="radar-source"><strong>Información disponible: '+esc(originBadge)+'</strong>'+esc(missingEvidence)+'</div>'+
   '<div class="radar-source">Procedencia: '+esc(evidence.sourceDescription)+'</div>'+
   '<div class="radar-source">Fuentes consultables: '+(sourceLinks||'Enlace oficial pendiente de recuperar')+'</div>'+
@@ -202,12 +225,13 @@ function card(o){
 }
 function render(){
  const all=entries;
+ const dismissedCount=all.filter(isDismissed).length;
+ const active=all.filter(o=>!isDismissed(o));
  const asOf=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'});
- const recent=all.filter(x=>x.actionable&&x.state!=='CERRADA'&&x.state!=='CIERRE_PROBABLE'&&ageDays(x.firstSeen,asOf)<=30);
- const actionable=all.filter(x=>x.actionable&&!x.phaseFollowup);
+ const recent=active.filter(x=>x.actionable&&x.state!=='CERRADA'&&x.state!=='CIERRE_PROBABLE'&&ageDays(x.firstSeen,asOf)<=30);
+ const actionable=active.filter(x=>x.actionable&&!x.phaseFollowup);
  const confirmed=actionable.filter(x=>x.state==='PLAZO_ABIERTO');
- const discarded=all.filter(x=>x.phaseFollowup);
- const tracked=all.filter(x=>x.trackedCall);
+ const tracked=active.filter(x=>x.trackedCall);
  const query=norm(filters.q.trim());
  const list=orderRadar(all.filter(o=>visible(o,query)),filters.sort);
  const stale=ageDays(data.generatedAt,new Date().toISOString().slice(0,10))>3;
@@ -279,7 +303,7 @@ function render(){
 
  const metricForCoverage=data.enrichmentStatus?.withCoreDetails==null?docsWithDetails:docsWithCoreDetails;
  const lowDocumentCoverage=docsAttempted>=10 && metricForCoverage/docsAttempted<0.5;
- const cards=list.length?list.slice(0,shown).map(card).join(''):'<div class="panel radar-empty">No hay fichas que cumplan los filtros. Prueba «Todos los puestos detectados» o cambia la zona.</div>';
+ const cards=list.length?list.slice(0,shown).map(card).join(''):'<div class="panel radar-empty">'+(filters.view==='DESCARTADAS'?'No hay ofertas descartadas que coincidan con los filtros.':'No hay fichas que cumplan los filtros. Cambia la vista o la zona.')+'</div>';
  app.innerHTML=[
  '<section class="panel radar-hero"><div><p class="eyebrow">Detección automatizada · no equivale a solicitud abierta</p><h2>Radar de empleo público</h2>',
  '<p>Por defecto se ocultan los plazos vencidos que no forman parte de tus procesos seguidos; puedes consultar el histórico en «Plazos cerrados» o «Todos los registros». Primero se muestran <strong>puestos concretos con enlace oficial</strong>, priorizados por relevancia; puedes cambiar la ordenación para destacar plazas, fechas de cierre y publicaciones. Si no se conoce el destino exacto, no se supone que esté cerca. Las fichas sin puesto identificado se guardan en «Sin puesto identificable» y no provocan correos inútiles. Se muestran únicamente los requisitos y plazos que la extracción ha encontrado; el resto queda indicado como pendiente.</p>',
@@ -291,23 +315,25 @@ function render(){
  !directStatuses.length?'<p class="notice warning">'+esc(directCoverage)+' No se puede certificar cobertura municipal.</p>':'',
  (crawlOld||crawlUnavailable)?'<p class="notice warning">Rastreo local: '+esc(crawlDate?day(crawlDate):'fecha no disponible')+'. '+(crawlUnavailable?'No consta una ejecución directa válida en la última actualización. ':'')+(crawlOld?'La medición local no está fechada o tiene más de 3 días. ':'')+'Verifica anuncios y plazos en sedes oficiales.</p>':'',
  '</div><div class="radar-stats">',
- '<div class="radar-stat"><strong>'+recent.length+'</strong><span>puestos detectados en 30 días</span></div>',
- '<div class="radar-stat"><strong>'+confirmed.length+'</strong><span>plazos con fecha publicada</span></div>',
- '<div class="radar-stat"><strong>'+actionable.length+'</strong><span>fichas con puesto identificado</span></div>',
- '<div class="radar-stat"><strong>'+tracked.length+'</strong><span>procesos marcados en este navegador</span></div>',
+ '<div class="radar-stat"><strong>'+recent.length+'</strong><span>puestos no descartados en 30 días</span></div>',
+ '<div class="radar-stat"><strong>'+confirmed.length+'</strong><span>plazos con fecha publicada no descartados</span></div>',
+ '<div class="radar-stat"><strong>'+actionable.length+'</strong><span>fichas con puesto identificado no descartadas</span></div>',
+ '<div class="radar-stat"><strong>'+tracked.length+'</strong><span>procesos marcados no descartados</span></div>',
  '<div class="radar-stat"><strong>'+historicalDocRead+'/'+all.length+'</strong><span>registros con lectura documental histórica (no certificación jurídica)</span></div>',
- '<div class="radar-stat"><strong>'+all.filter(x=>!x.actionable&&!x.phaseFollowup).length+'</strong><span>anuncios incompletos por investigar (no enviados por email)</span></div></div>',
+ '<div class="radar-stat"><strong>'+active.filter(x=>!x.actionable&&!x.phaseFollowup).length+'</strong><span>anuncios incompletos no descartados (no enviados por email)</span></div><div class="radar-stat"><strong data-dismissed-count>'+dismissedCount+'</strong><span>fichas descartadas recuperables</span></div></div>',
  '<p class="radar-source">Lectura histórica: <strong>'+historicalDocRead+'/'+all.length+'</strong> ('+historicalDocPct+'%). Lecturas realizadas solo en este rastreo: <strong>'+docsRead+'/'+docsAttempted+'</strong>. Los dos indicadores no son equivalentes. Datos generados: <strong>'+esc(day(data.generatedAt))+'</strong>. Fuentes que respondieron: <strong>'+statuses+'/'+(data.sourceStatus||[]).length+'</strong>. Rastreo directo: <strong>'+esc(crawlDate?day(crawlDate):'fecha no disponible')+'</strong>. Webs únicas consultadas: <strong>'+esc(directCrawl.uniqueSources??'sin verificar')+'</strong>. Documentos con texto: <strong>'+docsRead+'/'+docsAttempted+'</strong>. Con algún dato extraído: <strong>'+docsWithDetails+'/'+docsAttempted+'</strong>. Con puesto, titulación y regla/fecha de plazo extraídos del documento: <strong>'+(data.enrichmentStatus?.withCoreDetails==null?'sin medir':docsWithCoreDetails+'/'+docsAttempted)+'</strong>. Fallos técnicos: <strong>'+docsFailed+'</strong>. Son registros detectados, no plazas abiertas ni solicitudes.</p></section>',
  sourceScopes?'<details class="panel"><summary><strong>Qué cubre realmente cada fuente oficial</strong> · ver límites del rastreo</summary><p>Una fuente que responde no garantiza que se haya consultado todo su histórico ni todas las sedes municipales.</p><ul>'+sourceScopes+'</ul></details>':'',
  '<section class="panel"><div class="radar-controls">',
  '<label><span>Buscar puesto, localidad u organismo</span><input id="rq" type="search" value="'+esc(filters.q)+'" placeholder="Auxiliar, administrativo, Getafe, Toledo…"></label>',
- '<label><span>Ver</span><select id="rv"><option value="MIS_PROCESOS">Mis procesos (inscrito, pendiente o en seguimiento)</option><option value="CADUCADAS">Plazos cerrados / por revisar</option><option value="RECIENTES">Puestos recientes (30 días)</option><option value="OPORTUNIDADES">Oportunidades sin plazo vencido</option><option value="OEP_FUTURAS">OEP futuras · sin inscripción</option><option value="INCOMPLETAS">Anuncios pendientes de verificar</option><option value="SEGUIMIENTO">Actas y listas (ocultas)</option><option value="TODAS">Todos los registros</option></select></label>',
+ '<label><span>Ver</span><select id="rv"><option value="MIS_PROCESOS">Mis procesos (inscrito, pendiente o en seguimiento)</option><option value="CADUCADAS">Plazos cerrados / por revisar</option><option value="RECIENTES">Puestos recientes (30 días)</option><option value="OPORTUNIDADES">Oportunidades sin plazo vencido</option><option value="OEP_FUTURAS">OEP futuras · sin inscripción</option><option value="INCOMPLETAS">Anuncios pendientes de verificar</option><option value="SEGUIMIENTO">Actas y listas (ocultas)</option><option value="DESCARTADAS">Descartadas ('+dismissedCount+')</option><option value="TODAS">Todos los registros no descartados</option></select></label>',
  '<label><span>Plazo / estado</span><select id="rs"><option value="TODAS">Todos</option><option value="PLAZO_ABIERTO">Plazo con fecha publicada</option><option value="REVISAR">Plazo sin verificar</option><option value="PREVISTA">OEP sin convocatoria</option><option value="CERRADA">Plazo cerrado</option><option value="CIERRE_PROBABLE">Cierre probable (discrepancia)</option></select></label>',
  '<label><span>Zona</span><select id="rz"><option value="TODAS">Todas</option><option value="TOLEDO">Provincia de Toledo</option><option value="MADRID_SUR">Sur de Madrid</option></select></label>',
  '<label><span>Tipo</span><select id="rk"><option value="TODAS">Cualquiera</option><option value="Oposición / proceso selectivo">Oposición / proceso selectivo</option><option value="Bolsa">Bolsas de empleo</option><option value="Interinidad">Interinidad</option><option value="Sustitución">Sustitución</option><option value="Temporal">Otra contratación temporal</option><option value="Laboral fijo">Laboral fijo</option><option value="Funcionario de carrera">Funcionario de carrera</option><option value="Oferta de empleo (sin convocatoria)">OEP sin convocatoria</option></select></label>',
  '<label><span>Número de plazas</span><select id="rp"><option value="TODAS">Todas las cantidades</option><option value="UNA">Exactamente 1 plaza</option><option value="2">2 o más plazas</option><option value="3">3 o más plazas</option><option value="5">5 o más plazas</option><option value="10">10 o más plazas</option><option value="SIN_DATO">Plazas sin verificar</option></select></label>',
  '<label><span>Ordenar por</span><select id="ro"><option value="RELEVANCIA">Relevancia para el opositor</option><option value="CIERRE">Fecha de cierre más próxima</option><option value="PLAZAS">Mayor número de plazas</option><option value="PUBLICACION">Publicación oficial más reciente</option><option value="DETECCION">Última detección</option></select></label>',
  '</div><p class="radar-note">Los estados de «Mis procesos» se guardan <strong>solo en este navegador</strong>; no se sincronizan entre dispositivos. Si faltan el plazo, grupo o titulación, Radar <strong>no los ha comprobado</strong>. No se confirma compatibilidad con DAM sin leer los requisitos.</p></section>',
+ '<div class="radar-actions"><button type="button" class="btn secondary" id="radar-dismissed-view">'+(filters.view==='DESCARTADAS'?'Volver a oportunidades':'Ver descartadas ('+dismissedCount+')')+'</button></div>',
+ '<p class="radar-note" role="status">'+esc(dismissalMessage||'Las ofertas descartadas se ocultan en las demás vistas y se guardan en este navegador. No se eliminan del Radar ni se modifican los avisos por correo.')+'</p>',
  '<div class="radar-results-summary"><strong>'+list.length+'</strong> registros coinciden; se muestran '+Math.min(shown,list.length)+'.</div>',
  '<section class="radar-grid">'+cards+'</section>',
  shown<list.length?'<div class="radar-more"><button id="radar-more" class="btn secondary" type="button">Mostrar 40 fichas más</button></div>':''
@@ -332,6 +358,13 @@ function render(){
   },180);
  });
  document.querySelector('#radar-more')?.addEventListener('click',()=>{shown+=40;render()});
+ document.querySelector('#radar-dismissed-view')?.addEventListener('click',()=>{
+  filters={...filters,view:filters.view==='DESCARTADAS'?'OPORTUNIDADES':'DESCARTADAS',q:'',state:'TODAS',zone:'TODAS',kind:'TODAS',vacancies:'TODAS'};
+  shown=40;render();document.querySelector('#radar-dismissed-view')?.focus({preventScroll:true});
+ });
+ document.querySelectorAll('[data-radar-dismiss]').forEach(button=>button.addEventListener('click',()=>{
+  toggleDismissed(button.dataset.radarDismiss);render();document.querySelector('#radar-dismissed-view')?.focus({preventScroll:true});
+ }));
  bindAdmissionReviews();
  document.querySelectorAll('[data-radar-track]').forEach(select=>select.addEventListener('change',event=>{
     const id=event.target.dataset.radarTrack;
