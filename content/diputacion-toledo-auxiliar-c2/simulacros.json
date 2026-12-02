@@ -1,0 +1,1738 @@
+{
+  "convocatoria": "diputacion-toledo-auxiliar-c2-2026",
+  "estado": "ENTRENAMIENTO_PROPIO_FORMATO_BOP_COTEJADO",
+  "version": "2026-12-02",
+  "notaEditorial": "Modelo propio de bancos temáticos existentes, no examen oficial. Formato cotejado con BOP Toledo 197 de 14/10/2026, base 7.3, página 99, CSV 2026.00004759. T06 excluido por reserva OAPGT. La corrección de la interfaz sigue pendiente de adaptación y prueba; no acredita auditoría jurídica integral.",
+  "simulacros": [
+    {
+      "id": "DIP-C2-SIM-001",
+      "titulo": "Modelo provisional 1 · 19 temas no reservados",
+      "duracionMinutos": 60,
+      "preguntas": [
+        {
+          "id": "DIP-C2-SIM-001-Q01",
+          "origenId": "DT-C2-T1-001",
+          "tema": 1,
+          "pregunta": "¿Cuántos artículos contiene la Constitución Española?",
+          "opciones": [
+            "169",
+            "168",
+            "170",
+            "159"
+          ],
+          "correcta": 0,
+          "justificacion": "La Constitución contiene 169 artículos.",
+          "trampa": "La Constitución contiene **169 artículos**, además de Preámbulo, disposiciones adicionales, transitorias, derogatoria y final; el Preámbulo no se cuenta como artículo.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-01/manual.md",
+          "referenciaOriginal": "Estructura constitucional · https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q02",
+          "origenId": "DT-C2-T2-001",
+          "tema": 2,
+          "pregunta": "Según la Ley 39/2015, ¿quién tiene condición de interesado aunque no haya iniciado el procedimiento administrativo?",
+          "opciones": [
+            "Toda persona que simplemente conozca su existencia",
+            "Quien tenga derechos que puedan resultar afectados por la decisión que se adopte",
+            "Exclusivamente el representante del órgano instructor",
+            "Quien haya formulado una consulta informal sin interés afectado"
+          ],
+          "correcta": 1,
+          "justificacion": "El artículo 4.1.b reconoce la condición de interesado a quienes, sin haber iniciado el procedimiento, tengan derechos que puedan resultar afectados por la decisión.",
+          "trampa": "No es imprescindible haber iniciado el procedimiento para ser interesado; distingue derechos afectados (art. 4.1.b) de intereses legítimos cuya personación tiene otra condición (art. 4.1.c).",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-02/manual.md",
+          "referenciaOriginal": "Ley 39/2015, art. 4.1.b · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q03",
+          "origenId": "DT-C2-T3-001",
+          "tema": 3,
+          "pregunta": "Según el artículo 53.1.a de la Ley 39/2015, ¿cuál de estos derechos tiene quien es interesado en un procedimiento administrativo?",
+          "opciones": [
+            "Conocer, en cualquier momento, el estado de tramitación del procedimiento en el que tenga la condición de interesado",
+            "Exigir una resolución favorable en todos los casos",
+            "Obtener sin límites cualquier expediente ajeno",
+            "Elegir libremente el órgano competente para resolver"
+          ],
+          "correcta": 0,
+          "justificacion": "El artículo 53.1.a reconoce al interesado el derecho a conocer el estado de tramitación de los procedimientos en los que tenga esa condición, así como otros datos y documentos especificados por la norma.",
+          "trampa": "**Artículo 13**: derechos generales de las personas. **Artículo 53**: derechos del interesado en el procedimiento.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-03/manual.md",
+          "referenciaOriginal": "Ley 39/2015, art. 53.1.a · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q04",
+          "origenId": "DT-C2-T4-001",
+          "tema": 4,
+          "pregunta": "¿Qué recurso administrativo cabe, con carácter general, contra un acto que no pone fin a la vía administrativa?",
+          "opciones": [
+            "Alzada",
+            "Reposición potestativa",
+            "Extraordinario de revisión en cualquier caso",
+            "Ninguno"
+          ],
+          "correcta": 0,
+          "justificacion": "Los artículos 112.1 y 121.1 prevén el recurso de alzada contra resoluciones y actos de trámite cualificados que no ponen fin a la vía administrativa; se presenta ante el órgano que dictó el acto o el competente para resolver.",
+          "trampa": "No todo acto de trámite es recurrible por separado; debe reunir alguna condición del artículo 112.1.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-04/manual.md",
+          "referenciaOriginal": "Ley 39/2015, art. 121 · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q05",
+          "origenId": "DT-C2-T05-001",
+          "tema": 5,
+          "pregunta": "¿Cuáles son los elementos del municipio según el artículo 11.2 de la LRBRL?",
+          "opciones": [
+            "Territorio, población y organización",
+            "Población, presupuesto y bandera",
+            "Término provincial, comarca y distrito",
+            "Alcaldía, diputación y comunidad autónoma"
+          ],
+          "correcta": 0,
+          "justificacion": "El artículo 11.2 de la LRBRL identifica expresamente los tres elementos del municipio: **territorio, población y organización**.",
+          "trampa": "**Territorio, población y organización** son elementos del municipio; **Alcalde, Pleno y Tenientes de Alcalde** son órganos de su organización.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-05/manual.md",
+          "referenciaOriginal": "LRBRL art. 11.2 · https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q06",
+          "origenId": "DT-C2-T07-001",
+          "tema": 7,
+          "pregunta": "Según el artículo 4.2 de la Ley 4/2011, ¿cuál es una clase de personal empleado público?",
+          "opciones": [
+            "Concesionario de servicio",
+            "Voluntario sin retribución",
+            "Personal funcionario interino",
+            "Contratista mercantil externo siempre"
+          ],
+          "correcta": 2,
+          "justificacion": "El artículo 4.2 distingue personal funcionario de carrera, funcionario interino, laboral (fijo, indefinido o temporal) y eventual.",
+          "trampa": "El personal eventual también es empleado público, pero un contratista externo o voluntario no adquiere esa condición por ese solo hecho.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-07/manual.md",
+          "referenciaOriginal": "Ley 4/2011 art. 4.2 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q07",
+          "origenId": "DT-C2-T08-001",
+          "tema": 8,
+          "pregunta": "¿Qué derecho básico establece el artículo 14.1 de la Ley 31/1995?",
+          "opciones": [
+            "Protección eficaz en seguridad y salud en el trabajo",
+            "Indemnización automática ante cualquier accidente",
+            "Vacaciones adicionales obligatorias",
+            "Rechazar toda tarea sin motivo"
+          ],
+          "correcta": 0,
+          "justificacion": "El artículo 14.1 de la Ley 31/1995 reconoce el **derecho a una protección eficaz en materia de seguridad y salud en el trabajo**, correlativo al deber del empresario de protección frente a riesgos laborales.",
+          "trampa": "El deber de protección corresponde al empresario; no se sustituye por el deber del trabajador de utilizar correctamente los equipos (art. 29).",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-08/manual.md",
+          "referenciaOriginal": "LPRL art. 14.1 · https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q08",
+          "origenId": "DT-C2-T09-001",
+          "tema": 9,
+          "pregunta": "¿Cómo define la LO 3/2007 la discriminación directa por razón de sexo?",
+          "opciones": [
+            "Únicamente el acoso físico",
+            "Una medida proporcionada de acción positiva",
+            "Trato menos favorable por razón de sexo en situación comparable",
+            "Cualquier criterio aparentemente neutro sin efectos negativos"
+          ],
+          "correcta": 2,
+          "justificacion": "El **artículo 6.1 LO 3/2007** describe discriminación directa cuando una persona sea, haya sido o pudiera ser tratada menos favorablemente por razón de sexo en situación comparable.",
+          "trampa": "**Directa:** trato desfavorable por sexo. **Indirecta:** criterio aparentemente neutro con desventaja particular.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-09/manual.md",
+          "referenciaOriginal": "LO 3/2007 art. 6.1 · https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q09",
+          "origenId": "DT-C2-T10-001",
+          "tema": 10,
+          "pregunta": "¿Cuál es la edad general desde la que un menor puede consentir el tratamiento de datos personales por sí mismo en la LO 3/2018?",
+          "opciones": [
+            "14 años",
+            "16 años",
+            "18 años",
+            "12 años"
+          ],
+          "correcta": 0,
+          "justificacion": "El artículo 7 fija el umbral general de consentimiento autónomo del menor en **14 años**, con excepciones si el acto o negocio jurídico exige asistencia de los titulares de la patria potestad o tutela. Para menores de catorce el consentimiento corresponde a esos titulares.",
+          "trampa": "No confundir **14 años** con mayoría de edad o con cualquier tratamiento fundado en una obligación legal.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-10/manual.md",
+          "referenciaOriginal": "LO 3/2018 art. 7 · https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q10",
+          "origenId": "DT-C2-T11-001",
+          "tema": 11,
+          "pregunta": "¿Qué facultades tributarias pueden delegar las entidades locales conforme al artículo 7 del TRLRHL?",
+          "opciones": [
+            "Exclusivamente el empadronamiento",
+            "Solo las funciones jurisdiccionales",
+            "Gestión, liquidación, inspección y recaudación",
+            "Únicamente la aprobación de leyes"
+          ],
+          "correcta": 2,
+          "justificacion": "El artículo 7 permite delegar facultades de gestión, liquidación, inspección y recaudación tributarias en los términos legales.",
+          "trampa": "Identificar el precepto, la condición legal y la diferencia con conceptos próximos; no generalizar excepciones.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-11/manual.md",
+          "referenciaOriginal": "TRLRHL art. 7 · https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q11",
+          "origenId": "DT-C2-T12-001",
+          "tema": 12,
+          "pregunta": "¿Qué recargo corresponde si se satisface toda la deuda pendiente antes de que se notifique la providencia de apremio?",
+          "opciones": [
+            "15 %",
+            "20 %",
+            "5 %",
+            "10 %"
+          ],
+          "correcta": 2,
+          "justificacion": "Art. 28.2 LGT: recargo ejecutivo del **5 %** si se paga la totalidad de la deuda no ingresada en voluntaria antes de notificarse la providencia de apremio. No confundir con el recargo de apremio reducido.",
+          "trampa": "Identificar el precepto, la condición legal y la diferencia con conceptos próximos; no generalizar excepciones.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-12/manual.md",
+          "referenciaOriginal": "LGT art. 28.2 · https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q12",
+          "origenId": "DT-C2-T13-001",
+          "tema": 13,
+          "pregunta": "¿Cuál de estos impuestos es de exacción obligatoria por los ayuntamientos, según el artículo 59.1 TRLRHL?",
+          "opciones": [
+            "Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana",
+            "Ambos anteriores, ICIO e IIVTNU",
+            "Impuesto sobre Bienes Inmuebles",
+            "Impuesto sobre Construcciones, Instalaciones y Obras"
+          ],
+          "correcta": 2,
+          "justificacion": "El artículo 59.1 incluye IBI, IAE e IVTM entre los impuestos que exigirán los ayuntamientos.",
+          "trampa": "Identificar el precepto, la condición legal y la diferencia con conceptos próximos; no generalizar excepciones.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-13/manual.md",
+          "referenciaOriginal": "TRLRHL art. 59.1 · https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q13",
+          "origenId": "DT-C2-T14-001",
+          "tema": 14,
+          "pregunta": "¿En cuáles de estas actuaciones exige con carácter general la Ley 39/2015 firma del interesado?",
+          "opciones": [
+            "Acceder a la carpeta ciudadana tras acreditar la identidad",
+            "Consultar el estado de un expediente administrativo",
+            "Interponer un recurso administrativo",
+            "Consultar información general de la sede electrónica"
+          ],
+          "correcta": 2,
+          "justificacion": "Cotejo individual de las cuatro alternativas: A: acceder se rige en general por identificación, no exige necesariamente firmar. B: consultar estado no figura en las actuaciones que obligatoriamente requieren firma del art. 11.2. C: CORRECTA; interponer recursos está expresamente incluido en art. 11.2.c. D: la mera consulta informativa no implica firma. Fundamento: Ley 39/2015, art. 11.2 · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565.",
+          "trampa": "⚠️ **¡Foco Examen!:** C:  interponer recursos está expresamente incluido en art. 11.2.c.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-14/manual.md",
+          "referenciaOriginal": "Ley 39/2015, art. 11.2 · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q14",
+          "origenId": "DT-C2-T15-001",
+          "tema": 15,
+          "pregunta": "Según el artículo 8.1 de la Ley 40/2015, ¿cuál es la regla sobre la competencia de los órganos administrativos?",
+          "opciones": [
+            "Es irrenunciable y la ejerce el órgano al que se atribuya, salvo delegación o avocación previstas legalmente.",
+            "Puede renunciarse definitivamente por resolución motivada, conservando el órgano su titularidad formal.",
+            "Se transmite automáticamente al superior jerárquico cada vez que el titular esté ausente.",
+            "Puede cederse su titularidad por encomienda de gestión cuando se publiquen las actividades encargadas."
+          ],
+          "correcta": 0,
+          "justificacion": "El **art. 8.1** dispone que la competencia es **irrenunciable** y se ejerce por el órgano que la tiene atribuida, salvo delegación o avocación en los términos legales. No cabe renuncia por acto unilateral; la suplencia **no altera** la competencia (art. 13), y la encomienda **no cede titularidad** (art. 11.2).",
+          "trampa": "La **irrenunciabilidad** convive con la **delegación del ejercicio** o la **avocación**, pero no habilita **renuncia** ni cesión de titularidad por encomienda.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-15/manual.md",
+          "referenciaOriginal": "Ley 40/2015, arts. 8.1, 11.2 y 13.2 · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a8"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q15",
+          "origenId": "DT-C2-T16-001",
+          "tema": 16,
+          "pregunta": "¿Qué combinación de teclas abre el Explorador de archivos de Windows 11 desde cualquier aplicación?",
+          "opciones": [
+            "Windows + R",
+            "Windows + I",
+            "Windows + E",
+            "Windows + D"
+          ],
+          "correcta": 2,
+          "justificacion": "**Windows + E** abre el **Explorador de archivos**. **Windows+R** muestra Ejecutar, **Windows+I** abre Configuración y **Windows+D** muestra u oculta el escritorio. Son cuatro accesos reales, pero solo uno abre el Explorador.",
+          "trampa": "**E** de Explorador: **Windows+E**. No confundas el acceso a **Ejecutar (Windows+R)** con el Explorador.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-16/manual.md",
+          "referenciaOriginal": "Microsoft, atajos de teclado de Windows · https://support.microsoft.com/es-es/accessibility/windows/keyboard-shortcuts-in-windows"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q16",
+          "origenId": "DT-C2-T17-001",
+          "tema": 17,
+          "pregunta": "Al redactar un mensaje en GroupWise 24 Client, ¿qué botón identifica el manual del fabricante para iniciar un correo nuevo?",
+          "opciones": [
+            "New Mail",
+            "New Task",
+            "New Appointment",
+            "New Note"
+          ],
+          "correcta": 0,
+          "justificacion": "La guía oficial **GroupWise 24 Client** indica que **New Mail** abre la redacción de un nuevo mensaje y permite especificar los destinatarios en **To** o por medio de **Address**.",
+          "trampa": "**New Mail** es nuevo correo; **New Appointment**, **New Task** y **New Note** crean elementos distintos.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-17/manual.md",
+          "referenciaOriginal": "https://www.novell.com/documentation/groupwise24/gw_guide_userwin/data/email_sending_composing.html"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q17",
+          "origenId": "DT-C2-T18-001",
+          "tema": 18,
+          "pregunta": "¿Qué componente de LibreOffice 24 está destinado a procesar documentos de texto?",
+          "opciones": [
+            "Writer",
+            "Impress",
+            "Base",
+            "Calc"
+          ],
+          "correcta": 0,
+          "justificacion": "Writer es la aplicación de LibreOffice para crear y editar documentos de texto. Calc es hoja de cálculo, Impress presenta diapositivas y Base gestiona bases de datos.",
+          "trampa": "**Writer: texto; Calc: hojas de cálculo; Impress: presentaciones; Base: bases de datos**.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-18/manual.md",
+          "referenciaOriginal": "https://books.libreoffice.org/en/WG24/WG24.html"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q18",
+          "origenId": "DT-C2-T19-001",
+          "tema": 19,
+          "pregunta": "¿Qué tipo de referencia es $B$3 en Calc?",
+          "opciones": [
+            "Mixta con solo columna fija",
+            "Relativa",
+            "Absoluta en fila y columna",
+            "Mixta con solo fila fija"
+          ],
+          "correcta": 2,
+          "justificacion": "La referencia $B$3 es absoluta: el símbolo $ anterior a B fija la columna y el símbolo $ anterior a 3 fija la fila al copiar la fórmula.",
+          "trampa": "**$B$3** fija fila y columna; **$B3** fija columna; **B$3** fija fila; **B3** es totalmente relativa.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-19/manual.md",
+          "referenciaOriginal": "https://books.libreoffice.org/en/CG24/CG2408-FormulasAndFunctions.html"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q19",
+          "origenId": "DT-C2-T20-001",
+          "tema": 20,
+          "pregunta": "¿Qué componente ejecuta instrucciones y operaciones generales de un ordenador?",
+          "opciones": [
+            "CPU",
+            "Memoria USB",
+            "Monitor",
+            "Escáner"
+          ],
+          "correcta": 0,
+          "justificacion": "La CPU (unidad central de procesamiento) ejecuta instrucciones y operaciones de los programas y del sistema operativo. No equivale a la unidad de almacenamiento ni a los periféricos.",
+          "trampa": "La CPU procesa instrucciones; la RAM conserva temporalmente datos en uso y el SSD/HDD los almacena de forma no volátil.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-20/manual.md",
+          "referenciaOriginal": "Arquitectura del ordenador · https://www.intel.com/content/www/es/es/products/docs/processors/what-is-a-cpu.html"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q20",
+          "origenId": "DT-C2-T1-002",
+          "tema": 1,
+          "pregunta": "¿Qué mayoría establece el artículo 167.1 CE para aprobar ordinariamente una reforma constitucional en cada Cámara?",
+          "opciones": [
+            "Mayoría absoluta",
+            "Tres quintos",
+            "Dos tercios",
+            "Mayoría simple"
+          ],
+          "correcta": 1,
+          "justificacion": "El art. 167.1 CE exige, como regla general, mayoría de **tres quintos de cada Cámara**. Si fracasa el acuerdo, el art. 167.2 permite aprobar por **dos tercios del Congreso** siempre que el Senado hubiera respaldado el texto por **mayoría absoluta**, tras intentarse el procedimiento del apartado 1.",
+          "trampa": "Reforma ordinaria: **3/5 en ambas Cámaras**. Alternativa del art. **167.2**: **mayoría absoluta en Senado + 2/3 en Congreso**, bajo sus condiciones; no confundir con la reforma agravada.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-01/manual.md",
+          "referenciaOriginal": "CE art. 167.1 · https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q21",
+          "origenId": "DT-C2-T2-002",
+          "tema": 2,
+          "pregunta": "¿Cuál de los siguientes derechos corresponde a las personas en sus relaciones con las Administraciones, con independencia de los derechos específicos del interesado en un procedimiento?",
+          "opciones": [
+            "Ser asistidas en el uso de medios electrónicos",
+            "Exigir siempre resolución favorable",
+            "Acceder a cualquier expediente ajeno sin restricciones",
+            "Escoger libremente la competencia de un órgano"
+          ],
+          "correcta": 0,
+          "justificacion": "El artículo 13.b reconoce la asistencia en el uso de medios electrónicos; el propio artículo 13 distingue estos derechos generales de los del artículo 53 para interesados.",
+          "trampa": "Art. 13: derechos generales de las personas; art. 53: derechos específicos de los interesados en el procedimiento.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-02/manual.md",
+          "referenciaOriginal": "Ley 39/2015, art. 13.b y 53 · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q22",
+          "origenId": "DT-C2-T3-002",
+          "tema": 3,
+          "pregunta": "¿Cuáles son las dos formas generales de iniciación de los procedimientos administrativos, según el artículo 54 de la Ley 39/2015?",
+          "opciones": [
+            "Por sentencia o por reglamento",
+            "De oficio o a solicitud del interesado",
+            "Por auditoría o por fiscalización",
+            "Por convenio o por arbitraje exclusivamente"
+          ],
+          "correcta": 1,
+          "justificacion": "El artículo 54 establece que los procedimientos podrán iniciarse de oficio o a solicitud del interesado. Los supuestos de iniciación de oficio se concretan en el artículo 58.",
+          "trampa": "Una **denuncia** puede motivar la iniciación **de oficio**, pero no equivale por sí sola a una solicitud del interesado.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-03/manual.md",
+          "referenciaOriginal": "Ley 39/2015, arts. 54 y 58 · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q23",
+          "origenId": "DT-C2-T4-002",
+          "tema": 4,
+          "pregunta": "¿Cuál es el plazo para interponer alzada contra un acto expreso?",
+          "opciones": [
+            "Diez días",
+            "Un mes",
+            "Tres meses",
+            "Cuatro años"
+          ],
+          "correcta": 1,
+          "justificacion": "El artículo 122.1 fija un mes si el acto es expreso.",
+          "trampa": "Atender a las condiciones y excepciones del Ley 39/2015, art. 122.1. No confundir esta figura con otros procedimientos o plazos.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-04/manual.md",
+          "referenciaOriginal": "Ley 39/2015, art. 122.1 · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q24",
+          "origenId": "DT-C2-T05-002",
+          "tema": 5,
+          "pregunta": "¿Qué órgano existe en todos los municipios conforme al artículo 20 LRBRL?",
+          "opciones": [
+            "Junta de Gobierno Local",
+            "Comisión Especial de Cuentas",
+            "Comisión Especial de Sugerencias y Reclamaciones",
+            "Consejo Social de Ciudad"
+          ],
+          "correcta": 1,
+          "justificacion": "El artículo 20.1.e establece que la **Comisión Especial de Cuentas** existe en todos los municipios. El Alcalde, los Tenientes de Alcalde y el Pleno también existen en todos conforme al art. 20.1.a.",
+          "trampa": "La **Comisión Especial de Cuentas** existe en **todos** los municipios; la **Comisión Especial de Sugerencias y Reclamaciones** tiene un régimen diferente.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-05/manual.md",
+          "referenciaOriginal": "LRBRL art. 20.1.e · https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q25",
+          "origenId": "DT-C2-T07-002",
+          "tema": 7,
+          "pregunta": "¿Qué antigüedad mínima exige, como regla general, el artículo 65.2 de la Ley 4/2011 para participar en procesos de promoción interna?",
+          "opciones": [
+            "Seis meses",
+            "Un año",
+            "Tres años",
+            "Dos años de servicio activo en el cuerpo o escala de procedencia"
+          ],
+          "correcta": 3,
+          "justificacion": "El artículo 65.2 exige al personal funcionario de carrera los requisitos de acceso al cuerpo o escala de destino y una antigüedad de al menos **dos años de servicio activo** en el de procedencia; la norma contempla períodos computables y particularidades para funcionarios procedentes de otras Administraciones.",
+          "trampa": "**Promoción interna: dos años**, con períodos asimilados y reglas específicas; no equivale a la provisión de puestos mediante concurso.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-07/manual.md",
+          "referenciaOriginal": "Ley 4/2011, art. 65.2 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q26",
+          "origenId": "DT-C2-T08-002",
+          "tema": 8,
+          "pregunta": "¿Sobre quién recae el coste de las medidas relativas a seguridad y salud en el trabajo?",
+          "opciones": [
+            "Siempre sobre el trabajador",
+            "Sobre el empresario, no sobre los trabajadores",
+            "A medias obligatoriamente",
+            "Sobre el delegado de prevención"
+          ],
+          "correcta": 1,
+          "justificacion": "El artículo 14.5 prohíbe expresamente que el **coste de las medidas relativas a seguridad y salud en el trabajo** recaiga sobre los trabajadores.",
+          "trampa": "La prevención no puede financiarse mediante descuentos obligatorios al trabajador por equipos de protección.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-08/manual.md",
+          "referenciaOriginal": "LPRL art. 14.5 · https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q27",
+          "origenId": "DT-C2-T09-002",
+          "tema": 9,
+          "pregunta": "¿Qué define la discriminación indirecta según el artículo 6.2 de la LO 3/2007?",
+          "opciones": [
+            "Toda diferencia de edad",
+            "Cualquier promoción interna",
+            "Discriminación expresada siempre por escrito",
+            "Criterio aparentemente neutro que provoca desventaja particular, salvo justificación objetiva"
+          ],
+          "correcta": 3,
+          "justificacion": "Según el **artículo 6.2 LO 3/2007**, una disposición, criterio o práctica aparentemente neutros genera desventaja particular para personas de un sexo, salvo justificación objetiva por finalidad legítima con medios **necesarios y adecuados**.",
+          "trampa": "No toda diferencia de resultados implica automáticamente discriminación indirecta: comprobar **finalidad legítima** y medios **necesarios y adecuados**.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-09/manual.md",
+          "referenciaOriginal": "LO 3/2007 art. 6.2 · https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q28",
+          "origenId": "DT-C2-T10-002",
+          "tema": 10,
+          "pregunta": "Según el artículo 8.2 de la LO 3/2018, ¿en qué debe basarse el tratamiento de datos por una Administración cuando invoca una misión de interés público o el ejercicio de poderes públicos?",
+          "opciones": [
+            "En la simple preferencia de quien tramita el expediente",
+            "En una competencia atribuida por una norma con rango de ley",
+            "Siempre en el consentimiento expreso de todos los afectados",
+            "Únicamente en una circular interna sin respaldo legal"
+          ],
+          "correcta": 1,
+          "justificacion": "Según el artículo 8.2, ese tratamiento debe derivar de una **competencia atribuida por una norma con rango de ley**. El consentimiento no es la única base jurídica para tratar datos en la Administración.",
+          "trampa": "**Consentimiento** y **misión de interés público o poderes públicos** son bases jurídicas distintas.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-10/manual.md",
+          "referenciaOriginal": "LO 3/2018, art. 8.2 · https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q29",
+          "origenId": "DT-C2-T11-002",
+          "tema": 11,
+          "pregunta": "¿En qué Administraciones pueden delegarse las facultades del artículo 7 TRLRHL?",
+          "opciones": [
+            "Solo en sociedades privadas",
+            "En cualquier juzgado",
+            "Solo en el Estado",
+            "En la comunidad autónoma o en otras entidades locales en cuyo territorio estén integradas"
+          ],
+          "correcta": 3,
+          "justificacion": "El artículo 7.1 identifica comunidad autónoma y otras entidades locales territorialmente vinculadas.",
+          "trampa": "Identificar el precepto, la condición legal y la diferencia con conceptos próximos; no generalizar excepciones.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-11/manual.md",
+          "referenciaOriginal": "TRLRHL art. 7.1 · https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q30",
+          "origenId": "DT-C2-T12-002",
+          "tema": 12,
+          "pregunta": "¿Qué recargo se aplica cuando se paga toda la deuda y el propio recargo antes de finalizar el plazo del artículo 62.5 LGT?",
+          "opciones": [
+            "20 %",
+            "3 %",
+            "5 %",
+            "10 %"
+          ],
+          "correcta": 3,
+          "justificacion": "Art. 28.3 LGT: recargo de apremio reducido del **10 %** cuando se abonan toda la deuda no ingresada en voluntaria y el propio recargo antes de acabar el plazo para deudas apremiadas del art. 62.5.",
+          "trampa": "Identificar el precepto, la condición legal y la diferencia con conceptos próximos; no generalizar excepciones.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-12/manual.md",
+          "referenciaOriginal": "LGT art. 28.3 · https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q31",
+          "origenId": "DT-C2-T13-002",
+          "tema": 13,
+          "pregunta": "¿Cuál es la naturaleza del IBI según el artículo 60 TRLRHL?",
+          "opciones": [
+            "Tasa de expedición de certificados",
+            "Precio público voluntario",
+            "Impuesto indirecto sobre el consumo",
+            "Tributo directo de carácter real que grava el valor de inmuebles"
+          ],
+          "correcta": 3,
+          "justificacion": "El artículo 60 define el IBI como tributo directo de carácter real sobre el valor de los bienes inmuebles.",
+          "trampa": "Identificar el precepto, la condición legal y la diferencia con conceptos próximos; no generalizar excepciones.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-13/manual.md",
+          "referenciaOriginal": "TRLRHL art. 60 · https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q32",
+          "origenId": "DT-C2-T14-002",
+          "tema": 14,
+          "pregunta": "¿Qué clase de certificado exige eIDAS como base de un sello electrónico cualificado de una persona jurídica?",
+          "opciones": [
+            "Certificado cualificado de sello electrónico",
+            "Certificado cualificado de firma electrónica de persona física",
+            "Certificado cualificado de autenticación de sitio web",
+            "Certificado de empleado público para firma personal"
+          ],
+          "correcta": 0,
+          "justificacion": "Cotejo individual de las cuatro alternativas: A: CORRECTA; un sello cualificado se basa en un certificado cualificado de sello y en un dispositivo cualificado de creación de sello (art. 3.27). B: certificado de firma corresponde a firmante persona física. C: autenticación web vincula un sitio a su titular, no es el certificado exigido por el sello cualificado. D: la firma de empleado público no equivale al sello de una entidad. Fundamento: Reglamento (UE) 910/2014, arts. 3, 35–36 y anexo III · https://eur-lex.europa.eu/eli/reg/2014/910/oj/spa.",
+          "trampa": "⚠️ **¡Foco Examen!:** A:  un sello cualificado se basa en un certificado cualificado de sello y en un dispositivo cualificado de creación de sello (art. 3.27).",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-14/manual.md",
+          "referenciaOriginal": "Reglamento (UE) 910/2014, arts. 3, 35–36 y anexo III · https://eur-lex.europa.eu/eli/reg/2014/910/2024-10-18/spa"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q33",
+          "origenId": "DT-C2-T15-002",
+          "tema": 15,
+          "pregunta": "Según los artículos 8.1 y 9.1 de la Ley 40/2015, ¿qué efecto tiene la delegación de competencias sobre la titularidad y el ejercicio?",
+          "opciones": [
+            "Transfiere la titularidad al órgano delegado y exige nueva norma atributiva",
+            "No altera la titularidad de la competencia, aunque sí los elementos determinantes de su ejercicio",
+            "No altera la titularidad ni el ejercicio, porque solo permite firmar por otro órgano",
+            "Supone una desconcentración de titularidad y ejercicio en órganos jerárquicamente dependientes"
+          ],
+          "correcta": 1,
+          "justificacion": "B es correcta: el art. 8.1 distingue titularidad de ejercicio y el art. 9 permite delegar este último. A confunde delegación con transferencia de titularidad; C describe erróneamente la delegación como mera firma (art. 12); D confunde delegación con desconcentración (art. 8.2), que puede afectar a titularidad y ejercicio.",
+          "trampa": "**Delegación de competencias**: cambia el ejercicio, no la titularidad; **delegación de firma**: no altera la competencia; **desconcentración**: atribuye titularidad y ejercicio en los términos de la norma.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-15/manual.md",
+          "referenciaOriginal": "Ley 40/2015, arts. 8.1–8.2, 9.1 y 12 · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a8"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q34",
+          "origenId": "DT-C2-T16-002",
+          "tema": 16,
+          "pregunta": "Un auxiliar selecciona un archivo en el Explorador, pulsa Ctrl + X, entra en otra carpeta y pulsa Ctrl + V. Si la operación se completa, ¿cuál es su efecto habitual?",
+          "opciones": [
+            "Crea solo un acceso directo en destino, dejando el archivo de origen.",
+            "Crea una segunda copia independiente y conserva siempre la de origen.",
+            "Cambia únicamente la ruta mostrada sin trasladar datos ni archivo.",
+            "Mueve el archivo a la carpeta de destino y deja de estar en su ubicación original."
+          ],
+          "correcta": 3,
+          "justificacion": "**Cortar (Ctrl+X) y pegar (Ctrl+V)** traslada un archivo al destino; a diferencia de **copiar (Ctrl+C)**, no conserva normalmente un segundo original. Si el traslado es entre volúmenes, el sistema puede realizar técnicamente copia y eliminación del origen. Un acceso directo no se crea por cortar y pegar.",
+          "trampa": "**Cortar+pegar = mover**; **copiar+pegar = duplicar**. Los mecanismos internos entre unidades no cambian el efecto final esperado.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-16/manual.md",
+          "referenciaOriginal": "Microsoft, Explorador de archivos en Windows · https://support.microsoft.com/es-es/windows/experience/fileexplorer/file-explorer-in-windows"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q35",
+          "origenId": "DT-C2-T17-002",
+          "tema": 17,
+          "pregunta": "En GroupWise 24 Client, ¿qué opción despliega el campo de copia oculta al redactar un correo?",
+          "opciones": [
+            "+Cc",
+            "+Bc",
+            "From",
+            "Find"
+          ],
+          "correcta": 1,
+          "justificacion": "Al redactar en GroupWise 24, **+Cc** muestra el campo de copia visible y **+Bc** muestra el campo de copia oculta, según la guía de la versión 24.",
+          "trampa": "La interfaz GroupWise 24 utiliza **+Bc** para copia oculta; no asumir que el botón se denomina **CCO** como en otros clientes.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-17/manual.md",
+          "referenciaOriginal": "https://www.novell.com/documentation/groupwise24/gw_guide_userwin/data/email_sending_composing.html"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q36",
+          "origenId": "DT-C2-T18-002",
+          "tema": 18,
+          "pregunta": "¿Cuál de los siguientes es el formato nativo habitual de documento de Writer?",
+          "opciones": [
+            ".ods",
+            ".odt",
+            ".pptx",
+            ".csv"
+          ],
+          "correcta": 1,
+          "justificacion": "El formato de documento de texto OpenDocument usado por Writer es **.odt**. **.ott** corresponde a plantillas de texto; **.ods**, a hojas de cálculo.",
+          "trampa": "**.odt: documento**; **.ott: plantilla**; **.ods: hoja de cálculo**. Exportar a PDF es una operación diferente.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-18/manual.md",
+          "referenciaOriginal": "https://books.libreoffice.org/en/WG24/WG24.html"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q37",
+          "origenId": "DT-C2-T19-002",
+          "tema": 19,
+          "pregunta": "Al copiar la fórmula =A1+B1 desde C1 a C2, ¿cuál es la fórmula resultante en Calc?",
+          "opciones": [
+            "=$A$1+$B$1",
+            "=A1+B2",
+            "=A1+B1",
+            "=A2+B2"
+          ],
+          "correcta": 3,
+          "justificacion": "Las referencias A1 y B1 son relativas; al copiar la fórmula una fila hacia abajo, de C1 a C2, se convierten en A2 y B2.",
+          "trampa": "Copiar una fila abajo modifica **ambas filas relativas**; para mantenerlas fijas haría falta un símbolo **$**.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-19/manual.md",
+          "referenciaOriginal": "https://books.libreoffice.org/en/CG24/CG2408-FormulasAndFunctions.html"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q38",
+          "origenId": "DT-C2-T20-002",
+          "tema": 20,
+          "pregunta": "¿Qué memoria se utiliza habitualmente para alojar datos e instrucciones en ejecución, y es volátil?",
+          "opciones": [
+            "Disco duro magnético",
+            "RAM",
+            "Blu-ray grabable",
+            "DVD-ROM"
+          ],
+          "correcta": 1,
+          "justificacion": "La RAM se utiliza como memoria principal de trabajo para instrucciones y datos en uso, y es volátil: normalmente pierde su contenido al retirarse la alimentación.",
+          "trampa": "RAM es memoria de trabajo volátil; SSD y disco duro son soportes de almacenamiento no volátil.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-20/manual.md",
+          "referenciaOriginal": "Componentes del ordenador · https://www.ibm.com/think/topics/ram"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q39",
+          "origenId": "DT-C2-T1-003",
+          "tema": 1,
+          "pregunta": "Según el artículo 167.3 CE, ¿qué fracción de miembros de cualquiera de las Cámaras puede solicitar referéndum de la reforma ordinaria?",
+          "opciones": [
+            "Una tercera parte",
+            "La mitad",
+            "Una décima parte",
+            "Una quinta parte"
+          ],
+          "correcta": 2,
+          "justificacion": "El art. 167.3 establece referéndum **solo si lo solicita**, dentro de los **15 días siguientes a la aprobación**, al menos **una décima parte** de los miembros de cualquiera de las Cámaras.",
+          "trampa": "En la reforma **ordinaria** el referéndum no es automático: basta la solicitud de **1/10** de una Cámara en **15 días**.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-01/manual.md",
+          "referenciaOriginal": "CE art. 167.3 · https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q40",
+          "origenId": "DT-C2-T2-003",
+          "tema": 2,
+          "pregunta": "¿Cuál de estos sujetos está obligado, en todo caso, a relacionarse electrónicamente con las Administraciones para realizar trámites del procedimiento administrativo?",
+          "opciones": [
+            "Todos los trabajadores por cuenta ajena",
+            "Todas las personas físicas",
+            "Las personas jurídicas",
+            "Todos los jubilados"
+          ],
+          "correcta": 2,
+          "justificacion": "El artículo 14.2 incluye a las personas jurídicas entre los obligados.",
+          "trampa": "Las **personas jurídicas** están obligadas a relacionarse electrónicamente **en todo caso**, pero no todas las personas físicas.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-02/manual.md",
+          "referenciaOriginal": "Ley 39/2015, art. 14.2.a · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q41",
+          "origenId": "DT-C2-T3-003",
+          "tema": 3,
+          "pregunta": "¿Qué duración general tiene el trámite de audiencia, según el artículo 82.2?",
+          "opciones": [
+            "Exactamente un mes",
+            "De cinco a siete días",
+            "No inferior a diez ni superior a quince días",
+            "Siempre treinta días"
+          ],
+          "correcta": 2,
+          "justificacion": "El artículo 82.2 fija un plazo de audiencia **no inferior a diez días ni superior a quince** para alegaciones y documentos. El artículo 82.4 permite prescindir de la audiencia en el supuesto legalmente previsto.",
+          "trampa": "Audiencia ordinaria: **10–15 días**. No confundir con las **alegaciones de cinco días** al inicio de la tramitación simplificada (art. 96.6.c).",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-03/manual.md",
+          "referenciaOriginal": "Ley 39/2015, art. 82.2 · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q42",
+          "origenId": "DT-C2-T4-003",
+          "tema": 4,
+          "pregunta": "¿Cuál es el plazo máximo para dictar y notificar resolución de alzada?",
+          "opciones": [
+            "Un mes",
+            "Dos meses",
+            "Tres meses",
+            "Seis meses"
+          ],
+          "correcta": 2,
+          "justificacion": "El artículo 122.2 fija **tres meses** para dictar y notificar la resolución de alzada. Transcurridos sin resolución, se entiende desestimada, salvo el supuesto del tercer párrafo del artículo 24.1.",
+          "trampa": "**Alzada**: **3 meses** para resolver. El silencio es generalmente desestimatorio, pero existe la excepción de doble silencio del artículo 24.1.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-04/manual.md",
+          "referenciaOriginal": "Ley 39/2015, art. 122.2 · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q43",
+          "origenId": "DT-C2-T05-003",
+          "tema": 5,
+          "pregunta": "¿En qué municipios existe necesariamente Junta de Gobierno Local en régimen común por razón de población?",
+          "opciones": [
+            "Más de 1.000 habitantes",
+            "Más de 3.000",
+            "Más de 5.000",
+            "Todos, sin excepción"
+          ],
+          "correcta": 2,
+          "justificacion": "El artículo 20.1.b dispone que la Junta de Gobierno Local existe en todos los municipios de población **superior a 5.000 habitantes** y en los de menos cuando así lo disponga su reglamento orgánico o lo acuerde el Pleno.",
+          "trampa": "**Superior a 5.000** no significa **5.000 o más**. Los municipios de menor población también pueden disponer de Junta de Gobierno Local por reglamento orgánico o acuerdo del Pleno.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-05/manual.md",
+          "referenciaOriginal": "LRBRL art. 20.1.b · https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q44",
+          "origenId": "DT-C2-T07-003",
+          "tema": 7,
+          "pregunta": "¿A qué funciones se destina el personal eventual según el artículo 12.1?",
+          "opciones": [
+            "Confianza o asesoramiento especial",
+            "Inspección judicial obligatoria",
+            "Funciones de voluntariado",
+            "Toda tarea eventual de obra"
+          ],
+          "correcta": 0,
+          "justificacion": "Según el artículo 12.1, el personal eventual tiene nombramiento no permanente y realiza exclusivamente funciones calificadas de confianza o asesoramiento especial, con retribución presupuestada.",
+          "trampa": "**Personal eventual** no es lo mismo que **funcionario interino** ni que un trabajador laboral temporal.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-07/manual.md",
+          "referenciaOriginal": "Ley 4/2011 art. 12.1 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q45",
+          "origenId": "DT-C2-T08-003",
+          "tema": 8,
+          "pregunta": "¿Cuál de los siguientes es un principio de acción preventiva del artículo 15?",
+          "opciones": [
+            "No evaluar riesgos evitables o inevitables",
+            "Evitar información al personal",
+            "Combatir los riesgos en su origen",
+            "Anteponer siempre el EPI a protección colectiva"
+          ],
+          "correcta": 2,
+          "justificacion": "El artículo 15.1.c exige **combatir los riesgos en su origen**; además, su letra h establece **anteponer la protección colectiva a la individual**.",
+          "trampa": "**Protección colectiva antes que individual**; un EPI no sustituye automáticamente las medidas colectivas.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-08/manual.md",
+          "referenciaOriginal": "LPRL art. 15.1 · https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q46",
+          "origenId": "DT-C2-T09-003",
+          "tema": 9,
+          "pregunta": "Según el artículo 8.1 de la Ley 12/2010 de Castilla-La Mancha, ¿qué caracteriza a la transversalidad de género?",
+          "opciones": [
+            "La incorporación de la perspectiva de género en todas las políticas y programas, desde su planificación hasta su evaluación",
+            "La aplicación exclusiva de medidas a los departamentos de personal",
+            "La sustitución de toda ley autonómica por un plan de igualdad",
+            "La limitación de la igualdad al momento de contratar personal"
+          ],
+          "correcta": 0,
+          "justificacion": "El **artículo 8.1 Ley 12/2010** define la transversalidad como incorporación de la perspectiva de género e integración del principio de igualdad en **todas** las políticas y programas, a **todos los niveles**, y en **planificación, ejecución y evaluación** de la acción pública.",
+          "trampa": "Transversalidad no es un área aislada: se aplica en **todas las políticas y todas las fases** de la actuación pública.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-09/manual.md",
+          "referenciaOriginal": "Ley 12/2010, art. 8.1–8.2 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-2708"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q47",
+          "origenId": "DT-C2-T10-003",
+          "tema": 10,
+          "pregunta": "¿A quién reconoce el artículo 88.1 de la LO 3/2018 el derecho a la desconexión digital, entre otros?",
+          "opciones": [
+            "Solo a trabajadores autónomos",
+            "Únicamente a directivos",
+            "A trabajadores y empleados públicos",
+            "Exclusivamente a personal de empresas tecnológicas"
+          ],
+          "correcta": 2,
+          "justificacion": "El artículo 88.1 reconoce el derecho a la desconexión digital de **trabajadores y empleados públicos** para respetar descanso, permisos, vacaciones e intimidad. El artículo 88.3 prevé una política interna tras audiencia de representantes.",
+          "trampa": "La desconexión digital también se reconoce a los **empleados públicos**.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-10/manual.md",
+          "referenciaOriginal": "LO 3/2018, art. 88.1–88.3 · https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q48",
+          "origenId": "DT-C2-T11-003",
+          "tema": 11,
+          "pregunta": "¿Qué Administraciones colaboran en materia de gestión, liquidación, inspección y recaudación de tributos locales?",
+          "opciones": [
+            "Estado, comunidades autónomas y entidades locales",
+            "Únicamente diputaciones",
+            "Solo Administración General del Estado y juzgados",
+            "Solo municipios entre sí"
+          ],
+          "correcta": 0,
+          "justificacion": "El artículo 8.1 TRLRHL establece colaboración de las Administraciones tributarias del Estado, autonómicas y locales.",
+          "trampa": "Identificar el precepto, la condición legal y la diferencia con conceptos próximos; no generalizar excepciones.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-11/manual.md",
+          "referenciaOriginal": "TRLRHL art. 8.1 · https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q49",
+          "origenId": "DT-C2-T12-003",
+          "tema": 12,
+          "pregunta": "¿Cuál es el recargo de apremio ordinario?",
+          "opciones": [
+            "20 %",
+            "5 %",
+            "10 %",
+            "15 %"
+          ],
+          "correcta": 0,
+          "justificacion": "Art. 28.4 LGT: recargo de apremio ordinario del **20 %** cuando no concurren las condiciones de los recargos ejecutivo o reducido.",
+          "trampa": "Identificar el precepto, la condición legal y la diferencia con conceptos próximos; no generalizar excepciones.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-12/manual.md",
+          "referenciaOriginal": "LGT art. 28.4 · https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186"
+        },
+        {
+          "id": "DIP-C2-SIM-001-Q50",
+          "origenId": "DT-C2-T13-003",
+          "tema": 13,
+          "pregunta": "¿Qué hecho imponible caracteriza al Impuesto sobre Actividades Económicas?",
+          "opciones": [
+            "El mero ejercicio en territorio nacional de actividades empresariales, profesionales o artísticas",
+            "La venta de cualquier vivienda usada",
+            "El nacimiento de personas físicas",
+            "Únicamente la tenencia de un automóvil"
+          ],
+          "correcta": 0,
+          "justificacion": "El artículo 78.1 TRLRHL se refiere al mero ejercicio de actividades empresariales, profesionales o artísticas.",
+          "trampa": "Identificar el precepto, la condición legal y la diferencia con conceptos próximos; no generalizar excepciones.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-13/manual.md",
+          "referenciaOriginal": "TRLRHL art. 78.1 · https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+        }
+      ],
+      "preguntasReserva": [
+        {
+          "id": "DIP-C2-SIM-001-R1",
+          "origenId": "DT-C2-T14-003",
+          "tema": 14,
+          "pregunta": "Según el artículo 22 del Reglamento eIDAS, ¿qué instrumento informa sobre prestadores cualificados y los servicios de confianza cualificados que ofrecen?",
+          "opciones": [
+            "La lista de autoridades raíz instaladas por defecto en el navegador",
+            "El Registro Electrónico de Apoderamientos de cada Administración",
+            "Las listas de confianza mantenidas y publicadas por los Estados miembros",
+            "El catálogo de certificados caducados de la persona interesada"
+          ],
+          "correcta": 2,
+          "justificacion": "Cotejo individual de las cuatro alternativas: A: almacén de raíces del navegador no determina la cualificación de un servicio en la UE. B: apoderamientos acreditan representación, no el estado de cualificación del prestador. C: CORRECTA; las listas de confianza contienen prestadores cualificados y los servicios cualificados prestados (art. 22). D: certificados caducados no son el instrumento del art. 22. Fundamento: Reglamento (UE) 910/2014, art. 22.1 · https://eur-lex.europa.eu/eli/reg/2014/910/oj/spa.",
+          "trampa": "⚠️ **¡Foco Examen!:** C:  las listas de confianza contienen prestadores cualificados y los servicios cualificados prestados (art. 22).",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-14/manual.md",
+          "referenciaOriginal": "Reglamento (UE) 910/2014, art. 22.1 · https://eur-lex.europa.eu/eli/reg/2014/910/2024-10-18/spa"
+        },
+        {
+          "id": "DIP-C2-SIM-001-R2",
+          "origenId": "DT-C2-T15-003",
+          "tema": 15,
+          "pregunta": "Un órgano superior decide asumir mediante acuerdo motivado un asunto que corresponde resolver a un órgano jerárquicamente dependiente por razones técnicas o jurídicas. ¿Qué técnica jurídica utiliza?",
+          "opciones": [
+            "Delegación de competencias, porque encomienda su resolución a un órgano inferior.",
+            "Encomienda de gestión, porque transfiere la adopción de la resolución jurídica.",
+            "Avocación, mediante acuerdo motivado y con notificación a los interesados cuando los haya.",
+            "Suplencia del titular, porque siempre exige vacante o ausencia del superior."
+          ],
+          "correcta": 2,
+          "justificacion": "El **art. 10.1–2** permite al **órgano superior avocar** uno o varios asuntos asignados ordinariamente o por delegación a sus dependientes por circunstancias técnicas, económicas, sociales, jurídicas o territoriales. Se formaliza mediante **acuerdo motivado** y se notifica a los interesados, si existen, antes o simultáneamente a la resolución final. No es una transferencia de titularidad.",
+          "trampa": "**Avocación = superior atrae asunto concreto**; **delegación = encarga ejercicio**; **suplencia = sustitución temporal**. El acuerdo de avocación **no tiene recurso autónomo**.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-15/manual.md",
+          "referenciaOriginal": "Ley 40/2015, art. 10.1–2 · https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a10"
+        },
+        {
+          "id": "DIP-C2-SIM-001-R3",
+          "origenId": "DT-C2-T16-003",
+          "tema": 16,
+          "pregunta": "Al seleccionar un archivo local en el Explorador, ¿qué diferencia a Mayús + Supr del uso ordinario de Supr?",
+          "opciones": [
+            "Elimina el elemento sin enviarlo a la Papelera de reciclaje.",
+            "Mueve el elemento a la Papelera, como Supr, pero pide confirmación adicional.",
+            "Vacía por completo la Papelera de reciclaje, incluidos los demás archivos.",
+            "Corta el archivo para que pueda pegarse en otra carpeta."
+          ],
+          "correcta": 0,
+          "justificacion": "**Mayús+Supr** permite eliminar el elemento seleccionado **sin pasar por la Papelera**. **Supr** puede enviarlo a la Papelera en ubicaciones compatibles; la combinación no vacía automáticamente toda la Papelera ni equivale a cortar.",
+          "trampa": "**Mayús+Supr** evita la Papelera, pero no garantiza destruir copias, instantáneas o respaldos. La recuperación posterior no se realiza con «Restaurar» de Papelera.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-16/manual.md",
+          "referenciaOriginal": "Microsoft, atajos del Explorador · https://support.microsoft.com/es-es/accessibility/windows/keyboard-shortcuts-in-windows"
+        },
+        {
+          "id": "DIP-C2-SIM-001-R4",
+          "origenId": "DT-C2-T17-003",
+          "tema": 17,
+          "pregunta": "¿Cuál de estas afirmaciones describe correctamente a los destinatarios del campo Bc en GroupWise 24?",
+          "opciones": [
+            "Todos los demás destinatarios ven sus direcciones",
+            "Los destinatarios en Bc son los únicos autorizados a responder",
+            "Los demás destinatarios no reciben información de las copias ocultas",
+            "El mensaje se guarda como borrador"
+          ],
+          "correcta": 2,
+          "justificacion": "La guía de GroupWise 24 establece que los destinatarios de **Bc** son ocultos para los demás destinatarios y que ni siquiera una respuesta mediante **Reply to All** los incorpora normalmente.",
+          "trampa": "Los destinatarios de **Bc** reciben el mensaje, pero no figuran en la información de destinatarios que reciben los demás.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-17/manual.md",
+          "referenciaOriginal": "https://www.novell.com/documentation/groupwise24/gw_guide_userwin/data/email_sending_composing.html"
+        },
+        {
+          "id": "DIP-C2-SIM-001-R5",
+          "origenId": "DT-C2-T18-003",
+          "tema": 18,
+          "pregunta": "¿Qué recurso permite mantener una presentación uniforme en títulos y párrafos de un documento Writer?",
+          "opciones": [
+            "Filtros automáticos",
+            "Tablas dinámicas",
+            "Estilos",
+            "Borrar historial"
+          ],
+          "correcta": 2,
+          "justificacion": "Los estilos de párrafo, carácter y página aplican conjuntos reutilizables de atributos; los estilos de título facilitan estructura, navegación y tablas de contenido.",
+          "trampa": "El **formato directo** puede sobreponerse al estilo. Para títulos repetidos, usar estilos evita incoherencias.",
+          "referencia": "content/diputacion-toledo-auxiliar-c2/tema-18/manual.md",
+          "referenciaOriginal": "https://books.libreoffice.org/en/WG24/WG2408-IntroStyles.html"
+        }
+      ]
+    }
+  ],
+  "simulacrosPracticos": [
+    {
+      "id": "DIP-C2-PRACT-001",
+      "titulo": "Práctica 1 · Registro, subsanación y tramitación",
+      "modalidad": "SIMULACRO_SEGUNDO_EJERCICIO",
+      "tiempoSugeridoMinutos": 30,
+      "temas": [
+        2,
+        3,
+        4
+      ],
+      "enunciado": "Una persona física no obligada a relacionarse electrónicamente presenta una solicitud incompleta en una oficina de asistencia en materia de registros. No se trata de un procedimiento selectivo ni de concurrencia competitiva. Solicita información sobre el expediente. Posteriormente recibe una resolución expresa que pone fin a la vía administrativa. Resuelva las cuestiones. Tiempo y rúbrica exclusivamente orientativos; el tribunal fija el formato y duración oficiales.",
+      "cuestiones": [
+        {
+          "id": "DIP-C2-PRACT-001-Q1",
+          "pregunta": "¿Puede presentar la solicitud presencialmente y cambiar después de canal?",
+          "respuesta": "Sí. Puede elegir el medio de relación y modificarlo en cualquier momento, salvo obligación legal de relación electrónica.",
+          "trampa": "No confundir persona física con sujeto obligado.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Reconoce elección de canal",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Reconoce posibilidad de cambiarlo",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-001-Q2",
+          "pregunta": "¿Qué plazo ordinario procede para subsanar y qué ocurre si no lo hace?",
+          "respuesta": "Diez días hábiles, con advertencia de desistimiento si no subsana, previa resolución expresa.",
+          "trampa": "El desistimiento no es automático.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica diez días hábiles",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Exige resolución previa al desistimiento",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-001-Q3",
+          "pregunta": "¿Puede ampliarse el plazo de subsanación por dificultad especial?",
+          "respuesta": "Sí, prudencialmente hasta cinco días, a petición del interesado o iniciativa del órgano, cuando aportar documentos presente dificultades especiales y no sea procedimiento selectivo o competitivo.",
+          "trampa": "No es una ampliación automática.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica máximo de cinco días",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica dificultad especial y excepción",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-001-Q4",
+          "pregunta": "¿Puede conocer el estado de tramitación y obtener copia de los documentos del expediente?",
+          "respuesta": "Sí, como interesado tiene derecho a conocer el estado de tramitación y acceder y obtener copia de los documentos contenidos en el procedimiento.",
+          "trampa": "No confundir acceso del interesado con acceso general a información pública.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a53"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica derecho a conocer estado",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica acceso y copia",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-001-Q5",
+          "pregunta": "¿Qué recurso administrativo ordinario potestativo puede interponer y en qué plazo?",
+          "respuesta": "Reposición potestativa ante el mismo órgano que dictó el acto, en el plazo de un mes al ser expreso; alternativamente puede acudir directamente a la vía contencioso-administrativa.",
+          "trampa": "No procede alzada contra acto que agota la vía administrativa.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a123",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a124"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica reposición ante mismo órgano",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica plazo de un mes",
+                "puntos": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "DIP-C2-PRACT-002",
+      "titulo": "Práctica 2 · Notificaciones y cómputo de plazos",
+      "modalidad": "SIMULACRO_SEGUNDO_EJERCICIO",
+      "tiempoSugeridoMinutos": 30,
+      "temas": [
+        2,
+        3,
+        4
+      ],
+      "enunciado": "En un expediente administrativo ordinario de la Diputación se practica una notificación electrónica a una sociedad mercantil obligada a utilizar medios electrónicos. En otro expediente se intenta notificar en papel a una persona física no obligada. Finalmente, un interesado recibe una resolución expresa que no pone fin a la vía administrativa. Resuelva las cinco cuestiones independientes. Tiempo y rúbrica orientativos, no formato ni calificación oficiales del tribunal.",
+      "cuestiones": [
+        {
+          "id": "DIP-C2-PRACT-002-Q1",
+          "pregunta": "La sociedad accede al contenido tres días después de su puesta a disposición. ¿Cuándo se practica la notificación y qué sucede si no recibió aviso por correo electrónico?",
+          "respuesta": "La notificación se practica en el momento del acceso al contenido por la sociedad o su representante identificado. La ausencia del aviso por correo electrónico no invalida por sí sola la notificación.",
+          "trampa": "No confundir el aviso de disponibilidad con la notificación ni la puesta a disposición con el acceso efectivo.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica el acceso como momento de notificación",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Distingue la ausencia de aviso de la validez de la notificación",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-002-Q2",
+          "pregunta": "Si la sociedad no accede al contenido, ¿cuándo se entiende rechazada la notificación y qué efecto tiene sobre el procedimiento?",
+          "respuesta": "Una vez transcurridos diez días naturales desde la puesta a disposición sin acceso, se entiende rechazada por tratarse de una notificación electrónica obligatoria. Se deja constancia del rechazo y el procedimiento continúa.",
+          "trampa": "Diez días naturales, no hábiles; el rechazo no paraliza el expediente.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica diez días naturales desde la puesta a disposición",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Explica constancia del rechazo y continuación",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-002-Q3",
+          "pregunta": "En el expediente en papel, el primer intento domiciliario resulta infructuoso a las 10:00. ¿Cuántas veces debe repetirse y con qué condiciones temporales?",
+          "respuesta": "Debe realizarse un segundo intento, una sola vez, dentro de los tres días siguientes, a una hora distinta. Como el primero fue antes de las 15:00, el segundo debe ser después de las 15:00, respetando en todo caso tres horas como mínimo entre intentos.",
+          "trampa": "No son tres intentos ni basta repetir a cualquier hora.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a42"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica segundo intento único dentro de tres días",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica cambio de franja de las 15 horas y separación mínima de tres horas",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-002-Q4",
+          "pregunta": "Si tampoco puede practicarse la segunda entrega en papel, ¿dónde debe publicarse el anuncio de notificación infructuosa? ¿Es suficiente publicarlo en el BOP?",
+          "respuesta": "Debe publicarse un anuncio en el BOE. La publicación previa en el boletín provincial, autonómico u otros lugares previstos legalmente es facultativa y no sustituye al anuncio obligatorio en el BOE.",
+          "trampa": "No confundir publicación facultativa en BOP con notificación obligatoria mediante anuncio en BOE.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a44"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica el BOE como publicación obligatoria",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Distingue el carácter facultativo y no sustitutivo del BOP",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-002-Q5",
+          "pregunta": "La resolución que no agota la vía administrativa se notifica válidamente. ¿Qué recurso ordinario procede, ante qué órgano y en qué plazo?",
+          "respuesta": "Procede recurso de alzada, que puede presentarse ante el órgano que dictó el acto o ante su superior jerárquico competente para resolver. Si el acto es expreso, el plazo es de un mes. Se computa desde el día siguiente a la notificación y vence el día de igual ordinal del mes de vencimiento; si no existe día equivalente, el último del mes, y si es inhábil, el primer hábil siguiente.",
+          "trampa": "Un mes no equivale automáticamente a treinta días; la alzada no es reposición.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a121",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a122"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica alzada y órganos de presentación/resolución",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica plazo de un mes y reglas de cómputo",
+                "puntos": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "DIP-C2-PRACT-003",
+      "titulo": "Práctica 3 · Revisión de actos y recursos administrativos",
+      "modalidad": "SIMULACRO_SEGUNDO_EJERCICIO",
+      "tiempoSugeridoMinutos": 30,
+      "temas": [
+        4
+      ],
+      "enunciado": "En cinco expedientes independientes se plantean distintos mecanismos de revisión de actos administrativos. Aplique la Ley 39/2015, sin especialidades sectoriales. Tiempo y rúbrica orientativos, no formato ni calificación oficiales.",
+      "cuestiones": [
+        {
+          "id": "DIP-C2-PRACT-003-Q1",
+          "pregunta": "Una resolución expresa que no pone fin a la vía administrativa se recurre en alzada. ¿Qué plazo máximo tiene la Administración para resolver y notificar y cuál es el efecto general del silencio?",
+          "respuesta": "**Tres meses**. En general, el silencio es desestimatorio. Existe la excepción del artículo 24.1 para la alzada interpuesta contra la desestimación presunta de una solicitud, con los límites de dicho artículo.",
+          "trampa": "No confundir el plazo para interponer el recurso con el plazo para resolverlo.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a122"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica tres meses para resolver y notificar",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica silencio desestimatorio general y su excepción",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-003-Q2",
+          "pregunta": "Contra una resolución expresa que agota la vía administrativa se presenta reposición potestativa. ¿Quién resuelve y qué plazo máximo tiene?",
+          "respuesta": "Resuelve el **mismo órgano que dictó el acto**, en un máximo de **un mes**. Contra la resolución de reposición no cabe otra reposición.",
+          "trampa": "La reposición es potestativa, no requisito obligatorio para acudir inicialmente a la vía judicial.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a123",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a124"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica el mismo órgano",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica un mes y ausencia de segunda reposición",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-003-Q3",
+          "pregunta": "Un acto firme en vía administrativa contiene un error de hecho que resulta de documentos incorporados al expediente. ¿Qué recurso excepcional procede y en qué plazo?",
+          "respuesta": "Recurso extraordinario de revisión ante el **órgano que dictó el acto**, que también lo resuelve. Para este motivo el plazo es de **cuatro años** desde la notificación de la resolución impugnada.",
+          "trampa": "Los otros motivos del artículo 125 tienen un plazo de tres meses desde el conocimiento de los documentos o la firmeza de la sentencia, según corresponda.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a125"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica recurso extraordinario y órgano competente",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica cuatro años desde notificación",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-003-Q4",
+          "pregunta": "La Administración pretende anular de oficio un acto favorable firme que incurre en una causa del artículo 47.1. ¿Qué dictamen exige la ley y qué sucede si el procedimiento iniciado de oficio no se resuelve en plazo?",
+          "respuesta": "Se exige dictamen favorable del **Consejo de Estado u órgano consultivo equivalente de la comunidad autónoma**, si lo hubiere. Transcurridos **seis meses** desde el inicio sin resolución, el procedimiento iniciado de oficio caduca.",
+          "trampa": "No confundir caducidad de oficio con silencio desestimatorio cuando la revisión se inicia a solicitud del interesado.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a47",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a106"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica dictamen favorable del órgano consultivo",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica seis meses y caducidad",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-003-Q5",
+          "pregunta": "Un acto favorable es anulable, no nulo de pleno derecho. ¿Puede la Administración anularlo directamente mediante revisión de oficio por nulidad? ¿Qué plazo tiene para declarar su lesividad?",
+          "respuesta": "No por esa vía. Puede declarar su lesividad para el interés público, previa audiencia, y después impugnarlo ante la jurisdicción contencioso-administrativa. La declaración no puede adoptarse una vez transcurridos **cuatro años** desde que se dictó el acto; el procedimiento de lesividad caduca a los **seis meses** sin declaración.",
+          "trampa": "Lesividad no equivale a anulación administrativa directa del acto favorable.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a48",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a107"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Distingue lesividad e impugnación judicial de la revisión por nulidad",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica cuatro años y caducidad a seis meses",
+                "puntos": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "DIP-C2-PRACT-004",
+      "titulo": "Práctica 4 · Protección de datos en la Administración",
+      "modalidad": "SIMULACRO_SEGUNDO_EJERCICIO",
+      "tiempoSugeridoMinutos": 30,
+      "temas": [
+        10
+      ],
+      "enunciado": "En una oficina administrativa de la Diputación se tramitan expedientes con datos personales. Se plantean cinco situaciones independientes de confidencialidad, legitimación del tratamiento y reclamaciones. Resuelva conforme a la Ley Orgánica 3/2018. Tiempo y rúbrica orientativos, no formato ni calificación oficiales.",
+      "cuestiones": [
+        {
+          "id": "DIP-C2-PRACT-004-Q1",
+          "pregunta": "Un auxiliar que ha cambiado de destino pretende comentar datos personales de expedientes de su anterior oficina. ¿Sigue obligado a guardar confidencialidad?",
+          "respuesta": "Sí. El deber alcanza a todas las personas que participan en el tratamiento y continúa después de finalizar su relación con el responsable o encargado. El cambio de puesto no autoriza divulgar los datos.",
+          "trampa": "⚠️ **¡Foco Examen!:** El deber no termina con el cese ni se limita al responsable.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a5"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica que el auxiliar está sujeto al deber",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Reconoce que subsiste después de finalizar la relación",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-004-Q2",
+          "pregunta": "La Diputación trata datos necesarios para cumplir una competencia atribuida expresamente por una ley. ¿Es imprescindible obtener siempre el consentimiento de cada interesado?",
+          "respuesta": "No. El cumplimiento de una misión de interés público o el ejercicio de potestades públicas puede legitimar el tratamiento cuando deriva de una competencia atribuida por una norma con rango de ley. Deben respetarse las restantes exigencias de protección de datos.",
+          "trampa": "⚠️ **¡Foco Examen!:** La ausencia de consentimiento no implica automáticamente ilicitud; tampoco basta invocar genéricamente el interés público.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a8"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica interés público o potestades públicas como base jurídica",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Exige competencia atribuida por norma con rango de ley",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-004-Q3",
+          "pregunta": "Un responsable impide al delegado de protección de datos acceder a un tratamiento necesario para ejercer sus funciones, alegando el deber general de confidencialidad. ¿Es correcta esta negativa?",
+          "respuesta": "No. El **delegado de protección de datos** tiene acceso a los datos y procesos necesarios para sus funciones. El responsable o encargado no puede oponerle el deber de confidencialidad o secreto como impedimento para ese acceso funcional.",
+          "trampa": "⚠️ **¡Foco Examen!:** El acceso funcional del delegado no equivale a autorización para divulgar datos a terceros.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-8"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Reconoce el acceso funcional del delegado",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica que la confidencialidad no puede oponerse a dicho acceso",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-004-Q4",
+          "pregunta": "Una persona afectada decide presentar primero una reclamación al delegado de protección de datos de la entidad. ¿Es obligatorio realizar este trámite antes de acudir a la autoridad de control y qué plazo tiene el delegado para comunicar la decisión?",
+          "respuesta": "El trámite previo es facultativo. Si la persona lo utiliza, el **delegado de protección de datos** debe comunicarle la decisión en un máximo de **dos meses** desde la recepción de la reclamación.",
+          "trampa": "⚠️ **¡Foco Examen!:** No confundir los dos meses de la reclamación previa con el mes de la remisión por la autoridad de control.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-9"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica que el trámite previo es facultativo",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica dos meses desde la recepción",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-004-Q5",
+          "pregunta": "La Agencia Española de Protección de Datos recibe una reclamación y la remite al delegado de la entidad. ¿En qué plazo debe responder el delegado y qué sucede si no comunica la respuesta a la autoridad?",
+          "respuesta": "El delegado dispone de **un mes**. Si no comunica a la autoridad competente la respuesta dada a la reclamación dentro del plazo, esta continúa el procedimiento conforme al título VIII de la ley orgánica y sus normas de desarrollo.",
+          "trampa": "⚠️ **¡Foco Examen!:** La falta de respuesta del delegado no archiva automáticamente la reclamación.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-9"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica el plazo de un mes",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica la continuación del procedimiento por la autoridad",
+                "puntos": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "DIP-C2-PRACT-005",
+      "titulo": "Práctica 5 · Administración electrónica e identificación",
+      "modalidad": "SIMULACRO_SEGUNDO_EJERCICIO",
+      "tiempoSugeridoMinutos": 30,
+      "temas": [
+        2,
+        3
+      ],
+      "enunciado": "En la oficina de asistencia en materia de registros de la Diputación se presentan cinco situaciones independientes relacionadas con la tramitación electrónica. Resuelva conforme a la Ley 39/2015. Tiempo y rúbrica orientativos, no formato ni calificación oficiales.",
+      "cuestiones": [
+        {
+          "id": "DIP-C2-PRACT-005-Q1",
+          "pregunta": "Una persona interesada consulta el estado de su expediente y después presenta un recurso. ¿Es suficiente identificarse para ambas actuaciones?",
+          "respuesta": "Para la consulta basta, con carácter general, acreditar la identidad. Para interponer el recurso se requiere firma. También se exige para solicitudes, declaraciones responsables o comunicaciones, desistimiento de acciones y renuncia de derechos.",
+          "trampa": "⚠️ **¡Foco Examen!:** Identificación y firma no son requisitos equivalentes.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a11"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Distingue identificación suficiente para consulta",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica firma obligatoria para recurso",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-005-Q2",
+          "pregunta": "Una persona física no obligada carece de medios electrónicos y solicita ayuda para firmar electrónicamente. ¿Qué condiciones debe cumplir la actuación del funcionario?",
+          "respuesta": "Puede intervenir un **funcionario habilitado** utilizando su sistema de firma. La persona debe identificarse ante él y otorgar consentimiento expreso, que se documentará para posibles discrepancias.",
+          "trampa": "⚠️ **¡Foco Examen!:** La asistencia no permite firmar sin consentimiento ni sustituir libremente al interesado.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a12"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica funcionario habilitado y firma de este",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Exige identificación y consentimiento expreso documentado",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-005-Q3",
+          "pregunta": "Una sociedad mercantil presenta presencialmente su solicitud pese a estar obligada a utilizar medios electrónicos. ¿Qué actuación procede y qué fecha se considera de presentación?",
+          "respuesta": "La Administración debe requerir que corrija el canal mediante presentación electrónica. La fecha válida a estos efectos será la de dicha subsanación, no la del depósito presencial inicial.",
+          "trampa": "⚠️ **¡Foco Examen!:** La subsanación electrónica no conserva automáticamente la fecha presencial.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica obligación y requerimiento de subsanación electrónica",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica fecha de subsanación como fecha de presentación",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-005-Q4",
+          "pregunta": "El registro recibe un documento un domingo inhábil a las 18:00. El lunes es hábil y ninguna norma autoriza expresamente la recepción en día inhábil. ¿Cuándo se considera presentado a efectos del plazo en días hábiles del interesado?",
+          "respuesta": "El registro admite documentos **24 horas al día, todos los días del año**. A estos efectos, la presentación se imputa a la primera hora del lunes hábil, conservando el orden de las entradas efectuadas durante el día inhábil.",
+          "trampa": "⚠️ **¡Foco Examen!:** Disponibilidad técnica permanente no significa que todos los días sean hábiles.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a31"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Reconoce disponibilidad permanente del registro",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica primera hora del siguiente día hábil",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-005-Q5",
+          "pregunta": "Una incidencia técnica impide utilizar el sistema y todavía no ha vencido el plazo de presentación. ¿Puede ampliarse y qué debe publicarse?",
+          "respuesta": "La Administración puede ampliar los plazos que aún no hayan vencido. Debe dar publicidad en la sede electrónica tanto a la incidencia como a la ampliación concreta acordada.",
+          "trampa": "⚠️ **¡Foco Examen!:** Una incidencia técnica no produce por sí sola una ampliación automática ni revive plazos vencidos.",
+          "referencias": [
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a32"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica ampliación facultativa de plazos no vencidos",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Exige publicación de incidencia y ampliación concreta",
+                "puntos": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "DIP-C2-PRACT-006",
+      "titulo": "Práctica 6 · Ofimática aplicada a una oficina administrativa",
+      "modalidad": "SIMULACRO_SEGUNDO_EJERCICIO",
+      "tiempoSugeridoMinutos": 30,
+      "temas": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "enunciado": "Una oficina de la Diputación utiliza Windows 11 Pro, Microsoft Edge, GroupWise 24 y LibreOffice 24 para gestionar expedientes. Resuelva cinco situaciones independientes. Para Calc se presupone configuración española y referencias A1; para LibreOffice se toma la documentación 24.2 como referencia dentro de la familia 24. Ejercicio escrito de entrenamiento, con tiempo y rúbrica orientativos: no reproduce necesariamente el formato del tribunal ni exige ejecutar las aplicaciones.",
+      "cuestiones": [
+        {
+          "id": "DIP-C2-PRACT-006-Q1",
+          "pregunta": "En Windows 11 Pro debe conservar el archivo original de un expediente y colocar una copia en una unidad de red asignada como Z:. ¿Qué operaciones realiza y cómo comprueba que el original permanece?",
+          "respuesta": "Selecciona el archivo en el Explorador, pulsa **Ctrl+C**, abre la carpeta de destino de Z: y pulsa **Ctrl+V**. Comprueba que existen tanto el archivo original como la copia en el destino. Una unidad de red asignada no implica un disco físico local.",
+          "trampa": "⚠️ **¡Foco Examen!:** Ctrl+X corta, no copia. La letra Z: puede corresponder a un recurso remoto.",
+          "referencias": [
+            "https://support.microsoft.com/es-es/accessibility/windows/keyboard-shortcuts-in-windows",
+            "https://support.microsoft.com/es-es/windows/experience/connectivity-networking/file-sharing-over-a-network-in-windows"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica copia y pegado sin cortar",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Comprueba ambos archivos y distingue unidad de red",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-006-Q2",
+          "pregunta": "En GroupWise 24 se envía un aviso a varios destinatarios externos que no deben conocer las direcciones de los demás. Además, debe recuperarse una pestaña cerrada accidentalmente en Edge. ¿Qué campo y combinación de teclas utiliza?",
+          "respuesta": "Incluye las direcciones que deben permanecer ocultas en **Bc** (copia oculta). En Edge utiliza **Ctrl+Mayús+T** para volver a abrir la última pestaña cerrada.",
+          "trampa": "⚠️ **¡Foco Examen!:** Cc muestra las direcciones; Ctrl+T abre una pestaña nueva, no recupera la cerrada.",
+          "referencias": [
+            "https://www.novell.com/documentation/groupwise24/gw_guide_userwin/data/email_sending_composing.html",
+            "https://support.microsoft.com/es-es/edge/keyboard-shortcuts-in-microsoft-edge"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica Bc como copia oculta",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica Ctrl+Mayús+T en Edge",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-006-Q3",
+          "pregunta": "En Writer 24 debe elaborar una resolución extensa con capítulos y un índice automático que refleje cambios posteriores en los encabezados. ¿Cómo prepara los títulos y qué hace tras modificar el documento?",
+          "respuesta": "Aplica estilos de título con niveles jerárquicos adecuados (Título 1, Título 2, etc.), inserta una tabla de contenido basada en dichos niveles y actualiza el índice tras modificar los encabezados.",
+          "trampa": "⚠️ **¡Foco Examen!:** Poner texto en negrita manualmente no lo convierte necesariamente en un encabezado reconocido por el índice.",
+          "referencias": [
+            "https://books.libreoffice.org/en/WG24/WG2415-TOCsIndexesBiblios.html",
+            "https://books.libreoffice.org/en/WG24/WG2408-IntroStyles.html"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Identifica estilos de título y niveles",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica inserción y actualización del índice automático",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-006-Q4",
+          "pregunta": "En Calc 24, B2 contiene 120, B3 contiene 80 y E1 contiene el porcentaje 10 %. En C2 se escribe =B2*$E$1 y se copia a C3. ¿Qué fórmula queda en C3 y qué resultados se obtienen en ambas celdas?",
+          "respuesta": "En C3 queda **=B3*$E$1**. B2 cambia a B3 por ser referencia relativa y $E$1 permanece fija. Los resultados son **12** en C2 y **8** en C3.",
+          "trampa": "⚠️ **¡Foco Examen!:** $E$1 fija tanto columna como fila; E1 sin dólares cambiaría al copiar hacia abajo.",
+          "referencias": [
+            "https://books.libreoffice.org/en/CG24/CG2408-FormulasAndFunctions.html",
+            "https://help.libreoffice.org/latest/es/text/scalc/guide/relativ_absolut_ref.html"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Obtiene la fórmula correcta con referencia absoluta",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Calcula correctamente 12 y 8",
+                "puntos": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIP-C2-PRACT-006-Q5",
+          "pregunta": "Debe digitalizar un expediente de veinte hojas impresas por ambas caras y obtener un PDF cuyo texto pueda buscarse. ¿Qué funciones del escáner y del procesamiento documental necesita?",
+          "respuesta": "El **ADF** permite alimentar automáticamente varias hojas; para capturar ambas caras se necesita escaneado dúplex o un procedimiento de escaneo de ambas caras. El **OCR** reconoce caracteres y permite generar una capa de texto buscable si el software exporta correctamente el PDF.",
+          "trampa": "⚠️ **¡Foco Examen!:** ADF no garantiza dúplex ni OCR; un PDF formado solo por imágenes no permite necesariamente buscar texto.",
+          "referencias": [
+            "https://support.microsoft.com/es-es/windows/hardware/printer/install-and-use-a-scanner-in-windows",
+            "https://support.microsoft.com/es-es/windows/apps/use-snipping-tool-to-capture-screenshots"
+          ],
+          "rubrica": {
+            "maxPuntos": 2,
+            "criterios": [
+              {
+                "descripcion": "Distingue ADF de escaneado dúplex",
+                "puntos": 1
+              },
+              {
+                "descripcion": "Identifica OCR y capa de texto buscable",
+                "puntos": 1
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "basesCotejadas": {
+    "url": "https://bop.diputoledo.es/webEbop/DocGet?id=26104746%3B0&insert_number=4759&insert_year=2026",
+    "fecha": "2026-10-14",
+    "csv": "2026.00004759",
+    "base": "7.3",
+    "pagina": 99,
+    "primerEjercicio": {
+      "titulares": 50,
+      "reservas": 5,
+      "opciones": 4,
+      "minutos": 60,
+      "acierto": 0.2,
+      "error": -0.05,
+      "blanco": 0,
+      "maximo": 10,
+      "minimo": 5
+    },
+    "segundoEjercicio": {
+      "formato": "Uno o varios supuestos; desarrollo, test u otro formato fijado por el tribunal",
+      "duracion": "A determinar por el tribunal",
+      "minimo": 5,
+      "maximo": 10,
+      "calificacion": "Media de miembros por supuesto y media de supuestos"
+    },
+    "corteNormativo": "Vigencia al celebrar los ejercicios (base 8)"
+  }
+}

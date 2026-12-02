@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-11-30",
   "programaId": "jccm-2025-2026-auxiliar-c2",
   "fuentePrograma": "data/programa-jccm-auxiliar-c2-2025-2026.json",
   "criterio": "Los enlaces a manuales históricos son solo candidatos. Sin descomposición literal de incisos y cotejo normativo, no se acredita cobertura ni se reutilizan preguntas como verificadas.",
@@ -56,7 +56,7 @@
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Cotejar artículo por artículo; los manuales candidatos solo cubren parcialmente disposiciones generales y órganos. Desarrollar sanciones, responsabilidad, funcionamiento electrónico y convenios; validar preguntas.",
+      "pendiente": "Manual por seis incisos, ficha y banco de 60 preguntas con visor incorporados. Revisión focal de preguntas 12, 16, 20, 26, 28, 32, 41, 42, 49, 55 y 56 registrada en el plan; no equivale a cotejo integral. Pendiente revisión jurídica individual restante, cobertura por inciso y E2E/publicación.",
       "mapaNormativoPreliminar": [
         {
           "inciso": "Disposiciones generales",
@@ -94,7 +94,11 @@
           "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
           "consulta": "2026-11-25"
         }
-      ]
+      ],
+      "manualPropio": "content/jccm-2026/tema-03-manual.md",
+      "fichaPropia": "content/jccm-2026/tema-03-ficha.md",
+      "bancoProvisional": "content/jccm-2026/tema-03-preguntas.json",
+      "testProvisional": "content/jccm-2026/tema-03-test.html"
     },
     {
       "numero": 4,
