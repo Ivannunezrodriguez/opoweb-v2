@@ -1,10 +1,10 @@
 # Tema 4 · Relaciones interadministrativas
 
-Programa de referencia Auxiliar JCCM C2 2025–2026. Desarrollo de los 19 artículos del título III. Fuente: [Ley 40/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566), consulta 26/11/2026. Segunda revisión editorial de los artículos 140–158 realizada; pendiente de validación del conjunto y sin atribuir programa definitivo futuro.
+Programa de referencia Auxiliar JCCM C2 2025–2026. Desarrollo de los 19 artículos del título III. Fuente: [Ley 40/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566), consulta **02/12/2026**. Contraste de los cuatro incisos y 19 artículos con el texto consolidado; pendiente de validación técnica del conjunto y sin atribuir programa definitivo futuro.
 
 ## 140. Principios generales
 
-Lealtad institucional; respeto del reparto constitucional, estatutario y local de competencias; colaboración; cooperación; coordinación; eficiencia de recursos; responsabilidad por compromisos; igualdad de derechos; solidaridad territorial. Las relaciones con entidades locales se completan con la legislación básica local.
+Lealtad institucional; respeto del reparto constitucional, estatutario y local de competencias; colaboración; cooperación; coordinación; eficiencia de recursos; responsabilidad por compromisos; igualdad de derechos; solidaridad territorial. La eficiencia exige compartir recursos comunes salvo imposibilidad o justificación de mejor aprovechamiento. En lo no regulado por el título III, las relaciones AGE/CCAA con entidades locales se completan con la legislación básica local.
 
 > ⚠️ **¡Foco Examen!:** Colaborar es un deber; cooperar supone compromisos voluntarios; coordinar exige coherencia cuando existe habilitación normativa.
 
@@ -92,7 +92,7 @@ Designación por el **presidente**. Prepara reuniones, asiste con voz sin voto, 
 
 ## 151. Decisiones
 
-Voto por representación administrativa. Acuerdos obligatorios y exigibles para quienes quedan vinculados; disidentes quedan fuera hasta adherirse, excepto coordinación estatal legalmente habilitada, que obliga a todos. Planes conjuntos multilaterales AGE–comunidades autónomas: tienen naturaleza de acuerdo y se publican en el **BOE**. Deben concretar objetivos comunes, actuaciones de cada Administración, medios humanos y materiales, compromisos financieros, duración y mecanismos de seguimiento, evaluación y modificación. Recomendaciones orientan y exigen motivar apartamiento, salvo disidentes no adheridos.
+Voto por representación administrativa. Acuerdos obligatorios y exigibles para quienes quedan vinculados; disidentes quedan fuera hasta adherirse, excepto coordinación estatal legalmente habilitada, que obliga a todos. Planes conjuntos multilaterales AGE–comunidades autónomas: tienen naturaleza de acuerdo y se publican en el **BOE**. Deben concretar objetivos comunes, actuaciones de cada Administración, medios humanos y materiales, compromisos financieros, duración y mecanismos de seguimiento, evaluación y modificación. Recomendaciones orientan la actuación, salvo disidentes no adheridos; quien se aparte debe motivarlo e incorporar la justificación al expediente.
 
 > ⚠️ **¡Foco Examen!:** Acuerdo y recomendación tienen efectos distintos.
 
@@ -163,3 +163,15 @@ Directorios actualizados conforme ENI, interoperables con directorio general. La
 | Comisión Sectorial | Apoyo técnico | Secretario de Estado u órgano superior designado |
 | Bilateral | Paritaria | Según régimen aplicable |
 | Territorial | Multilateral territorial | Según régimen aplicable |
+
+## Tabla de repaso de efectos jurídicos
+
+| Decisión | Vinculación |
+|---|---|
+| Acuerdo sectorial ordinario | Obligatorio, excepto voto en contra mientras no se adhiera |
+| Acuerdo sectorial de coordinación estatal legalmente habilitada | Todas las Administraciones integrantes |
+| Recomendación sectorial | Orientación; apartamiento motivado en expediente |
+| Acuerdo bilateral | Obligatorio si se prevé expresamente |
+| Acuerdo territorial | Obligatorio para las Administraciones firmantes |
+
+[Repasar ficha](tema-04-ficha.md) · [Practicar test](tema-04-test.html)

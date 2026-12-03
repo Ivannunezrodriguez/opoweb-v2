@@ -1,4 +1,4 @@
-import {classifyRadarEntries,evaluateReviewedAdmission} from './radar-quality.js?v=2026.11.25.2';
+import {classifyRadarEntries,evaluateReviewedAdmission} from './radar-quality.js?v=2026.12.02.2';
 import {assessOpportunityEvidence} from './radar-provenance.js';
 import {matchTrackedCall,trackingState,decorateTracking} from './radar-tracking.js?v=2';
 import {orderRadar,deadlineAlert} from './radar-sort.js?v=1';

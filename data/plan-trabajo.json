@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "policy": {
     "purpose": "Registro MAESTRO único, editable solo en repositorio privado opoweb-dev. opoweb-v2/data/plan-trabajo.json es copia filtrada y derivada para plan.html, nunca se edita directamente.",
     "states": [
@@ -376,7 +376,6 @@
             "data/convocatorias.json",
             "content/jccm-2026/index.html",
             "index.html",
-            "data/radar-profile.json",
             "data/programa-jccm-auxiliar-c2-2025-2026.json",
             "data/programa-jccm-informatica-c1-2025-2026.json",
             "content/jccm-2026/programas.html",
@@ -415,7 +414,19 @@
             "30/11 08:14 UTC: matriz T03 enlaza manual, ficha, banco y visor; validación JS 60 IDs únicos, cuatro alternativas distintas y claves válidas, referencia del visor al banco; cobertura acreditada sigue 0/24. Commit 518bc5d2b79eeb6b73ca663c716531210b9a2951. Cotejo integral y E2E pendientes.",
             "30/11 18:09 UTC: precisión editorial T03 ítems 01,02,04,05 y 20: distinción infracción/sanción, interrupción y reinicio, referencia primaria art. 12.2. Commit 04c75f052ec2284f0481f48dabcaae4632b93e05; 60 IDs únicos, cuatro opciones distintas y claves válidas comprobados en JS; persistencia confirmada. No cotejo BOE integral ni E2E.",
             "01/12/2026 05:08 UTC: cotejo focal BOE consolidado arts. 8, 9 y 16, ítems 19,21,22,23,25: precisadas justificaciones, titularidad/ejercicio, órgano único y aprobaciones AGE. Commit 47ec80c34b55146e1c70d233c855ed6bf70db6c1; 60 IDs únicos, cuatro opciones distintas y claves válidas comprobados en JS; persistencia verificada. Pendiente cotejo restante y CI/Pages.",
-            "2026-12-01T06:15:00Z: Cotejo focal BOE arts. 9.3–4, 10.1, 23.2.b y 24.3–4: ítems 29,30,31,33,34; precisadas publicación, imputación, avocación y abstención/recusación. Validación JS: 60 IDs únicos, cuatro opciones distintas y claves válidas; blob persistido. Commit f3e5133358c667121a94aa63e378d228b2e88d8b. Pendiente cotejo integral y CI/Pages."
+            "2026-12-01T06:15:00Z: Cotejo focal BOE arts. 9.3–4, 10.1, 23.2.b y 24.3–4: ítems 29,30,31,33,34; precisadas publicación, imputación, avocación y abstención/recusación. Validación JS: 60 IDs únicos, cuatro opciones distintas y claves válidas; blob persistido. Commit f3e5133358c667121a94aa63e378d228b2e88d8b. Pendiente cotejo integral y CI/Pages.",
+            "02/12: inciso Disposiciones generales T03 JCCM C2 cerrado documentalmente contra BOE consolidado Ley 40/2015 arts. 1–4. Manual y ficha ampliados con tablas, principios, excepciones y focos; preguntas 13–18 cotejadas individualmente (enunciado, cuatro opciones, respuesta y referencia); claves intactas. Matriz registra 1/6 incisos y 6/60 preguntas, cobertura integral false. Comprobación estructural JS 60 IDs únicos, cuatro opciones y claves válidas; CI/Pages pendientes.",
+            "02/12: cotejado inciso potestad sancionadora Ley 40/2015 arts. 25–31 contra BOE consolidado. Manual y ficha ampliados con excepciones disciplinarias, solidaridad, reincidencia, prescripción y concurrencia UE. 12 preguntas (01–09/35–37) contrastadas, claves conservadas, distractor 04 ahora exactamente un mes. Matriz acumulada 2/6 incisos, 18/60 preguntas; art. 28 sin pregunta propia. Validación estructural JS superada; CI/Pages pendientes.",
+            "02/12: responsabilidad patrimonial T03 arts. 32–37 cotejada con BOE consolidado, y advertencia jurisprudencial STJUE C-278/20 (28/06/2022) corroborada por BOE-A-2023-7054. Manual y ficha amplían Estado legislador, concurrencia, IGC, regreso y plazos 15–15–10–5–5. Diez preguntas 10–12/38–44 contrastadas; claves intactas. Matriz acumulada 3/6 incisos y 28/60 preguntas; arts. 35 y 37 sin pregunta específica. Validación estructural JS superada; CI/Pages pendientes.",
+            "02/12: funcionamiento electrónico T03 arts. 38–46 bis cotejado con BOE consolidado. Manual y ficha amplían sede/portal, firma/CSV, entornos cerrados, interoperabilidad, archivo y ubicación UE. Ocho preguntas 45–52 contrastadas; claves intactas; referencia 51 corregida de 44.2 a 44.3. Matriz acumulada 4/6 incisos, 36/60 preguntas; arts. 45 y 46 bis sin pregunta propia. Validación estructural JS superada; CI/Pages pendientes.",
+            "02/12: convenios T03 arts. 47–53 cotejados con BOE consolidado y STC 132/2018 FJ 8.b (BOE-A-2019-457). Manual y ficha amplían eficacia, plazos 5–10–7, extinción, liquidación, alcance constitucional de plazos mensuales y fiscalización. Ocho preguntas 53–60 contrastadas; claves intactas, enunciado 59 precisado como umbral exacto. Matriz acumulada 5/6 incisos, 44/60 preguntas; arts. 50 y 52 sin pregunta propia. Validación estructural JS superada; CI/Pages pendientes.",
+            "02/12: órganos administrativos arts. 5–24 y excepción DA 21 cotejados con BOE. Manual y ficha ampliados; 16 preguntas 19–34 verificadas, claves intactas. Corregida distinción remisión art. 14.1/conflictos art. 14.3. Matriz acumulada 6/6 incisos, 60/60 preguntas existentes. Sin pregunta de referencia primaria: 1, 5, 6, 7, 13, 14, 15, 18, 19, 20, 21, 22, 28, 35, 37, 45, 50, 52, 46 bis. Validación estructural JS superada; cobertura integral y CI/Pages pendientes.",
+            "02/12: añadidas 10 preguntas específicas T03 (61–70), contrastadas con BOE consolidado; 70 preguntas únicas y 45/54 artículos cubiertos mediante referencia primaria. Ajustados validadores y E2E al tamaño dinámico; integridad de datos comprobada mediante JS, CI/navegador pendientes.",
+            "02/12: nueve preguntas específicas adicionales T03 (71–79), 79 preguntas únicas y 54/54 artículos con referencia primaria. Controles de cobertura de todos los artículos y tamaño mínimo 79; integridad de datos comprobada mediante JS, CI/navegador pendientes.",
+            "02/12: conciliados 79 IDs de banco/matriz, seis incisos, 54 referencias primarias con ancla BOE correcta (46 bis #a4-2). Corregida ausencia de enlaces a manual y ficha T03 en visor y test, enlazado retorno y ampliada ficha sobre arts. 5–7, 13, 15 y 19–22; visor refleja pendientes reales de matriz. Validaciones cruzadas y pruebas de rutas añadidas; comprobación estructural JS superada, Node/Chromium y publicación pendientes.",
+            "02/12: T04 contraste con BOE consolidado arts. 140–158, cuatro incisos, revisión de 30 preguntas y ampliación con 15 nuevas hasta 45; manual/ficha mejorados, visor dinámico, matriz y validación cruzada. Estructura de datos comprobada mediante JS, CI/Chromium/Pages pendientes.",
+            "02/12: creado paquete inicial T05 (cinco incisos, manual, ficha, test y 18 preguntas) a partir de extractos oficiales indexados Ley 4/2016 y Ley 4/2025; advertencia derogatoria transitoria Decreto 69/2012. Acceso directo a normas no disponible; no se acredita cotejo íntegro.",
+            "02/12: T05 ampliado de 18 a 29 preguntas, reglas de quejas (15 días hábiles e informe primer trimestre), cartas (revisión anual) y Comisión art. 5. Proyecto de decreto enero 2026 localizado, sin aprobación definitiva acreditada. Fuentes indexadas, no texto íntegro."
           ],
           "remainingSubsteps": [
             "Tras QA-PUBLISH-01, cerrar T03: manual por seis incisos y arts. 1–53, ficha rápida, cotejo de las 60 preguntas y alternativas con BOE, corregir referencias, matriz y E2E.",
@@ -428,7 +439,7 @@
             "Informática C1: mapear 10 temas comunes y 27 específicos; completar manual/ficha/banco por tema y pruebas, después simulacros y E2E.",
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial."
           ],
-          "nextAction": "Continuar cotejo jurídico individual T03 con BOE y cobertura por inciso; matriz enlazada. E2E/publicación tras recuperar cuota.",
+          "nextAction": "Completar SIACI, registro y medidas de Ley 4/2025; confirmar textos íntegros y nueva normativa de desarrollo. Comprobar CI y publicación.",
           "priority": "ALTA"
         },
         {
@@ -454,7 +465,19 @@
             "21/11/2026: segunda ficha estructurada para Diputación de Toledo C1 T01, 8 bloques (TC, art. 159, LOTC art. 9, reforma CE arts. 166-169), con dos fuentes BOE y test de esquema + prueba E2E navegador incorporados. No reabrir el cierre jurídico del manual sin incidencia.",
             "21/11/2026: Diputación C1 T01: publicación SUCCESS run 44905357380 y E2E Chromium SUCCESS run 44905302260, ficha de 8 tarjetas con dos fuentes BOE.",
             "22/11/2026: nuevas fichas de repaso focal de Diputación C1 T02 y T03; 7 tarjetas cada una basadas en manuales ya existentes y artículos BOE, con fuentes y trampas; prueba de integridad nueva y actualizada para 3/40. Sin certificación global de manuales.",
-            "23/11/2026: SUBENTREGA DIPUTACIÓN C1 CERRADA: 40 de 40 fichas rápidas estructuradas (361 tarjetas), ligadas al programa, presentes en ambos repositorios públicos y verificadas en CI #403/#404 con prueba de estructura y renderizador focal. No confundir esta cobertura con certificación legal integral de los manuales ni con cobertura de fichas para los demás itinerarios."
+            "23/11/2026: SUBENTREGA DIPUTACIÓN C1 CERRADA: 40 de 40 fichas rápidas estructuradas (361 tarjetas), ligadas al programa, presentes en ambos repositorios públicos y verificadas en CI #403/#404 con prueba de estructura y renderizador focal. No confundir esta cobertura con certificación legal integral de los manuales ni con cobertura de fichas para los demás itinerarios.",
+            "02/12: ficha T03 JCCM ya existente mejorada y cotejada para disposiciones generales arts. 1–4; no se duplica ficha ni se acredita el tema completo.",
+            "02/12: ficha T03 actualizada y cotejada para potestad sancionadora, segundo inciso; manual, ficha y banco coherentes en 12 preguntas revisadas.",
+            "02/12: ficha T03 actualizada y cotejada para responsabilidad patrimonial; plazos de regreso, distinción literalidad/jurisprudencia UE y coherencia de diez preguntas.",
+            "02/12: ficha T03 actualizada y cotejada para funcionamiento electrónico, cuarto inciso; corregida distinción 44.2/44.3 y añadida ubicación de datos UE.",
+            "02/12: ficha T03 actualizada y cotejada para convenios, quinto inciso; plazos de tramitación y advertencia STC 132/2018.",
+            "02/12: sexto inciso T03 cotejado y ficha completa por seis incisos; pendiente contraste transversal y publicación.",
+            "02/12: añadidas 10 preguntas específicas T03 (61–70), contrastadas con BOE consolidado; 70 preguntas únicas y 45/54 artículos cubiertos mediante referencia primaria. Ajustados validadores y E2E al tamaño dinámico; integridad de datos comprobada mediante JS, CI/navegador pendientes.",
+            "02/12: nueve preguntas específicas adicionales T03 (71–79), 79 preguntas únicas y 54/54 artículos con referencia primaria. Controles de cobertura de todos los artículos y tamaño mínimo 79; integridad de datos comprobada mediante JS, CI/navegador pendientes.",
+            "02/12: conciliados 79 IDs de banco/matriz, seis incisos, 54 referencias primarias con ancla BOE correcta (46 bis #a4-2). Corregida ausencia de enlaces a manual y ficha T03 en visor y test, enlazado retorno y ampliada ficha sobre arts. 5–7, 13, 15 y 19–22; visor refleja pendientes reales de matriz. Validaciones cruzadas y pruebas de rutas añadidas; comprobación estructural JS superada, Node/Chromium y publicación pendientes.",
+            "02/12: T04 contraste con BOE consolidado arts. 140–158, cuatro incisos, revisión de 30 preguntas y ampliación con 15 nuevas hasta 45; manual/ficha mejorados, visor dinámico, matriz y validación cruzada. Estructura de datos comprobada mediante JS, CI/Chromium/Pages pendientes.",
+            "02/12: creado paquete inicial T05 (cinco incisos, manual, ficha, test y 18 preguntas) a partir de extractos oficiales indexados Ley 4/2016 y Ley 4/2025; advertencia derogatoria transitoria Decreto 69/2012. Acceso directo a normas no disponible; no se acredita cotejo íntegro.",
+            "02/12: T05 ampliado de 18 a 29 preguntas, reglas de quejas (15 días hábiles e informe primer trimestre), cartas (revisión anual) y Comisión art. 5. Proyecto de decreto enero 2026 localizado, sin aprobación definitiva acreditada. Fuentes indexadas, no texto íntegro."
           ],
           "remainingSubsteps": [
             "JCCM T03/T04 dentro de JCCM-2026-01.",
@@ -463,7 +486,7 @@
             "UC3M: 0/20 declaradas; mantener aparcada salvo instrucción expresa.",
             "Verificar visor, claves, publicación y cobertura real por tema."
           ],
-          "nextAction": "Crear ficha T03 JCCM dentro de JCCM-2026-01, luego fichas de otros itinerarios según programa y prioridad, sin duplicar DIP C1 cerrado.",
+          "nextAction": "Completar SIACI, registro y medidas de Ley 4/2025; confirmar textos íntegros y nueva normativa de desarrollo. Comprobar CI y publicación.",
           "priority": "ALTA"
         },
         {
@@ -541,7 +564,7 @@
             "Añadir E2E específico C2, calificación solo según bases acreditadas, historial aislado y reserva separada.",
             "Verificar CI, publicación, hashes y navegación local/Pages."
           ],
-          "nextAction": "Ejecutar validación integral de seis modelos, confirmar publicación y E2E C2; revisar trazabilidad y ampliar modelos tipo test sin usar T06. Mantener formato práctico orientativo hasta confirmación del tribunal.",
+          "nextAction": "Comprobar publicación con huella ampliada y E2E agrupado real en local/Pages; mantener T06 reservado.",
           "completedSubsteps": [
             "26/11: modelo provisional DIP-C2-SIM-001 creado a6fe8fb, 50 titulares + 5 reservas, 19 temas, 55 origenId distintos, excluido T06; formato basado en ficha histórica, BOP íntegro pendiente. Integración practice.js 04caeda sin nota oficial, validador 5ec30d5, caché eafac9e y dependencias de prueba 0236891. CI y publicación pendientes.",
             "28/11 05:08 UTC: basesCotejadas BOP 2026.00004759 base 7.3 incorporadas en 9442bc68; corrección e historial 74040808; regresión de función real 985b8347 ejecutada en entorno JS simulado: nueve comprobaciones de nota, reservas, umbral, ausencia de bases y tipo de ejercicio, más doble corrección sin duplicar historial. CI/E2E y publicación pendientes; no certifica límite inferior oficial ni segundo ejercicio.",
@@ -553,18 +576,38 @@
             "02/12: tercer supuesto DIP-C2-PRACT-003, revisión de actos y recursos, cinco cuestiones y diez criterios orientativos, referencias Ley 39/2015 arts. 24, 47–48, 106–107, 122–125. Commit 829363d. Lectura posterior y comprobación estructural JS: tres modelos, 15 cuestiones, 30 criterios, IDs únicos, referencias y suma de rúbricas, exclusión T06. No prueba integral ni publicación.",
             "02/12: cuarto supuesto DIP-C2-PRACT-004, protección de datos, cinco cuestiones y diez criterios orientativos. Cotejo focal BOE consolidado LO 3/2018 arts. 5, 8, 36 y 37, referencia BOE-A-2018-16673; EUR-Lex no accesible, por ello limitado a artículos nacionales comprobados. Commit 82c851a. Lectura posterior y comprobación estructural JS: cuatro modelos, 20 cuestiones, 40 criterios, IDs únicos, referencias y suma de rúbricas, exclusión T06. No prueba integral ni publicación.",
             "02/12: quinto supuesto DIP-C2-PRACT-005, administración electrónica, cinco cuestiones y diez criterios orientativos. Cotejo focal BOE consolidado Ley 39/2015 arts. 11, 12, 14, 31, 32 y 68. Commit 406eaf9. Comprobación estructural JS: cinco modelos, 25 cuestiones, 50 criterios, IDs únicos, referencias y suma de rúbricas, exclusión T06. Lectura posterior confirma persistencia. No prueba integral ni publicación.",
-            "02/12: sexto supuesto DIP-C2-PRACT-006, ofimática aplicada, cinco cuestiones y diez criterios; programa canónico T16–20 y fuentes técnicas existentes Microsoft, GroupWise 24, LibreOffice 24.2 consultadas en archivos fuentes.md. Commit a260b0e; prueba ampliada a seis modelos y referencias técnicas en 769571d. Ejecutadas 181 aserciones estructurales aisladas con sustituto URL limitado; seis modelos, 30 cuestiones, 60 criterios. No ejecución de software real, cotejo directo actualizado de cada enlace, E2E ni publicación."
+            "02/12: sexto supuesto DIP-C2-PRACT-006, ofimática aplicada, cinco cuestiones y diez criterios; programa canónico T16–20 y fuentes técnicas existentes Microsoft, GroupWise 24, LibreOffice 24.2 consultadas en archivos fuentes.md. Commit a260b0e; prueba ampliada a seis modelos y referencias técnicas en 769571d. Ejecutadas 181 aserciones estructurales aisladas con sustituto URL limitado; seis modelos, 30 cuestiones, 60 criterios. No ejecución de software real, cotejo directo actualizado de cada enlace, E2E ni publicación.",
+            "02/12: publicación #833 SUCCESS; seis modelos C2 en blob 03ba8ce idéntico privado/site/main, regresiones de puntuación y rúbrica acreditadas por log previo. E2E específico pendiente.",
+            "02/12: generación real de seis modelos test C2 (commit f4bf781, blob b877d80); verificados 330 identificadores y 330 enunciados normalizados únicos, 50 titulares + 5 reservas por modelo, 60 min y 19 temas en cada conjunto titular, T06 excluido. Rama pública aún contiene solo modelo 001; E2E y publicación pendientes.",
+            "02/12: verificación independiente de blobs: privado b877d80594e0e6136d77c3eddb3a3da0fe4f2536 contiene 6 test + 6 prácticos; público main y site 03ba8cea59810365f6769635aa3c52826fadbbcd contienen 1 test + 6 prácticos. No cerrar hasta publicación y E2E.",
+            "02/12: 330 IDs/orígenes/enunciados únicos, reequilibrio por 7 intercambios de preguntas del mismo tema entre modelos 002–006. Comparación exacta de los 330 objetos sin ID posicional antes/después, mismo tema en cada posición, sin alterar bancos, reservas, modelo 001 ya publicado ni prácticos. Distribución titular A/B/C/D: 001=17/11/15/7; 002=10/15/13/12; 003=10/14/13/13; 004=10/15/13/12; 005=10/14/13/13; 006=10/15/12/13. Regresión estática reforzada en suite de publicación existente; lectura independiente de los 19 bancos no completada por límite de llamadas; cotejo canónico automatizado, CI/E2E pendientes.",
+            "02/12: lectura independiente de los 19 bancos temáticos del commit 9e9e44670fa80c9db3b9d597e5857aa193c32a95; 380 preguntas canónicas, cotejo de las 330 seleccionadas (126 en T01–05 y T07–08; 119 en T09–15; 85 en T16–20) con origen único, enunciado, alternativas, clave y referencia coincidentes; 0 discrepancias. Verificación de blobs: fuente privada aa4fbb39f6becbf14d2fda0a61f544726b5a7784, site 03ba8cea59810365f6769635aa3c52826fadbbcd, main 03ba8cea59810365f6769635aa3c52826fadbbcd.",
+            "02/12: E2E local falla en lectura de leyenda R1 fuera de viewport; CSS content-visibility:auto identificado. Se desplaza a la reserva antes de ambas aserciones de texto visible, sin eliminar comprobaciones. https://github.com/Ivannunezrodriguez/opoweb-dev/commit/d8fd6fc9581c340a21706ab0ae0584cc847854ad; ejecución Chromium pendiente.",
+            "02/12: reducción de round trips en E2E C2: se conservan comprobaciones de 55 tarjetas, interacción Playwright en primera/última titular y prueba de reserva, clic DOM nativo para las otras 48, comprobación de cada opción seleccionada y reservas en blanco, nota 10/10 e ID del intento. Todas las seis pruebas y seis prácticos en ambas anchuras y ambos orígenes permanecen. Pendiente ejecución.",
+            "03/12: ejecutado cuerpo de validate-diputacion-c2-practice-route.mjs sobre archivos del commit 6149afe con adaptadores JS de FS, aserciones, AbortSignal y URL; 349 aserciones y seis marcadores de éxito: 330 preguntas únicas, ruta, puntuación, rúbricas, render simulado y aviso del hub. Excluido cotejo canónico ya registrado el 02/12; no prueba Node ni Chromium real. Añadida paridad de exportación en validador público."
           ]
         },
         {
           "id": "STUDY-EXAM-ARCHIVE-01",
           "title": "Hemeroteca de exámenes reales y pool transversal de preguntas oficiales",
-          "state": "PENDIENTE",
+          "state": "EN_CURSO",
           "acceptance": "Primera entrega usable: localizar al menos tres cuestionarios reales de dos organismos distintos, incluyendo reutilización del examen La Puebla existente sin duplicarlo, y al menos una nueva pareja cuestionario/plantilla oficial. Catálogo con organismo, puesto/subgrupo, convocatoria, fecha, ejercicio, URL oficial, versión, procedencia y condiciones de reutilización. Importador normalizado e idempotente para preguntas/opciones, claves definitivas/provisionales/no acreditadas, reservas y anulaciones; conservar texto original, número y versión, tema y referencias al corte normativo. No incorporar preguntas con clave dudosa, anulada o desactualizada al pool activo salvo etiqueta y modo histórico no puntuable; mantener simulacro histórico fiel a la plantilla aplicable. Detectar duplicados exactos y proponer equivalencias semánticas para revisión sin perder procedencia. Integrar filtro por tema/organismo/año y modo solo preguntas oficiales en práctica existente; distinguir preguntas propias y adaptadas. Verificar conteos, deduplicación, corrección, navegación móvil/escritorio y publicación filtrada mediante CI agrupada. No copiar material de terceros sin permiso; enlazar cuando no haya reutilización autorizada.",
-          "nextAction": "Tras las entregas prioritarias, inventariar esquemas existentes y fuentes oficiales de cuestionarios/plantillas en Toledo, Diputación, JCCM, SESCAM y Estado; empezar por La Puebla como modelo e importar un examen nuevo con su plantilla. Reutilizar infraestructura de práctica y evitar un segundo banco paralelo.",
+          "nextAction": "Verificar publicación y E2E de Pages del corrector JCCM (Chromium local 390/1280 ya superado); revisión visual y condiciones de reutilización antes de publicar enunciados.",
           "evidencePaths": [
             "data/plan-trabajo.json",
-            "content/la-puebla/simulacros.json"
+            "content/la-puebla/simulacros.json",
+            "practice.html",
+            "assets/historical-jccm-c2-2025.js",
+            "content/jccm-c2-examen-2025.html"
+          ],
+          "completedSubsteps": [
+            "02/12: usuario aporta captura oficial de Toledo con pestañas acceso libre, promoción interna, bolsas y repositorio de exámenes; consulta pública confirma pestaña y UCLM confirma repositorio PTGAS por OEP y escala. Aún no se ha importado ningún cuestionario.",
+            "02/12: inventario privado de 50 PDF aportados por usuario, 19 conjuntos candidatos JCCM/SESCAM, tres carencias documentales y tres parejas posibles duplicadas; plantillas definitivas JCCM 2025 normalizadas (203 posiciones), extractor Toledo y módulos de claves/importación creados. Pruebas integrales e importación real pendientes. Usuario informa que no encuentra exámenes Diputación/UCLM; se pospone búsqueda adicional.",
+            "02/12: siete cuestionarios privados JCCM/SESCAM cotejados estructuralmente desde main: 675 IDs únicos, cuatro opciones no vacías por pregunta, cero duplicados textuales exactos normalizados, 640 posiciones seleccionadas con clave A–D; los casos C1 se mantienen separados. Todos siguen con publicación y pool activo deshabilitados. Regresión reproducible añadida; no acredita fidelidad visual ni autorización de reutilización.",
+            "02/12: verificadas referencias del portal oficial a cuestionarios y plantillas JCCM C2/C1 2025 y SESCAM auxiliar 2026. Añadida sección desplegable de enlaces oficiales en practice.html, sin exportar cuestionarios privados ni presentar simulacros nuevos como disponibles. Acceso directo a JCCM C2 en portal respondió error al abrir durante contraste, aunque índice de búsqueda y cuestionario oficial lo identifican; verificar en navegador. Reutilización específica y revisión visual pendientes.",
+            "02/12: DOCM 2024/9911 anexo D confirma 100+5 y 140 min, tribunal definitivo CSV 74D856F56F2B486353352B confirma 47→101, 21→102 y 71→103; publicación 07/11/2025. Claves de dos registros privados concordantes. Corrector de 105 posiciones y 100 evaluables con enlace al cuestionario, recuento acierto/error/blanco, sin transcribir enunciados ni calcular nota oficial. Cinco escenarios de lógica comprobados en ejecución JS; pruebas Node y navegador pendientes. PDF definitivo no accesible íntegramente para revisión visual independiente; no se activa banco ni se elimina gate de reutilización.",
+            "02/12: acceso al texto íntegro de plantilla definitiva oficial PDF (tabla, 103 posiciones incluidas tres anuladas), cotejo independiente de las 100 claves evaluables por filas, coincidencia 100/100. Enlaces directos al cuestionario original y plantilla definitiva añadidos. Captura visual PDF fallida. Regresiones privadas integradas en validate-portal-navigation y navegador JCCM 390/1280 en suite histórica existente, sin modificar triggers. Ejecución CI y E2E pendiente.",
+            "02/12: run 46916483848 (job 143585765622, fuente 786ea34) confirma OPOWEB_JCCM_C2_HISTORICAL_SHEET_E2E_OK 390 y 1280, La Puebla histórico/prácticos, repaso inteligente, C1 20 casos y 10 modelos largos, descarte reversible y construcción filtrada. Fallo posterior en leyenda de reserva C2; Pages y privacidad local independiente omitidas."
           ]
         }
       ]
@@ -679,7 +722,6 @@
           "state": "HECHO",
           "acceptance": "Probar filtro newOnly y seguimiento con casos reales; no enviar listas de admitidos como convocatoria nueva; respetar compatibilidad real de titulación.",
           "evidencePaths": [
-            "data/radar-profile.json",
             "assets/radar.js",
             "assets/radar-quality.js",
             "data/radar.json",
@@ -730,7 +772,7 @@
           "state": "PARCIAL",
           "acceptance": "Avisos de fase validados para procesos seguidos, sin repetir solicitud ya presentada y sin exponer datos personales.",
           "evidencePaths": [],
-          "nextAction": "Verificar regresiones del detector y RADAR_NOTICE_PREVIEW_PRIVATE_NO_DELIVERY_OK en rastreo agrupado; ejecutar radar-notify --dry-run y revisar candidatos reales sin enviar.",
+          "nextAction": "Revisar procedencia y asociación de los tres eventos; validar suite integral antes de activar avisos. Mantener separación de avisos y nuevas oportunidades.",
           "priority": "ALTA",
           "completedSubsteps": [
             "02/12: detector integrado en rastreo existente: huellas de avisos por URL, línea base silenciosa, cambios de texto visible y nuevos anuncios de seguimiento separados de oportunidades; no añade cron ni solicitudes HTTP. Commits 3b4f63d y 1f16377; pruebas escritas, ejecución pendiente.",
@@ -739,13 +781,17 @@
             "02/12: detección de sustitución de PDF mediante SHA-256, máximo 8 consultas por rastreo, 5 MB por documento, 4 concurrentes, sin redirecciones ni reintentos; solo enlaces PDF HTTPS del mismo host con sugerencia de proceso prioritario; rotación y conservación de huellas ante fallo. Commits d95e34f y ef95b64; pruebas escritas pendientes.",
             "02/12: vista previa diagnóstica privada de cambios municipales, ordena sugerencias de procesos prioritarios, valida identidad/URL/fecha y excluye eventos revisados; radar-notify --dry-run expone recuentos e IDs, nunca envía cambios ni mezcla oportunidades. Commits 58a98a4, f58a702 y 7af4ceb; regresiones escritas, ejecución pendiente.",
             "02/12: snapshot guardado 10:46 UTC contiene noticeChanges y pendingNoticeReviewCount (ambos 0), pero no noticePdfChecks: ejecución anterior a integración PDF en código del runner; no acreditar funcionamiento completo ni ausencia de cambios. Corregidas rutas Chromium prioritarias en RAD-12.",
-            "02/12: 13 comprobaciones aisladas Node.js sobre copia de las funciones canonicalDocumentUrl y previewNoticeChanges del blob 6f70533c1ba6942b976bd578b09ce84d53099ddf, correctas: previsualización, entrega desactivada, prioridades, deduplicación, limpieza URL, rechazo de estados/fechas/identidades/esquema/credenciales inválidos. Sin ejecución de módulo completo, rastreo real ni notificador."
+            "02/12: 13 comprobaciones aisladas Node.js sobre copia de las funciones canonicalDocumentUrl y previewNoticeChanges del blob 6f70533c1ba6942b976bd578b09ce84d53099ddf, correctas: previsualización, entrega desactivada, prioridades, deduplicación, limpieza URL, rechazo de estados/fechas/identidades/esquema/credenciales inválidos. Sin ejecución de módulo completo, rastreo real ni notificador.",
+            "02/12: log aportado de publicación supera detector de cambios, persistencia, sugerencias, PDF acotado y preview sin envío. #833 SUCCESS posterior; falta rastreo real posterior al piloto y entrega efectiva.",
+            "02/12: log de publicación aportado por usuario confirma RADAR_NOTICE_PREVIEW_PRIVATE_NO_DELIVERY_OK y regresiones Python de cambios, persistencia, sugerencias y PDF. Implementados registro independiente (d969d2e), módulo de envío individual con clave de idempotencia (e06cd04), pruebas simuladas (34404be), integración en workflow existente con variable independiente y previsualización sin envío (4b6f3c7). Registro privado radar-direct-notice-email-state.json excluido por prefijo del exportador; guardado incluso tras fallo parcial del paso de envío. Nuevos tests aún no ejecutados; no consta activación de variable ni entrega real.",
+            "02/12: corregida pérdida de huellas al desaparecer temporalmente un anuncio de un tablón legible; se conserva última versión observada por URL y se detecta revisión al reaparecer sin duplicar anuncio idéntico. Cola privada copia procedencias antes de fusionar para no mutar estado previo. Regresión de desaparición/reaparición, fallo HTTP intermedio, revisión de bases/lista y deduplicación añadida a pruebas Python existentes. Sin ampliar alertas, cron ni peticiones de red. Ejecución pendiente.",
+            "02/12: ejecutadas pruebas aisladas en Node.js/Python con extractos exactos de las funciones del commit 59e0291 (coincidencia FNV-1a 32 bits verificada): selección, normalización, idempotencia, dry-run, fallo de envío, entrega parcial y reintento sin duplicación; cola de revisión inmutable y persistente; desaparición/reaparición idéntica/modificada con huellas. Todas superadas. Transporte y parser de páginas sustituidos por datos de prueba; no son ejecución de suite integral ni correo real.",
+            "02/12: protección del envío y previsualización de cambios: un snapshot privado ausente o con noticeReview inválido produce error explícito en vez de falso cero; un objeto noticeReview vacío válido conserva cero. Añadidas regresiones con seis estados inválidos en ambos modos y sin transporte. No se amplía cron ni se activa correo; suite CI pendiente.",
+            "03/12: rastreo 47039648966 SUCCESS, previsualización sin envío SUCCESS. 3 eventos pendientes (1 NEW_FOLLOWUP y 2 CHANGED_NOTICE), ninguno con proceso sugerido; no son avisos de cambio de proceso verificados. Envíos omitidos según configuración."
           ],
           "remainingSubsteps": [
-            "Ejecutar pruebas existentes y nuevas en el próximo rastreo agrupado; verificar dos lecturas reales consecutivas, límites y falsos positivos.",
-            "Confirmar asociaciones sugeridas con expediente y documento oficial; gestionar revisión/acuse sin pérdida de historial.",
-            "Validar vista previa privada y diseñar entrega efectiva separada, con registro propio y autorización/configuración; no activar correo sin prueba.",
-            "Medir cobertura PDF real; enlaces opacos, documentos grandes y redirecciones no cubiertos por el piloto."
+            "Validar regresiones nuevas y dry-run del rastreo real; comprobar exclusión del registro privado en exportación.",
+            "Verificar configuración y fuente de candidatos; autorizar activación independiente y comprobar aceptación del proveedor, persistencia y deduplicación. No considerar sugerencia de expediente como fase oficial confirmada."
           ]
         },
         {
@@ -770,7 +816,6 @@
           "state": "HECHO",
           "acceptance": "Distinguir CUMPLE/REVISAR/NO CUMPLE con cita literal a bases y requisito; no inferir solo del grupo.",
           "evidencePaths": [
-            "data/radar-profile.json",
             "assets/radar-quality.js",
             "assets/radar.js",
             "radar.html",
@@ -871,7 +916,14 @@
             "Camarena: configuración de sede electrónica y respaldo HTTPS, y regresión sintética de exclusión de listas históricas, confirmadas en main por lectura de archivos. Commits c2edf17 y 8c40f92; prueba no ejecutada. Rastreo 46195196446 y salud 46199141544 fallan sin pasos ni logs (404 BlobNotFound).",
             "01/12: commit d9a404b6697a530c22fd419a89001b306261d331 añade failureStage NAVIGATION/RENDER/INSPECTION/EXTRACTION sin alterar reason. Rastreo anterior 46682157892 SUCCESS; salud 46602431612 FAILURE por antigüedad del snapshot anterior. Pendiente regresión ejecutada y medición real Illescas/Pinto.",
             "02/12: parche 4436a651 amplía vocabulario de enlaces visibles CONVOCA; confirmado en archivo vigente. Rastreo 46773935022 SUCCESS sobre 5818bd89, anterior al parche; salud 46602431612 falló por RADAR_STALE_OVER_2_DAYS y RADAR_DIRECT_CRAWL_STALE. No se acredita recuperación del parche.",
-            "02/12 10:46 UTC: snapshot real 201 fuentes, 44 READABLE, 147 PARTIAL, 10 ERROR; La Puebla y Olías con bucle HTTP 302, Diputación tres rutas con timeout. Se amplió preflight Chromium existente a ambas sedes exactas y regresión de cobertura parcial; commits e34c585, 80f3d4b, d9bc0f1. Pendiente ejecución."
+            "02/12 10:46 UTC: snapshot real 201 fuentes, 44 READABLE, 147 PARTIAL, 10 ERROR; La Puebla y Olías con bucle HTTP 302, Diputación tres rutas con timeout. Se amplió preflight Chromium existente a ambas sedes exactas y regresión de cobertura parcial; commits e34c585, 80f3d4b, d9bc0f1. Pendiente ejecución.",
+            "02/12: fuentes directas JCCM general y OAPGT incorporadas (5270f6e); siete portales institucionales comprobados mediante consulta pública e incorporados (7b704c9): CPEIS, UCLM convocatorias, FHNP, IACLM, Fundación Sociosanitaria, INNOCAM, CMM selección. 215 configuraciones totales; lectura real pendiente. Toledo municipal ya tenía fuente específica (además de portada).",
+            "02/12: snapshot 10:46 UTC: 206 configuraciones, 200 fuentes únicas y directorio; 44 READABLE, 147 PARTIAL, 10 ERROR (201 estados). Configuración actual 215; Huecas, Parrillas y Cabañas ya tenían corregidas las principales después del snapshot. Añadidos respaldos oficiales Cabañas y Robledo/Las Hunfrías, conservando IDs, URL principal compartida, maxPages y frecuencia. Aldeanueva sigue sin alternativa acreditada. Sede Robledo indexada pero apertura directa fallida; comprobar siguiente rastreo.",
+            "02/12: detectado defecto de reparación de ID de fuente: condición rechazaba el ID derivado ya presente en estado, creando nueva línea base cada ciclo. Corregida reutilización determinista, reserva de IDs configurados y persistencia de sourceSeat; procedencia incompatible no se reutiliza. Regresión de tres ciclos y aviso nuevo sin fecha de la segunda sede, sin orden dependiente de concurrencia. Pendiente ejecución Python. No cambia cron ni peticiones.",
+            "02/12: ejecutado run() Python extraído del commit 59e0291, con hash de coincidencia 6e50fc3 y scan simulado; tres ciclos conservan ID, una sola novedad y ningún duplicado; protección de sede incompatible e ID explícitamente reservado superadas. Sin nuevo rastreo real.",
+            "03/12: rastreo 47039648966 SUCCESS, snapshot 2026-12-03T05:10:34.736681+00:00. 215 configuraciones/209 fuentes únicas (antes 206/200); 50 READABLE (+6), 150 PARTIAL (+3), 9 ERROR (=), 538 páginas (+28). Pinto 1 e Illescas 3 páginas, ambos PARTIAL; BOCM 5/5 números leídos sin fallo frente a 3/6. Persisten 9 errores y no se presume cobertura total.",
+            "03/12: Talavera devolvió timeout en rastreo 47039648966, sin fallback. Verificado tablón oficial de edictos en host independiente (sede.talavera.org), con formulario público de búsqueda; configurado como respaldo sin cambiar ID ni portal principal. No se acredita extracción de edictos ni recuperación real hasta el siguiente ciclo.",
+            "03/12: contrastada sede electrónica alternativa de Talavera: formulario público de búsqueda, sin resultados visibles en la consulta. Se añade protección específica de formulario sin evidencia de anuncios; conserva línea base y error explícito, sin declarar cobertura. Revisada sede de Diputación (trámites, no tablón de ofertas acreditado); no añadir portadas genéricas como falsa recuperación. Pendiente ejecución Python y siguiente rastreo."
           ],
           "remainingSubsteps": [
             "Clasificar 40 ERROR por timeout, DNS/SSL, HTTP, bloqueo, URL y parseo; separar caída temporal de fallo persistente.",
@@ -880,7 +932,7 @@
             "Clasificar 123 PARTIAL por causa; mejorar extracción HTML/PDF, enlaces y texto cuando exista fuente oficial; no inventar datos.",
             "Validar muestra de expedientes y ofertas nuevas, sin confundir cobertura semanal con permanente; objetivo editorial: reducir errores y parciales con evidencia, no declarar cobertura total."
           ],
-          "nextAction": "Verificar dispatch seguro a37fc9b y rastreo posterior a 4436a651; comparar Illescas/Pinto y cobertura por fuente."
+          "nextAction": "Verificar en próximo rastreo el respaldo de Talavera con resultados efectivos; si sólo hay formulario, mantener ERROR y evaluar extracción pública de resultados. Continuar recuperación de Diputación."
         },
         {
           "id": "RAD-13",
@@ -910,7 +962,10 @@
             "25/11/2026: modalidades publicadas SUCCESS 45586833899. Se añade extracción acotada de expediente explícito y evidencia de documento/fecha; identidad de notificación entre documentos con mismo órgano, número, puesto, plazas, grupo, turno y régimen explícitos. No fusiona fichas ni borra histórico. Regresiones de colisión y ledger; pendiente CI y cotejo real.",
             "25/11/2026: CI SUCCESS 45587218000; cotejo texto BOP Toledo 218, anuncio 5248, decreto 941/2026, Expte. 2860/2026, una plaza C2 funcionario carrera acceso libre; BOE-A-2026-24345 remite a BOP 218. BOE no acredita número de expediente directamente. Captura PDF no disponible. Corregido extractor Expte. y añadida medición de grupos cruzados en feed real.",
             "25/11/2026: CI 45587474641 confirma extracción Expte. y medición: 1449 registros, 0 evidencias y 0 grupos cruzados. Implementada migración acotada de evidencia de documentos oficiales recientes ya leídos: hasta 5 por ciclo dentro del presupuesto, sin repetir versión, con contador y pruebas. Pendiente ejecución real.",
-            "25/11/2026: seguimiento La Puebla, acta borrador pleno extraordinario 23/11/2026, firmada 25/11/2026, CSV 7CSNEFPPXXKSXHJFKMMQQJRPZ, puntos sexto y séptimo pp.18–22: expediente 2038/2026 RPT C2 nivel 18 hasta cinco; expediente 1970/2026 plantilla inicial C2 hasta seis y A1 hasta tres, 7 votos a favor y 6 en contra. Dotación nuevas plazas cero en 2026, previsión 2027; no aprueba OEP, condicionada a tasa y presupuesto. Vigilar BOP, exposición 15 hábiles, aprobación definitiva, eventual OEP y cobertura. No sumar automáticamente ambas modificaciones ni ampliar convocatoria vigente de cuatro. Fuente https://lapueblademontalban.sedelectronica.es/board. Acta aportada por usuario; no verificada independientemente en sede."
+            "25/11/2026: seguimiento La Puebla, acta borrador pleno extraordinario 23/11/2026, firmada 25/11/2026, CSV 7CSNEFPPXXKSXHJFKMMQQJRPZ, puntos sexto y séptimo pp.18–22: expediente 2038/2026 RPT C2 nivel 18 hasta cinco; expediente 1970/2026 plantilla inicial C2 hasta seis y A1 hasta tres, 7 votos a favor y 6 en contra. Dotación nuevas plazas cero en 2026, previsión 2027; no aprueba OEP, condicionada a tasa y presupuesto. Vigilar BOP, exposición 15 hábiles, aprobación definitiva, eventual OEP y cobertura. No sumar automáticamente ambas modificaciones ni ampliar convocatoria vigente de cuatro. Fuente https://lapueblademontalban.sedelectronica.es/board. Acta aportada por usuario; no verificada independientemente en sede.",
+            "02/12: feed real a546bf3: 1553 registros, 491 documentos LEIDO, 2 expedientes explícitos (uno presupuestario, uno El Viso de San Juan 2860/2026); 288 registros recientes de 21 días, 237 leídos y 2 evidencias. Último enriquecimiento 38 intentos, 14 lecturas, 5 con datos, 0 nucleares; 17 errores HTTP 404 concentrados en Madrid bolsas. Contrastadas tres fichas oficiales E6829/E6496/E6507 y FAQ de bolsas permanentes: primer bloque derivado de proceso selectivo; segundo bloque admite nuevas solicitudes cuando se abra. Clasificador restringido al host oficial y título explícito de primer bloque; conserva seguimiento, sin inferir cierre ni fusionar expedientes. Ejecutado módulo JS de clasificación antes/después sobre los 1553 registros y diez casos sintéticos: 11 pasan a seguimiento, 8 previamente accionables. Feed generado no modificado; CI pendiente.",
+            "03/12: 1556 registros, 3 nuevos no accionables; 7/8 lecturas de enriquecimiento, 3 con datos y 0 nucleares; 1 HTTP404 (enlace de suscripción RSS). Corregido clasificador de enlace exacto de navegación Madrid, con contraste de feed y seis casos JS; pruebas Node pendientes. No se altera snapshot histórico.",
+            "03/12: el snapshot real 05:10 contiene el enlace exacto de suscripción RSS de Madrid como candidato DIRECT. Complementado el filtro de calidad existente con exclusión en candidate, rutas HTML y huellas de seguimiento; regresiones Python para enlace, variantes y anuncio legítimo. No se modifica snapshot histórico ni se envían avisos. Ejecución pendiente."
           ],
           "remainingSubsteps": [
             "Medir cobertura real de expediente y referencias con denominador y ejemplos.",
@@ -918,7 +973,7 @@
             "Separar modalidad, fase y convocatoria; no fusionar por parecido sin evidencia documental.",
             "Prueba de no duplicación y muestra de expedientes reales; registrar métricas y límites."
           ],
-          "nextAction": "Comprobar medición de cobertura real por expediente y rastreo actualizado; no fusionar expedientes ni atribuir BOE sin enlace documental acreditado. Aplicar a todas las fuentes, sin priorizar municipios no solicitados."
+          "nextAction": "Comprobar regresiones y siguiente rastreo: ninguna nueva candidatura ni ruta de suscripción RSS; conservar bolsas reales. Continuar cotejo de expediente y modalidades."
         },
         {
           "id": "RAD-JCCM-2026",
@@ -926,7 +981,6 @@
           "state": "EN_CURSO",
           "acceptance": "OpoRadar diferencia OEP sin plazo de convocatorias inscribibles, evita duplicados y avisa cada 14 días de novedades con fuente oficial; sin exposición de preferencias privadas",
           "evidencePaths": [
-            "data/radar-profile.json",
             "data/convocatorias.json",
             "assets/radar-quality.js"
           ],
@@ -957,12 +1011,14 @@
           "completedSubsteps": [
             "02/12: descarte reversible por ID en localStorage, vista Descartadas con contador y botón de recuperación; prueba de navegador añadida a suite existente. Commits 0dc5532, e3e924c, afaab1e, cad6383.",
             "02/12: estadísticas de oportunidades activas excluyen descartes, contador recuperable separado, cobertura documental histórica intacta y actualización entre pestañas del mismo navegador. Prueba E2E ampliada con contador. Commit 8612eda; ejecución pendiente.",
-            "02/12: ejecutadas 17 comprobaciones aisladas sobre funciones exactas recuperadas de assets/radar.js (blob bb5d6e3449c4b36c83039627b0bb43b5472a2e6a), con localStorage y eventos simulados: descarte individual, exclusión de ocho vistas, recuperación, persistencia, evento entre pestañas, JSON corrupto y fallo de escritura; todas correctas. Comprobación sintáctica del cuerpo del módulo sin imports correcta. No equivale a E2E DOM/Pages."
+            "02/12: ejecutadas 17 comprobaciones aisladas sobre funciones exactas recuperadas de assets/radar.js (blob bb5d6e3449c4b36c83039627b0bb43b5472a2e6a), con localStorage y eventos simulados: descarte individual, exclusión de ocho vistas, recuperación, persistencia, evento entre pestañas, JSON corrupto y fallo de escritura; todas correctas. Comprobación sintáctica del cuerpo del módulo sin imports correcta. No equivale a E2E DOM/Pages.",
+            "02/12: publicación #833 SUCCESS, radar.js bb5d6e3 idéntico en privado, site y main; E2E descarte pendiente.",
+            "02/12: log job 143585765622 run 46916483848 confirma RADAR_REVERSIBLE_DISMISSAL_E2E_OK en Chromium local; prueba Pages omitida tras fallo posterior C2. radar.js público site bb5d6e3 contiene descarte, privado 5c0084c añade versión de clasificador Madrid. Mantener PARCIAL hasta E2E Pages."
           ],
           "remainingSubsteps": [
             "Ejecutar E2E local y Pages y verificar publicación; revisar comportamiento si el ID desaparece del feed."
           ],
-          "nextAction": "Validar RADAR_REVERSIBLE_DISMISSAL_E2E_OK en suite agrupada sin nuevo workflow."
+          "nextAction": "Comprobar marcador de descarte reversible en Pages y comportamiento de ID ausente, sin nueva ejecución independiente."
         }
       ],
       "operatingMode": "OPERATIVO_EN_MANTENIMIENTO_CON_BRECHAS_DE_CALIDAD",
@@ -1280,7 +1336,7 @@
         {
           "id": "QA-PUBLISH-02",
           "title": "Restablecer publicación tras el 26 de noviembre",
-          "state": "EN_CURSO",
+          "state": "PARCIAL",
           "priority": "CRITICA",
           "acceptance": "Publicación filtrada SUCCESS desde fuente privada actual, ramas site y main iguales, Pages actualizado; verificar plan, simulacros C2 y descarte mediante blobs y navegador. No publicar datos privados ni omitir gates.",
           "evidencePaths": [
@@ -1289,13 +1345,20 @@
           "completedSubsteps": [
             "02/12: captura usuario y comprobación directa rama site data/estado-publicacion.json confirman sourceCommitAt 2026-11-26T16:32:48Z; rama privada contiene cambios del 02/12. Workflow diario 17:37 UTC y manual; commit f6bb51a añade trigger push limitado exclusivamente a cambios del propio YAML. No se confirma ejecución ni causa de ausencia de publicación tras renovación.",
             "02/12 12:31 CET: usuario aporta log de publicación: pasan suites C2 (trazabilidad, puntuación, rúbrica y render), Radar (incluidos avisos, huellas PDF y sedes prioritarias), JCCM y navegación. Primer fallo en tests/validate-plan-bitacora-20261121.mjs:62 por SHA desnudo a5a7ba086aac87d5921d88e1b1f2e3dcb3c7b63b en LOG-20261130-T03-PRECISION-02. Corregida evidencia a URL GitHub; escaneo de bitácora sin otros SHA desnudos. Pendiente reejecutar publicador.",
-            "02/12: run #832 aportado por usuario supera bitácora; falla validate-practice-exam por activeCall ausente en harness. Corregidos harness La Puebla y Olías en 8495aaa y 0978d2e sin tocar motor. Ejecutadas regresiones aisladas del corrector real: La Puebla 26 aserciones; Olías 13 aserciones. Pendiente ejecución completa."
+            "02/12: run #832 aportado por usuario supera bitácora; falla validate-practice-exam por activeCall ausente en harness. Corregidos harness La Puebla y Olías en 8495aaa y 0978d2e sin tocar motor. Ejecutadas regresiones aisladas del corrector real: La Puebla 26 aserciones; Olías 13 aserciones. Pendiente ejecución completa.",
+            "02/12: usuario aporta captura run #833 SUCCESS (20 s) y Pages actualizado 12:35 CET. Comprobados blobs en site y main: estado-publicacion.json e6f3dcf, plan c6ff1fe, radar.js bb5d6e3 idéntico al privado y simulacros C2 03ba8ce idéntico al privado (6 modelos). sourceCommitAt 2026-12-02T11:35:24Z. Gate de publicación recuperado; E2E integral pendiente.",
+            "02/12: runs 46904855131 y 46904990189 fallan por declaración duplicada const now en tests/radar-notification-state.mjs. Corrección 7abe3eff5819f6208470319854cd11966da3bb87 verificada en main; CI posterior aún no disponible.",
+            "02/12: run 46916483848 (job 143585765622, fuente 786ea34) confirma OPOWEB_JCCM_C2_HISTORICAL_SHEET_E2E_OK 390 y 1280, La Puebla histórico/prácticos, repaso inteligente, C1 20 casos y 10 modelos largos, descarte reversible y construcción filtrada. Fallo posterior en leyenda de reserva C2; Pages y privacidad local independiente omitidas.",
+            "02/12: detectado bloqueo preventivo del validador de bitácora: nueve referencias HTTPS institucionales nuevas no constaban en excepciones exactas. Se añaden únicamente esas nueve URLs, sin autorizar dominios completos, y regresiones negativas de credenciales, HTTP, query, fragmentos, subdominios falsos y documento distinto. Comparación estática de 137 referencias externas únicas de la bitácora: ninguna queda fuera de lista. Pendiente ejecución Node y publicación.",
+            "03/12: rastreo privado SUCCESS 47039648966, pero rama pública site c9a9489203b2524dcf6c9003dc1a8f96db0c7087 mantiene radar generado 02/12 y no contiene banco T05. No confundir rastreo con publicación; publicación/E2E siguen pendientes.",
+            "03/12: comprobadas ramas públicas main/site, árbol d637bcffcb78a1a6b4025909ccdbb12b14ce1ee2 idéntico, todavía de publicación 02/12; verificados 51 IDs y 209 eventos, rutas internas existentes y 147 URLs de evidencia autorizadas según lista vigente. Huella pública ampliada a cinco recursos de práctica C2; prueba de paridad exacta origen/exportación y seis test de 50+5 y seis prácticos sin T06 en evaluación. Guard ejecutado con FS simulado: paquete actual, paquete alterado y recurso ausente. CI/Pages pendientes.",
+            "03/12: detectada configuración de búsqueda de Radar exportada sin transformación en la rama site del 02/12 (blob idéntico al privado); las rutas de interfaz Radar examinadas no la solicitan. Se excluye del paquete en origen, se comprueba también en verify-only y se añade regresión recursiva de datos Radar, manteniendo el feed público. 13 casos de filtro y 5 casos de inspección simulados correctos. No se toca historia pública ni se modifica cron; publicación y comprobación remota pendientes.",
+            "03/12: a petición del usuario por captura de plan del 02/12 12:35 CET, cotejados directamente maestro 212 eventos frente a proyección 174 (38 pendientes de sincronización). Tablero privado AHORA 11, ESPERA 2, DESPUES 5, APARCADA 1; público 10/2/6/1. Se amplía la verificación remota existente a la proyección del plan y cinco recursos C2, y ausencia de configuración/estado privado Radar en ambas ramas. Se solicita una ejecución puntual mediante el trigger existente del propio YAML; sin ampliar cron ni omitir gates. Ejecución pendiente de confirmación."
           ],
           "remainingSubsteps": [
-            "Obtener ejecución y primer error real; corregir sin omitir controles.",
-            "Confirmar árbol remoto site/main, marca temporal, archivos C2 y Radar, Pages y E2E."
+            "Confirmar suite Chromium local y Pages para descarte y C2; mantener control de publicación diaria."
           ],
-          "nextAction": "Reejecutar publicador completo, comprobar pasos restantes, build, site/main y Pages; corregir siguiente error acreditado si aparece."
+          "nextAction": "Comprobar el resultado del publicador puntual sobre el nuevo commit, igualdad de ramas, presencia de la bitácora actualizada, huella C2 y ausencia de configuración privada; después E2E agrupado previsto."
         }
       ]
     },
@@ -1408,7 +1471,8 @@
             "26/11: usuario aporta aviso 2000/2000 minutos y presupuesto Actions 0 USD, Usage blocked; renovación 01/12/2026. No modificar facturación.",
             "Consolidación de seis workflows: publicación diaria 17:37 UTC, validación manual, E2E diario 19:15 UTC, salud diaria 17:43 UTC, cobertura lunes 16:41 UTC y radar 05:17/15:17 UTC sin push ni dispatch redundante a publicación/auditoría. Se conservan jobs y controles de privacidad salvo retirada de dispatch redundantes.",
             "27/11: muestra de ocho runs SUCCESS del 26/11 mediante REST /actions/runs/{id}/jobs, tiempos started_at/completed_at y redondeo por job Linux: publicación 45859764282 18s=1 min; E2E 45858125663 238s=4; auditoría 45848700298 13s=1; radar 45847642566 127+246s=8, 45817194767 138+319s=9, 45816904548 111+350s=8; salud 45816707015 11s=1; validación manual 45817194562 9s=1. Proyección conservadora 31 días y 5 lunes: 31*(1+4+1+2*9)+5=749 min, margen 451 hasta objetivo 1200 y 1251 hasta 2000. No es facturación real ni garantiza duración futura. Inventario 19 workflows: cinco cron, validación manual, 13 diagnósticos/auxiliares con push limitado a su propio YAML (trigger-radar-check-once además despacha radar); no editar estos YAML durante bloqueo. Dos rastreos diarios caben en muestra; mantener frecuencia provisional y medir diciembre.",
-            "Verificado commit 5e494ec17f4fcce262d9b4ed7ca77607f5508441 y YAML vigente f117a69a: cinco suites de navegación local y Pages, privacidad Radar únicamente en servidor local independiente; conserva seis comprobaciones de sintaxis y build/verify-only. Separación de pasos, no traslado de ejecución a repositorio público ni ahorro medido."
+            "Verificado commit 5e494ec17f4fcce262d9b4ed7ca77607f5508441 y YAML vigente f117a69a: cinco suites de navegación local y Pages, privacidad Radar únicamente en servidor local independiente; conserva seis comprobaciones de sintaxis y build/verify-only. Separación de pasos, no traslado de ejecución a repositorio público ni ahorro medido.",
+            "02/12: run Chromium 46916483848 tardó más de 5 min hasta fallo C2; optimizadas selecciones repetitivas C1/C2 con clic nativo de navegador agrupado, conservando controles Playwright representativos, todas las rúbricas, puntuaciones, modelos y anchuras. Sin cambios de cron/timeout ni ejecución adicional; ahorro por medir."
           ],
           "remainingSubsteps": [
             "Revisar si dos rastreos diarios caben en el objetivo; reducir costes de preflight/rastreo sin sacrificar cobertura o ajustar frecuencia expresamente.",
@@ -4379,6 +4443,582 @@
       "summary": "Segundo bloqueo corregido en harness de La Puebla y Olías; contexto de convocatoria explícito y pruebas aisladas correctas.",
       "evidence": [],
       "limit": "No acredita suite completa, build ni publicación."
+    },
+    {
+      "id": "LOG-20261202-PUBLISH-833-RECOVERED",
+      "at": "2026-12-02",
+      "taskIds": [
+        "QA-PUBLISH-02",
+        "RAD-DISMISS-01",
+        "STUDY-DIP-C2-PRACT-01",
+        "RAD-07"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Publicación #833 exitosa según captura de usuario; Pages actualizado 12:35 CET y cuatro blobs críticos coinciden entre ramas públicas; Radar y seis supuestos C2 coinciden con privado.",
+      "evidence": [
+        "assets/radar.js",
+        "content/diputacion-toledo-auxiliar-c2/simulacros.json"
+      ],
+      "limit": "No acredita todavía E2E completo, entrega de avisos ni cobertura de todas las fuentes."
+    },
+    {
+      "id": "LOG-20261202-DIP-C2-SIX-TESTS",
+      "at": "2026-12-02",
+      "taskIds": [
+        "STUDY-DIP-C2-PRACT-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Generados seis modelos tipo test reales, 330 preguntas únicas y 19 temas por modelo, además de seis prácticos ya publicados.",
+      "evidence": [
+        "content/diputacion-toledo-auxiliar-c2/simulacros.json"
+      ],
+      "limit": "No se confirma publicación de los cinco nuevos modelos ni E2E completo; no incluye T06 ni certificación jurídica nueva."
+    },
+    {
+      "id": "LOG-20261202-RAD-NOTICE-INTEGRATION",
+      "at": "2026-12-02",
+      "taskIds": [
+        "RAD-07"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Integrado envío independiente de avisos de cambio no verificado, con opt-in separado, registro privado y persistencia tras fallo parcial.",
+      "evidence": [],
+      "limit": "Nuevas regresiones y entrega real pendientes. No se modifican variables, secretos ni cron. Una sugerencia no acredita expediente o fase."
+    },
+    {
+      "id": "LOG-20261202-CLM-PORTALS-EXAM-ARCHIVE",
+      "at": "2026-12-02",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01",
+        "RAD-12"
+      ],
+      "kind": "PARCIAL",
+      "summary": "215 fuentes configuradas, siete nuevos portales institucionales y dos repositorios oficiales de exámenes identificados en Toledo y UCLM.",
+      "evidence": [],
+      "limit": "No acredita rastreo efectivo, nuevas plazas abiertas, ni importación de cuestionarios. Mantener clasificación de fechas y filtros de destino."
+    },
+    {
+      "id": "LOG-20261202-ARCHIVE-INTAKE-PRIORITY",
+      "at": "2026-12-02",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Inventariados 50 documentos aportados y normalizadas dos plantillas JCCM 2025. Prioridad: primera entrega de práctica usable, no ampliar búsqueda hasta integrar material disponible.",
+      "evidence": [
+        "data/plan-trabajo.json"
+      ],
+      "limit": "Evidencia detallada en inventario privado; sin publicación de documentos ni preguntas. Diputación/UCLM no localizados por usuario, no se afirma inexistencia."
+    },
+    {
+      "id": "LOG-20261202-ARCHIVE-STRUCTURAL-PUBLISH-REGRESSION",
+      "at": "2026-12-02",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01",
+        "QA-PUBLISH-02",
+        "STUDY-DIP-C2-PRACT-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Regresión privada de siete cuestionarios y 675 preguntas, diagnóstico de publicación y comprobación de divergencia de modelos C2.",
+      "evidence": [
+        "content/diputacion-toledo-auxiliar-c2/simulacros.json"
+      ],
+      "limit": "Sin autorización de publicación de cuestionarios ni cotejo visual/jurídico integral; CI y E2E posteriores pendientes. No se relanzan workflows."
+    },
+    {
+      "id": "LOG-20261202-ARCHIVE-OFFICIAL-LINKS-PRACTICE",
+      "at": "2026-12-02",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Hemeroteca de enlaces oficiales incorporada a práctica para JCCM C2, JCCM C1 informática y SESCAM auxiliar; sin publicación de transcripciones privadas.",
+      "evidence": [
+        "practice.html",
+        "https://empleopublico.castillalamancha.es/examenes"
+      ],
+      "limit": "Pendiente publicación, navegador, revisión de enlaces y derechos de reutilización específicos. No constituye integración de nuevas preguntas puntuables."
+    },
+    {
+      "id": "LOG-20261202-ARCHIVE-JCCM-ANSWER-SHEET",
+      "at": "2026-12-02",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Corrector histórico por número de pregunta JCCM C2 2025, enlazado a fuentes oficiales y separado del banco actual.",
+      "evidence": [
+        "content/jccm-c2-examen-2025.html",
+        "assets/historical-jccm-c2-2025.js",
+        "practice.html",
+        "https://www.jccm.es/viad/documentos/74D856F56F2B486353352B"
+      ],
+      "limit": "Sin reproducción del cuestionario, sin nota oficial y sin verificación visual íntegra independiente de la plantilla. CI, navegador y publicación pendientes."
+    },
+    {
+      "id": "LOG-20261202-ARCHIVE-JCCM-KEY-AND-REGRESSION",
+      "at": "2026-12-02",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejo textual 100/100 de claves de plantilla definitiva oficial JCCM C2, enlaces PDF directos y regresiones integradas en suites existentes.",
+      "evidence": [
+        "content/jccm-c2-examen-2025.html",
+        "https://empleopublico.castillalamancha.es/system/files/2025-11/Plantilla%20Definitiva_C2_Cuerpo%20Auxiliar_TURNO%20LIBRE.pdf"
+      ],
+      "limit": "Captura visual PDF no disponible. No se publican enunciados; CI y navegador pendientes. No se cambian workflows ni se lanzan ejecuciones adicionales."
+    },
+    {
+      "id": "LOG-20261202-DIP-C2-CANONICAL-BALANCE",
+      "at": "2026-12-02",
+      "taskIds": [
+        "STUDY-DIP-C2-PRACT-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Equilibrio de cinco modelos aún no publicados, 330 preguntas únicas y preservación íntegra de datos y temas, modelo 001 y seis prácticos.",
+      "evidence": [
+        "content/diputacion-toledo-auxiliar-c2/simulacros.json"
+      ],
+      "limit": "Cotejo antes/después, no revisión jurídica integral ni nueva lectura completa del banco canónico. CI, publicación y navegador pendientes."
+    },
+    {
+      "id": "LOG-20261202-DIP-C2-CANONICAL-330-CHECK",
+      "at": "2026-12-02",
+      "taskIds": [
+        "STUDY-DIP-C2-PRACT-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejo independiente de las 330 preguntas seleccionadas con los 19 bancos canónicos: cero discrepancias de texto, opciones, respuesta y referencia.",
+      "evidence": [
+        "content/diputacion-toledo-auxiliar-c2/simulacros.json"
+      ],
+      "limit": "No equivale a nueva auditoría jurídica; publicación y E2E pendientes."
+    },
+    {
+      "id": "LOG-20261202-RADAR-FAILED-SOURCE-FALLBACKS",
+      "at": "2026-12-02",
+      "taskIds": [
+        "RAD-12"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Diagnóstico de cobertura real 44/147/10 y respaldos oficiales de Cabañas de la Sagra y Robledo del Mazo/Las Hunfrías sin aumentar número de configuraciones ni presupuesto por fuente.",
+      "evidence": [
+        "https://www.turismocastillalamancha.es/es/destinos/encanto-rural/toledo/cabanas-de-la-sagra",
+        "https://robledodelmazo.sedelectronica.es/"
+      ],
+      "limit": "Fuentes alternativas pendientes de lectura por crawler; sede Robledo indexada, apertura directa fallida. No acredita nuevas plazas ni recuperación. No cambia cron ni alertas."
+    },
+    {
+      "id": "LOG-20261202-RADAR-NOTICE-REAPPEAR",
+      "at": "2026-12-02",
+      "taskIds": [
+        "RAD-07"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Persistencia de última huella de anuncios ausentes temporalmente y fusión no mutante de procedencias; regresiones sobre reaparición y cambio.",
+      "evidence": [],
+      "limit": "Pruebas guardadas, aún no ejecutadas; sin correo real ni rastreo nuevo. Las huellas conservadas aumentan con anuncios distintos, no con cada revisión."
+    },
+    {
+      "id": "LOG-20261202-RADAR-STABLE-COLLISION-ID",
+      "at": "2026-12-02",
+      "taskIds": [
+        "RAD-12",
+        "RAD-07"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Corrección de identidad estable de fuentes con IDs duplicados, preservando línea base entre rastreos y evitando perder anuncios nuevos.",
+      "evidence": [],
+      "limit": "Regresión guardada pendiente de ejecución; no se acredita colisión real en último rastreo ni recuperación de publicaciones históricas perdidas. No se amplía rastreo."
+    },
+    {
+      "id": "LOG-20261202-RADAR-EXTRACT-LOCAL-CHECK",
+      "at": "2026-12-02",
+      "taskIds": [
+        "RAD-07",
+        "RAD-12"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Pruebas locales aisladas ejecutadas: persistencia de identificadores y huellas, cola, selección de avisos y envío simulado con fallos y reintentos, sin duplicados.",
+      "evidence": [],
+      "limit": "Extractos contrastados por FNV-1a con fuente 59e0291; fixtures locales y transporte simulado. No se ejecutó suite integral, crawler real, Actions ni correo real."
+    },
+    {
+      "id": "LOG-20261202-C2-RESERVE-VIEWPORT",
+      "at": "2026-12-02",
+      "taskIds": [
+        "STUDY-DIP-C2-PRACT-01",
+        "QA-PUBLISH-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Ajuste E2E C2 para materializar tarjeta de reserva fuera de viewport antes de leer leyenda visible.",
+      "evidence": [],
+      "limit": "Hipótesis sustentada por CSS content-visibility:auto y texto vacío; pendiente Chromium. No se modifica corrector ni se debilita aserción."
+    },
+    {
+      "id": "LOG-20261202-E2E-REAL-JCCM-C1-AND-BATCH-INTERACTIONS",
+      "at": "2026-12-02",
+      "taskIds": [
+        "QA-PUBLISH-02",
+        "STUDY-EXAM-ARCHIVE-01",
+        "STUDY-DIP-C2-PRACT-01",
+        "OPS-ACTIONS-QUOTA-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Evidencia Chromium real de JCCM histórico, La Puebla, C1, repaso y descarte; reducción de interacciones repetitivas en C1/C2 sin eliminar cobertura funcional de modelos.",
+      "evidence": [],
+      "limit": "Ahorro todavía no medido; interacciones intermedias usan clic DOM, no acción de puntero Playwright. E2E C2, privacidad independiente, Pages y publicación pendientes."
+    },
+    {
+      "id": "LOG-20261202-RADAR-MADRID-FIRST-BLOCK",
+      "at": "2026-12-02",
+      "taskIds": [
+        "RAD-12",
+        "RAD-13"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Diagnóstico de 17 errores 404 de Madrid y clasificación de primer bloque de bolsas permanentes como seguimiento, no nueva inscripción. Diez pruebas aisladas y comparación del feed real.",
+      "evidence": [
+        "assets/radar-quality.js",
+        "https://www.comunidad.madrid/empleo/bolsas-unicas-permanentemente-abiertas",
+        "https://sede.comunidad.madrid/oferta-empleo/bolsa-auxiliar-control-informacion-bi",
+        "https://sede.comunidad.madrid/oferta-empleo/bolsa-trabajo-tecnico-auxiliar-bi",
+        "https://sede.comunidad.madrid/oferta-empleo/bolsa-trabajo-tecnico-auxiliar-bi-0"
+      ],
+      "limit": "No se acredita recuperación del acceso HTTP del runner ni apertura de segundo bloque; clasificación sólo para títulos explícitos. Feed no regenerado, CI pendiente."
+    },
+    {
+      "id": "LOG-20261202-PUBLISH-EVIDENCE-ALLOWLIST",
+      "at": "2026-12-02",
+      "taskIds": [
+        "QA-PUBLISH-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Corrección preventiva de nueve referencias institucionales exactas que habrían bloqueado el validador de bitácora.",
+      "evidence": [
+        "data/plan-trabajo.json"
+      ],
+      "limit": "Cotejo estático de referencias, no ejecución integral ni verificación nueva de disponibilidad remota. Conservadas restricciones de URL; no se modifica exportador ni cron."
+    },
+    {
+      "id": "LOG-20261202-JCCM-T03-GENERAL-INCISO-CHECK",
+      "at": "2026-12-02",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01",
+        "RAD-DISMISS-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejo documental primer inciso T03 y seis preguntas; matriz individualizada; registrado E2E local de descarte previamente acreditado.",
+      "evidence": [
+        "content/jccm-2026/tema-03-manual.md",
+        "content/jccm-2026/tema-03-ficha.md",
+        "content/jccm-2026/tema-03-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a1"
+      ],
+      "limit": "1/6 incisos y 6/60 preguntas acreditadas en matriz, no tema completo. E2E Pages, publicación y resto de incisos pendientes."
+    },
+    {
+      "id": "LOG-20261202-JCCM-T03-SANCTION-INCISO-CHECK",
+      "at": "2026-12-02",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejo del segundo inciso T03 (potestad sancionadora, arts. 25–31), ampliación de manual/ficha y doce preguntas contrastadas.",
+      "evidence": [
+        "content/jccm-2026/tema-03-manual.md",
+        "content/jccm-2026/tema-03-ficha.md",
+        "content/jccm-2026/tema-03-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a25"
+      ],
+      "limit": "2/6 incisos y 18/60 preguntas acreditadas en matriz. Art. 28 sin pregunta propia; no cobertura integral, convocatoria definitiva, CI ni Pages acreditados."
+    },
+    {
+      "id": "LOG-20261202-JCCM-T03-LIABILITY-INCISO-CHECK",
+      "at": "2026-12-02",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejo tercer inciso T03 arts. 32–37 y diez preguntas; advertencia STJUE C-278/20; manual, ficha y matriz actualizados.",
+      "evidence": [
+        "content/jccm-2026/tema-03-manual.md",
+        "content/jccm-2026/tema-03-ficha.md",
+        "content/jccm-2026/tema-03-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a32",
+        "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-7054"
+      ],
+      "limit": "3/6 incisos, 28/60 preguntas acreditadas; arts. 28, 35 y 37 sin pregunta propia. No auditoría jurisprudencial exhaustiva ni publicación/CI/Pages acreditados."
+    },
+    {
+      "id": "LOG-20261202-JCCM-T03-ELECTRONIC-INCISO-CHECK",
+      "at": "2026-12-02",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejo cuarto inciso T03 arts. 38–46 bis y ocho preguntas; corrección de referencia 51 al art. 44.3; manual, ficha y matriz actualizados.",
+      "evidence": [
+        "content/jccm-2026/tema-03-manual.md",
+        "content/jccm-2026/tema-03-ficha.md",
+        "content/jccm-2026/tema-03-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a38",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a4-2"
+      ],
+      "limit": "4/6 incisos, 36/60 preguntas acreditadas; arts. 45 y 46 bis sin pregunta específica. No auditoría de toda normativa reglamentaria ni publicación/CI/Pages acreditados."
+    },
+    {
+      "id": "LOG-20261202-JCCM-T03-AGREEMENTS-INCISO-CHECK",
+      "at": "2026-12-02",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejo quinto inciso T03 arts. 47–53 y ocho preguntas; advertencia STC 132/2018; manual, ficha y matriz actualizados.",
+      "evidence": [
+        "content/jccm-2026/tema-03-manual.md",
+        "content/jccm-2026/tema-03-ficha.md",
+        "content/jccm-2026/tema-03-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a47",
+        "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-457"
+      ],
+      "limit": "5/6 incisos, 44/60 preguntas acreditadas; arts. 50 y 52 sin pregunta específica. No auditoría de toda normativa autonómica de convenios ni publicación/CI/Pages acreditados."
+    },
+    {
+      "id": "LOG-20261202-JCCM-T03-ORGANS-INCISO-CHECK",
+      "at": "2026-12-02",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejo sexto inciso T03, arts. 5–24 y 16 preguntas. Seis incisos y 60 preguntas originales cotejados; inventario de lagunas por artículo.",
+      "evidence": [
+        "content/jccm-2026/tema-03-manual.md",
+        "content/jccm-2026/tema-03-ficha.md",
+        "content/jccm-2026/tema-03-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a5"
+      ],
+      "limit": "Cobertura por artículo del banco todavía parcial; no cierre global, CI ni Pages."
+    },
+    {
+      "id": "LOG-20261202-RAD-NOTICE-SNAPSHOT-GUARD",
+      "at": "2026-12-02",
+      "taskIds": [
+        "RAD-07"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Protección contra falso cero de avisos si falta o es inválido el snapshot privado de cambios; regresiones de ambos modos y snapshot vacío válido.",
+      "evidence": [],
+      "limit": "Regresiones añadidas, no ejecutadas en Node; no envío real ni nuevo rastreo, sin activar correo ni relanzar Actions."
+    },
+    {
+      "id": "LOG-20261202-C2-SEMANTIC-RESERVE-LABEL",
+      "at": "2026-12-02",
+      "atUtc": "2026-12-02T18:12:00Z",
+      "taskIds": [
+        "QA-PUBLISH-02",
+        "STUDY-DIP-C2-PRACT-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "E2E 46916483848 falló con innerText vacío en legend R1. CSS content-visibility:auto permite diferir renderizado; se comprueba textContent del mismo legend en ambos puntos, conservando interacción real y criterios de puntuación.",
+      "evidence": [],
+      "limit": "Hipótesis de renderizado respaldada por CSS; Chromium y Pages pendientes, sin ejecución local.",
+      "nextAction": "Esperar CI programada y verificar marcadores de seis modelos test y prácticos en ambos tamaños."
+    },
+    {
+      "id": "LOG-20261202-JCCM-T03-ARTICLE-QUESTIONS-70",
+      "at": "2026-12-02",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Ampliación de 60 a 70 preguntas justificadas de T03; diez nuevas referencias primarias y controles de tamaño dinámico.",
+      "evidence": [
+        "content/jccm-2026/tema-03-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json"
+      ],
+      "limit": "45/54 artículos con pregunta específica; nueve restantes. Comprobada estructura de datos en JS, no ejecutada suite Node/Chromium ni publicación."
+    },
+    {
+      "id": "LOG-20261202-JCCM-T03-ARTICLE-QUESTIONS-79",
+      "at": "2026-12-02",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Ampliación de 70 a 79 preguntas justificadas de T03; 54/54 artículos con referencia primaria y control de cobertura por artículo.",
+      "evidence": [
+        "content/jccm-2026/tema-03-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json"
+      ],
+      "limit": "Integridad de datos comprobada mediante JS; pendiente comprobación transversal, suite Node/Chromium y publicación; cobertura por artículo no equivale a todos los apartados."
+    },
+    {
+      "id": "LOG-20261202-JCCM-T03-ROUTE-COHERENCE",
+      "at": "2026-12-02",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Conciliación de banco y matriz T03, enlaces directos de manual/ficha desde visor y test, refuerzo de ficha y controles cruzados.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/tema-03-test.html",
+        "content/jccm-2026/tema-03-ficha.md",
+        "content/jccm-2026/tema-03-manual.md",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json"
+      ],
+      "limit": "Comprobación de estructura e hipervínculos mediante JS y cotejo focal de arts. 21, 22, 30, 45, 46 bis con BOE. No auditoría jurídica exhaustiva ni ejecución integral Node/Chromium ni Pages."
+    },
+    {
+      "id": "LOG-20261202-JCCM-T04-LEGAL-45",
+      "at": "2026-12-02",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejo del tema 4 (arts. 140–158), ampliación de 30 a 45 preguntas, actualización de manual, ficha, visor y matriz de cuatro incisos.",
+      "evidence": [
+        "content/jccm-2026/tema-04-manual.md",
+        "content/jccm-2026/tema-04-ficha.md",
+        "content/jccm-2026/tema-04-preguntas.json",
+        "content/jccm-2026/tema-04-test.html",
+        "content/jccm-2026/programas.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json"
+      ],
+      "limit": "19/19 artículos, 45 preguntas y cuatro incisos; comprobaciones estructurales JS superadas. Pendientes CI, navegador, publicación y programa oficial futuro."
+    },
+    {
+      "id": "LOG-20261202-JCCM-T05-FOUNDATION",
+      "at": "2026-12-02",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Paquete inicial T05: manual, ficha, 18 preguntas, visor y matriz de cinco incisos; detectado régimen transitorio de Ley 4/2025.",
+      "evidence": [
+        "content/jccm-2026/tema-05-manual.md",
+        "content/jccm-2026/tema-05-ficha.md",
+        "content/jccm-2026/tema-05-preguntas.json",
+        "content/jccm-2026/tema-05-test.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Extractos oficiales indexados; textos íntegros no recuperados. No cotejo integral ni validación Node/Chromium/Pages."
+    },
+    {
+      "id": "LOG-20261202-JCCM-T05-QUEJAS",
+      "at": "2026-12-02",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "T05 ampliado a 29 preguntas y contraste focal de plazos de quejas, revisión de cartas y Comisión de simplificación.",
+      "evidence": [
+        "content/jccm-2026/tema-05-manual.md",
+        "content/jccm-2026/tema-05-ficha.md",
+        "content/jccm-2026/tema-05-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json"
+      ],
+      "limit": "Fuentes y extractos indexados consultados; sin lectura íntegra de Orden/Decreto ni aprobación definitiva de proyecto, CI o Pages."
+    },
+    {
+      "id": "LOG-20261203-RAD-SNAPSHOT-RSS-NAV",
+      "at": "2026-12-03",
+      "taskIds": [
+        "RAD-12",
+        "RAD-13",
+        "RAD-07",
+        "QA-PUBLISH-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Comparación de nuevo rastreo real: 209 fuentes únicas, 538 páginas, BOCM recuperado y tres cambios en revisión. Corrección del enlace RSS de Madrid que aparecía como oportunidad.",
+      "evidence": [
+        "data/radar.json",
+        "assets/radar-quality.js"
+      ],
+      "limit": "Seis casos de predicado comprobados mediante JS; no ejecución integral Node ni regeneración del feed tras corrección. Sin envío de avisos, site aún desactualizado.",
+      "nextAction": "Corroborar publicación y próximo rastreo existentes, revisar nueve fuentes fallidas."
+    },
+    {
+      "id": "LOG-20261203-RAD-TALAVERA-TABLON",
+      "at": "2026-12-03",
+      "taskIds": [
+        "RAD-12"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Añadido tablón de edictos oficial de Talavera como respaldo del portal de empleo con timeout, sin cambiar ID ni cron.",
+      "evidence": [],
+      "limit": "Formulario oficial comprobado en consulta web; sin extracción de anuncios, nuevo rastreo, CI ni publicación. No se presume recuperación de cobertura."
+    },
+    {
+      "id": "LOG-20261203-PUBLIC-C2-RELEASE-PARITY",
+      "at": "2026-12-03",
+      "taskIds": [
+        "QA-PUBLISH-02",
+        "STUDY-DIP-C2-PRACT-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Huella pública ampliada a cinco recursos C2 y control de paridad exacta antes de publicar; 349 aserciones focales de práctica sobre fuente actual.",
+      "evidence": [
+        "content/diputacion-toledo-auxiliar-c2/simulacros.json"
+      ],
+      "limit": "Verificación focal con adaptadores JS y guard con FS simulado (3 casos); sin ejecución Node integral, Chromium real, nuevo workflow ni publicación. Ramas públicas iguales pero anteriores."
+    },
+    {
+      "id": "LOG-20261203-PUBLIC-RADAR-PROFILE-EXCLUSION",
+      "at": "2026-12-03",
+      "taskIds": [
+        "QA-PUBLISH-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Corregida la exportación de configuración de búsqueda de Radar; el filtro y la inspección rechazan configuración y estados privados sin eliminar el feed público.",
+      "evidence": [],
+      "limit": "Blob público anterior confirmado; 18 casos focales en JS con FS simulado. No se ha ejecutado build completo ni sincronizado ramas públicas; la historia anterior no se reescribe."
+    },
+    {
+      "id": "LOG-20261203-RAD-EXTRACTION-RSS-FORM",
+      "at": "2026-12-03",
+      "taskIds": [
+        "RAD-12",
+        "RAD-13"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Corrección de origen para enlace RSS de Madrid y protección de formulario Talavera sin resultados de empleo visibles; regresiones añadidas.",
+      "evidence": [],
+      "limit": "Contraste del snapshot real y consulta institucional; pruebas Python añadidas, aún no ejecutadas; sin nuevo rastreo, CI o publicación."
+    },
+    {
+      "id": "LOG-20261203-PUBLIC-PLAN-C2-REMOTE",
+      "at": "2026-12-03",
+      "taskIds": [
+        "QA-PUBLISH-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Desfase de 38 eventos confirmado por comparación de maestro privado y plan público; reforzada verificación remota de plan y paquete C2 y privacidad Radar en publicador existente.",
+      "evidence": [
+        "data/plan-trabajo.json"
+      ],
+      "limit": "Comparación de ramas y modificación del workflow; no acredita que el disparador haya ejecutado, ni publicación, ni E2E. No se modifica la frecuencia diaria."
     }
   ],
   "decisions": [
@@ -4508,7 +5148,8 @@
           "JCCM-2026-01",
           "RAD-JCCM-2026",
           "STUDY-RECAP-01",
-          "RAD-DISMISS-01"
+          "RAD-DISMISS-01",
+          "STUDY-EXAM-ARCHIVE-01"
         ]
       },
       {
@@ -4529,8 +5170,7 @@
           "QA-SYMMETRY-01",
           "QA-02",
           "RAD-10",
-          "OPS-05",
-          "STUDY-EXAM-ARCHIVE-01"
+          "OPS-05"
         ]
       },
       {
@@ -4631,5 +5271,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-02T11:35:24.000Z"
+  "updatedAtUtc": "2026-12-03T07:27:02.000Z"
 }
