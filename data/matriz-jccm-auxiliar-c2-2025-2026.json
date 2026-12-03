@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "programaId": "jccm-2025-2026-auxiliar-c2",
   "fuentePrograma": "data/programa-jccm-auxiliar-c2-2025-2026.json",
   "criterio": "Los enlaces a manuales históricos son solo candidatos. Sin descomposición literal de incisos y cotejo normativo, no se acredita cobertura ni se reutilizan preguntas como verificadas.",
@@ -449,7 +449,7 @@
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "29 preguntas, manual y ficha ampliados con plazos de quejas, revisión de cartas y composición de Comisión. Localizado proyecto de enero 2026, no publicación definitiva acreditada. Pendiente texto íntegro de Orden/Decreto, SIACI/registro, Ley 4/2025 restante y CI/Pages. No se cierran incisos.",
+      "pendiente": "88 preguntas; cinco incisos desarrollados, cotejo focal del PDF oficial del Decreto 69/2012 mediante extracción textual; delimitación complementaria títulos IV–VI, DA 1.ª y 2.ª. Pendiente contraste visual y original Orden de quejas, vigencia de desarrollo y CI/Pages. No se cierran incisos.",
       "manualPropio": "content/jccm-2026/tema-05-manual.md",
       "fichaPropia": "content/jccm-2026/tema-05-ficha.md",
       "bancoProvisional": "content/jccm-2026/tema-05-preguntas.json",
@@ -457,33 +457,33 @@
       "mapaNormativoPreliminar": [
         {
           "inciso": "Calidad de los servicios públicos",
-          "articulos": "Ley 4/2016 art. 37; Ley 4/2025 art. 6 y derogatoria",
+          "articulos": "Ley 4/2016 art. 37; Ley 4/2025 art. 6 y derogatoria; Decreto 69/2012 arts. 2–5, 18–30, 44",
           "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373",
-          "consulta": "2026-12-02"
+          "consulta": "2026-12-03"
         },
         {
           "inciso": "Cartas de Servicio",
-          "articulos": "Ley 4/2016 art. 38; Decreto 69/2012 arts. 6 y siguientes",
+          "articulos": "Ley 4/2016 art. 38; Decreto 69/2012 arts. 6 y siguientes; art. 10.3 duración y prórroga cotejadas con reproducción y DOCM",
           "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373",
-          "consulta": "2026-12-02"
+          "consulta": "2026-12-03"
         },
         {
           "inciso": "Quejas y sugerencias",
-          "articulos": "Orden 11/10/2011; Decreto 69/2012, pendiente texto íntegro",
+          "articulos": "Orden 11/10/2011 arts. 1–9 y disposiciones (reproducción Iustel); Decreto 69/2012 y sede IZY; cotejo original pendiente",
           "fuente": "https://www.jccm.es/web/atencion-a-la-ciudadania/quejas-y-sugerencias",
-          "consulta": "2026-12-02"
+          "consulta": "2026-12-03"
         },
         {
           "inciso": "Sistema corporativo de información, atención y registro",
-          "articulos": "Ley 4/2016 art. 13; Ley 4/2025 art. 7; SIACI y registro pendientes",
+          "articulos": "Decreto 69/2012 arts. 35–41 (reproducción); Orden 07/10/2013 arts. 2–3, 7, 9–11 y 14 reformado (INAP); Ley 39/2015 arts. 16 y 31 (BOE); cotejo primario regional pendiente",
           "fuente": "https://www.jccm.es/tramites/catalogo-de-procedimientos-administrativos",
-          "consulta": "2026-12-02"
+          "consulta": "2026-12-03"
         },
         {
           "inciso": "Simplificación de procedimientos y reducción de cargas administrativas",
-          "articulos": "Ley 4/2025 arts. 1–8 y derogatoria; resto pendiente",
+          "articulos": "Ley 4/2025 arts. 1–19, DA 1.ª–2.ª, derogatoria; títulos IV–VI delimitados como complemento; Decreto 69/2012 arts. 31–34",
           "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-18966",
-          "consulta": "2026-12-02"
+          "consulta": "2026-12-03"
         }
       ]
     },
