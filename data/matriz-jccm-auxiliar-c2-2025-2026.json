@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-02",
   "programaId": "jccm-2025-2026-auxiliar-c2",
   "fuentePrograma": "data/programa-jccm-auxiliar-c2-2025-2026.json",
   "criterio": "Los enlaces a manuales históricos son solo candidatos. Sin descomposición literal de incisos y cotejo normativo, no se acredita cobertura ni se reutilizan preguntas como verificadas.",
@@ -53,10 +53,200 @@
       ],
       "estado": "MAPEO_NORMATIVO_PARCIAL",
       "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Manual por seis incisos, ficha y banco de 60 preguntas con visor incorporados. Revisión focal de preguntas 12, 16, 20, 26, 28, 32, 41, 42, 49, 55 y 56 registrada en el plan; no equivale a cotejo integral. Pendiente revisión jurídica individual restante, cobertura por inciso y E2E/publicación.",
+      "incisosAuditados": [
+        "Disposiciones generales",
+        "Principios de la potestad sancionadora",
+        "Responsabilidad patrimonial de las Administraciones Públicas",
+        "Funcionamiento electrónico del sector público",
+        "Los convenios",
+        "Los órganos de las Administraciones Públicas"
+      ],
+      "normasYArticulosVerificados": [
+        {
+          "norma": "Ley 40/2015",
+          "articulos": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a1",
+          "consulta": "2026-12-02",
+          "alcance": "Manual y ficha del inciso Disposiciones generales; seis preguntas existentes contrastadas individualmente. Ampliación final 02/12: preguntas específicas adicionales en arts. 1."
+        },
+        {
+          "norma": "Ley 40/2015",
+          "articulos": [
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a25",
+          "consulta": "2026-12-02",
+          "alcance": "Manual y ficha cotejados arts. 25–31; doce preguntas existentes contrastadas, sin pregunta específica art. 28. Ampliación 02/12: 1 preguntas específicas adicionales (28)."
+        },
+        {
+          "norma": "Ley 40/2015",
+          "articulos": [
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a32",
+          "consulta": "2026-12-02",
+          "alcance": "Manual y ficha; diez preguntas contrastadas; arts. 35 y 37 sin pregunta específica. Advertencia STJUE C-278/20 en manual y ficha, corroborada por BOE-A-2023-7054. Ampliación 02/12: 1 preguntas específicas adicionales (35). Ampliación final 02/12: preguntas específicas adicionales en arts. 37."
+        },
+        {
+          "norma": "Ley 40/2015",
+          "articulos": [
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "46 bis"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a38",
+          "consulta": "2026-12-02",
+          "alcance": "Manual y ficha; ocho preguntas contrastadas; corregida referencia 51 de 44.2 a 44.3; arts. 45 y 46 bis sin pregunta específica. Ampliación 02/12: 2 preguntas específicas adicionales (45, 46 bis)."
+        },
+        {
+          "norma": "Ley 40/2015",
+          "articulos": [
+            "47",
+            "48",
+            "49",
+            "50",
+            "51",
+            "52",
+            "53"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a47",
+          "consulta": "2026-12-02",
+          "alcance": "Manual y ficha; ocho preguntas contrastadas; arts. 50 y 52 sin pregunta específica. Advertencia STC 132/2018, FJ 8.b y fallo, BOE-A-2019-457. Ampliación 02/12: 2 preguntas específicas adicionales (50, 52)."
+        },
+        {
+          "norma": "Ley 40/2015",
+          "articulos": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a5",
+          "consulta": "2026-12-02",
+          "alcance": "Manual, ficha y 16 preguntas; DA 21 como excepción complementaria. Ampliación 02/12: 4 preguntas específicas adicionales (5, 13, 14, 18). Ampliación final 02/12: preguntas específicas adicionales en arts. 6, 7, 15, 19, 20, 21, 22."
+        }
+      ],
+      "preguntasVerificadas": [
+        "JCCM-C2-T03-13",
+        "JCCM-C2-T03-14",
+        "JCCM-C2-T03-15",
+        "JCCM-C2-T03-16",
+        "JCCM-C2-T03-17",
+        "JCCM-C2-T03-18",
+        "JCCM-C2-T03-01",
+        "JCCM-C2-T03-02",
+        "JCCM-C2-T03-03",
+        "JCCM-C2-T03-04",
+        "JCCM-C2-T03-05",
+        "JCCM-C2-T03-06",
+        "JCCM-C2-T03-07",
+        "JCCM-C2-T03-08",
+        "JCCM-C2-T03-09",
+        "JCCM-C2-T03-35",
+        "JCCM-C2-T03-36",
+        "JCCM-C2-T03-37",
+        "JCCM-C2-T03-10",
+        "JCCM-C2-T03-11",
+        "JCCM-C2-T03-12",
+        "JCCM-C2-T03-38",
+        "JCCM-C2-T03-39",
+        "JCCM-C2-T03-40",
+        "JCCM-C2-T03-41",
+        "JCCM-C2-T03-42",
+        "JCCM-C2-T03-43",
+        "JCCM-C2-T03-44",
+        "JCCM-C2-T03-45",
+        "JCCM-C2-T03-46",
+        "JCCM-C2-T03-47",
+        "JCCM-C2-T03-48",
+        "JCCM-C2-T03-49",
+        "JCCM-C2-T03-50",
+        "JCCM-C2-T03-51",
+        "JCCM-C2-T03-52",
+        "JCCM-C2-T03-53",
+        "JCCM-C2-T03-54",
+        "JCCM-C2-T03-55",
+        "JCCM-C2-T03-56",
+        "JCCM-C2-T03-57",
+        "JCCM-C2-T03-58",
+        "JCCM-C2-T03-59",
+        "JCCM-C2-T03-60",
+        "JCCM-C2-T03-19",
+        "JCCM-C2-T03-20",
+        "JCCM-C2-T03-21",
+        "JCCM-C2-T03-22",
+        "JCCM-C2-T03-23",
+        "JCCM-C2-T03-24",
+        "JCCM-C2-T03-25",
+        "JCCM-C2-T03-26",
+        "JCCM-C2-T03-27",
+        "JCCM-C2-T03-28",
+        "JCCM-C2-T03-29",
+        "JCCM-C2-T03-30",
+        "JCCM-C2-T03-31",
+        "JCCM-C2-T03-32",
+        "JCCM-C2-T03-33",
+        "JCCM-C2-T03-34",
+        "JCCM-C2-T03-61",
+        "JCCM-C2-T03-62",
+        "JCCM-C2-T03-63",
+        "JCCM-C2-T03-64",
+        "JCCM-C2-T03-65",
+        "JCCM-C2-T03-66",
+        "JCCM-C2-T03-67",
+        "JCCM-C2-T03-68",
+        "JCCM-C2-T03-69",
+        "JCCM-C2-T03-70",
+        "JCCM-C2-T03-71",
+        "JCCM-C2-T03-72",
+        "JCCM-C2-T03-73",
+        "JCCM-C2-T03-74",
+        "JCCM-C2-T03-75",
+        "JCCM-C2-T03-76",
+        "JCCM-C2-T03-77",
+        "JCCM-C2-T03-78",
+        "JCCM-C2-T03-79"
+      ],
+      "pendiente": "6/6 incisos, 79/79 preguntas, 54/54 artículos con referencia primaria; coherencia estructural entre banco y matriz comprobada, accesos al manual y ficha corregidos. Pendientes publicación, E2E y cotejo jurídico exhaustivo de apartados; programa de referencia.",
       "mapaNormativoPreliminar": [
         {
           "inciso": "Disposiciones generales",
@@ -110,10 +300,113 @@
       ],
       "estado": "MAPEO_NORMATIVO_PARCIAL",
       "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Manual, ficha y banco de 30 preguntas con visor interactivo creados. Cotejo jurídico individual, revisión integral y validación de navegador pendientes. No acredita cobertura integral.",
+      "incisosAuditados": [
+        "Principios generales",
+        "Deber de colaboración",
+        "Relaciones de cooperación",
+        "Relaciones electrónicas entre las Administraciones"
+      ],
+      "normasYArticulosVerificados": [
+        {
+          "norma": "Ley 40/2015",
+          "articulos": [
+            "140"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a140",
+          "consulta": "2026-12-02",
+          "alcance": "Manual, ficha y 4 preguntas de este inciso cotejados con el título III consolidado."
+        },
+        {
+          "norma": "Ley 40/2015",
+          "articulos": [
+            "141",
+            "142"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a141",
+          "consulta": "2026-12-02",
+          "alcance": "Manual, ficha y 5 preguntas de este inciso cotejados con el título III consolidado."
+        },
+        {
+          "norma": "Ley 40/2015",
+          "articulos": [
+            "143",
+            "144",
+            "145",
+            "146",
+            "147",
+            "148",
+            "149",
+            "150",
+            "151",
+            "152",
+            "153",
+            "154"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a143",
+          "consulta": "2026-12-02",
+          "alcance": "Manual, ficha y 26 preguntas de este inciso cotejados con el título III consolidado."
+        },
+        {
+          "norma": "Ley 40/2015",
+          "articulos": [
+            "155",
+            "156",
+            "157",
+            "158"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a155",
+          "consulta": "2026-12-02",
+          "alcance": "Manual, ficha y 10 preguntas de este inciso cotejados con el título III consolidado."
+        }
+      ],
+      "preguntasVerificadas": [
+        "JCCM-C2-T04-01",
+        "JCCM-C2-T04-02",
+        "JCCM-C2-T04-03",
+        "JCCM-C2-T04-04",
+        "JCCM-C2-T04-05",
+        "JCCM-C2-T04-06",
+        "JCCM-C2-T04-07",
+        "JCCM-C2-T04-08",
+        "JCCM-C2-T04-09",
+        "JCCM-C2-T04-10",
+        "JCCM-C2-T04-11",
+        "JCCM-C2-T04-12",
+        "JCCM-C2-T04-13",
+        "JCCM-C2-T04-14",
+        "JCCM-C2-T04-15",
+        "JCCM-C2-T04-16",
+        "JCCM-C2-T04-17",
+        "JCCM-C2-T04-18",
+        "JCCM-C2-T04-19",
+        "JCCM-C2-T04-20",
+        "JCCM-C2-T04-21",
+        "JCCM-C2-T04-22",
+        "JCCM-C2-T04-23",
+        "JCCM-C2-T04-24",
+        "JCCM-C2-T04-25",
+        "JCCM-C2-T04-26",
+        "JCCM-C2-T04-27",
+        "JCCM-C2-T04-28",
+        "JCCM-C2-T04-29",
+        "JCCM-C2-T04-30",
+        "JCCM-C2-T04-31",
+        "JCCM-C2-T04-32",
+        "JCCM-C2-T04-33",
+        "JCCM-C2-T04-34",
+        "JCCM-C2-T04-35",
+        "JCCM-C2-T04-36",
+        "JCCM-C2-T04-37",
+        "JCCM-C2-T04-38",
+        "JCCM-C2-T04-39",
+        "JCCM-C2-T04-40",
+        "JCCM-C2-T04-41",
+        "JCCM-C2-T04-42",
+        "JCCM-C2-T04-43",
+        "JCCM-C2-T04-44",
+        "JCCM-C2-T04-45"
+      ],
+      "pendiente": "4/4 incisos y 19/19 artículos de referencia, 45 preguntas cotejadas; pendiente ejecución integral, navegador y publicación. No acredita programa definitivo futuro ni auditoría de toda normativa complementaria.",
       "mapaNormativoPreliminar": [
         {
           "inciso": "Principios generales",
@@ -151,12 +444,48 @@
       "bloque": "Organización Administrativa",
       "epigrafeLiteral": "Calidad de los servicios públicos de la Junta de Comunidades de Castilla-La Mancha. Cartas de Servicio. Quejas y sugerencias. Sistema corporativo de información, atención y registro. Simplificación de procedimientos y reducción de cargas administrativas.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "MAPEO_NORMATIVO_PARCIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "29 preguntas, manual y ficha ampliados con plazos de quejas, revisión de cartas y composición de Comisión. Localizado proyecto de enero 2026, no publicación definitiva acreditada. Pendiente texto íntegro de Orden/Decreto, SIACI/registro, Ley 4/2025 restante y CI/Pages. No se cierran incisos.",
+      "manualPropio": "content/jccm-2026/tema-05-manual.md",
+      "fichaPropia": "content/jccm-2026/tema-05-ficha.md",
+      "bancoProvisional": "content/jccm-2026/tema-05-preguntas.json",
+      "testProvisional": "content/jccm-2026/tema-05-test.html",
+      "mapaNormativoPreliminar": [
+        {
+          "inciso": "Calidad de los servicios públicos",
+          "articulos": "Ley 4/2016 art. 37; Ley 4/2025 art. 6 y derogatoria",
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373",
+          "consulta": "2026-12-02"
+        },
+        {
+          "inciso": "Cartas de Servicio",
+          "articulos": "Ley 4/2016 art. 38; Decreto 69/2012 arts. 6 y siguientes",
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373",
+          "consulta": "2026-12-02"
+        },
+        {
+          "inciso": "Quejas y sugerencias",
+          "articulos": "Orden 11/10/2011; Decreto 69/2012, pendiente texto íntegro",
+          "fuente": "https://www.jccm.es/web/atencion-a-la-ciudadania/quejas-y-sugerencias",
+          "consulta": "2026-12-02"
+        },
+        {
+          "inciso": "Sistema corporativo de información, atención y registro",
+          "articulos": "Ley 4/2016 art. 13; Ley 4/2025 art. 7; SIACI y registro pendientes",
+          "fuente": "https://www.jccm.es/tramites/catalogo-de-procedimientos-administrativos",
+          "consulta": "2026-12-02"
+        },
+        {
+          "inciso": "Simplificación de procedimientos y reducción de cargas administrativas",
+          "articulos": "Ley 4/2025 arts. 1–8 y derogatoria; resto pendiente",
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-18966",
+          "consulta": "2026-12-02"
+        }
+      ]
     },
     {
       "numero": 6,

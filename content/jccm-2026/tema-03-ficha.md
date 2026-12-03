@@ -4,49 +4,124 @@ Programa de referencia 2025–2026. Repaso del manual T03; pendiente de cotejo j
 
 ## Disposiciones generales (arts. 1–4)
 
-Sector público no equivale a Administración pública (art. 2). Personalidad jurídica única por Administración (art. 3). Si se limita una actividad, proporcionalidad, motivación y medida menos restrictiva (art. 4).
+Cotejadas con el BOE consolidado el **02/12/2026**.
+
+| Artículo | Memorizar |
+|---|---|
+| 1 | Régimen jurídico, responsabilidad, sanciones; organización y funcionamiento de AGE y sector institucional estatal |
+| 2 | Sector público: AGE, CCAA, entidades locales e institucional. Administraciones Públicas: las territoriales y los organismos y entidades de derecho público del art. 2.2.a |
+| 3.1 | Eficacia: objetivos; eficiencia: recursos; economía: medios suficientes y adecuados |
+| 3.2–4 | Relaciones electrónicas con garantías; dirección del Gobierno u órganos de gobierno correspondientes; personalidad jurídica única por Administración |
+| 4 | Proporcionalidad, medida menos restrictiva, necesidad motivada, adecuación, no discriminación y evaluación periódica; inspección dentro de competencias y límites de protección de datos |
+
+Universidades públicas: normativa específica y Ley 40/2015 supletoria. Entidades privadas vinculadas: normas específicamente aplicables, principios del art. 3 y aplicación cuando ejerzan potestades administrativas.
+
+> ⚠️ **¡Foco Examen!:** El art. 2.3 no incluye indiscriminadamente a todo el sector institucional. Eficacia no es eficiencia; las Administraciones se relacionan electrónicamente entre sí.
 
 ## Órganos administrativos (arts. 5–24)
 
-| Figura | Artículo | Regla |
-|---|---|---|
-| Delegación | 9 | Ejercicio, no titularidad; publicación de delegación y revocación |
-| Avocación | 10 | Asunto concreto; acuerdo motivado |
-| Encomienda | 11 | Actividad material o técnica; no transfiere titularidad |
-| Delegación de firma | 12 | No altera competencia; no necesita publicación |
-| Suplencia | 13 | Sustitución temporal; no altera competencia |
+Cotejo BOE **02/12/2026**.
 
-Órgano colegiado: presidente y secretario (o suplentes) y mitad de miembros para quórum ordinario; acuerdos por mayoría de votos (art. 17). Asunto fuera del orden del día: todos presentes y urgencia declarada por mayoría.
+| Artículo | Clave |
+|---|---|
+| 5 | Órgano: efectos frente a terceros o intervención preceptiva; creación sin duplicidad, competencias, integración y créditos. |
+| 6–7 | Instrucciones incumplidas no invalidan por sí solas. Consultivos: independencia respecto del órgano autor del acto. |
+| 8 | Competencia irrenunciable; desconcentración puede cambiar titularidad y ejercicio. Varios inferiores competentes: superior común. |
+| 9 | Delegación del ejercicio; publicación y revocación; no subdelegación salvo ley expresa. |
+| 10 | Avocación motivada de asunto concreto, sin recurso autónomo. |
+| 11 | Encomienda material/técnica sin ceder titularidad ni elementos sustantivos; publicación y convenio interadministrativo, salvo excepción local. |
+| 12–13 | Firma y suplencia no alteran competencia ni requieren publicación; sin suplente designado decide el **superior inmediato**. |
+| 14 | Remitir y notificar; conflictos solo misma Administración, órganos sin jerarquía mutua y procedimiento no acabado. |
+| 15–16 | Órganos del 15.2 con efectos frente a terceros: publica la Administración que ejerce la **presidencia**. Secretario miembro o persona al servicio de Administración; certifica y vela por legalidad. |
+| 17–18 | Quórum: presidencia, secretaría y al menos mitad; acuerdos mayoría. Acta misma reunión o inmediata siguiente. |
+| 19–20 | AGE: convocatoria **2 días**, voto particular **2 días**, órgano de **3 o más** personas. |
+| 21–22 | Composición: ministerial/interministerial. Cuando concurre art. 22.1, interministerial con presidencia superior a DG: **Real Decreto**; resto interministeriales: **orden conjunta**; ministerial: **orden ministerial**. |
+| 23–24 | Abstención: consanguinidad **4.º**, afinidad **2.º**, servicios **2 años**; recusación por escrito, manifestación día siguiente, resolución **3 días** si niega causa. |
 
-Abstención (23): parentesco hasta cuarto grado de consanguinidad o segundo de afinidad, entre otras causas; servicios profesionales en los dos últimos años. Recusación (24): por escrito; si se niega la causa, superior resuelve en tres días.
+Reunión universal: secretario y todos los miembros o suplentes, acuerdo de todos. Urgencia fuera del orden del día: todos presentes y mayoría favorable. DA 21: exclusión de órganos colegiados de gobierno estatal, autonómico y local.
 
-> ⚠️ **¡Foco Examen!:** La falta de abstención no implica necesariamente invalidez del acto.
+> ⚠️ **¡Foco Examen!:** Firma y suplencia no exigen publicación; delegación sí. No confundir reglas AGE con régimen común. La falta de abstención no implica necesariamente invalidez.
 
 ## Potestad sancionadora (arts. 25–31)
 
-Legalidad, irretroactividad salvo norma favorable, tipicidad sin analogía, responsabilidad por dolo o culpa, proporcionalidad y prohibición de doble sanción con identidad de sujeto, hecho y fundamento.
+Cotejo BOE **02/12/2026**.
 
-| Prescripción supletoria (art. 30) | Infracción | Sanción |
+| Artículo | Clave de examen |
+|---|---|
+| 25 | Reconocimiento por ley; ejercicio atribuido al órgano por ley o reglamento. Incluye disciplina del personal; excluye relaciones contractuales y patrimoniales del ámbito de este capítulo. |
+| 26 | Norma vigente al hecho, salvo retroactividad favorable (tipificación, sanción y prescripción, incluso pendiente de cumplimiento). |
+| 27 | Tipicidad legal; reglamento solo precisa o gradúa; sin analogía. |
+| 28 | Dolo o culpa; reposición e indemnización compatibles. Obligación conjunta: solidaridad, multa individualizable si es posible. |
+| 29 | Nunca privación de libertad. Reincidencia: más de una infracción de igual naturaleza en **1 año**, declaración firme. Infracción que implica necesariamente otra: solo la más grave. |
+| 30 | Prescripción sectorial preferente; tabla supletoria. |
+| 31 | Identidad de sujeto, hecho y fundamento; sanción UE previa se considera para graduar en el supuesto del apartado 2. |
+
+| Prescripción supletoria | Infracción | Sanción |
 |---|---|---|
-| Muy grave | 3 años | 3 años |
-| Grave | 2 años | 2 años |
-| Leve | 6 meses | 1 año |
+| Muy grave | **3 años** | **3 años** |
+| Grave | **2 años** | **2 años** |
+| Leve | **6 meses** | **1 año** |
 
-> ⚠️ **¡Foco Examen!:** La retroactividad favorable alcanza sanciones pendientes de cumplimiento; la sanción leve prescribe al año, no a los seis meses.
+Infracción: desde comisión o fin de conducta continuada/permanente; interrumpe el procedimiento sancionador. Sanción: desde día siguiente a ejecutabilidad o expiración del plazo de recurso; interrumpe el procedimiento de ejecución. Ambos requieren conocimiento del interesado; paralización no imputable de **más de un mes** reanuda el cómputo en los términos del art. 30. Alzada desestimada por silencio: día siguiente al vencimiento del plazo legal de resolución.
+
+> ⚠️ **¡Foco Examen!:** Seis meses para infracción leve, un año para sanción leve. Exactamente un mes de paralización no basta. La sanción administrativa nunca implica privación de libertad.
 
 ## Responsabilidad patrimonial (arts. 32–37)
 
-Lesión efectiva, evaluable económicamente e individualizada; funcionamiento normal o anormal, salvo fuerza mayor o deber jurídico de soportar el daño. Anulación de acto no genera automáticamente indemnización. El particular reclama a la Administración; tras indemnizar, esta exige de oficio responsabilidad al personal por dolo, culpa o negligencia graves (36).
+Cotejo BOE **02/12/2026**.
+
+| Artículo | Clave de examen |
+|---|---|
+| 32 | Daño efectivo, evaluable e individualizado; funcionamiento normal o anormal. Fuerza mayor y deber jurídico de soportar excluyen indemnización. Anulación no genera derecho automático. |
+| 33 | Actuación conjunta: solidaridad frente al particular. Otros supuestos: individualizar; si no es posible, solidaridad. Consulta a otras Administraciones: **15 días**. |
+| 34 | Valoración al día de la lesión; actualización al finalizar por **IGC del INE**, no IPC. Especie o pagos periódicos con interés público, reparación adecuada y acuerdo. |
+| 35 | Relaciones privadas: arts. 32 y siguientes. |
+| 36 | Reclamar a la **Administración**. Acción de regreso obligatoria tras indemnizar por dolo, culpa o negligencia graves, con procedimiento. |
+| 37 | Penal no suspende patrimonial salvo determinación penal de hechos necesaria. |
+
+Art. 36.4: **15 días** alegaciones, **15** pruebas, **10** audiencia, **5** propuesta, **5** resolución. Agota vía administrativa.
+
+Estado legislador: art. 32.4 inconstitucionalidad; art. 32.5 Derecho UE. El texto del art. 34.1 prevé **5 años** anteriores a publicación, salvo sentencia distinta, pero [STJUE 28/06/2022 C-278/20](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62020CJ0278) impide tratar como absolutos ese límite y determinadas exigencias de sentencia previa, recurso y comienzo de prescripción respecto de infracciones UE. Distinguir literalidad y aplicación efectiva; ver manual.
+
+> ⚠️ **¡Foco Examen!:** Reclamación directa a la Administración, no al funcionario. El funcionamiento normal también puede dar lugar a indemnización. Memoriza 15–15–10–5–5 para la acción de regreso.
 
 ## Funcionamiento electrónico (arts. 38–46 bis)
 
-Sede (38): dirección electrónica con responsabilidad del titular sobre integridad, veracidad y actualización. Portal (39): acceso a información y, en su caso, sede. Actuación automatizada (41): sin intervención directa de empleado público; órgano responsable a efectos de impugnación. Firma automatizada (42): sello electrónico o código seguro de verificación. Archivo electrónico (46): salvo imposibilidad.
+Cotejo BOE **02/12/2026**.
+
+| Artículo | Clave de examen |
+|---|---|
+| 38 | Sede: titular responsable de integridad, veracidad y actualización. Certificado de autenticación web o equivalente. |
+| 39 | Portal: acceso a información y, en su caso, sede. |
+| 40 | Identificación por sello institucional; listado público de sellos. Información propia del portal identifica a la Administración. |
+| 41 | Automatización sin intervención directa de empleado. Órganos técnicos y responsable de impugnaciones fijados previamente. |
+| 42 | Sello o CSV, comprobable en la sede correspondiente. |
+| 43 | Firma del titular del órgano o empleado; por seguridad pública, posible identificación únicamente profesional. |
+| 44.2 | Misma Administración: ella determina condiciones y garantías. |
+| 44.3 | Distintas Administraciones: convenio. Seguridad y protección de datos siempre (44.4). |
+| 45 | Para interoperabilidad, posible superposición de sello, no obligación general. |
+| 46 | Archivo electrónico salvo imposibilidad; formato alternativo si conserva identidad e integridad. |
+| 46 bis | UE: censo, padrones, población, datos fiscales propios/cedidos y usuarios SNS. Transferencias excepcionales por adecuación de Comisión Europea u obligaciones internacionales de España. |
+
+> ⚠️ **¡Foco Examen!:** No confundir 44.2 con 44.3; sede con portal; sello con firma personal; UE con España. El art. 46 bis no abarca indiscriminadamente todos los datos administrativos.
 
 ## Convenios (arts. 47–53)
 
-Convenio: acuerdo con efectos jurídicos para fin común; no puede tener prestaciones propias de contratos. Perfección por consentimiento (48). Convenios estatales: inscripción en cinco días hábiles desde formalización y publicación BOE en diez días hábiles. Vigencia ordinaria máxima de cuatro años salvo norma que prevea plazo superior; prórroga unánime hasta cuatro años adicionales (49). Remisión al órgano de fiscalización en tres meses si compromisos económicos superiores a 600.000 euros (53).
+Cotejo BOE **02/12/2026**.
 
-> ⚠️ **¡Foco Examen!:** Cuatro años no es un máximo absoluto; exactamente 600.000 euros no supera el umbral del artículo 53.
+| Artículo | Clave de examen |
+|---|---|
+| 47 | Fin común, efectos jurídicos; excluir protocolos sin compromisos exigibles y prestaciones contractuales. |
+| 48 | No cede titularidad competencial; consentimiento perfecciona; inscripción estatal **5 días hábiles**, publicación BOE **10 días hábiles**, desde formalización. |
+| 49 | Modificación: unanimidad si no hay régimen expreso. Vigencia **4 años** salvo norma superior en duración; prórroga unánime previa de hasta **4 años adicionales**. |
+| 50 | Memoria justificativa; informes y autorización estatales **7 días hábiles** desde solicitud; incorporar antes de perfeccionar si preceptivos. |
+| 51 | Extinción por cumplimiento o resolución; vencimiento sin prórroga, unanimidad, incumplimiento, nulidad judicial u otra causa. |
+| 52 | Liquidación; compensar diferencias sin superar compromisos; continuación acordada con plazo improrrogable. |
+| 53 | Compromisos superiores a **600.000 €**: remisión electrónica en **3 meses** desde suscripción al Tribunal de Cuentas u órgano autonómico equivalente. |
+
+**STC 132/2018, FJ 8.b:** los incisos mensuales del art. 52.2 no son aplicables a convenios de Administraciones autonómicas, locales y sus entidades vinculadas en los términos del fallo. No quedaron anulados; el resto de la liquidación conserva su alcance.
+
+> ⚠️ **¡Foco Examen!:** Perfección por consentimiento no equivale a eficacia estatal. 5–10–7 días hábiles y 3 meses son plazos de trámites distintos. Exactamente 600.000 euros no supera el umbral del art. 53.
 
 ## Recuperación activa
 
@@ -55,4 +130,4 @@ Convenio: acuerdo con efectos jurídicos para fin común; no puede tener prestac
 3. ¿Qué órgano debe identificarse en actuación automatizada? El responsable a efectos de impugnación, además de los responsables técnicos previstos en el art. 41.
 4. ¿Qué mayoría permite prorrogar un convenio? Unanimidad (49).
 
-[Manual](tema-03-manual.md) · [BOE consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566)
+[Manual](tema-03-manual.md) · [Test temático](tema-03-test.html) · [BOE consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566)

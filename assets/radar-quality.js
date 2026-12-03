@@ -76,8 +76,16 @@ export function evaluateReviewedAdmission(requirements,{complete=false}={}){
 }
 export function normalizeOpportunity(o,asOf){
  const title=clean(o.title);
- const navigationOnly=o.source==='DIRECT'&&/^(?:contrataci[oó]n(?:\s+p[uú]blica)?|selecci[oó]n(?:\s+de\s+personal)?|personal|recursos\s+humanos)$/i.test(title);
- const phaseFollowup=followup.test(title)||amendNotice.test(title)||existingBagStatus.test(title)||/\b(?:composici[oó]n\s+de\s+(?:la\s+)?(?:ampliaci[oó]n\s+de\s+)?bolsa|bolsa\s+[uú]nica\s+provisional|exclusi[oó]n\s+temporal\s+o\s+alta\s+de\s+la\s+bolsa)\b/i.test(title);
+ // A subscription link is navigation, not a call. Restrict to the observed official RSS endpoint.
+ const madridSubscription=o.source==='DIRECT'&&/^https:\/\/sede\.comunidad\.madrid\/bolsa-empleo\/feed\/?(?:\?[^#]*)?$/i.test(o.officialUrl||'')&&/^suscribirse\s+a\s+bolsa\s+de\s+empleo$/i.test(title);
+ const navigationOnly=madridSubscription||(o.source==='DIRECT'&&/^(?:contrataci[oó]n(?:\s+p[uú]blica)?|selecci[oó]n(?:\s+de\s+personal)?|personal|recursos\s+humanos)$/i.test(title));
+ // Madrid's permanent labour pools: Block I derives from previous selection;
+ // Block II may admit new applicants. Keep Block I visible as follow-up,
+ // not an inscribable new opportunity. Restrict to the exact official host
+ // and explicit title; never infer a closure date or merge different pools.
+ // https://www.comunidad.madrid/empleo/bolsas-unicas-permanentemente-abiertas
+ const madridFirstBlock=o.source==='DIRECT'&&/^https:\/\/sede\.comunidad\.madrid\/oferta-empleo\/[a-z0-9-]+(?:\?[^#]*)?$/i.test(o.officialUrl||'')&&/^Bolsa de trabajo\b.*\bBloque I\s*$/i.test(title);
+ const phaseFollowup=madridFirstBlock||followup.test(title)||amendNotice.test(title)||existingBagStatus.test(title)||/\b(?:composici[oó]n\s+de\s+(?:la\s+)?(?:ampliaci[oó]n\s+de\s+)?bolsa|bolsa\s+[uú]nica\s+provisional|exclusi[oó]n\s+temporal\s+o\s+alta\s+de\s+la\s+bolsa)\b/i.test(title);
  const role=clean(o.position)||rawRole(title);
  const knownRole=!!role && roleNames.test(role);
  const officialUrl=/^https:\/\//i.test(o.officialUrl||'')?o.officialUrl:null;

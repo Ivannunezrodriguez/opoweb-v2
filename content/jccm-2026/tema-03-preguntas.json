@@ -13,8 +13,8 @@
         "Seis meses"
       ],
       "correcta": 1,
-      "justificacion": "El plazo supletorio para infracciones graves es de dos años; para muy graves, tres años, y para leves, seis meses.",
-      "trampa": "No aplicar el régimen supletorio si existe plazo sectorial.",
+      "justificacion": "A falta de plazo sectorial, la infracción grave prescribe a los dos años (art. 30.1).",
+      "trampa": "La regla supletoria no desplaza la ley sectorial.",
       "referencia": "Ley 40/2015, art. 30.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a30",
@@ -22,7 +22,7 @@
         "apartado": "30.1"
       },
       "activa": true,
-      "cotejo": "Precisión editorial 30/11/2026; pendiente cotejo integral con BOE."
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Potestad sancionadora."
     },
     {
       "id": "JCCM-C2-T03-02",
@@ -35,8 +35,8 @@
         "Tres años"
       ],
       "correcta": 2,
-      "justificacion": "La sanción por infracción leve prescribe al año; no debe confundirse con los seis meses de prescripción de la propia infracción.",
-      "trampa": "La infracción leve prescribe a los seis meses.",
+      "justificacion": "La sanción por infracción leve prescribe al año; la propia infracción leve, a los seis meses (art. 30.1).",
+      "trampa": "No intercambiar ambos plazos.",
       "referencia": "Ley 40/2015, art. 30.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a30",
@@ -44,7 +44,7 @@
         "apartado": "30.1"
       },
       "activa": true,
-      "cotejo": "Precisión editorial 30/11/2026; pendiente cotejo integral con BOE."
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Potestad sancionadora."
     },
     {
       "id": "JCCM-C2-T03-03",
@@ -57,8 +57,8 @@
         "Al comenzar el año siguiente"
       ],
       "correcta": 0,
-      "justificacion": "Se cuenta desde el fin de la conducta infractora.",
-      "trampa": "Distinguir infracción instantánea y permanente.",
+      "justificacion": "En infracciones permanentes o continuadas se cuenta desde la finalización de la conducta (art. 30.2).",
+      "trampa": "Una infracción instantánea se cuenta desde el día de comisión.",
       "referencia": "Ley 40/2015, art. 30.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a30",
@@ -66,7 +66,7 @@
         "apartado": "30.2"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; bloque parcial"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Potestad sancionadora."
     },
     {
       "id": "JCCM-C2-T03-04",
@@ -75,12 +75,12 @@
       "opciones": [
         "Diez días",
         "Quince días",
-        "Exactamente una semana",
+        "Exactamente un mes",
         "Más de un mes"
       ],
       "correcta": 3,
-      "justificacion": "El plazo se reinicia si el expediente sancionador permanece paralizado durante más de un mes por causa no imputable al presunto responsable.",
-      "trampa": "La ley exige más de un mes.",
+      "justificacion": "El art. 30.2 exige paralización superior a un mes por causa no imputable al presunto responsable.",
+      "trampa": "Exactamente un mes no es más de un mes.",
       "referencia": "Ley 40/2015, art. 30.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a30",
@@ -88,7 +88,7 @@
         "apartado": "30.2"
       },
       "activa": true,
-      "cotejo": "Precisión editorial 30/11/2026; pendiente cotejo integral con BOE."
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Potestad sancionadora."
     },
     {
       "id": "JCCM-C2-T03-05",
@@ -101,8 +101,8 @@
         "Una solicitud de información"
       ],
       "correcta": 0,
-      "justificacion": "La iniciación del procedimiento de ejecución con conocimiento del interesado interrumpe la prescripción de la sanción. El plazo vuelve a transcurrir si aquel permanece paralizado más de un mes por causa no imputable al infractor.",
-      "trampa": "No confundir ejecución de sanción con procedimiento para imponerla.",
+      "justificacion": "La iniciación conocida del procedimiento de ejecución interrumpe la prescripción de la sanción; si se paraliza más de un mes por causa no imputable al infractor, el plazo vuelve a transcurrir (art. 30.3).",
+      "trampa": "No confundir con la interrupción de la prescripción de la infracción.",
       "referencia": "Ley 40/2015, art. 30.3",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a30",
@@ -110,7 +110,7 @@
         "apartado": "30.3"
       },
       "activa": true,
-      "cotejo": "Precisión editorial 30/11/2026; pendiente cotejo integral con BOE."
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Potestad sancionadora."
     },
     {
       "id": "JCCM-C2-T03-06",
@@ -123,8 +123,8 @@
         "Solo con autorización administrativa"
       ],
       "correcta": 2,
-      "justificacion": "La prohibición alcanza la privación directa y subsidiaria.",
-      "trampa": "No confundir sanción administrativa con pena judicial.",
+      "justificacion": "La prohibición alcanza la privación directa y subsidiaria, tanto en sanciones pecuniarias como no pecuniarias.",
+      "trampa": "No hay excepción administrativa por gravedad ni impago.",
       "referencia": "Ley 40/2015, art. 29.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a29",
@@ -132,7 +132,7 @@
         "apartado": "29.1"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; bloque parcial"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Potestad sancionadora."
     },
     {
       "id": "JCCM-C2-T03-07",
@@ -145,8 +145,8 @@
         "Cinco años"
       ],
       "correcta": 1,
-      "justificacion": "Se exige más de una infracción de la misma naturaleza en un año, declarada por resolución firme en vía administrativa.",
-      "trampa": "No basta una denuncia previa.",
+      "justificacion": "Reincidencia: más de una infracción de la misma naturaleza en un año, declarada por resolución firme en vía administrativa.",
+      "trampa": "Una denuncia previa o una resolución no firme no satisface el criterio.",
       "referencia": "Ley 40/2015, art. 29.3.d",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a29",
@@ -154,7 +154,7 @@
         "apartado": "29.3.d"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; bloque parcial"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Potestad sancionadora."
     },
     {
       "id": "JCCM-C2-T03-08",
@@ -167,8 +167,8 @@
         "Únicamente la de la infracción más grave"
       ],
       "correcta": 3,
-      "justificacion": "Se impone la sanción de la infracción más grave.",
-      "trampa": "La relación de necesidad es determinante.",
+      "justificacion": "Cuando cometer una infracción conlleva necesariamente otra u otras, solo procede la sanción de la más grave (art. 29.5).",
+      "trampa": "La regla no supone que todas las infracciones distintas se absorban siempre.",
       "referencia": "Ley 40/2015, art. 29.5",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a29",
@@ -176,7 +176,7 @@
         "apartado": "29.5"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; bloque parcial"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Potestad sancionadora."
     },
     {
       "id": "JCCM-C2-T03-09",
@@ -189,8 +189,8 @@
         "Órgano y fecha"
       ],
       "correcta": 0,
-      "justificacion": "Deben coincidir los tres elementos.",
-      "trampa": "La coincidencia del hecho por sí sola no basta.",
+      "justificacion": "La prohibición exige coincidencia de sujeto, hecho y fundamento (art. 31.1).",
+      "trampa": "El hecho coincidente por sí solo no basta; distinguir el supuesto de sanción europea del apartado 2.",
       "referencia": "Ley 40/2015, art. 31.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a31",
@@ -198,7 +198,7 @@
         "apartado": "31.1"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; bloque parcial"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Potestad sancionadora."
     },
     {
       "id": "JCCM-C2-T03-10",
@@ -211,8 +211,8 @@
         "Responsabilidad penal automática"
       ],
       "correcta": 1,
-      "justificacion": "La anulación no basta para generar indemnización.",
-      "trampa": "Deben cumplirse los requisitos de responsabilidad.",
+      "justificacion": "La anulación de actos o disposiciones en vía administrativa o contenciosa no genera por sí sola el derecho a indemnización (32.1).",
+      "trampa": "Deben concurrir daño indemnizable y restantes requisitos, incluida causalidad.",
       "referencia": "Ley 40/2015, art. 32.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a32",
@@ -220,7 +220,7 @@
         "apartado": "32.1"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; bloque parcial"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Responsabilidad patrimonial."
     },
     {
       "id": "JCCM-C2-T03-11",
@@ -233,8 +233,8 @@
         "General e indeterminado"
       ],
       "correcta": 2,
-      "justificacion": "Se exigen los tres requisitos conjuntamente.",
-      "trampa": "No basta una expectativa de daño.",
+      "justificacion": "El daño debe ser efectivo, evaluable económicamente e individualizado respecto de una persona o grupo (32.2).",
+      "trampa": "Una mera expectativa hipotética no satisface el requisito de efectividad.",
       "referencia": "Ley 40/2015, art. 32.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a32",
@@ -242,7 +242,7 @@
         "apartado": "32.2"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; bloque parcial"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Responsabilidad patrimonial."
     },
     {
       "id": "JCCM-C2-T03-12",
@@ -255,8 +255,8 @@
         "Fuerza mayor"
       ],
       "correcta": 3,
-      "justificacion": "La fuerza mayor excluye la responsabilidad; también quedan fuera los daños que exista deber jurídico de soportar.",
-      "trampa": "El funcionamiento normal también puede generar responsabilidad.",
+      "justificacion": "La fuerza mayor excluye indemnización, al igual que el deber jurídico de soportar el daño (32.1).",
+      "trampa": "El funcionamiento normal no excluye la responsabilidad.",
       "referencia": "Ley 40/2015, art. 32.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a32",
@@ -264,7 +264,7 @@
         "apartado": "32.1"
       },
       "activa": true,
-      "cotejo": "Revisión focal de precisión editorial 30/11/2026; pendiente cotejo integral."
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Responsabilidad patrimonial."
     },
     {
       "id": "JCCM-C2-T03-13",
@@ -277,8 +277,8 @@
         "El régimen de las entidades locales"
       ],
       "correcta": 0,
-      "justificacion": "La normativa universitaria específica tiene aplicación preferente.",
-      "trampa": "Pertenecer al sector público institucional no implica aplicación íntegra de la ley.",
+      "justificacion": "La normativa universitaria específica prevalece; la Ley 40/2015 se aplica supletoriamente.",
+      "trampa": "No confundir pertenencia al sector institucional con la enumeración del art. 2.3.",
       "referencia": "Ley 40/2015, art. 2.2.c",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a2",
@@ -286,7 +286,7 @@
         "apartado": "2.2.c"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; cotejo parcial"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Disposiciones generales."
     },
     {
       "id": "JCCM-C2-T03-14",
@@ -299,8 +299,8 @@
         "Una empresa contratista"
       ],
       "correcta": 2,
-      "justificacion": "Los organismos públicos del artículo 2.2.a quedan comprendidos.",
-      "trampa": "Sector público institucional y Administración Pública no son categorías equivalentes.",
+      "justificacion": "El art. 2.3 incluye AGE, Administraciones autonómicas, entidades locales y organismos públicos y entidades de derecho público vinculados o dependientes del art. 2.2.a.",
+      "trampa": "Una entidad privada vinculada no adquiere por ello la condición del art. 2.3.",
       "referencia": "Ley 40/2015, art. 2.3",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a2",
@@ -308,7 +308,7 @@
         "apartado": "2.3"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; cotejo parcial"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Disposiciones generales."
     },
     {
       "id": "JCCM-C2-T03-15",
@@ -321,8 +321,8 @@
         "Una por competencia"
       ],
       "correcta": 1,
-      "justificacion": "La personalidad es única para cada Administración.",
-      "trampa": "Un órgano no equivale necesariamente a una persona jurídica.",
+      "justificacion": "Cada Administración del art. 2 tiene personalidad jurídica única para cumplir sus fines.",
+      "trampa": "No hay una personalidad jurídica distinta por órgano, expediente o competencia.",
       "referencia": "Ley 40/2015, art. 3.4",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a3",
@@ -330,7 +330,7 @@
         "apartado": "3.4"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; cotejo parcial"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Disposiciones generales."
     },
     {
       "id": "JCCM-C2-T03-16",
@@ -343,8 +343,8 @@
         "Eficiencia"
       ],
       "correcta": 3,
-      "justificacion": "La eficiencia se refiere a la asignación y utilización de los recursos públicos; la eficacia al cumplimiento de objetivos.",
-      "trampa": "Diferenciar eficiencia y eficacia en el logro de objetivos.",
+      "justificacion": "El art. 3.1.j asocia eficiencia con asignación y utilización de recursos; el art. 3.1.h vincula eficacia con cumplimiento de objetivos.",
+      "trampa": "Eficacia: objetivos. Eficiencia: recursos.",
       "referencia": "Ley 40/2015, art. 3.1.j",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a3",
@@ -352,7 +352,7 @@
         "apartado": "3.1.j"
       },
       "activa": true,
-      "cotejo": "Revisión focal de precisión editorial 30/11/2026; pendiente cotejo integral."
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Disposiciones generales."
     },
     {
       "id": "JCCM-C2-T03-17",
@@ -365,8 +365,8 @@
         "La que no requiera motivación"
       ],
       "correcta": 0,
-      "justificacion": "La intervención debe ser proporcionada, necesaria y justificada.",
-      "trampa": "La conveniencia administrativa no sustituye la proporcionalidad.",
+      "justificacion": "El art. 4.1 exige proporcionalidad, medida menos restrictiva, motivar la necesidad y justificar la adecuación al fin; prohíbe diferencias discriminatorias.",
+      "trampa": "No basta la conveniencia administrativa; también se evalúan periódicamente efectos y resultados.",
       "referencia": "Ley 40/2015, art. 4.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a4",
@@ -374,7 +374,7 @@
         "apartado": "4.1"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; cotejo parcial"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Disposiciones generales."
     },
     {
       "id": "JCCM-C2-T03-18",
@@ -387,8 +387,8 @@
         "Comparecencia personal"
       ],
       "correcta": 1,
-      "justificacion": "La relación electrónica debe garantizar seguridad, interoperabilidad y protección de datos.",
-      "trampa": "No trasladar a las relaciones entre Administraciones la libertad de elección de canal del particular.",
+      "justificacion": "El art. 3.2 obliga a relacionarse por medios electrónicos con garantías de interoperabilidad, seguridad y protección de datos; favorece la prestación conjunta de servicios.",
+      "trampa": "No trasladar a las relaciones interadministrativas la elección de canal de determinados particulares.",
       "referencia": "Ley 40/2015, art. 3.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a3",
@@ -396,7 +396,7 @@
         "apartado": "3.2"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; cotejo parcial"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Disposiciones generales."
     },
     {
       "id": "JCCM-C2-T03-19",
@@ -409,8 +409,8 @@
         "Optativa"
       ],
       "correcta": 2,
-      "justificacion": "La competencia es irrenunciable; su ejercicio puede delegarse o avocarse en los términos legales, sin confundir ejercicio y titularidad.",
-      "trampa": "Delegar el ejercicio no supone renunciar a la titularidad.",
+      "justificacion": "El art. 8.1 declara irrenunciable la competencia; delegación y avocación afectan a su ejercicio en los términos legales.",
+      "trampa": "No confundir titularidad y ejercicio.",
       "referencia": "Ley 40/2015, art. 8.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a8",
@@ -418,7 +418,7 @@
         "apartado": "8.1"
       },
       "activa": true,
-      "cotejo": "Cotejo focal de enunciado, alternativas y clave con BOE consolidado (01/12/2026, redacción 02/08/2024)."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-20",
@@ -431,8 +431,8 @@
         "Delegación de firma"
       ],
       "correcta": 3,
-      "justificacion": "La delegación de firma no altera la competencia del órgano delegante (art. 12.2).",
-      "trampa": "Distinguir desconcentración y delegación.",
+      "justificacion": "El art. 12.2 establece que la delegación de firma no altera la competencia del delegante.",
+      "trampa": "La desconcentración puede modificar titularidad.",
       "referencia": "Ley 40/2015, arts. 8.1 y 12.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a12",
@@ -440,7 +440,7 @@
         "apartado": "12.2"
       },
       "activa": true,
-      "cotejo": "Precisión editorial 30/11/2026; pendiente cotejo integral con BOE."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-21",
@@ -453,8 +453,8 @@
         "En cualquier empresa contratista"
       ],
       "correcta": 0,
-      "justificacion": "La desconcentración puede afectar tanto a la titularidad como al ejercicio; exige dependencia jerárquica y los requisitos de la norma atributiva.",
-      "trampa": "No confundir con delegación entre órganos sin dependencia jerárquica.",
+      "justificacion": "La desconcentración exige órganos jerárquicamente dependientes y requisitos de la norma atributiva (8.2).",
+      "trampa": "Delegación no requiere siempre dependencia jerárquica.",
       "referencia": "Ley 40/2015, art. 8.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a8",
@@ -462,7 +462,7 @@
         "apartado": "8.2"
       },
       "activa": true,
-      "cotejo": "Cotejo focal de enunciado, alternativas y clave con BOE consolidado (01/12/2026, redacción 02/08/2024)."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-22",
@@ -475,8 +475,8 @@
         "El secretario del órgano"
       ],
       "correcta": 1,
-      "justificacion": "Si solo existe un órgano inferior competente por materia y territorio, este instruye y resuelve; si concurren varios, corresponde al superior jerárquico común.",
-      "trampa": "No se elige por antigüedad.",
+      "justificacion": "Si hay varios inferiores competentes por materia y territorio, instruye y resuelve el superior jerárquico común (8.3).",
+      "trampa": "Si solo hay uno, corresponde a ese órgano inferior.",
       "referencia": "Ley 40/2015, art. 8.3",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a8",
@@ -484,7 +484,7 @@
         "apartado": "8.3"
       },
       "activa": true,
-      "cotejo": "Cotejo focal de enunciado, alternativas y clave con BOE consolidado (01/12/2026, redacción 02/08/2024)."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-23",
@@ -497,8 +497,8 @@
         "Solo mediante reforma constitucional"
       ],
       "correcta": 2,
-      "justificacion": "La delegación afecta al ejercicio, no a la titularidad. En la AGE se exigen además las aprobaciones previas previstas en el artículo 9.1.",
-      "trampa": "Distinguir delegación y desconcentración.",
+      "justificacion": "El art. 9.1 permite delegar en órgano de la misma Administración sin dependencia jerárquica; en AGE rigen aprobaciones específicas.",
+      "trampa": "No confundir con desconcentración.",
       "referencia": "Ley 40/2015, art. 9.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a9",
@@ -506,7 +506,7 @@
         "apartado": "9.1"
       },
       "activa": true,
-      "cotejo": "Cotejo focal de enunciado, alternativas y clave con BOE consolidado (01/12/2026, redacción 02/08/2024)."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-24",
@@ -519,8 +519,8 @@
         "Un miembro o una persona al servicio de la Administración correspondiente"
       ],
       "correcta": 3,
-      "justificacion": "No es imprescindible pertenecer al órgano.",
-      "trampa": "La condición de miembro no es universal.",
+      "justificacion": "El secretario puede ser miembro o persona al servicio de la Administración correspondiente (16.1).",
+      "trampa": "No tiene que ser ajeno al órgano.",
       "referencia": "Ley 40/2015, art. 16.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a16",
@@ -528,7 +528,7 @@
         "apartado": "16.1"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; cotejo parcial"
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-25",
@@ -541,8 +541,8 @@
         "Al interesado"
       ],
       "correcta": 0,
-      "justificacion": "La secretaría certifica las actuaciones y controla su legalidad formal y material, además de garantizar las reglas de constitución y adopción de acuerdos.",
-      "trampa": "No confundir presidir con certificar.",
+      "justificacion": "La secretaría certifica, vela por legalidad formal y material y garantiza constitución y acuerdos (16.2).",
+      "trampa": "Presidir no es certificar.",
       "referencia": "Ley 40/2015, art. 16.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a16",
@@ -550,7 +550,7 @@
         "apartado": "16.2"
       },
       "activa": true,
-      "cotejo": "Cotejo focal de enunciado, alternativas y clave con BOE consolidado (01/12/2026, redacción 02/08/2024)."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-26",
@@ -563,8 +563,8 @@
         "Solo si todos están en el mismo edificio"
       ],
       "correcta": 1,
-      "justificacion": "La modalidad a distancia está admitida con garantías legales.",
-      "trampa": "La excepción debe ser expresa y excepcional.",
+      "justificacion": "El art. 17.1 permite sesiones a distancia con garantías, salvo excepción expresa del reglamento interno.",
+      "trampa": "No se limita a emergencias.",
       "referencia": "Ley 40/2015, art. 17.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a17",
@@ -572,7 +572,7 @@
         "apartado": "17.1"
       },
       "activa": true,
-      "cotejo": "Revisión focal de precisión editorial 30/11/2026; pendiente cotejo integral."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-27",
@@ -585,8 +585,8 @@
         "Solo el presidente"
       ],
       "correcta": 2,
-      "justificacion": "La regla general exige presidencia, secretaría y al menos la mitad, sin perjuicio de excepciones del propio artículo.",
-      "trampa": "No aplicar automáticamente esta regla a órganos de gobierno excluidos.",
+      "justificacion": "Presidencia y secretaría o suplentes y al menos mitad de miembros (17.2), sin perjuicio de la excepción de portavoces.",
+      "trampa": "No aplicar a órganos de gobierno excluidos por DA 21.",
       "referencia": "Ley 40/2015, art. 17.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a17",
@@ -594,7 +594,7 @@
         "apartado": "17.2"
       },
       "activa": true,
-      "cotejo": "BOE consolidado consultado 26/11/2026; cotejo parcial"
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-28",
@@ -607,8 +607,8 @@
         "Con secretario y todos los miembros o suplentes reunidos y acuerdo de todos sus miembros"
       ],
       "correcta": 3,
-      "justificacion": "La reunión universal exige concurrencia completa y acuerdo de todos los miembros.",
-      "trampa": "No basta alcanzar el quórum ordinario.",
+      "justificacion": "La reunión universal exige secretario y todos los miembros o suplentes, y acuerdo de todos (17.2).",
+      "trampa": "No basta quórum ordinario ni mayoría.",
       "referencia": "Ley 40/2015, art. 17.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a17",
@@ -616,7 +616,7 @@
         "apartado": "17.2"
       },
       "activa": true,
-      "cotejo": "Revisión focal de precisión editorial 30/11/2026; pendiente cotejo integral."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-29",
@@ -629,8 +629,8 @@
         "En ningún medio"
       ],
       "correcta": 0,
-      "justificacion": "La publicación corresponde al boletín estatal, autonómico o provincial según la Administración del delegante y su ámbito territorial; también se publica la revocación.",
-      "trampa": "La publicación depende de la Administración y ámbito territorial.",
+      "justificacion": "Delegación y revocación se publican en boletín estatal, autonómico o provincial correspondiente (9.3).",
+      "trampa": "No basta tablón interno.",
       "referencia": "Ley 40/2015, art. 9.3",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a9",
@@ -638,7 +638,7 @@
         "apartado": "9.3"
       },
       "activa": true,
-      "cotejo": "Cotejo focal BOE consolidado 01/12/2026; enunciado, clave y distractores revisados."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-30",
@@ -651,8 +651,8 @@
         "Al secretario"
       ],
       "correcta": 1,
-      "justificacion": "El acto se atribuye jurídicamente al delegante, aunque lo resuelva el delegado; debe hacerse explícita la delegación en la resolución.",
-      "trampa": "La resolución debe indicar expresamente la delegación.",
+      "justificacion": "La resolución indica delegación y se considera dictada por el delegante (9.4).",
+      "trampa": "El delegado ejerce; el acto se imputa al delegante.",
       "referencia": "Ley 40/2015, art. 9.4",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a9",
@@ -660,7 +660,7 @@
         "apartado": "9.4"
       },
       "activa": true,
-      "cotejo": "Cotejo focal BOE consolidado 01/12/2026; enunciado, clave y distractores revisados."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-31",
@@ -673,8 +673,8 @@
         "Recusación"
       ],
       "correcta": 2,
-      "justificacion": "La avocación permite al superior asumir uno o varios asuntos por razones técnicas, económicas, sociales, jurídicas o territoriales. Si no existe dependencia jerárquica, únicamente puede avocar el delegante.",
-      "trampa": "La avocación exige circunstancias que la hagan conveniente.",
+      "justificacion": "La avocación permite al superior asumir asuntos por razones técnicas, económicas, sociales, jurídicas o territoriales; sin dependencia jerárquica solo avoca delegante (10.1).",
+      "trampa": "Exige acuerdo motivado (10.2).",
       "referencia": "Ley 40/2015, art. 10.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a10",
@@ -682,7 +682,7 @@
         "apartado": "10.1"
       },
       "activa": true,
-      "cotejo": "Cotejo focal BOE consolidado 01/12/2026; enunciado, clave y distractores revisados."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-32",
@@ -695,8 +695,8 @@
         "La titularidad y los elementos sustantivos del ejercicio de la competencia"
       ],
       "correcta": 3,
-      "justificacion": "La encomienda permite realizar actividades materiales o técnicas, pero el encomendante conserva la competencia y debe dictar los actos jurídicos que les den soporte.",
-      "trampa": "El órgano encomendante conserva la responsabilidad de dictar actos jurídicos.",
+      "justificacion": "Encomienda no cede titularidad ni elementos sustantivos; encomendante dicta actos de soporte (11.2).",
+      "trampa": "No convierte actividad material en competencia decisoria.",
       "referencia": "Ley 40/2015, art. 11.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a11",
@@ -704,7 +704,7 @@
         "apartado": "11.2"
       },
       "activa": true,
-      "cotejo": "Revisión focal editorial 30/11/2026; pendiente cotejo integral."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-33",
@@ -717,8 +717,8 @@
         "Sexto"
       ],
       "correcta": 0,
-      "justificacion": "El límite de consanguinidad es cuarto grado y el de afinidad segundo; también se contempla el vínculo matrimonial o equivalente y determinados vínculos con representantes y administradores.",
-      "trampa": "Por afinidad el límite es segundo grado.",
+      "justificacion": "Consanguinidad dentro del cuarto grado y afinidad del segundo; incluye personas enumeradas en 23.2.b.",
+      "trampa": "No intercambiar ambos grados.",
       "referencia": "Ley 40/2015, art. 23.2.b",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a23",
@@ -726,7 +726,7 @@
         "apartado": "23.2.b"
       },
       "activa": true,
-      "cotejo": "Cotejo focal BOE consolidado 01/12/2026; enunciado, clave y distractores revisados."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-34",
@@ -739,8 +739,8 @@
         "Quince días"
       ],
       "correcta": 1,
-      "justificacion": "El superior dispone de tres días para resolver, tras las comprobaciones que estime necesarias. No confundir con el día siguiente, en que el recusado comunica si concurre la causa.",
-      "trampa": "El recusado manifiesta su posición al día siguiente.",
+      "justificacion": "Si niega la causa, superior resuelve en tres días tras comprobaciones oportunas (24.4).",
+      "trampa": "Manifestación del recusado al día siguiente (24.3).",
       "referencia": "Ley 40/2015, art. 24.4",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a24",
@@ -748,7 +748,7 @@
         "apartado": "24.4"
       },
       "activa": true,
-      "cotejo": "Cotejo focal BOE consolidado 01/12/2026; enunciado, clave y distractores revisados."
+      "cotejo": "Cotejo individual con BOE consolidado 02/12/2026; inciso Órganos administrativos."
     },
     {
       "id": "JCCM-C2-T03-35",
@@ -761,8 +761,8 @@
         "Una instrucción técnica"
       ],
       "correcta": 2,
-      "justificacion": "Una norma con rango de ley. Distinguir reconocimiento legal y atribución del ejercicio a órganos.",
-      "trampa": "Distinguir reconocimiento legal y atribución del ejercicio a órganos.",
+      "justificacion": "La potestad se reconoce por norma con rango de ley. La atribución de su ejercicio al órgano puede proceder de disposición legal o reglamentaria (art. 25.1–2).",
+      "trampa": "Distinguir reconocimiento de la potestad de atribución del ejercicio.",
       "referencia": "Ley 40/2015, art. 25.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a25",
@@ -770,7 +770,7 @@
         "apartado": "25.1"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Potestad sancionadora."
     },
     {
       "id": "JCCM-C2-T03-36",
@@ -783,8 +783,8 @@
         "Cuando favorezcan al presunto infractor o infractor"
       ],
       "correcta": 3,
-      "justificacion": "Cuando favorezcan al presunto infractor o infractor. La retroactividad favorable incluye tipificación, sanción y prescripción.",
-      "trampa": "La retroactividad favorable incluye tipificación, sanción y prescripción.",
+      "justificacion": "La norma favorable se aplica retroactivamente a tipificación, sanción y prescripción, incluso a sanciones pendientes de cumplimiento (art. 26.2).",
+      "trampa": "No se limita a una reducción de cuantía.",
       "referencia": "Ley 40/2015, art. 26.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a26",
@@ -792,7 +792,7 @@
         "apartado": "26.2"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Potestad sancionadora."
     },
     {
       "id": "JCCM-C2-T03-37",
@@ -805,8 +805,8 @@
         "Si lo autoriza el instructor"
       ],
       "correcta": 0,
-      "justificacion": "No. La tipicidad excluye la analogía.",
-      "trampa": "La tipicidad excluye la analogía.",
+      "justificacion": "El art. 27.4 excluye la aplicación analógica de las normas definidoras de infracciones y sanciones.",
+      "trampa": "No existe excepción por levedad ni autorización del instructor.",
       "referencia": "Ley 40/2015, art. 27.4",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a27",
@@ -814,7 +814,7 @@
         "apartado": "27.4"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Potestad sancionadora."
     },
     {
       "id": "JCCM-C2-T03-38",
@@ -827,8 +827,8 @@
         "Ninguna"
       ],
       "correcta": 1,
-      "justificacion": "Solidaria. El instrumento regulador puede distribuir internamente la responsabilidad.",
-      "trampa": "El instrumento regulador puede distribuir internamente la responsabilidad.",
+      "justificacion": "La actuación conjunta genera solidaridad frente al particular, aunque el instrumento regulador distribuya internamente la responsabilidad (33.1).",
+      "trampa": "Distinguir reparto interno y responsabilidad externa.",
       "referencia": "Ley 40/2015, art. 33.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a33",
@@ -836,7 +836,7 @@
         "apartado": "33.1"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Responsabilidad patrimonial."
     },
     {
       "id": "JCCM-C2-T03-39",
@@ -849,8 +849,8 @@
         "Individual por sorteo"
       ],
       "correcta": 2,
-      "justificacion": "Solidario. Se atiende primero a competencia, interés público e intensidad de intervención.",
-      "trampa": "Se atiende primero a competencia, interés público e intensidad de intervención.",
+      "justificacion": "En otros supuestos se individualiza por competencia, interés público tutelado e intensidad de intervención. Si no es posible, solidaridad (33.2).",
+      "trampa": "No aplicar automáticamente la regla de actuación conjunta a toda concurrencia.",
       "referencia": "Ley 40/2015, art. 33.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a33",
@@ -858,7 +858,7 @@
         "apartado": "33.2"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Responsabilidad patrimonial."
     },
     {
       "id": "JCCM-C2-T03-40",
@@ -871,8 +871,8 @@
         "Baremos de seguros obligatorios y Seguridad Social"
       ],
       "correcta": 3,
-      "justificacion": "Baremos de seguros obligatorios y Seguridad Social. Son referencias de valoración, no una cuantía automática.",
-      "trampa": "Son referencias de valoración, no una cuantía automática.",
+      "justificacion": "En muerte o lesiones corporales se pueden emplear como referencia los baremos de seguros obligatorios y Seguridad Social (34.2).",
+      "trampa": "Son referencias posibles, no una tarifa automática ni exclusiva.",
       "referencia": "Ley 40/2015, art. 34.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a34",
@@ -880,7 +880,7 @@
         "apartado": "34.2"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Responsabilidad patrimonial."
     },
     {
       "id": "JCCM-C2-T03-41",
@@ -893,8 +893,8 @@
         "Al cierre del ejercicio presupuestario"
       ],
       "correcta": 0,
-      "justificacion": "La cuantía se calcula al producirse la lesión y se actualiza hasta finalizar el procedimiento mediante el Índice de Garantía de la Competitividad del INE; pueden proceder intereses por demora en el pago.",
-      "trampa": "Se actualiza hasta la terminación del procedimiento conforme al índice legal.",
+      "justificacion": "Se valora al día efectivo de la lesión y actualiza al finalizar el procedimiento por IGC fijado por el INE. Pueden devengarse intereses por demora en el pago (34.3).",
+      "trampa": "IGC, no IPC; fecha de lesión distinta de fecha de actualización.",
       "referencia": "Ley 40/2015, art. 34.3",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a34",
@@ -902,7 +902,7 @@
         "apartado": "34.3"
       },
       "activa": true,
-      "cotejo": "Revisión focal editorial 30/11/2026; pendiente cotejo integral."
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Responsabilidad patrimonial."
     },
     {
       "id": "JCCM-C2-T03-42",
@@ -915,8 +915,8 @@
         "Solo por sentencia penal"
       ],
       "correcta": 1,
-      "justificacion": "Cabe compensación en especie o pagos periódicos cuando sean más adecuados para reparar el daño, convengan al interés público y exista acuerdo con el interesado.",
-      "trampa": "También cabe pago periódico cuando resulte adecuado.",
+      "justificacion": "Cabe compensación en especie o abonos periódicos si mejoran la reparación, convienen al interés público y hay acuerdo con el interesado (34.4).",
+      "trampa": "No cabe sustitución unilateral en virtud de este apartado.",
       "referencia": "Ley 40/2015, art. 34.4",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a34",
@@ -924,7 +924,7 @@
         "apartado": "34.4"
       },
       "activa": true,
-      "cotejo": "Revisión focal editorial 30/11/2026; pendiente cotejo integral."
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Responsabilidad patrimonial."
     },
     {
       "id": "JCCM-C2-T03-43",
@@ -937,8 +937,8 @@
         "Al órgano judicial penal siempre"
       ],
       "correcta": 2,
-      "justificacion": "A la Administración correspondiente. La acción de regreso es posterior y tiene requisitos propios.",
-      "trampa": "La acción de regreso es posterior y tiene requisitos propios.",
+      "justificacion": "El particular reclama directamente a la Administración correspondiente (36.1). La exigencia al personal se tramita posteriormente conforme al apartado 2.",
+      "trampa": "No trasladar al particular la acción administrativa de regreso.",
       "referencia": "Ley 40/2015, art. 36.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a36",
@@ -946,7 +946,7 @@
         "apartado": "36.1"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Responsabilidad patrimonial."
     },
     {
       "id": "JCCM-C2-T03-44",
@@ -959,8 +959,8 @@
         "Si hubo dolo o culpa o negligencia graves"
       ],
       "correcta": 3,
-      "justificacion": "Si hubo dolo o culpa o negligencia graves. Se instruye el procedimiento correspondiente.",
-      "trampa": "Se instruye el procedimiento correspondiente.",
+      "justificacion": "Tras indemnizar, la Administración exige de oficio responsabilidad por dolo, culpa o negligencia graves, previa instrucción del procedimiento (36.2).",
+      "trampa": "No basta un error leve; no es una facultad discrecional cuando concurren los requisitos.",
       "referencia": "Ley 40/2015, art. 36.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a36",
@@ -968,7 +968,7 @@
         "apartado": "36.2"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Responsabilidad patrimonial."
     },
     {
       "id": "JCCM-C2-T03-45",
@@ -981,8 +981,8 @@
         "Ninguna"
       ],
       "correcta": 0,
-      "justificacion": "Integridad, veracidad y actualización de la información y servicios. Corresponde al titular de la sede.",
-      "trampa": "Corresponde al titular de la sede.",
+      "justificacion": "El titular de la sede responde de la integridad, veracidad y actualización de información y servicios accesibles a través de ella (38.2).",
+      "trampa": "No atribuir la responsabilidad al proveedor tecnológico por el mero alojamiento.",
       "referencia": "Ley 40/2015, art. 38.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a38",
@@ -990,7 +990,7 @@
         "apartado": "38.2"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Funcionamiento electrónico."
     },
     {
       "id": "JCCM-C2-T03-46",
@@ -1003,8 +1003,8 @@
         "Un registro exclusivamente interno"
       ],
       "correcta": 1,
-      "justificacion": "Un punto de acceso electrónico de titularidad pública a información y, en su caso, a la sede. Portal y sede no son necesariamente lo mismo.",
-      "trampa": "Portal y sede no son necesariamente lo mismo.",
+      "justificacion": "El portal es el punto de acceso electrónico de titularidad pública a la información publicada y, cuando proceda, a la sede correspondiente (39).",
+      "trampa": "No toda página informativa es una sede electrónica.",
       "referencia": "Ley 40/2015, art. 39",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a39",
@@ -1012,7 +1012,7 @@
         "apartado": "39"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Funcionamiento electrónico."
     },
     {
       "id": "JCCM-C2-T03-47",
@@ -1025,8 +1025,8 @@
         "Por contraseña pública"
       ],
       "correcta": 2,
-      "justificacion": "Mediante sello electrónico basado en certificado reconocido o cualificado. El sello identifica a la entidad.",
-      "trampa": "El sello identifica a la entidad.",
+      "justificacion": "El sello institucional puede basarse en certificado electrónico reconocido o cualificado conforme a la legislación de firma (40.1).",
+      "trampa": "La publicación de información propia en el portal también identifica a la Administración (40.2).",
       "referencia": "Ley 40/2015, art. 40.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a40",
@@ -1034,7 +1034,7 @@
         "apartado": "40.1"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Funcionamiento electrónico."
     },
     {
       "id": "JCCM-C2-T03-48",
@@ -1047,8 +1047,8 @@
         "El considerado responsable"
       ],
       "correcta": 3,
-      "justificacion": "El considerado responsable. También se determinan los órganos responsables de las funciones técnicas.",
-      "trampa": "También se determinan los órganos responsables de las funciones técnicas.",
+      "justificacion": "Debe indicarse previamente el órgano responsable a efectos de impugnación y establecerse los órganos competentes para las tareas técnicas del art. 41.2.",
+      "trampa": "No confundir responsabilidad de impugnación con el proveedor técnico.",
       "referencia": "Ley 40/2015, art. 41.2",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a41",
@@ -1056,7 +1056,7 @@
         "apartado": "41.2"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Funcionamiento electrónico."
     },
     {
       "id": "JCCM-C2-T03-49",
@@ -1069,8 +1069,8 @@
         "Firma escaneada sin control"
       ],
       "correcta": 0,
-      "justificacion": "El CSV vinculado a la Administración, órgano, organismo o entidad permite comprobar la integridad del documento en la sede correspondiente.",
-      "trampa": "El CSV debe permitir comprobación en la sede correspondiente.",
+      "justificacion": "El código seguro de verificación vincula el documento a la entidad administrativa y permite comprobar su integridad en la sede correspondiente (42.b).",
+      "trampa": "No basta un código interno que no permita comprobar la integridad en la sede.",
       "referencia": "Ley 40/2015, art. 42.b",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a42",
@@ -1078,7 +1078,7 @@
         "apartado": "42.b"
       },
       "activa": true,
-      "cotejo": "Revisión focal editorial 30/11/2026; pendiente cotejo integral."
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Funcionamiento electrónico."
     },
     {
       "id": "JCCM-C2-T03-50",
@@ -1091,8 +1091,8 @@
         "Código postal"
       ],
       "correcta": 1,
-      "justificacion": "Firma electrónica del titular del órgano o empleado público. Sin perjuicio de los artículos 38, 41 y 42.",
-      "trampa": "Sin perjuicio de los artículos 38, 41 y 42.",
+      "justificacion": "Sin perjuicio de los arts. 38, 41 y 42, la actuación electrónica se firma por el titular del órgano o empleado público (43.1).",
+      "trampa": "Por seguridad pública el sistema puede referirse solo a la identificación profesional (43.2).",
       "referencia": "Ley 40/2015, art. 43.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a43",
@@ -1100,7 +1100,7 @@
         "apartado": "43.1"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Funcionamiento electrónico."
     },
     {
       "id": "JCCM-C2-T03-51",
@@ -1113,16 +1113,16 @@
         "Por acuerdo verbal sin garantías"
       ],
       "correcta": 2,
-      "justificacion": "Mediante convenio. Se garantiza seguridad del entorno y protección de los datos.",
-      "trampa": "Se garantiza seguridad del entorno y protección de los datos.",
-      "referencia": "Ley 40/2015, art. 44.2",
+      "justificacion": "Si pertenecen a distintas Administraciones, condiciones y garantías se fijan mediante convenio (44.3). Si pertenecen a la misma, esta las determina (44.2).",
+      "trampa": "La regla del convenio es el apartado 3; la seguridad y protección de datos son obligatorias en ambos casos (44.4).",
+      "referencia": "Ley 40/2015, art. 44.3",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a44",
         "article": "44",
-        "apartado": "44.2"
+        "apartado": "44.3"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Funcionamiento electrónico."
     },
     {
       "id": "JCCM-C2-T03-52",
@@ -1135,8 +1135,8 @@
         "Por medios electrónicos, salvo imposibilidad"
       ],
       "correcta": 3,
-      "justificacion": "Por medios electrónicos, salvo imposibilidad. La excepción exige que no sea posible el almacenamiento electrónico.",
-      "trampa": "La excepción exige que no sea posible el almacenamiento electrónico.",
+      "justificacion": "Los documentos de las actuaciones administrativas se almacenan electrónicamente, salvo imposibilidad (46.1).",
+      "trampa": "No confundir almacenamiento electrónico con conservar exclusivamente el formato de origen (46.2).",
       "referencia": "Ley 40/2015, art. 46.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a46",
@@ -1144,7 +1144,7 @@
         "apartado": "46.1"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Funcionamiento electrónico."
     },
     {
       "id": "JCCM-C2-T03-53",
@@ -1157,8 +1157,8 @@
         "Sí, cuando no se publican"
       ],
       "correcta": 0,
-      "justificacion": "No; se ajustan a la legislación contractual. Los protocolos generales sin compromisos jurídicos concretos tampoco son convenios.",
-      "trampa": "Los protocolos generales sin compromisos jurídicos concretos tampoco son convenios.",
+      "justificacion": "Las prestaciones propias de contratos se sujetan a la legislación de contratación pública (47.1).",
+      "trampa": "Tampoco son convenios los protocolos sin compromisos jurídicos concretos y exigibles.",
       "referencia": "Ley 40/2015, art. 47.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a47",
@@ -1166,7 +1166,7 @@
         "apartado": "47.1"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Convenios."
     },
     {
       "id": "JCCM-C2-T03-54",
@@ -1179,8 +1179,8 @@
         "Al fiscalizarse judicialmente"
       ],
       "correcta": 1,
-      "justificacion": "Por la prestación del consentimiento de las partes. Distinguir perfección y eficacia de convenios estatales.",
-      "trampa": "Distinguir perfección y eficacia de convenios estatales.",
+      "justificacion": "La perfección se produce por el consentimiento de las partes (48.8).",
+      "trampa": "Para los convenios estatales del apartado 8, la eficacia requiere inscripción.",
       "referencia": "Ley 40/2015, art. 48.8",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a48",
@@ -1188,7 +1188,7 @@
         "apartado": "48.8"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Convenios."
     },
     {
       "id": "JCCM-C2-T03-55",
@@ -1201,8 +1201,8 @@
         "Quince días naturales"
       ],
       "correcta": 2,
-      "justificacion": "Cinco días hábiles desde la formalización; la publicación en el BOE debe realizarse en diez días hábiles desde la formalización.",
-      "trampa": "La publicación en BOE tiene un plazo distinto.",
+      "justificacion": "Los convenios estatales del art. 48.8 se inscriben en cinco días hábiles y se publican en el BOE en diez días hábiles, desde formalización.",
+      "trampa": "Distinguir el plazo de inscripción del de publicación.",
       "referencia": "Ley 40/2015, art. 48.8",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a48",
@@ -1210,7 +1210,7 @@
         "apartado": "48.8"
       },
       "activa": true,
-      "cotejo": "Revisión focal de precisión editorial 30/11/2026; pendiente cotejo integral."
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Convenios."
     },
     {
       "id": "JCCM-C2-T03-56",
@@ -1223,8 +1223,8 @@
         "Cuatro años"
       ],
       "correcta": 3,
-      "justificacion": "La duración ordinaria no supera cuatro años salvo previsión normativa superior. Antes del vencimiento, los firmantes pueden acordar unánimemente una prórroga de hasta cuatro años adicionales o la extinción.",
-      "trampa": "Los firmantes pueden acordar unánimemente prórroga de hasta cuatro años adicionales.",
+      "justificacion": "El art. 49.h fija duración determinada no superior a cuatro años salvo previsión normativa superior; prórroga unánime de hasta cuatro años adicionales antes del vencimiento.",
+      "trampa": "No es un máximo inicial absoluto si una norma prevé otro superior.",
       "referencia": "Ley 40/2015, art. 49.h.1.º y 2.º",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a49",
@@ -1232,7 +1232,7 @@
         "apartado": "49.h"
       },
       "activa": true,
-      "cotejo": "Revisión focal editorial 30/11/2026; pendiente cotejo integral."
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Convenios."
     },
     {
       "id": "JCCM-C2-T03-57",
@@ -1245,8 +1245,8 @@
         "Decisión unilateral"
       ],
       "correcta": 0,
-      "justificacion": "Unánime de los firmantes. Primero se aplica el régimen previsto en el propio convenio.",
-      "trampa": "Primero se aplica el régimen previsto en el propio convenio.",
+      "justificacion": "A falta de régimen expreso, modificar el contenido exige unanimidad de los firmantes (49.g).",
+      "trampa": "No confundir con la prórroga, que requiere unanimidad según el art. 49.h.2.",
       "referencia": "Ley 40/2015, art. 49.g",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a49",
@@ -1254,7 +1254,7 @@
         "apartado": "49.g"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Convenios."
     },
     {
       "id": "JCCM-C2-T03-58",
@@ -1267,8 +1267,8 @@
         "Se suspende indefinidamente"
       ],
       "correcta": 1,
-      "justificacion": "Es causa de resolución del convenio. La prórroga debe acordarse antes del vencimiento.",
-      "trampa": "La prórroga debe acordarse antes del vencimiento.",
+      "justificacion": "Vencer sin prórroga acordada constituye causa de resolución (51.2.a).",
+      "trampa": "La prórroga se acuerda antes del vencimiento.",
       "referencia": "Ley 40/2015, art. 51.2.a",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a51",
@@ -1276,12 +1276,12 @@
         "apartado": "51.2.a"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Convenios."
     },
     {
       "id": "JCCM-C2-T03-59",
       "tema": 3,
-      "pregunta": "¿Qué cuantía de compromisos económicos obliga a remitir electrónicamente el convenio al Tribunal de Cuentas u órgano externo autonómico?",
+      "pregunta": "¿Cuál es el umbral económico exacto del artículo 53.1 que obliga a remitir electrónicamente el convenio al órgano de fiscalización correspondiente?",
       "opciones": [
         "Igual a 50.000 euros",
         "Superior a 15.000 euros",
@@ -1289,8 +1289,8 @@
         "Cualquier cuantía sin excepción"
       ],
       "correcta": 2,
-      "justificacion": "Superior a 600.000 euros. El plazo es tres meses desde la suscripción.",
-      "trampa": "El plazo es tres meses desde la suscripción.",
+      "justificacion": "El umbral exacto del art. 53.1 es superior a 600.000 euros de compromisos asumidos; remisión electrónica en tres meses desde suscripción.",
+      "trampa": "Exactamente 600.000 euros no supera el umbral; el órgano conserva facultades de requerir información.",
       "referencia": "Ley 40/2015, art. 53.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a53",
@@ -1298,7 +1298,7 @@
         "apartado": "53.1"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Convenios."
     },
     {
       "id": "JCCM-C2-T03-60",
@@ -1311,8 +1311,8 @@
         "Tres meses desde su suscripción"
       ],
       "correcta": 3,
-      "justificacion": "Tres meses desde su suscripción. No confundir con inscripción o publicación estatal.",
-      "trampa": "No confundir con inscripción o publicación estatal.",
+      "justificacion": "La remisión electrónica se realiza dentro de los tres meses siguientes a suscripción (53.1).",
+      "trampa": "No confundir suscripción con inscripción ni con publicación del convenio estatal.",
       "referencia": "Ley 40/2015, art. 53.1",
       "fuenteNormativa": {
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a53",
@@ -1320,7 +1320,425 @@
         "apartado": "53.1"
       },
       "activa": true,
-      "cotejo": "Borrador editorial con referencia al BOE; cotejo individual pendiente"
+      "cotejo": "Cotejo individual de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Convenios."
+    },
+    {
+      "id": "JCCM-C2-T03-61",
+      "tema": 3,
+      "pregunta": "¿Qué requisito presupuestario mínimo exige la creación de un órgano administrativo?",
+      "opciones": [
+        "Aprobación de una ley orgánica de financiación",
+        "Existencia de ingresos propios del nuevo órgano",
+        "Dotación de créditos para su puesta en marcha y funcionamiento",
+        "Autorización judicial del presupuesto"
+      ],
+      "correcta": 2,
+      "justificacion": "El artículo 5.3.c exige dotar los créditos necesarios para poner en marcha y mantener el órgano.",
+      "trampa": "No basta con definir sus competencias.",
+      "referencia": "Ley 40/2015, art. 5.3.c",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a5",
+        "article": "5",
+        "apartado": "5.3.c"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Órganos de las Administraciones Públicas."
+    },
+    {
+      "id": "JCCM-C2-T03-62",
+      "tema": 3,
+      "pregunta": "Si no se ha designado suplente de un titular de órgano administrativo, ¿quién determina la persona que ejercerá su competencia?",
+      "opciones": [
+        "El órgano administrativo inmediato superior del que dependa",
+        "El secretario del órgano colegiado",
+        "El órgano de control presupuestario",
+        "La persona de mayor antigüedad de forma automática"
+      ],
+      "correcta": 0,
+      "justificacion": "El art. 13.1 atribuye esa designación al superior administrativo inmediato.",
+      "trampa": "La suplencia no equivale a delegar la titularidad.",
+      "referencia": "Ley 40/2015, art. 13.1",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a13",
+        "article": "13",
+        "apartado": "13.1"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Órganos de las Administraciones Públicas."
+    },
+    {
+      "id": "JCCM-C2-T03-63",
+      "tema": 3,
+      "pregunta": "¿Qué debe hacer el órgano que se considera incompetente para resolver un asunto?",
+      "opciones": [
+        "Archivar definitivamente el expediente",
+        "Exigir al interesado iniciar siempre un procedimiento nuevo",
+        "Resolver el fondo antes de elevar la cuestión",
+        "Remitir las actuaciones al que considere competente y notificarlo a los interesados"
+      ],
+      "correcta": 3,
+      "justificacion": "El art. 14.1 dispone la remisión directa y la notificación a los interesados.",
+      "trampa": "No confundir con los conflictos de atribuciones del apartado 3.",
+      "referencia": "Ley 40/2015, art. 14.1",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a14",
+        "article": "14",
+        "apartado": "14.1"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Órganos de las Administraciones Públicas."
+    },
+    {
+      "id": "JCCM-C2-T03-64",
+      "tema": 3,
+      "pregunta": "¿Cuándo puede aprobarse el acta de una sesión de un órgano colegiado conforme al régimen general?",
+      "opciones": [
+        "Únicamente en la sesión siguiente",
+        "En esa reunión o en la inmediatamente siguiente",
+        "Siempre dentro de los tres días hábiles siguientes",
+        "Solo al finalizar el ejercicio presupuestario"
+      ],
+      "correcta": 1,
+      "justificacion": "El art. 18.2 permite ambas reuniones; la secretaría prepara el acta con el visto bueno de la presidencia.",
+      "trampa": "No existe un plazo general de tres días en este precepto.",
+      "referencia": "Ley 40/2015, art. 18.2",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a18",
+        "article": "18",
+        "apartado": "18.2"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Órganos de las Administraciones Públicas."
+    },
+    {
+      "id": "JCCM-C2-T03-65",
+      "tema": 3,
+      "pregunta": "¿Es compatible la responsabilidad administrativa por una infracción con exigir al infractor que reponga la situación alterada e indemnice los daños?",
+      "opciones": [
+        "No, debe elegirse exclusivamente una sanción",
+        "Sí, ambas exigencias son compatibles",
+        "Solo cabe indemnizar si se anula la sanción",
+        "Únicamente cabe reposición, nunca indemnización"
+      ],
+      "correcta": 1,
+      "justificacion": "El art. 28.2 permite acumular reposición e indemnización a la responsabilidad derivada de la infracción.",
+      "trampa": "Reparar el daño no elimina por sí mismo la responsabilidad administrativa.",
+      "referencia": "Ley 40/2015, art. 28.2",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a28",
+        "article": "28",
+        "apartado": "28.2"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Principios de la potestad sancionadora."
+    },
+    {
+      "id": "JCCM-C2-T03-66",
+      "tema": 3,
+      "pregunta": "Si una Administración actúa en una relación de Derecho privado, ¿qué régimen de responsabilidad establece el artículo 35?",
+      "opciones": [
+        "Exclusivamente el régimen disciplinario del personal público",
+        "Únicamente el régimen de los convenios administrativos",
+        "Ninguno cuando intervenga una entidad privada",
+        "El de los artículos 32 y siguientes de la Ley 40/2015"
+      ],
+      "correcta": 3,
+      "justificacion": "El art. 35 remite al régimen de responsabilidad patrimonial de los arts. 32 y siguientes, incluso si intervienen sujetos privados.",
+      "trampa": "La forma privada de actuación no excluye automáticamente este régimen.",
+      "referencia": "Ley 40/2015, art. 35",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a35",
+        "article": "35",
+        "apartado": "35"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Responsabilidad patrimonial de las Administraciones Públicas."
+    },
+    {
+      "id": "JCCM-C2-T03-67",
+      "tema": 3,
+      "pregunta": "Para facilitar la verificación automática de un documento firmado por un sistema distinto del basado en certificado reconocido o cualificado, ¿qué puede superponer la Administración al remitirlo a otro órgano?",
+      "opciones": [
+        "Un sello electrónico basado en certificado reconocido o cualificado",
+        "Una contraseña verbal del empleado",
+        "Una copia impresa sin autenticación",
+        "Una marca de agua sin certificado"
+      ],
+      "correcta": 0,
+      "justificacion": "El art. 45.2 habilita ese sello para facilitar interoperabilidad y verificación automática.",
+      "trampa": "Es una posibilidad, no una obligación universal.",
+      "referencia": "Ley 40/2015, art. 45.2",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a45",
+        "article": "45",
+        "apartado": "45.2"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Funcionamiento electrónico del sector público."
+    },
+    {
+      "id": "JCCM-C2-T03-68",
+      "tema": 3,
+      "pregunta": "¿En qué territorio deben ubicarse y prestarse los sistemas de información de los padrones municipales incluidos en el artículo 46 bis?",
+      "opciones": [
+        "Exclusivamente en el municipio titular",
+        "En cualquier país sin restricción",
+        "En la Unión Europea",
+        "Exclusivamente en la provincia correspondiente"
+      ],
+      "correcta": 2,
+      "justificacion": "El art. 46 bis fija la Unión Europea para los sistemas y tratamientos enumerados; regula por separado las excepciones a la transferencia a terceros países.",
+      "trampa": "No confundir ubicación con transferencia internacional ni extender la regla a cualquier sistema.",
+      "referencia": "Ley 40/2015, art. 46 bis",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a4-2",
+        "article": "46 bis",
+        "apartado": "46 bis"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Funcionamiento electrónico del sector público."
+    },
+    {
+      "id": "JCCM-C2-T03-69",
+      "tema": 3,
+      "pregunta": "Sin perjuicio de las especialidades autonómicas, ¿qué documento debe acompañar a un convenio para analizar su necesidad, oportunidad e impacto económico?",
+      "opciones": [
+        "Un acta de recepción de obras",
+        "Una sentencia judicial declarativa",
+        "Un pliego de cláusulas contractuales obligatorio en todo convenio",
+        "Una memoria justificativa"
+      ],
+      "correcta": 3,
+      "justificacion": "El art. 50.1 exige una memoria que analice también el carácter no contractual y el cumplimiento de la ley.",
+      "trampa": "No confundir los trámites de convenios y contratos.",
+      "referencia": "Ley 40/2015, art. 50.1",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a50",
+        "article": "50",
+        "apartado": "50.1"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Los convenios."
+    },
+    {
+      "id": "JCCM-C2-T03-70",
+      "tema": 3,
+      "pregunta": "¿A qué operación da lugar tanto el cumplimiento como la resolución de un convenio?",
+      "opciones": [
+        "A su liquidación para determinar obligaciones y compromisos de las partes",
+        "A una renovación automática por cuatro años",
+        "A la conversión obligatoria en contrato público",
+        "A la imposición automática de una sanción administrativa"
+      ],
+      "correcta": 0,
+      "justificacion": "El art. 52.1 establece la liquidación en ambos casos.",
+      "trampa": "El cumplimiento no elimina la necesidad de liquidar.",
+      "referencia": "Ley 40/2015, art. 52.1",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a52",
+        "article": "52",
+        "apartado": "52.1"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con BOE consolidado 02/12/2026; inciso Los convenios."
+    },
+    {
+      "id": "JCCM-C2-T03-71",
+      "tema": 3,
+      "pregunta": "¿Qué ámbito organizativo regula específicamente la Ley 40/2015 según su artículo 1?",
+      "opciones": [
+        "Exclusivamente la organización municipal",
+        "La Administración General del Estado y su sector público institucional",
+        "Solo la organización de los tribunales de justicia",
+        "Únicamente la estructura de las empresas privadas"
+      ],
+      "correcta": 1,
+      "justificacion": "El artículo 1 comprende la organización y funcionamiento del ámbito estatal, además de las bases del régimen jurídico administrativo y los principios de responsabilidad y sanción.",
+      "trampa": "No confundir su objeto con el procedimiento común de la Ley 39/2015.",
+      "referencia": "Ley 40/2015, art. 1",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a1",
+        "article": "1",
+        "apartado": "1"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con texto consolidado y manual previamente cotejado 02/12/2026; inciso Disposiciones generales."
+    },
+    {
+      "id": "JCCM-C2-T03-72",
+      "tema": 3,
+      "pregunta": "¿Qué efecto tiene por sí solo el incumplimiento de una instrucción u orden de servicio sobre la validez del acto administrativo?",
+      "opciones": [
+        "Produce siempre nulidad de pleno derecho",
+        "Determina automáticamente la anulabilidad",
+        "Impide necesariamente la eficacia del acto",
+        "No afecta por sí solo a su validez"
+      ],
+      "correcta": 3,
+      "justificacion": "El artículo 6.2 separa la validez del acto de la eventual responsabilidad disciplinaria.",
+      "trampa": "La infracción de una instrucción no implica automáticamente invalidez.",
+      "referencia": "Ley 40/2015, art. 6.2",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a6",
+        "article": "6",
+        "apartado": "6.2"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con texto consolidado y manual previamente cotejado 02/12/2026; inciso Los órganos de las Administraciones Públicas."
+    },
+    {
+      "id": "JCCM-C2-T03-73",
+      "tema": 3,
+      "pregunta": "Si la Administración consultiva se articula mediante servicios de asistencia jurídica, ¿pueden estos recibir instrucciones de los órganos autores del acto objeto de consulta?",
+      "opciones": [
+        "Sí, siempre que las instrucciones sean verbales",
+        "Sí, cuando lo solicite el órgano autor",
+        "No, deben preservarse las garantías de independencia",
+        "Sí, si el acto todavía no se ha publicado"
+      ],
+      "correcta": 2,
+      "justificacion": "El artículo 7 protege a esos servicios frente a instrucciones del órgano cuya actuación examinan.",
+      "trampa": "La asistencia jurídica consultiva no se subordina al autor del acto consultado.",
+      "referencia": "Ley 40/2015, art. 7",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a7",
+        "article": "7",
+        "apartado": "7"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con texto consolidado y manual previamente cotejado 02/12/2026; inciso Los órganos de las Administraciones Públicas."
+    },
+    {
+      "id": "JCCM-C2-T03-74",
+      "tema": 3,
+      "pregunta": "En un órgano colegiado del artículo 15.2 que dicta resoluciones con efectos jurídicos frente a terceros, ¿qué Administración publica el acuerdo de creación y las normas de funcionamiento?",
+      "opciones": [
+        "La Administración a la que corresponde la presidencia",
+        "La Administración que designe el miembro de menor edad",
+        "Siempre la Administración General del Estado",
+        "La Administración que tenga el mayor número de vocales"
+      ],
+      "correcta": 0,
+      "justificacion": "El artículo 15.3 asigna esa publicidad a la Administración que ejerce la presidencia.",
+      "trampa": "No aplicar indiscriminadamente la regla general de publicación.",
+      "referencia": "Ley 40/2015, art. 15.3",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a15",
+        "article": "15",
+        "apartado": "15.3"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con texto consolidado y manual previamente cotejado 02/12/2026; inciso Los órganos de las Administraciones Públicas."
+    },
+    {
+      "id": "JCCM-C2-T03-75",
+      "tema": 3,
+      "pregunta": "¿Con qué antelación mínima deben recibir los miembros de los órganos colegiados estatales del artículo 19 la convocatoria con el orden del día?",
+      "opciones": [
+        "Veinticuatro horas",
+        "Cinco días",
+        "Dos días",
+        "Diez días"
+      ],
+      "correcta": 2,
+      "justificacion": "El artículo 19.3.a fija dos días y el mismo plazo para disponer de información sobre los asuntos.",
+      "trampa": "Es la regla específica estatal; no un plazo universal para cualquier órgano colegiado.",
+      "referencia": "Ley 40/2015, art. 19.3.a",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a19",
+        "article": "19",
+        "apartado": "19.3.a"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con texto consolidado y manual previamente cotejado 02/12/2026; inciso Los órganos de las Administraciones Públicas."
+    },
+    {
+      "id": "JCCM-C2-T03-76",
+      "tema": 3,
+      "pregunta": "¿Cuántas personas como mínimo integran un órgano colegiado estatal formalmente creado conforme al artículo 20.1?",
+      "opciones": [
+        "Dos",
+        "Tres",
+        "Cuatro",
+        "Cinco"
+      ],
+      "correcta": 1,
+      "justificacion": "El artículo 20.1 exige un mínimo de tres integrantes y atribución de funciones administrativas.",
+      "trampa": "No confundir número mínimo de integrantes y quórum de una sesión.",
+      "referencia": "Ley 40/2015, art. 20.1",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a20",
+        "article": "20",
+        "apartado": "20.1"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con texto consolidado y manual previamente cotejado 02/12/2026; inciso Los órganos de las Administraciones Públicas."
+    },
+    {
+      "id": "JCCM-C2-T03-77",
+      "tema": 3,
+      "pregunta": "¿Cómo se clasifica un órgano colegiado estatal cuyos miembros proceden de diferentes ministerios?",
+      "opciones": [
+        "Ministerial",
+        "Intermunicipal",
+        "Autonómico",
+        "Interministerial"
+      ],
+      "correcta": 3,
+      "justificacion": "El artículo 21.1 clasifica los órganos según la procedencia ministerial de sus miembros.",
+      "trampa": "La clasificación depende de la composición, no de la materia tratada.",
+      "referencia": "Ley 40/2015, art. 21.1.a",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a21",
+        "article": "21",
+        "apartado": "21.1.a"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con texto consolidado y manual previamente cotejado 02/12/2026; inciso Los órganos de las Administraciones Públicas."
+    },
+    {
+      "id": "JCCM-C2-T03-78",
+      "tema": 3,
+      "pregunta": "Si un órgano colegiado interministerial ejerce competencias decisorias y su presidente tiene rango superior al de director general, ¿qué forma debe tener su norma de creación?",
+      "opciones": [
+        "Real decreto",
+        "Orden ministerial conjunta",
+        "Orden ministerial individual",
+        "Circular interna"
+      ],
+      "correcta": 0,
+      "justificacion": "El artículo 22.2 reserva el real decreto a este supuesto; otros órganos interministeriales se crean mediante orden conjunta.",
+      "trampa": "El rango de la presidencia es determinante.",
+      "referencia": "Ley 40/2015, art. 22.2",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a22",
+        "article": "22",
+        "apartado": "22.2"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con texto consolidado y manual previamente cotejado 02/12/2026; inciso Los órganos de las Administraciones Públicas."
+    },
+    {
+      "id": "JCCM-C2-T03-79",
+      "tema": 3,
+      "pregunta": "¿Cuándo puede suspenderse un procedimiento de responsabilidad patrimonial por exigirse responsabilidad penal a un empleado público?",
+      "opciones": [
+        "Siempre que se presente una denuncia penal",
+        "Siempre que exista una investigación interna",
+        "Cuando la determinación penal de los hechos sea necesaria para fijar la responsabilidad patrimonial",
+        "Nunca, aunque los hechos sean indispensables"
+      ],
+      "correcta": 2,
+      "justificacion": "El artículo 37.2 establece la no suspensión como regla y la necesidad de determinar los hechos penalmente como excepción.",
+      "trampa": "Un procedimiento penal no paraliza automáticamente el procedimiento patrimonial.",
+      "referencia": "Ley 40/2015, art. 37.2",
+      "fuenteNormativa": {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a37",
+        "article": "37",
+        "apartado": "37.2"
+      },
+      "activa": true,
+      "cotejo": "Cotejo de enunciado, cuatro opciones, clave y referencia con texto consolidado y manual previamente cotejado 02/12/2026; inciso Responsabilidad patrimonial de las Administraciones Públicas."
     }
   ]
 }

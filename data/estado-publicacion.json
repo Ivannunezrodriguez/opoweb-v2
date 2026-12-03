@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "PUBLIC_BUILD_FINGERPRINT",
-  "sourceCommitAt": "2026-12-02T11:35:24.000Z",
+  "sourceCommitAt": "2026-12-03T07:27:02.000Z",
   "coverage": {
     "themes": 40,
     "quickSheets": 40,
@@ -9,9 +9,14 @@
   },
   "sha256": {
     "assets/app.js": "5bbb7eda1c84951c5562fb82aa1cbc34db0b3aadb7ee7dc810d50df228a0fbbd",
-    "assets/radar.js": "67979a97e333f8393a6a5ef44f5fa15558df0883d41a1d173c55ad97da1ba5e8",
+    "assets/radar.js": "bce83391dd5dcb17df9f1557ee50f202c18fe7206e93eb249bfc5c60aa22733b",
     "data/programa-diputacion-administrativo-2026.json": "0c2c19e9e82cdbf1393cc3f412c4cd28e642917ed18ff43ec88097e9306c414a",
-    "data/radar.json": "1d9431c15ea44e3cd28e908bdb55c8fdecb1c04a0f8ffb6e844b1602eb43eddd"
+    "data/radar.json": "45a5d373e9dbc13bd515c02aaa0468c3cf62db954bb8dc673d1db7dda4da74ab",
+    "practice.html": "d41c16b885f72a66b17622c388c410c17cdeb7fe542d7410ea1c0b48d8f59e33",
+    "assets/practice.js": "9605aa4ced50cc0d52bab59a9676e8ce6aa4b16c62a2066dd1e3b78619539afd",
+    "assets/practice-review.js": "fd26f811483c70dc009576ec2b2c05f7f704ae1ee112009b1b9f82f538cdcf61",
+    "data/programa-diputacion-auxiliar-c2-2026.json": "3e7f0daac7c8dbdb41c434759b03413951ca48a0f95d3c8147366bd926be9f92",
+    "content/diputacion-toledo-auxiliar-c2/simulacros.json": "8192ced62ebb6c4d7a472cd44072182d3f70d746663d2103ec272af186f165c8"
   },
   "verificationScope": "Integridad del paquete exportado; no certifica CI, despliegue, navegador ni exactitud juridica."
 }

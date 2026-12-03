@@ -1,10 +1,10 @@
 # Ficha rápida · JCCM C2 · Tema 4
 
-Repaso del manual revisado, pendiente de validación del conjunto. No sustituye el manual.
+Programa de referencia. Repaso cotejado con el BOE consolidado el **02/12/2026**; pendiente de validación técnica. No sustituye el manual.
 
 ## 140. Principios generales
 
-Lealtad institucional; respeto del reparto constitucional, estatutario y local de competencias; colaboración; cooperación; coordinación; eficiencia de recursos; responsabilidad por compromisos; igualdad de derechos; solidaridad territorial. Las relaciones con entidades locales se completan con la legislación básica local.
+Lealtad institucional; respeto del reparto constitucional, estatutario y local de competencias; colaboración; cooperación; coordinación; eficiencia de recursos; responsabilidad por compromisos; igualdad de derechos; solidaridad territorial. La eficiencia exige compartir recursos comunes salvo imposibilidad o justificación de mejor aprovechamiento. En lo no regulado por el título III, las relaciones AGE/CCAA con entidades locales se completan con la legislación básica local.
 
 > ⚠️ **¡Foco Examen!:** Colaborar es un deber; cooperar supone compromisos voluntarios; coordinar exige coherencia cuando existe habilitación normativa.
 
@@ -70,7 +70,7 @@ Designación por el **presidente**. Prepara reuniones, asiste con voz sin voto, 
 
 ## 151. Decisiones
 
-Voto por representación administrativa. Acuerdos obligatorios y exigibles para quienes quedan vinculados; disidentes quedan fuera hasta adherirse, excepto coordinación estatal legalmente habilitada, que obliga a todos. Planes conjuntos multilaterales AGE–comunidades autónomas: tienen naturaleza de acuerdo y se publican en el **BOE**. Deben concretar objetivos comunes, actuaciones de cada Administración, medios humanos y materiales, compromisos financieros, duración y mecanismos de seguimiento, evaluación y modificación. Recomendaciones orientan y exigen motivar apartamiento, salvo disidentes no adheridos.
+Voto por representación administrativa. Acuerdos obligatorios y exigibles para quienes quedan vinculados; disidentes quedan fuera hasta adherirse, excepto coordinación estatal legalmente habilitada, que obliga a todos. Planes conjuntos multilaterales AGE–comunidades autónomas: tienen naturaleza de acuerdo y se publican en el **BOE**. Deben concretar objetivos comunes, actuaciones de cada Administración, medios humanos y materiales, compromisos financieros, duración y mecanismos de seguimiento, evaluación y modificación. Recomendaciones orientan la actuación, salvo disidentes no adheridos; quien se aparte debe motivarlo e incorporar la justificación al expediente.
 
 > ⚠️ **¡Foco Examen!:** Acuerdo y recomendación tienen efectos distintos.
 
@@ -128,4 +128,4 @@ Directorios actualizados conforme ENI, interoperables con directorio general. La
 | Comisión bilateral | Paridad |
 | Comisión territorial | Multilateralidad |
 
-[Manual](tema-04-manual.md) · [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a140)
+[Manual](tema-04-manual.md) · [Test temático](tema-04-test.html) · [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a140)
