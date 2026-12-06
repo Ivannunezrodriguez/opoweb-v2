@@ -1462,5 +1462,1638 @@
         }
       ]
     }
+  ],
+  "borradoresSegundoEjercicio": [],
+  "segundoEjercicioModelos": [
+    {
+      "id": "LP-P2-M01",
+      "estado": "ENTRENAMIENTO_PROVISIONAL",
+      "titulo": "Modelo 1 · Tramitación municipal",
+      "supuestos": [
+        {
+          "id": "A",
+          "enunciado": "En la oficina de atención ciudadana se tramitan solicitudes de una asociación y de una vecina para utilizar instalaciones municipales. Responde a las incidencias independientes descritas en cada pregunta.",
+          "preguntas": [
+            {
+              "id": "LP-P2-M01-A01",
+              "tema": 2,
+              "pregunta": "Una asociación con personalidad jurídica presenta presencialmente una solicitud de uso de un local municipal. ¿Qué debe hacer el Ayuntamiento?",
+              "opciones": [
+                "Aceptar el papel como canal obligatorio",
+                "Archivar sin requerimiento",
+                "Requerir presentación electrónica",
+                "Convertirla en denuncia"
+              ],
+              "correcta": 2,
+              "justificacion": "Las personas jurídicas deben usar medios electrónicos; procede requerir la subsanación del canal.",
+              "trampa": "Distingue la obligación electrónica de las personas jurídicas de la elección de canal de las personas físicas no obligadas.",
+              "referencia": "Ley 39/2015, art. 14.2 y 68.4",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "14.2 y 68.4"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A02",
+              "tema": 3,
+              "pregunta": "La asociación subsana el canal presentando electrónicamente el escrito. ¿Qué fecha cuenta como presentación?",
+              "opciones": [
+                "La del escrito en papel",
+                "La de la resolución",
+                "La de apertura del expediente",
+                "La de la subsanación electrónica"
+              ],
+              "correcta": 3,
+              "justificacion": "La fecha relevante es la de la presentación electrónica que subsana el defecto.",
+              "trampa": "La fecha de subsanación del canal no debe confundirse con la fecha de la solicitud presencial inicial.",
+              "referencia": "Ley 39/2015, art. 68.4",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "68.4"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A03",
+              "tema": 2,
+              "pregunta": "Una vecina mayor de edad, no obligada a relacionarse electrónicamente, desea presentar otra solicitud en papel. ¿Puede hacerlo?",
+              "opciones": [
+                "Sí, salvo obligación específica aplicable",
+                "No, todo expediente municipal es electrónico",
+                "Solo con permiso del alcalde",
+                "Solo mediante representante"
+              ],
+              "correcta": 0,
+              "justificacion": "La persona física puede elegir el canal si no está obligada al electrónico.",
+              "trampa": "La persona física puede elegir el canal si no está obligada al electrónico.",
+              "referencia": "Ley 39/2015, art. 14.1",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "14.1"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A04",
+              "tema": 2,
+              "pregunta": "La vecina, no obligada al canal electrónico, solicita ayuda para identificarse y firmar electrónicamente. ¿Qué debe ofrecerle la oficina?",
+              "opciones": [
+                "Un poder notarial obligatorio",
+                "La renuncia a su solicitud",
+                "Asistencia en el uso de medios electrónicos",
+                "Un certificado de empadronamiento"
+              ],
+              "correcta": 2,
+              "justificacion": "Debe facilitarse asistencia a quienes no están obligados y la solicitan.",
+              "trampa": "La firma por funcionario, cuando proceda, requiere identificación de la interesada y consentimiento expreso.",
+              "referencia": "Ley 39/2015, art. 12",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "12"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A05",
+              "tema": 2,
+              "pregunta": "Un representante presenta la solicitud de la vecina. ¿Debe acreditar representación?",
+              "opciones": [
+                "No, siempre se presume",
+                "Solo si recurre judicialmente",
+                "Solo al recibir una notificación",
+                "Sí, al formular una solicitud"
+              ],
+              "correcta": 3,
+              "justificacion": "La presunción de representación se limita a actuaciones de mero trámite.",
+              "trampa": "La presunción de representación se limita a actuaciones de mero trámite.",
+              "referencia": "Ley 39/2015, art. 5.3",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "5.3"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A06",
+              "tema": 2,
+              "pregunta": "El representante no aporta acreditación suficiente. ¿Qué plazo general tiene para corregirlo?",
+              "opciones": [
+                "Diez días, o un plazo superior si las circunstancias lo requieren",
+                "Veinte días naturales",
+                "Tres días improrrogables",
+                "Un mes obligatorio"
+              ],
+              "correcta": 0,
+              "justificacion": "La falta de acreditación es subsanable.",
+              "trampa": "La insuficiencia de poder no invalida automáticamente el acto; puede concederse un plazo superior si el caso lo requiere.",
+              "referencia": "Ley 39/2015, art. 5.6",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "5.6"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas frente a a5 apartado 6; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A07",
+              "tema": 3,
+              "pregunta": "En la solicitud electrónica de la asociación falta un documento preceptivo. ¿Qué plazo general debe concederse?",
+              "opciones": [
+                "Veinte días hábiles",
+                "Diez días hábiles",
+                "Un mes",
+                "Cinco días naturales"
+              ],
+              "correcta": 1,
+              "justificacion": "Se requiere subsanación; el cómputo ordinario excluye inhábiles.",
+              "trampa": "Se requiere subsanación; el cómputo ordinario excluye inhábiles.",
+              "referencia": "Ley 39/2015, art. 68.1 y 30.2",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "68.1 y 30.2"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A08",
+              "tema": 3,
+              "pregunta": "Si la asociación no subsana el documento, ¿qué consecuencia procede?",
+              "opciones": [
+                "Desistimiento mediante resolución expresa",
+                "Caducidad automática sin resolución",
+                "Sanción económica",
+                "Estimación de la solicitud"
+              ],
+              "correcta": 0,
+              "justificacion": "La falta de subsanación no permite omitir la resolución.",
+              "trampa": "La falta de subsanación no permite omitir la resolución.",
+              "referencia": "Ley 39/2015, art. 68.1 y 21",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "68.1 y 21"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A09",
+              "tema": 2,
+              "pregunta": "El requerimiento se notifica un lunes hábil y el martes siguiente también es hábil. ¿Cuándo empieza el plazo señalado por días?",
+              "opciones": [
+                "El miércoles",
+                "El martes siguiente",
+                "El lunes de la semana siguiente",
+                "Ese lunes"
+              ],
+              "correcta": 1,
+              "justificacion": "El cómputo comienza al día siguiente.",
+              "trampa": "El cómputo comienza al día siguiente.",
+              "referencia": "Ley 39/2015, art. 30.3",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "30.3"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas frente a a30 apartado 3; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A10",
+              "tema": 2,
+              "pregunta": "El último día del plazo resulta festivo. ¿Cuándo vence?",
+              "opciones": [
+                "Siete días después",
+                "El primer día hábil siguiente",
+                "Ese festivo a mediodía",
+                "El día hábil anterior"
+              ],
+              "correcta": 1,
+              "justificacion": "El vencimiento inhábil se desplaza al siguiente hábil.",
+              "trampa": "El vencimiento inhábil se desplaza al siguiente hábil.",
+              "referencia": "Ley 39/2015, art. 30.5",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "30.5"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas frente a a30 apartado 5; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A11",
+              "tema": 2,
+              "pregunta": "La asociación aporta el documento un sábado inhábil en registro electrónico. Para su plazo en días hábiles, sin norma especial, ¿cuándo se considera presentado?",
+              "opciones": [
+                "Última hora del viernes",
+                "Cuando lo lea el funcionario",
+                "A medianoche del domingo",
+                "Primera hora del primer día hábil siguiente"
+              ],
+              "correcta": 3,
+              "justificacion": "El registro puede recibir documentos en inhábiles, pero existe una regla de cómputo específica.",
+              "trampa": "No confundir disponibilidad permanente del registro con cómputo de presentación para plazos del interesado en días hábiles.",
+              "referencia": "Ley 39/2015, art. 31.2.b",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "31.2.b"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas frente a a31 apartado 2.b; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A12",
+              "tema": 3,
+              "pregunta": "La asociación pide conocer el estado del expediente del que es interesada. ¿Qué procede?",
+              "opciones": [
+                "Denegar hasta resolución firme",
+                "Exigir recurso de reposición",
+                "Permitirle conocer su tramitación",
+                "Remitirla al juzgado"
+              ],
+              "correcta": 2,
+              "justificacion": "El interesado puede conocer el estado del procedimiento.",
+              "trampa": "El interesado puede conocer el estado del procedimiento.",
+              "referencia": "Ley 39/2015, art. 53.1.a",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "53.1.a"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A13",
+              "tema": 2,
+              "pregunta": "La norma del procedimiento no fija plazo máximo para notificar la resolución expresa. ¿Cuál es el supletorio?",
+              "opciones": [
+                "Seis meses",
+                "Tres meses",
+                "Un mes",
+                "Un año"
+              ],
+              "correcta": 1,
+              "justificacion": "El plazo supletorio opera si la regulación específica no fija otro.",
+              "trampa": "El plazo máximo se refiere a notificar la resolución expresa, no únicamente a dictarla.",
+              "referencia": "Ley 39/2015, art. 21.3",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "21.3"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A14",
+              "tema": 2,
+              "pregunta": "¿Desde cuándo se cuenta ese plazo máximo en el procedimiento iniciado a solicitud?",
+              "opciones": [
+                "Desde la entrada en el registro electrónico de la Administración u organismo competente para tramitar",
+                "Desde la firma de la resolución",
+                "Desde el informe técnico",
+                "Desde la audiencia"
+              ],
+              "correcta": 0,
+              "justificacion": "El punto inicial es la entrada registral ante la Administración competente.",
+              "trampa": "El registro relevante es el de la Administración u organismo competente para tramitar, no cualquier registro de presentación.",
+              "referencia": "Ley 39/2015, art. 21.3.b",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "21.3.b"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas frente a a21 apartado 3.b; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A15",
+              "tema": 3,
+              "pregunta": "El instructor necesita un informe sin que una norma indique que sea obligatorio o vinculante. ¿Cuál es la regla general?",
+              "opciones": [
+                "Preceptivo y vinculante",
+                "Facultativo y no vinculante",
+                "Preceptivo y vinculante solo para el alcalde",
+                "Siempre secreto"
+              ],
+              "correcta": 1,
+              "justificacion": "La norma especial puede alterar el régimen ordinario de informes.",
+              "trampa": "La norma especial puede alterar el régimen ordinario de informes.",
+              "referencia": "Ley 39/2015, art. 80.1",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "80.1"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A16",
+              "tema": 3,
+              "pregunta": "Para ese informe no existe disposición especial ni otro plazo impuesto o permitido por el resto del procedimiento. ¿Cuál es el plazo ordinario de emisión?",
+              "opciones": [
+                "Tres meses",
+                "Veinte días",
+                "Diez días",
+                "Un mes"
+              ],
+              "correcta": 2,
+              "justificacion": "El plazo general de emisión de informes es distinto del máximo de resolución.",
+              "trampa": "El plazo de diez días admite excepciones derivadas de la regulación o de los restantes plazos del procedimiento.",
+              "referencia": "Ley 39/2015, art. 80.2",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "80.2"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A17",
+              "tema": 3,
+              "pregunta": "Se incorporan hechos nuevos que perjudican a la asociación. En la audiencia ordinaria, ¿qué intervalo de plazo debe darse?",
+              "opciones": [
+                "Entre diez y quince días",
+                "Exactamente veinte días",
+                "Un mes como mínimo",
+                "Entre uno y tres días"
+              ],
+              "correcta": 0,
+              "justificacion": "La audiencia ordinaria tiene límites mínimo y máximo.",
+              "trampa": "La audiencia ordinaria tiene límites mínimo y máximo.",
+              "referencia": "Ley 39/2015, art. 82.2",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "82.2"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A18",
+              "tema": 3,
+              "pregunta": "La asociación propone una prueba manifiestamente innecesaria. ¿Cómo puede rechazarla el instructor?",
+              "opciones": [
+                "Sin explicación",
+                "Solo por silencio",
+                "Mediante sanción",
+                "Mediante decisión motivada"
+              ],
+              "correcta": 3,
+              "justificacion": "El rechazo de prueba exige motivación.",
+              "trampa": "El rechazo de prueba exige motivación.",
+              "referencia": "Ley 39/2015, art. 77.3",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "77.3"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A19",
+              "tema": 3,
+              "pregunta": "Antes de resolver, la asociación desiste de su solicitud. No hay terceros personados, interés general ni conveniencia de continuar para esclarecer la cuestión. ¿Qué procede?",
+              "opciones": [
+                "Imponer una multa",
+                "Resolver obligatoriamente el fondo",
+                "Declarar nulo el expediente",
+                "Aceptar el desistimiento y concluir"
+              ],
+              "correcta": 3,
+              "justificacion": "El desistimiento normalmente termina el procedimiento, con excepciones.",
+              "trampa": "La continuación excepcional no se limita al interés general: también puede responder a la necesidad de esclarecer la cuestión.",
+              "referencia": "Ley 39/2015, art. 94.4 y 94.5",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "94.4 y 94.5"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A20",
+              "tema": 3,
+              "pregunta": "En otro expediente, la resolución limita un derecho de la vecina. ¿Debe motivarse?",
+              "opciones": [
+                "Solo si es favorable",
+                "No si es municipal",
+                "Sí",
+                "Solo a petición judicial"
+              ],
+              "correcta": 2,
+              "justificacion": "Los actos limitativos de derechos o intereses legítimos requieren motivación.",
+              "trampa": "Los actos limitativos de derechos o intereses legítimos requieren motivación.",
+              "referencia": "Ley 39/2015, art. 35.1.a",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "35.1.a"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A21",
+              "tema": 3,
+              "pregunta": "Dictada la resolución, ¿en qué plazo debe cursarse su notificación?",
+              "opciones": [
+                "Diez días",
+                "Veinte días naturales",
+                "Tres meses",
+                "Un mes"
+              ],
+              "correcta": 0,
+              "justificacion": "Cursar la notificación no equivale a garantizar recepción dentro de ese plazo.",
+              "trampa": "Cursar la notificación no equivale a garantizar recepción dentro de ese plazo.",
+              "referencia": "Ley 39/2015, art. 40.2",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "40.2"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A22",
+              "tema": 2,
+              "pregunta": "La asociación no accede a una notificación electrónica obligatoria. ¿Cuándo se entiende rechazada?",
+              "opciones": [
+                "En el instante de puesta a disposición",
+                "Tras diez días hábiles",
+                "Tras diez días naturales desde su puesta a disposición",
+                "Tras un mes"
+              ],
+              "correcta": 2,
+              "justificacion": "Aquí los días son naturales, a diferencia de la subsanación.",
+              "trampa": "El rechazo por falta de acceso se aplica a notificaciones obligatorias o expresamente elegidas; son días naturales.",
+              "referencia": "Ley 39/2015, art. 43.2",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "43.2"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas frente a a43 apartado 2; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A23",
+              "tema": 2,
+              "pregunta": "No llega el aviso informativo por correo electrónico, pero la notificación se practica válidamente. ¿Qué efecto tiene por sí sola la falta de aviso?",
+              "opciones": [
+                "Obliga a repetir todo el expediente",
+                "La convierte en nula",
+                "Amplía automáticamente el plazo un mes",
+                "No invalida la notificación"
+              ],
+              "correcta": 3,
+              "justificacion": "El aviso no constituye la notificación.",
+              "trampa": "La falta del aviso no invalida por sí sola una notificación; el aviso tampoco sustituye su práctica.",
+              "referencia": "Ley 39/2015, art. 41.6",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "41.6"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas frente a a41 apartado 6; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A24",
+              "tema": 4,
+              "pregunta": "La resolución expresa pone fin a la vía administrativa. Si se elige reposición, ¿ante quién se presenta?",
+              "opciones": [
+                "Ante el mismo órgano que dictó el acto",
+                "Ante cualquier otra Administración",
+                "Ante el juzgado directamente",
+                "Ante su superior jerárquico"
+              ],
+              "correcta": 0,
+              "justificacion": "La reposición es potestativa y se interpone ante el órgano autor.",
+              "trampa": "La reposición es potestativa y se interpone ante el órgano autor.",
+              "referencia": "Ley 39/2015, art. 123.1",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "123.1"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-A25",
+              "tema": 4,
+              "pregunta": "¿Qué plazo tiene la asociación para interponer esa reposición contra el acto expreso?",
+              "opciones": [
+                "Quince días hábiles",
+                "Un mes",
+                "Tres meses",
+                "Diez días naturales"
+              ],
+              "correcta": 1,
+              "justificacion": "No confundir el plazo de reposición con el de otros recursos.",
+              "trampa": "No confundir el mes para interponer reposición contra acto expreso con el mes máximo para resolverla y notificarla; contra acto presunto no rige ese plazo de interposición.",
+              "referencia": "Ley 39/2015, art. 124.1 y 124.2",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "124.1 y 124.2"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-04",
+                "alcance": "Clave y alternativas revisadas frente al artículo indicado; corte de convocatoria pendiente."
+              }
+            }
+          ],
+          "revision": {
+            "estado": "COTEJO_INDIVIDUAL_COMPLETO_TEXTO_CONSOLIDADO",
+            "fecha": "2026-12-06",
+            "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+            "alcance": "A01, A02, A04, A06, A09, A11, A14, A16, A19, A22, A23: ajustes de precisión y focos; contraste directo de arts. 5.6, 12, 21.3.b, 41.6, 43.2, 68.4, 80.2 y 94.4–5; falta completar cotejo de todos los artículos y distractores.",
+            "limite": "25 claves y distractores contrastados; corte de convocatoria pendiente. No implica certificación del modelo completo.",
+            "preguntasContrastadas": [
+              "LP-P2-M01-A01",
+              "LP-P2-M01-A02",
+              "LP-P2-M01-A03",
+              "LP-P2-M01-A04",
+              "LP-P2-M01-A05",
+              "LP-P2-M01-A06",
+              "LP-P2-M01-A07",
+              "LP-P2-M01-A08",
+              "LP-P2-M01-A09",
+              "LP-P2-M01-A10",
+              "LP-P2-M01-A11",
+              "LP-P2-M01-A12",
+              "LP-P2-M01-A13",
+              "LP-P2-M01-A14",
+              "LP-P2-M01-A15",
+              "LP-P2-M01-A16",
+              "LP-P2-M01-A17",
+              "LP-P2-M01-A18",
+              "LP-P2-M01-A19",
+              "LP-P2-M01-A20",
+              "LP-P2-M01-A21",
+              "LP-P2-M01-A22",
+              "LP-P2-M01-A23",
+              "LP-P2-M01-A24",
+              "LP-P2-M01-A25"
+            ],
+            "pendientes": []
+          },
+          "preguntasReserva": [
+            {
+              "id": "LP-P2-M01-AR01",
+              "tema": 2,
+              "pregunta": "La vecina, no obligada al canal electrónico, aporta un documento en papel en la oficina de asistencia. No hay norma de custodia ni se exige un soporte especial. ¿Qué hace la oficina?",
+              "opciones": [
+                "Digitalizarlo e incorporarlo al expediente y devolver el original",
+                "Retener el original hasta que termine el expediente",
+                "Devolverlo sin incorporar copia",
+                "Exigirle que lo convierta en documento electrónico antes de registrarlo"
+              ],
+              "correcta": 0,
+              "justificacion": "La oficina digitaliza la documentación presencial para incorporarla al expediente electrónico y devuelve el original, salvo las excepciones legales.",
+              "trampa": "Presentar en papel no implica que el expediente se tramite en papel.",
+              "referencia": "Ley 39/2015, art. 16.5",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "16.5"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con el texto consolidado del BOE vigente a la fecha de revisión; confirmar corte de convocatoria."
+              }
+            },
+            {
+              "id": "LP-P2-M01-AR02",
+              "tema": 2,
+              "pregunta": "Para tramitar el uso del local, la oficina pide de nuevo un documento que ya tiene el propio Ayuntamiento. La asociación no se opone a su consulta. ¿Qué derecho puede ejercer?",
+              "opciones": [
+                "Pedir que trasladen el expediente a otro ayuntamiento",
+                "No volver a aportar el documento que ya obra en poder de la Administración",
+                "Aportar siempre el original por el hecho de ser persona jurídica",
+                "Exigir que se suspenda la tramitación de forma indefinida"
+              ],
+              "correcta": 1,
+              "justificacion": "No es necesario volver a aportar documentos en poder de la Administración actuante; esta puede obtenerlos electrónicamente.",
+              "trampa": "Distingue la obligación de usar el canal electrónico del derecho a no presentar documentación repetida.",
+              "referencia": "Ley 39/2015, art. 28.2",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "28.2"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con el texto consolidado del BOE vigente a la fecha de revisión; confirmar corte de convocatoria."
+              }
+            },
+            {
+              "id": "LP-P2-M01-AR03",
+              "tema": 3,
+              "pregunta": "Una interesada pide por primera vez ampliar un plazo general de diez días cuando ya ha vencido. No hay un régimen especial aplicable. ¿Puede el Ayuntamiento conceder esa ampliación?",
+              "opciones": [
+                "Sí, si no se perjudica a terceros",
+                "Sí, hasta la mitad de la duración inicial",
+                "No, un plazo ya vencido no se puede ampliar",
+                "Sí, si la ampliación es inferior a tres días"
+              ],
+              "correcta": 2,
+              "justificacion": "Tanto la solicitud como la decisión sobre la ampliación deben producirse antes del vencimiento; la duración no cambia esa regla.",
+              "trampa": "No confundas ampliar un plazo con otros efectos que puedan producir los actos tardíos.",
+              "referencia": "Ley 39/2015, art. 32.3",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "32.3"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con el texto consolidado del BOE vigente a la fecha de revisión; confirmar corte de convocatoria."
+              }
+            },
+            {
+              "id": "LP-P2-M01-AR04",
+              "tema": 3,
+              "pregunta": "La oficina recibe en el registro electrónico competente una solicitud que inicia un procedimiento. ¿Qué debe incluir la comunicación que se dirige a la interesada dentro de los diez días siguientes?",
+              "opciones": [
+                "Solo el número interno de expediente",
+                "Solo el nombre de quien instruye",
+                "El sentido del silencio, pero no la fecha de recepción",
+                "El plazo máximo para resolver y notificar, los efectos del silencio y la fecha de recepción por el órgano competente"
+              ],
+              "correcta": 3,
+              "justificacion": "La comunicación informa del plazo máximo y del silencio; en procedimientos a solicitud añade la fecha de recepción por el órgano competente.",
+              "trampa": "El plazo para informar no es el plazo máximo para resolver.",
+              "referencia": "Ley 39/2015, art. 21.4",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "21.4"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con el texto consolidado del BOE vigente a la fecha de revisión; confirmar corte de convocatoria."
+              }
+            },
+            {
+              "id": "LP-P2-M01-AR05",
+              "tema": 3,
+              "pregunta": "El Ayuntamiento notifica a la asociación un requerimiento para aportar un documento necesario. Si acuerda suspender el plazo máximo para resolver y notificar por este motivo, ¿qué tramo cubre?",
+              "opciones": [
+                "Desde la notificación hasta el cumplimiento efectivo o, si no cumple, hasta que termine el plazo concedido",
+                "Desde que se firma el requerimiento hasta que se resuelve todo el expediente",
+                "Hasta un mes después de recibir el documento",
+                "Desde la solicitud inicial hasta que se firma el requerimiento"
+              ],
+              "correcta": 0,
+              "justificacion": "La causa permite suspender el plazo máximo por el tiempo entre la notificación y la aportación efectiva o, si no se aporta, por el plazo concedido.",
+              "trampa": "No se suspende indefinidamente ni empieza a contar antes de notificar el requerimiento.",
+              "referencia": "Ley 39/2015, art. 22.1.a",
+              "fuenteNormativa": {
+                "name": "Ley 39/2015",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+                "article": "22.1.a"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con el texto consolidado del BOE vigente a la fecha de revisión; confirmar corte de convocatoria."
+              }
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "enunciado": "En la oficina tributaria municipal se atienden incidencias del padrón fiscal, liquidaciones y recaudación de varios vecinos. Cada pregunta describe un expediente independiente; no se presuponen ordenanzas específicas ni festivos adicionales.",
+          "preguntas": [
+            {
+              "id": "LP-P2-M01-B01",
+              "tema": 12,
+              "pregunta": "En el padrón municipal del IBI figura una vivienda ordinaria en propiedad, sin concesión, superficie ni usufructo. ¿Quién es el sujeto pasivo?",
+              "opciones": [
+                "El presidente de la comunidad",
+                "El anterior propietario en todo caso",
+                "El propietario",
+                "El inquilino por residir allí"
+              ],
+              "correcta": 2,
+              "justificacion": "La titularidad del derecho que constituye el hecho imponible determina el contribuyente.",
+              "trampa": "La titularidad del derecho que constituye el hecho imponible determina el contribuyente.",
+              "referencia": "RDL 2/2004, TRLRHL, art. 61 y 63",
+              "fuenteNormativa": {
+                "name": "RDL 2/2004, TRLRHL",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+                "article": "61 y 63"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con RDL 2/2004, TRLRHL, art. 61 y 63; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B02",
+              "tema": 12,
+              "pregunta": "La vivienda se vende el 15 de marzo. ¿En qué fecha se devengó el IBI de ese año?",
+              "opciones": [
+                "1 de enero",
+                "Fecha de emisión del recibo",
+                "31 de diciembre",
+                "15 de marzo"
+              ],
+              "correcta": 0,
+              "justificacion": "El devengo se produce el primer día del período impositivo, que coincide con el año natural.",
+              "trampa": "El devengo se produce el primer día del período impositivo, que coincide con el año natural.",
+              "referencia": "RDL 2/2004, TRLRHL, art. 75",
+              "fuenteNormativa": {
+                "name": "RDL 2/2004, TRLRHL",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+                "article": "75"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con RDL 2/2004, TRLRHL, art. 75; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B03",
+              "tema": 12,
+              "pregunta": "Una persona física abre una tienda. ¿Qué tratamiento tiene respecto al IAE?",
+              "opciones": [
+                "Está exenta del impuesto",
+                "Solo está exenta si tiene menos de cinco empleados",
+                "Debe pagar por cada mes de apertura",
+                "Paga siempre la cuota municipal"
+              ],
+              "correcta": 0,
+              "justificacion": "Las personas físicas están exentas del IAE con independencia de su residencia y cifra de negocios.",
+              "trampa": "El umbral de un millón de euros de cifra de negocios no es un requisito de exención de las personas físicas.",
+              "referencia": "RDL 2/2004, TRLRHL, art. 82.1.c",
+              "fuenteNormativa": {
+                "name": "RDL 2/2004, TRLRHL",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+                "article": "82.1.c"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas contra RDL 2/2004, TRLRHL, art. 82.1.c; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B04",
+              "tema": 12,
+              "pregunta": "Un vecino tiene un turismo apto para circular, matriculado y no dado de baja. ¿Qué tributo grava su titularidad?",
+              "opciones": [
+                "IAE",
+                "IIVTNU",
+                "IVTM",
+                "IBI"
+              ],
+              "correcta": 2,
+              "justificacion": "El IVTM grava la titularidad de vehículos aptos para circular.",
+              "trampa": "El IVTM grava la titularidad de vehículos aptos para circular.",
+              "referencia": "RDL 2/2004, TRLRHL, art. 92",
+              "fuenteNormativa": {
+                "name": "RDL 2/2004, TRLRHL",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+                "article": "92"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con RDL 2/2004, TRLRHL, art. 92; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B05",
+              "tema": 12,
+              "pregunta": "El permiso de circulación del turismo identifica a Marta. ¿Quién es contribuyente del IVTM?",
+              "opciones": [
+                "Marta",
+                "La aseguradora",
+                "Quien conduce habitualmente",
+                "El taller que lo mantiene"
+              ],
+              "correcta": 0,
+              "justificacion": "La persona a cuyo nombre consta el permiso es el sujeto pasivo.",
+              "trampa": "La persona a cuyo nombre consta el permiso es el sujeto pasivo.",
+              "referencia": "RDL 2/2004, TRLRHL, art. 94",
+              "fuenteNormativa": {
+                "name": "RDL 2/2004, TRLRHL",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+                "article": "94"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con RDL 2/2004, TRLRHL, art. 94; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B06",
+              "tema": 12,
+              "pregunta": "El turismo se adquiere por primera vez en julio. ¿Cómo se prorratea la cuota del IVTM?",
+              "opciones": [
+                "Por semanas",
+                "Por días exactos",
+                "No se prorratea nunca",
+                "Por trimestres naturales"
+              ],
+              "correcta": 3,
+              "justificacion": "La primera adquisición del vehículo obliga al prorrateo por trimestres naturales.",
+              "trampa": "El prorrateo en primera adquisición es por trimestres naturales, no por meses o días.",
+              "referencia": "RDL 2/2004, TRLRHL, art. 96.3",
+              "fuenteNormativa": {
+                "name": "RDL 2/2004, TRLRHL",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+                "article": "96.3"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas contra RDL 2/2004, TRLRHL, art. 96.3; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B07",
+              "tema": 12,
+              "pregunta": "Se vende un terreno urbano con incremento de valor acreditado, sin exención. ¿Qué impuesto municipal grava ese incremento?",
+              "opciones": [
+                "IAE",
+                "IIVTNU",
+                "IBI",
+                "IVTM"
+              ],
+              "correcta": 1,
+              "justificacion": "El hecho imponible es el incremento puesto de manifiesto por la transmisión o constitución de determinados derechos.",
+              "trampa": "El hecho imponible es el incremento puesto de manifiesto por la transmisión o constitución de determinados derechos.",
+              "referencia": "RDL 2/2004, TRLRHL, art. 104",
+              "fuenteNormativa": {
+                "name": "RDL 2/2004, TRLRHL",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+                "article": "104"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con RDL 2/2004, TRLRHL, art. 104; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B08",
+              "tema": 12,
+              "pregunta": "En esa compraventa onerosa el vendedor reside en España. ¿Quién es contribuyente del IIVTNU?",
+              "opciones": [
+                "El registrador",
+                "El transmitente",
+                "El notario",
+                "El adquirente en todo caso"
+              ],
+              "correcta": 1,
+              "justificacion": "En transmisión onerosa, el contribuyente es quien transmite.",
+              "trampa": "Si el transmitente fuera persona física no residente en España, el adquirente sería sustituto del contribuyente.",
+              "referencia": "RDL 2/2004, TRLRHL, art. 106.1.b y 106.2",
+              "fuenteNormativa": {
+                "name": "RDL 2/2004, TRLRHL",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+                "article": "106.1.b y 106.2"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas contra RDL 2/2004, TRLRHL, art. 106.1.b y 106.2; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B09",
+              "tema": 12,
+              "pregunta": "Otro vecino recibe un terreno urbano por donación sujeta al IIVTNU. ¿Quién es contribuyente?",
+              "opciones": [
+                "El gestor",
+                "El ayuntamiento",
+                "El donatario",
+                "El donante siempre"
+              ],
+              "correcta": 2,
+              "justificacion": "En transmisión lucrativa se atiende a quien adquiere.",
+              "trampa": "En transmisiones lucrativas se atiende al adquirente, no al transmitente como en las onerosas.",
+              "referencia": "RDL 2/2004, TRLRHL, art. 106.1.a",
+              "fuenteNormativa": {
+                "name": "RDL 2/2004, TRLRHL",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+                "article": "106.1.a"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con RDL 2/2004, TRLRHL, art. 106.1.a; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B10",
+              "tema": 10,
+              "pregunta": "Una liquidación municipal se notifica individualmente el día 8 de abril. Si el día 20 de mayo es hábil, ¿cuándo acaba el plazo voluntario?",
+              "opciones": [
+                "20 de abril",
+                "5 de mayo",
+                "5 de junio",
+                "20 de mayo"
+              ],
+              "correcta": 3,
+              "justificacion": "Las notificaciones de la primera quincena vencen el día 20 del mes siguiente.",
+              "trampa": "Primera quincena en voluntaria: día 20 del mes posterior; en apremio es del mismo mes.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 62.2.a",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "62.2.a"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas contra Ley 58/2003, General Tributaria, art. 62.2.a; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B11",
+              "tema": 11,
+              "pregunta": "Otra liquidación se notifica el 22 de abril. Si el 5 de junio es hábil, ¿cuándo vence el plazo voluntario?",
+              "opciones": [
+                "5 de junio",
+                "30 de abril",
+                "20 de mayo",
+                "5 de mayo"
+              ],
+              "correcta": 0,
+              "justificacion": "La segunda quincena conduce al día 5 del segundo mes posterior.",
+              "trampa": "Segunda quincena en voluntaria: día 5 del segundo mes posterior, no del siguiente.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 62.2.b",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "62.2.b"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas contra Ley 58/2003, General Tributaria, art. 62.2.b; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B12",
+              "tema": 11,
+              "pregunta": "Si el vencimiento anterior fuese inhábil, ¿qué día se aplica?",
+              "opciones": [
+                "Día de notificación",
+                "Hábil anterior",
+                "Inmediato hábil siguiente",
+                "Último día del mes"
+              ],
+              "correcta": 2,
+              "justificacion": "La norma tributaria prevé el traslado al inmediato hábil siguiente.",
+              "trampa": "No basta con comprobar festivos: también debe comprobarse si el vencimiento es hábil.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 62.2",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "62.2"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas contra Ley 58/2003, General Tributaria, art. 62.2; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B13",
+              "tema": 11,
+              "pregunta": "Vence el plazo voluntario de una liquidación sin pago, sin solicitud de aplazamiento, fraccionamiento o compensación ni otra causa que impida el inicio. ¿Cuándo empieza el período ejecutivo?",
+              "opciones": [
+                "Al notificarse necesariamente la providencia",
+                "A los seis meses",
+                "Al cierre del año",
+                "Al día siguiente del vencimiento voluntario"
+              ],
+              "correcta": 3,
+              "justificacion": "El comienzo del ejecutivo no exige previa providencia de apremio.",
+              "trampa": "El comienzo del ejecutivo no exige previa providencia de apremio.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 161.1.a",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "161.1.a"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con Ley 58/2003, General Tributaria, art. 161.1.a; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B14",
+              "tema": 11,
+              "pregunta": "Una deuda de 400 euros no se paga en voluntaria. Iniciado el período ejecutivo, se ingresa íntegramente antes de notificarse la providencia de apremio. ¿Qué recargo ejecutivo corresponde?",
+              "opciones": [
+                "20 euros",
+                "40 euros",
+                "80 euros",
+                "0 euros"
+              ],
+              "correcta": 0,
+              "justificacion": "El recargo del 5 % sobre 400 euros asciende a 20 euros.",
+              "trampa": "El recargo del 5 % requiere el pago íntegro de la deuda pendiente antes de la notificación de la providencia.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 28.2",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "28.2"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con Ley 58/2003, General Tributaria, art. 28.2; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B15",
+              "tema": 11,
+              "pregunta": "Se notifica providencia por 400 euros y se paga toda la deuda y el recargo reducido dentro del plazo del art. 62.5. ¿Cuánto es ese recargo?",
+              "opciones": [
+                "20 euros",
+                "40 euros",
+                "80 euros",
+                "100 euros"
+              ],
+              "correcta": 1,
+              "justificacion": "El recargo reducido es del 10 % si concurren sus requisitos.",
+              "trampa": "Para el 10 % deben ingresarse deuda y recargo reducido dentro del plazo de apremio.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 28.3",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "28.3"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con Ley 58/2003, General Tributaria, art. 28.3; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B16",
+              "tema": 11,
+              "pregunta": "No concurren los requisitos de los recargos ejecutivo ni reducido. Sobre 400 euros, ¿qué recargo ordinario procede?",
+              "opciones": [
+                "80 euros",
+                "4 euros",
+                "40 euros",
+                "20 euros"
+              ],
+              "correcta": 0,
+              "justificacion": "El recargo ordinario es del 20 %, sin perjuicio de intereses cuando procedan.",
+              "trampa": "Los tres recargos son incompatibles entre sí; el ordinario es compatible con intereses de demora.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 28.4",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "28.4"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con Ley 58/2003, General Tributaria, art. 28.4; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B17",
+              "tema": 11,
+              "pregunta": "¿Qué documento inicia formalmente el procedimiento de apremio?",
+              "opciones": [
+                "Declaración censal",
+                "Providencia de apremio notificada",
+                "Solicitud de aplazamiento",
+                "Recibo bancario"
+              ],
+              "correcta": 1,
+              "justificacion": "El período ejecutivo y el procedimiento de apremio son conceptos distintos.",
+              "trampa": "El período ejecutivo y el procedimiento de apremio son conceptos distintos.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 167.1",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "167.1"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con Ley 58/2003, General Tributaria, art. 167.1; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B18",
+              "tema": 11,
+              "pregunta": "El obligado acredita que ya pagó íntegramente la deuda antes del apremio. ¿Puede oponerse a la providencia por este motivo?",
+              "opciones": [
+                "Solo si tiene un inmueble",
+                "Sí, por extinción de la deuda",
+                "No, la providencia es irrecurrible",
+                "No, solo cabe alegar falta de liquidez"
+              ],
+              "correcta": 1,
+              "justificacion": "La extinción de la deuda es uno de los motivos tasados de oposición.",
+              "trampa": "La oposición al apremio tiene motivos tasados; una mera dificultad económica no equivale a extinción total de la deuda.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 167.3.a",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "167.3.a"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas contra Ley 58/2003, General Tributaria, art. 167.3.a; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B19",
+              "tema": 11,
+              "pregunta": "Una contribuyente solicita aplazamiento en voluntaria de una deuda aplazable por dificultad transitoria de tesorería. ¿Qué efecto tiene mientras se tramita?",
+              "opciones": [
+                "Extingue la deuda",
+                "Obliga a concederlo automáticamente",
+                "Elimina siempre los intereses",
+                "Impide iniciar el período ejecutivo, sin impedir intereses"
+              ],
+              "correcta": 3,
+              "justificacion": "La solicitud de aplazamiento de una deuda aplazable en voluntaria impide el inicio del ejecutivo, pero no el devengo del interés de demora.",
+              "trampa": "No confundir con las solicitudes en ejecutivo: en ese caso el procedimiento de apremio puede continuar, salvo las actuaciones de enajenación en los términos del art. 65.5.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 65.1 y 65.5",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "65.1 y 65.5"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas contra Ley 58/2003, General Tributaria, art. 65.1 y 65.5; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B20",
+              "tema": 10,
+              "pregunta": "Un vecino tiene un crédito reconocido a su favor frente a la misma Administración tributaria. ¿Qué mecanismo puede extinguir su deuda en la cuantía concurrente si se cumplen los requisitos?",
+              "opciones": [
+                "Prescripción inmediata",
+                "Exención retroactiva",
+                "Novación automática",
+                "Compensación"
+              ],
+              "correcta": 3,
+              "justificacion": "La compensación opera con créditos reconocidos en los términos legales.",
+              "trampa": "La compensación opera con créditos reconocidos en los términos legales.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 71",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "71"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con Ley 58/2003, General Tributaria, art. 71; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B21",
+              "tema": 10,
+              "pregunta": "La oficina recibe una petición de perdón de deuda por mera cortesía. ¿Puede condonarla libremente?",
+              "opciones": [
+                "Sí, por cualquier empleado",
+                "No; la condonación exige ley",
+                "Sí, por acuerdo verbal",
+                "Sí, si el importe es menor de 100 euros"
+              ],
+              "correcta": 1,
+              "justificacion": "No cabe condonación discrecional al margen de una ley.",
+              "trampa": "No cabe condonación discrecional al margen de una ley.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 75",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "75"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con Ley 58/2003, General Tributaria, art. 75; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B22",
+              "tema": 10,
+              "pregunta": "Sin interrupciones ni suspensiones, ¿cuál es el plazo general de prescripción del derecho a exigir el pago de una deuda tributaria liquidada?",
+              "opciones": [
+                "Diez años",
+                "Un año",
+                "Cinco años",
+                "Cuatro años"
+              ],
+              "correcta": 3,
+              "justificacion": "La prescripción tributaria general de ese derecho es de cuatro años.",
+              "trampa": "La prescripción tributaria general de ese derecho es de cuatro años.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 66.b",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "66.b"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con Ley 58/2003, General Tributaria, art. 66.b; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B23",
+              "tema": 11,
+              "pregunta": "Un vecino paga dos veces el mismo recibo municipal. ¿Qué procedimiento corresponde solicitar por el duplicado?",
+              "opciones": [
+                "Aplazamiento",
+                "Declaración de fallido",
+                "Devolución de ingresos indebidos",
+                "Recurso contra una sanción inexistente"
+              ],
+              "correcta": 2,
+              "justificacion": "La duplicidad de pago es un supuesto de devolución de ingresos indebidos.",
+              "trampa": "La duplicidad de pago es un supuesto de devolución de ingresos indebidos.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 221.1.a",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "221.1.a"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con Ley 58/2003, General Tributaria, art. 221.1.a; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B24",
+              "tema": 10,
+              "pregunta": "La oficina pretende conceder un beneficio fiscal local sin cobertura en una norma con rango de ley ni en un tratado internacional aplicable. ¿Es posible?",
+              "opciones": [
+                "No, carece de cobertura normativa",
+                "Sí por petición del vecino",
+                "Sí mediante circular interna",
+                "Sí por decisión de cualquier funcionario"
+              ],
+              "correcta": 0,
+              "justificacion": "Los beneficios fiscales locales requieren cobertura en normas con rango de ley o tratados internacionales; las ordenanzas pueden establecerlos en los casos expresamente habilitados por ley.",
+              "trampa": "Una ordenanza no puede crear libremente beneficios fiscales; debe contar con habilitación legal.",
+              "referencia": "RDL 2/2004, TRLRHL, art. 9.1",
+              "fuenteNormativa": {
+                "name": "RDL 2/2004, TRLRHL",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+                "article": "9.1"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con RDL 2/2004, TRLRHL, art. 9.1; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-B25",
+              "tema": 10,
+              "pregunta": "El ayuntamiento quiere delegar facultades de gestión y recaudación tributaria en la Diputación. ¿Es posible conforme al régimen general?",
+              "opciones": [
+                "No, están prohibidas todas las delegaciones",
+                "Solo si desaparece el municipio",
+                "Sí, mediante la delegación prevista legalmente",
+                "Solo mediante contrato privado con el contribuyente"
+              ],
+              "correcta": 2,
+              "justificacion": "La normativa de haciendas locales admite delegación en entidades públicas territoriales en los términos previstos.",
+              "trampa": "La normativa de haciendas locales admite delegación en entidades públicas territoriales en los términos previstos.",
+              "referencia": "RDL 2/2004, TRLRHL, art. 7",
+              "fuenteNormativa": {
+                "name": "RDL 2/2004, TRLRHL",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+                "article": "7"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y alternativas contrastadas con RDL 2/2004, TRLRHL, art. 7; corte de convocatoria pendiente."
+              }
+            }
+          ],
+          "revision": {
+            "estado": "COTEJO_INDIVIDUAL_COMPLETO_TEXTO_CONSOLIDADO",
+            "fecha": "2026-12-06",
+            "fuentes": [
+              "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+            ],
+            "alcance": "Ajustes B06,B08–B12,B14–B16,B19 y R01,R05; cotejo focal arts. 28,62,65 LGT y 96,106 TRLRHL. Pendiente completar comprobación individual y corte aplicable.",
+            "preguntasContrastadas": [
+              "LP-P2-M01-B01",
+              "LP-P2-M01-B02",
+              "LP-P2-M01-B03",
+              "LP-P2-M01-B04",
+              "LP-P2-M01-B05",
+              "LP-P2-M01-B06",
+              "LP-P2-M01-B07",
+              "LP-P2-M01-B08",
+              "LP-P2-M01-B09",
+              "LP-P2-M01-B10",
+              "LP-P2-M01-B11",
+              "LP-P2-M01-B12",
+              "LP-P2-M01-B13",
+              "LP-P2-M01-B14",
+              "LP-P2-M01-B15",
+              "LP-P2-M01-B16",
+              "LP-P2-M01-B17",
+              "LP-P2-M01-B18",
+              "LP-P2-M01-B19",
+              "LP-P2-M01-B20",
+              "LP-P2-M01-B21",
+              "LP-P2-M01-B22",
+              "LP-P2-M01-B23",
+              "LP-P2-M01-B24",
+              "LP-P2-M01-B25"
+            ],
+            "pendientes": [],
+            "limite": "Corte normativo de convocatoria pendiente."
+          },
+          "preguntasReserva": [
+            {
+              "id": "LP-P2-M01-R01",
+              "tema": 11,
+              "pregunta": "Un contribuyente quiere pagar una liquidación notificada en voluntaria el día 2 de septiembre. Si el 20 de octubre es hábil, ¿qué fecha límite corresponde?",
+              "opciones": [
+                "5 de octubre",
+                "20 de septiembre",
+                "20 de octubre",
+                "5 de noviembre"
+              ],
+              "correcta": 2,
+              "justificacion": "Aplicar primera quincena: día 20 del mes posterior.",
+              "trampa": "El plazo de una liquidación individual no debe confundirse con el calendario de recibos periódicos de notificación colectiva.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 62.2.a",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "62.2.a"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas contra Ley 58/2003, General Tributaria, art. 62.2.a; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-R02",
+              "tema": 12,
+              "pregunta": "El padrón del IVTM recoge una motocicleta dada de baja definitiva antes del nuevo período. ¿Se considera apta para circular por el mero hecho de haber estado matriculada?",
+              "opciones": [
+                "Sí si tiene garaje",
+                "No",
+                "Sí si conserva el seguro",
+                "Sí siempre"
+              ],
+              "correcta": 1,
+              "justificacion": "La definición exige matrícula mientras no se haya causado baja.",
+              "trampa": "También pueden ser aptos los vehículos con permisos temporales o matrícula turística; la antigua matrícula por sí sola no basta tras la baja.",
+              "referencia": "RDL 2/2004, TRLRHL, art. 92.2",
+              "fuenteNormativa": {
+                "name": "RDL 2/2004, TRLRHL",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+                "article": "92.2"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas contra RDL 2/2004, TRLRHL, art. 92.2; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-R03",
+              "tema": 10,
+              "pregunta": "Un vecino solicita devolución de un ingreso indebido reconocido. ¿Se exige que pida expresamente el interés de demora para que se abone?",
+              "opciones": [
+                "Solo si supera 100 euros",
+                "Sí siempre",
+                "Solo mediante demanda judicial",
+                "No"
+              ],
+              "correcta": 3,
+              "justificacion": "La Administración abona el interés correspondiente sin necesidad de solicitud expresa.",
+              "trampa": "En ingresos indebidos el interés se devenga desde el ingreso, no desde seis meses después de la solicitud, con las exclusiones legales de cómputo.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 32.2",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "32.2"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas contra Ley 58/2003, General Tributaria, art. 32.2; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-R04",
+              "tema": 12,
+              "pregunta": "El municipio pretende establecer un impuesto no incluido entre los previstos legalmente para entidades locales. ¿Puede crearlo libremente mediante ordenanza?",
+              "opciones": [
+                "No",
+                "Sí por resolución de Alcaldía",
+                "Sí si dura un año",
+                "Sí por mayoría simple"
+              ],
+              "correcta": 0,
+              "justificacion": "La potestad tributaria local se ejerce dentro de los tributos legalmente previstos.",
+              "trampa": "Distingue los tres impuestos municipales obligatorios de los dos potestativos previstos en el art. 59.",
+              "referencia": "RDL 2/2004, TRLRHL, art. 59",
+              "fuenteNormativa": {
+                "name": "RDL 2/2004, TRLRHL",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+                "article": "59"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas contra RDL 2/2004, TRLRHL, art. 59; corte de convocatoria pendiente."
+              }
+            },
+            {
+              "id": "LP-P2-M01-R05",
+              "tema": 11,
+              "pregunta": "Se notifica la providencia de apremio el día 10 de julio. Si el 20 de julio es hábil, ¿hasta cuándo puede pagarse en el plazo del art. 62.5?",
+              "opciones": [
+                "20 de julio",
+                "5 de agosto",
+                "20 de agosto",
+                "31 de julio"
+              ],
+              "correcta": 0,
+              "justificacion": "El plazo de apremio de primera quincena vence el día 20 del mismo mes, no del siguiente.",
+              "trampa": "El plazo de apremio de primera quincena vence el día 20 del mismo mes, no del siguiente.",
+              "referencia": "Ley 58/2003, General Tributaria, art. 62.5.a",
+              "fuenteNormativa": {
+                "name": "Ley 58/2003, General Tributaria",
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+                "article": "62.5.a"
+              },
+              "revisionJuridica": {
+                "estado": "CONTRASTADA_TEXTO_CONSOLIDADO",
+                "fecha": "2026-12-06",
+                "alcance": "Clave y cuatro alternativas revisadas contra Ley 58/2003, General Tributaria, art. 62.5.a; corte de convocatoria pendiente."
+              }
+            }
+          ]
+        }
+      ],
+      "nota": "Entrenamiento original. Dos bloques independientes de 40 minutos con 25 titulares y cinco reservas propias, según la rectificación del Tribunal del 04/12/2026. Según el anuncio del 03/12/2026, cada supuesto se califica de 0 a 10 (+0,40/−0,10/0), y la media mínima es 5 sin mínimo individual.",
+      "revision": {
+        "estado": "COTEJO_INDIVIDUAL_COMPLETO_TEXTO_CONSOLIDADO",
+        "fecha": "2026-12-06",
+        "total": 60,
+        "notaTemporal": "LGT art. 65.2.f: modificación publicada 25/11/2026, vigencia 01/01/2027. No afecta al supuesto B19, que presupone deuda aplazable y pregunta por arts. 65.1 y 65.5. Confirmar corte normativo antes de promover."
+      },
+      "distribucionRespuestas": {
+        "A": [
+          7,
+          6,
+          6,
+          6
+        ],
+        "B": [
+          7,
+          6,
+          6,
+          6
+        ],
+        "reservasA": [
+          2,
+          1,
+          1,
+          1
+        ],
+        "reservasB": [
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      "formato": "LA_PUEBLA_P2_RECTIFICACION_20261204"
+    }
   ]
 }

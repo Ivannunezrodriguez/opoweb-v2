@@ -1,6 +1,8 @@
 import {nextReview,adaptiveQuestions,cleanSchedule} from './practice-adaptive.js?v=2026.11.24.2';
 import {smartPool,smartSizeOptions,chooseSmartQuestions,smartScore} from './practice-smart.js';
 
+import {scoreLaPueblaRectified} from './practice-la-puebla-second.js?v=2026.12.06.03';
+
 const app = document.querySelector('#practice-app');
 const THEME_KEY = 'opoweb-theme';
 const SELECTED_CALL_KEY = 'opoweb-selected-convocatoria';
@@ -343,6 +345,20 @@ function renderHistory(progress) {
   return `<div class="history-summary"><div><span>Intentos</span><strong>${progress.attempts.length}</strong></div><div><span>Media</span><strong>${progress.average}%</strong></div><div><span>Mejor resultado</span><strong>${progress.best}%</strong></div></div><div class="history-list">${progress.attempts.slice(0, 8).map(item => `<article class="history-item"><div><strong>${escapeHtml(item.title)}</strong><span>${formatAttemptDate(item.completedAt)}</span></div><b>${item.notaPractica != null ? `${Number(item.notaPractica).toFixed(2).replace('.', ',')}/${Number(item.notaPracticaMax) || item.total} práctica` : item.notaExamen != null ? `${Number(item.notaExamen).toFixed(2).replace('.', ',')}/10` : `${item.notaDirecta != null ? `${Number(item.notaDirecta).toFixed(2).replace('.', ',')}/${item.total} directa` : `${item.correct}/${item.total} · ${item.percentage}%`}`}</b></article>`).join('')}</div>`;
 }
 
+// Repaso dirigido C1: reutiliza exclusivamente el mapa de preguntas evaluables.
+function c1TrapPool(pool, errors = {}) {
+  const unique = new Map();
+  const count = q => Number(errors[q.id]?.count) || 0;
+  for (const q of pool) {
+    if (Number(q.tema) === 22 || typeof q.trampa !== 'string' || !q.trampa.trim() ||
+        typeof q.pregunta !== 'string') continue;
+    const key = q.pregunta.normalize('NFC').trim().toLocaleLowerCase('es').replace(/\s+/g, ' ');
+    if (!key) continue;
+    const previous = unique.get(key);
+    if (!previous || count(q) > count(previous)) unique.set(key, q);
+  }
+  return [...unique.values()].sort((a,b) => count(b)-count(a));
+}
 function smartTrainingPanel(progress) {
   const available=questionMap.size;
   const failures=smartPool([...questionMap.values()],{mode:'errors',errors:progress.errors}).length;
@@ -350,7 +366,7 @@ function smartTrainingPanel(progress) {
     <p>Selecciona un tema o mezcla varios. Práctica con preguntas reales y sin repetir. Repite los errores guardados hasta acertarlos; todo queda en este navegador y solo en esta convocatoria.</p>
     <div class="smart-controls">
       <label>Tema <select id="smart-theme"><option value="all">Todos los temas disponibles</option>${programme.temas.filter(t=>[...questionMap.values()].some(q=>q.tema===t.numero)).map(t=>`<option value="${t.numero}">Tema ${t.numero} · ${escapeHtml(t.titulo)}</option>`).join('')}</select></label>
-      <label>Tipo <select id="smart-mode"><option value="mix">Test aleatorio sin duplicados</option><option value="adaptive">Test adaptado a mi rendimiento</option><option value="spaced">Repaso espaciado vencido</option><option value="errors">Repetir errores pendientes (${failures})</option></select></label>
+      <label>Tipo <select id="smart-mode"><option value="mix">Test aleatorio sin duplicados</option><option value="adaptive">Test adaptado a mi rendimiento</option><option value="spaced">Repaso espaciado vencido</option><option value="errors">Repetir errores pendientes (${failures})</option>${activeCall.id === 'diputacion-toledo-administrativo-c1-2026' ? '<option value="traps">Repaso final C1 · trampas de examen</option>' : ''}</select></label>
       <label>Preguntas <select id="smart-count"></select></label>
     </div>
     <p class="search-count" id="smart-availability" role="status">${available} preguntas reales disponibles en esta convocatoria.</p>
@@ -371,6 +387,7 @@ function connectSmartTraining() {
     const mode=modeInput.value;
     const progress=readProgress();
     let pool=smartPool([...questionMap.values()],{theme,mode,errors:progress.errors});
+    if(mode==='traps')pool=c1TrapPool(pool,progress.errors);
     if(['adaptive','spaced'].includes(mode))pool=adaptiveQuestions(pool,progress,mode);
     const sizes=smartSizeOptions(pool.length);
     const previous=Number(sizeInput.value);
@@ -378,7 +395,7 @@ function connectSmartTraining() {
     if(sizes.includes(previous))sizeInput.value=String(previous);
     startButton.disabled=!pool.length;
     availability.textContent=pool.length
-      ? `${pool.length} preguntas diferentes disponibles. ${mode==='errors'?'Los fallos repetidos tienen prioridad.':mode==='spaced'?'Preguntas cuyo repaso ya corresponde.':mode==='adaptive'?'Prioridad por vencimiento, cobertura y rendimiento.':'Selección aleatoria en cada intento.'}`
+      ? `${pool.length} preguntas diferentes disponibles. ${mode==='traps'?'Preguntas con trampa explicada; los errores guardados tienen prioridad.':mode==='errors'?'Los fallos repetidos tienen prioridad.':mode==='spaced'?'Preguntas cuyo repaso ya corresponde.':mode==='adaptive'?'Prioridad por vencimiento, cobertura y rendimiento.':'Selección aleatoria en cada intento.'}`
       : (mode==='spaced'?'No hay repasos vencidos en esta selección.':mode==='errors'?'No tienes errores pendientes en este tema. Corrige un test o elige otro tema.':'No hay preguntas evaluables para esta selección.');
   };
   themeInput.addEventListener('change',refresh);
@@ -388,14 +405,15 @@ function connectSmartTraining() {
     const mode=modeInput.value;
     const progress=readProgress();
     let pool=smartPool([...questionMap.values()],{theme,mode,errors:progress.errors});
+    if(mode==='traps')pool=c1TrapPool(pool,progress.errors);
     if(['adaptive','spaced'].includes(mode))pool=adaptiveQuestions(pool,progress,mode);
     const size=Number(sizeInput.value);
     if(!smartSizeOptions(pool.length).includes(size)){
       refresh();return;
     }
-    const chosen=['adaptive','spaced'].includes(mode)?pool.slice(0,size):chooseSmartQuestions(pool,{size,mode,errors:progress.errors});
+    const chosen=['adaptive','spaced'].includes(mode)?pool.slice(0,size):chooseSmartQuestions(pool,{size,mode:mode==='traps'?'errors':mode,errors:progress.errors});
     if(theme!==null)markThemeOpened(theme);
-    const title=`${mode==='errors'?'Repaso de errores':'Test inteligente'} · ${theme===null?'todos los temas':'Tema '+theme} · ${size} preguntas`;
+    const title=`${mode==='traps'?'Repaso final C1 · trampas':mode==='errors'?'Repaso de errores':'Test inteligente'} · ${theme===null?'todos los temas':'Tema '+theme} · ${size} preguntas`;
     renderExercise(chosen,title,`SMART-${activeCall.id}-${mode}-${theme??'all'}-${Date.now()}`,'inteligente');
   });
   refresh();
@@ -464,7 +482,7 @@ function validateProgressBackup(payload) {
     if(Number.isInteger(a.answered)&&a.answered>=0&&a.answered<=a.total)
       item.answered=a.answered;
     for(const key of ['notaExamen','notaDirecta','notaOliasTeoria','notaOliasPsico',
-                       'notaPractica','notaPracticaMax']){
+                       'notaPractica','notaPracticaMax','notaLpA','notaLpB']){
       if(a[key]===null)item[key]=null;
       else if(typeof a[key]==='number'&&Number.isFinite(a[key])&&Math.abs(a[key])<=1000)
         item[key]=a[key];
@@ -543,20 +561,40 @@ function renderHub(smartQuery = '') {
         ? '<section class="panel"><h2>Olías C2 · Dos pruebas eliminatorias</h2><p><strong>Primera: 50 preguntas del temario, máximo 50 puntos, mínimo 25.</strong> <strong>Segunda: 20 preguntas psicotécnicas, máximo 50 puntos, mínimo 25.</strong> Cada error penaliza un tercio del acierto. Las dos pruebas se realizan consecutivamente el mismo día; el tribunal fijará su duración.</p><p><strong>Reserva editorial:</strong> el tema 13 (callejero municipal) continúa en revisión de la fuente primaria INE; por ello no se ofrece su banco como test ni se utiliza en los simulacros de 50+20.</p><p>Los simulacros de 50+20 son <strong>entrenamiento propio de OpoWeb, no exámenes oficiales</strong>. Se califican las dos pruebas por separado, con mínimo 25/50 en cada una. Fuente: BOP Toledo n.º 204 de 23/10/2026, anuncio 4833, bases y anexo II.</p></section>'
         : '';
   const practicalModels = Array.isArray(simulacros.simulacrosPracticos) ? simulacros.simulacrosPracticos : [];
+  const lpNextExercise = activeCall.id === 'la-puebla-auxiliar-administrativo-2026';
+  const lpSecondModels = lpNextExercise ? (simulacros.segundoEjercicioModelos || []).filter(isLpSecondReady) : [];
+  const lpReviewItems = lpSecondModels.flatMap(model => model.supuestos.flatMap(part => part.preguntas.map(q => normaliseQuestion({...q,enunciado:part.enunciado})))).filter(q => Number(progress.errors[q.id]?.count)>0).sort((a,b)=>Number(progress.errors[b.id].count)-Number(progress.errors[a.id].count));
   const openCases = supuestos.supuestos.filter(item => Array.isArray(item.cuestiones));
   const testCases = supuestos.supuestos.filter(item => !Array.isArray(item.cuestiones));
   app.innerHTML = `
-    <section class="panel intro"><div class="intro-row"><div><h2>Centro de entrenamiento · ${escapeHtml(activeCall.shortLabel)}</h2><p>Tests por tema, supuestos prácticos y simulacros con justificación, trampa y referencia.</p></div>${callSelector()}</div><div class="summary-grid"><div class="summary-card"><strong>${supuestos.supuestos.length}</strong><span>supuestos prácticos</span></div><div class="summary-card"><strong>${simulacros.simulacros.length + practicalModels.length}</strong><span>simulacros</span></div><div class="summary-card"><strong>${progress.attempts.length}</strong><span>intentos guardados</span></div></div></section>
-    ${examBanner}
+    <section class="panel intro"><div class="intro-row"><div><h2>Centro de entrenamiento · ${escapeHtml(activeCall.shortLabel)}</h2><p>Tests por tema, supuestos prácticos y simulacros con justificación, trampa y referencia.</p></div>${callSelector()}</div><div class="summary-grid"><div class="summary-card"><strong>${supuestos.supuestos.length}</strong><span>${lpNextExercise ? "casos complementarios" : "supuestos prácticos"}</span></div><div class="summary-card"><strong>${simulacros.simulacros.length + practicalModels.length}</strong><span>${lpNextExercise ? "modelos anteriores" : "simulacros"}</span></div><div class="summary-card"><strong>${progress.attempts.length}</strong><span>intentos guardados</span></div></div></section>
+    ${lpNextExercise ? '<section class="panel" id="lp-next-exercise"><h2>La Puebla C2 · preparación activa del segundo ejercicio</h2><p><strong>15/01/2027 · 10:00 · dos bloques de hasta 40 minutos.</strong> Rectificación del Tribunal de 04/12/2026: 25 preguntas y cinco reservas en cada bloque. Se entrega el primero antes de comenzar el segundo y la nota final es la media de ambos. Cálculo de entrenamiento por supuesto: +0,40 acierto, −0,10 error, blanco 0.</p><p><strong>Modelos nuevos ajustados: '+lpSecondModels.length+' disponibles.</strong> Los modelos anteriores no reproducen este formato y no se contabilizan como preparación específica. '+(lpSecondModels.length ? '' : 'Pendiente de revisión e incorporación de los nuevos ejercicios. ')+'Entrenamiento no oficial: se aplica la escala de 0 a 10 por supuesto del anuncio del 03/12/2026, antes de calcular la media. Mínimo 5/10 de media, sin mínimo individual. Las bases exigen la legislación vigente en la fecha del examen; pendiente cotejo final antes del 15/01/2027.</p>'+lpSecondModels.map(m=>'<p><button class="btn" type="button" data-lp-second="'+escapeHtml(m.id)+'">'+escapeHtml(m.titulo)+' · 2 × (25 + 5)</button></p>').join('')+'<p><button id="lp-second-errors" class="btn secondary" type="button" '+(lpReviewItems.length?'':'disabled')+'>Repasar fallos del segundo ejercicio ('+lpReviewItems.length+')</button></p><p class="small">Repaso específico sin nota de simulacro; las preguntas de reserva no se incluyen en el historial ordinario.</p><p>El temario oficial continúa siendo la referencia; no se excluyen epígrafes sin respaldo del programa o las bases.</p></section><details class="panel"><summary>Consultar información histórica del primer ejercicio</summary>'+examBanner+'</details>' : examBanner}
+    ${activeCall.id === 'diputacion-toledo-administrativo-c1-2026' ? `
+      <section class="panel" id="c1-final-review" aria-labelledby="c1-final-review-title">
+        <h2 id="c1-final-review-title">Diputación C1 · ruta de repaso final</h2>
+        <p>Itinerario de entrenamiento recomendado, no ponderación oficial del temario. Utiliza los bancos existentes y registra tus resultados en este navegador.</p>
+        <ol>
+          <li><strong>Diagnóstico:</strong> completa un simulacro largo de 50 preguntas en 60 minutos; después revisa cada error y cada respuesta dudosa.</li>
+          <li><strong>Procedimiento y organización (T1–11):</strong> plazos, silencio, eficacia, recursos, competencia y notificaciones. <a href="practice.html?convocatoria=diputacion-toledo-administrativo-c1-2026&amp;smart=traps&amp;smartTheme=5">Empezar por las trampas del T5</a>.</li>
+          <li><strong>Régimen local y personal (T12–21, T23–24):</strong> órganos, competencias, contratación, empleo público, trabajo, prevención e igualdad. T22 sigue reservado por revisión jurídica.</li>
+          <li><strong>Tributos, presupuesto y administración digital (T25–31):</strong> distingue recargos, fases de gasto, impuestos, protección de datos y certificados.</li>
+          <li><strong>Informática (T32–40):</strong> Windows 11 Pro, Edge, GroupWise 24, LibreOffice 24 y hardware. Comprueba especialmente los procedimientos y formatos de archivo.</li>
+          <li><strong>Consolidación:</strong> alterna los modelos largos restantes con los errores guardados y los supuestos ya disponibles. El día anterior prioriza los fallos recurrentes y las fichas rápidas.</li>
+        </ol>
+        <p><a class="btn secondary" href="practice.html?convocatoria=diputacion-toledo-administrativo-c1-2026&amp;smart=traps">Repasar trampas de todos los temas</a> <a class="btn secondary" href="practice.html?convocatoria=diputacion-toledo-administrativo-c1-2026&amp;smart=errors">Repetir mis errores</a> <a class="btn secondary" href="practice.html?convocatoria=diputacion-toledo-administrativo-c1-2026&amp;smart=adaptive">Repaso adaptativo</a></p>
+        <p class="small">Los modelos largos cubren conjuntamente 39 de 40 temas, sin el T22. La presencia de preguntas no acredita una auditoría jurídica integral ni predice el examen.</p>
+      </section>` : ''}
+
     <section class="panel"><div class="section-heading"><div><h2>Mi progreso</h2><p class="search-count">Se guarda únicamente en este navegador y por convocatoria.</p></div><div class="progress-actions"><button id="backup-progress" class="btn secondary" type="button">Guardar copia JSON</button><button id="restore-progress" class="btn secondary" type="button">Restaurar copia JSON</button><input id="restore-progress-file" type="file" accept=".json,application/json" hidden>${progress.attempts.length || progress.openedThemes.length ? '<button id="reset-progress" class="btn secondary" type="button">Borrar historial</button>' : ''}</div></div>${renderProgressDetails(progress)}${renderHistory(progress)}</section>
     ${smartTrainingPanel(progress)}
     <section class="panel"><h2>Test por tema</h2><p class="search-count">Preguntas disponibles por tema de los ${activeCall.themeCount} temas.</p><div class="practice-grid">${programme.temas.map(theme => { const stat = progress.themeStats[String(theme.numero)]; const score = stat?.answered ? `${Math.round((stat.correct / stat.answered) * 100)}% acumulado` : 'Sin intentos'; const count = [...questionMap.values()].filter(q => q.tema === theme.numero).length; return `<button class="practice-card" type="button" data-theme-test="${theme.numero}" ${count ? '' : 'disabled aria-disabled="true"'}><span class="badge">${count ? `${count} preguntas · ${escapeHtml(score)}${activeCall.id === 'uc3m-auxiliar-administrativa-c2-2026' ? (theme.estado === 'AUDITADO' ? ' · AUDITADO documental' : ' · EN REVISIÓN jurídica') : ''}` : 'Preguntas en revisión jurídica'}</span><h3>Tema ${theme.numero}. ${escapeHtml(theme.titulo)}</h3></button>`; }).join('')}</div></section>
     ${activeCall.id === 'uc3m-auxiliar-administrativa-c2-2026' ? '<section class="panel"><h2>Itinerario específico · 24 apartados de repaso</h2><p>Mapa de los apartados que no tenían preguntas históricas en sus matrices. Reutiliza bancos complementarios sin duplicar los ítems ni contarlos como oficiales.</p><a class="btn secondary" href="uc3m-24-bloques.html">Abrir los 24 apartados y sus repasos</a></section>' : ''}
     ${activeCall.id === 'uc3m-auxiliar-administrativa-c2-2026' ? '<section class="panel"><h2>Repaso exprés · antes del examen</h2><p><strong>30 preguntas en 30 minutos</strong>, desde los temas 2 a 20, con penalización de <strong>−1/3</strong> por error. Es un entrenamiento original que reutiliza bancos existentes, no un examen oficial ni una predicción de nota de corte.</p><button type="button" class="btn" id="uc3m-quick-review">Empezar repaso exprés (30 min)</button></section>' : ''}
     ${renderExtraRepasos()}
-    ${supuestos.supuestos.length ? `<section class="panel"><h2>Supuestos prácticos</h2><p class="search-count">Casos transversales con solución razonada y trazabilidad.</p><div class="practice-grid">${[...testCases, ...openCases].map(item => `<button class="practice-card" type="button" data-case="${item.id}"><span class="badge">Temas ${(item.temas || []).join(', ')}</span><h3>${escapeHtml(item.titulo)}</h3><p>${escapeHtml(item.enunciado)}</p></button>`).join('')}</div></section>` : ''}
-    ${practicalModels.length ? `<section class="panel" id="simulacros-practicos"><h2>Simulacros prácticos · segundo ejercicio</h2><p class="search-count">Casos originales de desarrollo y test con soluciones orientativas. Formato y duración definitivos pendientes del Tribunal. Autocorrección manual en desarrollo y corrección objetiva en test; ninguna nota es oficial.</p><div class="practice-grid">${practicalModels.map(item => `<button class="practice-card" type="button" data-practical-sim="${escapeHtml(item.id)}"><span class="badge">${item.cuestiones.length} apartados · ${item.tiempoSugeridoMinutos} min sugeridos (no oficiales)</span><h3>${escapeHtml(item.titulo)}</h3><p>${escapeHtml(item.enunciado)}</p></button>`).join("")}</div></section>` : ""}
-    ${simulacros.simulacros.length ? `<section class="panel"><h2>Simulacros transversales</h2><div class="practice-grid">${simulacros.simulacros.map(item => `<button class="practice-card" type="button" data-sim="${item.id}"><span class="badge">${item.preguntas.length} preguntas${item.preguntasReserva?.length ? ' + 5 de reserva' : ''} · ${item.duracionMinutos ? `${item.duracionMinutos} min` : "Duración oficial pendiente"}</span><h3>${escapeHtml(item.titulo)}</h3><p>${escapeHtml(item.instrucciones || 'Corrección al finalizar.')}</p></button>`).join('')}</div></section>` : ''}`;
+    ${lpNextExercise ? '<details class="panel" id="lp-complementary"><summary>Material complementario e histórico · abrir solo para reforzar contenidos</summary><p>No reproduce el segundo ejercicio de enero.</p>' : ''}
+    ${supuestos.supuestos.length ? `<section class="panel"><h2>${lpNextExercise ? "Casos complementarios" : "Supuestos prácticos"}</h2><p class="search-count">Casos transversales con solución razonada y trazabilidad.</p><div class="practice-grid">${[...testCases, ...openCases].map(item => `<button class="practice-card" type="button" data-case="${item.id}"><span class="badge">Temas ${(item.temas || []).join(', ')}</span><h3>${escapeHtml(item.titulo)}</h3><p>${escapeHtml(item.enunciado)}</p></button>`).join('')}</div></section>` : ''}
+    ${practicalModels.length ? `<section class="panel" id="simulacros-practicos"><h2>${lpNextExercise ? "Prácticos anteriores · material complementario" : "Simulacros prácticos · segundo ejercicio"}</h2><p class="search-count">${lpNextExercise ? "Modelos anteriores de desarrollo y test; no ajustados al formato de enero." : "Casos originales de desarrollo y test con soluciones orientativas. Formato y duración definitivos pendientes del Tribunal."} Autocorrección manual en desarrollo y corrección objetiva en test; ninguna nota es oficial.</p><div class="practice-grid">${practicalModels.map(item => `<button class="practice-card" type="button" data-practical-sim="${escapeHtml(item.id)}"><span class="badge">${item.cuestiones.length} apartados · ${item.tiempoSugeridoMinutos} min sugeridos (no oficiales)</span><h3>${escapeHtml(item.titulo)}</h3><p>${escapeHtml(item.enunciado)}</p></button>`).join("")}</div></section>` : ""}
+    ${simulacros.simulacros.length ? `<section class="panel"><h2>${lpNextExercise ? "Tests y simulacros del primer ejercicio · histórico" : "Simulacros transversales"}</h2><div class="practice-grid">${simulacros.simulacros.map(item => `<button class="practice-card" type="button" data-sim="${item.id}"><span class="badge">${item.preguntas.length} preguntas${item.preguntasReserva?.length ? ' + 5 de reserva' : ''} · ${item.duracionMinutos ? `${item.duracionMinutos} min` : "Duración oficial pendiente"}</span><h3>${escapeHtml(item.titulo)}</h3><p>${escapeHtml(item.instrucciones || 'Corrección al finalizar.')}</p></button>`).join('')}</div></section>` : ''}${lpNextExercise ? '</details>' : ''}`;
 
   document.querySelector('#practice-call-selector')?.addEventListener('change', event => {
     const requestId = latestCallLoad + 1;
@@ -564,6 +602,15 @@ function renderHub(smartQuery = '') {
       if (requestId !== latestCallLoad) return;
       app.innerHTML = `<section class="panel"><h2>Error de carga</h2><p>${escapeHtml(error.message)}</p></section>`;
     });
+  });
+  document.querySelectorAll('[data-lp-second]').forEach(button => button.addEventListener('click', () => {
+    const model = lpSecondModels.find(m => m.id === button.dataset.lpSecond);
+    if (!model || !isLpSecondReady(model)) return;
+    renderLpSecond(model);
+  }));
+  document.querySelector('#lp-second-errors')?.addEventListener('click', () => {
+    if (!lpReviewItems.length) return;
+    renderExercise(lpReviewItems.slice(0,50), 'La Puebla · repaso de fallos del segundo ejercicio', 'LP-P2-ERRORS-'+Date.now(), 'lp-second-review');
   });
   document.querySelector('#backup-progress')?.addEventListener('click', exportProgressBackup);
   document.querySelector('#restore-progress')?.addEventListener('click',()=>document.querySelector('#restore-progress-file')?.click());
@@ -661,6 +708,86 @@ function renderOpenCase(item) {
   scrollTo({ top: 0, behavior: 'smooth' });
 }
 
+function isLpSecondReady(model) {
+  if (!model || model.formato !== 'LA_PUEBLA_P2_RECTIFICACION_20261204' ||
+      !['VALIDADO_EVALUABLE','ENTRENAMIENTO_PROVISIONAL'].includes(model.estado) ||
+      !Array.isArray(model.supuestos) || model.supuestos.length !== 2 ||
+      !model.supuestos.every((p,i) => p?.id === (i===0 ? 'A' : 'B') &&
+        typeof p.enunciado === 'string' && Array.isArray(p.preguntas) && p.preguntas.length === 25 &&
+        Array.isArray(p.preguntasReserva) && p.preguntasReserva.length === 5)) return false;
+  const items = model.supuestos.flatMap(p => [...p.preguntas,...p.preguntasReserva]);
+  return items.every(q => q && typeof q.id === 'string' && typeof q.pregunta === 'string' &&
+    Array.isArray(q.opciones) && q.opciones.length === 4 && new Set(q.opciones).size === 4 &&
+    Number.isInteger(q.correcta) && q.correcta >= 0 && q.correcta < 4) &&
+    new Set(items.map(q=>q.id)).size === 60;
+}
+
+function renderLpSecond(model) {
+  const blocks = model.supuestos.map(part => [...part.preguntas, ...part.preguntasReserva]
+    .map(q => normaliseQuestion({...q,enunciado:part.enunciado})));
+  const selections = [];
+  const title = escapeHtml(model.titulo);
+  const focusHeading = () => {
+    document.querySelector('#lp-stage-title')?.focus({preventScroll:true});
+    scrollTo({top:0,behavior:'instant'});
+  };
+  const showFinal = () => {
+    // Conserva el orden que usa el historial ordinario: 50 titulares, luego 10 reservas.
+    const items = [...blocks[0].slice(0,25),...blocks[1].slice(0,25),...blocks[0].slice(25),...blocks[1].slice(25)];
+    const picked = [...selections[0].slice(0,25),...selections[1].slice(0,25),...selections[0].slice(25),...selections[1].slice(25)];
+    app.innerHTML = '<div class="toolbar sticky-toolbar practice-toolbar"><button id="practice-back" class="btn secondary" type="button">← Entrenamiento</button><button id="finish" class="btn" type="button">Corregir</button></div><div id="exercise-form" class="exercise-list">' +
+      items.map((item,i) => {
+        const heading = ({0:'Supuesto A · titulares',25:'Supuesto B · titulares',50:'Supuesto A · reservas',55:'Supuesto B · reservas'})[i];
+        const localIndex = i < 50 ? i % 25 + 1 : 'R' + ((i - 50) % 5 + 1);
+        return (heading ? '<section class="panel"><h3>'+heading+'</h3></section>' : '') + renderQuestion(item,i,i>=50,50,localIndex);
+      }).join('') + '</div>';
+    document.querySelector('#practice-back').addEventListener('click',renderHub);
+    picked.forEach((value,i) => {
+      if (value !== null) document.querySelector('input[name="q-'+i+'"][value="'+value+'"]').checked = true;
+    });
+    finishExercise(items,null,{exerciseId:model.id,title:model.titulo,type:'lp-second',primaryCount:50});
+  };
+  const start = index => {
+    const letter = index===0 ? 'A' : 'B';
+    const items = blocks[index];
+    const picked = Array(30).fill(null);
+    const deadline = Date.now() + 40 * 60_000;
+    let timerId, done = false;
+    app.innerHTML = '<div class="toolbar sticky-toolbar practice-toolbar"><button id="practice-back" class="btn secondary" type="button">Salir del simulacro</button><strong id="timer" class="timer" role="timer" aria-label="Tiempo restante del supuesto '+letter+'" aria-live="off"></strong><button id="finish" class="btn" type="button">Entregar supuesto '+letter+'</button></div><section class="panel"><h2 id="lp-stage-title" tabindex="-1">'+title+' · supuesto '+letter+'</h2><p>40 minutos. Una vez entregado este bloque no podrás cambiar sus respuestas. Si se agota el tiempo, se entrega automáticamente.</p></section><form id="exercise-form" class="exercise-list">' +
+      items.map((item,i) => (i===25 ? '<section class="panel"><h3>Reservas del supuesto '+letter+'</h3><p>Son de este bloque y no puntúan por defecto.</p></section>' : '') + renderQuestion(item,i,i>=25,25)).join('') + '</form>';
+    const timer = document.querySelector('#timer');
+    const submit = () => {
+      if (done) return;
+      done = true; clearInterval(timerId); selections[index] = picked;
+      if (index===1) { showFinal(); return; }
+      app.innerHTML = '<section class="panel"><h2 id="lp-stage-title" tabindex="-1">Supuesto A entregado</h2><p>Las respuestas del primero están cerradas. El segundo reloj empieza al pulsar el botón.</p><button class="btn" type="button" id="lp-start-b">Empezar supuesto B · 40 min</button> <button class="btn secondary" type="button" id="practice-back">Salir del simulacro</button></section>';
+      document.querySelector('#lp-start-b').addEventListener('click',()=>start(1),{once:true});
+      document.querySelector('#practice-back').addEventListener('click',renderHub);
+      focusHeading();
+    };
+    document.querySelector('#practice-back').addEventListener('click',()=>{done=true;clearInterval(timerId);renderHub();});
+    document.querySelector('#finish').addEventListener('click',submit);
+    const form=document.querySelector('#exercise-form');
+    form.addEventListener('submit',event=>event.preventDefault());
+    form.addEventListener('change',event=>{
+      if (Date.now() >= deadline) {submit();return;}
+      const field = event.target;
+      const match = field.name?.match(/^q-(\d+)$/);
+      if (match && field.type==='radio') picked[Number(match[1])] = Number(field.value);
+    });
+    const tick = () => {
+      const remaining = Math.max(0,Math.ceil((deadline-Date.now())/1000));
+      timer.textContent = '⏱ '+String(Math.floor(remaining/60)).padStart(2,'0')+':'+String(remaining%60).padStart(2,'0');
+      if (remaining<=300) timer.classList.add('timer-warning');
+      if (remaining===0) submit();
+    };
+    timerId = setInterval(tick,250);
+    tick();
+    focusHeading();
+  };
+  start(0);
+}
+
 function renderExercise(items, title, exerciseId, type, durationMinutes = null, primaryCount = items.length) {
   const oliaModel = String(exerciseId).startsWith('OLIAS-SIM-');
   const deadline = durationMinutes ? Date.now() + durationMinutes * 60000 : null;
@@ -685,8 +812,8 @@ function renderExercise(items, title, exerciseId, type, durationMinutes = null, 
   scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-function renderQuestion(item, index, isReserve = false, primaryCount = 0) {
-  const questionLabel = isReserve ? 'R' + (index - primaryCount + 1) : String(index + 1);
+function renderQuestion(item, index, isReserve = false, primaryCount = 0, labelOverride = null) {
+  const questionLabel = labelOverride ?? (isReserve ? 'R' + (index - primaryCount + 1) : String(index + 1));
   const prompt = item.enunciado ? `${item.enunciado} ${item.pregunta}` : item.pregunta;
   return `<fieldset class="panel question-card" data-question="${index}" aria-describedby="question-prompt-${index}"><legend><span>${questionLabel}</span> ${escapeHtml(item.titulo || item.id)}</legend><p class="question-text" id="question-prompt-${index}">${escapeHtml(prompt)}</p><div class="option-list">${item.opciones.map((option, optionIndex) => `<label class="option-row"><input type="radio" name="q-${index}" value="${optionIndex}"><span><strong>${String.fromCharCode(65 + optionIndex)}.</strong> ${escapeHtml(option)}</span></label>`).join('')}</div><div class="solution" hidden></div></fieldset>`;
 }
@@ -749,18 +876,44 @@ function finishExercise(items, timerId, metadata) {
   const oliaPass = oliaExam && theory.score >= 25 && psych.score >= 25;
   const errors = answered - correct;
   // La Puebla y Diputación C1: +0,20/acierto, -0,05/error, 0/en blanco; reservas fuera de la nota ordinaria.
-  const examGrade = (officialExam || diputacionC1Exam) ? Number(Math.max(0, correct * 0.2 - errors * 0.05).toFixed(2)) : diputacionC2Exam ? Number((correct * 0.2 - errors * 0.05).toFixed(2)) : null;
+  const scoreLpSecond = substitutions => {
+    const marks = results.map(r=>!r.answered?'blank':r.correct?'correct':'wrong');
+    return scoreLaPueblaRectified([...marks.slice(0,25),...marks.slice(50,55)],[...marks.slice(25,50),...marks.slice(55,60)],substitutions);
+  };
+  const lpSecondScore = metadata.type === 'lp-second' && activeCall.id === 'la-puebla-auxiliar-administrativo-2026' && primaryCount===50 && items.length===60 ? scoreLpSecond() : null;
+  const examGrade = lpSecondScore ? lpSecondScore.mean : (officialExam || diputacionC1Exam) ? Number(Math.max(0, correct * 0.2 - errors * 0.05).toFixed(2)) : diputacionC2Exam ? Number((correct * 0.2 - errors * 0.05).toFixed(2)) : null;
   // UC3M: nota DIRECTA A-E/3; no declarar APTO ni inferir transformación, su corte lo fija el tribunal.
   const directScore = (uc3mExam || uc3mQuick) ? Number((correct - errors / 3).toFixed(2)) : null;
   const smartResult=metadata.type==='inteligente'
     ? smartScore(activeCall.id,{correct,wrong:errors,total:primaryCount}) : null;
   const completedAt = new Date().toISOString();
-  saveAttempt({ id: metadata.exerciseId, type: metadata.type, title: metadata.title, correct, answered, total: primaryCount, percentage, notaExamen: examGrade, notaDirecta: directScore, notaOliasTeoria: theory?.score, notaOliasPsico: psych?.score, notaPractica: smartResult?.value, notaPracticaMax: smartResult?.maximum, completedAt }, results);
+  saveAttempt({ id: metadata.exerciseId, type: metadata.type, title: metadata.title, correct, answered, total: primaryCount, percentage, notaExamen: examGrade, notaDirecta: directScore, notaOliasTeoria: theory?.score, notaOliasPsico: psych?.score, notaPractica: smartResult?.value, notaPracticaMax: smartResult?.maximum, notaLpA: lpSecondScore?.first.score, notaLpB: lpSecondScore?.second.score, completedAt }, results);
   const result = document.createElement('section');
   result.className = 'panel result-panel';
   result.setAttribute?.('tabindex', '-1');
   result.setAttribute?.('role', 'status');
-  result.innerHTML = `<h2>${officialExam ? `La Puebla · primer ejercicio (simulacro): ${examGrade.toFixed(2).replace('.', ',')}/10 · ${examGrade >= 5 ? 'MÍNIMO DEL TEST SUPERADO' : 'MÍNIMO DEL TEST NO SUPERADO'}` : diputacionC1Exam ? `Diputación C1 · entrenamiento 50 preguntas: ${examGrade.toFixed(2).replace('.', ',')}/10 · ${examGrade >= 5 ? 'REFERENCIA DE 5/10 ALCANZADA' : 'REFERENCIA DE 5/10 NO ALCANZADA'} (sin validez oficial)` : diputacionC2Exam ? `Diputación C2 · entrenamiento: ${examGrade.toFixed(2).replace('.', ',')}/10 · ${examGrade >= 5 ? 'MÍNIMO DE REFERENCIA ALCANZADO' : 'MÍNIMO DE REFERENCIA NO ALCANZADO'}` : uc3mExam ? `Puntuación directa UC3M: ${directScore.toFixed(2).replace('.', ',')}/70 · corte pendiente del tribunal` : uc3mQuick ? `Repaso exprés UC3M: ${directScore.toFixed(2).replace('.', ',')}/${primaryCount} puntos directos · entrenamiento` : oliaExam ? `Olías C2: teoría ${theory.score.toFixed(2).replace('.', ',')}/50 · psicotécnico ${psych.score.toFixed(2).replace('.', ',')}/50 · ${oliaPass ? 'SUPERADOS ambos mínimos de entrenamiento' : 'NO superados ambos mínimos de entrenamiento'}` : smartResult ? `${escapeHtml(smartResult.label)}: ${smartResult.value.toFixed(2).replace('.', ',')}/${smartResult.maximum} · ${percentage}% aciertos` : `Resultado: ${correct}/${primaryCount} · ${percentage}%`}</h2><p>Aciertos: ${correct}. Errores: ${errors}. En blanco: ${primaryCount - answered}.${officialExam ? ' Criterio: +0,20 por acierto, -0,05 por error, 0 en blanco. Las 5 reservas están excluidas de esta nota. Esta calificación no supone superar la oposición completa ni obtener plaza; la bolsa exige aprobar al menos el primer ejercicio.' : diputacionC1Exam ? ' Entrenamiento C1: +0,20 acierto, −0,05 error, blanco 0. Se califican exclusivamente las 50 titulares; las reservas se corrigen por separado. Material del banco existente, sin T22 OAPGT. Alcanzar 5/10 aquí NO acredita el aprobado oficial ni la cobertura íntegra del temario.' : diputacionC2Exam ? ' Criterio BOP base 7.3: +0,20 acierto, −0,05 error, blanco 0. Reservas fuera de la nota. No acredita aprobado oficial ni plaza.' : uc3mExam ? ' UC3M: puntuación directa = aciertos − errores/3. La calificación transformada y la superación dependen del corte que determine el tribunal; este simulacro NO declara APTO. Las reservas no puntúan salvo anulaciones oficiales.' : uc3mQuick ? ' Repaso exprés: aciertos − errores/3. Resultado solo orientativo, sin corte de aprobado ni certificación jurídica integral.' : oliaExam ? ` Olías: teoría ${theory.hits} aciertos, ${theory.misses} errores y ${theory.blank} en blanco; psicotécnico ${psych.hits} aciertos, ${psych.misses} errores y ${psych.blank} en blanco. Aciertos menos un tercio por error, cada parte sobre 50 puntos; entrenamiento no determina el aprobado oficial.` : smartResult ? ' '+escapeHtml(smartResult.explanation) : ''}${items.length > primaryCount ? ` Reservas respondidas: ${reserveAnswered}/${items.length - primaryCount}; reservas acertadas: ${reserveCorrect}/${items.length - primaryCount}.` : ''} Resultado guardado en este dispositivo.</p><div class="score-bar" aria-label="Porcentaje de aciertos"><span style="width:${percentage}%"></span></div>`;
+  result.innerHTML = `<h2>${lpSecondScore ? `La Puebla · segundo ejercicio: ${lpSecondScore.mean.toFixed(2)}/10 · ${lpSecondScore.passes?'Mínimo de entrenamiento alcanzado':'Mínimo no alcanzado'}` : officialExam ? `La Puebla · primer ejercicio (simulacro): ${examGrade.toFixed(2).replace('.', ',')}/10 · ${examGrade >= 5 ? 'MÍNIMO DEL TEST SUPERADO' : 'MÍNIMO DEL TEST NO SUPERADO'}` : diputacionC1Exam ? `Diputación C1 · entrenamiento 50 preguntas: ${examGrade.toFixed(2).replace('.', ',')}/10 · ${examGrade >= 5 ? 'REFERENCIA DE 5/10 ALCANZADA' : 'REFERENCIA DE 5/10 NO ALCANZADA'} (sin validez oficial)` : diputacionC2Exam ? `Diputación C2 · entrenamiento: ${examGrade.toFixed(2).replace('.', ',')}/10 · ${examGrade >= 5 ? 'MÍNIMO DE REFERENCIA ALCANZADO' : 'MÍNIMO DE REFERENCIA NO ALCANZADO'}` : uc3mExam ? `Puntuación directa UC3M: ${directScore.toFixed(2).replace('.', ',')}/70 · corte pendiente del tribunal` : uc3mQuick ? `Repaso exprés UC3M: ${directScore.toFixed(2).replace('.', ',')}/${primaryCount} puntos directos · entrenamiento` : oliaExam ? `Olías C2: teoría ${theory.score.toFixed(2).replace('.', ',')}/50 · psicotécnico ${psych.score.toFixed(2).replace('.', ',')}/50 · ${oliaPass ? 'SUPERADOS ambos mínimos de entrenamiento' : 'NO superados ambos mínimos de entrenamiento'}` : smartResult ? `${escapeHtml(smartResult.label)}: ${smartResult.value.toFixed(2).replace('.', ',')}/${smartResult.maximum} · ${percentage}% aciertos` : `Resultado: ${correct}/${primaryCount} · ${percentage}%`}</h2><p>Aciertos: ${correct}. Errores: ${errors}. En blanco: ${primaryCount - answered}.${lpSecondScore ? ` Supuesto A: ${lpSecondScore.first.score.toFixed(2)}/10; supuesto B: ${lpSecondScore.second.score.toFixed(2)}/10. Media de ambos, sin mínimo individual. Reservas excluidas. El mínimo de la escala es 0 por supuesto; la nota es orientativa.` : officialExam ? ' Criterio: +0,20 por acierto, -0,05 por error, 0 en blanco. Las 5 reservas están excluidas de esta nota. Esta calificación no supone superar la oposición completa ni obtener plaza; la bolsa exige aprobar al menos el primer ejercicio.' : diputacionC1Exam ? ' Entrenamiento C1: +0,20 acierto, −0,05 error, blanco 0. Se califican exclusivamente las 50 titulares; las reservas se corrigen por separado. Material del banco existente, sin T22 OAPGT. Alcanzar 5/10 aquí NO acredita el aprobado oficial ni la cobertura íntegra del temario.' : diputacionC2Exam ? ' Criterio BOP base 7.3: +0,20 acierto, −0,05 error, blanco 0. Reservas fuera de la nota. No acredita aprobado oficial ni plaza.' : uc3mExam ? ' UC3M: puntuación directa = aciertos − errores/3. La calificación transformada y la superación dependen del corte que determine el tribunal; este simulacro NO declara APTO. Las reservas no puntúan salvo anulaciones oficiales.' : uc3mQuick ? ' Repaso exprés: aciertos − errores/3. Resultado solo orientativo, sin corte de aprobado ni certificación jurídica integral.' : oliaExam ? ` Olías: teoría ${theory.hits} aciertos, ${theory.misses} errores y ${theory.blank} en blanco; psicotécnico ${psych.hits} aciertos, ${psych.misses} errores y ${psych.blank} en blanco. Aciertos menos un tercio por error, cada parte sobre 50 puntos; entrenamiento no determina el aprobado oficial.` : smartResult ? ' '+escapeHtml(smartResult.explanation) : ''}${items.length > primaryCount ? ` Reservas respondidas: ${reserveAnswered}/${items.length - primaryCount}; reservas acertadas: ${reserveCorrect}/${items.length - primaryCount}.` : ''} Resultado guardado en este dispositivo.</p><div class="score-bar" role="meter" aria-label="Porcentaje de aciertos" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percentage}"><span aria-hidden="true" style="width:${percentage}%"></span></div>`;
+  if (lpSecondScore) {
+    const scenario = document.createElement('fieldset');
+    scenario.innerHTML = '<legend>Simulación de anulaciones (hipotética, no oficial)</legend><label>Pares titular:reserva del supuesto A <input id="lp-reserve-scenario-a" type="text" placeholder="12:1, 20:2"></label> <label>Pares titular:reserva del supuesto B <input id="lp-reserve-scenario-b" type="text" placeholder="6:1"></label> <button type="button" id="lp-reserve-calculate">Calcular sustitución</button><p id="lp-reserve-result" role="status"></p><p class="small">La nota ordinaria guardada no cambia. El Tribunal determinará las sustituciones reales.</p>';
+    result.append(scenario);
+    scenario.querySelector('#lp-reserve-calculate').addEventListener('click', () => {
+      const readPairs = part => scenario.querySelector('#lp-reserve-scenario-'+part).value.trim();
+      const output = scenario.querySelector('#lp-reserve-result');
+      try {
+        const parse = raw => raw ? raw.split(',').map(v=>{
+          const match=v.trim().match(/^(\d+)\s*:\s*(\d+)$/);
+          if(!match)throw new RangeError('Formato inválido');
+          return {question:Number(match[1]),reserve:Number(match[2])};
+        }) : [];
+        const score=scoreLpSecond({A:parse(readPairs('a')),B:parse(readPairs('b'))});
+        const fmt=n=>n.toFixed(2).replace('.',',');
+        output.textContent='Nota hipotética: A '+fmt(score.first.score)+'/10 · B '+fmt(score.second.score)+'/10 · media '+fmt(score.mean)+'/10. '+score.substitutions+' sustituciones; 25 titulares efectivos por supuesto.';
+      } catch (_) {
+        output.textContent='En cada supuesto introduce hasta cinco pares (titular 1–25:reserva 1–5), sin repetir titulares ni reservas.';
+      }
+    });
+  }
   if (diputacionC1Exam && items.length === 55) {
     const scenario = document.createElement('fieldset');
     scenario.innerHTML = '<legend>Simulación hipotética de anulaciones (no oficial)</legend><label>Preguntas titulares anuladas (números separados por comas, máximo 5) <input id="dip-reserve-scenario" type="text" placeholder="1, 12"></label> <button type="button" id="dip-reserve-calculate">Calcular sustitución</button><p id="dip-reserve-result" role="status"></p>';
@@ -803,7 +956,9 @@ async function loadCall(id, requestedTheme = null, requestedRepaso = null, reque
   const repasoQuery = selectedTheme === null && call.id === 'uc3m-auxiliar-administrativa-c2-2026' && requestedRepaso
     ? `&repaso=${encodeURIComponent(requestedRepaso)}${requestedRepasoTema ? `&temaRepaso=${encodeURIComponent(requestedRepasoTema)}` : ''}`
     : '';
-  const smartMode=['adaptive','spaced'].includes(requestedSmart)?requestedSmart:null;
+  const smartMode=['adaptive','spaced','errors'].includes(requestedSmart) ||
+    (requestedSmart==='traps' && call.id==='diputacion-toledo-administrativo-c1-2026')
+    ? requestedSmart : null;
   const smartTheme=Number(requestedSmartTheme);
   const smartQuery=smartMode?'&smart='+smartMode+(Number.isInteger(smartTheme)&&smartTheme>0&&smartTheme<=call.themeCount?'&smartTheme='+smartTheme:''):'';
   history.replaceState(null, '', `practice.html?convocatoria=${encodeURIComponent(call.id)}${themeQuery}${repasoQuery}${smartQuery}`);

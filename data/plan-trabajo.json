@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-06",
   "policy": {
     "purpose": "Registro MAESTRO único, editable solo en repositorio privado opoweb-dev. opoweb-v2/data/plan-trabajo.json es copia filtrada y derivada para plan.html, nunca se edita directamente.",
     "states": [
@@ -14,7 +14,7 @@
     "deduplication": "Usar id estable; buscar tarea existente antes de crear otra. Nuevos hallazgos se agregan como tareas sólo si tienen entregable y criterio de cierre.",
     "closePhases": "Una fase se considera completada únicamente cuando TODAS sus tareas están HECHO; los bloqueos pendientes impiden el cierre.",
     "sourceOfTruth": "Fuente editable única: opoweb-dev/main/data/plan-trabajo.json. La publicación pública la genera tools/build-public-site.mjs; AUDITORIA_CONTINUA.md, docs/PLAN_UNICO_OPOWEB_RADAR.md y demás planes son históricos, no colas activas.",
-    "priorities": "P0 OPS-ACTIONS-QUOTA-01 compartida (OpoWeb controla publicación/CI; Radar optimiza rastreo). Gasto adicional 0, no relanzar antes de renovación 01/12/2026. Mientras cuota agotada, avanzar contenido y controles locales, registrar cambios sin afirmar publicación. Después seguir orden del tablero por ámbito.",
+    "priorities": "Desde 04/12/2026 OpoWeb concentra entregas en Diputación C1 y La Puebla C2 segundo ejercicio según executionBoard; alternar con preferencia temporal a C1 hasta su examen. QA y publicación necesarios, presupuesto adicional 0, sin lanzamientos manuales rutinarios. Radar conserva prioridades propias.",
     "evidenceStandard": "HECHO acredita estrictamente la entrega definida, PARCIAL ejecución incompleta con hito verificable, EN_CURSO trabajo activo, BLOQUEADA dependencia objetiva, PENDIENTE sin entregar. Un archivo existente no prueba revisión jurídica, E2E o CI.",
     "syncRule": "NUNCA editar opoweb-v2/main ni site como repositorio fuente; toda corrección pasa por privado, filtro de privacidad, pruebas y publicación que sincroniza ambas ramas públicas.",
     "notGoingBackward": "Antes de iniciar tarea comprobar clave estable, hitos completados, variantes de archivos por SHA, notas históricas ya cerradas, resultado de última CI y si la tarea fue implementada en herramientas privadas.",
@@ -288,7 +288,11 @@
           "acceptance": "Cadena normativa y cotejo de banco completos",
           "evidencePaths": [
             "data/cierre-pendientes-2026.json"
-          ]
+          ],
+          "completedSubsteps": [
+            "06/12: localizada cronología oficial de Estatutos OAPGT y reformas 1999/2002; el PDF recopilatorio no es texto consolidado y sigue pendiente acreditar eficacia completa de 2002 y 2004–05. Mantener el tema fuera de evaluación."
+          ],
+          "nextAction": "Obtener de Secretaría o Archivo texto consolidado vigente o diligencias y publicaciones que acrediten aprobación definitiva y eficacia de 2002 y 2004–05. Después cotejar artículos, quórums y banco; no habilitar evaluación sin evidencia."
         },
         {
           "id": "DIP-C1-02",
@@ -305,9 +309,10 @@
           ],
           "completedSubsteps": [
             "22/11/2026: identificado BOP 79/2015 art. 12.2.l).8 y continuidad en 2024/2025/2026, frente a cita 12.1.8 en 2022; fuente de control publicada sin reclamar texto consolidado.",
-            "23/11/2026: aviso de certificación Secretaría 2004/05 y 2011, referencias artículo 12 divergentes descritas como citas fechadas, 24 ítems clasificados; 23 en array activo, 1 (DIP-T22-022) trasladada a cuarentena. Indicador operativo orientativo 90%, no jurídico."
+            "23/11/2026: aviso de certificación Secretaría 2004/05 y 2011, referencias artículo 12 divergentes descritas como citas fechadas, 24 ítems clasificados; 23 en array activo, 1 (DIP-T22-022) trasladada a cuarentena. Indicador operativo orientativo 90%, no jurídico.",
+            "06/12: localizada cronología oficial de Estatutos OAPGT y reformas 1999/2002; el PDF recopilatorio no es texto consolidado y sigue pendiente acreditar eficacia completa de 2002 y 2004–05. Mantener el tema fuera de evaluación."
           ],
-          "nextAction": "Esperar certificación Secretaría reforma 2004/05, historial de Estatutos vigente, validar atribuciones art 12 y composición/quórums, reauditar banco; comprobar que UI pública importa banco actualizado."
+          "nextAction": "Obtener de Secretaría o Archivo texto consolidado vigente o diligencias y publicaciones que acrediten aprobación definitiva y eficacia de 2002 y 2004–05. Después cotejar artículos, quórums y banco; no habilitar evaluación sin evidencia."
         },
         {
           "id": "UC3M-01",
@@ -435,7 +440,13 @@
             "03/12: T05 83→88 (sólo cinco preguntas para lagunas de evaluación, informe, medición y DA 1.ª/2.ª), texto extraído PDF oficial Decreto 69/2012 recuperado; visor de páginas falla. Cotejo focal arts. 8–12, 18–30, 31–41, 44; referencias de 8 preguntas anteriores reforzadas. Títulos IV–VI Ley 4/2025 delimitados como complemento no exhaustivo, sin ampliar programa. BOE advierte consolidación en proceso; reforma separada. Núcleo desarrollado, pendiente contraste visual, original Orden de quejas, vigencia y CI/Pages.",
             "03/12: iniciado T06 con manual parcial en commit 0db7dea9; cotejo focal arts. 7, 22, 23.1.a, 29–31.1.a Ley 4/2016 y arts. 5–6 Ley 19/2002. Reforma 2026 del art. 61 identificada; T05 conserva reservas. Pendientes resto del articulado, ficha, banco, matriz, visor y CI.",
             "03/12: T06 ampliado con cotejo focal arts. 31–33 Ley 4/2016, inadmisión, tramitación, suspensión, derivación, resolución y silencio; commit 40d0e4f. Pendiente art. 64, resto de publicidad y archivos, ficha, banco, matriz, visor y CI.",
-            "03/12: T06 ampliado arts. 25–28 y 64 Ley 4/2016 tras lectura BOE; manual 64425a4 y banco inicial 12 preguntas 164c8a1 (cuatro opciones, IDs únicos, claves equilibradas, fundamento). Comprobación estructural JS focal, sin CI ni visor."
+            "03/12: T06 ampliado arts. 25–28 y 64 Ley 4/2016 tras lectura BOE; manual 64425a4 y banco inicial 12 preguntas 164c8a1 (cuatro opciones, IDs únicos, claves equilibradas, fundamento). Comprobación estructural JS focal, sin CI ni visor.",
+            "03/12: T06 ampliado con Portal e información institucional arts. 8–9; banco 12→20 preguntas (arts. 7–9). Verificación estructural JS, CI/Pages pendientes.",
+            "03/12: T06 ampliado con lectura BOE arts. 10–22 y tabla por artículo; banco 20→36 preguntas, claves 9 por posición, IDs y opciones comprobados en JS. Pendientes detalle, archivos, ficha, matriz, visor y CI.",
+            "06/12: T06 36→44 preguntas, claves 11 por posición, ampliación focal Ley 4/2016 arts. 2, 4–6, 23–24 y Ley 19/2013 arts. 14.2 y 15.4 cotejada con BOE. Manual, ficha, matriz y test genérico enlazados; validadores Node y corrección de 44 preguntas en Chromium 390/1280. Sin acreditar cobertura",
+            "06/12: T06 44→52, ampliado manual y ficha sobre personal, gestión, órganos y doble soporte, Ley 19/2002 consolidada. Permanecen abiertos acceso documental y resto del régimen, límites básicos y Pages.",
+            "06/12: T06 52→60, módulo de acceso a documentos de archivo (Ley 19/2002 arts. 34–42) con ocho casos, ficha, manual y fuentes BOE. Sin cobertura integral.",
+            "06/12: límites estatales y protección de datos, arts. 14–16 Ley 19/2013 y remisión del art. 25 autonómico; manual y ficha ampliados, cuatro casos nuevos (64 en total). Regresión focal Node superada. Sin cierre integral."
           ],
           "remainingSubsteps": [
             "Tras QA-PUBLISH-01, cerrar T03: manual por seis incisos y arts. 1–53, ficha rápida, cotejo de las 60 preguntas y alternativas con BOE, corregir referencias, matriz y E2E.",
@@ -448,7 +459,7 @@
             "Informática C1: mapear 10 temas comunes y 27 específicos; completar manual/ficha/banco por tema y pruebas, después simulacros y E2E.",
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial."
           ],
-          "nextAction": "T06: completar publicidad activa, límites estatales y archivos; ampliar banco, ficha, matriz y visor; verificar CI agrupada. T05 conserva reservas.",
+          "nextAction": "T06: completar régimen organizativo desde art. 18 y conservación documental; conciliación de todo el banco y vigencia. Verificar CI/Pages. Mantener reservas de vigencia de T05.",
           "priority": "ALTA"
         },
         {
@@ -491,7 +502,11 @@
             "03/12: T05 41→54 preguntas; capítulo VII Decreto 69/2012 leído en reproducción jurídica, Orden 07/10/2013 y reforma 202/2017 reproducidas en INAP, arts. 16/31 Ley 39/2015 en BOE. Manual/ficha: componentes SIACI, Registro Único, códigos, recibo, Cl@ve, cómputo, duración y prórroga de cartas, 012 operativo frente al antiguo. Cotejo primario regional íntegro pendiente; no cerrar cobertura.",
             "03/12: T05 54→66 preguntas; cotejo de arts. 1–9 y disposiciones de Orden 11/10/2011 en reproducción jurídica Iustel, sede IZY confirma referencia normativa. Manual/ficha: legitimación, efectos frente a recursos, canales y registro, respuesta, falta de contestación, consultas y ámbito literal. Referencias precisas de cinco preguntas anteriores. PDF original regional no accesible, no cerrar cobertura.",
             "03/12: T05 66→83 preguntas, arts. 9–19 Ley 4/2025 contrastados en BOE, derogatoria.2 y modificación 2026 limitada a DF 9.12. Manual, ficha, matriz y regresiones actualizados; no localizado decreto definitivo de calidad. Cotejo primario regional y CI pendientes.",
-            "03/12: T05 83→88 (sólo cinco preguntas para lagunas de evaluación, informe, medición y DA 1.ª/2.ª), texto extraído PDF oficial Decreto 69/2012 recuperado; visor de páginas falla. Cotejo focal arts. 8–12, 18–30, 31–41, 44; referencias de 8 preguntas anteriores reforzadas. Títulos IV–VI Ley 4/2025 delimitados como complemento no exhaustivo, sin ampliar programa. BOE advierte consolidación en proceso; reforma separada. Núcleo desarrollado, pendiente contraste visual, original Orden de quejas, vigencia y CI/Pages."
+            "03/12: T05 83→88 (sólo cinco preguntas para lagunas de evaluación, informe, medición y DA 1.ª/2.ª), texto extraído PDF oficial Decreto 69/2012 recuperado; visor de páginas falla. Cotejo focal arts. 8–12, 18–30, 31–41, 44; referencias de 8 preguntas anteriores reforzadas. Títulos IV–VI Ley 4/2025 delimitados como complemento no exhaustivo, sin ampliar programa. BOE advierte consolidación en proceso; reforma separada. Núcleo desarrollado, pendiente contraste visual, original Orden de quejas, vigencia y CI/Pages.",
+            "06/12: ficha rápida provisional T06 JCCM incorporada con referencias y enlace desde el visor; no certifica el resto de archivos ni cierra T05.",
+            "06/12: T06 44→52, ampliado manual y ficha sobre personal, gestión, órganos y doble soporte, Ley 19/2002 consolidada. Permanecen abiertos acceso documental y resto del régimen, límites básicos y Pages.",
+            "06/12: T06 52→60, módulo de acceso a documentos de archivo (Ley 19/2002 arts. 34–42) con ocho casos, ficha, manual y fuentes BOE. Sin cobertura integral.",
+            "06/12: límites estatales y protección de datos, arts. 14–16 Ley 19/2013 y remisión del art. 25 autonómico; manual y ficha ampliados, cuatro casos nuevos (64 en total). Regresión focal Node superada. Sin cierre integral."
           ],
           "remainingSubsteps": [
             "JCCM T03/T04 dentro de JCCM-2026-01.",
@@ -623,6 +638,96 @@
             "02/12: DOCM 2024/9911 anexo D confirma 100+5 y 140 min, tribunal definitivo CSV 74D856F56F2B486353352B confirma 47→101, 21→102 y 71→103; publicación 07/11/2025. Claves de dos registros privados concordantes. Corrector de 105 posiciones y 100 evaluables con enlace al cuestionario, recuento acierto/error/blanco, sin transcribir enunciados ni calcular nota oficial. Cinco escenarios de lógica comprobados en ejecución JS; pruebas Node y navegador pendientes. PDF definitivo no accesible íntegramente para revisión visual independiente; no se activa banco ni se elimina gate de reutilización.",
             "02/12: acceso al texto íntegro de plantilla definitiva oficial PDF (tabla, 103 posiciones incluidas tres anuladas), cotejo independiente de las 100 claves evaluables por filas, coincidencia 100/100. Enlaces directos al cuestionario original y plantilla definitiva añadidos. Captura visual PDF fallida. Regresiones privadas integradas en validate-portal-navigation y navegador JCCM 390/1280 en suite histórica existente, sin modificar triggers. Ejecución CI y E2E pendiente.",
             "02/12: run 46916483848 (job 143585765622, fuente 786ea34) confirma OPOWEB_JCCM_C2_HISTORICAL_SHEET_E2E_OK 390 y 1280, La Puebla histórico/prácticos, repaso inteligente, C1 20 casos y 10 modelos largos, descarte reversible y construcción filtrada. Fallo posterior en leyenda de reserva C2; Pages y privacidad local independiente omitidas."
+          ]
+        },
+        {
+          "id": "LP-PRACT-02",
+          "title": "La Puebla C2: segundo ejercicio oficial 15/01/2027",
+          "state": "PARCIAL",
+          "priority": "MAXIMA",
+          "acceptance": "Ficha con anuncio y rectificación trazables. Al menos cinco simulacros originales de dos supuestos sucesivos; cada supuesto tiene 25 titulares y cinco reservas propias, cuatro alternativas y un máximo independiente de 40 minutos. Entregar y bloquear el primer supuesto antes de iniciar el segundo. Según anuncio de 03/12 y rectificación de 04/12: +0,40/−0,10/0; escala de 0 a 10 por supuesto y media mínima de 5, sin mínimo individual. Verificar normativa vigente el día del examen. Verificar referencias legales, revisión de fallos, reservas excluidas por defecto y sustitución dentro del mismo supuesto, acceso móvil, exportación y E2E en la publicación. Distinguir modelos originales de examen real y no computar los prácticos históricos/complementarios como modelos nuevos.",
+          "evidencePaths": [
+            "assets/practice.js",
+            "content/la-puebla/simulacros.json",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+            "assets/practice-la-puebla-second.js",
+            "practice.html"
+          ],
+          "nextAction": "Verificar despliegue en GitHub Pages: huellas de los dos recursos de La Puebla y marcador OPOWEB_LP_P2_RECTIFIED_2X30_E2E_OK sobre Pages en móvil y escritorio. Recuperar enlaces directos de los dos anuncios (copias ya contrastadas) y revisar vigencia de las normas al acercarse el examen. No abrir modelos 2–5 antes de validar el primero en la web.",
+          "completedSubsteps": [
+            "04/12: separación inicial en visor de preparación activa segundo ejercicio, información histórica del primero y material complementario plegable; contador provisional explícito 0, deberá sustituirse por contador de modelos nuevos al integrarlos. Conservados diez modelos anteriores. Sintaxis de renderHub comprobada en JS; no E2E ni publicación.",
+            "04/12: redactado borrador LP-P2-M01 supuesto A: 25 preguntas contextualizadas, cuatro alternativas, solución y artículos Ley 39/2015; validación estructural de número y opciones distintas. Guardado en borradoresSegundoEjercicio, no evaluable. Consulta del índice BOE consolidado, pendiente cotejo individual de artículos, segundo supuesto, reservas y motor. Commit 6668551.",
+            "04/12: completada redacción de LP-P2-M01 borrador no evaluable: 25 preguntas de tramitación + 25 tributarias municipales + 5 reservas. Comprobados número, IDs únicos, cuatro opciones distintas y referencia por pregunta. BOE consolidado consultado: LGT actualización publicada 25/11/2026 y TRLRHL 07/10/2026; pendiente cotejo individual y fecha de corte aplicable. Commit 9929c2c.",
+            "04/12: motor independiente scoreLaPueblaSecond con 55 respuestas, dos notas, media, mínimo conjunto, reservas excluidas por defecto y sustituciones explícitas sin duplicados. 12 comprobaciones focales JS superadas. Fórmula directa provisional, sin suelo de nota hasta confirmar anuncio. No conectado al visor. Commit 5c6e33c.",
+            "04/12: conectado motor al visor mediante colección segundoEjercicioModelos, filtro VALIDADO_EVALUABLE y estructura 25+25+5, contador dinámico, temporizador 60 min, separación A/B y nota media registrada. Sintaxis módulo sin imports y tres escenarios focales del filtro superados. Borrador sigue excluido; faltan interfaz de sustituciones, revisión de fallos específicos, auditoría jurídica, versión/caché, CI/E2E/Pages. Commit e57f6b8.",
+            "04/12: cotejo focal de Ley 39/2015 consolidada (actualización 06/11/2024), corrección de 11 enunciados/focos del supuesto A sin cambiar claves. Referencias y alcance registrados en revision del supuesto. No equivale a auditoría completa de 25 preguntas, no habilitar modelo. Commit b6a1d87.",
+            "04/12: cotejo focal tributario del modelo 1, ajustados diez ítems B y dos reservas (plazos, recargos, IVTM, sujetos IIVTNU, aplazamiento). BOE LGT y TRLRHL consolidados consultados, alcance registrado en el supuesto. No auditoría integral ni confirmación de corte. Commit e179b6e.",
+            "04/12: 18 preguntas A con registro individual de contraste de clave y distractores contra texto consolidado Ley 39/2015; A13 precisa notificación de resolución y A25 distingue plazos de interposición/resolución. Restan A06,A09,A10,A11,A14,A22,A23, corte de convocatoria pendiente. Commit f4f50cb.",
+            "06/12: cerradas siete preguntas restantes A06,A09,A10,A11,A14,A22,A23 contra Ley 39/2015 consolidada arts. 5.6,30.3,30.5,31.2.b,21.3.b,43.2,41.6. Total 25/25 con contraste individual registrado; corte aplicable pendiente. Commit 1149cc9.",
+            "06/12: contraste individual registrado de 17/25 preguntas B; B13, B14 y B24 precisadas para descartar supuestos alternativos. Restan B03,B06,B08,B10,B11,B12,B18,B19 y cinco reservas; corte pendiente. Commit 0588f7b.",
+            "06/12: contrastados B03,B06,B08,B10,B11,B12,B18,B19 y R01–R05 contra LGT arts. 32.2,62.2,62.5,65.1/5,167.3.a y TRLRHL arts. 59,82.1.c,92.2,96.3,106.1.b/2. Total registro individual 55/55; estructura e IDs únicos comprobados. LGT 65.2.f cambia 01/01/2027 sin afectar pregunta B19. Corte pendiente. Commit 616a91b.",
+            "06/12: modelo 1 habilitado en main como ENTRENAMIENTO_PROVISIONAL, no oficial; 55 preguntas, claves reordenadas con distribución A/B 7/6/6/6 y reservas 2/1/1/1, sin alterar respuesta textual. Avisos de corte en fecha de examen, enlace del anuncio y suelo pendientes; visor cache 2026.12.06.01. Sintaxis focal e integridad comprobadas, E2E/Pages pendientes.",
+            "06/12: comprobada en la captura de la sede la rectificación del Tribunal firmada el 04/12. El modelo provisional de 55 preguntas con un único temporizador de 60 minutos NO reproduce ya el examen; se reutiliza el contenido, no ese formato.",
+            "06/12: LP-P2-M01 adaptado al formato rectificado. Se conservan 55 preguntas contrastadas y se añaden cinco reservas de procedimiento, revisadas en el BOE; 25 titulares y cinco reservas por supuesto. Dos relojes de 40 minutos con entrega automática; A cerrado antes de iniciar B; media y sustitución hipotética por bloque. Pruebas focales Node y Chromium en móvil emulado y escritorio: entrega manual y por tiempo, corrección, un intento guardado y repaso de fallos. Pendiente exportación y comprobación en Pages.",
+            "06/12: probada localmente la copia filtrada del sitio, reconstruida desde la base pública con el código y datos de La Puebla de main. Inspección de privacidad superada y modelo y motor idénticos a los archivos fuente. El ensayo permanente del flujo completo pasó en Chromium 390 px y 1280 px junto a los ensayos históricos de La Puebla y JCCM. Pendiente el resultado de la ejecución programada en Pages.",
+            "06/12: cotejados anuncio original de 03/12 y rectificación de 04/12, así como las bases publicadas en BOP Toledo 82. Corregida la nota orientativa: ningún supuesto baja de 0 antes de calcular la media. El 5 es mínimo de la media, no de cada bloque. Confirmado el criterio de vigencia del temario en la fecha de examen; revisión final de normas pendiente."
+          ],
+          "sourceNotice": {
+            "dateReceived": "2026-12-04",
+            "source": "Anuncio del Tribunal de 03/12/2026 y rectificación firmada el 04/12/2026 cotejados directamente en las capturas aportadas. La rectificación modifica tiempo y reservas y mantiene el resto. Enlaces directos pendientes.",
+            "officialSite": "https://lapueblademontalban.sedelectronica.es/",
+            "examDate": "2027-01-15",
+            "examTime": "10:00",
+            "venue": "Residencia Universitaria Santa María de la Cabeza, plaza de Victorio Macho 1, Toledo",
+            "cases": 2,
+            "questionsPerCase": 25,
+            "options": 4,
+            "durationMinutes": 80,
+            "correctPerCase": 0.4,
+            "incorrectPerCase": -0.1,
+            "blank": 0,
+            "minimumMean": 5,
+            "minimumIndividual": null,
+            "phaseWeights": [
+              0.5,
+              0.5
+            ],
+            "rectificationSignedAt": "2026-12-04",
+            "reservesPerCase": 5,
+            "totalReserves": 10,
+            "durationMinutesPerCase": 40,
+            "sequential": true,
+            "firstCaseCollectedBeforeSecond": true,
+            "maximumFinalGrade": 10,
+            "finalGradeMethod": "Media aritmética de las puntuaciones de los dos supuestos.",
+            "scoringSourceStatus": "El anuncio de 03/12 confirma +0,40 por acierto, −0,10 por error y blanco sin penalización, escala 0–10 por supuesto y media mínima 5 sin mínimo individual de aprobado; la rectificación del 04/12 mantiene lo demás.",
+            "basesUrl": "https://www.pueblademontalban.com/wp-content/imagenes/Anuncio_2026-1965.pdf",
+            "basesReference": "BOP Toledo 82, 05/05/2026, anuncio 1965 (pp. 64–71), base undécima y nota al temario.",
+            "minimumGradePerCase": 0,
+            "maximumGradePerCase": 10,
+            "legalCutoff": "Legislación vigente en el momento de la prueba, según la nota al temario de la página 71; hacer cotejo final de vigencia antes del examen."
+          },
+          "editorialScope": "Separar en la interfaz los simulacros ajustados al segundo ejercicio vigente de los diez prácticos históricos/complementarios. No contabilizar estos últimos como preparación específica ni como modelos nuevos. Aplicar el mismo criterio al temario: núcleo reutilizable y vista por convocatoria/ejercicio basada en programa oficial literal; distinguir exigible, complementario y fuera de programa. No eliminar material reutilizable ni excluir epígrafes del segundo ejercicio sin fuente oficial. Priorizar ejercicios prácticos contextualizados, no tests teóricos rebautizados."
+        },
+        {
+          "id": "STUDY-DIP-C1-REVIEW-01",
+          "title": "Diputación C1: repaso final dirigido al examen de diciembre",
+          "state": "PARCIAL",
+          "priority": "MAXIMA",
+          "acceptance": "Verificar fecha y formato contra anuncio oficial, aprovechar diez modelos largos y veinte supuestos existentes; proporcionar ruta de repaso final con preguntas difíciles y fallos, cobertura temática comprobable y enlaces a material publicado; corregir incidencias reales y validar acceso móvil. Mantener T22 reservado mientras DIP-C1-02 siga bloqueada. No duplicar bancos ni reabrir cierres acreditados.",
+          "evidencePaths": [
+            "assets/practice.js",
+            "practice.html"
+          ],
+          "nextAction": "Verificar publicación filtrada y despliegue de Pages. Confirmar que la ejecución programada en navegador sobre la web pública imprime DIP_C1_FINAL_REVIEW_T5_RETRY_E2E_OK tanto a 390 como a 1280 px. Mantener T22 reservado. No cerrar antes de verificar acceso público móvil.",
+          "completedSubsteps": [
+            "04/12: implementado selector de repaso C1 de trampas sobre questionMap existente; deduplicación por enunciado normalizado, exclusión T22, prioridad a errores guardados y tamaños existentes. Commit fdeda47; prueba aislada JS con cinco casos sintéticos satisfactoria, no CI/E2E/Pages.",
+            "04/12: corregida deduplicación del modo trampas para preservar el ID con mayor número de fallos; excluye enunciados ausentes, normaliza NFC y mantiene T22 fuera. Regresión incorporada a suite existente, ejecutado bloque focal sobre JS recuperado de main con 7 aserciones satisfactorias; no suite Node completa ni E2E/Pages. Commits 2d92b5f y d83e42f.",
+            "04/12: ruta intensiva de seis etapas C1 según programa existente, reutiliza bancos, modelos, fichas y supuestos; accesos directos smart=traps/errors/adaptive, filtro T5; versión practice.js 2026.12.04.01. Cinco comprobaciones focales de parámetros superadas, no navegador ni Pages. Commits d48bab1 y 41a0919.",
+            "06/12: prueba local con archivos del visor de la rama privada y base pública: en Chromium escritorio y móvil emulado se accedió a la ruta C1, se siguió el enlace de trampas del T5, se respondió y se obtuvo nota orientativa sin errores de JavaScript. Pasaron las comprobaciones focales de deduplicación, prioridad de errores y exclusión T22. No equivale a despliegue de Pages.",
+            "06/12: añadida a la suite Chromium programada la prueba del itinerario C1. Abre desde el enlace del T5, falla una pregunta real, recupera exactamente ese fallo tras navegar a Repetir mis errores, lo corrige y comprueba que deja de aparecer; el T22 no figura en el selector. Probado en móvil emulado y escritorio sobre copia local."
           ]
         }
       ]
@@ -985,7 +1090,8 @@
             "02/12: feed real a546bf3: 1553 registros, 491 documentos LEIDO, 2 expedientes explícitos (uno presupuestario, uno El Viso de San Juan 2860/2026); 288 registros recientes de 21 días, 237 leídos y 2 evidencias. Último enriquecimiento 38 intentos, 14 lecturas, 5 con datos, 0 nucleares; 17 errores HTTP 404 concentrados en Madrid bolsas. Contrastadas tres fichas oficiales E6829/E6496/E6507 y FAQ de bolsas permanentes: primer bloque derivado de proceso selectivo; segundo bloque admite nuevas solicitudes cuando se abra. Clasificador restringido al host oficial y título explícito de primer bloque; conserva seguimiento, sin inferir cierre ni fusionar expedientes. Ejecutado módulo JS de clasificación antes/después sobre los 1553 registros y diez casos sintéticos: 11 pasan a seguimiento, 8 previamente accionables. Feed generado no modificado; CI pendiente.",
             "03/12: 1556 registros, 3 nuevos no accionables; 7/8 lecturas de enriquecimiento, 3 con datos y 0 nucleares; 1 HTTP404 (enlace de suscripción RSS). Corregido clasificador de enlace exacto de navegación Madrid, con contraste de feed y seis casos JS; pruebas Node pendientes. No se altera snapshot histórico.",
             "03/12: el snapshot real 05:10 contiene el enlace exacto de suscripción RSS de Madrid como candidato DIRECT. Complementado el filtro de calidad existente con exclusión en candidate, rutas HTML y huellas de seguimiento; regresiones Python para enlace, variantes y anuncio legítimo. No se modifica snapshot histórico ni se envían avisos. Ejecución pendiente.",
-            "03/12: Python real en publicador 47058025956 SUCCESS, marcadores RADAR_MADRID_SUBSCRIPTION_NOT_CANDIDATE_OR_ROUTE_OK y RADAR_TALAVERA_FORM_NOT_READABLE_WITHOUT_NOTICE_EVIDENCE_OK. Aún no nuevo rastreo real tras correcciones; snapshot 05:10 se conserva."
+            "03/12: Python real en publicador 47058025956 SUCCESS, marcadores RADAR_MADRID_SUBSCRIPTION_NOT_CANDIDATE_OR_ROUTE_OK y RADAR_TALAVERA_FORM_NOT_READABLE_WITHOUT_NOTICE_EVIDENCE_OK. Aún no nuevo rastreo real tras correcciones; snapshot 05:10 se conserva.",
+            "06/12: verificados dos cambios falsos del snapshot de las 14:33 UTC en Quintanar de la Orden (concurso navideño de belenes/escaparates y categoría Navidad). Con el mismo HTML municipal desaparecen ambos candidatos y huellas al filtrar solo esas rutas del dominio; regresión conserva un concurso-oposición y una rectificación auténtica. No modifica estado ni correo; pendiente contrastar el próximo rastreo completo."
           ],
           "remainingSubsteps": [
             "Medir cobertura real de expediente y referencias con denominador y ejemplos.",
@@ -993,7 +1099,7 @@
             "Separar modalidad, fase y convocatoria; no fusionar por parecido sin evidencia documental.",
             "Prueba de no duplicación y muestra de expedientes reales; registrar métricas y límites."
           ],
-          "nextAction": "Comprobar regresiones y siguiente rastreo: ninguna nueva candidatura ni ruta de suscripción RSS; conservar bolsas reales. Continuar cotejo de expediente y modalidades."
+          "nextAction": "Verificar en el siguiente rastreo oficial que Quintanar no genere avisos por los dos enlaces culturales y que se mantienen avisos y bolsas legítimos; continuar cotejo de expediente y modalidades."
         },
         {
           "id": "RAD-JCCM-2026",
@@ -1160,7 +1266,7 @@
         {
           "id": "QA-02",
           "title": "Pruebas E2E Chromium UC3M escritorio y vista móvil; accesibilidad/PWA restantes",
-          "state": "PARCIAL",
+          "state": "HECHO",
           "acceptance": "Abrir 24 apartados UC3M y repaso exprés, responder, agotar tiempo, corregir A−E/3 y guardar historial en navegador real; verificar móvil, accesibilidad, enlaces y carga. CI y controles documentales no sustituyen E2E.",
           "evidencePaths": [
             "uc3m-24-bloques.html",
@@ -1191,15 +1297,11 @@
             "24/11/2026: captura aportada E2E Chromium #92 muestra pruebas locales y exportación satisfactorias, fallo en Pages real a los 30 s esperando OLIAS-SIM-EXAM-01. Cotejo privado/público confirma igualdad SHA de practice.html, practice.js, practice-route.js, programa, supuestos y simulacros Olías; ambos modelos de 70 preguntas están presentes. Se mejora diagnóstico E2E y carga de bancos (ruta, HTTP, error de conexión), se invalida caché; causa exacta no determinada.",
             "24/11/2026: carga de recursos de prácticas con máximo dos intentos ante error de red, HTTP 429 o 5xx; timeout por petición 8 s, pausa 350 ms. No omite bancos ni reintenta HTTP 404. E2E local incluye un HTTP 503 controlado en banco Olías T01, exige dos peticiones y conserva las aserciones de 70 preguntas, nota e historial; Pages real sin interceptación. Al comprobar los árboles, practice.html y assets/practice.js públicos todavía anteriores a los cambios privados. CI nuevo no acreditado.",
             "24/11/2026: logs Actions recuperados desde avisos Gmail: run 45370962210 job 138364809532 falla en validate-practice-smart-20261123.mjs:48 por exigir versión literal 2026.11.23.smart1 tras invalidación de caché. Reparado control: una única carga versionada, fecha válida no anterior a 23/11/2026, conserva comprobaciones funcionales. Run E2E 45370316446 job 138362619182: exportación y tres suites locales OK, Pages supera Olías y falla después esperando DIP-SIM-001. No se acredita causa exacta de timeout remoto ni éxito de la reparación posterior.",
-            "24/11/2026: después de reparar validador de caché, practice.html y assets/practice.js coinciden por SHA en repositorios privado/público; no se acredita todavía ejecución E2E remota ni despliegue Pages. Sin nuevos logs de ejecución recuperados en esta consulta."
+            "24/11/2026: después de reparar validador de caché, practice.html y assets/practice.js coinciden por SHA en repositorios privado/público; no se acredita todavía ejecución E2E remota ni despliegue Pages. Sin nuevos logs de ejecución recuperados en esta consulta.",
+            "06/12: corregidos desplazamientos horizontales del documento en Banco transversal, Plan y las tablas de El Viso y JCCM. Comprobadas 16 páginas HTML de la exportación local a 390 y 1280 px; sin errores JavaScript, 404 locales ni desbordamiento de página en las rutas comprobadas. Falta prueba de accesibilidad y flujos completos en Pages.",
+            "06/12: auditadas con axe las pantallas de preparación C1/La Puebla y páginas principales en la exportación local. Corregida la semántica accesible de la barra de aciertos; las pantallas de corrección ya no presentan la infracción de atributos ARIA. Prueba Chromium a 390 y 1280 px. No sustituye una auditoría manual ni la validación en Pages.",
+            "06/12: prueba de aceptación en Chromium real a 390 y 1280 px. La página muestra 24 apartados; en móvil se comprobaron los seis materiales en la copia pública y se abrieron los nueve destinos temáticos distintos. En ambas resoluciones se abrió el repaso exprés con teclado, se respondieron dos preguntas, se agotó el reloj, se verificó A−E/3, foco, historial guardado tras recargar y axe sin infracciones. Incorporado al E2E existente. No reabre UC3M-01 ni certifica Pages/PWA."
           ],
-          "remainingSubsteps": [
-            "Inventariar rutas reales por convocatoria y comparar con pruebas E2E existentes; comprobar selector, manual, fuentes, ficha, práctica, puntuación y persistencia.",
-            "Completar cobertura funcional Diputación C2, Olías, La Puebla y JCCM según tareas específicas; UC3M solo conservar pruebas existentes, no reabrir contenido.",
-            "Verificar accesibilidad, responsive, PWA/service worker y enlaces internos; registrar resultados por navegador y entorno.",
-            "Auditar privacidad de exportación, enlaces a fuentes y estados personales; no exponer información privada."
-          ],
-          "nextAction": "Tras QA-PUBLISH-01 y prueba DIP final, comprobar rutas no cubiertas, accesibilidad y móvil emulado; registrar CI exacta y no afirmar dispositivo físico.",
           "priority": "ALTA"
         },
         {
@@ -1310,28 +1412,25 @@
         {
           "id": "QA-MANIFEST-01",
           "title": "Conciliar manifiestos, rutas y duplicados de convocatorias",
-          "state": "PENDIENTE",
+          "state": "HECHO",
           "priority": "MEDIA",
           "acceptance": "Fuentes T15–19 La Puebla declaradas y comprobadas; T03/T04 JCCM enlazados con estado parcial coherente; tema-9/tema-09 C2 comparado y referencias saneadas sin pérdida; prueba de rutas y exportación filtrada SUCCESS.",
           "evidencePaths": [
             "data/programa.json",
             "data/programa-jccm-auxiliar-c2-2025-2026.json",
             "data/matriz-jccm-auxiliar-c2-2025-2026.json",
-            "content/diputacion-toledo-auxiliar-c2/tema-9/manual.md",
             "content/diputacion-toledo-auxiliar-c2/tema-09/manual.md"
           ],
-          "remainingSubsteps": [
-            "Declarar fuentes existentes de La Puebla T15–19 tras revisar contenido y esquema.",
-            "Enlazar T03/T04 JCCM en manifiesto/matriz sin acreditar cobertura prematuramente.",
-            "Comparar manuales tema-9 y tema-09, localizar consumidores, preservar diferencias útiles; no borrar sin evidencia.",
-            "Validar todas las rutas declaradas en 121 temas y exportación pública."
-          ],
-          "nextAction": "Corregir fuentes no declaradas de La Puebla y añadir prueba de integridad."
+          "completedSubsteps": [
+            "06/12: declaradas las fuentes técnicas T15–19 de La Puebla y enlazados manual, matriz común y banco provisional de JCCM C2 T03/T04, manteniendo cobertura no acreditada.",
+            "06/12: sustituido el contenido duplicado del tema-9 por un enlace al manual canónico tema-09; conservados el BOP, la página y el CSV, y el historial de Git.",
+            "06/12: 121 temas/bancos y 1.982 preguntas pasaron validación estructural. Exportación filtrada local comprobó 615 rutas declaradas, incluidos los recursos JCCM. Navegador local a 390 y 1280 px abrió T03/T04 y las fuentes de La Puebla T15–19. No se certifica el resto de la cobertura jurídica ni Pages."
+          ]
         },
         {
           "id": "QA-SYMMETRY-01",
           "title": "Homogeneizar experiencia y estructura de convocatorias",
-          "state": "PENDIENTE",
+          "state": "PARCIAL",
           "priority": "ALTA",
           "acceptance": "Matriz C01–C10 por cada convocatoria seleccionada con evidencias, navegación y componentes comunes, recursos propios o reutilización trazable, no aplica motivado, pruebas local/Pages y publicación filtrada. UC3M solo conservar sin reabrir.",
           "evidencePaths": [
@@ -1342,15 +1441,16 @@
             "assets/practice.js"
           ],
           "remainingSubsteps": [
-            "Inventariar cada convocatoria contra C01–C10; distinguir rutas declaradas, contenido auditado y funcionamiento.",
             "Unificar la presentación y enlaces de recursos, conservando formatos oficiales particulares.",
             "Resolver diferencias pendientes mediante tareas existentes; no duplicar JCCM, fichas, C2 práctica ni manifiestos.",
             "Verificar navegación, corrección, persistencia, accesibilidad, privacidad y publicación con evidencia individual.",
             "Registrar excepciones y estados pendientes; no cerrar por mera igualdad visual."
           ],
-          "nextAction": "Tras QA-MANIFEST-01, construir matriz de conformidad C01–C10 por convocatoria y reparar primera diferencia funcional no cubierta.",
+          "nextAction": "Verificar navegación en Pages (enlace de práctica con convocatoria y fichas de referencia JCCM/SESCAM); después resolver divergencias C02/C06/C07 pendientes sin duplicar JCCM, fichas ni C2 práctica. Mantener UC3M aparcada.",
           "completedSubsteps": [
-            "26/11: publicación 45859764282 y Pages 45859852618 SUCCESS, plan.html público incluye uniform-standard. Norma C01–C10 visible; no acredita adaptación de convocatorias."
+            "26/11: publicación 45859764282 y Pages 45859852618 SUCCESS, plan.html público incluye uniform-standard. Norma C01–C10 visible; no acredita adaptación de convocatorias.",
+            "06/12: inventariados C01–C10 para las ocho convocatorias o itinerarios, distinguiendo verificación documental, pruebas locales, bloqueo y aparcamiento. Corregido C04: la navegación conserva la convocatoria al entrar a práctica; JCCM/SESCAM de referencia van a su ficha en lugar de abrir ejercicios de otra convocatoria. Ocho selecciones comprobadas en Chromium a 390 y 1280 px.",
+            "06/12: reproducida mezcla de datos al volver a La Puebla con una carga de C1 en curso: antes aparecían 40 temas en vez de 19. Solo puede pintar la solicitud más reciente; fallos obsoletos se ignoran, los actuales permiten reintentar, y los clics de tema solo se asignan a sus tarjetas. Chromium a 390 y 1280 px superó las carreras con HTTP 200/503 y el reintento."
           ]
         },
         {
@@ -1374,12 +1474,13 @@
             "03/12: comprobadas ramas públicas main/site, árbol d637bcffcb78a1a6b4025909ccdbb12b14ce1ee2 idéntico, todavía de publicación 02/12; verificados 51 IDs y 209 eventos, rutas internas existentes y 147 URLs de evidencia autorizadas según lista vigente. Huella pública ampliada a cinco recursos de práctica C2; prueba de paridad exacta origen/exportación y seis test de 50+5 y seis prácticos sin T06 en evaluación. Guard ejecutado con FS simulado: paquete actual, paquete alterado y recurso ausente. CI/Pages pendientes.",
             "03/12: detectada configuración de búsqueda de Radar exportada sin transformación en la rama site del 02/12 (blob idéntico al privado); las rutas de interfaz Radar examinadas no la solicitan. Se excluye del paquete en origen, se comprueba también en verify-only y se añade regresión recursiva de datos Radar, manteniendo el feed público. 13 casos de filtro y 5 casos de inspección simulados correctos. No se toca historia pública ni se modifica cron; publicación y comprobación remota pendientes.",
             "03/12: a petición del usuario por captura de plan del 02/12 12:35 CET, cotejados directamente maestro 212 eventos frente a proyección 174 (38 pendientes de sincronización). Tablero privado AHORA 11, ESPERA 2, DESPUES 5, APARCADA 1; público 10/2/6/1. Se amplía la verificación remota existente a la proyección del plan y cinco recursos C2, y ausencia de configuración/estado privado Radar en ambas ramas. Se solicita una ejecución puntual mediante el trigger existente del propio YAML; sin ampliar cron ni omitir gates. Ejecución pendiente de confirmación.",
-            "03/12: publicador 47058025956 SUCCESS, job 144086214442, commit 2201c4df. Gates Node/Python, exportación y verificación correctos; ramas públicas árbol idéntico 4e7e07d6191e58ac7779841617f1ae873ac45c4e, 213 eventos, huella de nueve archivos, 40 fichas y configuración Radar ausente. Usuario confirma plan visible 03/12 08:27 CET mediante captura. Pendiente E2E real C2/privacidad/descarte; no cerrar QA."
+            "03/12: publicador 47058025956 SUCCESS, job 144086214442, commit 2201c4df. Gates Node/Python, exportación y verificación correctos; ramas públicas árbol idéntico 4e7e07d6191e58ac7779841617f1ae873ac45c4e, 213 eventos, huella de nueve archivos, 40 fichas y configuración Radar ausente. Usuario confirma plan visible 03/12 08:27 CET mediante captura. Pendiente E2E real C2/privacidad/descarte; no cerrar QA.",
+            "06/12: corregidos dos bloqueos detectados al ensayar el publicador: el validador ya espera los dos recursos de La Puebla añadidos a la huella y la bitácora usa la sede canónica de las bases. La exportación incluye el manifiesto enlazado desde portada y práctica y evita solicitar seguimiento privado ausente en la versión pública. Exportación, filtrado y Chromium locales correctos; Pages pendiente."
           ],
           "remainingSubsteps": [
             "Confirmar suite Chromium local y Pages para descarte y C2; mantener control de publicación diaria."
           ],
-          "nextAction": "Verificar E2E agrupado previsto sobre la publicación del 03/12 y sus marcadores C2/privacidad/descarte; mantener publicación diaria y no reabrir gates ya superados sin incidencia."
+          "nextAction": "Verificar despliegue actual desde fuente privada y paridad site/main tras el cron; comprobar en Pages rutas, huella de La Puebla/C2 y descarte reversible, sin confundir rastreo privado con publicación."
         }
       ]
     },
@@ -1473,7 +1574,8 @@
             "37/37 informes históricos audit/*.md leídos y reconciliados con los manifiestos y planes",
             "Comparación de SHA/rutas para 824 públicos y 1081 privados en snapshot inicial",
             "23/11/2026: revisión de ramas: opoweb-v2 tiene main y site con blobs coincidentes en ocho recursos de publicación críticos, pero GitHub compara las historias con 404 No common ancestor. La publicación declara Pages sobre site y escribe a ambas; NO borrar site ni main hasta migrar configuración de Pages y workflow y verificar E2E tras migración. Se pospone limpieza de ramas históricas hasta contraste de PR y referencias.",
-            "26/11: árboles privados/públicos completos sin truncar: 1190/887 blobs, 884 comunes, 882 idénticos; 2 diferencias en convocatorias/plan sujetos a filtro; 306 privados exclusivos y 3 públicos generados; main/site públicos idénticos. No lectura semántica integral."
+            "26/11: árboles privados/públicos completos sin truncar: 1190/887 blobs, 884 comunes, 882 idénticos; 2 diferencias en convocatorias/plan sujetos a filtro; 306 privados exclusivos y 3 públicos generados; main/site públicos idénticos. No lectura semántica integral.",
+            "06/12: eliminados los recursos sin consumidores activos `assets/diputacion-tracking.js`, `assets/test-answer-fix.js` y la función de puntuación anterior de La Puebla. Archivado el preflight de migración de noviembre, conservados sus registros y respaldo. No se toca el historial de Git ni los flujos con dependientes."
           ],
           "remainingSubsteps": [
             "Revisar por riesgo los scripts y pruebas exclusivos del privado, no solo nombres y SHA",
@@ -1927,6 +2029,8 @@
           "C10 Evidencia por convocatoria y control: fecha, alcance, commit/run, resultado HECHO/PARCIAL/PENDIENTE/BLOQUEADA o NO_APLICA justificado. No confundir existencia con auditoría."
         ],
         "order": [
+          "STUDY-DIP-C1-REVIEW-01",
+          "LP-PRACT-02",
           "STUDY-DIP-FINAL-01",
           "STUDY-DIP-C2-PRACT-01",
           "JCCM-2026-01",
@@ -1946,7 +2050,8 @@
           "JCCM Informática C1",
           "UC3M C2 (aparcada: conservar, no reabrir)"
         ]
-      }
+      },
+      "examSpecificView": "Separar en la interfaz los simulacros ajustados al segundo ejercicio vigente de los diez prácticos históricos/complementarios. No contabilizar estos últimos como preparación específica ni como modelos nuevos. Aplicar el mismo criterio al temario: núcleo reutilizable y vista por convocatoria/ejercicio basada en programa oficial literal; distinguir exigible, complementario y fuera de programa. No eliminar material reutilizable ni excluir epígrafes del segundo ejercicio sin fuente oficial. Priorizar ejercicios prácticos contextualizados, no tests teóricos rebautizados."
     },
     "radar": {
       "geography": "Toda la provincia de Toledo y sur de Madrid; incluir ofertas de instituciones estatales, autonómicas, provinciales, municipales y entidades públicas con destino relevante.",
@@ -1963,7 +2068,7 @@
       "deletion": "Comprobar imports, enlaces, test y workflows antes de eliminar; en el maestro anotar path, SHA, commit y restauración. Fuentes jurídicas y evidencias técnicas no son redundancia de estado: conservar si sustentan calidad.",
       "delivery": "Trabajar con commits sustantivos, no microcommits ni informes repetitivos; verificar fuentes GitHub antes de informar HECHO. Distinguir sintaxis/JSON/CI de pruebas reales E2E navegador, accesibilidad, móvil, PWA y validez jurídica.",
       "priorities": [
-        "OpoWeb: prueba final DIP C1, práctica DIP C2, cerrar JCCM tema por tema, fichas, conciliación de manifiestos, simetría y QA según tablero.",
+        "OpoWeb: repaso final Diputación C1 y adaptación oficial segundo ejercicio La Puebla C2, con QA/publicación imprescindible. Tras ambos, DIP C2, JCCM, fichas, manifiestos, simetría y QA según tablero.",
         "OpoRadar: RAD-12 recuperación fuentes, RAD-13 expedientes, RAD-JCCM-2026 vigilancia; después RAD-07/RAD-10.",
         "UC3M aparcada; OAPGT espera oficial. No reabrir entregas cerradas sin incidencia concreta."
       ],
@@ -5232,6 +5337,568 @@
         "https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373"
       ],
       "limit": "Commits 64425a4 y 164c8a1; consolidación en proceso; no cobertura completa, matriz, ficha, visor, CI ni Pages."
+    },
+    {
+      "id": "LOG-20261203-JCCM-T06-PORTAL-20",
+      "at": "2026-12-03",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "T06: Portal, publicidad institucional y ocho preguntas nuevas (20 totales).",
+      "evidence": [
+        "content/jccm-2026/tema-06-manual.md",
+        "content/jccm-2026/tema-06-preguntas.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373"
+      ],
+      "limit": "Cotejo focal arts. 7–9; consolidado advierte actualización en proceso. No CI, Pages, ficha, matriz ni visor."
+    },
+    {
+      "id": "LOG-20261203-JCCM-T06-PUBLICIDAD-36",
+      "at": "2026-12-03",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "T06: tabla de obligaciones arts. 10–22 y 16 preguntas nuevas (36 totales).",
+      "evidence": [
+        "content/jccm-2026/tema-06-manual.md",
+        "content/jccm-2026/tema-06-preguntas.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373"
+      ],
+      "limit": "Cotejo focal BOE consolidado con actualización en proceso; no certificación integral, CI, Pages, ficha, matriz ni visor."
+    },
+    {
+      "id": "LOG-20261204-PRIORIDAD-LP-DIP-C1",
+      "at": "2026-12-04",
+      "taskIds": [
+        "LP-PRACT-02",
+        "STUDY-DIP-C1-REVIEW-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Registrado nuevo formato del segundo ejercicio La Puebla y prioridad conjunta con Diputación C1; dos tareas nuevas con criterios de aceptación y orden de ejecución.",
+      "evidence": [
+        "data/plan-trabajo.json",
+        "https://lapueblademontalban.sedelectronica.es/"
+      ],
+      "limit": "Planificación registrada; captura aportada por usuario, URL exacta del anuncio pendiente; no acredita contenido nuevo, publicación ni CI."
+    },
+    {
+      "id": "LOG-20261204-DIP-C1-TRAPS-FDEDA47",
+      "at": "2026-12-04",
+      "taskIds": [
+        "STUDY-DIP-C1-REVIEW-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Modo de repaso dirigido C1 con trampas y prioridad de errores en el entrenamiento existente.",
+      "evidence": [
+        "assets/practice.js"
+      ],
+      "limit": "Commit fdeda47; prueba aislada de selección sintética satisfactoria; no validación integral ni publicación acreditada."
+    },
+    {
+      "id": "LOG-20261204-DIP-C1-TRAPS-REGRESSION",
+      "at": "2026-12-04",
+      "taskIds": [
+        "STUDY-DIP-C1-REVIEW-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Corrección de prioridad de fallos duplicados y regresión en suite existente.",
+      "evidence": [],
+      "limit": "Bloque focal de regresión ejecutado en JS, 7 aserciones satisfactorias; CI Node integral, navegador y Pages pendientes. No nuevos workflows."
+    },
+    {
+      "id": "LOG-20261204-DIP-C1-INTENSIVE-ROUTE",
+      "at": "2026-12-04",
+      "taskIds": [
+        "STUDY-DIP-C1-REVIEW-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Ruta intensiva C1 de seis etapas y enlaces directos a modos de entrenamiento, con actualización de versión del visor.",
+      "evidence": [
+        "assets/practice.js",
+        "practice.html"
+      ],
+      "limit": "Cinco comprobaciones focales de parámetros; no CI integral, navegador, Pages ni nuevo cotejo oficial."
+    },
+    {
+      "id": "LOG-20261204-EXAM-SPECIFIC-CONTENT",
+      "at": "2026-12-04",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Criterio del usuario: separar preparación específica por ejercicio y convocatoria del fondo reutilizable; no contabilizar modelos incompatibles como preparación vigente.",
+      "evidence": [
+        "data/plan-trabajo.json"
+      ],
+      "limit": "Decisión editorial registrada; no acredita adaptación del visor ni modelos nuevos."
+    },
+    {
+      "id": "LOG-20261204-LP-SEPARATE-ACTIVE-HISTORICAL",
+      "at": "2026-12-04",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Separación inicial del visor La Puebla por ejercicio vigente y material histórico/complementario.",
+      "evidence": [
+        "assets/practice.js"
+      ],
+      "limit": "Sintaxis focal renderHub comprobada; contador provisional 0; faltan modelos, corrección, anuncio directo, E2E y publicación."
+    },
+    {
+      "id": "LOG-20261204-LP-P2-M01-A-DRAFT",
+      "at": "2026-12-04",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Primer supuesto contextualizado de 25 preguntas redactado como borrador no evaluable del modelo 1.",
+      "evidence": [
+        "content/la-puebla/simulacros.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      ],
+      "limit": "Validación estructural focal; sin cotejo artículo por artículo, segundo supuesto, reservas, motor, CI ni Pages."
+    },
+    {
+      "id": "LOG-20261204-LP-P2-M01-55-DRAFT",
+      "at": "2026-12-04",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Primer modelo redactado íntegro: dos supuestos de 25 preguntas y cinco reservas, aún no evaluable.",
+      "evidence": [
+        "content/la-puebla/simulacros.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+      ],
+      "limit": "Validación estructural focal; no auditoría jurídica individual, motor, CI, E2E ni publicación. No contabilizar como modelo disponible."
+    },
+    {
+      "id": "LOG-20261204-LP-P2-SCORING-ENGINE",
+      "at": "2026-12-04",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Motor de corrección separado de dos supuestos y reservas explícitas, 12 comprobaciones focales satisfactorias.",
+      "evidence": [
+        "assets/practice-la-puebla-second.js"
+      ],
+      "limit": "Sin conexión al visor ni CI/E2E/Pages; falta cotejo del anuncio y auditoría de preguntas. Suelo de nota no confirmado."
+    },
+    {
+      "id": "LOG-20261204-LP-P2-VIEW-INTEGRATION",
+      "at": "2026-12-04",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Integración inicial de motor y visor La Puebla con contador y filtro de modelos validados.",
+      "evidence": [
+        "assets/practice.js"
+      ],
+      "limit": "Sintaxis focal y tres escenarios filtro; sin navegador, CI ni Pages. Sustituciones no expuestas, auditoría pendiente; cero modelos evaluables."
+    },
+    {
+      "id": "LOG-20261204-LP-P2-A-FOCAL-LEGAL",
+      "at": "2026-12-04",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Precisados 11 enunciados o focos del supuesto A mediante cotejo focal Ley 39/2015.",
+      "evidence": [
+        "content/la-puebla/simulacros.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      ],
+      "limit": "No auditoría integral de 25 preguntas, ni cotejo de B/reservas, corte normativo, CI/E2E o Pages."
+    },
+    {
+      "id": "LOG-20261204-LP-P2-B-FOCAL-LEGAL",
+      "at": "2026-12-04",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejo focal tributario y precisión de diez preguntas B y dos reservas.",
+      "evidence": [
+        "content/la-puebla/simulacros.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+      ],
+      "limit": "Sin auditoría integral, confirmación de corte, CI/E2E o Pages; modelo sigue no evaluable."
+    },
+    {
+      "id": "LOG-20261204-LP-P2-A-18-INDIVIDUAL",
+      "at": "2026-12-04",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "18 preguntas A contrastadas individualmente, dos precisiones adicionales; siete pendientes identificadas.",
+      "evidence": [
+        "content/la-puebla/simulacros.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      ],
+      "limit": "Sin corte de convocatoria confirmado, auditoría de B/reservas, CI/E2E ni Pages."
+    },
+    {
+      "id": "LOG-20261206-PUBLISH-BITACORA-FIX",
+      "at": "2026-12-06",
+      "taskIds": [
+        "STUDY-DIP-C1-REVIEW-01",
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Corregidos dos eventos DECISION de bitácora a PARCIAL, conservando texto e IDs. El publicador 47582479024 falló por el enum de la bitácora.",
+      "evidence": [],
+      "limit": "No se ha repetido CI; siguiente publicación debe confirmar ausencia de otros fallos."
+    },
+    {
+      "id": "LOG-20261206-LP-P2-A-25",
+      "at": "2026-12-06",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cerrado cotejo individual del supuesto A, 25 de 25 preguntas.",
+      "evidence": [
+        "content/la-puebla/simulacros.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      ],
+      "limit": "Corte aplicable pendiente; no auditoría integral de B y reservas ni E2E/Pages."
+    },
+    {
+      "id": "LOG-20261206-LP-P2-B-17",
+      "at": "2026-12-06",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "17 preguntas tributarias contrastadas individualmente, tres enunciados precisados.",
+      "evidence": [
+        "content/la-puebla/simulacros.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+      ],
+      "limit": "Ocho B y cinco reservas pendientes; corte, CI/E2E y publicación no confirmados."
+    },
+    {
+      "id": "LOG-20261206-LP-P2-M01-55-LEGAL",
+      "at": "2026-12-06",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "55 de 55 preguntas con registro de contraste individual; cerrados ocho B y cinco reservas. Nota temporal LGT 65.2.f.",
+      "evidence": [
+        "content/la-puebla/simulacros.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+      ],
+      "limit": "No confirma corte de convocatoria, anuncio original, funcionamiento E2E ni publicación. Modelo sigue como borrador."
+    },
+    {
+      "id": "LOG-20261206-LP-P2-M01-TRAINING",
+      "at": "2026-12-06",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Primer modelo habilitado como entrenamiento provisional en main; equilibrio de respuestas y actualización de caché.",
+      "evidence": [
+        "content/la-puebla/simulacros.json",
+        "assets/practice.js",
+        "practice.html"
+      ],
+      "limit": "Sin ejecución E2E ni verificación Pages. Enlace directo del tribunal, eventual suelo y confirmación temporal definitiva pendientes."
+    },
+    {
+      "id": "LOG-20261206-LP-P2-NOTICE-RECTIFICATION",
+      "at": "2026-12-06",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Incorporada al plan la rectificación del Tribunal de La Puebla del 04/12: dos supuestos sucesivos de 25 titulares y cinco reservas propias; 40 minutos por supuesto, entrega del primero antes del segundo y media final sobre 10.",
+      "evidence": [
+        "data/plan-trabajo.json",
+        "content/la-puebla/simulacros.json"
+      ],
+      "limit": "Rectificación cotejada en captura del anuncio de la sede aportada por el usuario; enlace directo pendiente. El modelo actual no está adaptado ni validado en Pages."
+    },
+    {
+      "id": "LOG-20261206-DIP-C1-TRAPS-CHROMIUM",
+      "at": "2026-12-06",
+      "taskIds": [
+        "STUDY-DIP-C1-REVIEW-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Verificado en Chromium local, tanto móvil emulado como escritorio, el acceso a trampas T5 desde la ruta C1, la respuesta y la corrección. Pruebas focales del selector superadas.",
+      "evidence": [
+        "assets/practice.js"
+      ],
+      "limit": "Prueba focal local, no cobertura total ni despliegue público. Mientras Pages mantenga la versión anterior, no dar la entrega por cerrada."
+    },
+    {
+      "id": "LOG-20261206-LP-P2-M01-RECTIFIED-LOCALLY",
+      "at": "2026-12-06",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Adaptado el modelo 1 de La Puebla a dos bloques sucesivos de 40 minutos, 25 titulares y cinco reservas por bloque. Pruebas locales Node y Chromium móvil/escritorio superadas.",
+      "evidence": [
+        "assets/practice.js",
+        "assets/practice-la-puebla-second.js",
+        "content/la-puebla/simulacros.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      ],
+      "limit": "Un solo modelo; puntuación orientativa, pendiente exportación, Pages y contraste con anuncio original. No acredita cierre del conjunto de cinco."
+    },
+    {
+      "id": "LOG-20261206-LP-P2-PUBLIC-EXPORT-E2E",
+      "at": "2026-12-06",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Pasó la exportación filtrada local con el modelo y su motor intactos. Se añade huella de ambos a la publicación y regresión Chromium del modelo rectificado para la rutina programada.",
+      "evidence": [
+        "content/la-puebla/simulacros.json"
+      ],
+      "limit": "Pruebas sobre una copia exportada local: no acredita despliegue real ni validación jurídica de la penalización o el corte."
+    },
+    {
+      "id": "LOG-20261206-LP-P2-PER-BLOCK-SCALE",
+      "at": "2026-12-06",
+      "taskIds": [
+        "LP-PRACT-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejada la escala de 0 a 10 de cada supuesto del anuncio original y aplicado el suelo de 0 antes de promediar. Confirmadas penalización, media mínima y vigencia normativa según bases.",
+      "evidence": [
+        "assets/practice-la-puebla-second.js",
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-11030"
+      ],
+      "limit": "Documentos del tribunal cotejados mediante copias; enlaces directos y publicación en la web pendientes. El BOE remite a las bases, no contiene la regla detallada de calificación."
+    },
+    {
+      "id": "LOG-20261206-DIP-C1-T5-RETRY-AUTOMATED",
+      "at": "2026-12-06",
+      "taskIds": [
+        "STUDY-DIP-C1-REVIEW-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Regresión Chromium del recorrido de repaso C1: trampas T5, persistencia de un fallo, recuperación y retirada tras acertar. Añadida a la prueba programada en móvil y escritorio.",
+      "evidence": [
+        "assets/practice.js"
+      ],
+      "limit": "Prueba sobre copia local; pendiente el resultado en GitHub Pages."
+    },
+    {
+      "id": "LOG-20261206-WEB-EXPORT-SMOKE-REPAIRS",
+      "at": "2026-12-06",
+      "taskIds": [
+        "QA-PUBLISH-02",
+        "QA-02",
+        "OPS-05"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Reparados exportación del manifiesto, solicitudes públicas innecesarias, dos bloqueos de validación y cinco páginas con desbordamiento móvil. Retirados dos módulos sin consumidores y archivado un flujo de migración sin dependientes.",
+      "evidence": [
+        "assets/app.js",
+        "manifest.json",
+        "plan.html"
+      ],
+      "limit": "Pasaron 16 páginas en Chromium local a 390/1280 px, 103 referencias HTML locales y la verificación de exportación. No acredita ejecución completa en Pages ni auditoría jurídica integral."
+    },
+    {
+      "id": "LOG-20261206-QA-MANIFEST-ROUTES-COMPLETE",
+      "at": "2026-12-06",
+      "taskIds": [
+        "QA-MANIFEST-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Conciliados manifiestos de La Puebla, JCCM y Diputación C2. Verificados 121 temas y 615 rutas publicables en exportación local; superadas pruebas de navegador de enlaces reparados en móvil y escritorio.",
+      "evidence": [
+        "data/programa.json",
+        "data/programa-jccm-auxiliar-c2-2025-2026.json",
+        "content/diputacion-toledo-auxiliar-c2/tema-09/manual.md"
+      ],
+      "limit": "Cierre de rutas y exportación filtrada local; no acredita cobertura jurídica integral ni despliegue de Pages."
+    },
+    {
+      "id": "LOG-20261206-OAPGT-STATUTES-INDEX-CHECK",
+      "at": "2026-12-06",
+      "taskIds": [
+        "DIP-C1-02",
+        "DIP-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Localizada cronología oficial y fuentes de reformas del OAPGT de 1999 y 2002. No se acredita texto consolidado vigente ni aprobación/eficacia de todas las reformas.",
+      "evidence": [
+        "data/cierre-pendientes-2026.json"
+      ],
+      "limit": "No habilitar T22 C1 ni T06 C2 como evaluables hasta completar la cadena normativa y el cotejo del banco."
+    },
+    {
+      "id": "LOG-20261206-HISTORICAL-TEST-GUARDS",
+      "at": "2026-12-06",
+      "taskIds": [
+        "QA-02",
+        "OPS-05"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Compatibilizadas seis pruebas de Diputación C2 con estados documentales posteriores y formato Markdown, conservando guardas de contenido y reserva OAPGT. Verificaciones locales de suites npm: 84 de 95 correctas; 11 fallos editoriales pendientes.",
+      "evidence": [],
+      "limit": "Pruebas sobre copia local reconstruida y campos mínimos de seguimiento. No acredita ejecución GitHub ni actualización jurídica de los casos pendientes."
+    },
+    {
+      "id": "LOG-20261206-ACCESSIBLE-RESULTS-AUTOMATION-PAUSE",
+      "at": "2026-12-06",
+      "taskIds": [
+        "QA-02",
+        "OPS-05"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Corregida semántica accesible de resultados; tres pruebas editoriales T14 actualizadas y verificadas. Pausadas las tareas horarias de ChatGPT por petición del usuario, conservados los flujos GitHub.",
+      "evidence": [
+        "assets/practice.js",
+        "content/diputacion-toledo-auxiliar-c2/tema-14/manual.md"
+      ],
+      "limit": "Pruebas locales. No se han certificado cambios en Pages ni cerrado toda la accesibilidad."
+    },
+    {
+      "id": "LOG-20261206-QA-UC3M-TIMEOUT-ITINERARY",
+      "at": "2026-12-06",
+      "taskIds": [
+        "QA-02"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Cerrado QA-02 tras prueba de navegador a 390 y 1280 px: itinerario de 24 apartados, caducidad de repaso exprés, corrección, foco e historial; axe sin infracciones en pantallas comprobadas.",
+      "evidence": [
+        "uc3m-24-bloques.html",
+        "data/uc3m-24-bloques-20261119.json"
+      ],
+      "limit": "Prueba en Chromium de escritorio y móvil emulado, sobre copia pública con visor actualizado en local. No certifica dispositivos físicos, examen, PWA ni publicación Pages."
+    },
+    {
+      "id": "LOG-20261206-RAD-QUINTANAR-CULTURAL-FALSE-POSITIVES",
+      "at": "2026-12-06",
+      "taskIds": [
+        "RAD-13"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Corregidos dos falsos avisos del Ayuntamiento de Quintanar en la selección, la ruta y la generación de huellas. Regresión del rastreador directo y controles positivos superados.",
+      "evidence": [],
+      "limit": "Parche limitado al dominio y rutas citadas. El rastreo completo aún no está verificado y no se han activado envíos."
+    },
+    {
+      "id": "LOG-20261206-CALL-SPECIFIC-STUDY-NAVIGATION",
+      "at": "2026-12-06",
+      "taskIds": [
+        "QA-SYMMETRY-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Preparada matriz C01–C10 de ocho convocatorias/itinerarios y corregida la navegación de práctica para no mezclar convocatorias. Pruebas a 390 y 1280 px.",
+      "evidence": [
+        "index.html",
+        "assets/app.js"
+      ],
+      "limit": "Añade evidencia local acotada de C04. Queda verificar Pages y completar otros controles; no certifica contenidos legales ni formatos futuros."
+    },
+    {
+      "id": "LOG-20261206-CALL-NAVIGATION-RACE-REGRESSION",
+      "at": "2026-12-06",
+      "taskIds": [
+        "QA-SYMMETRY-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Corregida la mezcla de convocatorias por respuestas tardías al usar Atrás. Se conserva reintento tras fallo actual y se verificó en Chromium móvil emulado y escritorio.",
+      "evidence": [
+        "assets/app.js",
+        "index.html"
+      ],
+      "limit": "Corrección comprobada en una copia local con retrasos y fallo HTTP simulados; falta el despliegue actual de Pages."
+    },
+    {
+      "id": "LOG-20261206-JCCM-T06-SCOPE-ACCESS-44",
+      "at": "2026-12-06",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Ampliado el tema 6 JCCM a 44 preguntas con ficha, manual y prueba enlazados. Cotejo focal autonómico y básico estatal, Node y corrección en Chromium 390/1280.",
+      "evidence": [
+        "content/jccm-2026/tema-06-manual.md",
+        "content/jccm-2026/tema-06-ficha.md",
+        "content/jccm-2026/tema-06-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887"
+      ],
+      "limit": "Programa previo de referencia. No acredita cobertura integral, régimen de archivos completo, nueva convocatoria ni publicación."
+    },
+    {
+      "id": "LOG-20261206-JCCM-T06-ARCHIVOS-52",
+      "at": "2026-12-06",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Ampliado el tema 6 a 52 preguntas; ocho nuevas sobre el sistema de archivos cotejadas con el BOE. Manual, ficha y matriz actualizados. Pasan dos validadores Node y corrección en Chromium a 390 y 1280 px.",
+      "evidence": [
+        "content/jccm-2026/tema-06-manual.md",
+        "content/jccm-2026/tema-06-ficha.md",
+        "content/jccm-2026/tema-06-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2002-24540"
+      ],
+      "limit": "Cotejo focal; acceso documental y régimen completo, CI y Pages pendientes."
+    },
+    {
+      "id": "LOG-20261206-JCCM-T06-ACCESO-ARCHIVOS-60",
+      "at": "2026-12-06",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Ampliadas a 60 las preguntas del tema 6 JCCM. Ocho casos de acceso a archivos cotejados con los arts. 34–42 de la Ley 19/2002. Manual, ficha y matriz actualizados. Pasó la validación focal Node de claves, opciones, referencias y matriz.",
+      "evidence": [
+        "content/jccm-2026/tema-06-manual.md",
+        "content/jccm-2026/tema-06-ficha.md",
+        "content/jccm-2026/tema-06-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2002-24540"
+      ],
+      "limit": "Cotejo focal. No acredita organización y conservación completas, resto de legislación básica ni publicación."
+    },
+    {
+      "id": "LOG-20261206-JCCM-T06-LIMITES-64",
+      "at": "2026-12-06",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejo focal de límites y datos personales, con distinción de consentimiento y acceso parcial en cuadro de estudio y cuatro casos. La regresión focal Node comprueba 64 preguntas, claves, referencias y matriz.",
+      "evidence": [
+        "content/jccm-2026/tema-06-manual.md",
+        "content/jccm-2026/tema-06-ficha.md",
+        "content/jccm-2026/tema-06-preguntas.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373"
+      ],
+      "limit": "No acredita cobertura integral, prueba de navegador, CI ni Pages."
     }
   ],
   "decisions": [
@@ -5341,17 +6008,28 @@
       ],
       "decision": "Solicitud del usuario 30/11: distinguir naturaleza del empleo en Radar y conservar exámenes reales anteriores para pool de preguntas. Ampliar RAD-13 sin duplicar tareas; registrar la hemeroteca como entrega posterior a las prioritarias, con fuentes oficiales, reutilización legal, trazabilidad y sin confundir material histórico con preguntas vigentes. Mantener gasto cero, no alterar AHORA ni reabrir cierres.",
       "state": "VIGENTE"
+    },
+    {
+      "id": "DEC-20261204-PRIORIDAD-LP-DIP-C1",
+      "taskIds": [
+        "LP-PRACT-02",
+        "STUDY-DIP-C1-REVIEW-01"
+      ],
+      "decision": "Por instrucción del usuario 04/12/2026, priorizar ambas convocatorias y aplazar mejoras generales; por proximidad temporal dar preferencia a C1 hasta su examen y continuar después La Puebla. El anuncio recibido cambia el formato orientativo de los prácticos de La Puebla; preservar entregas históricas y adaptar con tarea nueva. No confundir Diputación C1 con C2 ni modificar restricciones de Radar o presupuesto.",
+      "state": "VIGENTE"
     }
   ],
   "executionBoard": {
-    "date": "2026-11-26",
+    "date": "2026-12-04",
     "description": "Vista de ejecución: los HECHO permanecen exclusivamente como historial consultable; no se repiten. Cada tarea abierta pertenece a una sola cola.",
     "lanes": [
       {
         "id": "AHORA",
         "title": "Prioridad operativa",
-        "description": "P0 recuperar publicación pública y validar entregas acumuladas; no ampliar contenidos antes de corregir errores reales. OpoWeb: DIP C2 → JCCM → fichas. Radar: RAD-12 → RAD-13 → RAD-07 y descarte reversible. Entregas agrupadas y privacidad obligatoria.",
+        "description": "OpoWeb: prioridad máxima a Diputación C1 (fecha registrada 15/12, comprobar anuncio) y segundo ejercicio La Puebla C2 (15/01/2027). QA de publicación solo imprescindible; después DIP C2, JCCM, fichas y hemeroteca. Radar conserva orden propio; no lanzar Actions manualmente por rutina.",
         "taskIds": [
+          "STUDY-DIP-C1-REVIEW-01",
+          "LP-PRACT-02",
           "QA-PUBLISH-02",
           "OPS-ACTIONS-QUOTA-01",
           "RAD-12",
@@ -5379,9 +6057,7 @@
         "title": "Mejoras secundarias",
         "description": "No ejecutar hasta cerrar lo prioritario; accesibilidad en navegadores adicionales sí tiene alcance concreto.",
         "taskIds": [
-          "QA-MANIFEST-01",
           "QA-SYMMETRY-01",
-          "QA-02",
           "RAD-10",
           "OPS-05"
         ]
@@ -5447,6 +6123,14 @@
       {
         "id": "STUDY-DIP-FINAL-01",
         "scope": "01/12: E2E 46611681684 SUCCESS, job 142518240543, SHA 1a6b1d2d; cuatro marcadores DIP_C1_FINAL_20_CASES_10_LONG_MODELS_OK (1280/390 local y Pages). 20 supuestos, 10 modelos largos, rúbricas, reservas, T22 excluido y puntuación mixta verificados. No acredita publicación del commit posterior 50999df."
+      },
+      {
+        "id": "QA-MANIFEST-01",
+        "scope": "Conciliación efectiva de fuentes La Puebla, JCCM T03/T04 parcial y Tema 9 C2; 121 temas y 615 rutas en la exportación validada localmente, Chromium 390/1280. No acredita publicación de Pages ni cobertura jurídica."
+      },
+      {
+        "id": "QA-02",
+        "scope": "24 apartados, carga de materiales/repasos, reloj expirado, fórmula A−E/3, foco y persistencia comprobados en Chromium 390/1280 con axe sobre copia local. No acredita control jurídico UC3M-01 ni Pages."
       }
     ],
     "sourceSnapshot": {
@@ -5484,5 +6168,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-03T18:47:26.000Z"
+  "updatedAtUtc": "2026-12-06T21:20:58.000Z"
 }

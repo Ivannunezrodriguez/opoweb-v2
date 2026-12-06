@@ -8,7 +8,7 @@
 
 > **Tema 9. La Ley 12/2010, de 18 de noviembre, de Igualdad entre Mujeres y Hombres de Castilla-La Mancha. La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.**
 
-**Fuente:** BOP Toledo n.º **197, 14/10/2026**, Anexo XI, tema 9.
+**Fuente:** BOP Toledo n.º **197, 14/10/2026**, Anexo XI, tema 9, pág. 102, CSV **2026.00004759**.
 
 El contenido sigue el epígrafe oficial y se referencia a las redacciones consolidadas vigentes de las dos leyes, cotejadas el **29/10/2026**.
 

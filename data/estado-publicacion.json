@@ -1,22 +1,24 @@
 {
   "schemaVersion": 1,
   "kind": "PUBLIC_BUILD_FINGERPRINT",
-  "sourceCommitAt": "2026-12-03T18:47:26.000Z",
+  "sourceCommitAt": "2026-12-06T22:29:32.000Z",
   "coverage": {
     "themes": 40,
     "quickSheets": 40,
     "cards": 361
   },
   "sha256": {
-    "assets/app.js": "5bbb7eda1c84951c5562fb82aa1cbc34db0b3aadb7ee7dc810d50df228a0fbbd",
+    "assets/app.js": "ee12ed9942ae6c58ed0e1a74e10233ff407972f268e96453efa042fc64bfb190",
     "assets/radar.js": "bce83391dd5dcb17df9f1557ee50f202c18fe7206e93eb249bfc5c60aa22733b",
     "data/programa-diputacion-administrativo-2026.json": "0c2c19e9e82cdbf1393cc3f412c4cd28e642917ed18ff43ec88097e9306c414a",
-    "data/radar.json": "45a5d373e9dbc13bd515c02aaa0468c3cf62db954bb8dc673d1db7dda4da74ab",
-    "practice.html": "d41c16b885f72a66b17622c388c410c17cdeb7fe542d7410ea1c0b48d8f59e33",
-    "assets/practice.js": "9605aa4ced50cc0d52bab59a9676e8ce6aa4b16c62a2066dd1e3b78619539afd",
+    "data/radar.json": "fd89cb926d3472245f49e4c46e420968de72f33d0f01dc1bd299f01cb0324513",
+    "practice.html": "dc4cf399d54b7b35d62ff4c43c04d8aeff532a98f45c940791da4c436fdf57a7",
+    "assets/practice.js": "f1364943ff1ffbcb897da6b3726f4da198661a6d4e88eac4b4ac02751dfae95d",
     "assets/practice-review.js": "fd26f811483c70dc009576ec2b2c05f7f704ae1ee112009b1b9f82f538cdcf61",
     "data/programa-diputacion-auxiliar-c2-2026.json": "3e7f0daac7c8dbdb41c434759b03413951ca48a0f95d3c8147366bd926be9f92",
-    "content/diputacion-toledo-auxiliar-c2/simulacros.json": "8192ced62ebb6c4d7a472cd44072182d3f70d746663d2103ec272af186f165c8"
+    "content/diputacion-toledo-auxiliar-c2/simulacros.json": "8192ced62ebb6c4d7a472cd44072182d3f70d746663d2103ec272af186f165c8",
+    "assets/practice-la-puebla-second.js": "e225fe094f06c7e3f71770397bc50c5e741aeb515221ad81299a0f908d83fb9e",
+    "content/la-puebla/simulacros.json": "43ce5a212febb5d6139b06a96a0f3e4703ee14a266aeef9615089729ce50bd31"
   },
   "verificationScope": "Integridad del paquete exportado; no certifica CI, despliegue, navegador ni exactitud juridica."
 }
