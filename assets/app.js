@@ -94,6 +94,7 @@ const CALLS = [
 
 let activeCall = null;
 let activeProgramme = null;
+let latestCallLoad = 0;
 let activeTracking = null;
 let activeSearchQuery = '';
 let searchBuildToken = 0;
@@ -274,14 +275,27 @@ function badge(theme) {
   return `<span class="badge ${published ? 'approved' : 'pending'}">${published ? 'Contenido disponible' : 'Pendiente de desarrollo'}</span>`;
 }
 
+function studyNavigation(call) {
+  if (call.practiceUrl) {
+    return {href: call.practiceUrl + '?convocatoria=' + encodeURIComponent(call.id),
+      full:'Tests y simulacros', short:'Practicar'};
+  }
+  return {href: call.infoUrl || 'index.html', full:'Programas de referencia', short:'Programas'};
+}
+
 function updateHeader() {
   const title = document.querySelector('.site-header h1');
   const subtitle = document.querySelector('.site-header .subtitle');
-  const practice = document.querySelector('.site-header a[href="practice.html"]');
+  const practice = document.querySelector('#nav-study-practice-label')?.closest('a');
   if (title) title.textContent = activeCall.label;
   if (subtitle) subtitle.textContent = 'Temarios en revisión jurídica continua. Consulta las fuentes y las fechas de control.';
   document.title = `OpoWeb v2 · ${activeCall.shortLabel}`;
-  if (practice) practice.hidden = !activeCall.practiceUrl;
+  if (practice) {
+    const target=studyNavigation(activeCall);
+    practice.href=target.href;
+    practice.querySelector('.nav-full').textContent=target.full;
+    practice.querySelector('.nav-short').textContent=target.short;
+  }
 }
 
 function initialiseSearchIndex(programme) {
@@ -415,7 +429,7 @@ function renderProgramme(query = activeSearchQuery) {
     loadCall(event.target.value);
   });
   document.querySelector('#theme-search')?.addEventListener('input', event => renderProgramme(event.target.value));
-  document.querySelectorAll('[data-theme]').forEach(button => {
+  app.querySelectorAll('.theme-card[data-theme]').forEach(button => {
     button.addEventListener('click', () => {
       const theme = activeProgramme.temas.find(item => item.numero === Number(button.dataset.theme));
       if (theme && isThemeAvailable(theme)) openTheme(theme);
@@ -640,25 +654,44 @@ function openTheme(theme, { push = true } = {}) {
 
 async function loadTracking() {
   activeTracking = null;
-  if (!activeCall.trackingUrl) return;
+  const call = activeCall;
+  if (document.querySelector('meta[name="opoweb-build"][content="public"]') || !call.trackingUrl) return;
   try {
-    const response = await fetchWithTimeout(activeCall.trackingUrl, { cache: 'no-cache' }, 6000);
+    const response = await fetchWithTimeout(call.trackingUrl, { cache: 'no-cache' }, 6000);
     if (response.ok) {
-      activeTracking = await response.json();
+      const tracking = await response.json();
+      if (activeCall !== call) return;
+      activeTracking = tracking;
       if (!location.hash.includes('/tema-')) renderProgramme(activeSearchQuery);
     }
   } catch (_) {}
 }
 
 async function loadCall(id, selectedTheme = null, { preserveHistory = false } = {}) {
-  activeCall = CALLS.find(call => call.id === id) || CALLS[0];
-  localStorage.setItem(SELECTED_CALL_KEY, activeCall.id);
+  const requestId = ++latestCallLoad;
+  const call = CALLS.find(call => call.id === id) || CALLS[0];
+  activeCall = call;
+  activeProgramme = null;
+  activeTracking = null;
+  localStorage.setItem(SELECTED_CALL_KEY, call.id);
   updateHeader();
   app.innerHTML = '<section class="panel"><h2>Cargando convocatoria…</h2></section>';
 
-  const programmeResponse = await fetchWithTimeout(activeCall.programmeUrl, { cache: 'no-cache' });
-  if (!programmeResponse.ok) throw new Error(`Programa: HTTP ${programmeResponse.status}`);
-  activeProgramme = await programmeResponse.json();
+  let programme;
+  try {
+    const response = await fetchWithTimeout(call.programmeUrl, { cache: 'no-cache' });
+    if (requestId !== latestCallLoad) return;
+    if (!response.ok) throw new Error(`Programa: HTTP ${response.status}`);
+    programme = await response.json();
+  } catch (error) {
+    if (requestId !== latestCallLoad) return;
+    app.innerHTML = `<section class="panel"><h2>Error de carga</h2><p>${escapeHtml(error.message)}</p><button id="retry-programme" class="btn secondary" type="button">Reintentar</button></section>`;
+    document.querySelector('#retry-programme')?.addEventListener('click',
+      () => loadCall(id, selectedTheme, { preserveHistory }), { once:true });
+    return;
+  }
+  if (requestId !== latestCallLoad) return;
+  activeProgramme = programme;
   initialiseSearchIndex(activeProgramme);
 
   if (!preserveHistory && !selectedTheme) {

@@ -1,11 +1,18 @@
 # Tema 6. Transparencia y archivos de Castilla-La Mancha
 
-Estado: desarrollo parcial. Consulta BOE: 03/12/2026. Programa de referencia, no convocatoria definitiva.
+Estado: desarrollo parcial. Consultas BOE: 03/12/2026 y 06/12/2026. Programa de referencia, no convocatoria definitiva.
 
 ## Programa literal
 La transparencia en la Administración de la Junta de Comunidades de Castilla- La Mancha: publicidad activa y derecho de acceso a la información pública. Régimen jurídico de los Archivos de Castilla-La Mancha.
 
-## Publicidad activa (Ley 4/2016, arts. 7 y 22)
+## Principios, ámbito y suministro (Ley 4/2016, arts. 2 y 4–6)
+
+- **Art. 2.1.g:** pedir y acceder es gratuito. Pueden establecerse exacciones no disuasorias para copias, soportes o cambio de formato.
+- **Art. 4:** distingue Junta, sector público y Universidad de Castilla-La Mancha, entre otros. En el ámbito local se aplica la legislación básica y lo que la ley regional declare expresamente aplicable.
+- **Art. 5.1.c:** ayudas o subvenciones públicas superiores a 60.000 € en un año, o al menos el 40 % de ingresos anuales, con mínimo de 5.000 € en esta segunda vía. No aplicar el umbral de subvenciones a los contratos del apartado d).
+- **Art. 6.1.a:** el adjudicatario suministra la información a la entidad vinculada previo requerimiento, en quince días; la obligación consta en el contrato. No confundir este suministro con una solicitud ciudadana de acceso.
+
+## Publicidad activa (Ley 4/2016, arts. 7–22)
 Los sujetos del art. 4 difunden de oficio información relevante, veraz, objetiva, actualizada, comprensible y gratuita. Se priorizan medios electrónicos accesibles y formatos abiertos reutilizables; se respetan los límites de protección de datos. Las obligaciones son mínimas, no máximas. Se publica también información de interés ciudadano, especialmente la solicitada con mayor frecuencia. El **Consejo de Gobierno** puede ampliar reglamentariamente las obligaciones del Portal de Transparencia regional.
 
 | Publicidad activa | Derecho de acceso |
@@ -15,6 +22,39 @@ Los sujetos del art. 4 difunden de oficio información relevante, veraz, objetiv
 | No exige petición individual | No exige interés legítimo (art. 23.1.a) |
 
 > ⚠️ **¡Foco Examen!:** Publicidad activa no equivale a responder solicitudes; sus obligaciones pueden ampliarse.
+
+### Portal de Transparencia e información institucional (arts. 8–9)
+
+El Portal corresponde a la **Administración Regional**, a través de la **consejería competente en transparencia**. Las consejerías y organismos suministran información al **órgano directivo competente en transparencia**; es posible la interconexión directa de datos. Las restantes entidades del art. 4 publican en sus propias webs, sin perjuicio de colaboración.
+
+| Ámbito | Información exigida |
+|---|---|
+| Art. 9.1: sujetos del art. 4, cuando corresponda | Funciones, normativa, organigrama actualizado, responsables, oficinas, horarios, contactos, trámites electrónicos, competencias, delegaciones vigentes, compatibilidades y personal eventual |
+| Art. 9.2: sujetos del art. 4.1 | RPT y retribuciones anuales, pactos y convenios colectivos, OEP anual, selección y provisión, representación del personal y dispensas |
+| Art. 9.3: Administración regional y sector público regional | Agendas de titulares de órganos directivos, de apoyo o asistencia |
+| Administración regional | Acuerdos de alcance general del **Consejo de Gobierno** |
+
+> ⚠️ **¡Foco Examen!:** No confundir las obligaciones comunes del art. 9.1 con las adicionales de los apartados 2 y 3; la gestión del Portal no corresponde individualmente a cada consejería.
+
+### Obligaciones específicas (arts. 10–22)
+
+| Artículo | Materia y claves de examen |
+|---|---|
+| 10 | Altos cargos: remuneraciones anuales, indemnización al cese, autorizaciones de actividad privada y declaraciones patrimoniales; para art. 4.1 también currículos, dietas, gastos protocolarios, productividad y contratos de alta dirección. Letra 10.2.e derogada desde **30/08/2024**. |
+| 11 | Planificación: planes anuales y plurianuales durante toda su vigencia, medios, calendario, memoria económica, indicadores y evaluación final. |
+| 12 | Relevancia jurídica: instrucciones interpretativas, iniciativas legislativas al solicitar dictámenes, proyectos reglamentarios, memorias y documentos sometidos a información pública. La JCCM y sus organismos autónomos añaden normas en elaboración, resultados de consulta, dictámenes preceptivos y normativa vigente. |
+| 13 | Procedimientos y calidad: catálogo con plazos y silencio, formularios, cartas de servicios, auditorías, plan anual, informe de la **Inspección General de Servicios** y encuestas. |
+| 14 | Economía: proyecto y presupuesto aprobado, techo de gasto de los últimos **3 ejercicios**, ejecución **mensual**, cuenta general, auditorías, control financiero, ingresos y pagos, deuda y garantías. Formato reutilizable y legible por máquina. |
+| 15 | Patrimonio: inmuebles propios y derechos reales de las administraciones; la JCCM añade inventarios, alquileres, vehículos y estadísticas, con respeto al secreto tributario. |
+| 16 | Contratación regional: programación, licitaciones, mesas, adjudicación, modificaciones, cesiones, subcontratación, liquidación, resolución y penalidades. Contratos menores: como mínimo **trimestralmente**. Excepción de seguridad especial justificada en expediente. |
+| 17 | Convenios, encomiendas y encargos a medios propios: objeto, duración y elementos económicos según figura; porcentaje anual de actividad del medio propio a favor de entes de control. Texto íntegro a petición si no publicado en diario oficial. |
+| 18 | Subvenciones: importes, finalidad y beneficiarios; motivación de concesión sin concurrencia, planes, ejecución, reintegros y sanciones en ámbito regional. Identidad de beneficiarios protegida cuando proceda por honor e intimidad. |
+| 19 | Urbanismo y vivienda: instrumentos, registros, seguimiento, acuerdos colegiados y adjudicaciones de vivienda protegida; sistema coordinado de información del planeamiento. |
+| 20 | Información ambiental: remisión a Ley 27/2006 o sustituta. |
+| 21 | Cuentas abiertas: titulares art. 4.1, saldo y datos identificativos con IBAN codificado; actualización el **último día de cada mes** con fecha valor del último día del mes anterior y saldo medio de ese mes. Información contable solicitada por ciudadanía de CLM: **1 mes**. No permite operar con cuentas. Disponibilidad a cargo de la **consejería competente en hacienda**. |
+| 22 | Otras informaciones de interés, particularmente las más solicitadas; ampliación reglamentaria por el **Consejo de Gobierno**. |
+
+> ⚠️ **¡Foco Examen!:** Contratos menores trimestrales, ejecución presupuestaria mensual y techo de gasto de tres ejercicios son obligaciones distintas. Publicar proyectos reglamentarios no abre necesariamente audiencia pública; publicar cuentas no habilita a operar con ellas.
 
 ## Derecho de acceso (arts. 23, 29–31)
 Las personas físicas y jurídicas pueden solicitar información sin acreditar interés legítimo, con los límites legales. El art. 29 remite a la legislación básica para la presentación de solicitudes.
@@ -48,10 +88,25 @@ Para los sujetos del art. 4.1.a, notificación en **1 mes** desde recepción por
 
 > ⚠️ **¡Foco Examen!:** El plazo ordinario no es de 30 días; es de un mes. La ampliación no es automática y el silencio no es positivo.
 
+### Ejercicio y asistencia (arts. 23–24)
+
+No hace falta acreditar interés legítimo para solicitar acceso. Las personas físicas y jurídicas pueden recibir asistencia y conocer, entre otros extremos, los costes de obtención y motivos de inadmisión, denegación o acceso parcial. Las entidades del art. 4.1 orientan sobre localización, órganos y procedimientos y prestan especial atención a quienes tengan dificultades de acceso o de uso de medios electrónicos.
+
 ### Límites y acceso parcial (art. 25)
 Se aplican los arts. 14 y 15 de la Ley 19/2013. Cuando sea posible, se facilita acceso parcial, identificando al solicitante la parte omitida.
 
 > ⚠️ **¡Foco Examen!:** Un límite que afecta a parte del documento no obliga automáticamente a denegar todo el acceso.
+
+**Legislación básica (arts. 14–16 de la Ley 19/2013).** Antes de denegar, identifica qué interés protegido podría resultar perjudicado, justifica el daño en ese caso y aplica el límite proporcionalmente. La mera invocación de inspección, intereses comerciales o confidencialidad no basta (art. 14.1–2). Las resoluciones que aplican estos límites se publican tras notificar y disociar los datos, con la salvedad del art. 20.3.
+
+| Caso | Regla de estudio |
+|---|---|
+| Ideología, afiliación sindical, religión o creencias | Consentimiento expreso y escrito, salvo que el propio afectado hubiera hecho manifiestamente públicos esos datos antes de la solicitud (art. 15.1, primer párrafo). |
+| Origen racial, salud, vida sexual, datos genéticos o biométricos, o infracciones sin amonestación pública | Consentimiento expreso o amparo en norma con rango de ley (art. 15.1, segundo párrafo). |
+| Datos meramente identificativos ligados a la actividad pública del órgano | En general se facilita el acceso, salvo que en ese caso prevalezca la protección de datos u otro derecho constitucional (art. 15.2). |
+| Otros datos no especialmente protegidos | Ponderación razonada: entre otros criterios, finalidad investigadora motivada, menor perjuicio por el tiempo transcurrido y garantías reforzadas respecto de la intimidad, seguridad o menores (art. 15.3). |
+| Disociación eficaz | Si impide identificar a las personas, no se aplican los apartados anteriores del art. 15. No elimina otros límites del documento; su tratamiento posterior sigue sujeto a las reglas de protección de datos cuando corresponda (art. 15.4–5). |
+| Acceso parcial por un límite del art. 14 | Quitar lo afectado y avisar de la omisión, salvo que el resto se distorsione o deje de tener sentido (art. 16); la ley autonómica prevé facilitar acceso parcial cuando sea posible (art. 25). |
 
 ### Datos abiertos y reutilización (arts. 26–28)
 La Ley 37/2007 delimita el ámbito y los límites de reutilización. El Portal ofrece un catálogo de datos accesibles, clasificados, actualizados periódicamente y en formatos abiertos. Los esquemas estatales o europeos tienen preferencia; los específicos deben ser públicos. Al reutilizar, se preservan contenido y sentido, se identifica la fuente y se indica la fecha de actualización. El Portal publica indicadores de uso, condiciones de reutilización y catálogo de software libre regional.
@@ -72,7 +127,7 @@ Si la denegación protege derechos o intereses de terceros, se les da audiencia 
 
 > ⚠️ **¡Foco Examen!:** Un mes para reclamar y tres para resolver la reclamación; no confundir con el mes de resolución inicial. La reclamación no es obligatoria.
 
-## Archivos públicos (Ley 19/2002, arts. 5–6)
+## Archivos de Castilla-La Mancha (Ley 19/2002, cotejo focal de arts. 5–17)
 Comprenden conjuntos documentales producidos o reunidos por administraciones y entidades públicas dependientes; también documentación de corporaciones de derecho público y particulares en el ejercicio de funciones públicas.
 
 | Clase | Finalidad prioritaria |
@@ -83,9 +138,44 @@ Comprenden conjuntos documentales producidos o reunidos por administraciones y e
 
 > ⚠️ **¡Foco Examen!:** La distribución física de documentos en varios locales no rompe su integración en el archivo público; los archivos históricos no tienen como finalidad prioritaria la gestión ordinaria.
 
-## Fuentes y pendientes
-- [Ley 4/2016 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373), arts. 7, 22, 23.1.a y 29–33 (cotejo focal de arts. 25–28, 31–33 y 64 el 03/12/2026).
-- [Análisis de reformas](https://www.boe.es/buscar/doc.php?id=BOE-A-2017-1373): Ley 4/2024 derogó art. 10.2.e con efectos **30/08/2024**; Ley 1/2026 de **26/03/2026** modifica art. 61. La vista consultada del consolidado advierte actualización en proceso.
-- [Ley 19/2002 consolidada](https://www.boe.es/eli/es-cm/l/2002/10/24/19/con/20250415), arts. 5–6, actualización **15/04/2025**.
+### Personal, instalaciones y gestión (arts. 7–11)
 
-Pendiente: cotejo del resto de obligaciones de publicidad, procedimiento y límites estatales de los arts. 14–15 Ley 19/2013, organización y régimen completo de archivos, banco, ficha, matriz, visor y CI. No acredita cobertura integral.
+Una dependencia de oficina puede contar con personal administrativo o auxiliar; en las dependencias centrales, intermedias e históricas integradas se exige un archivero con titulación adecuada (art. 7.2). La construcción o reforma de una sede de una entidad del art. 5 debe reservar espacio adecuado al archivo (art. 8.5).
+
+La contratación de la gestión, conservación y custodia exige informe previo del Consejo de Archivos. El titular público conserva la dirección y supervisión y no se delega el ejercicio de potestades públicas por esta vía (art. 9). Un archivo privado puede integrarse a iniciativa de su titular, con autorización de la Junta e informe previo del Consejo; pasa a regirse por los mismos derechos y deberes que los archivos públicos (art. 11).
+
+### Sistema, órganos y doble soporte (arts. 12–17)
+
+La ley configura un sistema regional integrado en el español. Distingue los subsistemas de Gobierno y Administración de la Junta, Cortes, Consejo Consultivo, entidades locales y UCLM (arts. 12–13). Los órganos coordinadores velan por la gestión, el acceso y la protección documental (art. 14).
+
+| Órgano | Función que conviene distinguir |
+|---|---|
+| Consejo de Archivos | Consulta, cooperación y participación; informa los reglamentos de desarrollo y los planes previstos (art. 15). |
+| Comisión Calificadora | Valoración de series y dictamen sobre propuestas de eliminación de patrimonio documental (art. 16). |
+
+Desde el 16/04/2025, el art. 17 incluye tanto el archivo electrónico único como los archivos físicos del subsistema de la Junta en su Sistema de Gestión de Documentos, sin sacarlos del sistema regional. El sistema de gestión cubre documentos digitales y físicos; el archivo electrónico único no sustituye a los archivos en papel.
+
+### Acceso a los documentos de archivo (arts. 34–42)
+
+Este apartado explica el régimen específico de los archivos. No traslades automáticamente su autoridad competente, sus plazos de apertura documental o su régimen de recursos a una solicitud de transparencia.
+
+- **Quién y cómo (arts. 34–35):** las personas físicas y jurídicas pueden solicitar el acceso a la documentación, con los límites legales. La solicitud es escrita y se dirige al órgano del que depende el archivo; en la Junta resuelven, según el caso, el órgano directivo de la unidad del archivo de oficina, las secretarías generales o técnicas de la consejería para el central, y el órgano directivo del que dependa el Archivo de Castilla-La Mancha o el Histórico Provincial. Un mes desde entrada en el registro competente para resolver y notificar; silencio desestimatorio.
+- **Recursos (art. 36):** cabe el recurso administrativo que corresponda. En los recursos contra resoluciones de la Administración de la Junta se pide informe preceptivo a la Comisión de Acceso, con plazo de quince días para emitirlo. No hace falta pedirlo si se acuerda inadmisión motivada por recurso fuera de plazo o porque el documento no está en poder de la Junta.
+- **Copias, tasas y catálogos (arts. 37–39):** se puede limitar la reproducción por riesgo para la conservación o cuando el volumen impide el servicio ordinario; entonces hay que fijar un plazo o programa. La propiedad intelectual se rige por su legislación. Consulta directa e instrumentos de búsqueda gratuitos; la copia o certificación puede devengar tasa legal no disuasoria. Los instrumentos de identificación son de consulta pública.
+
+| Caso | Cómputo del art. 40 |
+|---|---|
+| Regla general para documentos restringidos por el art. 39.1 | 30 años desde que acaba el trámite o la vigencia administrativa, salvo materias clasificadas o exclusión legal expresa. |
+| Funciones estatutarias del Presidente y del Consejo de Gobierno | 30 años desde la fecha documental. |
+| Datos personales contemplados en el art. 40.3 | 25 años desde el fallecimiento si se conoce su fecha; de no conocerse, 50 años desde la fecha documental. |
+
+El art. 41 obliga a valorar si se puede dar copia suprimiendo información confidencial. La autorización anticipada razonada de su apartado 2 se refiere solo a los plazos del art. 40.1 y 40.2. El art. 42 regula acceso por el propio afectado o con permiso expreso: si no consienten todos, no se facilita el documento íntegro por esta vía, sino la parte relativa a quien consintió. En los términos del art. 42.b, pueden consentir los herederos antes de que transcurran los plazos del art. 40.3.
+
+## Fuentes y pendientes
+
+- Cotejo focal 06/12/2026: [Ley 4/2016](https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373), arts. 2.1.g, 4.1.c, 5.1.c, 6.1.a, 23.1.a y 24.1; [Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887), arts. 14.2 y 15.4.
+- [Ley 4/2016 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373), arts. 7–22, 23.1.a y 29–33 (cotejo focal de arts. 25–28, 31–33 y 64 el 03/12/2026).
+- [Análisis de reformas](https://www.boe.es/buscar/doc.php?id=BOE-A-2017-1373): Ley 4/2024 derogó art. 10.2.e con efectos **30/08/2024**; Ley 1/2026 de **26/03/2026** modifica art. 61. La vista consultada del consolidado advierte actualización en proceso.
+- [Ley 19/2002 consolidada](https://www.boe.es/eli/es-cm/l/2002/10/24/19/con/20250415), arts. 5–17 y 34–42 (cotejo focal), actualización **15/04/2025**.
+
+Pendiente: detalle y cotejo final de publicidad, procedimiento, conciliación final del banco de límites y vigencia aplicable, organización y conservación no cubiertas por el cotejo focal, y CI/Pages. El banco y la ficha son de entrenamiento parcial. No acredita cobertura integral.

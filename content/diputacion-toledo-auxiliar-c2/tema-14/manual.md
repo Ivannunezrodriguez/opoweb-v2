@@ -2,7 +2,7 @@
 
 > **Estado editorial a 06/11/2026: AUDITADO jurídicamente en fuente documental; NO certificado funcionalmente.** Se consolidan los cotejos previos del manual, las **20 preguntas y 80 alternativas** ya auditadas, la [**Ley 6/2020**](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046), eIDAS reformado y RD 203/2021. Las indicaciones anteriores de `EN_AUDITORIA` describen fases históricas; el cierre actual consta en [informe 14–16](../cierre-editorial-c2-14-16-2026-11-06.md).
 
-**ESTADO ACTUAL: EN_AUDITORIA — sin certificación integral.** Incorporado el **25/10/2026**; la revisión documental del **29/10/2026** y el material reutilizado de La Puebla (julio de 2026) son antecedentes históricos, no pruebas de vigencia ni de exhaustividad. Las **20 preguntas y 80 alternativas** tienen cotejo individual documentado del **05/11/2026**; queda pendiente el cotejo completo del **manual** y la prueba funcional en **navegador real**.
+**ANTECEDENTE HISTÓRICO: EN_AUDITORIA antes del 06/11/2026.** El manual se incorporó el **25/10/2026** y se revisó documentalmente el **29/10/2026**. Las **20 preguntas y 80 alternativas** obtuvieron su cotejo individual documentado el **05/11/2026**. Tras el cierre documental indicado arriba, sigue pendiente la certificación funcional en **navegador real**; el tema continúa sin certificación integral.
 
 ## 1. Epígrafe oficial literal
 
