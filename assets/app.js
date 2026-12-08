@@ -89,6 +89,16 @@ const CALLS = [
     contentRoot: 'content/olias-auxiliar-edificios',
     availableThemes: 0,
     practiceUrl: 'practice.html'
+  },
+  {
+    id: 'casarrubios-del-monte-auxiliar-administrativo-c2-2026',
+    label: 'Casarrubios del Monte · Auxiliar Administrativo C2',
+    shortLabel: 'Casarrubios · C2',
+    programmeUrl: 'data/programa-casarrubios-auxiliar-c2-2026.json',
+    callSheetUrl: 'content/casarrubios-auxiliar-c2/index.html',
+    contentRoot: 'content/casarrubios-auxiliar-c2',
+    availableThemes: 0,
+    practiceUrl: null
   }
 ];
 
@@ -280,6 +290,7 @@ function studyNavigation(call) {
     return {href: call.practiceUrl + '?convocatoria=' + encodeURIComponent(call.id),
       full:'Tests y simulacros', short:'Practicar'};
   }
+  if (call.callSheetUrl) return {href: call.callSheetUrl, full:'Ficha y ruta de estudio', short:'Ficha'};
   return {href: call.infoUrl || 'index.html', full:'Programas de referencia', short:'Programas'};
 }
 
@@ -412,15 +423,18 @@ function renderProgramme(query = activeSearchQuery) {
   const oliaNotice = activeCall.id === 'olias-del-rey-auxiliar-edificios-c2-2026'
     ? '<section class="panel"><h2>Olías C2 · Inscripción y convocatoria</h2><p><strong>4 plazas de personal laboral fijo · Oposición libre · Tasa 10 €.</strong> <strong>Atención:</strong> las bases del BOP indican 20 días naturales y el anuncio del BOE 20 días hábiles. No hay plazo final unificado oficialmente aclarado: <strong>presenta antes del 20/11/2026 por prudencia</strong>.</p><p>Utiliza el <strong>Anexo I de Auxiliar de edificios del BOP (página 58)</strong>, con DNI, título, carné B, certificado negativo de delitos sexuales y justificante de tasa. <a href="https://bop.diputoledo.es/webEbop/csv.jsp" target="_blank" rel="noopener noreferrer">Verificar BOP código 2026.00004833</a> · <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22826" target="_blank" rel="noopener noreferrer">BOE oficial</a> · <a href="https://oliasdelrey.sedelectronica.es/" target="_blank" rel="noopener noreferrer">Sede electrónica municipal</a>.</p><p><strong>Examen:</strong> 50 preguntas de temario y 20 psicotécnicas, dos pruebas eliminatorias con mínimo 25/50 cada una. Los 22 temas cuentan con manuales en auditoría, no equivalentes aún a una certificación editorial definitiva.</p></section>'
     : '';
+  const callSheet=activeCall.callSheetUrl
+    ? '<section class="panel"><h2>Inscripción pendiente del BOE</h2><p>3 plazas de carrera por oposición libre. El índice resume el programa oficial; todavía no hay manuales ni tests específicos.</p><a class="btn secondary" href="'+escapeHtml(activeCall.callSheetUrl)+'">Ver ficha, formato y ruta de estudio</a></section>'
+    : '';
   const infoOnly=activeCall.infoUrl
     ? '<section class="panel"><h2>Situación de la OEP y fuentes de los programas</h2><p>La OEP 2026 no abre el plazo de inscripción. Los epígrafes de JCCM se muestran como referencia, pendientes de cotejo editorial; en SESCAM no se atribuye un temario definitivo que no se haya verificado.</p><a class="btn secondary" href="'+escapeHtml(activeCall.infoUrl)+'">Ver plazas, situación de inscripción y fuentes JCCM / SESCAM</a></section>'
     : '';
-  const programmePanel=activeCall.infoUrl && !themes.length ? '' : `<section class="panel"><div class="section-heading"><div><h2>Programa oficial</h2><p class="notice">Referencia: ${escapeHtml(sourceText(activeProgramme))}. No equivale a desarrollo auditado.</p></div><label class="search-box"><span>Buscar</span><input id="theme-search" type="search" placeholder="Plazos, recursos, contratos, Windows…" value="${escapeHtml(query)}" autocomplete="off"></label></div><p class="search-count">${term ? `${visible.length} resultado(s)` : 'Busca por el título del tema. El manual se carga solo al abrirlo.'}</p><div class="theme-grid">${visible.map(theme => `<button class="theme-card" type="button" data-theme="${theme.numero}" ${isThemeAvailable(theme) ? '' : 'aria-disabled="true"'}>${badge(theme)}<h3>Tema ${theme.numero}. ${escapeHtml(theme.titulo)}</h3></button>`).join('')}</div></section>`;
+  const programmePanel=activeCall.infoUrl && !themes.length ? '' : `<section class="panel"><div class="section-heading"><div><h2>Programa oficial</h2><p class="notice">Referencia: ${escapeHtml(sourceText(activeProgramme))}. ${activeCall.callSheetUrl?'Títulos abreviados; consultar el Anexo I completo en la ficha.':'No equivale a desarrollo auditado.'}</p></div><label class="search-box"><span>Buscar</span><input id="theme-search" type="search" placeholder="Plazos, recursos, contratos, Windows…" value="${escapeHtml(query)}" autocomplete="off"></label></div><p class="search-count">${term ? `${visible.length} resultado(s)` : 'Busca por el título del tema. El manual se carga solo al abrirlo.'}</p><div class="theme-grid">${visible.map(theme => `<button class="theme-card" type="button" data-theme="${theme.numero}" ${isThemeAvailable(theme) ? '' : 'aria-disabled="true"'}>${badge(theme)}<h3>Tema ${theme.numero}. ${escapeHtml(theme.titulo)}</h3></button>`).join('')}</div></section>`;
   const introDescription=activeCall.infoUrl
     ? 'Itinerario seleccionado: OEP 2026; convocatoria y plazo de inscripción pendientes. Programa en revisión editorial.'
     : 'Programa oficial de <strong>'+themes.length+' temas</strong>. Los temas disponibles se cargan directamente desde el repositorio.';
   const statLabel=activeCall.programmePending?'epígrafes de referencia':'temas oficiales';
-  app.innerHTML = `${oliaNotice}<section class="panel intro"><div class="intro-row"><div><h2>${escapeHtml(activeCall.shortLabel)}</h2><p>${introDescription}</p></div>${callSelector()}</div><div class="summary-grid"><div class="summary-card"><strong>${themes.length}</strong><span>${statLabel}</span></div><div class="summary-card"><strong>${available}</strong><span>con contenido</span></div><div class="summary-card"><strong>${underReview}</strong><span>en revisión editorial</span></div><div class="summary-card"><strong>${missing}</strong><span>sin contenido</span></div></div></section>${infoOnly}${renderTracking()}${programmePanel}`;
+  app.innerHTML = `${oliaNotice}<section class="panel intro"><div class="intro-row"><div><h2>${escapeHtml(activeCall.shortLabel)}</h2><p>${introDescription}</p></div>${callSelector()}</div><div class="summary-grid"><div class="summary-card"><strong>${themes.length}</strong><span>${statLabel}</span></div><div class="summary-card"><strong>${available}</strong><span>con contenido</span></div><div class="summary-card"><strong>${underReview}</strong><span>en revisión editorial</span></div><div class="summary-card"><strong>${missing}</strong><span>sin contenido</span></div></div></section>${infoOnly}${callSheet}${renderTracking()}${programmePanel}`;
 
   renderDailyStudy();
   document.querySelector('#call-selector')?.addEventListener('change', event => {
@@ -735,7 +749,9 @@ async function boot() {
   try {
     const route = location.hash.match(/^#([^/]+)\/tema-(\d+)$/);
     const saved = localStorage.getItem(SELECTED_CALL_KEY);
-    const callId = route?.[1] || saved || CALLS[0].id;
+    const requested = new URLSearchParams(location.search).get('convocatoria');
+    const explicit = CALLS.some(call => call.id === requested) ? requested : null;
+    const callId = route?.[1] || explicit || saved || CALLS[0].id;
 
     if (route) {
       // Conservar el enlace compartido: no borrar el hash ni añadir
@@ -743,7 +759,7 @@ async function boot() {
       history.replaceState({ view: 'theme', callId, theme: Number(route[2]) }, '', location.href);
       await loadCall(callId, Number(route[2]), { preserveHistory: true });
     } else {
-      history.replaceState({ view: 'programme', callId }, '', location.pathname);
+      history.replaceState({ view: 'programme', callId }, '', explicit ? location.href : location.pathname);
       await loadCall(callId, null, { preserveHistory: true });
     }
 
