@@ -1,5 +1,97 @@
 # OAPGT Toledo — matriz normativa común C1 tema 22 / C2 tema 6 (10/11/2026)
 
+## 0. Repaso rápido OAPGT: diez preguntas con fuente (07/12/2026)
+
+Material de **autocorrección no puntuable**, compartido por C1 T22 y C2 T06. Estudia primero adscripción, competencias de gestión, fin de vía y separación entre instructor y quien resuelve. Cada pregunta se ciñe a lo publicado en su fuente fechada; el convenio tipo de 2021 acredita una aplicación concreta, no una reforma de Estatutos.
+
+Fuentes: [BOP 284/2011, I-11024](https://bop.diputoledo.es/webEbop/DocGet?id=11121715%3B0&insert_number=11024&insert_year=2011) (1–8) y [BOP 46/2021, anuncio 1057](https://bop.diputoledo.es/webEbop/DocGet?id=21032853%3B0&insert_number=1057&insert_year=2021) (9–10). Quedan fuera del repaso la numeración discordante del art. 12, los quórums, la composición y las competencias cuyos textos definitivos no se han acreditado.
+
+**1. Según la reforma publicada en 2011, ¿a quién se adscribe el OAPGT?**
+
+- A) Al área provincial de Hacienda
+- B) A la Presidencia de la Diputación
+- C) Al Consejo Rector
+- D) A la Alcaldía de Toledo
+
+**2. ¿Qué carácter atribuye al organismo el art. 1 en la publicación de 2011?**
+
+- A) Sociedad mercantil provincial
+- B) Consorcio municipal
+- C) Organismo autónomo administrativo
+- D) Entidad pública empresarial
+
+**3. ¿Qué actividad incluye expresamente el art. 4.a.1 de la reforma de 2011?**
+
+- A) Inspección de tributos
+- B) Aprobación de ordenanzas municipales
+- C) Inscripción en el Registro Civil
+- D) Concesión de licencias de obras
+
+**4. ¿Cuál es la condición que el art. 4.a.4 menciona al tratar la revisión administrativa?**
+
+- A) Que se trate solo de ingresos privados
+- B) Que la revisión la tramite siempre un ayuntamiento
+- C) Que solo pueda iniciarse antes de dictar resolución
+- D) Que la resolución se haya adoptado en ejercicio de facultades delegadas
+
+**5. Según el art. 8 bis publicado en 2011, ¿qué efecto tienen las resoluciones de los órganos de gobierno, dirección y administración?**
+
+- A) Abren siempre recurso de alzada
+- B) Agotan la vía administrativa
+- C) Impedirían en todo caso impugnarlas
+- D) No producen efecto hasta su ratificación por el Pleno
+
+**6. En un sancionador tramitado por delegación, ¿qué función se recoge en el art. 14.d.1 publicado en 2011?**
+
+- A) Dictar la resolución del procedimiento
+- B) Aprobar el organigrama de puestos instructores
+- C) Publicar en el BOP la identidad de todos los instructores
+- D) Aprobar una ordenanza del ayuntamiento delegante
+
+**7. En un sancionador, ¿quién puede ocupar la función instructora conforme a la disposición adicional publicada en 2011?**
+
+- A) Siempre el presidente de la Diputación
+- B) Siempre quien haya dictado la resolución
+- C) El titular del puesto o unidad a quien corresponda tramitar según el organigrama
+- D) Cualquier empleado con independencia del organigrama
+
+**8. ¿Quién publica en el BOP la identidad del titular del órgano instructor según esa disposición adicional?**
+
+- A) El Pleno de la Diputación
+- B) La Dirección del OAPGT
+- C) La Alcaldía delegante
+- D) La Presidencia del OAPGT
+
+**9. En el convenio tipo publicado en marzo de 2021, ¿a qué entidad delega el ayuntamiento y a través de quién se ejercen las facultades?**
+
+- A) Delega a la Diputación, que las ejerce a través del OAPGT
+- B) Delega al Catastro, que las ejerce a través de la Diputación
+- C) Delega a otro ayuntamiento, que las ejerce a través del OAPGT
+- D) Delega al OAPGT sin intervención de la Diputación
+
+**10. En ese mismo convenio tipo, ¿a quién compete tramitar y resolver la revisión de actos o acuerdos dictados por los órganos del OAPGT en ejercicio de la delegación?**
+
+- A) A la Alcaldía en todos los casos
+- B) A los órganos del OAPGT
+- C) Al Pleno provincial en todos los casos
+- D) A un órgano de la Agencia Tributaria estatal
+
+<details>
+<summary>Ver soluciones explicadas</summary>
+
+1. **B**. Art. 1.2: adscripción a la Presidencia de la Diputación, que puede delegar funciones en otro órgano provincial.
+2. **C**. Art. 1.1: el OAPGT es un organismo autónomo de carácter administrativo.
+3. **A**. Art. 4.a.1: la inspección figura junto a información, asistencia, gestión y recaudación.
+4. **D**. Art. 4.a.4: revisión en los términos de las normas aplicables y referida a resoluciones adoptadas al ejercer facultades delegadas.
+5. **B**. Art. 8 bis: agotan la vía administrativa. Eso no significa que la resolución sea inimpugnable.
+6. **A**. Art. 14.d.1: incluye la resolución de sancionadores tramitados por delegación u otros acuerdos de colaboración.
+7. **C**. Disposición adicional: el puesto o unidad competente para tramitar se determina por el organigrama aprobado por el Consejo Rector.
+8. **D**. Disposición adicional: publica la Presidencia del OAPGT; el Consejo Rector aprueba el organigrama.
+9. **A**. BOP 46/2021, cláusulas segunda.1 y tercera.1: la delegación se confiere a la Diputación y se ejerce a través del OAPGT.
+10. **B**. BOP 46/2021, cláusula segunda.2: esa competencia de revisión corresponde a los órganos del OAPGT.
+
+</details>
+
 ## Corrección oficial de la convocatoria OAPGT 2026 — **BOP 37, 25/02/2026**
 
 La [**rectificación oficial BOP Toledo n.º 37, de 25/02/2026, anuncio 882**](https://bop.diputoledo.es/webEbop/DocGet?anexo=0&bop=37&insert_year=2026&publication_date=25022026) **corrigió expresamente** el número de decreto de convocatoria de la OEP 2026 publicado en el BOP n.º 34 de **20/02/2026**: donde figuraba **2025-003964** debe leerse **2026-003964, de 17/02/2026**. Esta fe de erratas **RESUELVE** la discordancia que en revisiones previas se trataba como pendiente. No mantener el número erróneo como referencia de examen.
@@ -30,7 +122,7 @@ Esta ficha sirve **a ambos temas**, sin duplicar afirmaciones en sus manuales. *
 | Precepto | Órgano/función | Límite del hecho constatado |
 |---|---|---|
 | **Art. 1.2** | OAPGT adscrito al **Presidente de la Diputación**; posible delegación de funciones conforme a legislación local | No sustituir por adscripción al **Área de Hacienda** presente en propuesta de **2004** |
-| **Art. 4.a.1** | Información, asistencia, **gestión, inspección y recaudación** de tributos e ingresos de derecho público | Según delegación/encomienda de **Diputación** o entidad competente |
+| **Art. 4.a.1** | Información, asistencia, **gestión, inspección y recaudación** de tributos e ingresos de derecho público | Funciones propias confiadas por la Diputación, o facultades que entes locales y, en su caso, otras administraciones u organismos encomienden o deleguen a la Diputación |
 | **Art. 4.a.2–4** | **Procedimiento sancionador**, procedimientos **catastrales** y **revisión en vía administrativa** de resoluciones de funciones delegadas | No equivale a potestad ilimitada sobre todas las sanciones provinciales |
 | **Art. 8 bis** | Resoluciones de órganos de **gobierno, dirección y administración** del OAPGT ponen fin a vía administrativa | No confundir fin de vía administrativa con inexistencia de recursos |
 | **Art. 14.d.1** | Competencia de **Dirección** para actos de información, gestión catastral, tributaria y recaudatoria atribuidos y resolución de sancionadores delegados | La **instrucción** no equivale a la **resolución** |

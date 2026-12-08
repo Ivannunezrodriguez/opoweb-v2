@@ -1,0 +1,347 @@
+{
+  "id": "CAS-PR01",
+  "duracionMinutos": 25,
+  "estado": "ENTRENAMIENTO_NO_OFICIAL",
+  "preguntas": [
+    {
+      "id": "CAS-PR01-01",
+      "tipo": "Registro y plazos",
+      "pregunta": "Una vecina presenta la solicitud a título particular. No hay norma específica que le obligue a usar medios electrónicos. ¿De qué opción dispone?",
+      "opciones": [
+        "Debe tramitar siempre en la sede electrónica.",
+        "Puede elegir el canal y cambiarlo después.",
+        "Puede elegir el canal una vez, pero no cambiarlo.",
+        "Solo puede usar papel si no tiene certificado."
+      ],
+      "correcta": 1,
+      "explicacion": "Como persona física no obligada puede elegir y cambiar el medio en cualquier momento.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 14",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14"
+      }
+    },
+    {
+      "id": "CAS-PR01-02",
+      "tipo": "Registro y plazos",
+      "pregunta": "Una sociedad limitada quiere presentar el mismo trámite mediante escrito en papel. ¿Cuál es su obligación general?",
+      "opciones": [
+        "Presentar el escrito por correo postal certificado.",
+        "Usar el medio presencial salvo que el Ayuntamiento lo prohíba.",
+        "No presentar escrito: el trámite es solo para personas físicas.",
+        "Relacionarse electrónicamente con la Administración."
+      ],
+      "correcta": 3,
+      "explicacion": "Las personas jurídicas están obligadas a usar medios electrónicos en los trámites del procedimiento.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 14",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14"
+      }
+    },
+    {
+      "id": "CAS-PR01-03",
+      "tipo": "Registro y plazos",
+      "pregunta": "La sociedad presenta en papel y se le requiere que subsane por vía electrónica. ¿Qué fecha cuenta como presentación de la solicitud?",
+      "opciones": [
+        "La fecha en que la presenta electrónicamente tras el requerimiento.",
+        "La fecha en que la entregó en papel.",
+        "La fecha de firma de la solicitud en papel.",
+        "El día de emisión del requerimiento."
+      ],
+      "correcta": 0,
+      "explicacion": "Para una persona obligada a la vía electrónica, cuenta la fecha de la subsanación electrónica.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 68",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68"
+      }
+    },
+    {
+      "id": "CAS-PR01-04",
+      "tipo": "Registro y plazos",
+      "pregunta": "Una persona presenta un recurso en nombre de otra. ¿Puede el Ayuntamiento presumir la representación como si fuera un trámite ordinario?",
+      "opciones": [
+        "Sí; siempre que el recurso se presente electrónicamente.",
+        "Sí; basta con que ambas vivan en el municipio.",
+        "No; para interponer un recurso debe acreditarse.",
+        "No, porque solo se admite que el interesado lo presente en persona."
+      ],
+      "correcta": 2,
+      "explicacion": "Para interponer recursos se exige acreditar la representación; la presunción se reserva a actos y gestiones de mero trámite.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 5",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a5"
+      }
+    },
+    {
+      "id": "CAS-PR01-05",
+      "tipo": "Registro y plazos",
+      "pregunta": "La representación no quedó acreditada al presentar la solicitud. ¿Qué plazo general debe conceder el órgano para aportar o subsanar esa acreditación?",
+      "opciones": [
+        "Cinco días, sin ampliación posible.",
+        "Un mes, con independencia de las circunstancias.",
+        "Diez días, o un plazo mayor si las circunstancias lo requieren.",
+        "No existe trámite de subsanación de la representación."
+      ],
+      "correcta": 2,
+      "explicacion": "La falta se puede subsanar dentro de diez días o de un plazo superior cuando las circunstancias del caso lo requieran.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 5",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a5"
+      }
+    },
+    {
+      "id": "CAS-PR01-06",
+      "tipo": "Registro y plazos",
+      "pregunta": "Tras registrar electrónicamente, la plataforma genera el recibo. ¿Qué debe incluir el justificante de registro?",
+      "opciones": [
+        "Copia autenticada del documento, fecha y hora y número de entrada.",
+        "Solo el nombre del funcionario receptor.",
+        "La fecha sin hora ni número, por protección de datos.",
+        "Únicamente una confirmación visual sin copia."
+      ],
+      "correcta": 0,
+      "explicacion": "El recibo se genera automáticamente e incorpora copia autenticada, fecha y hora y número de entrada; también se acredita la documentación adjunta.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 16",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16"
+      }
+    },
+    {
+      "id": "CAS-PR01-07",
+      "tipo": "Registro y plazos",
+      "pregunta": "El Ayuntamiento ya tiene un documento aportado antes por la interesada. ¿Puede exigirle que lo adjunte de nuevo por sistema?",
+      "opciones": [
+        "Sí; cada expediente exige que lo aporte siempre de nuevo.",
+        "Sí; solo si la primera aportación fue electrónica.",
+        "No, excepto si lo aportó en un procedimiento distinto, en cuyo caso siempre debe repetirlo.",
+        "No; con carácter general no debe exigir que se aporte otra vez."
+      ],
+      "correcta": 3,
+      "explicacion": "Con carácter general se puede recabar la documentación ya aportada; excepcionalmente se puede pedir de nuevo si no se consigue recabar, conforme al artículo.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 28",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a28"
+      }
+    },
+    {
+      "id": "CAS-PR01-08",
+      "tipo": "Registro y plazos",
+      "pregunta": "El requerimiento concede diez días y no dice que sean naturales. ¿Cómo se computan conforme a la regla general?",
+      "opciones": [
+        "Como naturales, incluidos fines de semana y festivos.",
+        "Como hábiles, excluyendo sábados, domingos y festivos.",
+        "Como hábiles, excluyendo solo los domingos.",
+        "Como días de apertura de la oficina, aunque el calendario los declare inhábiles."
+      ],
+      "correcta": 1,
+      "explicacion": "Si la norma no dispone otra cosa, los plazos en días se entienden hábiles.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 30",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30"
+      }
+    },
+    {
+      "id": "CAS-PR01-09",
+      "tipo": "Registro y plazos",
+      "pregunta": "Una resolución se notifica en fecha que permite computar el plazo. Si el último día resulta inhábil, ¿qué ocurre con el vencimiento?",
+      "opciones": [
+        "Pasa al primer día hábil siguiente.",
+        "Se adelanta al último día hábil anterior.",
+        "Vence igual a las 24:00 del inhábil.",
+        "Se prorroga automáticamente siete días naturales."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuando el último día es inhábil, el plazo se prorroga al primer día hábil siguiente.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 30",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30"
+      }
+    },
+    {
+      "id": "CAS-PR01-10",
+      "tipo": "Registro y plazos",
+      "pregunta": "La interesada pide ampliar un plazo que ya ha vencido. ¿Puede concederse una ampliación ordinaria al amparo de este artículo?",
+      "opciones": [
+        "Sí; siempre que no exceda de la mitad del plazo original.",
+        "Sí; si presenta el escrito el primer día hábil siguiente.",
+        "No; un plazo vencido no puede ampliarse.",
+        "Sí; automáticamente cuando el trámite era electrónico."
+      ],
+      "correcta": 2,
+      "explicacion": "Ni la petición ni la decisión pueden producirse después del vencimiento; un plazo vencido no se amplía.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 32",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a32"
+      }
+    },
+    {
+      "id": "CAS-PR01-11",
+      "tipo": "Notificaciones y recursos",
+      "pregunta": "El Ayuntamiento debe cursar una notificación. De acuerdo con la regla general, ¿qué plazo tiene desde que dicta el acto?",
+      "opciones": [
+        "Cinco días.",
+        "Quince días.",
+        "Un mes.",
+        "Diez días."
+      ],
+      "correcta": 3,
+      "explicacion": "La notificación debe cursarse dentro de los diez días siguientes a la fecha en que se dictó el acto.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 40",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a40"
+      }
+    },
+    {
+      "id": "CAS-PR01-12",
+      "tipo": "Notificaciones y recursos",
+      "pregunta": "El Ayuntamiento pone correctamente una notificación a disposición de la persona interesada, pero falla el aviso por correo. ¿Qué implica por sí solo el fallo del aviso?",
+      "opciones": [
+        "Invalida automáticamente toda notificación.",
+        "No impide que la notificación sea válida.",
+        "Obliga a volver a notificar siempre en papel.",
+        "Convierte el aviso fallido en un recurso."
+      ],
+      "correcta": 1,
+      "explicacion": "La falta del aviso no impide que la notificación, si se practica conforme a los requisitos, sea válida.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 41",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41"
+      }
+    },
+    {
+      "id": "CAS-PR01-13",
+      "tipo": "Notificaciones y recursos",
+      "pregunta": "La notificación electrónica es obligatoria. No se accede a ella en los diez días naturales siguientes a su puesta a disposición. ¿Qué efecto se produce?",
+      "opciones": [
+        "Se entiende aceptada por silencio.",
+        "Debe esperarse un total de diez días hábiles.",
+        "Queda prorrogado el plazo de acceso un mes.",
+        "Se entiende rechazada."
+      ],
+      "correcta": 3,
+      "explicacion": "En este caso la ley vincula el rechazo al transcurso de diez días naturales sin acceso.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 43",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43"
+      }
+    },
+    {
+      "id": "CAS-PR01-14",
+      "tipo": "Notificaciones y recursos",
+      "pregunta": "Se intenta notificar en el domicilio. La destinataria no está, pero está su hijo de 17 años y se identifica. ¿Puede hacerse cargo de la notificación?",
+      "opciones": [
+        "No; ningún menor puede recibirla.",
+        "Sí; en el domicilio puede recibirla una persona mayor de 14 años que se identifique.",
+        "Sí, pero solo si tiene poder notarial.",
+        "No; tendría que ser el titular del domicilio."
+      ],
+      "correcta": 1,
+      "explicacion": "En ausencia de la persona interesada puede recibirla en su domicilio una persona mayor de catorce años que haga constar su identidad.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 42",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a42"
+      }
+    },
+    {
+      "id": "CAS-PR01-15",
+      "tipo": "Notificaciones y recursos",
+      "pregunta": "En el procedimiento se emite un acto de trámite que hace imposible continuarlo para la interesada. ¿Puede recurrirlo sin esperar a una resolución final?",
+      "opciones": [
+        "No; ningún acto de trámite es recurrible.",
+        "No, salvo si el acto lo firmó la Alcaldía.",
+        "Sí, porque impide continuar el procedimiento.",
+        "Solo si lo acuerdan todas las partes."
+      ],
+      "correcta": 2,
+      "explicacion": "Los actos de trámite cualificados son recurribles; impedir la continuación es uno de los supuestos.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 112",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a112"
+      }
+    },
+    {
+      "id": "CAS-PR01-16",
+      "tipo": "Notificaciones y recursos",
+      "pregunta": "Una resolución no pone fin a la vía administrativa. Su autor tiene superior jerárquico. ¿Qué recurso administrativo ordinario corresponde?",
+      "opciones": [
+        "Recurso de alzada.",
+        "Recurso potestativo de reposición.",
+        "Recurso extraordinario de revisión en todo caso.",
+        "Ningún recurso administrativo."
+      ],
+      "correcta": 0,
+      "explicacion": "Contra resoluciones que no ponen fin a la vía administrativa procede alzada ante el superior.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 121",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a121"
+      }
+    },
+    {
+      "id": "CAS-PR01-17",
+      "tipo": "Notificaciones y recursos",
+      "pregunta": "La resolución anterior es expresa. ¿Cuál es el plazo para interponer la alzada?",
+      "opciones": [
+        "Diez días.",
+        "Un mes.",
+        "Tres meses.",
+        "En cualquier momento sin límite."
+      ],
+      "correcta": 1,
+      "explicacion": "El plazo de interposición de la alzada frente a un acto expreso es un mes.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 122",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a122"
+      }
+    },
+    {
+      "id": "CAS-PR01-18",
+      "tipo": "Notificaciones y recursos",
+      "pregunta": "Se notifica una resolución que pone fin a la vía administrativa. ¿Qué opciones permite la regla general?",
+      "opciones": [
+        "Alzada obligatoria antes de acudir a los tribunales.",
+        "Reposición obligatoria seguida de alzada.",
+        "Solo recurso extraordinario de revisión.",
+        "Reposición potestativa ante el mismo órgano o impugnación directa ante la jurisdicción contenciosa."
+      ],
+      "correcta": 3,
+      "explicacion": "Contra actos que agotan la vía administrativa cabe la reposición potestativa o la impugnación directa en vía contenciosa.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 123",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a123"
+      }
+    },
+    {
+      "id": "CAS-PR01-19",
+      "tipo": "Notificaciones y recursos",
+      "pregunta": "La interesada recurre una resolución y no se acuerda expresamente ninguna suspensión. ¿La mera interposición suspende por regla general la ejecución?",
+      "opciones": [
+        "No, salvo que una disposición establezca lo contrario.",
+        "Sí, siempre, hasta la resolución del recurso.",
+        "Sí, durante un mes en todos los recursos.",
+        "Solo sí cuando el escrito se presenta en papel."
+      ],
+      "correcta": 0,
+      "explicacion": "Como regla general, recurrir no suspende la ejecución; la suspensión tiene sus propios requisitos.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 117",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a117"
+      }
+    },
+    {
+      "id": "CAS-PR01-20",
+      "tipo": "Notificaciones y recursos",
+      "pregunta": "El expediente no encaja en una excepción al deber de resolver. El Ayuntamiento señala que no emitirá resolución expresa porque ya se agotó el plazo. ¿Es correcto?",
+      "opciones": [
+        "Sí; el vencimiento extingue por sí solo el deber de resolver.",
+        "Sí; el silencio siempre equivale a una resolución escrita.",
+        "No; el vencimiento no elimina el deber de resolver expresamente.",
+        "No, pero solo si hay un recurso de alzada ya presentado."
+      ],
+      "correcta": 2,
+      "explicacion": "Fuera de las excepciones legales, se debe dictar resolución expresa y notificarla.",
+      "fuente": {
+        "texto": "Ley 39/2015 · art. 21",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21"
+      }
+    }
+  ]
+}

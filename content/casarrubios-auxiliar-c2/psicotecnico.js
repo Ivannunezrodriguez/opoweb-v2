@@ -1,0 +1,61 @@
+'use strict';
+const byId=id=>document.getElementById(id);
+const start=byId('cas-start'), status=byId('cas-state'), attempt=byId('cas-attempt'), form=byId('cas-form'), items=byId('cas-items'), clock=byId('cas-time'), result=byId('cas-result'), reset=byId('cas-reset'), submit=byId('cas-submit');
+const bankFile=form.dataset.bank==='practico-01.json'?'practico-01.json':'psicotecnico-01.json';
+const expected=bankFile==='practico-01.json'?20:50, minutes=bankFile==='practico-01.json'?25:40;
+let bank=[], interval=0, deadline=0, running=false;
+function el(tag, text, cls){
+ const node=document.createElement(tag); if(text!==undefined) node.textContent=text; if(cls)node.className=cls; return node;
+}
+function render(){
+ items.replaceChildren();
+ bank.forEach((q,i)=>{
+  const box=el('fieldset',undefined,'question-card'), legend=el('legend', (i+1)+'. '+q.pregunta);
+  if(i===0 || bank[i-1].tipo!==q.tipo)items.append(el('h3',q.tipo));
+  box.append(legend);
+  q.opciones.forEach((s,j)=>{
+   const label=el('label',undefined,'answer-option'), option=el('input'); option.type='radio'; option.name=q.id; option.value=String(j);
+   label.append(option,el('span',s)); box.append(label);
+  });
+  const note=el('p',undefined,'answer-feedback'); note.hidden=true; box.append(note); items.append(box);
+ });
+}
+function finish(timeout){
+ if(!running) return;
+ running=false; clearInterval(interval);
+ const values=new FormData(form), fields=[...items.querySelectorAll('fieldset')];
+ let aciertos=0,errores=0,blancos=0;
+ bank.forEach((q,i)=>{
+  const raw=values.get(q.id), correct=raw!==null&&Number(raw)===q.correcta;
+  if(raw===null) blancos++; else if(correct) aciertos++; else errores++;
+  const note=fields[i].querySelector('.answer-feedback');
+  note.classList.add(correct?'correct':raw===null?'unanswered':'incorrect');
+  note.textContent=(correct?'Correcta. ':raw===null?'En blanco. ':'Incorrecta. ')+'Respuesta: '+q.opciones[q.correcta]+' '+q.explicacion;
+  if(q.fuente?.texto && /^https:\/\/www\.boe\.es\/buscar\/act\.php\?id=BOE-A-2015-10565#a\d+$/.test(q.fuente.url||'')){
+   const source=el('a',q.fuente.texto);source.href=q.fuente.url;note.append(' ',source);
+  }
+  note.hidden=false; fields[i].disabled=true;
+ });
+ const direct=aciertos-errores/3, decimal=n=>n.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2});
+ result.replaceChildren(el('h3', timeout?'Tiempo agotado · intento entregado':'Intento corregido'),el('p',aciertos+' aciertos · '+errores+' errores · '+blancos+' en blanco'),el('p','Puntuación directa: ' +decimal(direct)+' de '+expected+'. Equivalencia orientativa: '+decimal(Math.max(0,direct*10/expected))+'/10.'));
+ result.hidden=false; reset.hidden=false; submit.disabled=true; result.focus();
+}
+function tick(){
+ const seconds=Math.max(0,Math.ceil((deadline-Date.now())/1000));
+ clock.textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0');
+ if(seconds===0) finish(true);
+}
+function begin(){
+ if(running||!bank.length)return;
+ render(); result.hidden=true; reset.hidden=true; submit.disabled=false; attempt.hidden=false;
+ running=true; start.disabled=true; status.textContent='Intento en curso.';
+ deadline=Date.now()+minutes*60*1000; tick(); interval=setInterval(tick,250);
+ items.querySelector('input')?.focus();
+}
+start.addEventListener('click',begin);
+reset.addEventListener('click',begin);
+form.addEventListener('submit',e=>{e.preventDefault();finish(Date.now()>=deadline);});
+fetch(bankFile,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status); return r.json();}).then(data=>{
+ if(!Array.isArray(data.preguntas)||data.preguntas.length!==expected)throw Error('Banco incompleto');
+ bank=data.preguntas; start.disabled=false; status.textContent='Listo para empezar.';
+}).catch(()=>{status.textContent='No se pudieron cargar las preguntas. Recarga la página para volver a intentarlo.'});
