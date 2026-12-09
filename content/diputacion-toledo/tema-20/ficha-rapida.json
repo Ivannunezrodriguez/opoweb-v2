@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 20 · Contrato de trabajo, modificaciones, suspensiones y extinción",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-09",
   "status": "COTEJO_FOCAL_ARTICULOS_BOE_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-20/manual.md",
   "source": {
@@ -45,7 +45,7 @@
       "title": "Desplazamiento",
       "articles": "ET art. 40.6",
       "fact": "Desplazamiento temporal con gastos y dietas; por duración superior a tres meses existe permiso de cuatro días laborables por cada tres meses de desplazamiento, en términos legales.",
-      "trap": "Traslado y desplazamiento tienen derechos distintos."
+      "trap": "Más de tres meses: aviso mínimo de cinco días laborables. Más de doce meses dentro de tres años: se trata como traslado."
     },
     {
       "title": "Modificación sustancial",
@@ -70,6 +70,24 @@
       "articles": "ET art. 56",
       "fact": "Indemnización general de 33 días por año con límite de 24 mensualidades, sujeto a régimen transitorio para antigüedad anterior a febrero de 2012.",
       "trap": "No olvidar régimen transitorio para contratos anteriores a 12/02/2012."
+    },
+    {
+      "title": "Nacimiento: dos redacciones",
+      "articles": "ET art. 48.4; RDL 42/2026 art. 1.3 y DT única",
+      "fact": "En la redacción inmediatamente anterior al 26/11/2026: 19 semanas por progenitor o 32 en monoparentalidad. Reforma: 20/34 para hechos causantes desde el 26/11/2026.",
+      "trap": "El disfrute de las semanas adicionales puede solicitarse desde el 1/03/2027; no equivale a la entrada en vigor."
+    },
+    {
+      "title": "Fin de contrato temporal",
+      "articles": "ET art. 49.1.c",
+      "fact": "En general, 12 días de salario por año; se exceptúan formativos y sustitución, y cabe cuantía de norma específica.",
+      "trap": "Si la duración supera un año, quien denuncia avisa al menos 15 días antes."
+    },
+    {
+      "title": "Incapacidad permanente y extinción",
+      "articles": "ET arts. 48.2 y 49.1.n",
+      "fact": "No es automática. Diez días naturales del trabajador para pedir por escrito continuidad; tres meses de la empresa para ajuste o cambio desde su notificación.",
+      "trap": "No confundir las dos notificaciones ni los dos plazos. La decisión extintiva por carga excesiva o falta de vacante se motiva por escrito."
     }
   ],
   "editorialNote": "Tarjetas focalizadas en trampas normativas. Auditoría completa de distractores y pruebas E2E pendientes."

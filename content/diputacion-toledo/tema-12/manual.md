@@ -85,7 +85,7 @@ Sus ideas esenciales son:
 | Legislación autonómica | Desarrollo del régimen local dentro de sus competencias |
 | Reglamentos y ordenanzas locales | Normación propia en el ámbito competencial local |
 
-La **Ley 7/1985** constituye la norma básica estatal de referencia. Su texto consolidado figura actualizado a **3 de junio de 2026**.
+La **Ley 7/1985** constituye la norma básica estatal de referencia. Su texto consolidado figura actualizado a **3 de octubre de 2026**.
 
 > ⚠️ **¡Foco Examen!:** El Real Decreto Legislativo 781/1986 se aplica en cuanto sus preceptos no se opongan, contradigan o resulten incompatibles con la Ley 7/1985 y con la normativa posterior.
 
@@ -160,7 +160,7 @@ Solo pueden determinarse por ley.
 
 ### 9.2. Competencias delegadas
 
-El Estado y las comunidades autónomas pueden delegar competencias en las entidades locales cuando ello mejore la eficiencia de la gestión pública, contribuya a eliminar duplicidades y respete la estabilidad presupuestaria y sostenibilidad financiera.
+Conforme al **art. 27.1**, el Estado y las comunidades autónomas pueden delegar en los **municipios** el ejercicio de sus competencias. La delegación debe mejorar la eficiencia de la gestión pública, contribuir a eliminar duplicidades y ajustarse a la legislación de estabilidad presupuestaria y sostenibilidad financiera.
 
 La delegación debe determinar:
 
@@ -171,7 +171,7 @@ La delegación debe determinar:
 - control de eficiencia;
 - medios personales, materiales y económicos.
 
-La duración no será inferior a **5 años**, salvo que una ley establezca otra cosa.
+En la delegación a municipios regulada por el **art. 27.1**, la duración no puede ser inferior a **5 años**.
 
 ### 9.3. Competencias distintas de las propias y delegadas
 

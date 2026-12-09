@@ -186,7 +186,7 @@ La fecha y hora oficial de la sede determina el momento de presentación.
 
 A efectos del cumplimiento de plazos por la persona interesada:
 
-- la presentación en día inhábil se entiende realizada en la **primera hora del primer día hábil siguiente**, salvo norma que permita recepción en día inhábil;
+- para que los interesados cumplan plazos fijados en días hábiles, la presentación en inhábil se atribuye a la **primera hora del siguiente día hábil**, salvo norma que permita expresamente la recepción en inhábil (**art. 31.2.b**);
 - los documentos se consideran presentados por orden de hora efectiva de recepción.
 
 A efectos del cómputo de plazos por la Administración, el inicio se produce desde la fecha y hora de presentación en el registro electrónico del órgano competente.
@@ -203,9 +203,9 @@ Para ser válido debe:
 
 - contener información archivada electrónicamente;
 - incorporar datos de identificación;
-- incluir referencia temporal cuando proceda;
+- indicar el momento de emisión mediante una referencia temporal;
 - incorporar metadatos mínimos;
-- llevar las firmas requeridas.
+- llevar las firmas requeridas. Los documentos publicados con carácter meramente informativo y los que no forman parte de un expediente administrativo no requieren firma electrónica, pero deben identificar su origen (**art. 26.3**).
 
 ### 10.2. Expediente electrónico
 
@@ -224,7 +224,7 @@ No forman parte del expediente, con carácter general:
 
 ## 11. Copias auténticas y digitalización
 
-Las copias auténticas tienen la misma validez y eficacia que los documentos originales.
+Las copias auténticas tienen la misma validez y eficacia que los documentos originales. Cuando una Administración expide copia auténtica de un documento privado, sus efectos son solo administrativos (**art. 27.1**).
 
 La digitalización consiste en convertir un documento en papel u otro soporte no electrónico en un fichero electrónico que contenga una imagen fiel e íntegra.
 
@@ -249,7 +249,7 @@ Se realizan mediante:
 
 La notificación electrónica se entiende practicada cuando se accede a su contenido.
 
-Cuando sea obligatoria o haya sido elegida y transcurran **10 días naturales** desde su puesta a disposición sin acceso, se entiende rechazada, salvo imposibilidad técnica o material acreditada.
+Si la notificación electrónica es obligatoria o el interesado la ha elegido expresamente, se considera rechazada al pasar **10 días naturales** desde su puesta a disposición sin acceso (**art. 43.2**). Las incidencias técnicas se valoran conforme al régimen aplicable; no son una excepción literal de ese apartado.
 
 El aviso enviado a correo electrónico o dispositivo es complementario. Su ausencia no invalida la notificación.
 

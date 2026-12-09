@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 28 · Protección de datos, transparencia y buen gobierno",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-08",
   "status": "COTEJO_FOCAL_ARTICULOS_BOE_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-28/manual.md",
   "source": {
@@ -59,7 +59,7 @@
     {
       "title": "Suministro de información",
       "articles": "Ley 19/2013, art. 4",
-      "fact": "Quienes prestan servicios públicos o ejercen potestades administrativas suministran información necesaria al sujeto obligado, previo requerimiento, en los términos legales.",
+      "fact": "Los prestadores de servicios públicos y quienes ejercen potestades suministran información al sujeto vinculado del art. 2.1, previo requerimiento. También los adjudicatarios, según el contrato.",
       "trap": "El prestador no tiene siempre obligación de publicación activa por cuenta propia."
     },
     {
@@ -73,6 +73,54 @@
       "articles": "Ley 19/2013, arts. 19 y 24",
       "fact": "Concreción de solicitud diez días; alegaciones de terceros quince días; resolución de reclamación en tres meses.",
       "trap": "Los quince días corresponden a terceros, no al plazo general de respuesta."
+    },
+    {
+      "title": "Fichero y registro de actividades",
+      "articles": "RGPD, arts. 4.6 y 30",
+      "fact": "Un fichero organiza datos personales para su consulta conforme a criterios definidos, con independencia de cómo se distribuyan.",
+      "trap": "El fichero no es el registro que documenta las actividades de tratamiento."
+    },
+    {
+      "title": "Dispositivos y desconexión digital",
+      "articles": "LO 3/2018, arts. 87 y 88",
+      "fact": "Los representantes participan en los criterios de dispositivos; para la política de desconexión tienen audiencia previa. Ambos derechos alcanzan al empleo público.",
+      "trap": "El trabajo a distancia y los puestos directivos no se excluyen de la política de desconexión."
+    },
+    {
+      "title": "Control por cámara o geolocalización",
+      "articles": "LO 3/2018, arts. 89 y 90",
+      "fact": "El control laboral se sujeta a sus límites legales y exige información previa; la captación flagrante por cámara admite la excepción informativa del art. 22.4.",
+      "trap": "La excepción no permite cámaras en zonas de descanso ni se traslada sin más a la geolocalización."
+    },
+    {
+      "title": "Olvido en buscadores y redes",
+      "articles": "LO 3/2018, arts. 93 y 94",
+      "fact": "El buscador retira enlaces en los resultados por nombre en los supuestos legales; la red suprime datos facilitados por el interesado con su simple solicitud.",
+      "trap": "El olvido en el buscador no exige eliminar la página original. En redes, los datos aportados durante la minoría de edad se suprimen sin dilación con la simple solicitud."
+    },
+    {
+      "title": "Datos personales y acceso parcial",
+      "articles": "Ley 19/2013, arts. 15 y 16",
+      "fact": "Los datos sensibles tienen reglas reforzadas y los disociados no se someten a los apartados 1–3 del art. 15. El acceso parcial del art. 16 se refiere a límites del art. 14.",
+      "trap": "No se entrega un fragmento que quede distorsionado o sin sentido; si se concede acceso parcial, se informa de la omisión."
+    },
+    {
+      "title": "Principios de buen gobierno",
+      "articles": "Ley 19/2013, art. 26",
+      "fact": "Siete principios generales y nueve de actuación, que orientan el régimen sancionador.",
+      "trap": "Transparencia figura en ambos; comunicar irregularidades y entregar obsequios institucionales son reglas de actuación."
+    },
+    {
+      "title": "AEPD: independencia y dirección",
+      "articles": "LO 3/2018, arts. 44 y 48–49",
+      "fact": "Se relaciona con el Gobierno a través de Justicia y actúa con independencia. Presidencia y Adjunto tienen mandato de cinco años, renovable por otro igual.",
+      "trap": "El Consejo Consultivo asesora; las resoluciones corresponden a la Presidencia."
+    },
+    {
+      "title": "AEPD: funciones y potestades",
+      "articles": "LO 3/2018, art. 47; RGPD, arts. 57–58",
+      "fact": "El art. 57 regula funciones y el 58 poderes de investigación, corrección, autorización y consulta.",
+      "trap": "Advertencia ante una posible infracción futura; apercibimiento si el tratamiento ya infringió el RGPD."
     }
   ],
   "editorialNote": "Ficha focal: datos de examen cotejados con el manual y fuentes oficiales de referencia, sin certificación integral del banco ni pruebas E2E."

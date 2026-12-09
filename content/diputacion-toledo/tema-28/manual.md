@@ -55,6 +55,8 @@ Es cualquier operación o conjunto de operaciones realizadas sobre datos persona
 
 ### 2.3. Fichero y registro de actividades
 
+Un **fichero** es un conjunto de datos personales estructurado para consultarlo conforme a criterios definidos. Puede estar centralizado, descentralizado o distribuido por funciones o zonas geográficas ([RGPD, art. 4.6](https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa)). No equivale al registro de actividades de tratamiento, que documenta los tratamientos realizados.
+
 La legislación actual se centra en los **tratamientos** y en el **registro de actividades de tratamiento**, no en la antigua obligación general de notificar ficheros a la Agencia.
 
 El responsable y el encargado deben mantener el registro cuando resulte exigible. En las Administraciones públicas, este registro debe hacerse accesible por medios electrónicos.
@@ -145,6 +147,27 @@ El derecho de **portabilidad** del **art. 20 RGPD** requiere tratamiento basado 
 
 > ⚠️ **¡Foco Examen!:** Acceso y portabilidad tienen **requisitos diferentes**; no basta con ser titular de los datos para que proceda la portabilidad.
 
+### 6.2. Garantía de los derechos digitales (título X de la LO 3/2018)
+
+En Internet también rigen los derechos de la Constitución y los tratados (art. 79). Los arts. 80–86 abarcan neutralidad, acceso universal, seguridad de las comunicaciones, educación digital, protección de menores, rectificación y actualización de informaciones. No confundir la rectificación (art. 85) con el aviso motivado de actualización por hechos posteriores que hagan perjudicial una información desfasada (art. 86).
+
+| Artículo | Qué conviene distinguir |
+|---|---|
+| **87. Dispositivos del empleador** | La intimidad protege también a los empleados públicos. El acceso empresarial solo puede servir al control de obligaciones laborales o estatutarias o a preservar la integridad del dispositivo. Los representantes participan en la elaboración de los criterios, que se comunican a la plantilla. Si se permite uso privado, hay que precisarlo y establecer garantías antes de acceder al contenido. |
+| **88. Desconexión digital** | Protege descanso, permisos, vacaciones e intimidad fuera de la jornada, también en trabajo a distancia. La política interna se elabora previa audiencia de la representación, incluye a directivos y prevé formación y sensibilización. Las modalidades se ajustan a la negociación colectiva o, en su defecto, al acuerdo con los representantes. |
+| **89. Cámaras y sonido** | El control por cámara debe respetar el marco legal y exige información previa, expresa, clara y concisa. Si se capta un acto ilícito flagrante, basta a estos efectos la señal informativa del art. 22.4. No cabe cámara ni sonido en espacios de descanso o esparcimiento. El sonido solo procede ante riesgos relevantes de seguridad, con proporcionalidad e intervención mínima. |
+| **90. Geolocalización** | Antes de usarla se informa de forma expresa, clara e inequívoca sobre existencia y características del sistema y sobre acceso, rectificación, limitación y supresión. El control ha de respetar los límites laborales o de función pública. |
+| **91. Convenios colectivos** | Pueden añadir garantías de protección de datos y de los derechos digitales en el trabajo. |
+| **92. Datos de menores** | Las entidades y personas que realizan actividades con menores deben proteger su interés superior en la difusión de sus datos. Para difundirlos en redes o equivalentes se requiere consentimiento del menor o de sus representantes conforme al art. 7. |
+| **93. Olvido en buscadores** | En los supuestos legales se retiran enlaces de los resultados obtenidos al buscar por el nombre, incluso si es lícito mantener la página de origen. Se ponderan, entre otros, pertinencia, paso del tiempo e interés público. No impide encontrar la página con otros criterios. |
+| **94. Olvido en redes** | Datos aportados por el propio interesado: basta su solicitud. Datos de terceros: requisitos y ponderación del apartado 2, salvo aportaciones en actividades personales o domésticas. Si se aportaron durante su minoría de edad, por él o por terceros, la red debe suprimirlos sin dilación con su simple solicitud. |
+
+Los arts. 95–97 tratan, respectivamente, de portabilidad de contenidos en redes (envío directo si es técnicamente posible), testamento digital (legitimación e instrucciones del fallecido, con excepción para contenidos del caudal relicto) y políticas de impulso (planes de acceso a Internet y uso responsable por menores, más informe anual al Congreso).
+
+> ⚠️ **¡Foco Examen!:** Art. 87: los representantes **participan** en los criterios de dispositivos. Art. 88: se les da **audiencia previa** para la política de desconexión. Art. 93: desindexar en un buscador no obliga a borrar la página.
+
+Fuente: [LO 3/2018, título X en el BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#tx).
+
 ## 7. Responsable, encargado y delegado de protección de datos
 
 ### Responsable del tratamiento
@@ -190,29 +213,27 @@ Si existe alto riesgo, también debe comunicarse a las personas afectadas, salvo
 
 ## 9. Agencia Española de Protección de Datos
 
-La **Agencia Española de Protección de Datos —AEPD—** es una autoridad administrativa independiente con personalidad jurídica propia y plena capacidad pública y privada.
+### 9.1. Organización (LO 3/2018, arts. 44–49)
 
-Actúa con independencia de los poderes públicos.
+- **Naturaleza:** autoridad administrativa independiente de ámbito estatal, con personalidad jurídica y capacidad pública y privada. Se relaciona con el Gobierno a través del Ministerio de Justicia sin quedar subordinada en sus funciones. Representa en común a las autoridades españolas en el Comité Europeo de Protección de Datos.
+- **Régimen y presupuesto:** se rige por el RGPD, la ley orgánica y su desarrollo; el Gobierno aprueba su Estatuto por real decreto a propuesta de la Agencia. Esta aprueba su presupuesto y lo remite al Gobierno para integrarlo en los Presupuestos Generales del Estado con independencia.
+- **Presidencia y Adjunto:** la Presidencia dirige, representa y dicta resoluciones, circulares y directrices. El Adjunto la auxilia; la delegación no alcanza a los procedimientos del título VIII. Ambos actúan con independencia y sin instrucciones. El Consejo de Ministros los nombra por real decreto, tras la propuesta y la ratificación parlamentaria previstas en el art. 48. Mandato: **5 años**, renovable por otro período igual.
+- **Consejo Consultivo:** asesora a la Presidencia (art. 49). Incluye, entre otros, representantes parlamentarios, judiciales y autonómicos, y un experto propuesto por la Federación Española de Municipios y Provincias. No es el órgano que dicta resoluciones. Las de la Presidencia agotan la vía administrativa y se pueden recurrir directamente ante el órgano contencioso-administrativo de la Audiencia Nacional.
 
-### Funciones y potestades
+### 9.2. Funciones y potestades
 
-Entre sus funciones se encuentran:
+El **art. 47 de la LO 3/2018** remite al **art. 57 RGPD para las funciones** y al **art. 58 para las potestades**. La Agencia también ejerce las que le atribuyan sus normas de desarrollo y otras leyes o normas de la UE.
 
-- supervisar la aplicación del RGPD y de la LOPDGDD;
-- promover el conocimiento de los derechos y riesgos;
-- atender reclamaciones;
-- investigar posibles infracciones;
-- adoptar medidas correctivas;
-- imponer sanciones cuando proceda;
-- emitir informes y recomendaciones;
-- aprobar circulares en los términos legales;
-- cooperar con otras autoridades de control;
-- elaborar planes de auditoría preventiva;
-- mantener relaciones institucionales nacionales e internacionales.
+| Categoría | Ejemplos |
+|---|---|
+| **Funciones (art. 57)** | Supervisar el cumplimiento, sensibilizar, asesorar a instituciones, tramitar reclamaciones e informar de su curso y resultado, investigar y cooperar con otras autoridades. En principio, sin coste para el interesado y el DPD; el art. 57.4 prevé tasa razonable o negativa ante solicitudes manifiestamente infundadas o excesivas, que debe justificar la autoridad. |
+| **Investigación (art. 58.1)** | Requerir información, efectuar auditorías y acceder a datos y, según las garantías aplicables, a locales y medios de tratamiento. |
+| **Corrección (art. 58.2)** | Advertir si una operación prevista puede infringir el RGPD; apercibir si la infracción ya se produjo. También ordenar rectificación, supresión o limitación, prohibir un tratamiento o multar cuando proceda. El art. 77 LO 3/2018 establece un régimen especial para las entidades que enumera. |
+| **Autorización y consulta (art. 58.3)** | Asesorar en consulta previa, emitir dictámenes y, cuando proceda, autorizar determinadas cláusulas contractuales o aprobar normas corporativas vinculantes. |
 
-Puede ejercer potestades de investigación, correctivas, sancionadoras, de autorización y consultivas.
+> ⚠️ **¡Foco Examen!:** Relación con el Ministerio no significa subordinación. **57 = funciones; 58 = poderes.** Advertencia por riesgo futuro; apercibimiento por infracción ya cometida.
 
-> ⚠️ **¡Foco Examen!:** La AEPD no es un órgano consultivo dependiente de un ministerio; es una **autoridad administrativa independiente**.
+Fuentes: [LO 3/2018, arts. 44–49](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a4-6) y [RGPD, arts. 57–58](https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa).
 
 ## 10. Transparencia de la actividad pública
 
@@ -253,11 +274,9 @@ La publicidad activa comprende, entre otras materias:
 
 ## 12. Obligación de suministrar información
 
-Las personas físicas y jurídicas distintas de los sujetos directamente incluidos en la Ley 19/2013 que presten servicios públicos, ejerzan potestades administrativas o sean adjudicatarias de contratos del sector público deben suministrar a la Administración, organismo o entidad a la que estén vinculadas la información necesaria para cumplir las obligaciones de transparencia, **previo requerimiento**.
+El [art. 4 de la Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a4) obliga a quienes prestan servicios públicos o ejercen potestades administrativas, cuando no estén ya comprendidos en los artículos anteriores, a suministrar **previo requerimiento** la información necesaria al sujeto del art. 2.1 al que estén vinculados. También se extiende a los adjudicatarios de contratos del sector público **en los términos del contrato**.
 
-Esta obligación puede extenderse a los adjudicatarios en los términos previstos en los pliegos del contrato.
-
-> ⚠️ **¡Foco Examen!:** El obligado externo no publica necesariamente por sí mismo; debe **suministrar la información previo requerimiento** al sujeto público obligado.
+> ⚠️ **¡Foco Examen!:** Suministrar datos al sujeto público no equivale a publicar por cuenta propia. La extensión a adjudicatarios no es facultativa, pero su alcance se rige por el contrato.
 
 ## 13. Derecho de acceso a la información pública
 
@@ -276,8 +295,9 @@ El acceso puede limitarse cuando sea necesario para proteger, entre otros bienes
 - funciones administrativas de vigilancia, inspección y control;
 - intereses económicos y comerciales;
 - secreto profesional y propiedad intelectual;
-- protección del medio ambiente;
-- protección de datos personales.
+- protección del medio ambiente.
+
+La presencia de datos personales se examina por el art. 15, no como un motivo autónomo de la lista del art. 14.
 
 Los límites deben aplicarse de manera justificada y proporcionada.
 
@@ -302,45 +322,44 @@ Transcurrido el plazo máximo sin resolución expresa, la solicitud se entiende 
 
 ## 14. Protección de datos y transparencia
 
-Cuando la información contenga datos personales debe ponderarse:
+| Información solicitada | Regla del [art. 15](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a15) |
+|---|---|
+| Ideología, afiliación sindical, religión o creencias | Consentimiento **expreso y escrito**, salvo que la persona hubiera hecho esos datos manifiestamente públicos antes de la solicitud. |
+| Origen racial, salud, vida sexual, datos genéticos o biométricos, o infracciones sin amonestación pública | Consentimiento **expreso** o cobertura por una **norma con rango de ley**. |
+| Datos meramente identificativos ligados a la actividad pública del órgano | En general se concede acceso, salvo que en el caso concreto prevalezca la protección de datos u otro derecho constitucional. |
+| Restantes datos no especialmente protegidos | Ponderación motivada del interés público y los derechos de los afectados. Entre otros criterios: paso del tiempo; ejercicio de un derecho o investigación histórica, científica o estadística; carácter meramente identificativo; intimidad, seguridad o minoría de edad. |
 
-- la finalidad de transparencia;
-- la naturaleza de los datos;
-- la posible afectación a derechos;
-- la existencia de categorías especiales;
-- la posibilidad de disociación o anonimización.
+Si se impide identificar a las personas mediante **disociación previa**, no se aplican las restricciones anteriores del art. 15. El tratamiento posterior de los datos obtenidos sigue sujeto a las normas de protección de datos.
 
-Los datos especialmente protegidos exigen las condiciones reforzadas establecidas por la normativa.
-
-La disociación permite facilitar información cuando se impida identificar a las personas afectadas.
+**Acceso parcial (art. 16):** si un límite del art. 14 solo afecta a parte de la información, se omite esa parte, se advierte al solicitante y se facilita el resto, salvo que quede distorsionado o sin sentido. No confundir esta regla con la disociación del art. 15.4.
 
 ## 15. Buen gobierno
 
-Las normas de buen gobierno se aplican a los altos cargos y responsables incluidos en la Ley 19/2013.
+El [art. 25](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a25) incluye, entre otros, a los altos cargos o asimilados según la normativa autonómica o local y a los miembros de las Juntas de Gobierno de las Entidades Locales. El título no altera su posible condición de cargo electo. Además de respetar el ordenamiento, deben promover los derechos fundamentales y libertades públicas.
 
-Los principios se agrupan en:
+### Principios generales (art. 26.2.a)
 
-### Principios generales
+1. Gestión transparente, eficaz, económica y eficiente al servicio del interés general.
+2. Dedicación al servicio público y rechazo de conductas contrarias a estos principios.
+3. Imparcialidad y criterio independiente de intereses particulares.
+4. Igualdad de trato y ausencia de discriminación.
+5. Diligencia y fomento de la calidad en los servicios públicos.
+6. Dignidad en la conducta y corrección en el trato ciudadano.
+7. Responsabilidad por las decisiones y actuaciones propias y de los organismos dirigidos, sin perjuicio de otras responsabilidades legales.
 
-- actuar con transparencia;
-- dedicarse al servicio público con pleno respeto al ordenamiento;
-- respetar la imparcialidad y la igualdad;
-- actuar con diligencia;
-- mantener una conducta digna;
-- asumir la responsabilidad de las decisiones propias y de los organismos dirigidos.
+### Principios de actuación (art. 26.2.b)
 
-### Principios de actuación
+1. Plena dedicación y respeto a las reglas de incompatibilidades y conflictos de intereses.
+2. Reserva de los hechos e informaciones conocidos por el cargo.
+3. Comunicación de las irregularidades conocidas a los órganos competentes.
+4. Uso de las potestades solo para el fin previsto, sin poner en riesgo intereses públicos ni el patrimonio administrativo.
+5. Evitar situaciones incompatibles y abstenerse si se compromete la objetividad.
+6. No aceptar regalos que excedan la cortesía ni favores o servicios ventajosos que condicionen las funciones; los obsequios de mayor relevancia institucional se incorporan al patrimonio de la Administración.
+7. Transparencia en el ejercicio de las funciones.
+8. Gestión, protección y conservación de los recursos públicos, con usos limitados a los permitidos.
+9. No valerse del cargo para obtener ventajas personales o materiales.
 
-- desempeñar la actividad con plena dedicación y respeto a incompatibilidades;
-- guardar reserva sobre hechos o informaciones conocidos por razón del cargo;
-- poner en conocimiento los conflictos de intereses;
-- no aceptar regalos que superen los usos habituales, sociales o de cortesía;
-- no valerse del cargo para obtener ventajas personales;
-- gestionar adecuadamente los recursos públicos;
-- cumplir las obligaciones de transparencia;
-- abstenerse cuando concurra causa legal.
-
-> ⚠️ **¡Foco Examen!:** Buen gobierno no equivale solo a transparencia: incluye imparcialidad, incompatibilidades, conflictos de intereses, diligencia y adecuada gestión de recursos públicos.
+> ⚠️ **¡Foco Examen!:** Son **7 generales y 9 de actuación**. La transparencia aparece en ambos grupos. Los principios sirven para interpretar y aplicar el régimen sancionador del título (art. 26.3).
 
 ## 16. Responsabilidad por incumplimiento
 

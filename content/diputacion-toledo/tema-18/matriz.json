@@ -1,6 +1,6 @@
 {
   "tema": 18,
-  "epigrafeOficial": "Ley 4/2011, de 10 de marzo, de empleo público de Castilla-La Mancha: carrera profesional, provisión de puestos de trabajo y movilidad. Derechos y deberes. Situaciones administrativas.",
+  "epigrafeOficial": "Ley 4/2011, de 10 de marzo, de empleo público de Castilla-La Mancha: Derechos y deberes. Situaciones administrativas.",
   "estado": "AUDITADO",
   "fuentePrincipal": "Ley 4/2011, de 10 de marzo, del Empleo Público de Castilla-La Mancha",
   "ultimaActualizacionBOE": "2024-03-21",
@@ -8,42 +8,50 @@
     {
       "id": "18.1",
       "contenido": "Concepto y modalidades de carrera profesional",
-      "cobertura": "COMPLETA"
+      "cobertura": "COMPLETA",
+      "alcanceCurricular": "COMPLEMENTARIO"
     },
     {
       "id": "18.2",
       "contenido": "Evaluación del desempeño",
-      "cobertura": "COMPLETA"
+      "cobertura": "COMPLETA",
+      "alcanceCurricular": "COMPLEMENTARIO"
     },
     {
       "id": "18.3",
       "contenido": "Concurso y libre designación",
-      "cobertura": "COMPLETA"
+      "cobertura": "COMPLETA",
+      "alcanceCurricular": "COMPLEMENTARIO"
     },
     {
       "id": "18.4",
       "contenido": "Otras formas de provisión y movilidad",
-      "cobertura": "COMPLETA"
+      "cobertura": "COMPLETA",
+      "alcanceCurricular": "COMPLEMENTARIO"
     },
     {
       "id": "18.5",
       "contenido": "Derechos individuales y colectivos",
-      "cobertura": "COMPLETA"
+      "cobertura": "COMPLETA",
+      "alcanceCurricular": "EPIGRAFE_OFICIAL"
     },
     {
       "id": "18.6",
       "contenido": "Deberes y código de conducta",
-      "cobertura": "COMPLETA"
+      "cobertura": "COMPLETA",
+      "alcanceCurricular": "EPIGRAFE_OFICIAL"
     },
     {
       "id": "18.7",
       "contenido": "Situaciones administrativas",
-      "cobertura": "COMPLETA"
+      "cobertura": "COMPLETA",
+      "alcanceCurricular": "EPIGRAFE_OFICIAL"
     },
     {
       "id": "18.8",
       "contenido": "Reingreso al servicio activo",
-      "cobertura": "COMPLETA"
+      "cobertura": "COMPLETA",
+      "alcanceCurricular": "EPIGRAFE_OFICIAL"
     }
   ],
   "controlCalidad": {
@@ -66,5 +74,56 @@
     "informe": "content/diputacion-toledo/cierre-editorial-16-19-2026-11-05.md",
     "certificacionIntegral": false,
     "controlNavegador": "TRANSVERSAL_PENDIENTE"
+  },
+  "fuenteEpigrafe": {
+    "url": "https://www.diputoledo.es/global/ver-pdf/37527#page=24",
+    "anexo": "VII",
+    "csv": "2026.00002934",
+    "fechaCotejo": "2026-12-08"
+  },
+  "alcanceCurricular20261208": {
+    "certificacionIntegral": false,
+    "cotejo": "Epígrafe original y refuerzo focal de situaciones, derechos y deberes; se conservan estado y cotejos históricos.",
+    "banco": {
+      "nucleo": [
+        "DIP-T18-007",
+        "DIP-T18-008",
+        "DIP-T18-009",
+        "DIP-T18-010",
+        "DIP-T18-012",
+        "DIP-T18-020",
+        "DIP-T18-21",
+        "DIP-T18-22",
+        "DIP-T18-23",
+        "DIP-T18-24",
+        "DIP-T18-25",
+        "DIP-T18-26",
+        "DIP-T18-27",
+        "DIP-T18-28",
+        "DIP-T18-29",
+        "DIP-T18-30",
+        "DIP-T18-31",
+        "DIP-T18-32",
+        "DIP-T18-33",
+        "DIP-T18-34"
+      ],
+      "complementariasNoPuntuables": [
+        "DIP-T18-001",
+        "DIP-T18-002",
+        "DIP-T18-003",
+        "DIP-T18-004",
+        "DIP-T18-005",
+        "DIP-T18-006",
+        "DIP-T18-011",
+        "DIP-T18-013",
+        "DIP-T18-014",
+        "DIP-T18-015",
+        "DIP-T18-016",
+        "DIP-T18-017",
+        "DIP-T18-018",
+        "DIP-T18-019"
+      ],
+      "nota": "Banco activo, modelos 005/006 y 008/013 ajustados. En simulacros.json se conserva el historial íntegro de la pregunta compartida 005/006, con IDs separados de los nuevos."
+    }
   }
 }

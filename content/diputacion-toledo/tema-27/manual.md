@@ -65,8 +65,8 @@ Cada uno de los presupuestos de la entidad y de sus organismos autónomos contie
 
 Se unen, entre otros:
 
-- planes y programas de inversión y financiación para un plazo de **4 años**;
-- programas anuales de actuación, inversiones y financiación de sociedades mercantiles;
+- planes y programas de inversión y financiación a **4 años**, si el municipio o la entidad supramunicipal decide formularlos: son potestativos, se elevan al Pleno con el presupuesto y se revisan cada año añadiendo un ejercicio (art. 166.1.a y 166.3);
+- programas anuales de actuación, inversiones y financiación de sociedades en las que la entidad sea titular única o partícipe mayoritaria (art. 166.1.b); estos programas no son los estados de previsión que integran el presupuesto general, reservados a las de capital íntegramente local;
 - estado de consolidación del presupuesto de la entidad con los demás presupuestos y previsiones;
 - estado de previsión de movimientos y situación de la deuda.
 
@@ -98,18 +98,18 @@ No pueden:
 - incluir preceptos de carácter general que excedan del ámbito presupuestario;
 - contradecir normas de rango superior.
 
-### Contenido habitual
+### Contenido mínimo (art. 9.2 del RD 500/1990)
 
-| Materia | Regulación en las bases |
+| Materia | Qué regulan las bases |
 |---|---|
-| Vinculación jurídica | Nivel al que los créditos limitan el gasto |
-| Modificaciones presupuestarias | Procedimiento y órganos competentes |
-| Gestión del gasto | Autorización, disposición, reconocimiento y pago |
-| Pagos a justificar | Límites, requisitos y rendición |
-| Anticipos de caja fija | Régimen, cuantía y reposición |
-| Subvenciones | Especialidades presupuestarias compatibles con la normativa general |
-| Fiscalización | Reglas internas dentro del marco legal |
-| Incorporación de remanentes | Criterios y procedimiento |
+| Créditos | Niveles de vinculación; créditos ampliables y recursos afectados; transferencias y órgano autorizante |
+| Expedientes | Ampliación, generación e incorporación de remanentes de crédito |
+| Ejecución | Procedimiento; delegación o desconcentración para autorizar y disponer gastos y reconocer y liquidar obligaciones |
+| Reconocimiento de obligaciones | Documentación y requisitos según el gasto |
+| Subvenciones | Acreditación de obligaciones fiscales al corriente con la entidad y justificación de los fondos |
+| Gestión | Acumulación de fases en un acto; pagos a justificar y anticipos de caja fija; compromisos plurianuales |
+
+El art. 9.3 permite remitirse a los reglamentos o normas generales del Pleno.
 
 > ⚠️ **¡Foco Examen!:** Las bases de ejecución desarrollan y adaptan la normativa; no pueden sustituirla ni modificarla.
 
@@ -138,7 +138,7 @@ El informe económico-financiero explica:
 
 Los organismos autónomos remiten sus presupuestos a la entidad local antes del **15 de septiembre** de cada año.
 
-Las sociedades mercantiles con participación local remiten antes del **15 de septiembre**:
+Las sociedades mercantiles, incluidas las participadas mayoritariamente por la entidad local, remiten antes del **15 de septiembre**, conforme al art. 168.3:
 
 - sus previsiones de gastos e ingresos;
 - sus programas anuales de actuación, inversiones y financiación.
@@ -166,7 +166,7 @@ El acuerdo de aprobación es **único** y debe detallar los presupuestos que int
 
 El **Pleno** aprueba inicialmente el presupuesto general.
 
-Después se expone al público, previo anuncio en el **Boletín Oficial de la Provincia**, durante **15 días**.
+Después se expone al público, previo anuncio en el **Boletín Oficial de la Provincia**, durante **15 días hábiles** (art. 20.1 RD 500/1990).
 
 Durante ese plazo, las personas interesadas pueden:
 
@@ -180,6 +180,8 @@ Si se presentan, el **Pleno** dispone de **1 mes** para resolverlas.
 > ⚠️ **¡Foco Examen!:** Sin reclamaciones no hace falta un nuevo acuerdo expreso: la aprobación inicial se eleva automáticamente a definitiva.
 
 ## 9. Motivos de reclamación
+
+Pueden reclamar quienes habiten en el territorio de la entidad, quienes resulten directamente afectados aunque no residan en él y las entidades legalmente constituidas (como colegios, cámaras, sindicatos o asociaciones) cuando defiendan sus propios intereses profesionales, económicos o vecinales (art. 170.1 TRLRHL).
 
 Solo pueden formularse reclamaciones por:
 
@@ -211,7 +213,7 @@ El presupuesto entra en vigor cuando se publica en la forma legalmente prevista.
 
 Contra la aprobación definitiva puede interponerse directamente recurso contencioso-administrativo en la forma y plazos legalmente establecidos.
 
-La interposición del recurso no suspende por sí sola la aplicación del presupuesto definitivamente aprobado.
+El Tribunal de Cuentas debe informar antes de que se resuelva el recurso si la impugnación afecta a la **nivelación presupuestaria** (art. 171.2 TRLRHL). La interposición no suspende por sí sola la aplicación del presupuesto definitivamente aprobado.
 
 ## 12. Prórroga presupuestaria
 
@@ -221,19 +223,11 @@ La prórroga afecta a los **créditos iniciales**, con las modificaciones que le
 
 ### Créditos que no se prorrogan
 
-No se prorrogan los créditos destinados a:
+El límite global de la prórroga son los **créditos iniciales** del presupuesto anterior (art. 21 RD 500/1990). No se prorrogan singularmente sus modificaciones de crédito ni los créditos de programas concluidos o financiados con crédito u otros ingresos específicos o afectados que solo se iban a percibir el ejercicio anterior.
 
-- servicios o programas que debían concluir en el ejercicio anterior;
-- gastos financiados con crédito específico;
-- gastos financiados con ingresos específicos o afectados.
+Puede haber ajustes al alza dentro de ese límite si concurren **ambos** requisitos: compromisos firmes por mayores cargas financieras de operaciones de crédito autorizadas antes, y margen disponible por créditos no prorrogables de servicios o programas concluidos. Los ajustes se imputan mediante **resolución motivada de la Presidencia**, previo informe de la **Intervención**. La incorporación de remanentes puede acordarse en esa resolución conforme a los arts. 47–48, sin aplicar a esa incorporación el citado límite.
 
-La **Presidencia**, previo informe de la **Intervención**, puede ajustar a la baja los créditos iniciales prorrogados cuando resulte necesario.
-
-| Sí se prorroga | No se prorroga |
-|---|---|
-| Créditos iniciales ordinarios necesarios para la continuidad | Programas que concluían en el ejercicio anterior |
-| Hasta la entrada en vigor del nuevo presupuesto | Créditos financiados con ingresos específicos o afectados |
-| Con ajustes y modificaciones legalmente admisibles | Gastos de finalidad temporal ya finalizada |
+El presupuesto prorrogado admite las modificaciones legalmente previstas. El definitivo se aprueba con **efectos de 1 de enero**, aunque entra en vigor tras su publicación; las modificaciones del prorrogado pasan al definitivo, salvo que el Pleno las declare incluidas en sus créditos iniciales.
 
 > ⚠️ **¡Foco Examen!:** La prórroga es automática, provisional y no reproduce íntegramente todos los créditos del ejercicio anterior.
 

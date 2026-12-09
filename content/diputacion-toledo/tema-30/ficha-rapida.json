@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 30 · IVTM, IIVTNU y tasas locales",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-08",
   "status": "COTEJO_FOCAL_ARTICULOS_BOE_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-30/manual.md",
   "source": {
@@ -13,13 +13,17 @@
     {
       "label": "Ley 58/2003 General Tributaria",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186"
+    },
+    {
+      "label": "RDL 29/2026, art. 10",
+      "url": "https://www.boe.es/eli/es/rdl/2026/10/06/29"
     }
   ],
   "cards": [
     {
       "title": "Naturaleza IVTM",
-      "articles": "TRLRHL arts. 92 y 95",
-      "fact": "El IVTM grava la titularidad de vehículos aptos para circular, es impuesto municipal de exacción obligatoria; la cuota se calcula por clase y parámetros reglados.",
+      "articles": "TRLRHL arts. 92 y 95.6",
+      "fact": "El IVTM grava la titularidad de vehículos aptos para circular, es impuesto municipal de exacción obligatoria; la cuota se calcula por clase y parámetros reglados. Bonificaciones potestativas: ambientales hasta 75 %; históricos o antigüedad mínima de 25 años, hasta 100 %.",
       "trap": "No confundir titular registrado con conductor habitual ni IIVTNU potestativo."
     },
     {
@@ -42,9 +46,9 @@
     },
     {
       "title": "IIVTNU hecho imponible",
-      "articles": "TRLRHL art. 104",
+      "articles": "TRLRHL arts. 104 y 107.4; RDL 29/2026 art. 10",
       "fact": "Grava el incremento del valor de terrenos urbanos puesto de manifiesto por transmisión o constitución/transmisión de derechos reales de goce limitativos del dominio.",
-      "trap": "No se grava automáticamente toda construcción ni se exige si se acredita inexistencia de incremento."
+      "trap": "No se grava automáticamente toda construcción ni se exige si se acredita inexistencia de incremento. Desde 01/12/2026 rige nueva tabla de coeficientes máximos (ver manual), no tipos de gravamen ni coeficientes municipales automáticos."
     },
     {
       "title": "IIVTNU sujeto pasivo",

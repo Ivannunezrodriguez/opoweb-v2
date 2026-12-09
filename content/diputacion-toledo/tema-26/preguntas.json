@@ -57,7 +57,7 @@
         "Inicia automáticamente el apremio"
       ],
       "correcta": 0,
-      "justificacion": "La solicitud de aplazamiento o fraccionamiento en período voluntario impide iniciar el período ejecutivo, pero no el devengo de intereses de demora, conforme al artículo 65.5 LGT, sin perjuicio de las excepciones legales.",
+      "justificacion": "Como regla general, la solicitud en voluntaria impide iniciar el período ejecutivo mientras se tramita, pero no evita los intereses (art. 65.5 LGT). Si ya se denegó una solicitud en voluntaria por la misma deuda y no se pagó en el nuevo plazo, una nueva solicitud no impide el inicio del ejecutivo (art. 161.2).",
       "trampa": "Impedir temporalmente el inicio del periodo ejecutivo no equivale a condonar los intereses de demora.",
       "referencia": "Ley 58/2003 LGT · art. 65 · https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a65",
       "respuestaLiteral": "Impide el inicio del periodo ejecutivo, pero no el interés de demora"
@@ -132,7 +132,7 @@
         "La subasta"
       ],
       "correcta": 1,
-      "justificacion": "El procedimiento de apremio es exclusivamente administrativo y se inicia mediante la providencia de apremio.",
+      "justificacion": "El apremio es exclusivamente administrativo y empieza con la notificación de la providencia al obligado, no con su mera emisión (art. 167.1 LGT).",
       "trampa": "El periodo ejecutivo puede haber comenzado antes; periodo ejecutivo y procedimiento de apremio no son conceptos idénticos.",
       "referencia": "Ley 58/2003 LGT · art. 167 · https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a167",
       "respuestaLiteral": "La providencia de apremio"
@@ -283,7 +283,7 @@
       ],
       "correcta": 1,
       "justificacion": "**LGT art. 73.1**: la Administración tributaria **compensará de oficio** las deudas que estén en **período ejecutivo**, conforme al régimen de compensación y créditos reconocidos.",
-      "trampa": "**Compensación de oficio en ejecutivo** no equivale a condonación o aplazamiento; exigir **crédito reconocible** y deuda compensable.",
+      "trampa": "**Compensación de oficio en ejecutivo** no equivale a condonación o aplazamiento; exigir **crédito reconocido** y deuda compensable.",
       "referencia": "Ley 58/2003, art. 73.1 · https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a73",
       "respuestaLiteral": "La de deudas tributarias en período ejecutivo con créditos reconocidos a favor del obligado, en los términos legales"
     },

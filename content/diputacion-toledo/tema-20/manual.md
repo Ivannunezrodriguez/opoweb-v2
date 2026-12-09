@@ -92,9 +92,11 @@ El traslado exige razones económicas, técnicas, organizativas o de producción
 | Medida | Rasgo principal | Derecho de la persona trabajadora |
 |---|---|---|
 | Traslado | Cambio permanente de residencia | Aceptar con compensación o extinguir con **20 días de salario por año**, máximo **12 mensualidades** |
-| Desplazamiento | Cambio temporal | Gastos de viaje y dietas; permiso de **4 días laborables** por cada **3 meses** de desplazamiento |
+| Desplazamiento | Cambio temporal | Gastos de viaje y dietas; si dura más de **3 meses**, aviso mínimo de **5 días laborables** y permiso de **4 días laborables** en el domicilio de origen por cada **3 meses** (sin contar los días del viaje, que paga la empresa). |
 
 La decisión individual de traslado debe notificarse con una antelación mínima de **30 días**.
+
+Si los desplazamientos suman **más de 12 meses en un período de 3 años**, se tratan como traslados a todos los efectos. El aviso debe ser suficiente incluso cuando no se alcance el umbral que activa el mínimo de 5 días laborables. [Art. 40.6 ET](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a40).
 
 ### 5.3. Modificación sustancial de condiciones
 
@@ -144,7 +146,7 @@ El contrato puede extinguirse por:
 - causas válidamente consignadas;
 - expiración del tiempo convenido;
 - dimisión;
-- muerte, gran incapacidad o incapacidad permanente de la persona trabajadora, en los términos legales;
+- muerte de la persona trabajadora; gran incapacidad o incapacidad permanente absoluta o total, solo en los supuestos del art. 49.1.n;
 - jubilación;
 - muerte, jubilación o incapacidad del empresario, o extinción de la personalidad jurídica;
 - fuerza mayor;
@@ -153,6 +155,10 @@ El contrato puede extinguirse por:
 - despido disciplinario;
 - causas objetivas;
 - decisión de trabajadoras víctimas de violencia de género o sexual.
+
+**Expiración del contrato temporal (art. 49.1.c).** La indemnización general es la parte proporcional de **12 días de salario por año de servicio**, salvo contrato formativo, contrato temporal de sustitución o cuantía de la normativa específica aplicable. Si el contrato temporal dura **más de un año**, quien denuncie su terminación debe avisar a la otra parte con al menos **15 días** de antelación.
+
+**Incapacidad permanente (art. 49.1.n).** No extingue el contrato automáticamente. Desde que se le notifica la resolución, la persona trabajadora tiene **10 días naturales** para comunicar por escrito que quiere mantener la relación. Desde que la empresa recibe la notificación, tiene un máximo de **3 meses** para hacer ajustes razonables o cambiarla a un puesto vacante compatible; en el mismo plazo puede extinguir motivadamente por escrito si el ajuste supone carga excesiva o no hay vacante compatible. Rechazar un cambio adecuadamente propuesto es también causa legal de extinción. Tener en cuenta la reserva de puesto del art. 48.2 cuando proceda. [Art. 49 ET](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a49).
 
 ### 7.2. Dimisión y abandono
 
@@ -235,7 +241,9 @@ La [**redacción vigente del Estatuto de los Trabajadores**](https://www.boe.es/
 |---|---|---|
 | Traslado individual | Notificación **30 días** antes | **ET 40.1** |
 | Modificación sustancial individual | Notificación **15 días** antes | **ET 41.3** |
-| Nacimiento y cuidado del menor | Suspensión **19 semanas** por progenitor, **32 semanas** monoparental, con distribución legal | **ET 48.4** |
+| Nacimiento y cuidado del menor | **19 semanas** por progenitor (**32** en monoparentalidad) en la redacción inmediatamente anterior al 26/11/2026. **20 semanas** por progenitor (**34** en monoparentalidad) con la reforma para hechos causantes desde el **26/11/2026**. Las semanas añadidas pueden solicitarse desde el **1/03/2027**. | **ET 48.4; RDL 42/2026, art. 1.3 y DT única** |
+
+**Clave temporal:** El 1/03/2027 es la fecha a partir de la cual cabe solicitar las semanas añadidas, no la entrada en vigor de la reforma. Véase el [RDL 42/2026 en el BOE](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700). Para el personal laboral de las Administraciones públicas, distinguir el régimen TREBEP al que remite la disposición adicional 22.ª ET. La ficha no presupone una fecha de referencia fijada por el Tribunal.
 | Dimisión | Preaviso del **convenio colectivo o costumbre del lugar**, no un plazo universal | **ET 49.1.d** |
 | Acción contra despido | **20 días hábiles** de caducidad, con especialidades de conciliación | **ET 59.3** |
 | Faltas laborales del personal trabajador | **10 días leves**, **20 graves**, **60 muy graves** desde conocimiento empresarial; máximo **6 meses** desde comisión | **ET 60.2** |

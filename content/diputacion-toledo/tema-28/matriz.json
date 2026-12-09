@@ -58,6 +58,11 @@
       "id": "T28-B10",
       "nombre": "Principios y responsabilidad de buen gobierno",
       "cubierto": true
+    },
+    {
+      "id": "T28-B11",
+      "nombre": "Garantía de derechos digitales: título X LO 3/2018",
+      "cubierto": true
     }
   ],
   "datosTest": {
@@ -93,5 +98,28 @@
     "estado": "AUDITADO_JURIDICO_PEDAGOGICO",
     "informe": "content/diputacion-toledo/cierre-editorial-28-31-2026-11-05.md",
     "certificacionIntegral": false
+  },
+  "cotejoFocal20261208": {
+    "alcance": "Manual §§2.3 y 6.2 y ficha; foco arts. 87 a 94. El banco de 20 preguntas no cambia.",
+    "fuentes": [
+      "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#tx",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa"
+    ],
+    "observacion": "El repaso no certifica el resto de artículos, banco ni publicación.",
+    "dictamen": "https://github.com/Ivannunezrodriguez/opoweb-dev/issues/53#issuecomment-7524030953"
+  },
+  "cotejoTransparencia20261208": {
+    "alcance": "Manual §§12–15 y ficha; Ley 19/2013 arts. 4, 14–16, 25–26.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+    "dictamen": "https://github.com/Ivannunezrodriguez/opoweb-dev/issues/53#issuecomment-7524030953",
+    "limitacion": "Sin cambios al banco ni certificación integral."
+  },
+  "cotejoAEPD20261208": {
+    "alcance": "Manual §9 y ficha: LO 3/2018 arts. 44–49 y RGPD arts. 57–58.",
+    "fuentes": [
+      "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a4-6",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa"
+    ],
+    "observacion": "Banco intacto; no se certifica el resto del tema."
   }
 }

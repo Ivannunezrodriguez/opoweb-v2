@@ -135,7 +135,7 @@ Cuando se han cumplido en plazo las obligaciones de liquidación, el ingreso pos
 - recargo del **10 %** si se abona dentro del primer mes natural siguiente al vencimiento;
 - recargo del **20 %** si se abona a partir del segundo mes natural siguiente.
 
-Si no se cumplen en plazo las obligaciones de liquidación, se aplican los recargos previstos legalmente, que pueden alcanzar el **20 %** o el **35 %** según el momento del pago y la existencia de reclamación o acta.
+Si no se cumplen en plazo las obligaciones de liquidación del art. 29.1 y 2 LGSS, se aplica el **20 %** si se paga antes de vencer el plazo de ingreso fijado en la reclamación de deuda o acta de liquidación, y el **35 %** si se paga a partir de su vencimiento ([art. 30.1.b LGSS](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a30)).
 
 > ⚠️ **¡Foco Examen!:** No debe confundirse presentar la liquidación con pagar. El porcentaje depende tanto del retraso como del cumplimiento de las obligaciones de liquidación.
 

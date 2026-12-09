@@ -93,7 +93,7 @@ Las deudas tributarias que se encuentren en periodo voluntario o ejecutivo puede
 
 La solicitud presentada en periodo voluntario:
 
-- impide el inicio del periodo ejecutivo mientras se tramita;
+- por regla general, impide el inicio del periodo ejecutivo mientras se tramita, con la excepción del art. 161.2 descrita en el §8;
 - no impide el devengo del **interés de demora**;
 - debe identificar la deuda y justificar la dificultad transitoria de tesorería.
 
@@ -101,7 +101,7 @@ La solicitud presentada en periodo voluntario:
 
 Puede presentarse hasta que se notifique el acuerdo de enajenación de los bienes embargados.
 
-Durante su tramitación, la Administración puede iniciar o continuar el procedimiento de apremio, aunque debe suspender la enajenación de bienes hasta la resolución cuando proceda conforme a la ley.
+Durante su tramitación, la Administración puede iniciar o continuar el procedimiento de apremio, pero debe suspender **las actuaciones de enajenación de los bienes embargados** hasta que se **notifique** la resolución denegatoria (art. 65.5 LGT). No se suspende por esa sola solicitud todo el apremio.
 
 ### 5.3. Deudas no aplazables
 
@@ -117,6 +117,8 @@ Pueden admitirse, según los casos:
 - certificado de seguro de caución;
 - hipoteca, prenda u otras garantías suficientes;
 - dispensa total o parcial cuando concurran los requisitos legales.
+
+Si la **totalidad** de la deuda queda garantizada mediante aval solidario de entidad de crédito o sociedad de garantía recíproca, o con certificado de seguro de caución, el interés exigible pasa a ser el **interés legal** hasta el ingreso (art. 65.4).
 
 > ⚠️ **¡Foco Examen!:** La solicitud en voluntaria impide el inicio del ejecutivo, pero **no paraliza el interés de demora**.
 
@@ -138,9 +140,7 @@ La solicitud en periodo voluntario impide el inicio del periodo ejecutivo por el
 
 ### 6.2. Compensación de oficio
 
-La Administración puede compensar de oficio deudas en periodo ejecutivo con créditos reconocidos a favor del deudor.
-
-También puede operar en otros supuestos expresamente previstos por la ley.
+La Administración **compensará de oficio** las deudas en periodo ejecutivo cuando concurran los requisitos y exista crédito reconocido a favor del obligado. El art. 73.1 también prevé compensación de oficio en voluntaria: cantidades a ingresar y devolver del mismo procedimiento de comprobación limitada o inspección, nueva liquidación por anulación de la anterior en los términos del art. 26.5, o ejecución de resoluciones en los supuestos de los arts. 225.3 y 239.7.
 
 > ⚠️ **¡Foco Examen!:** La compensación exige un crédito reconocido a favor del obligado; no basta una mera expectativa de cobro.
 
@@ -177,7 +177,7 @@ El periodo ejecutivo comienza:
 - para deudas liquidadas por la Administración, el día siguiente al vencimiento del plazo voluntario;
 - para deudas a ingresar mediante autoliquidación presentada sin ingreso, el día siguiente a la finalización del plazo legal o, si se presentó fuera de plazo, al día siguiente de la presentación.
 
-La presentación de una solicitud de aplazamiento, fraccionamiento o compensación en periodo voluntario impide el inicio del periodo ejecutivo mientras se tramita, en los términos legales.
+La presentación de una solicitud de aplazamiento, fraccionamiento o compensación en periodo voluntario impide el inicio del periodo ejecutivo mientras se tramita, por regla general. Según el **art. 161.2**, si ya se denegó una solicitud previa en voluntaria para **la misma deuda** y transcurrió sin ingreso el nuevo plazo concedido, otra solicitud no impide que se inicie el ejecutivo. Si se recurre o reclama **en tiempo y forma contra una sanción**, el ejecutivo no empieza hasta que sea firme en vía administrativa y termine el plazo de ingreso voluntario.
 
 ## 9. Recargos del periodo ejecutivo
 
@@ -195,7 +195,7 @@ El recargo de apremio ordinario es compatible con los intereses de demora y con 
 
 ## 10. Procedimiento de apremio
 
-El procedimiento de apremio es exclusivamente administrativo y se inicia mediante la **providencia de apremio**.
+El procedimiento de apremio es exclusivamente administrativo y se inicia mediante la **notificación de la providencia de apremio** (art. 167.1).
 
 La providencia:
 
@@ -232,7 +232,7 @@ Debe respetarse el principio de proporcionalidad y las reglas legales de prelaci
 
 Son inembargables los bienes y derechos declarados como tales por las leyes.
 
-La diligencia de embargo puede impugnarse únicamente por los motivos tasados legalmente.
+Contra la diligencia solo caben los motivos del **art. 170.3**: extinción de deuda o prescripción, falta de **notificación de la providencia** de apremio, incumplimiento de las normas legales del embargo o suspensión de la recaudación. Contra la **providencia**, en cambio, un motivo propio es la falta de notificación de la **liquidación** (véase §14.2).
 
 ## 12. Enajenación y terminación del apremio
 
@@ -281,7 +281,7 @@ La interposición no suspende por sí sola la ejecución.
 Contra la providencia de apremio solo son admisibles motivos tasados, entre ellos:
 
 - extinción total de la deuda o prescripción;
-- solicitud de aplazamiento, fraccionamiento o compensación en periodo voluntario;
+- solicitud de aplazamiento, fraccionamiento o compensación en periodo voluntario, u otras causas de suspensión del procedimiento de recaudación;
 - falta de notificación de la liquidación;
 - anulación de la liquidación;
 - error u omisión que impida identificar al deudor o la deuda.
@@ -360,7 +360,7 @@ RECAUDACIÓN TRIBUTARIA LOCAL
 | **Intereses de demora devengados desde el inicio del ejecutivo** | Compatibles con **recargo ordinario 20 %**, pero no con **ejecutivo 5 %** ni **reducido 10 %** | **LGT 28.5** |
 | **Concurrencia de recargos** | Los **tres recargos son incompatibles entre sí** | **LGT 28.1** |
 | **Solicitud de aplazamiento en voluntaria** | Impide inicio del **período ejecutivo** mientras se tramita, **sin excluir intereses** | **LGT 65.5** |
-| **Solicitud en ejecutivo** | Se admite conforme a **LGT 65** y requisitos; la Administración puede continuar el procedimiento hasta la **enajenación**, con particularidades | **LGT 65.5** |
+| **Solicitud en ejecutivo** | El apremio puede empezar o continuar, pero se suspenden las actuaciones de **enajenación** hasta notificar la denegación | **LGT 65.5** |
 | **Compensación de oficio** | La Administración **compensará de oficio** las deudas en **período ejecutivo**, conforme al crédito disponible | **LGT 73.1** |
 | **Fuerza de providencia de apremio** | Título con **misma fuerza ejecutiva que sentencia judicial** respecto a bienes/derechos | **LGT 167.2** |
 | **Pago de providencia notificada días 1–15** | Hasta **20 del mismo mes** o hábil posterior | **LGT 62.5.a** |
