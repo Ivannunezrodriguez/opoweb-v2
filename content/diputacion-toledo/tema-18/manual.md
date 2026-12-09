@@ -1,6 +1,7 @@
 # Tema 18 · Ley 4/2011 de Empleo Público de Castilla-La Mancha
 
-> **Epígrafe oficial:** Ley 4/2011, de 10 de marzo, de empleo público de Castilla-La Mancha: carrera profesional, provisión de puestos de trabajo y movilidad. Derechos y deberes. Situaciones administrativas.
+> **Epígrafe oficial:** Ley 4/2011, de 10 de marzo, de empleo público de Castilla-La Mancha: Derechos y deberes. Situaciones administrativas.
+> [BOP Toledo 118/2026, anexo VII, p. 24](<https://www.diputoledo.es/global/ver-pdf/37527#page=24>). **Para el examen, empieza en el §7.** Los §§1–6 y 12–13 se conservan como material complementario e histórico en lo relativo a carrera, provisión, movilidad y evaluación; esas materias no se enumeran como epígrafes del T18.
 
 ## 1. Carrera profesional
 
@@ -101,13 +102,14 @@ Las Administraciones públicas de Castilla-La Mancha deben facilitar la movilida
 
 ## 7. Derechos del personal empleado público
 
-Los derechos se dividen en individuales e individuales ejercidos colectivamente.
+La [Ley 4/2011](https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a9-8) distingue los derechos individuales (art. 96) de los individuales que se ejercen colectivamente (art. 97). El título VIII también regula seguridad y salud (art. 98), jornada, permisos y vacaciones (arts. 100–108), deberes (arts. 109–110) y formación (arts. 111–112).
 
 ### 7.1. Derechos individuales
 
 Entre otros:
 
-- desempeño efectivo de funciones;
+- inamovilidad en la condición de personal funcionario de carrera, no en un puesto concreto;
+- desempeño efectivo de funciones y derecho a conocer las tareas asignadas;
 - progresión profesional y promoción interna;
 - retribuciones e indemnizaciones;
 - formación continua;
@@ -130,7 +132,7 @@ Entre otros:
 
 ## 8. Deberes y código de conducta
 
-El personal debe actuar con objetividad, integridad, neutralidad, responsabilidad, imparcialidad, confidencialidad, dedicación al servicio público, transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez y respeto a la igualdad.
+Según el art. 110, no hay deber general de residir en la localidad de trabajo, salvo necesidad justificada del servicio. El art. 109 remite a los principios y reglas del Estatuto Básico del Empleado Público (arts. 52–54 del TREBEP). Además, el art. 112 de la Ley 4/2011 obliga a asistir a las actividades formativas programadas como obligatorias. El personal debe actuar con objetividad, integridad, neutralidad, responsabilidad, imparcialidad, confidencialidad, dedicación al servicio público, transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez y respeto a la igualdad.
 
 Deberes esenciales:
 
@@ -148,15 +150,18 @@ Deberes esenciales:
 
 ## 9. Situaciones administrativas
 
-Las principales situaciones del personal funcionario de carrera son:
+El [art. 113](https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-25) enumera **11 situaciones** para el personal funcionario de carrera:
 
 | Situación | Idea esencial |
 |---|---|
 | Servicio activo | Desempeño ordinario de un puesto o situación asimilada |
 | Servicios especiales | Ejercicio de cargos o funciones públicas relevantes legalmente enumeradas |
 | Servicio en otras Administraciones públicas | Destino efectivo en otra Administración |
+| Expectativa de destino | Fase previa a la excedencia forzosa cuando no se obtiene puesto en los casos del art. 117 |
+| Excedencia forzosa | Fin del plazo máximo de expectativa o incumplimiento de sus obligaciones |
+| Excedencia voluntaria por prestación de servicios en el sector público | Actividad en otro cuerpo o escala como funcionario de carrera, o como laboral fijo del sector público, salvo compatibilidad (art. 121) |
 | Excedencia voluntaria por interés particular | Separación temporal voluntaria, sujeta a requisitos |
-| Excedencia por agrupación familiar | Por destino del cónyuge en otra localidad |
+| Excedencia por agrupación familiar | Por destino definitivo del cónyuge o pareja de hecho en otra localidad, en los términos del art. 123 |
 | Excedencia por cuidado de familiares | Protección de hijos o familiares dependientes |
 | Excedencia por violencia de género | Protección de funcionarias víctimas |
 | Suspensión de funciones | Privación temporal del ejercicio, provisional o firme |
@@ -171,22 +176,37 @@ Quien pasa a servicios especiales conserva la condición de personal funcionario
 
 ### 9.3. Excedencia por cuidado de familiares
 
-Puede reconocerse para atender al cuidado de cada hijo o de un familiar que no pueda valerse por sí mismo y no desempeñe actividad retribuida, dentro de los límites y condiciones legales.
+El art. 119 prevé hasta **tres años** por cada hijo o hija o para cuidar a un familiar a cargo hasta el **segundo grado**, que no pueda valerse por sí mismo y no trabaje de forma retribuida. Se reserva la **plaza durante todo el período**. Si dos personas generan el derecho por la misma persona causante, puede limitarse el disfrute simultáneo por razones justificadas del servicio.
 
 ### 9.4. Suspensión de funciones
 
 - **Provisional:** medida cautelar durante un procedimiento penal o disciplinario.
 - **Firme:** consecuencia de sentencia penal o sanción disciplinaria.
 
-La suspensión firme priva temporalmente del ejercicio de funciones y de los derechos inherentes al puesto durante el tiempo de cumplimiento.
+El art. 125 distingue tres supuestos: la firme conlleva pérdida del puesto si **supera seis meses**; la provisional judicial no lo hace aunque exceda ese plazo; la provisional disciplinaria sí lo hace si supera los seis meses por paralización imputable a la persona interesada. Durante la provisional se perciben las retribuciones básicas y, si corresponden, las prestaciones familiares por hijo a cargo.
 
 > ⚠️ **¡Foco Examen!:** La suspensión provisional es cautelar; la suspensión firme es una consecuencia definitiva de sentencia o sanción.
 
+### 9.5. Expectativa de destino y excedencia forzosa
+
+- **Expectativa (art. 117):** máximo de **un año**. Retribuciones básicas, complemento de carrera y **50 % del complemento** del último puesto definitivo. Se deben aceptar las ofertas previstas, participar en los concursos correspondientes de la provincia de destino y asistir a la formación adecuada.
+- **Forzosa (art. 118):** se llega por agotar el año o incumplir las obligaciones de la expectativa. Da derecho a las retribuciones básicas y computa para trienios. Incumplir sus propias obligaciones provoca el pase a interés particular.
+
+### 9.6. Otras excedencias: diferencias de examen
+
+- **Violencia de género (art. 120):** no requiere servicios previos ni permanencia mínima. Reserva de plaza los **seis primeros meses**, prorrogable de tres en tres hasta **dieciocho** si lo exigen las actuaciones judiciales. Retribuciones íntegras al menos los **dos primeros meses**.
+- **Servicios en el sector público (art. 121):** otro cuerpo o escala como personal funcionario de carrera o empleo como laboral fijo en una entidad del sector público, salvo compatibilidad autorizada.
+- **Interés particular (art. 122):** regla general de **tres años** de servicios efectivos inmediatamente anteriores y duración mínima de **un año continuado**, con excepciones. Su concesión depende de las necesidades motivadas del servicio; no cabe con expediente disciplinario abierto o sanción pendiente.
+- **Agrupación familiar (art. 123):** no exige los tres años de servicios. El cónyuge o pareja de hecho ha de residir en otra localidad por un puesto definitivo en los términos legales.
+- **Efectos comunes de los arts. 121–123 (art. 124):** sin reserva de plaza, retribuciones ni cómputo general del tiempo; al reingresar se computan para trienios los servicios en el sector público, con excepción de los prestados en sociedades mercantiles o fundaciones.
+
 ## 10. Reingreso al servicio activo
 
-El reingreso se produce conforme al procedimiento previsto para cada situación. Puede efectuarse mediante participación en convocatorias de provisión o mediante adscripción provisional cuando así proceda.
+El art. 126 distingue entre reingreso con derecho a reserva de plaza y sin reserva. Sin reserva, la vía ordinaria pasa por concurso o libre designación. También es posible la adscripción provisional (art. 76), si lo permiten las necesidades del servicio y se cumplen los requisitos del puesto.
 
 ## 11. Esquema final
+
+**Prioridad del Anexo VII:** derechos individuales (96), colectivos (97), deberes (109–110, 112) y situaciones administrativas (113–126). El esquema de carrera y provisión que sigue es complementario.
 
 ```text
 CARRERA

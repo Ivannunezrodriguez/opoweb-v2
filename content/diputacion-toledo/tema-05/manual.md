@@ -148,7 +148,7 @@ Cada Administración dispone de un registro electrónico general. Los documentos
 
 Los registros electrónicos permiten presentar documentos **todos los días del año durante las veinticuatro horas**.
 
-La presentación en día inhábil se entiende realizada en la primera hora del primer día hábil siguiente, salvo que una norma permita expresamente la recepción en día inhábil.
+Para el cumplimiento por los interesados de plazos fijados en días hábiles, la presentación electrónica en día inhábil se atribuye a la primera hora del siguiente día hábil, salvo que una norma permita expresamente la recepción en inhábil (**art. 31.2.b**).
 
 La Administración debe emitir automáticamente recibo con copia autenticada, fecha y hora, número de entrada y, cuando proceda, relación de documentos acompañados.
 
@@ -381,6 +381,6 @@ Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565 . Auditoría parci
 
 El **registro electrónico** se rige por **el calendario de la sede** (**art. 31.3**) y **no** por la regla de concurrencia de calendarios entre domicilio y sede del **art. 30.6**. La ampliación del **art. 32** de un plazo de trámite **no equivale** a la del **art. 23**, que afecta al plazo máximo para resolver y requiere requisitos especiales.
 
-> ⚠️ **¡Foco Examen!:** Tres datos distintos: **3 meses** supletorios para resolver, **6 meses** como máximo general de la norma que fija el plazo, y **24 horas** de disponibilidad del registro electrónico. Presentar en inhábil **no invalida** el documento: desplaza su fecha de cómputo conforme al **art. 31.2.b**.
+> ⚠️ **¡Foco Examen!:** Tres datos distintos: **3 meses** supletorios para resolver, **6 meses** como máximo general de la norma que fija el plazo, y **24 horas** de disponibilidad del registro electrónico. Presentar en inhábil **no invalida** el documento: a efectos de los plazos del interesado fijados en días hábiles, se aplica el **art. 31.2.b**.
 
 **Fuentes:** [**Ley 39/2015, arts. 21, 23, 24, 30–33**](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565); consolidado con última modificación publicada **06/11/2024**.

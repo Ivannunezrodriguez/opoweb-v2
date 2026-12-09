@@ -945,26 +945,28 @@
           }
         },
         {
-          "id": "DIP-SIM-005-Q03",
+          "id": "DIP-SIM-005-Q03-T18A",
           "tema": 18,
-          "pregunta": "¿En qué consiste la carrera horizontal?",
+          "pregunta": "En la excedencia por cuidado de familiares de la Ley 4/2011, ¿durante cuánto tiempo se reserva la plaza desempeñada?",
           "opciones": [
-            "Ascender necesariamente de cuerpo",
-            "Ocupar provisionalmente una plaza",
-            "Un tipo de oposición de libre designación",
-            "Progresar sin necesidad de cambiar de puesto"
+            "Durante los seis primeros meses",
+            "Solo durante el primer año",
+            "No existe derecho a reserva de plaza",
+            "Durante todo el período en esa situación"
           ],
           "correcta": 3,
-          "justificacion": "La carrera horizontal permite progresar de grado, categoría o escalón sin cambio necesario de puesto.",
-          "trampa": "Distinguir carrera horizontal de promoción interna vertical.",
+          "justificacion": "El artículo 119.5 garantiza la reserva de la plaza durante todo el período de excedencia por cuidado de familiares.",
+          "trampa": "La regla regional se pregunta para esta situación concreta, no para cualquier excedencia.",
           "referencia": "content/diputacion-toledo/tema-18/manual.md",
-          "normaClave": "TRLEBEP art. 16",
+          "normaClave": "Ley 4/2011 art. 119.5",
           "fuenteNormativa": {
-            "name": "RDL 5/2015, TREBEP",
-            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
-            "article": "art. 16.3.a",
+            "name": "Ley 4/2011 del Empleo Público de Castilla-La Mancha",
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752",
+            "article": "art. 119.5",
             "estado": "REFERENCIA_CONTRASTADA_NO_AUDITORIA_INTEGRAL"
-          }
+          },
+          "origenId": "DIP-T18-29",
+          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 119 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-31"
         },
         {
           "id": "DIP-SIM-005-Q04",
@@ -1671,27 +1673,28 @@
           "origenId": "DIP-SIM-004-Q10"
         },
         {
-          "id": "DIP-SIM-006-Q24",
+          "id": "DIP-SIM-006-Q24-T18A",
           "tema": 18,
-          "pregunta": "¿En qué consiste la carrera horizontal?",
+          "pregunta": "En la excedencia por cuidado de familiares de la Ley 4/2011, ¿durante cuánto tiempo se reserva la plaza desempeñada?",
           "opciones": [
-            "Ascender necesariamente de cuerpo",
-            "Ocupar provisionalmente una plaza",
-            "Un tipo de oposición de libre designación",
-            "Progresar sin necesidad de cambiar de puesto"
+            "Durante los seis primeros meses",
+            "Solo durante el primer año",
+            "No existe derecho a reserva de plaza",
+            "Durante todo el período en esa situación"
           ],
           "correcta": 3,
-          "justificacion": "La carrera horizontal permite progresar de grado, categoría o escalón sin cambio necesario de puesto.",
-          "trampa": "Distinguir carrera horizontal de promoción interna vertical.",
+          "justificacion": "El artículo 119.5 garantiza la reserva de la plaza durante todo el período de excedencia por cuidado de familiares.",
+          "trampa": "La regla regional se pregunta para esta situación concreta, no para cualquier excedencia.",
           "referencia": "content/diputacion-toledo/tema-18/manual.md",
-          "normaClave": "TRLEBEP art. 16",
+          "normaClave": "Ley 4/2011 art. 119.5",
           "fuenteNormativa": {
-            "name": "RDL 5/2015, TREBEP",
-            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
-            "article": "art. 16.3.a",
+            "name": "Ley 4/2011 del Empleo Público de Castilla-La Mancha",
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752",
+            "article": "art. 119.5",
             "estado": "REFERENCIA_CONTRASTADA_NO_AUDITORIA_INTEGRAL"
           },
-          "origenId": "DIP-SIM-005-Q03"
+          "origenId": "DIP-SIM-005-Q03-T18A",
+          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 119 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-31"
         },
         {
           "id": "DIP-SIM-006-Q25",
@@ -2298,7 +2301,7 @@
           ],
           "correcta": 3,
           "justificacion": "La solicitud de alta debe presentarse antes del inicio de la prestación de servicios.",
-          "trampa": "El plazo de 3 días naturales corresponde, con carácter general, a la baja y a la variación de datos.",
+          "trampa": "No confundir el alta, que se solicita antes de comenzar a trabajar, con la baja o la variación, cuyo plazo general es de 6 días naturales desde el cese o el cambio.",
           "referencia": "content/diputacion-toledo/tema-21/manual.md",
           "respuestaLiteral": "Antes del inicio de la prestación de servicios",
           "tema": 21,
@@ -2973,7 +2976,7 @@
             "Inicia automáticamente el apremio"
           ],
           "correcta": 2,
-          "justificacion": "La solicitud de aplazamiento o fraccionamiento en período voluntario impide iniciar el período ejecutivo, pero no el devengo de intereses de demora, conforme al artículo 65.5 LGT, sin perjuicio de las excepciones legales.",
+          "justificacion": "Como regla general, la solicitud en voluntaria impide iniciar el período ejecutivo mientras se tramita, pero no evita los intereses (art. 65.5 LGT). Si ya se denegó una solicitud en voluntaria por la misma deuda y no se pagó en el nuevo plazo, una nueva solicitud no impide el inicio del ejecutivo (art. 161.2).",
           "trampa": "Impedir temporalmente el inicio del periodo ejecutivo no equivale a condonar los intereses de demora.",
           "referencia": "content/diputacion-toledo/tema-26/manual.md",
           "origenId": "DIP-T26-004",
@@ -3354,21 +3357,21 @@
           "referenciaOriginal": "Constitución Española, art. 141 · https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a141"
         },
         {
-          "id": "DIP-SIM-008-Q05",
+          "id": "DIP-SIM-008-Q05-T18A",
           "tema": 18,
-          "pregunta": "La carrera horizontal consiste en:",
+          "pregunta": "¿A qué se refiere la inamovilidad que la Ley 4/2011 reconoce como derecho individual?",
           "opciones": [
-            "Progresar de tramo sin cambiar de puesto",
-            "Ascender a un subgrupo superior",
-            "Acceder a otro cuerpo del mismo subgrupo",
-            "Obtener un puesto por libre designación"
+            "A la condición de personal funcionario de carrera",
+            "A conservar indefinidamente cualquier puesto",
+            "A no cambiar nunca de horario",
+            "A la condición de personal interino"
           ],
           "correcta": 0,
-          "justificacion": "La carrera horizontal permite progresar de tramo sin necesidad de cambiar de puesto de trabajo.",
-          "trampa": "No debe confundirse con la promoción interna horizontal, que permite acceder a otro cuerpo o escala del mismo subgrupo o grupo.",
+          "justificacion": "La inamovilidad se predica de la condición de funcionario de carrera; no garantiza conservar siempre un puesto concreto.",
+          "trampa": "Distingue condición funcionarial de puesto.",
           "referencia": "content/diputacion-toledo/tema-18/manual.md",
-          "origenId": "DIP-T18-002",
-          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 62 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a62"
+          "origenId": "DIP-T18-21",
+          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 96 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a9-8"
         },
         {
           "id": "DIP-SIM-008-Q06",
@@ -3490,21 +3493,21 @@
           "referenciaOriginal": "Constitución Española, art. 141 · https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a141"
         },
         {
-          "id": "DIP-SIM-008-Q13",
+          "id": "DIP-SIM-008-Q13-T18A",
           "tema": 18,
-          "pregunta": "La libre designación:",
+          "pregunta": "¿Qué derecho reconoce la Ley 4/2011 al personal especialmente sensible a los riesgos del trabajo para hacer efectiva su protección?",
           "opciones": [
-            "No requiere convocatoria",
-            "Solo puede utilizarse para personal laboral",
-            "Es siempre temporal",
-            "Exige convocatoria pública"
+            "Solo un reconocimiento médico anual",
+            "Únicamente reducción de jornada sin más medidas",
+            "Pase obligatorio a excedencia voluntaria",
+            "Adaptación del puesto y, en su caso, cambio de puesto"
           ],
           "correcta": 3,
-          "justificacion": "La libre designación exige convocatoria pública, cumplimiento de los requisitos del puesto y resolución por el órgano competente.",
-          "trampa": "La expresión libre designación no elimina la publicidad ni los requisitos del procedimiento.",
+          "justificacion": "El artículo 98.2 prevé la adaptación y, en su caso, el cambio de puesto para proteger al personal especialmente sensible.",
+          "trampa": "La adaptación no equivale automáticamente a cambio de puesto.",
           "referencia": "content/diputacion-toledo/tema-18/manual.md",
-          "origenId": "DIP-T18-004",
-          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 70 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a70"
+          "origenId": "DIP-T18-22",
+          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 98 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a9-10"
         },
         {
           "id": "DIP-SIM-008-Q14",
@@ -3711,21 +3714,21 @@
           "referenciaOriginal": "Constitución Española, art. 137 · https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137"
         },
         {
-          "id": "DIP-SIM-008-Q26",
+          "id": "DIP-SIM-008-Q26-T18A",
           "tema": 18,
-          "pregunta": "¿Cuál es el procedimiento normal de provisión de puestos de trabajo del personal funcionario de carrera?",
+          "pregunta": "¿Cuándo puede exigirse residir en la localidad en la que se trabaja según la Ley 4/2011?",
           "opciones": [
-            "La libre designación",
-            "La comisión de servicios",
-            "El concurso",
-            "La adscripción provisional"
+            "Siempre al personal de carrera",
+            "Si el empleado vive en otra provincia, sin necesidad de motivación",
+            "Cuando la obligación sea necesaria por razones de servicio debidamente justificadas",
+            "Nunca, ni siquiera por razones de servicio"
           ],
           "correcta": 2,
-          "justificacion": "El artículo 67 de la Ley 4/2011 establece que el concurso es el procedimiento normal de provisión de puestos de trabajo del personal funcionario de carrera.",
-          "trampa": "La libre designación también es una forma ordinaria de provisión, pero el procedimiento normal es el concurso.",
+          "justificacion": "El artículo 110 establece la libertad de residencia como regla y admite la excepción justificada de necesidad del servicio.",
+          "trampa": "Vivir fuera no exime de cumplir jornada y horario.",
           "referencia": "content/diputacion-toledo/tema-18/manual.md",
-          "origenId": "DIP-T18-001",
-          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 67 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a67"
+          "origenId": "DIP-T18-23",
+          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 110 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-22"
         },
         {
           "id": "DIP-SIM-008-Q27",
@@ -3847,21 +3850,21 @@
           "referenciaOriginal": "Constitución Española, art. 140 · https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a140"
         },
         {
-          "id": "DIP-SIM-008-Q34",
+          "id": "DIP-SIM-008-Q34-T18A",
           "tema": 18,
-          "pregunta": "¿Qué principios rigen la provisión de puestos reservados a personal funcionario de carrera?",
+          "pregunta": "¿Qué debe hacer el personal empleado público si se programa como obligatoria una actividad formativa adecuada a las tareas del puesto?",
           "opciones": [
-            "Jerarquía, confianza y antigüedad",
-            "Eficacia, economía y descentralización",
-            "Igualdad, mérito, capacidad y publicidad",
-            "Antigüedad y libre apreciación"
+            "Asistir solo si ha solicitado ascenso",
+            "Elegir si asiste, pues toda formación es voluntaria",
+            "Asistir a la actividad",
+            "Abonar la actividad antes de asistir"
           ],
           "correcta": 2,
-          "justificacion": "La provisión de puestos reservados a personal funcionario de carrera debe respetar los principios de igualdad, mérito, capacidad y publicidad.",
-          "trampa": "La antigüedad puede valorarse como mérito, pero no sustituye los principios legales de provisión.",
+          "justificacion": "El artículo 112 configura la asistencia a las actividades formativas programadas como obligatorias como un deber.",
+          "trampa": "Que formarse sea un derecho no impide que existan actividades de asistencia obligatoria.",
           "referencia": "content/diputacion-toledo/tema-18/manual.md",
-          "origenId": "DIP-T18-003",
-          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 67 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a67"
+          "origenId": "DIP-T18-24",
+          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 112 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-24"
         },
         {
           "id": "DIP-SIM-008-Q35",
@@ -3983,21 +3986,21 @@
           "referenciaOriginal": "Ley 7/1985 LRBRL, art. 11 · https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a11"
         },
         {
-          "id": "DIP-SIM-008-Q42",
+          "id": "DIP-SIM-008-Q42-T18A",
           "tema": 18,
-          "pregunta": "¿Cuál de las siguientes figuras tiene carácter típicamente temporal?",
+          "pregunta": "Un funcionario de carrera está disfrutando de vacaciones. ¿En qué situación administrativa permanece según la Ley 4/2011?",
           "opciones": [
-            "Concurso",
-            "Carrera horizontal",
-            "Comisión de servicios",
-            "Promoción interna vertical"
+            "Servicios especiales",
+            "Expectativa de destino",
+            "Servicio activo",
+            "Excedencia voluntaria"
           ],
           "correcta": 2,
-          "justificacion": "La comisión de servicios es una forma temporal de provisión utilizada para cubrir provisionalmente un puesto por necesidades del servicio.",
-          "trampa": "La adscripción provisional también carece de carácter definitivo, pero la comisión de servicios es la figura temporal más directa entre las opciones.",
+          "justificacion": "El artículo 114.3 mantiene el servicio activo durante el disfrute de vacaciones y permisos, con los derechos correspondientes.",
+          "trampa": "No confundas ausencia temporal del puesto con cambio de situación.",
           "referencia": "content/diputacion-toledo/tema-18/manual.md",
-          "origenId": "DIP-T18-005",
-          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 67 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a67"
+          "origenId": "DIP-T18-25",
+          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 114 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-26"
         },
         {
           "id": "DIP-SIM-008-Q43",
@@ -7519,7 +7522,7 @@
             "La subasta"
           ],
           "correcta": 2,
-          "justificacion": "El procedimiento de apremio es exclusivamente administrativo y se inicia mediante la providencia de apremio.",
+          "justificacion": "El apremio es exclusivamente administrativo y empieza con la notificación de la providencia al obligado, no con su mera emisión (art. 167.1 LGT).",
           "trampa": "El periodo ejecutivo puede haber comenzado antes; periodo ejecutivo y procedimiento de apremio no son conceptos idénticos.",
           "referencia": "content/diputacion-toledo/tema-26/manual.md",
           "respuestaLiteral": "La providencia de apremio",
@@ -8277,22 +8280,22 @@
           "referenciaOriginal": "Ley 7/1985 LRBRL, art. 20 · https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a20"
         },
         {
-          "id": "DIP-SIM-013-Q03",
-          "pregunta": "La evaluación del desempeño puede producir efectos en:",
+          "id": "DIP-SIM-013-Q03-T18A",
+          "pregunta": "¿Cuál es el período máximo de permanencia en expectativa de destino en Castilla-La Mancha?",
           "opciones": [
-            "Carrera, formación, provisión y determinadas retribuciones",
-            "Únicamente la antigüedad",
-            "Solo el régimen disciplinario",
-            "Solo la jornada"
+            "Un año",
+            "Seis meses",
+            "Dos años",
+            "Tres años"
           ],
           "correcta": 0,
-          "justificacion": "La evaluación del desempeño puede producir efectos en la carrera horizontal, la formación, la provisión de puestos y determinadas retribuciones complementarias.",
-          "trampa": "La evaluación del desempeño no es una sanción disciplinaria.",
+          "justificacion": "Al cumplirse un año el funcionario pasa de expectativa de destino a excedencia forzosa.",
+          "trampa": "Un año es el máximo, no el mínimo.",
           "referencia": "content/diputacion-toledo/tema-18/manual.md",
-          "respuestaLiteral": "Carrera, formación, provisión y determinadas retribuciones",
+          "respuestaLiteral": "Un año",
           "tema": 18,
-          "origenId": "DIP-T18-006",
-          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 66 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a66"
+          "origenId": "DIP-T18-26",
+          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 117 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-29"
         },
         {
           "id": "DIP-SIM-013-Q04",
@@ -8817,22 +8820,22 @@
           "referenciaOriginal": "TRLRHL RDL 2/2004, art. 169 · https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a169"
         },
         {
-          "id": "DIP-SIM-013-Q33",
-          "pregunta": "La movilidad por violencia de género debe garantizar especialmente:",
+          "id": "DIP-SIM-013-Q33-T18A",
+          "pregunta": "Además de las básicas y el complemento de carrera, ¿qué parte del complemento del último puesto definitivo se percibe en expectativa de destino?",
           "opciones": [
-            "La publicidad del nuevo destino",
-            "La libre designación del puesto",
-            "La intimidad y los datos personales de la víctima",
-            "La pérdida de antigüedad"
+            "El 25 %",
+            "El 75 %",
+            "El 50 %",
+            "El 100 %"
           ],
           "correcta": 2,
-          "justificacion": "La movilidad por violencia de género debe garantizar especialmente la protección de la intimidad y de los datos personales de la víctima.",
-          "trampa": "La protección de la víctima exige confidencialidad, no publicidad de su nuevo destino.",
+          "justificacion": "El artículo 117.2 añade el 50 % del complemento del último puesto obtenido con carácter definitivo.",
+          "trampa": "El 50 % se aplica a ese complemento de puesto, no a todas las retribuciones.",
           "referencia": "content/diputacion-toledo/tema-18/manual.md",
-          "respuestaLiteral": "La intimidad y los datos personales de la víctima",
+          "respuestaLiteral": "El 50 %",
           "tema": 18,
-          "origenId": "DIP-T18-011",
-          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 77 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a77"
+          "origenId": "DIP-T18-27",
+          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 117 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-29"
         },
         {
           "id": "DIP-SIM-013-Q34",
@@ -9033,22 +9036,22 @@
           "referenciaOriginal": "Ley 7/1985 LRBRL, art. 25 · https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a25"
         },
         {
-          "id": "DIP-SIM-013-Q45",
-          "pregunta": "¿Cuál es el periodo mínimo general en el tramo anterior para ascender a otro tramo de carrera horizontal?",
+          "id": "DIP-SIM-013-Q45-T18A",
+          "pregunta": "Un funcionario en expectativa de destino incumple las obligaciones del art. 117.3. ¿A qué situación pasa?",
           "opciones": [
-            "Cuatro años",
-            "Dos años",
-            "Cinco años",
-            "Seis años"
+            "Excedencia forzosa",
+            "Excedencia por agrupación familiar",
+            "Servicios especiales",
+            "Excedencia voluntaria por interés particular directamente"
           ],
           "correcta": 0,
-          "justificacion": "El artículo 64.4 exige un mínimo de **4 años** en el tramo inmediatamente inferior, salvo excepciones expresas.",
-          "trampa": "Distinguir la previsión legal de la implantación efectiva y el carácter temporal o definitivo de la provisión.",
+          "justificacion": "El artículo 118.1 prevé el pase a excedencia forzosa, tanto por incumplir esas obligaciones como por agotar el período máximo de expectativa.",
+          "trampa": "El paso a interés particular corresponde a incumplimientos de las obligaciones de la propia excedencia forzosa.",
           "referencia": "content/diputacion-toledo/tema-18/manual.md",
-          "respuestaLiteral": "Cuatro años",
+          "respuestaLiteral": "Excedencia forzosa",
           "tema": 18,
-          "origenId": "DIP-T18-013",
-          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 64 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a64"
+          "origenId": "DIP-T18-28",
+          "referenciaOriginal": "Ley 4/2011 Empleo Público CLM · art. 118 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-30"
         },
         {
           "id": "DIP-SIM-013-Q46",
@@ -9801,7 +9804,7 @@
         },
         {
           "id": "DIP-SIM-014-Q32",
-          "pregunta": "¿Cuánto dura la suspensión por nacimiento y cuidado de menor para cada progenitor, como regla general del artículo 48.4 ET?",
+          "pregunta": "En un nacimiento del 25 de noviembre de 2026, ¿cuál era la duración general de la suspensión por nacimiento y cuidado de menor para cada progenitor según el artículo 48.4 ET?",
           "opciones": [
             "Dieciséis semanas",
             "Veinte semanas",
@@ -9809,7 +9812,7 @@
             "Doce semanas"
           ],
           "correcta": 2,
-          "justificacion": "El **art. 48.4 ET** establece **19 semanas** para cada progenitor y **32 semanas en monoparentalidad**, con distribución legal.",
+          "justificacion": "Para ese hecho causante se aplica la redacción anterior: **19 semanas** por progenitor (**32** en monoparentalidad). El **RDL 42/2026** eleva la duración a **20/34** para hechos causantes desde el **26/11/2026**; el disfrute de las semanas añadidas se puede solicitar desde el **1/03/2027**. BOE: https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700",
           "trampa": "Distinguir la suspensión del artículo 48.4 ET de los permisos del personal laboral de las Administraciones públicas, sujetos al TREBEP conforme a la disposición adicional 22.ª ET.",
           "referencia": "content/diputacion-toledo/tema-20/manual.md",
           "respuestaLiteral": "Diecinueve semanas",
@@ -11996,5 +11999,64 @@
         }
       ]
     }
-  ]
+  ],
+  "revisionCurricularT18": {
+    "fecha": "2026-12-08",
+    "motivo": "Anexo VII del BOP Toledo 118/2026, CSV 2026.00002934. Carrera horizontal queda como material complementario fuera de los nuevos intentos.",
+    "sustituciones": [
+      {
+        "modeloId": "DIP-SIM-005",
+        "pregunta": {
+          "id": "DIP-SIM-005-Q03",
+          "tema": 18,
+          "pregunta": "¿En qué consiste la carrera horizontal?",
+          "opciones": [
+            "Ascender necesariamente de cuerpo",
+            "Ocupar provisionalmente una plaza",
+            "Un tipo de oposición de libre designación",
+            "Progresar sin necesidad de cambiar de puesto"
+          ],
+          "correcta": 3,
+          "justificacion": "La carrera horizontal permite progresar de grado, categoría o escalón sin cambio necesario de puesto.",
+          "trampa": "Distinguir carrera horizontal de promoción interna vertical.",
+          "referencia": "content/diputacion-toledo/tema-18/manual.md",
+          "normaClave": "TRLEBEP art. 16",
+          "fuenteNormativa": {
+            "name": "RDL 5/2015, TREBEP",
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+            "article": "art. 16.3.a",
+            "estado": "REFERENCIA_CONTRASTADA_NO_AUDITORIA_INTEGRAL"
+          }
+        },
+        "reemplazoId": "DIP-SIM-005-Q03-T18A"
+      },
+      {
+        "modeloId": "DIP-SIM-006",
+        "pregunta": {
+          "id": "DIP-SIM-006-Q24",
+          "tema": 18,
+          "pregunta": "¿En qué consiste la carrera horizontal?",
+          "opciones": [
+            "Ascender necesariamente de cuerpo",
+            "Ocupar provisionalmente una plaza",
+            "Un tipo de oposición de libre designación",
+            "Progresar sin necesidad de cambiar de puesto"
+          ],
+          "correcta": 3,
+          "justificacion": "La carrera horizontal permite progresar de grado, categoría o escalón sin cambio necesario de puesto.",
+          "trampa": "Distinguir carrera horizontal de promoción interna vertical.",
+          "referencia": "content/diputacion-toledo/tema-18/manual.md",
+          "normaClave": "TRLEBEP art. 16",
+          "fuenteNormativa": {
+            "name": "RDL 5/2015, TREBEP",
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+            "article": "art. 16.3.a",
+            "estado": "REFERENCIA_CONTRASTADA_NO_AUDITORIA_INTEGRAL"
+          },
+          "origenId": "DIP-SIM-005-Q03"
+        },
+        "reemplazoId": "DIP-SIM-006-Q24-T18A"
+      }
+    ]
+  }
 }

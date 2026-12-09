@@ -63,14 +63,15 @@
   "datosTest": {
     "ivtmRemolquesNoSujetos": "hasta 750 kg de carga útil",
     "ivtmCoeficienteMaximo": "2",
-    "ivtmBonificacionMaxima": "75 %",
+    "ivtmBonificacionMaxima": "75 % ambiental; 100 % históricos o antigüedad mínima de 25 años (art. 95.6)",
     "ivtmDevengo": "1 de enero",
     "ivtmProrrateo": "trimestres naturales",
     "iivtnuPeriodoMaximo": "20 años",
     "iivtnuTipoMaximo": "30 %",
     "iivtnuOnerosa": "transmitente",
     "iivtnuLucrativa": "adquirente",
-    "tasasServicios": "importe total no superior al coste real o previsible"
+    "tasasServicios": "importe total no superior al coste real o previsible",
+    "iivtnuCoeficientesMaximosDesde": "2026-12-01"
   },
   "controlCalidad": {
     "manualCompleto": true,
@@ -92,5 +93,9 @@
     "estado": "AUDITADO_JURIDICO_PEDAGOGICO",
     "informe": "content/diputacion-toledo/cierre-editorial-28-31-2026-11-05.md",
     "certificacionIntegral": false
+  },
+  "cotejoFocal20261208": {
+    "alcance": "TRLRHL arts. 95.6, 98–99 y RDL 29/2026 art. 10; manual y ficha. No certificación integral.",
+    "fuente": "https://www.boe.es/eli/es/rdl/2026/10/06/29"
   }
 }

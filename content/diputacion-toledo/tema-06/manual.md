@@ -172,7 +172,7 @@ Salvo disposición expresa, los informes son facultativos y no vinculantes.
 
 Deben emitirse, con carácter general, en **10 días**.
 
-Si no se emite en plazo, pueden proseguirse las actuaciones, salvo informe preceptivo determinante para resolver, en cuyo caso puede suspenderse el plazo máximo.
+Si el informe no se emite en plazo, pueden proseguir las actuaciones, sin perjuicio de la responsabilidad por la demora, salvo si el informe es **preceptivo**. En ese caso cabe suspender el plazo máximo de resolución en los términos del **art. 22.1.d** (art. 80.3); el precepto no añade que deba ser «determinante».
 
 ### 7.4. Trámite de audiencia
 

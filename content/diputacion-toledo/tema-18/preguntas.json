@@ -3,6 +3,321 @@
   "estado": "AUDITADO",
   "preguntas": [
     {
+      "id": "DIP-T18-007",
+      "pregunta": "¿Cuál de los siguientes es un derecho de ejercicio colectivo?",
+      "opciones": [
+        "La negociación colectiva",
+        "La formación continua",
+        "La defensa jurídica",
+        "La protección de la salud"
+      ],
+      "correcta": 0,
+      "justificacion": "La negociación colectiva es un derecho individual ejercido colectivamente por el personal empleado público.",
+      "trampa": "La formación continua, la defensa jurídica y la protección de la salud son derechos individuales.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 97 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a97",
+      "respuestaLiteral": "La negociación colectiva"
+    },
+    {
+      "id": "DIP-T18-008",
+      "pregunta": "Ante una orden manifiestamente contraria al ordenamiento jurídico, el personal empleado público:",
+      "opciones": [
+        "Debe obedecerla siempre",
+        "Debe obedecerla si es verbal",
+        "Solo puede negarse con autorización judicial",
+        "No tiene deber de obedecerla"
+      ],
+      "correcta": 3,
+      "justificacion": "El deber de obediencia alcanza las instrucciones y órdenes profesionales legítimas, pero no las manifiestamente contrarias al ordenamiento jurídico.",
+      "trampa": "El principio de jerarquía no ampara el cumplimiento de una orden manifiestamente ilegal.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 100 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a100",
+      "respuestaLiteral": "No tiene deber de obedecerla"
+    },
+    {
+      "id": "DIP-T18-009",
+      "pregunta": "¿Qué situación corresponde al funcionario de carrera que obtiene destino en otra Administración mediante los procedimientos de provisión legalmente previstos?",
+      "opciones": [
+        "Servicios especiales",
+        "Servicio en otras Administraciones públicas",
+        "Excedencia voluntaria",
+        "Suspensión provisional"
+      ],
+      "correcta": 1,
+      "justificacion": "La situación de servicio en otras Administraciones públicas se aplica en los supuestos legalmente previstos, no por cualquier prestación de servicios fuera de la Administración de origen.",
+      "trampa": "Los servicios especiales se reservan para cargos y funciones públicas expresamente enumerados por la ley.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 116 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a116",
+      "respuestaLiteral": "Servicio en otras Administraciones públicas"
+    },
+    {
+      "id": "DIP-T18-010",
+      "pregunta": "La suspensión provisional de funciones tiene naturaleza:",
+      "opciones": [
+        "Retributiva",
+        "Premial",
+        "Cautelar",
+        "Definitiva"
+      ],
+      "correcta": 2,
+      "justificacion": "La suspensión provisional es una medida cautelar que puede adoptarse durante la tramitación de un procedimiento penal o disciplinario.",
+      "trampa": "La suspensión firme deriva de una sentencia penal o de una sanción disciplinaria, mientras que la provisional es cautelar.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 125 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a125",
+      "respuestaLiteral": "Cautelar"
+    },
+    {
+      "id": "DIP-T18-012",
+      "pregunta": "El reingreso al servicio activo puede producirse, cuando legalmente proceda, mediante:",
+      "opciones": [
+        "Adscripción provisional",
+        "Nombramiento eventual",
+        "Contrato menor",
+        "Delegación de firma"
+      ],
+      "correcta": 0,
+      "justificacion": "El reingreso al servicio activo puede producirse mediante participación en convocatorias de provisión o mediante adscripción provisional cuando legalmente proceda.",
+      "trampa": "La adscripción provisional es una técnica de provisión; las demás opciones son figuras ajenas al reingreso del personal funcionario.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 126 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a126",
+      "respuestaLiteral": "Adscripción provisional"
+    },
+    {
+      "id": "DIP-T18-020",
+      "pregunta": "¿Cuál de las siguientes es una situación administrativa expresamente prevista en el art. 113?",
+      "opciones": [
+        "La expectativa de destino",
+        "La sustitución temporal informal",
+        "La baja en padrón",
+        "La admisión provisional a un proceso selectivo"
+      ],
+      "correcta": 0,
+      "justificacion": "El artículo 113 enumera **expectativa de destino** entre las situaciones administrativas.",
+      "trampa": "Distinguir la previsión legal de la implantación efectiva y el carácter temporal o definitivo de la provisión.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 113 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a113",
+      "respuestaLiteral": "La expectativa de destino"
+    },
+    {
+      "id": "DIP-T18-21",
+      "pregunta": "¿A qué se refiere la inamovilidad que la Ley 4/2011 reconoce como derecho individual?",
+      "opciones": [
+        "A conservar indefinidamente cualquier puesto",
+        "A la condición de personal funcionario de carrera",
+        "A no cambiar nunca de horario",
+        "A la condición de personal interino"
+      ],
+      "correcta": 1,
+      "justificacion": "La inamovilidad se predica de la condición de funcionario de carrera; no garantiza conservar siempre un puesto concreto.",
+      "trampa": "Distingue condición funcionarial de puesto.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 96 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a9-8",
+      "respuestaLiteral": "A la condición de personal funcionario de carrera"
+    },
+    {
+      "id": "DIP-T18-22",
+      "pregunta": "¿Qué derecho reconoce la Ley 4/2011 al personal especialmente sensible a los riesgos del trabajo para hacer efectiva su protección?",
+      "opciones": [
+        "Solo un reconocimiento médico anual",
+        "Únicamente reducción de jornada sin más medidas",
+        "Adaptación del puesto y, en su caso, cambio de puesto",
+        "Pase obligatorio a excedencia voluntaria"
+      ],
+      "correcta": 2,
+      "justificacion": "El artículo 98.2 prevé la adaptación y, en su caso, el cambio de puesto para proteger al personal especialmente sensible.",
+      "trampa": "La adaptación no equivale automáticamente a cambio de puesto.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 98 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a9-10",
+      "respuestaLiteral": "Adaptación del puesto y, en su caso, cambio de puesto"
+    },
+    {
+      "id": "DIP-T18-23",
+      "pregunta": "¿Cuándo puede exigirse residir en la localidad en la que se trabaja según la Ley 4/2011?",
+      "opciones": [
+        "Siempre al personal de carrera",
+        "Si el empleado vive en otra provincia, sin necesidad de motivación",
+        "Nunca, ni siquiera por razones de servicio",
+        "Cuando la obligación sea necesaria por razones de servicio debidamente justificadas"
+      ],
+      "correcta": 3,
+      "justificacion": "El artículo 110 establece la libertad de residencia como regla y admite la excepción justificada de necesidad del servicio.",
+      "trampa": "Vivir fuera no exime de cumplir jornada y horario.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 110 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-22",
+      "respuestaLiteral": "Cuando la obligación sea necesaria por razones de servicio debidamente justificadas"
+    },
+    {
+      "id": "DIP-T18-24",
+      "pregunta": "¿Qué debe hacer el personal empleado público si se programa como obligatoria una actividad formativa adecuada a las tareas del puesto?",
+      "opciones": [
+        "Asistir solo si ha solicitado ascenso",
+        "Asistir a la actividad",
+        "Elegir si asiste, pues toda formación es voluntaria",
+        "Abonar la actividad antes de asistir"
+      ],
+      "correcta": 1,
+      "justificacion": "El artículo 112 configura la asistencia a las actividades formativas programadas como obligatorias como un deber.",
+      "trampa": "Que formarse sea un derecho no impide que existan actividades de asistencia obligatoria.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 112 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-24",
+      "respuestaLiteral": "Asistir a la actividad"
+    },
+    {
+      "id": "DIP-T18-25",
+      "pregunta": "Un funcionario de carrera está disfrutando de vacaciones. ¿En qué situación administrativa permanece según la Ley 4/2011?",
+      "opciones": [
+        "Servicios especiales",
+        "Expectativa de destino",
+        "Servicio activo",
+        "Excedencia voluntaria"
+      ],
+      "correcta": 2,
+      "justificacion": "El artículo 114.3 mantiene el servicio activo durante el disfrute de vacaciones y permisos, con los derechos correspondientes.",
+      "trampa": "No confundas ausencia temporal del puesto con cambio de situación.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 114 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-26",
+      "respuestaLiteral": "Servicio activo"
+    },
+    {
+      "id": "DIP-T18-26",
+      "pregunta": "¿Cuál es el período máximo de permanencia en expectativa de destino en Castilla-La Mancha?",
+      "opciones": [
+        "Seis meses",
+        "Dos años",
+        "Tres años",
+        "Un año"
+      ],
+      "correcta": 3,
+      "justificacion": "Al cumplirse un año el funcionario pasa de expectativa de destino a excedencia forzosa.",
+      "trampa": "Un año es el máximo, no el mínimo.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 117 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-29",
+      "respuestaLiteral": "Un año"
+    },
+    {
+      "id": "DIP-T18-27",
+      "pregunta": "Además de las básicas y el complemento de carrera, ¿qué parte del complemento del último puesto definitivo se percibe en expectativa de destino?",
+      "opciones": [
+        "El 50 %",
+        "El 25 %",
+        "El 75 %",
+        "El 100 %"
+      ],
+      "correcta": 0,
+      "justificacion": "El artículo 117.2 añade el 50 % del complemento del último puesto obtenido con carácter definitivo.",
+      "trampa": "El 50 % se aplica a ese complemento de puesto, no a todas las retribuciones.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 117 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-29",
+      "respuestaLiteral": "El 50 %"
+    },
+    {
+      "id": "DIP-T18-28",
+      "pregunta": "Un funcionario en expectativa de destino incumple las obligaciones del art. 117.3. ¿A qué situación pasa?",
+      "opciones": [
+        "Excedencia por agrupación familiar",
+        "Excedencia forzosa",
+        "Servicios especiales",
+        "Excedencia voluntaria por interés particular directamente"
+      ],
+      "correcta": 1,
+      "justificacion": "El artículo 118.1 prevé el pase a excedencia forzosa, tanto por incumplir esas obligaciones como por agotar el período máximo de expectativa.",
+      "trampa": "El paso a interés particular corresponde a incumplimientos de las obligaciones de la propia excedencia forzosa.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 118 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-30",
+      "respuestaLiteral": "Excedencia forzosa"
+    },
+    {
+      "id": "DIP-T18-29",
+      "pregunta": "En la excedencia por cuidado de familiares de la Ley 4/2011, ¿durante cuánto tiempo se reserva la plaza desempeñada?",
+      "opciones": [
+        "Durante los seis primeros meses",
+        "Solo durante el primer año",
+        "Durante todo el período en esa situación",
+        "No existe derecho a reserva de plaza"
+      ],
+      "correcta": 2,
+      "justificacion": "El artículo 119.5 garantiza la reserva de la plaza durante todo el período de excedencia por cuidado de familiares.",
+      "trampa": "La regla regional se pregunta para esta situación concreta, no para cualquier excedencia.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 119 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-31",
+      "respuestaLiteral": "Durante todo el período en esa situación"
+    },
+    {
+      "id": "DIP-T18-30",
+      "pregunta": "¿Cuál es el período inicial de reserva de plaza en la excedencia por violencia de género de la Ley 4/2011?",
+      "opciones": [
+        "Dos meses",
+        "Doce meses",
+        "Dieciocho meses sin prórrogas",
+        "Seis meses"
+      ],
+      "correcta": 3,
+      "justificacion": "Los seis primeros meses pueden prorrogarse de tres en tres hasta dieciocho si las actuaciones judiciales lo exigen.",
+      "trampa": "No confundas la reserva inicial con los dos meses de retribuciones íntegras garantizadas como mínimo.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 120 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-32",
+      "respuestaLiteral": "Seis meses"
+    },
+    {
+      "id": "DIP-T18-31",
+      "pregunta": "Sin autorización de compatibilidad, ¿qué excedencia puede declararse al funcionario de carrera que pasa a trabajar como personal laboral fijo en una entidad del sector público?",
+      "opciones": [
+        "Excedencia voluntaria por prestación de servicios en el sector público",
+        "Excedencia forzosa",
+        "Servicios especiales",
+        "Excedencia por agrupación familiar"
+      ],
+      "correcta": 0,
+      "justificacion": "Ese supuesto se contempla en el artículo 121.1 para el personal funcionario de carrera, salvo que haya obtenido autorización de compatibilidad.",
+      "trampa": "No es la situación de servicio en otras Administraciones obtenida por provisión.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 121 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-33",
+      "respuestaLiteral": "Excedencia voluntaria por prestación de servicios en el sector público"
+    },
+    {
+      "id": "DIP-T18-32",
+      "pregunta": "Como regla general, ¿qué tiempo de servicios efectivos inmediatamente anteriores exige la Ley 4/2011 para solicitar excedencia voluntaria por interés particular?",
+      "opciones": [
+        "Un año",
+        "Tres años",
+        "Dos años",
+        "Cinco años"
+      ],
+      "correcta": 1,
+      "justificacion": "El artículo 122.1 exige tres años de servicios efectivos en cualquier Administración pública inmediatamente anteriores al inicio pretendido.",
+      "trampa": "El mínimo ordinario de permanencia en la excedencia es distinto: un año.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 122 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-34",
+      "respuestaLiteral": "Tres años"
+    },
+    {
+      "id": "DIP-T18-33",
+      "pregunta": "¿Cuál es la regla general de retribución durante la excedencia voluntaria por agrupación familiar?",
+      "opciones": [
+        "Se perciben solo las básicas",
+        "Se perciben básicas y el complemento de carrera",
+        "No se devengan retribuciones",
+        "Se cobra el 50 % del complemento de puesto"
+      ],
+      "correcta": 2,
+      "justificacion": "El artículo 124.1 establece que no se devengan retribuciones durante la situación, igual que en los otros dos supuestos de excedencia voluntaria allí regulados.",
+      "trampa": "No confundas estos efectos con los de expectativa de destino o excedencia forzosa.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 124 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-36",
+      "respuestaLiteral": "No se devengan retribuciones"
+    },
+    {
+      "id": "DIP-T18-34",
+      "pregunta": "¿Una suspensión provisional acordada en un procedimiento judicial conlleva la pérdida del puesto por superar seis meses?",
+      "opciones": [
+        "Sí, del mismo modo que en la suspensión firme",
+        "Sí, salvo si el puesto se obtuvo por concurso",
+        "Depende de que la persona conserve el complemento de carrera",
+        "No, superar ese plazo no determina la pérdida del puesto en este supuesto"
+      ],
+      "correcta": 3,
+      "justificacion": "El artículo 125.3 excluye la pérdida del puesto por duración en la suspensión provisional judicial, aunque exceda seis meses.",
+      "trampa": "Separa suspensión firme, provisional judicial y provisional disciplinaria.",
+      "referencia": "Ley 4/2011 Empleo Público CLM · art. 125 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-37",
+      "respuestaLiteral": "No, superar ese plazo no determina la pérdida del puesto en este supuesto"
+    }
+  ],
+  "controlCalidadOpciones": {
+    "fecha": "2026-11-04",
+    "alcance": "Distribución de posiciones y verificación literal; no acredita auditoría jurídica completa"
+  },
+  "cierreEditorialC1_16_19_20261105": {
+    "fecha": "2026-11-05",
+    "estado": "AUDITADO_JURIDICO_PEDAGOGICO",
+    "preguntas": 20,
+    "alternativas": 80,
+    "reabrirSoloErrorONuevaNorma": true,
+    "certificacionIntegral": false,
+    "pruebaNavegador": "TRANSVERSAL_PENDIENTE"
+  },
+  "preguntasComplementarias": [
+    {
       "id": "DIP-T18-001",
       "pregunta": "¿Cuál es el procedimiento normal de provisión de puestos de trabajo del personal funcionario de carrera?",
       "opciones": [
@@ -93,66 +408,6 @@
       "respuestaLiteral": "Carrera, formación, provisión y determinadas retribuciones"
     },
     {
-      "id": "DIP-T18-007",
-      "pregunta": "¿Cuál de los siguientes es un derecho de ejercicio colectivo?",
-      "opciones": [
-        "La negociación colectiva",
-        "La formación continua",
-        "La defensa jurídica",
-        "La protección de la salud"
-      ],
-      "correcta": 0,
-      "justificacion": "La negociación colectiva es un derecho individual ejercido colectivamente por el personal empleado público.",
-      "trampa": "La formación continua, la defensa jurídica y la protección de la salud son derechos individuales.",
-      "referencia": "Ley 4/2011 Empleo Público CLM · art. 97 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a97",
-      "respuestaLiteral": "La negociación colectiva"
-    },
-    {
-      "id": "DIP-T18-008",
-      "pregunta": "Ante una orden manifiestamente contraria al ordenamiento jurídico, el personal empleado público:",
-      "opciones": [
-        "Debe obedecerla siempre",
-        "Debe obedecerla si es verbal",
-        "Solo puede negarse con autorización judicial",
-        "No tiene deber de obedecerla"
-      ],
-      "correcta": 3,
-      "justificacion": "El deber de obediencia alcanza las instrucciones y órdenes profesionales legítimas, pero no las manifiestamente contrarias al ordenamiento jurídico.",
-      "trampa": "El principio de jerarquía no ampara el cumplimiento de una orden manifiestamente ilegal.",
-      "referencia": "Ley 4/2011 Empleo Público CLM · art. 100 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a100",
-      "respuestaLiteral": "No tiene deber de obedecerla"
-    },
-    {
-      "id": "DIP-T18-009",
-      "pregunta": "¿Qué situación corresponde al funcionario de carrera que obtiene destino en otra Administración mediante los procedimientos de provisión legalmente previstos?",
-      "opciones": [
-        "Servicios especiales",
-        "Servicio en otras Administraciones públicas",
-        "Excedencia voluntaria",
-        "Suspensión provisional"
-      ],
-      "correcta": 1,
-      "justificacion": "La situación de servicio en otras Administraciones públicas se aplica en los supuestos legalmente previstos, no por cualquier prestación de servicios fuera de la Administración de origen.",
-      "trampa": "Los servicios especiales se reservan para cargos y funciones públicas expresamente enumerados por la ley.",
-      "referencia": "Ley 4/2011 Empleo Público CLM · art. 116 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a116",
-      "respuestaLiteral": "Servicio en otras Administraciones públicas"
-    },
-    {
-      "id": "DIP-T18-010",
-      "pregunta": "La suspensión provisional de funciones tiene naturaleza:",
-      "opciones": [
-        "Retributiva",
-        "Premial",
-        "Cautelar",
-        "Definitiva"
-      ],
-      "correcta": 2,
-      "justificacion": "La suspensión provisional es una medida cautelar que puede adoptarse durante la tramitación de un procedimiento penal o disciplinario.",
-      "trampa": "La suspensión firme deriva de una sentencia penal o de una sanción disciplinaria, mientras que la provisional es cautelar.",
-      "referencia": "Ley 4/2011 Empleo Público CLM · art. 125 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a125",
-      "respuestaLiteral": "Cautelar"
-    },
-    {
       "id": "DIP-T18-011",
       "pregunta": "La movilidad por violencia de género debe garantizar especialmente:",
       "opciones": [
@@ -166,21 +421,6 @@
       "trampa": "La protección de la víctima exige confidencialidad, no publicidad de su nuevo destino.",
       "referencia": "Ley 4/2011 Empleo Público CLM · art. 77 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a77",
       "respuestaLiteral": "La intimidad y los datos personales de la víctima"
-    },
-    {
-      "id": "DIP-T18-012",
-      "pregunta": "El reingreso al servicio activo puede producirse, cuando legalmente proceda, mediante:",
-      "opciones": [
-        "Adscripción provisional",
-        "Nombramiento eventual",
-        "Contrato menor",
-        "Delegación de firma"
-      ],
-      "correcta": 0,
-      "justificacion": "El reingreso al servicio activo puede producirse mediante participación en convocatorias de provisión o mediante adscripción provisional cuando legalmente proceda.",
-      "trampa": "La adscripción provisional es una técnica de provisión; las demás opciones son figuras ajenas al reingreso del personal funcionario.",
-      "referencia": "Ley 4/2011 Empleo Público CLM · art. 126 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a126",
-      "respuestaLiteral": "Adscripción provisional"
     },
     {
       "id": "DIP-T18-013",
@@ -286,34 +526,12 @@
       "trampa": "Distinguir la previsión legal de la implantación efectiva y el carácter temporal o definitivo de la provisión.",
       "referencia": "Ley 4/2011 Empleo Público CLM · art. 73 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a73",
       "respuestaLiteral": "La conformidad del funcionario titular"
-    },
-    {
-      "id": "DIP-T18-020",
-      "pregunta": "¿Cuál de las siguientes es una situación administrativa expresamente prevista en el art. 113?",
-      "opciones": [
-        "La expectativa de destino",
-        "La sustitución temporal informal",
-        "La baja en padrón",
-        "La admisión provisional a un proceso selectivo"
-      ],
-      "correcta": 0,
-      "justificacion": "El artículo 113 enumera **expectativa de destino** entre las situaciones administrativas.",
-      "trampa": "Distinguir la previsión legal de la implantación efectiva y el carácter temporal o definitivo de la provisión.",
-      "referencia": "Ley 4/2011 Empleo Público CLM · art. 113 · https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a113",
-      "respuestaLiteral": "La expectativa de destino"
     }
   ],
-  "controlCalidadOpciones": {
-    "fecha": "2026-11-04",
-    "alcance": "Distribución de posiciones y verificación literal; no acredita auditoría jurídica completa"
-  },
-  "cierreEditorialC1_16_19_20261105": {
-    "fecha": "2026-11-05",
-    "estado": "AUDITADO_JURIDICO_PEDAGOGICO",
-    "preguntas": 20,
-    "alternativas": 80,
-    "reabrirSoloErrorONuevaNorma": true,
-    "certificacionIntegral": false,
-    "pruebaNavegador": "TRANSVERSAL_PENDIENTE"
+  "controlCurricular20261208": {
+    "nucleo": 20,
+    "complementariasNoPuntuables": 14,
+    "csv": "2026.00002934",
+    "anexo": "VII"
   }
 }

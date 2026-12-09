@@ -122,7 +122,7 @@ El registro electrónico permite presentar documentos durante **las 24 horas de 
 
 A efectos de cómputo de plazos:
 
-- la presentación en día inhábil se entiende realizada en la **primera hora del primer día hábil siguiente**, salvo norma que permita recepción en día inhábil;
+- para que los interesados cumplan plazos fijados en días hábiles, la presentación en inhábil se atribuye a la **primera hora del siguiente día hábil**, salvo norma que permita expresamente la recepción en inhábil (**art. 31.2.b**);
 - los documentos se consideran presentados por el orden de hora efectiva;
 - el inicio del cómputo para la Administración viene determinado por la fecha y hora de entrada en el registro electrónico del órgano competente.
 
@@ -212,7 +212,7 @@ La notificación electrónica se practica mediante:
 
 Se entiende practicada en el momento en que se accede a su contenido.
 
-Si la notificación electrónica es **obligatoria** o el interesado ha **elegido expresamente** ese medio, transcurridos **10 días naturales** desde la puesta a disposición sin acceso, se entiende rechazada (**art. 43.2**), sin perjuicio de las incidencias técnicas o materiales debidamente acreditadas.
+Si la notificación electrónica es **obligatoria** o el interesado ha **elegido expresamente** ese medio, transcurridos **10 días naturales** desde la puesta a disposición sin acceso, se entiende rechazada (**art. 43.2**). Este apartado no recoge una excepción literal por incidencias técnicas; si las hay, se valoran conforme al régimen aplicable.
 
 ### 6.3. Notificación en papel
 
@@ -234,12 +234,12 @@ Las Administraciones pueden publicar además anuncios en boletines territoriales
 
 ### 6.5. Publicación
 
-La publicación sustituye a la notificación cuando:
+La publicación surte efectos de notificación en los supuestos del **art. 45.1**:
 
-- el acto tenga por destinataria una pluralidad indeterminada;
-- la Administración estime que una notificación a un solo interesado es insuficiente;
-- se trate de procedimientos selectivos o de concurrencia competitiva, según sus bases;
-- así lo establezca una norma reguladora.
+- si el acto se dirige a un conjunto indeterminado de personas;
+- si la Administración considera insuficiente notificar a un solo interesado para llegar a todos, la publicación **se añade** a la notificación individual realizada, no la sustituye;
+- en procedimientos selectivos o de concurrencia competitiva, en el medio indicado en la convocatoria;
+- cuando lo prevea la normativa del procedimiento o lo aconseje el interés público apreciado por el órgano competente.
 
 ## 7. Tabla maestra de plazos
 

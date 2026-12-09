@@ -78,32 +78,30 @@ Entre las conductas especialmente relevantes se encuentran:
 
 ### 3.2 Faltas graves y leves
 
-Las faltas graves y leves comprenden incumplimientos de deberes, órdenes, jornada, rendimiento, respeto y diligencia cuya entidad no alcance la categoría de muy grave. Su calificación exige valorar la intensidad de la conducta y sus consecuencias.
+| Conducta sin justificación | Grave (art. 135) | Leve (art. 136) |
+|---|---|---|
+| Falta de asistencia al trabajo o a formación obligatoria | **3 o más días al mes** | **1 o 2 días al mes** |
+| Incumplir jornada u horario | **Al menos 10 horas acumuladas al mes**, o porcentaje equivalente si el cómputo no es mensual | Cuando no alcanza la calificación de grave |
 
-> ⚠️ **¡Foco Examen!:** El abandono del servicio y el acoso laboral están tipificados como faltas **muy graves**.
+Estos umbrales no sustituyen el tipo aplicable a otras conductas, como el abandono del servicio. El art. 136.l tipifica como leve usar en el desempeño de las funciones expresiones vejatorias por los motivos LGTBI que enumera o que inciten a la violencia contra las personas LGTBI o sus familias. No confundir este supuesto con la discriminación o el acoso tipificados por separado.
+
+> ⚠️ **¡Foco Examen!:** Tres días de ausencia y diez horas de incumplimiento son umbrales distintos. Se incluyen exactamente **3 días** y **10 horas** en la falta grave correspondiente.
 
 ## 4. Sanciones disciplinarias
 
-Las sanciones deben ser adecuadas a la clase de falta cometida. Entre ellas pueden figurar:
+Los arts. 137 y 138 de la Ley 4/2011 distinguen separación del servicio, suspensión firme, traslado forzoso sin indemnización, demérito, suspensión de disponibilidad en bolsas y apercibimiento escrito. La separación del personal interino supone revocación del nombramiento y exclusión de **todas sus bolsas**; suspender temporalmente su disponibilidad no equivale a excluirlo. No confundir la separación del personal funcionario con el despido disciplinario del personal laboral, previsto en el TREBEP.
 
-- separación del servicio del personal funcionario de carrera;
-- revocación del nombramiento del personal funcionario interino;
-- despido disciplinario del personal laboral;
-- suspensión firme de funciones o de empleo y sueldo;
-- traslado forzoso;
-- demérito;
-- apercibimiento;
-- otras previstas legalmente.
+| Gravedad | Suspensión firme de funciones y retribuciones | Suspensión de disponibilidad en todas las bolsas de las que forme parte | Otras sanciones según la ley |
+|---|---|---|---|
+| **Muy grave** | **2 a 6 años** | **2 a 4 años** | Separación; traslado con o sin cambio de localidad; pérdida de 1 a 3 tramos o grados o ampliación de **3 a 5 años** del período para solicitar reconocimiento. |
+| **Grave** | **Más de 30 días y menos de 2 años** | **Más de 6 meses y menos de 2 años** | Traslado sin cambio de localidad; pérdida del tramo o grado superior que corresponda según la normativa o ampliación de **1 a 2 años** del período para solicitar reconocimiento. |
+| **Leve** | **1 a 30 días** | **1 a 6 meses** | Apercibimiento por escrito. |
 
-La separación del servicio solo puede imponerse por faltas **muy graves**.
+Tras un traslado forzoso con cambio de localidad no se puede obtener destino en la localidad de origen durante **1 a 3 años**, desde el traslado. La pérdida de tramo o grado impide volver a solicitar el reconocimiento correspondiente en **3 años** (art. 138.4–5).
 
-| Falta | Sanciones de referencia |
-|---|---|
-| Muy grave | Separación, despido, suspensión grave u otras de máxima intensidad |
-| Grave | Suspensión, traslado, demérito u otras intermedias |
-| Leve | Apercibimiento u otras de menor intensidad |
+> ⚠️ **¡Foco Examen!:** Una falta leve puede llevar suspensión firme: **hasta 30 días**. En falta grave son **más de 30 días**, sin llegar a 2 años.
 
-> ⚠️ **¡Foco Examen!:** La separación del servicio exige siempre una falta **muy grave**.
+Fuente: [Ley 4/2011, arts. 135–138](https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-47).
 
 ## 5. Personas responsables
 

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
-  "title": "Diputación Toledo · Administrativo C1 · Tema 18 · Carrera profesional, provisión, movilidad y situaciones administrativas",
-  "asOf": "2026-11-23",
+  "title": "Diputación Toledo · Administrativo C1 · Tema 18 · Derechos y deberes. Situaciones administrativas",
+  "asOf": "2026-12-08",
   "status": "COTEJO_FOCAL_ARTICULOS_BOE_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-18/manual.md",
   "source": {
@@ -17,40 +17,16 @@
   ],
   "cards": [
     {
-      "title": "Carrera horizontal y vertical",
-      "articles": "Ley 4/2011, arts. 62–64",
-      "fact": "Carrera horizontal: progresión sin cambio de puesto; vertical: ascenso en estructura de puestos mediante provisión.",
-      "trap": "Carrera no equivale automáticamente a promoción interna a otro cuerpo."
+      "title": "Derechos individuales y colectivos",
+      "articles": "Ley 4/2011, arts. 96–97",
+      "fact": "La inamovilidad protege la condición de funcionario de carrera. Negociación, participación en condiciones de trabajo, huelga, reunión, libertad sindical y conflictos colectivos se ejercen colectivamente.",
+      "trap": "Inamovilidad en la condición no significa inamovilidad en un puesto."
     },
     {
-      "title": "Tramos de carrera horizontal",
-      "articles": "Ley 4/2011, art. 64.2–4",
-      "fact": "La regulación contempla entre 3 y 5 tramos, incluido inicial no retribuido; progresión ordinaria exige permanencia mínima de 4 años y evaluación.",
-      "trap": "Previsión legal no equivale a implantación efectiva en todas las Administraciones."
-    },
-    {
-      "title": "Evaluación del desempeño",
-      "articles": "Ley 4/2011, arts. 64 y concordantes",
-      "fact": "Valora conducta profesional, rendimiento y resultados con objetividad y transparencia; puede tener efectos en carrera y provisión.",
-      "trap": "La evaluación del desempeño no es una sanción disciplinaria por sí sola."
-    },
-    {
-      "title": "Provisión ordinaria",
-      "articles": "Ley 4/2011, art. 67.2",
-      "fact": "Concurso es el procedimiento normal; libre designación requiere convocatoria pública para puestos legalmente previstos.",
-      "trap": "Libre designación no es nombramiento secreto ni exento de requisitos."
-    },
-    {
-      "title": "Remoción de puesto por concurso",
-      "articles": "Ley 4/2011, art. 69",
-      "fact": "La remoción requiere causas legales y procedimiento con audiencia y resolución motivada.",
-      "trap": "La adjudicación por concurso no es inamovilidad absoluta en ese puesto."
-    },
-    {
-      "title": "Redistribución entre provincias",
-      "articles": "Ley 4/2011, art. 73.4",
-      "fact": "La redistribución de efectivos que implique cambio de provincia requiere conformidad del personal funcionario titular del puesto.",
-      "trap": "No generalizar el requisito de conformidad a toda modificación de lugar de trabajo."
+      "title": "Conducta y formación",
+      "articles": "Ley 4/2011, arts. 109 y 111–112",
+      "fact": "El código de conducta remite a los arts. 52–54 del TREBEP. La formación es un derecho y se debe asistir a las actividades obligatorias programadas.",
+      "trap": "No hay deber de obedecer órdenes manifiestamente ilegales."
     },
     {
       "title": "Servicio activo y especiales",
@@ -59,17 +35,41 @@
       "trap": "Estar en servicios especiales no significa perder condición de funcionario de carrera."
     },
     {
-      "title": "Suspensión firme y provisional",
-      "articles": "Ley 4/2011, arts. 113 y 125",
-      "fact": "La provisional es cautelar; la firme deriva de sanción o sentencia y produce efectos legales propios.",
-      "trap": "No tratar suspensión cautelar como sanción firme."
+      "title": "Expectativa de destino y excedencia forzosa",
+      "articles": "Ley 4/2011, arts. 117–118",
+      "fact": "Expectativa: hasta un año, básicas, complemento de carrera y 50 % del complemento del último puesto definitivo. Forzosa: básicas y cómputo de trienios.",
+      "trap": "Se pasa a forzosa por agotar el plazo o incumplir las obligaciones de la expectativa."
     },
     {
-      "title": "Méritos y antigüedad",
-      "articles": "Ley 4/2011, art. 64.6",
-      "fact": "La carrera horizontal valora los méritos legales; la antigüedad por sí sola no determina la progresión.",
-      "trap": "Cuatro años de permanencia no garantizan promoción sin evaluación y méritos."
+      "title": "Excedencia por cuidado de familiares",
+      "articles": "Ley 4/2011, art. 119",
+      "fact": "Hasta tres años por sujeto causante, con reserva de la plaza durante todo el tiempo de excedencia.",
+      "trap": "No confundir con otros regímenes ni con excedencia por interés particular."
+    },
+    {
+      "title": "Excedencia por violencia de género",
+      "articles": "Ley 4/2011, art. 120",
+      "fact": "No exige servicios previos ni permanencia mínima. Reserva seis meses, prorrogable de tres en tres hasta dieciocho si lo exigen las actuaciones judiciales; retribución íntegra al menos dos meses.",
+      "trap": "No confundir reserva con duración del abono íntegro."
+    },
+    {
+      "title": "Excedencias voluntarias y efectos",
+      "articles": "Ley 4/2011, arts. 121–124",
+      "fact": "Interés particular: tres años de servicios efectivos previos, como regla general; agrupación familiar y servicios en el sector público tienen presupuestos distintos. Las tres no dan reserva ni retribuciones.",
+      "trap": "Al reingresar hay una excepción de cómputo de trienios por servicios en el sector público."
+    },
+    {
+      "title": "Suspensión firme y provisional",
+      "articles": "Ley 4/2011, art. 125",
+      "fact": "La firme comporta pérdida de puesto si supera seis meses; la provisional judicial no. La provisional disciplinaria de más de seis meses solo causa esa pérdida si el retraso es imputable a la persona interesada.",
+      "trap": "La suspensión provisional conserva las retribuciones básicas."
+    },
+    {
+      "title": "Reingreso sin reserva de plaza",
+      "articles": "Ley 4/2011, art. 126",
+      "fact": "Por concurso o libre designación. Cabe adscripción provisional según las necesidades del servicio y si se reúnen los requisitos.",
+      "trap": "No confundir adscripción provisional con adjudicación definitiva."
     }
   ],
-  "editorialNote": "Tarjetas focalizadas en trampas normativas. Auditoría completa de distractores y pruebas E2E pendientes."
+  "editorialNote": "Repaso focal del BOP Toledo 118/2026, Anexo VII. El manual conserva carrera, provisión, movilidad y evaluación como complemento. La ficha no certifica el resto del título VIII ni el banco de preguntas."
 }

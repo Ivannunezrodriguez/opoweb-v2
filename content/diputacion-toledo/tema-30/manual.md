@@ -78,13 +78,17 @@ El IVTM no utiliza una base imponible monetaria uniforme. La cuota se determina 
 
 Los ayuntamientos pueden incrementar las cuotas legales mediante un coeficiente que no puede exceder de **2**.
 
-También pueden establecer, mediante ordenanza, bonificaciones de hasta el **75 %** por:
+Las ordenanzas fiscales pueden establecer estas bonificaciones sobre la cuota, incrementada o no por el coeficiente municipal (art. 95.6 TRLRHL):
 
-- clase de carburante y su incidencia ambiental;
-- características del motor y su incidencia ambiental;
-- vehículos históricos o con antigüedad mínima de **25 años**.
+| Supuesto | Máximo potestativo |
+|---|---:|
+| Clase de carburante e incidencia ambiental | **75 %** |
+| Características del motor e incidencia ambiental | **75 %** |
+| Vehículos históricos o de antigüedad mínima de **25 años** | **100 %** |
 
-> ⚠️ **¡Foco Examen!:** El coeficiente máximo municipal sobre la tarifa es **2** y las bonificaciones potestativas pueden alcanzar el **75 %**.
+La antigüedad se cuenta desde la fabricación; si se desconoce, desde la primera matriculación o, subsidiariamente, desde que dejó de fabricarse el tipo o variante.
+
+> ⚠️ **¡Foco Examen!:** Coeficiente municipal máximo **2**; bonificaciones ambientales hasta **75 %** y por vehículos históricos o de antigüedad mínima de **25 años**, hasta **100 %**. No son automáticas: dependen de la ordenanza fiscal.
 
 ## 7. Devengo y periodo impositivo
 
@@ -104,7 +108,7 @@ La cuota se prorratea por trimestres naturales en los casos de:
 
 La gestión, liquidación, inspección y recaudación corresponden al ayuntamiento del domicilio que conste en el permiso de circulación.
 
-Las jefaturas de tráfico no tramitarán determinados cambios administrativos sin acreditar el pago del último recibo exigible, salvo las excepciones legales.
+El **ayuntamiento** puede exigir autoliquidación (art. 98). Para matriculación o certificación de aptitud para circular se acredita previamente el pago; para el cambio de titularidad administrativa, el titular registral debe acreditar el pago del período impositivo del **año anterior** al trámite (art. 99). La ausencia de anotaciones de impago en el Registro de Vehículos acredita el pago a los solos efectos de dicho trámite.
 
 # PARTE II · IMPUESTO SOBRE EL INCREMENTO DE VALOR DE LOS TERRENOS DE NATURALEZA URBANA
 
@@ -162,6 +166,26 @@ Cuando el transmitente oneroso es una persona física no residente en España, e
 La base imponible se obtiene aplicando al valor catastral del terreno en el momento del devengo el coeficiente que corresponda al periodo de generación.
 
 Los coeficientes máximos se actualizan legalmente. La ordenanza fiscal fija los coeficientes aplicables sin superar los máximos vigentes.
+
+### 13.1. Coeficientes máximos desde el **1 de diciembre de 2026**
+
+El [artículo 10 del Real Decreto-ley 29/2026](https://www.boe.es/eli/es/rdl/2026/10/06/29) establece estos límites para devengos desde el **1 de diciembre de 2026**:
+
+| Período de generación | Coeficiente máximo | Período de generación | Coeficiente máximo |
+|---|---:|---|---:|
+| Inferior a **1 año** | **0,17** | **10 años** | **0,22** |
+| **1 año** | **0,16** | **11 años** | **0,18** |
+| **2 años** | **0,16** | **12 años** | **0,14** |
+| **3 años** | **0,17** | **13 años** | **0,12** |
+| **4 años** | **0,17** | **14 años** | **0,11** |
+| **5 años** | **0,19** | **15 años** | **0,11** |
+| **6 años** | **0,21** | **16 años** | **0,11** |
+| **7 años** | **0,23** | **17 años** | **0,11** |
+| **8 años** | **0,24** | **18 años** | **0,13** |
+| **9 años** | **0,25** | **19 años** | **0,20** |
+| | | Igual o superior a **20 años** | **0,30** |
+
+> ⚠️ **¡Foco Examen!:** Los valores de la tabla son máximos legales, no necesariamente los coeficientes de cada ordenanza. Para el examen del **15 de diciembre de 2026**, distinguir devengos anteriores al **1 de diciembre** de los posteriores. En períodos inferiores al año se prorratea por meses completos conforme al art. 107.4 TRLRHL.
 
 Cuando el incremento real acreditado sea inferior al resultado objetivo, se toma como base el incremento real.
 
@@ -264,7 +288,7 @@ La cuota puede consistir en:
 |---|---:|
 | Remolques no sujetos al IVTM | Hasta **750 kg** de carga útil |
 | Coeficiente municipal máximo IVTM | **2** |
-| Bonificaciones potestativas IVTM | Hasta **75 %** |
+| Bonificaciones potestativas IVTM | Ambientales hasta **75 %**; históricos o antigüedad mínima **25 años**, hasta **100 %** |
 | Devengo ordinario IVTM | **1 de enero** |
 | Prorrateo IVTM | Trimestres naturales |
 | Periodo máximo de generación IIVTNU | **20 años** |
@@ -307,6 +331,8 @@ Los artículos **20–27** (tasas), **92–99** (IVTM) y **104–110** (IIVTNU) 
 | Tributo o concepto | Dato legal |
 |---|---|
 | **IVTM** | Devengo ordinario el **1 de enero**; prorrateo por **trimestres naturales** cuando procede |
+| **IIVTNU: coeficientes máximos** | Nueva tabla desde el **01/12/2026**, art. 10 RDL 29/2026 |
+| **IVTM: bonificaciones** | Ambientales **75 %**; históricos/antigüedad mínima **25 años**, **100 %** (art. 95.6) |
 | **IIVTNU entre vivos** | Declaración en **30 días hábiles** |
 | **IIVTNU por fallecimiento** | Declaración en **6 meses**, prorrogable hasta **1 año** a solicitud del sujeto pasivo |
 | **Tasa por servicios** | El importe total no debe exceder, en su conjunto, el **coste real o previsible**, en los términos del artículo **24 TRLRHL** |

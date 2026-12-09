@@ -83,8 +83,9 @@ La Administración puede repercutir la cuota en determinados casos conforme a la
 
 Están exentos, entre otros:
 
-- los bienes propiedad del **Estado**, las **comunidades autónomas** o las **entidades locales** directamente afectos a la seguridad ciudadana, servicios educativos, penitenciarios o defensa nacional;
+- los bienes propiedad del **Estado**, las **comunidades autónomas** o las **entidades locales** directamente afectos a la seguridad ciudadana o a los servicios educativos y penitenciarios; en materia de defensa nacional la exención se refiere a bienes del **Estado**;
 - los bienes comunales y montes vecinales en mano común;
+- la superficie de montes con especies reglamentariamente determinadas de crecimiento lento, cuando el aprovechamiento principal sea madera o corcho y la densidad del arbolado sea normal para la especie (art. 62.1.f);
 - los bienes de la **Iglesia Católica** y de asociaciones confesionales legalmente reconocidas, en los términos de los acuerdos aplicables;
 - los de la **Cruz Roja Española**;
 - los afectados por convenios internacionales y, bajo reciprocidad, los de gobiernos extranjeros destinados a representación diplomática o consular;
@@ -94,9 +95,8 @@ Están exentos, entre otros:
 
 Requieren solicitud, entre otras:
 
-- determinados inmuebles destinados a enseñanza por centros concertados;
+- la superficie dedicada a la enseñanza concertada en centros docentes con concierto total o parcial;
 - los declarados expresa e individualizadamente monumento o jardín histórico de interés cultural, con los requisitos legales;
-- la superficie de montes poblados con especies de crecimiento lento reglamentariamente determinadas;
 - determinadas repoblaciones forestales y regeneraciones de masas arboladas durante el periodo legal.
 
 ### 5.3. Exenciones por cuantía mínima
@@ -165,6 +165,14 @@ La base liquidable es el resultado de practicar en la base imponible la reducci�
 
 > ⚠️ **¡Foco Examen!:** El valor catastral es la base imponible, no necesariamente la base liquidable. Cuando procede reducción, ambas cantidades son distintas.
 
+### 7.3. Reducción legal de la base
+
+La reducción que proceda según el art. 67 se aplica **de oficio**. Dura en general **9 años** desde la entrada en vigor de los nuevos valores catastrales. Cada año se multiplica el **coeficiente reductor común a los inmuebles afectados del municipio** por un **componente individual**. El coeficiente empieza en **0,9** y baja **0,1** cada año. El componente es, ordinariamente, la diferencia positiva entre el nuevo valor catastral del primer ejercicio y el valor base (normalmente, la base liquidable del ejercicio anterior).
+
+**Ejemplo ordinario:** valor catastral nuevo de 100.000 € y valor base de 70.000 €. Primer año: reducción de 27.000 € (0,9 × 30.000 €) y base liquidable de **73.000 €**. No se aplica el 0,9 a todo el valor catastral.
+
+En supuestos especiales cambian el valor base, el componente o el cómputo. El art. 70 reinicia el período solo para el supuesto del art. 67.1.b.1.º; los casos 2.º, 3.º y 4.º siguen el coeficiente del resto del municipio. Para inmuebles de características especiales rigen los arts. 67.2 y 68.4; no trasladarles el ejemplo ordinario. [TRLRHL, arts. 67–70](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a67).
+
 ## 8. Cuota del IBI
 
 La cuota íntegra se obtiene aplicando a la base liquidable el tipo de gravamen.
@@ -185,7 +193,7 @@ Los ayuntamientos pueden incrementar determinados tipos máximos cuando concurra
 
 ### 8.2. Recargos por viviendas desocupadas y alojamientos turísticos (reforma de **octubre de 2026**)
 
-El **Real Decreto-ley 29/2026, de 6 de octubre**, publicado el **07/10/2026**, modificó el **artículo 72.4 bis** e incorporó el **72.4 ter TRLRHL**, con efectos para períodos impositivos que se inicien desde el **08/10/2026**.
+El **Real Decreto-ley 29/2026, de 6 de octubre**, publicado el **07/10/2026**, introdujo los apartados **72.4 bis** y **72.4 ter TRLRHL**, con efectos para períodos impositivos que se inicien desde el **08/10/2026**.
 
 | Supuesto municipal sometido a ordenanza | Recargo máximo sobre **cuota líquida** | Condiciones relevantes |
 |---|---:|---|
@@ -198,7 +206,9 @@ El **Real Decreto-ley 29/2026, de 6 de octubre**, publicado el **07/10/2026**, m
 | Alojamiento turístico en zona tensionada; titular **2 o más** | **100 %** | Umbral legal específico |
 | Alojamiento turístico en zona tensionada; titular **4 o más** | **150 %** | Umbral legal específico |
 
-Los recargos son **potestativos**: requieren **ordenanza fiscal** y acreditar los presupuestos de hecho. Se devengan el **31 de diciembre**, a diferencia del **IBI ordinario**, cuyo devengo tiene lugar el **1 de enero**. Para el ejercicio anual ordinario, la reforma afecta, con carácter general, al iniciado el **01/01/2027**, pues el de **2026** ya comenzó antes del **08/10/2026**.
+Los recargos son **potestativos**: requieren **ordenanza fiscal** y acreditar los presupuestos de hecho. Se devengan el **31 de diciembre**, a diferencia del **IBI ordinario**, cuyo devengo tiene lugar el **1 de enero**. Para el ejercicio anual ordinario, la reforma afecta, con carácter general, al iniciado el **01/01/2027**, pues el de **2026** ya comenzó antes del **08/10/2026**. El RDL fue [convalidado por el Congreso el 12/11/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23755).
+
+**Si el supuesto pregunta por el ejercicio IBI 2026**, se aplica la [redacción anterior del art. 72.4](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214&p=20261002&tn=1#a72): recargo potestativo por desocupación, sin distinguir entre municipios tensionados y no tensionados, con regla general de más de dos años de desocupación injustificada y titular de cuatro o más inmuebles residenciales. No se aplica el nuevo recargo turístico. El **01/12/2026** corresponde a los nuevos máximos del **IIVTNU**, no al ejercicio de aplicación ordinaria de esta reforma del IBI.
 
 > ⚠️ **¡Foco Examen!:** El recargo turístico **hasta 150 %** solo es posible para **4 o más** alojamientos de uso turístico en **zona tensionada** y con ordenanza. Es un porcentaje de la **cuota líquida**, no del valor catastral. El devengo del recargo es **31 de diciembre**.
 
@@ -334,13 +344,22 @@ La Instrucción regula, entre otras materias:
 
 Sobre las cuotas municipales, provinciales o nacionales se aplica un coeficiente determinado por el importe neto de la cifra de negocios.
 
-El coeficiente se mueve legalmente entre **1,29** y **1,35** para los tramos expresamente previstos, y es **1,31** cuando no existe cifra de negocios neta.
+| Importe neto de la cifra de negocios | Coeficiente |
+|---|---:|
+| 1.000.000,00–5.000.000,00 € | **1,29** |
+| 5.000.000,01–10.000.000,00 € | **1,30** |
+| 10.000.000,01–50.000.000,00 € | **1,32** |
+| 50.000.000,01–100.000.000,00 € | **1,33** |
+| Más de 100.000.000,00 € | **1,35** |
+| Sin cifra neta de negocio | **1,31** |
+
+Se toma la cifra del conjunto de actividades del sujeto pasivo, determinada según el art. 82.1.c. No confundir la fila «sin cifra» con el supuesto de exención por cifra inferior al millón. [TRLRHL, art. 86](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a86).
 
 ### 14.4. Coeficiente de situación
 
 Los ayuntamientos pueden establecer una escala de coeficientes que pondere la situación física del local dentro del término municipal.
 
-El coeficiente no puede ser inferior a **0,4** ni superior a **3,8**.
+El coeficiente no puede ser inferior a **0,4** ni superior a **3,8**. Debe haber de **2 a 9** categorías de calles y una diferencia mínima de **0,10** entre categorías contiguas. Si no se distingue más de una categoría, no se establece este coeficiente (art. 87.3–5).
 
 > ⚠️ **¡Foco Examen!:** En el IAE deben distinguirse la cuota de tarifa, el coeficiente de ponderación y el coeficiente de situación. Son elementos sucesivos, no sinónimos.
 
@@ -408,7 +427,7 @@ IBI
 IAE
 ├─ Hecho imponible: mero ejercicio de actividad
 ├─ Tarifas: empresarial, profesional y artística
-├─ Cuota: tarifa + ponderación + situación − bonificaciones
+├─ Cuota antes de bonificaciones: tarifa × coeficiente de ponderación × coeficiente de situación (si procede)
 ├─ Exenciones: personas físicas, inicio 2 periodos, cifra de negocios < 1.000.000 €
 └─ Devengo: 1 de enero; prorrateo en altas y ceses
 ```

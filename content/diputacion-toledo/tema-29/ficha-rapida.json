@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 29 · IBI e IAE: hecho imponible, bonificaciones, cuotas y devengo",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-09",
   "status": "COTEJO_FOCAL_ARTICULOS_BOE_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-29/manual.md",
   "source": {
@@ -58,9 +58,9 @@
     },
     {
       "title": "Recargos por viviendas y alojamientos turísticos",
-      "articles": "TRLRHL, art. 72.4 y 4 ter; RDL 29/2026",
+      "articles": "TRLRHL, arts. 72.4 bis, 72.4 ter y 75; RDL 29/2026, art. 8",
       "fact": "La reforma de octubre de 2026 permite recargos potestativos bajo condiciones de desocupación o alojamiento turístico en zona tensionada; hasta 150 % en supuestos turísticos legalmente definidos.",
-      "trap": "No confundir recargo sobre cuota líquida con porcentaje sobre valor catastral ni aplicarlo sin ordenanza."
+      "trap": "Es sobre la cuota líquida y exige ordenanza. Los nuevos recargos solo se aplican a períodos iniciados desde 08/10/2026: en el IBI, desde el ejercicio 2027."
     },
     {
       "title": "IAE: hecho imponible y exención",
@@ -73,6 +73,18 @@
       "articles": "TRLRHL, art. 82.1.c",
       "fact": "El volumen de operaciones puede exigir cómputo de conjunto de entidades bajo control de grupo conforme a reglas legales.",
       "trap": "No usar cifra individual si las condiciones del grupo obligan a computarla conjuntamente."
+    },
+    {
+      "title": "Reducción ordinaria de la base del IBI",
+      "articles": "TRLRHL, arts. 67–70",
+      "fact": "Nueve años; coeficiente municipal 0,9 el primero y descenso anual de 0,1. Se multiplica por el componente individual.",
+      "trap": "No se multiplica todo el valor catastral por 0,9. Hay reglas especiales."
+    },
+    {
+      "title": "IAE: escala de ponderación",
+      "articles": "TRLRHL, art. 86",
+      "fact": "Por tramos: 1,29; 1,30; 1,32; 1,33 y 1,35. Sin cifra neta: 1,31.",
+      "trap": "El 1,31 no es un tramo intermedio ni el coeficiente municipal de situación."
     }
   ],
   "editorialNote": "Ficha focal: datos de examen cotejados con el manual y fuentes oficiales de referencia, sin certificación integral del banco ni pruebas E2E."
