@@ -65,11 +65,15 @@
     "copiar": "Ctrl + C",
     "mover": "Ctrl + X y Ctrl + V",
     "renombrar": "F2",
-    "eliminarPapelera": "Supr",
+    "eliminarPapelera": "Supr o Ctrl + D en ubicaciones compatibles",
     "eliminarDirecto": "Mayús + Supr",
     "seleccionarTodo": "Ctrl + A",
     "rutaRed": "\\\\servidor\\recurso",
-    "unidadMapeada": "asigna una letra a un recurso de red sin copiar su contenido"
+    "unidadMapeada": "asigna una letra a un recurso de red sin copiar su contenido",
+    "deshacer": "Ctrl + Z; no garantiza recuperación de borrado permanente",
+    "nombresReservados": "CON, PRN, AUX, NUL, COM1–COM9, LPT1–LPT9, incluso con extensión",
+    "fat32": "no admite archivo individual superior a 4 GiB",
+    "mostrarExtensiones": "Ver > Mostrar > Extensiones de nombre de archivo"
   },
   "controlCalidad": {
     "manualCompleto": true,
@@ -118,5 +122,9 @@
       "preguntasIDs": "DIP-T32 [008–010,020]",
       "estado": "COTEJADO_2026_11_05"
     }
-  ]
+  ],
+  "cotejoFocal20261209": {
+    "alcance": "Rutas §16, operaciones, nombres, sistemas de archivos y vistas; manual/ficha/matriz; banco intacto",
+    "certificacionIntegral": false
+  }
 }

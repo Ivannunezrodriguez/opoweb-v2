@@ -58,7 +58,7 @@ Las operaciones esenciales son:
 - rehacer con **Ctrl + Y**;
 - seleccionar todo con **Ctrl + E** (guía oficial española **24.8**).
 
-Pegar sin formato evita arrastrar estilos ajenos. Puede utilizarse desde Pegado especial.
+Pegar sin formato evita arrastrar estilos ajenos. En la guía española 24.8, **Ctrl + Mayús + V** abre Pegado especial; **Ctrl + Alt + Mayús + V** pega directamente como texto sin formato. La selección mediante **Ctrl + E** depende de la posición del cursor (por ejemplo, dentro de una celda de tabla).
 
 | Operación | Efecto |
 |---|---|
@@ -85,7 +85,7 @@ Atajos frecuentes:
 | Cursiva | **Ctrl + I** |
 | Subrayado | **Ctrl + S** |
 
-El formato directo y los estilos no son equivalentes. Los estilos permiten homogeneidad y cambios globales.
+El formato directo y los estilos no son equivalentes. Los estilos permiten homogeneidad y cambios globales. **Ctrl + M** elimina el formato directo del texto u objetos seleccionados; no elimina el estilo aplicado.
 
 > ⚠️ **¡Foco Examen!:** Un estilo modifica de forma coherente todos los elementos que lo usan; el formato directo actúa solo sobre la selección concreta.
 
@@ -139,7 +139,7 @@ Writer utiliza estilos de:
 - lista;
 - tabla.
 
-Los estilos de página controlan orientación, tamaño, márgenes, encabezados, pies y columnas. Las plantillas contienen configuraciones y elementos reutilizables para nuevos documentos.
+Los estilos de página controlan orientación, tamaño, márgenes, encabezados, pies y columnas. Las plantillas contienen configuraciones y elementos reutilizables para nuevos documentos. **Ctrl + Mayús + N** abre el diálogo Plantillas según la guía 24.8 española; no confundir con el atajo de nueva carpeta en el Explorador de Windows.
 
 | Concepto | Función |
 |---|---|
@@ -214,7 +214,7 @@ Para numeración automática debe insertarse el campo **Número de página**, no
 ## 13. Búsqueda y sustitución
 
 - Buscar: **Ctrl + B** según la guía **24.8 en español** (la ayuda más reciente y otras configuraciones también documentan **Ctrl + F**).
-- Buscar y reemplazar: **Ctrl + H**.
+- Buscar y reemplazar: **Ctrl + H** o **Ctrl + Alt + B**, según la tabla 7 de la guía española 24.8.
 
 La sustitución puede aplicarse individualmente o a todas las coincidencias. También admite opciones como coincidencia de mayúsculas, palabras completas y expresiones regulares.
 
@@ -231,7 +231,7 @@ Writer permite:
 
 La revisión ortográfica depende del idioma asignado al texto y de que exista diccionario instalado.
 
-El control de cambios registra inserciones, eliminaciones y modificaciones, que después pueden aceptarse o rechazarse.
+El control de cambios registra inserciones, eliminaciones y modificaciones, que después pueden aceptarse o rechazarse. Activar el registro, mostrar las marcas y gestionar su aceptación o rechazo son operaciones distintas. Comparar documentos permite identificar diferencias; combinar documentos con cambios registrados tiene requisitos propios. Un comentario es una anotación y no equivale por sí mismo a una modificación registrada. [Guía de iniciación 24.8, Writer](https://books.libreoffice.org/en/GS248/GS24802-GettingStartedWithWriter.html).
 
 ## 15. Campos, índices y combinación de correspondencia
 
@@ -245,6 +245,20 @@ La combinación de correspondencia integra:
 - una fuente de datos;
 - campos de combinación;
 - documentos resultantes personalizados.
+
+### 15.1. Procedimiento de combinación de correspondencia
+
+1. Preparar una fuente de datos (por ejemplo, una hoja Calc con una fila por destinatario y columnas Nombre, Dirección y Expediente).
+2. Crear o abrir el documento modelo. Asociar la fuente de datos; puede utilizarse el asistente de combinación de correspondencia del menú **Herramientas** o el panel de fuentes de datos (**Ctrl + Mayús + F4**, según la guía de Writer 24.8).
+3. Insertar los campos en los lugares correspondientes del documento y comprobar su correspondencia con las columnas.
+4. Revisar los registros y seleccionar los destinatarios que se incluirán.
+5. Generar los documentos personalizados, guardarlos o imprimirlos; el asistente también admite mensajes de correo electrónico con la configuración adecuada.
+
+**Ejemplo didáctico:** una carta modelo con los campos Nombre y Expediente y una fuente con tres registros produce tres cartas personalizadas si se seleccionan todos los registros. No se necesitan tres documentos modelo.
+
+> ⚠️ **¡Foco Examen!:** La combinación une un documento modelo y registros de una fuente de datos; no es copiar y pegar manualmente varias cartas.
+
+Fuente: [Writer Guide 24.8, capítulo 14](https://books.libreoffice.org/en/WG248/WG24814-MailMerge.html).
 
 > ⚠️ **¡Foco Examen!:** El sumario automático depende de la estructura de estilos de título, no solo del tamaño visual de la letra.
 
@@ -275,7 +289,11 @@ Exportar a PDF crea un archivo para distribución; no sustituye necesariamente a
 | Deshacer | **Ctrl + Z** |
 | Rehacer | **Ctrl + Y** |
 | Buscar | **Ctrl + B** según guía **24.8 en español**; **Ctrl + F** puede aparecer en otras configuraciones |
-| Reemplazar | **Ctrl + H** |
+| Reemplazar | **Ctrl + H** o **Ctrl + Alt + B** |
+| Limpiar formato directo | **Ctrl + M** |
+| Pegado especial | **Ctrl + Mayús + V** |
+| Pegar texto sin formato | **Ctrl + Alt + Mayús + V** |
+| Plantillas | **Ctrl + Mayús + N** |
 | Negrita | **Ctrl + N** |
 | Cursiva | **Ctrl + I** |
 | Subrayado | **Ctrl + S** |
@@ -309,3 +327,5 @@ La fuente de referencia es la [**Guía oficial de iniciación 24.8, Apéndice A*
 **Fuentes oficiales contrastadas:** [saltos de página](https://help.libreoffice.org/latest/es/text/swriter/guide/page_break.html), [salto manual](https://help.libreoffice.org/latest/es/text/swriter/01/04010000.html), [estilos de página](https://help.libreoffice.org/latest/es/text/swriter/guide/pagestyles.html) y [orientación](https://help.libreoffice.org/latest/es/text/swriter/guide/pageorientation.html). **20 preguntas**; pendiente revisión editorial global y prueba funcional en OpoWeb.
 
 **Cierre editorial del bloque 32–35:** **05/11/2026**. [Informe de evidencia](../cierre-editorial-32-35-2026-11-05.md). No equivale a validación end-to-end en navegador real/móvil.
+
+**Revisión focal 09/12/2026:** [Apéndice A de la guía española 24.8](https://books.libreoffice.org/es/GS248/GS24814-AtajosDeTeclado.html), tablas 7 y 8; [guía Writer 24.8, correspondencia](https://books.libreoffice.org/en/WG248/WG24814-MailMerge.html). No se ha probado la configuración real de teclado ni se ha recertificado el banco.

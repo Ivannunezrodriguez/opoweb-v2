@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 32 · Windows 11 Pro: archivos, carpetas y unidades locales y de red",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-09",
   "status": "COTEJO_FOCAL_ARTICULOS_BOE_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-32/manual.md",
   "source": {
@@ -69,6 +69,30 @@
       "articles": "Microsoft Support; permisos y acceso",
       "fact": "Acceso a un recurso puede depender de permisos de compartición y NTFS, credenciales y conectividad.",
       "trap": "Que aparezca carpeta no demuestra permiso para modificar archivos."
+    },
+    {
+      "title": "Deshacer y borrado permanente",
+      "articles": "Microsoft Support; Explorador",
+      "fact": "Ctrl + Z deshace operaciones cuando son reversibles; Ctrl + D o Supr pueden enviar a Papelera en ubicaciones compatibles.",
+      "trap": "No garantiza recuperar un archivo eliminado sin Papelera."
+    },
+    {
+      "title": "Nombres reservados",
+      "articles": "Microsoft Learn; nombres de archivos",
+      "fact": "CON, PRN, AUX, NUL y nombres de puertos COM1–COM9/LPT1–LPT9 se reservan incluso con extensión.",
+      "trap": "NUL.txt tampoco es un nombre ordinario válido."
+    },
+    {
+      "title": "NTFS, FAT32 y exFAT",
+      "articles": "Microsoft Learn; comparación de sistemas de archivos",
+      "fact": "FAT32 no admite archivos de más de 4 GiB; NTFS y exFAT sí. NTFS admite ACL y compresión integrada.",
+      "trap": "Espacio libre del volumen no equivale al tamaño máximo del archivo."
+    },
+    {
+      "title": "Extensiones y elementos ocultos",
+      "articles": "Microsoft Support; Explorador",
+      "fact": "Ver > Mostrar > Extensiones de nombre de archivo o Elementos ocultos.",
+      "trap": "Ocultar no equivale a cifrar ni a restringir permisos."
     }
   ],
   "editorialNote": "Ficha focal basada en manual y fuentes de referencia; pendiente cotejo integral de alternativas, integración web y pruebas técnicas E2E."

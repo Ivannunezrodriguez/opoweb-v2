@@ -141,6 +141,20 @@ Las extensiones amplían funciones del navegador, pero pueden requerir permisos 
 
 > ⚠️ **¡Foco Examen!:** Una extensión instalada no debe considerarse automáticamente segura; hay que revisar origen, permisos y política corporativa.
 
+### 7.1. Prevención de seguimiento
+
+En Configuración > Privacidad, búsqueda y servicios > Prevención de seguimiento se selecciona el nivel:
+
+| Nivel | Efecto |
+|---|---|
+| Básico | Bloquea rastreadores potencialmente dañinos y permite la mayoría de los otros |
+| Equilibrado (predeterminado y recomendado) | Bloquea además rastreadores de sitios no visitados |
+| Estricto | Bloquea la mayoría de los rastreadores entre sitios; puede afectar a algunas funciones web |
+
+> ⚠️ **¡Foco Examen!:** La prevención de seguimiento no equivale a InPrivate ni a SmartScreen.
+
+[Microsoft Support](https://support.microsoft.com/es-es/edge/learn-about-tracking-prevention-in-microsoft-edge).
+
 ## 8. Buscar, imprimir y guardar páginas
 
 | Acción | Atajo |
@@ -219,7 +233,7 @@ Un mensaje puede contener:
 | Acción | Resultado |
 |---|---|
 | Responder | Contesta al remitente |
-| Responder a todos | Contesta al remitente y a los destinatarios incluidos |
+| Responder a todos | Contesta al remitente y destinatarios visibles, sin añadir automáticamente CCO |
 | Reenviar | Envía el mensaje a nuevos destinatarios |
 
 Debe utilizarse **Responder a todos** solo cuando la respuesta sea pertinente para todo el grupo.
@@ -294,6 +308,28 @@ Las reglas pueden automatizar acciones como mover, reenviar, responder o clasifi
 
 > ⚠️ **¡Foco Examen!:** Una carpeta compartida requiere permisos; crear una carpeta personal no la hace visible para otros usuarios.
 
+### 16.1. Reglas en el cliente de escritorio GroupWise 24
+
+En **Herramientas > Reglas > Nueva** (Tools > Rules > New), asignar un nombre, seleccionar el evento desencadenante, los tipos de elementos y, cuando proceda, condiciones adicionales; añadir las acciones y guardar. La regla debe quedar habilitada.
+
+| Componente | Ejemplos |
+|---|---|
+| Evento | Nuevo elemento, inicio o salida del cliente, tarea completada, activación manual |
+| Condiciones | Restringen los elementos a los que se aplica |
+| Acción | Mover a carpeta o responder, con los datos adicionales requeridos |
+
+> ⚠️ **¡Foco Examen!:** Crear una regla no garantiza su ejecución: debe estar habilitada y cumplirse sus criterios.
+
+Fuentes: [eventos](https://www.novell.com/documentation/groupwise24/gw_guide_userwin/data/rules_triggers.html) y [creación de reglas](https://www.novell.com/documentation/groupwise24/gw_guide_userwin/data/rules_creating_basic.html).
+
+### 16.2. Acceso delegado (Proxy)
+
+En el cliente de escritorio el titular concede permisos desde **Herramientas > Opciones > Seguridad > Proxy Access** (nombres de referencia del manual inglés). Puede asignar derechos distintos a cada usuario: lectura, escritura, acceso a elementos privados y modificación de opciones, reglas o carpetas. Las suscripciones a alarmas y notificaciones requieren pertenecer a la misma oficina postal (post office). Los elementos privados quedan ocultos si no se concede ese derecho específico.
+
+> ⚠️ **¡Foco Examen!:** Leer un buzón delegado no implica poder enviar mensajes en nombre del titular ni leer elementos privados. No confundir Proxy de GroupWise con un servidor proxy de Internet.
+
+[Guía GroupWise 24: derechos Proxy](https://www.novell.com/documentation/groupwise24/gw_guide_userwin/data/proxy_grantingrights.html). Los menús y prestaciones pueden diferir en GroupWise Web.
+
 ## 17. Eliminación, Papelera y purga
 
 Al eliminar un elemento puede trasladarse a la Papelera. Mientras no se purgue, puede ser recuperable.
@@ -348,7 +384,7 @@ Buenas prácticas:
 | InPrivate | **Ctrl + Mayús + N** |
 | Buscar en página | **Ctrl + F** |
 | CCO | Oculta destinatarios a los demás receptores |
-| Responder a todos | Incluye remitente y demás destinatarios |
+| Responder a todos | Incluye remitente y destinatarios visibles, no CCO automáticamente |
 | Cita personal | No invita a otros usuarios |
 | Purgar | Eliminación definitiva según configuración |
 

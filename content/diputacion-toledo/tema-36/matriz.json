@@ -72,9 +72,11 @@
     "recalcular": "F9",
     "contar": "cuenta celdas numéricas",
     "contara": "cuenta celdas no vacías",
-    "csv": "no conserva varias hojas, estilos ni gráficos",
+    "csv": "una hoja de texto; no conserva estilos, gráficos ni estructura ODS; ayuda 26.2 contempla exportar expresiones como texto",
     "guardar": "Ctrl + G (guía española 24.8)",
-    "buscar": "Ctrl + B (guía española 24.8)"
+    "buscar": "Ctrl + B (guía española 24.8)",
+    "limitesCalc248": "1.048.576 filas y 16.384 columnas por hoja; 10.000 hojas por documento",
+    "validez": "Detener, Advertencia, Información, Macro"
   },
   "controlCalidad": {
     "manualCompleto": true,
@@ -117,5 +119,18 @@
     "preguntas": 20,
     "alternativas": 80,
     "certificacionIntegral": false
+  },
+  "cotejoFocal20261209": {
+    "alcance": "Límites y validación guía 24.8; operadores; referencias y CSV con ayuda 26.2 identificada; banco intacto",
+    "certificacionIntegral": false,
+    "pendiente": "Prueba real 24.8 de CSV, desplazamiento de referencias y selección por teclado; verificación de Q011 y su copia en Pages."
+  },
+  "cotejoCSV20261210": {
+    "fuentes": [
+      "https://books.libreoffice.org/en/GS248/GS24803-GettingStartedWithCalc.html",
+      "https://help.libreoffice.org/latest/en-GB/text/scalc/guide/csv_formula.html"
+    ],
+    "alcance": "Manual §16, DIP-T36-011 y DIP-SIM-015-Q38: resultados o expresiones como texto en CSV; no conserva el libro original ni sus hojas y gráficos.",
+    "observacion": "Solo se cambia la justificación de ambas preguntas; claves, opciones e IDs intactos. Cotejo documental; ningún binario de LibreOffice ejecutado."
   }
 }

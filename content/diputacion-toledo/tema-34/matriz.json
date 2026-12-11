@@ -68,8 +68,12 @@
     "aplicacionEscaneo": "Escáner de Windows",
     "camaPlana": "documentos únicos, fotografías o material delicado",
     "alimentador": "varias páginas consecutivas",
-    "dpi": "a mayor resolución, más detalle y mayor tamaño de archivo",
-    "rutaImpresoraRed": "\\\\servidor\\impresora"
+    "dpi": "mayor detalle potencial y normalmente mayor tamaño",
+    "rutaImpresoraRed": "\\\\servidor\\impresora",
+    "formatosWindowsScan": "JPEG, PNG, TIFF, BMP (documentados por Microsoft)",
+    "predeterminada": "manual con gestión automática desactivada; automática última usada, con matiz ubicación móvil",
+    "intercalado": "ordena copias completas",
+    "ocr": "reconocimiento de caracteres, distinto de escanear"
   },
   "controlCalidad": {
     "manualCompleto": true,
@@ -118,5 +122,9 @@
       "preguntasIDs": "DIP-T34 [010,012]",
       "estado": "COTEJADO_2026_11_05"
     }
-  ]
+  ],
+  "cotejoFocal20261209": {
+    "alcance": "Formatos Windows Scan, predeterminada, ejemplos y OCR; UNC comprobada, banco intacto",
+    "certificacionIntegral": false
+  }
 }

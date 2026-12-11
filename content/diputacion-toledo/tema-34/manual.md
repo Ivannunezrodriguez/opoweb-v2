@@ -56,9 +56,9 @@ Windows puede:
 | Opción | Efecto |
 |---|---|
 | Predeterminada manual | El usuario fija una impresora concreta |
-| Administración automática | Windows puede usar como predeterminada la última impresora utilizada |
+| Administración automática | Windows establece como predeterminada la última impresora utilizada; en equipos móviles puede cambiar a la última utilizada en una nueva ubicación |
 
-> ⚠️ **¡Foco Examen!:** Para fijar manualmente una impresora, puede ser necesario desactivar la administración automática de la impresora predeterminada.
+> ⚠️ **¡Foco Examen!:** Para fijar manualmente una impresora, desactivar primero **Permitir que Windows administre mi impresora predeterminada**, seleccionar el dispositivo y pulsar **Establecer como predeterminada**.
 
 ## 4. Cuadro de impresión
 
@@ -88,6 +88,19 @@ Las opciones dependen de la aplicación y de la impresora, pero suelen incluir:
 | Intervalo | Páginas concretas, por ejemplo `1-3,5` |
 
 > ⚠️ **¡Foco Examen!:** **Ctrl + P** abre el cuadro de impresión; no envía necesariamente el trabajo sin confirmación.
+
+### 4.1. Ejemplos prácticos de configuración
+
+| Opción | Resultado |
+|---|---|
+| Dos copias intercaladas de tres páginas | 1, 2, 3; 1, 2, 3 |
+| Dos copias sin intercalar | 1, 1; 2, 2; 3, 3 |
+| Dúplex | Impresión por ambas caras; el borde de volteo determina la orientación |
+| Dos páginas por hoja | Dos páginas del documento en una cara del papel |
+
+Con 8 páginas, una copia, dos páginas por cara y dúplex se necesitan **2 hojas**, si el dispositivo y la aplicación admiten esa combinación. Dúplex por borde largo suele ser apropiado para lectura vertical tipo libro; borde corto, para volteo tipo bloc en orientación vertical.
+
+> ⚠️ **¡Foco Examen!:** Intercalar cambia el orden de las copias, no el número de páginas. Páginas por hoja y dúplex son opciones distintas.
 
 ## 5. Impresión a PDF
 
@@ -206,7 +219,9 @@ Formatos frecuentes:
 | PNG | Imágenes con buena calidad y sin pérdidas destructivas |
 | TIFF | Archivo de alta calidad, a menudo de mayor tamaño |
 
-La disponibilidad depende de la aplicación y del dispositivo.
+La disponibilidad depende de la aplicación y del dispositivo. En particular, la documentación de Microsoft de **Escáner de Windows (Windows Scan)** enumera **JPEG, PNG, TIFF y mapa de bits (BMP)**. PDF no figura entre las opciones documentadas de esa aplicación; para crear un PDF multipágina puede recurrirse a otro programa compatible o a una conversión posterior. Un PDF que solo contiene imágenes no ofrece necesariamente texto seleccionable: para reconocer caracteres se requiere OCR, que es una operación distinta de escanear.
+
+[Microsoft Support: instalar y usar un escáner](https://support.microsoft.com/en-us/windows/hardware/printer/install-and-use-a-scanner-in-windows).
 
 > ⚠️ **¡Foco Examen!:** JPEG suele reducir tamaño mediante compresión con pérdida; PNG conserva mejor gráficos y texto nítido.
 
@@ -286,7 +301,8 @@ Cuando exista impresión segura, el trabajo puede quedar retenido hasta que el u
 | Escaneo | Aplicación Escáner de Windows |
 | Cama plana | Documento único o delicado |
 | Alimentador | Varias páginas |
-| Mayor dpi | Más detalle y mayor tamaño |
+| Mayor dpi | Mayor detalle potencial y normalmente mayor tamaño |
+| Windows Scan: formatos documentados | JPEG, PNG, TIFF y BMP |
 | Ruta compartida | `\\servidor\impresora` |
 
 ## 16. Esquema final
@@ -350,3 +366,5 @@ La aplicación **Escáner de Windows** puede requerir instalación desde **Micro
 **Documentación oficial:** [Microsoft: instalar y usar un escáner](https://support.microsoft.com/en-us/windows/hardware/printer/install-and-use-a-scanner-in-windows) y [Microsoft: servicio de cola de impresión](https://support.microsoft.com/en-us/windows/hardware/printer/fix-print-spooler-service-not-running-errors-in-windows).
 
 **Cierre editorial del bloque 32–35:** **05/11/2026**. [Informe de evidencia](../cierre-editorial-32-35-2026-11-05.md). No equivale a validación end-to-end en navegador real/móvil.
+
+**Revisión focal 09/12/2026:** [Microsoft: escáner](https://support.microsoft.com/en-us/windows/hardware/printer/install-and-use-a-scanner-in-windows) y [predeterminada](https://support.microsoft.com/en-us/windows/hardware/printer/set-a-default-printer-in-windows). Rutas UNC comprobadas en texto fuente; no se modifican porque ya tienen dos barras iniciales y una interna. Ejemplos de impresión didácticos, no probados en dispositivo real.

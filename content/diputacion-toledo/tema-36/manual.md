@@ -46,12 +46,14 @@ Las columnas se identifican con letras y las filas con números. La referencia `
 
 Un rango continuo se expresa con dos referencias separadas por dos puntos, por ejemplo `A1:C5`.
 
+Según la guía de iniciación de Calc **24.8**, cada documento admite hasta **10.000 hojas**, cada una con **1.048.576 filas** y **16.384 columnas** (última columna **XFD**).
+
 ### Selección
 
 - una celda: clic;
 - rango continuo: arrastre o **Mayús + clic**;
 - rangos no contiguos: **Ctrl + selección**;
-- toda la hoja: cuadro de la esquina superior izquierda o **Ctrl + A** según el contexto.
+- toda la hoja: cuadro de la esquina superior izquierda; los atajos de selección dependen de la configuración y del contexto.
 
 > ⚠️ **¡Foco Examen!:** `A1:C5` incluye todas las celdas comprendidas entre ambas referencias, no solo A1 y C5.
 
@@ -103,6 +105,9 @@ El orden ordinario de cálculo respeta:
 | `=` | Igual |
 | `<>` | Distinto |
 | `>` / `<` | Mayor / menor |
+| `>=` / `<=` | Mayor o igual / menor o igual |
+| `%` | Porcentaje |
+| `&` | Concatenación de texto |
 
 > ⚠️ **¡Foco Examen!:** `=1+2*3` devuelve 7, mientras que `=(1+2)*3` devuelve 9.
 
@@ -115,7 +120,129 @@ El orden ordinario de cálculo respeta:
 | Mixta | `$A1` | Columna fija |
 | Mixta | `A$1` | Fila fija |
 
-La tecla **F4** alterna los distintos tipos de referencia mientras se edita una fórmula.
+La tecla **F4** alterna los distintos tipos de referencia mientras se edita una fórmula. La fijación mediante `# Tema 36 · LibreOffice 24 Calc
+
+## Epígrafe oficial
+
+**LibreOffice 24 II. Elaboración y uso de hojas de cálculo con LibreOffice 24 Calc.**
+
+**Estado editorial:** `AUDITADO`
+
+## 1. Concepto y finalidad
+
+LibreOffice Calc es la aplicación de hoja de cálculo de LibreOffice. Permite **introducir, calcular, analizar, ordenar, filtrar y representar datos** mediante tablas, fórmulas, funciones y gráficos.
+
+El formato nativo de Calc es **ODS**.
+
+| Elemento | Función |
+|---|---|
+| Libro | Archivo completo de Calc |
+| Hoja | Cada pestaña incluida en el libro |
+| Celda | Intersección de fila y columna |
+| Rango | Conjunto de celdas |
+| Fórmula | Expresión que calcula un resultado |
+| Función | Fórmula predefinida |
+
+> ⚠️ **¡Foco Examen!:** El libro puede contener varias hojas. Una hoja no es un archivo independiente salvo que se exporte o copie a otro libro.
+
+## 2. Interfaz de Calc
+
+La ventana incluye:
+
+- barra de menús;
+- barras de herramientas;
+- cuadro de nombre;
+- barra de fórmulas;
+- encabezados de filas y columnas;
+- área de celdas;
+- pestañas de hojas;
+- barra de estado.
+
+El **cuadro de nombre** muestra la referencia de la celda activa o del rango seleccionado. La **barra de fórmulas** permite introducir o modificar datos y fórmulas.
+
+> ⚠️ **¡Foco Examen!:** La barra de fórmulas muestra la fórmula almacenada; la celda muestra normalmente su resultado.
+
+## 3. Filas, columnas, celdas y rangos
+
+Las columnas se identifican con letras y las filas con números. La referencia `B4` designa la celda situada en la columna B y fila 4.
+
+Un rango continuo se expresa con dos referencias separadas por dos puntos, por ejemplo `A1:C5`.
+
+Según la guía de iniciación de Calc **24.8**, cada documento admite hasta **10.000 hojas**, cada una con **1.048.576 filas** y **16.384 columnas** (última columna **XFD**).
+
+### Selección
+
+- una celda: clic;
+- rango continuo: arrastre o **Mayús + clic**;
+- rangos no contiguos: **Ctrl + selección**;
+- toda la hoja: cuadro de la esquina superior izquierda; los atajos de selección dependen de la configuración y del contexto.
+
+> ⚠️ **¡Foco Examen!:** `A1:C5` incluye todas las celdas comprendidas entre ambas referencias, no solo A1 y C5.
+
+## 4. Introducción y edición de datos
+
+Una celda puede contener:
+
+- texto;
+- número;
+- fecha;
+- hora;
+- porcentaje;
+- moneda;
+- fórmula.
+
+Para editar el contenido puede utilizarse doble clic, la barra de fórmulas o **F2**.
+
+### Relleno automático
+
+El controlador de relleno permite copiar valores, fórmulas o continuar series. Al arrastrarlo sobre una fórmula, las referencias relativas se ajustan.
+
+> ⚠️ **¡Foco Examen!:** El controlador de relleno no siempre copia literalmente: puede continuar series o adaptar referencias.
+
+## 5. Fórmulas y operadores
+
+Todas las fórmulas comienzan con el signo **=**.
+
+Ejemplos:
+
+- `=A1+B1`
+- `=A1*10%`
+- `=(A1+B1)/2`
+- `=SUMA(A1:A10)`
+
+El orden ordinario de cálculo respeta:
+
+1. paréntesis;
+2. potencias;
+3. multiplicación y división;
+4. suma y resta.
+
+| Operador | Significado |
+|---|---|
+| `+` | Suma |
+| `-` | Resta |
+| `*` | Multiplicación |
+| `/` | División |
+| `^` | Potencia |
+| `=` | Igual |
+| `<>` | Distinto |
+| `>` / `<` | Mayor / menor |
+| `>=` / `<=` | Mayor o igual / menor o igual |
+| `%` | Porcentaje |
+| `&` | Concatenación de texto |
+
+> ⚠️ **¡Foco Examen!:** `=1+2*3` devuelve 7, mientras que `=(1+2)*3` devuelve 9.
+
+## 6. Referencias relativas, absolutas y mixtas
+
+| Tipo | Ejemplo | Comportamiento al copiar |
+|---|---|---|
+| Relativa | `A1` | Cambia fila y columna |
+| Absoluta | `$A$1` | No cambia |
+| Mixta | `$A1` | Columna fija |
+| Mixta | `A$1` | Fila fija |
+
+ se refiere al comportamiento al **copiar** fórmulas. Si se desplaza el área referenciada, por ejemplo al insertar filas o columnas, Calc puede actualizar también las referencias absolutas. [Ayuda oficial 26.2 sobre referencias](https://help.libreoffice.org/latest/es/text/scalc/guide/relativ_absolut_ref.html); comprobación específica de este matiz en instalación 24.8 pendiente.
 
 > ⚠️ **¡Foco Examen!:** El signo `$` fija únicamente la fila o columna a la que precede.
 
@@ -213,7 +340,16 @@ La validación restringe lo que puede introducirse en una celda, por ejemplo:
 - listas de valores permitidos;
 - longitudes concretas.
 
-Puede mostrar mensajes de ayuda y alertas de error.
+En **Datos > Validez** se configuran criterios, ayuda de entrada y alertas. La guía Calc 24.8 distingue cuatro acciones ante una entrada no válida:
+
+| Acción | Efecto |
+|---|---|
+| Detener | Rechaza la entrada |
+| Advertencia | Permite aceptar o cancelar |
+| Información | Permite aceptar o cancelar |
+| Macro | Ejecuta la macro configurada |
+
+La validez no garantiza por sí sola la ausencia de datos incorrectos. La herramienta Detective permite marcar entradas no válidas.
 
 > ⚠️ **¡Foco Examen!:** La validación controla la entrada; no sustituye por sí sola la protección de hoja.
 
@@ -284,7 +420,7 @@ Calc abre y guarda formatos como:
 
 Al guardar en formatos ajenos puede aparecer un aviso por posibles diferencias de compatibilidad.
 
-> ⚠️ **¡Foco Examen!:** CSV almacena datos tabulares, pero no conserva fórmulas, varias hojas, estilos ni gráficos como un libro ODS.
+> ⚠️ **¡Foco Examen!:** CSV guarda texto tabular de una sola hoja, no los gráficos, los estilos ni la estructura de un libro ODS. La [guía de iniciación de Calc 24.8](https://books.libreoffice.org/en/GS248/GS24803-GettingStartedWithCalc.html) documenta cómo exportar valores y expresiones de fórmula; la [ayuda 26.2](https://help.libreoffice.org/latest/en-GB/text/scalc/guide/csv_formula.html) explica la selección entre resultados y expresiones como texto. Guardar la expresión en el CSV no equivale a conservar un libro de cálculo funcional. Cotejo documental, sin ejecutar Calc 24.8.
 
 ## 17. Atajos esenciales
 
@@ -377,3 +513,5 @@ El filtro limita temporalmente los registros mostrados; ordenar cambia su dispos
 > ⚠️ **¡Foco Examen!:** Al copiar `$A2` varía la **fila**; al copiar `B$1` varía la **columna**. **CONTAR.SI** aplica criterio, **CONTAR** cuenta números sin criterio.
 
 **Cierre editorial:** **05/11/2026**, [informe de lote](../cierre-editorial-36-39-2026-11-05.md). Pendiente certificación funcional transversal.
+
+**Revisión focal 09/12/2026:** [Guía Calc 24.8, iniciación](https://books.libreoffice.org/en/GS248/GS24803-GettingStartedWithCalc.html), [Calc Guide 24.8, datos y validez](https://books.libreoffice.org/en/CG248/CG24802-EnteringandEditingData.html), [ayuda 26.2 CSV](https://help.libreoffice.org/latest/en-GB/text/scalc/guide/csv_formula.html). Se distingue la versión de las fuentes; sin prueba real 24.8.

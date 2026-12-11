@@ -98,6 +98,20 @@ Un certificado electrónico es una declaración electrónica que vincula datos d
 
 Un certificado cualificado debe ser expedido por un prestador cualificado y cumplir los requisitos del Reglamento eIDAS.
 
+### 6.1. Identidad, representación y comprobación (arts. 6–8)
+
+| Titular | Identificación |
+|---|---|
+| Persona física | Nombre, apellidos e identificador legal, o pseudónimo expresamente identificado como tal |
+| Persona jurídica | Denominación social y NIF o identificador registral equivalente |
+| Representante | Identidad del representado, acreditación documental de facultades y datos registrales cuando sean obligatorios |
+
+La comprobación ordinaria de identidad exige personación; se admite la legitimación notarial de la firma de la solicitud y métodos remotos con seguridad equivalente conforme a la regulación aplicable. Se comprueban también los atributos profesionales y las facultades de representación. Puede dispensarse la nueva comprobación de circunstancias permanentes acreditadas en una relación previa cuando concurran los requisitos del art. 7.6 y hayan pasado **menos de 5 años** desde la identificación.
+
+El pseudónimo no exime al prestador de comprobar y documentar la identidad real, que deberá facilitar a las autoridades competentes en los casos del art. 8.
+
+> ⚠️ **¡Foco Examen!:** Menos de **5 años** desde la identificación previa no equivale al máximo de vigencia de un certificado cualificado.
+
 ## 7. Vigencia, suspensión y revocación
 
 La eficacia de un certificado depende de:
@@ -118,6 +132,18 @@ La revocación extingue su validez desde el momento legalmente previsto. Un cert
 | Suspensión | Solo cuando concurra una causa legal y la **declaración de prácticas la prevea** | **Art. 5.2** |
 
 > ⚠️ **¡Foco Examen!:** El máximo de **5 años** no es una duración universal obligatoria. La suspensión solo procede bajo las condiciones legales y de la declaración de prácticas.
+
+### 7.2. Causas y comunicación (art. 5)
+
+| Revocación | Suspensión (si está prevista en la declaración de prácticas) |
+|---|---|
+| Solicitud autorizada; compromiso de claves o uso indebido; orden judicial o administrativa; fallecimiento y demás cambios personales o jurídicos previstos por la ley; fin de representación; cese del prestador sin transferencia; datos falsos o alterados; criptografía insegura; otras causas lícitas previstas. | Solicitud autorizada, orden judicial o administrativa, inseguridad criptográfica; también duda sobre compromiso de claves o falsedad/alteración de datos. |
+
+El representante y el representado deben solicitar la revocación al modificarse o extinguirse la representación. El prestador comunica al titular el motivo y el momento de pérdida de eficacia, antes o al mismo tiempo que actualiza el servicio de consulta, mediante un medio que permita acreditar recepción cuando sea factible.
+
+> ⚠️ **¡Foco Examen!:** No todas las causas de revocación permiten suspender; la suspensión requiere previsión en la declaración de prácticas.
+
+Si vence el plazo de suspensión sin que el prestador la levante, el certificado pierde definitivamente su vigencia (art. 5.3).
 
 ## 8. Prestadores y supervisión
 
@@ -141,6 +167,22 @@ Según el **artículo 9.3 de Ley 6/2020**:
 - Preaviso del cese de actividad de un prestador cualificado a clientes y órgano supervisor con al menos **2 meses** de antelación (**9.3.c**).
 
 > ⚠️ **¡Foco Examen!:** Los **15 años** son del **artículo 9.3.a**, **no del 11.3.a**. La cifra de **1,5 millones de euros** corresponde al seguro, no al valor del certificado.
+
+### 8.2. Inicio, supervisión y plazos nacionales
+
+| Actuación | Regla | Ley 6/2020 |
+|---|---|---|
+| Prestador no cualificado | Sin verificación previa; comunicar inicio, cambios y cese en **3 meses** | Art. 12 |
+| Verificación previa de cualificación | Resolver y notificar en **6 meses**; silencio desestimatorio | Art. 16.2 |
+| Informe de actividad del cualificado | Hasta el **1 de febrero** de cada año, referido al año anterior | Art. 17.3 |
+
+> ⚠️ **¡Foco Examen!:** No confundir la comunicación de actividad del no cualificado con la verificación previa del cualificado.
+
+### 8.3. Obligaciones adicionales y control
+
+El art. 9 exige información veraz, protección de las claves y consulta pública del estado de los certificados expedidos. La custodia de datos de creación por el prestador solo se admite cuando los gestiona en nombre del titular con las garantías legales. El art. 13.3 establece un máximo de **1 mes** para ampliar la información del incidente tras su notificación y, si se ha resuelto, tras su resolución. Retirar la cualificación de la lista de confianza es independiente de sancionar (art. 16.3).
+
+> ⚠️ **¡Foco Examen!:** La retirada de cualificación no equivale a una multa administrativa.
 
 ## 9. Nuevos servicios de eIDAS 2
 
@@ -229,12 +271,11 @@ Con carácter general, se exige firma para:
 
 ## 12. Actuación administrativa automatizada
 
-Las Administraciones pueden utilizar:
+La actuación automatizada se realiza íntegramente por medios electrónicos dentro de un procedimiento, sin intervención directa de empleado público. Deben designarse previamente los órganos técnicos competentes y el responsable a efectos de impugnación (art. 41 de la Ley 40/2015).
 
-- sello electrónico de órgano;
-- código seguro de verificación;
-- firma electrónica del empleado público;
-- sistemas automatizados previstos legalmente.
+El art. 42 contempla dos sistemas: sello electrónico basado en certificado reconocido o cualificado y código seguro de verificación (CSV), comprobable en sede electrónica. La firma personal del titular del órgano o empleado se regula separadamente en el art. 43.
+
+> ⚠️ **¡Foco Examen!:** La firma personal del empleado no es uno de los dos sistemas enumerados en el art. 42.
 
 | Sistema | Uso habitual |
 |---|---|
@@ -280,6 +321,26 @@ Los prestadores responden por daños causados intencionadamente o por negligenci
 - asegurar conservación de datos relevantes;
 - transferir servicios o registros cuando proceda;
 - mantener accesible la información sobre certificados revocados o expirados.
+
+### 15.0. Responsabilidad y límites (arts. 10–11)
+
+El prestador mantiene frente a terceros la responsabilidad por las funciones delegadas, incluida la comprobación de identidad.
+
+Los límites legales de responsabilidad incluyen información incorrecta que no pudo detectarse con diligencia, falta de comunicación de cambios, custodia negligente de claves, omisión de solicitud de suspensión o revocación cuando exista duda sobre su confidencialidad, utilización tras caducidad o notificación de pérdida de vigencia, negligencia del destinatario y datos acreditados mediante documentos oficiales o públicos conforme al art. 11.
+
+> ⚠️ **¡Foco Examen!:** Delegar la identificación no libera al prestador de responsabilidad frente a terceros.
+
+### 15.1. Régimen sancionador nacional (arts. 19, 19 bis y 20)
+
+| Infracción | Multa |
+|---|---:|
+| Leve | Hasta **50.000 €** |
+| Grave | **50.001–150.000 €** |
+| Muy grave | **150.001–300.000 €** |
+
+Duración máxima del procedimiento: **9 meses** desde la incoación; simplificado: **3 meses**. En infracciones leves o graves, el órgano competente puede optar por apercibimiento y exigir medidas correctoras en el plazo que determine, conforme al art. 19 bis. Su incumplimiento da lugar a la apertura del procedimiento correspondiente.
+
+> ⚠️ **¡Foco Examen!:** El apercibimiento previo del art. 19 bis no se contempla para infracciones muy graves.
 
 ## 16. Tabla final de examen
 
@@ -340,3 +401,7 @@ ADMINISTRACIÓN ELECTRÓNICA
 **Fuentes oficiales:** https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046 ; https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822 ; https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565 . **20 preguntas**; pendiente revisión integral y comprobación de navegación.
 
 **Cierre editorial de bloque:** **05/11/2026**, [informe C1 28–31](../cierre-editorial-28-31-2026-11-05.md). Pruebas funcionales transversales no completadas.
+
+**Revisión focal 09/12/2026:** [Ley 6/2020 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046), arts. 5, 12, 16, 17 y 19–20; [Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566), arts. 41–43. Sin nueva certificación del calendario eIDAS 2 ni de todo el banco.
+
+**Ampliación focal 09/12/2026:** [Ley 6/2020, arts. 5–11, 13 y 16.3](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046). Sin nuevo cotejo integral de eIDAS.

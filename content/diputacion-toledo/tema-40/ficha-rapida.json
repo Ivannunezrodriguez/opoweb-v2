@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 40 · Periféricos del ordenador personal",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-09",
   "status": "COTEJO_FOCAL_FUENTES_TECNICAS_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-40/manual.md",
   "source": {
@@ -83,6 +83,18 @@
       "articles": "Microsoft Support: hardware",
       "fact": "Plug and Play automatiza detección y configuración; controlador permite al sistema operativo comunicarse con periférico.",
       "trap": "Plug and Play no implica ausencia de controlador."
+    },
+    {
+      "title": "Impresión térmica",
+      "articles": "Zebra: direct thermal vs thermal transfer",
+      "fact": "Directa usa soporte termosensible sin cinta; transferencia usa cinta calentada y soporte compatible.",
+      "trap": "No todas las térmicas prescinden de cinta."
+    },
+    {
+      "title": "Funciones NTFS",
+      "articles": "Microsoft Learn: File System Functionality Comparison",
+      "fact": "NTFS admite ACL, registro de cambios, compresión y cifrado integrado; FAT32 y exFAT no ofrecen esas funciones propias del sistema de archivos.",
+      "trap": "Cifrado del volumen por otras herramientas es una cuestión distinta."
     }
   ],
   "editorialNote": "Tarjetas de repaso focal basadas en manual y fuentes técnicas de referencia. Pendiente cotejo exhaustivo de alternativas, CI, E2E y despliegue público."

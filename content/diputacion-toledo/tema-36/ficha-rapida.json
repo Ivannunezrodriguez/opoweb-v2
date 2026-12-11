@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 36 · LibreOffice 24 Calc",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-09",
   "status": "COTEJO_FOCAL_FUENTES_TECNICAS_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-36/manual.md",
   "source": {
@@ -20,7 +20,7 @@
       "title": "Formato nativo y organización",
       "articles": "LibreOffice Calc, manual de tema 36",
       "fact": "El libro de cálculo utiliza formato ODS, puede contener varias hojas y cada celda se identifica por columna y fila.",
-      "trap": "ODS no equivale a CSV: CSV pierde fórmulas, formato y hojas múltiples."
+      "trap": "CSV no conserva estructura de varias hojas, estilos ni gráficos; la ayuda 26.2 contempla exportar expresiones de fórmula como texto."
     },
     {
       "title": "Referencias relativas, absolutas y mixtas",
@@ -69,6 +69,24 @@
       "articles": "Guía LibreOffice 24.8 española",
       "fact": "En la guía de referencia Ctrl + G guarda, Ctrl + B busca y Ctrl + U crea nuevo; F2 edita una celda.",
       "trap": "No mezclar combinaciones internacionales sin advertir distribución e idioma."
+    },
+    {
+      "title": "Límites de Calc 24.8",
+      "articles": "Getting Started 24.8, cap. 3",
+      "fact": "1.048.576 filas, 16.384 columnas y 10.000 hojas por documento como máximo (filas y columnas por hoja).",
+      "trap": "No confundir límites de hoja con límites de documento."
+    },
+    {
+      "title": "Validez de datos",
+      "articles": "Calc Guide 24.8, cap. 2",
+      "fact": "Detener rechaza; Advertencia e Información permiten aceptar o cancelar; Macro ejecuta la macro configurada.",
+      "trap": "Validar no significa rechazar siempre."
+    },
+    {
+      "title": "Operadores",
+      "articles": "Calc, fórmulas",
+      "fact": "% porcentaje, & concatenación, >= y <= comparaciones.",
+      "trap": "Concatenar texto no equivale a sumar números."
     }
   ],
   "editorialNote": "Ficha técnica focal apoyada en manual y fuentes oficiales. No acredita prueba funcional, certificación integral de distractores ni despliegue público."

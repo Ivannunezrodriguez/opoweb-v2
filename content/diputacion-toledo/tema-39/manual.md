@@ -154,13 +154,11 @@ La expresión **ROM** designa memoria de solo lectura o no destinada a modificac
 
 ### 5.3. Memoria virtual
 
-La **memoria virtual** utiliza espacio de almacenamiento para complementar la RAM.
+La **memoria virtual** proporciona a los procesos un espacio de direcciones virtuales. El sistema traduce esas direcciones a direcciones físicas mediante tablas de páginas. No equivale al archivo de paginación.
 
-No es equivalente a ampliar físicamente la RAM porque:
+En Windows, el archivo de paginación es un archivo de sistema opcional que puede respaldar páginas modificadas poco utilizadas y ampliar el límite de memoria comprometida. El uso intensivo de almacenamiento para paginar puede reducir el rendimiento; no añade RAM física.
 
-- el almacenamiento es más lento;
-- su uso intensivo reduce el rendimiento;
-- sirve como mecanismo de apoyo, no como sustituto ideal.
+> ⚠️ **¡Foco Examen!:** Desactivar el archivo de paginación no elimina el espacio de direcciones virtuales. Memoria virtual y archivo de paginación no son sinónimos.
 
 | Memoria | Volatilidad | Velocidad relativa | Uso |
 |---|---|---|---|
@@ -203,7 +201,7 @@ Ventajas habituales:
 | Tecnología | Descripción |
 |---|---|
 | SATA | Interfaz habitual para HDD y SSD SATA |
-| NVMe | Protocolo optimizado para almacenamiento sobre PCIe |
+| NVMe | Protocolo de acceso a almacenamiento no volátil; PCIe es el transporte habitual de SSD locales, pero también existen transportes RDMA y TCP |
 | M.2 | Formato físico que puede alojar dispositivos SATA o PCIe/NVMe |
 
 > ⚠️ **¡Foco Examen!:** M.2 es un formato o conector; NVMe es un protocolo. Un dispositivo M.2 no tiene que ser necesariamente NVMe.
@@ -331,7 +329,7 @@ Secuencia simplificada:
 
 ### 13.1. BIOS y UEFI
 
-UEFI es el firmware moderno que sustituyó funcionalmente a la BIOS tradicional en la mayoría de equipos actuales.
+UEFI es una especificación de interfaz entre el firmware de plataforma y el sistema operativo. Las implementaciones de firmware UEFI han sustituido funcionalmente a la BIOS tradicional en la mayoría de equipos actuales.
 
 Puede gestionar:
 
@@ -415,7 +413,7 @@ Ejemplos de cuello de botella:
 | **M.2** | Formato y conexión física de módulos | No implica por sí solo uso de **NVMe** |
 | **NVMe** | Protocolo para comunicarse con almacenamiento no volátil | No es sinónimo de formato **M.2**; admite diversos transportes |
 | **USB Tipo C** | Forma del **conector** | No asegura **USB4**, **USB Power Delivery** ni modo de vídeo |
-| **UEFI** | Firmware e interfaz de arranque | No es el sistema operativo |
+| **UEFI** | Especificación de interfaz implementada por el firmware de plataforma | No es el sistema operativo |
 | **1 kB** | **1.000 bytes**, prefijo decimal | No equivale a **1 KiB** |
 | **1 KiB** | **1.024 bytes**, prefijo binario | No equivale a **1 kB** |
 
@@ -435,13 +433,15 @@ Ejemplos de cuello de botella:
 | **1 kB** | **1.000 bytes** | No son **1.024 bytes**: eso es **1 KiB** |
 | **Fuente de 750 W** | Potencia de salida disponible según especificación | El PC **no** consume necesariamente **750 W** de forma permanente |
 | **Pasta térmica** | Facilita la **transferencia térmica** entre chip y disipador | No actúa sola como ventilador o sistema frigorífico |
-| **UEFI** | Firmware de arranque | No es un sistema operativo ni equivale automáticamente a **Secure Boot** |
+| **UEFI** | Interfaz de arranque implementada por el firmware | No es un sistema operativo ni equivale automáticamente a **Secure Boot** |
 | **Secure Boot** | Verifica firmas del software de arranque | Es una función de seguridad asociada a UEFI |
 
 La **RAM compartida con la GPU integrada** no equivale a un banco de VRAM dedicado; Intel detalla que los gráficos integrados utilizan memoria de sistema y la cantidad efectiva puede variar. Una fuente de **750 W** no suministra necesariamente esa cifra en todo momento: la potencia demandada depende de los componentes y su trabajo.
 
 **Comparación de memoria:** memoria caché, **RAM** y almacenamiento persistente cumplen funciones distintas. La memoria flash del **SSD** es no volátil; la **RAM** de trabajo es normalmente volátil.
 
-> ⚠️ **¡Foco Examen!:** En almacenamiento **1 KiB=1.024 bytes**, mientras **1 kB=1.000 bytes**. En energía, **750 W** es una capacidad nominal de la fuente, no una factura constante. **Secure Boot** verifica confianza del arranque, **UEFI** es el firmware.
+> ⚠️ **¡Foco Examen!:** En almacenamiento **1 KiB=1.024 bytes**, mientras **1 kB=1.000 bytes**. En energía, **750 W** es una capacidad nominal de la fuente, no una factura constante. **Secure Boot** verifica las firmas del software de arranque conforme a las claves y bases de confianza; **UEFI** define la interfaz implementada por el firmware.
 
 **Fuentes técnicas:** [Intel, memoria gráfica](https://www.intel.com/content/www/us/en/support/articles/000020962/graphics.html), [Intel, fuentes](https://www.intel.com/content/www/us/en/gaming/resources/power-supply.html), [Intel, pasta térmica](https://www.intel.com/content/www/us/en/gaming/resources/how-to-apply-thermal-paste.html) y [Microsoft Learn, Secure Boot](https://learn.microsoft.com/en-us/windows-hardware/drivers/bringup/secure-boot). **Cierre editorial:** [C1 36–39](../cierre-editorial-36-39-2026-11-05.md).
+
+**Revisión focal 09/12/2026:** [Microsoft Learn: espacio virtual](https://learn.microsoft.com/en-us/windows/win32/memory/virtual-address-space), [archivo de paginación](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file), [NVM Express: especificación base y transportes](https://nvmexpress.org/specification/nvm-express-base-specification/), [Microsoft Learn: Secure Boot](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-secure-boot). No se certifica el banco completo ni se han realizado pruebas de hardware.

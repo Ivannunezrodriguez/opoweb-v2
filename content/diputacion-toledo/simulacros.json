@@ -8983,18 +8983,18 @@
         },
         {
           "id": "DIP-SIM-013-Q42",
-          "pregunta": "¿Qué hace la memoria virtual?",
+          "pregunta": "¿Para qué puede usar Windows el archivo de paginación?",
           "opciones": [
             "Elimina la necesidad de sistema operativo",
             "Sustituye físicamente la CPU",
             "Convierte HDD en memoria caché L1",
-            "Utiliza almacenamiento como apoyo a la RAM"
+            "Respaldar páginas modificadas poco utilizadas y ampliar el límite de memoria comprometida"
           ],
           "correcta": 3,
-          "justificacion": "La memoria virtual utiliza espacio de almacenamiento como apoyo para complementar la memoria RAM disponible.",
-          "trampa": "Es más lenta que la RAM y no equivale a instalar físicamente más memoria principal.",
+          "justificacion": "El archivo de paginación permite liberar RAM para páginas más usadas al respaldar páginas modificadas poco utilizadas. También puede elevar el límite de memoria comprometida del sistema.",
+          "trampa": "El archivo de paginación no añade RAM física ni crea el espacio de direcciones virtuales. Este existe aunque el archivo esté desactivado.",
           "referencia": "content/diputacion-toledo/tema-39/manual.md",
-          "respuestaLiteral": "Utiliza almacenamiento como apoyo a la RAM",
+          "respuestaLiteral": "Respaldar páginas modificadas poco utilizadas y ampliar el límite de memoria comprometida",
           "tema": 39,
           "origenId": "DIP-T39-007",
           "referenciaOriginal": "content/diputacion-toledo/tema-39/manual.md#53-memoria-virtual"
@@ -10463,7 +10463,7 @@
         },
         {
           "id": "DIP-SIM-015-Q13",
-          "pregunta": "¿Cuál de las siguientes es una función de la AEPD?",
+          "pregunta": "¿Cuál de las siguientes actuaciones está comprendida en las competencias de la AEPD?",
           "opciones": [
             "Resolver recursos contencioso-administrativos",
             "Aprobar leyes orgánicas",
@@ -10471,13 +10471,13 @@
             "Gestionar el padrón municipal"
           ],
           "correcta": 2,
-          "justificacion": "La AEPD supervisa la normativa de protección de datos, atiende reclamaciones, investiga posibles infracciones y puede adoptar medidas correctivas y sancionadoras.",
-          "trampa": "Sus potestades son administrativas, no legislativas ni jurisdiccionales.",
+          "justificacion": "El art. 47 de la LO 3/2018 remite a las funciones del art. 57 RGPD, entre ellas investigar su aplicación, y a los poderes del art. 58, que incluyen los de investigación y corrección.",
+          "trampa": "Investigar la aplicación del RGPD es una función; adoptar medidas correctivas es ejercer una potestad. La AEPD no legisla ni resuelve recursos judiciales.",
           "referencia": "content/diputacion-toledo/tema-28/manual.md",
           "respuestaLiteral": "Investigar infracciones y adoptar medidas correctivas",
           "tema": 28,
           "origenId": "DIP-T28-007",
-          "referenciaOriginal": "content/diputacion-toledo/tema-28/manual.md#funciones-y-potestades"
+          "referenciaOriginal": "content/diputacion-toledo/tema-28/manual.md#92-funciones-y-potestades"
         },
         {
           "id": "DIP-SIM-015-Q14",
@@ -10921,7 +10921,7 @@
             "Filas de texto"
           ],
           "correcta": 0,
-          "justificacion": "CSV almacena datos tabulares simples separados por delimitadores, pero no conserva varias hojas, estilos, fórmulas como tales ni gráficos.",
+          "justificacion": "CSV guarda texto tabular de una sola hoja y no conserva varias hojas, gráficos ni estilos. Calc puede exportar resultados o escribir expresiones de fórmula como texto; el CSV no conserva el modelo de cálculo del libro original.",
           "trampa": "CSV no es un formato completo de libro de cálculo como ODS o XLSX.",
           "referencia": "content/diputacion-toledo/tema-36/manual.md",
           "respuestaLiteral": "Varias hojas y gráficos",

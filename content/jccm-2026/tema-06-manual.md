@@ -127,7 +127,7 @@ Si la denegación protege derechos o intereses de terceros, se les da audiencia 
 
 > ⚠️ **¡Foco Examen!:** Un mes para reclamar y tres para resolver la reclamación; no confundir con el mes de resolución inicial. La reclamación no es obligatoria.
 
-## Archivos de Castilla-La Mancha (Ley 19/2002, cotejo focal de arts. 5–17)
+## Archivos de Castilla-La Mancha (Ley 19/2002, cotejo focal)
 Comprenden conjuntos documentales producidos o reunidos por administraciones y entidades públicas dependientes; también documentación de corporaciones de derecho público y particulares en el ejercicio de funciones públicas.
 
 | Clase | Finalidad prioritaria |
@@ -137,6 +137,13 @@ Comprenden conjuntos documentales producidos o reunidos por administraciones y e
 | Histórico definitivo | Conservación e investigación histórica, científica y cultural |
 
 > ⚠️ **¡Foco Examen!:** La distribución física de documentos en varios locales no rompe su integración en el archivo público; los archivos históricos no tienen como finalidad prioritaria la gestión ordinaria.
+
+### Alcance: archivo, dependencia y documento (arts. 1–4)
+
+- La Ley 19/2002 organiza los archivos públicos y su acceso en Castilla-La Mancha. Se aplica a los integrantes del Sistema, pero los archivos estatales gestionados por la Comunidad conservan las especialidades de la legislación estatal y de los convenios de gestión (arts. 1–2).
+- Los fondos del patrimonio documental que estén en archivos privados no integrados se rigen por la normativa específica de patrimonio histórico. No confundas esos archivos con los privados incorporados al Sistema.
+- El **archivo** es el conjunto documental; el centro, edificio o instalación donde se guarda es una **dependencia**. A efectos de la ley también cuentan los conjuntos de titularidad pública aunque no estén organizados y los centros de documentación de instituciones públicas. Los registros administrativos se rigen primero por su normativa específica (art. 3).
+- **Documento no equivale a expediente en papel:** pueden formar parte de los archivos datos automatizados, mapas, audiovisuales y documentos electrónicos, además de documentación informativa no sometida a un procedimiento concreto (art. 4).
 
 ### Personal, instalaciones y gestión (arts. 7–11)
 
@@ -155,6 +162,36 @@ La ley configura un sistema regional integrado en el español. Distingue los sub
 
 Desde el 16/04/2025, el art. 17 incluye tanto el archivo electrónico único como los archivos físicos del subsistema de la Junta en su Sistema de Gestión de Documentos, sin sacarlos del sistema regional. El sistema de gestión cubre documentos digitales y físicos; el archivo electrónico único no sustituye a los archivos en papel.
 
+### Subsistema de la Junta: quién coordina y dónde se custodia (arts. 18–25)
+
+| Artículo | Qué distingue |
+|---|---|
+| 18 | El órgano coordinador fija reglas técnicas y directrices. Secretarías y responsables de servicios generales vigilan que los archivos estén bien instalados y funcionen. |
+| 19 | La Comisión de Acceso establece criterios en el subsistema de la Junta. Asesora sobre acceso y transferencias, e informa los recursos contra resoluciones de acceso: no los resuelve por esa atribución. No es la Comisión Calificadora del art. 16. |
+| 20 | La documentación integra el Archivo de la Junta aunque se encuentre repartida. El subsistema abarca oficina, centrales, territoriales cuando existan, el edificio del Archivo de Castilla-La Mancha y los Históricos Provinciales respecto de los fondos depositados por la Junta. |
+| 21 | El archivo de oficina reúne lo producido por las unidades para facilitar la gestión del órgano. Una cosa es la dependencia orgánica y otra el control técnico del coordinador. |
+| 22 | Hay archivo central en cada Consejería, Delegación Provincial y organismo con autonomía reconocida expresamente por ley. Recibe fondos de oficina, los conserva y asesora a sus responsables. Lo dirige un archivero del Archivo de Castilla-La Mancha. |
+| 23 | Puede crearse un archivo territorial en cada provincia. Recibe fondos de las oficinas de delegaciones y entidades provinciales y lo dirige un archivero del Archivo de Castilla-La Mancha. |
+| 24 | El Archivo de Castilla-La Mancha cumple funciones intermedias e históricas en la organización central. Recibe fondos de archivos centrales regionales y los de organismos regionales suprimidos con independencia de la antigüedad. |
+| 25 | Los Archivos Históricos Provinciales cumplen la función histórica periférica, sin perjuicio de la legislación estatal. Reciben fondos territoriales o, cuando no haya territorial, de los centrales provinciales; también los de organismos provinciales suprimidos cualquiera que sea su antigüedad. |
+
+**Para distinguirlos:** oficina = apoyo a la gestión; central = recibe y coordina oficinas; territorial = provincial y potestativo; Archivo de Castilla-La Mancha = intermedio e histórico central; Histórico Provincial = histórico periférico. Los plazos de transferencia no se deducen de este cuadro.
+
+### Otros subsistemas: depósito, autonomía y asistencia (arts. 26–31)
+
+| Subsistema | Desarrollo y ejemplos | Depósito voluntario de documentos de más de 15 años |
+|---|---|---|
+| Cortes (26) | Normativa propia. Abarca, entre otros, a los servicios de las Cortes, órganos parlamentarios y grupos. El listado legal no acredita que hoy estén constituidas todas las instituciones que cita. | En el Archivo de Castilla-La Mancha con informe previo del Consejo de Archivos, por racionalización financiera y eficacia. |
+| Consejo Consultivo (27) | Custodia su Secretaría General. Para desarrollar el subsistema debe recabar informe previo del Consejo de Archivos. | En el Archivo de Castilla-La Mancha con informe previo, por los motivos anteriores. |
+| Entidades Locales (28–30) | Desarrollo reglamentario propio y dictamen del Consejo de Archivos, que dispone de 30 días. Incluye organismos autónomos y, en los términos del art. 28, empresas, fundaciones y delegados de funciones públicas. | Los municipios pueden depositar en su Archivo Histórico Provincial, previo informe del Consejo de Archivos. |
+| Universidad de Castilla-La Mancha (31) | Desarrollo reglamentario con informe previo, sin perjuicio de la legislación estatal. Incluye sus unidades, centros y servicios, así como las entidades vinculadas o participadas. | En cualquier archivo gestionado por la Junta con informe previo, por racionalización financiera y eficacia. |
+
+La Diputación gestiona sus propios archivos y apoya técnica y económicamente a los archivos municipales. Somete sus planes de actuación municipal a informe del Consejo de Archivos y se coordina con la Junta (art. 29). Los municipios pueden compartir archivero o concentrar sus fondos en un edificio común; el archivero municipal es obligatorio **por encima de 20.000 habitantes**, no automáticamente al alcanzar la cifra (art. 30).
+
+### Custodia para la gestión e información administrativa (arts. 32–33)
+
+La custodia permite acreditar actuaciones y derechos, comprobar legalidad y transparencia y facilitar la simplificación (art. 32). En información administrativa, el archivo puede preparar estadísticas e informes que le pida la institución de la que depende. Puede prestar originales a la **institución productora** para actividades de su competencia y facilitar los datos y documentos necesarios a quienes estén legalmente habilitados para inspección, jurisdicción o control (art. 33). No es un préstamo general de originales al público.
+
 ### Acceso a los documentos de archivo (arts. 34–42)
 
 Este apartado explica el régimen específico de los archivos. No traslades automáticamente su autoridad competente, sus plazos de apertura documental o su régimen de recursos a una solicitud de transparencia.
@@ -171,11 +208,36 @@ Este apartado explica el régimen específico de los archivos. No traslades auto
 
 El art. 41 obliga a valorar si se puede dar copia suprimiendo información confidencial. La autorización anticipada razonada de su apartado 2 se refiere solo a los plazos del art. 40.1 y 40.2. El art. 42 regula acceso por el propio afectado o con permiso expreso: si no consienten todos, no se facilita el documento íntegro por esta vía, sino la parte relativa a quien consintió. En los términos del art. 42.b, pueden consentir los herederos antes de que transcurran los plazos del art. 40.3.
 
+### Conservación y censo (arts. 43–44)
+
+- Los documentos de titularidad pública no se pueden enajenar, adquirir por prescripción ni embargar. Solo salen del archivo u oficina si concurre una excepción establecida en la ley; el centro conserva una copia hasta que acabe el uso exterior y se restituyan al lugar de origen.
+- Quien cese teniendo documentación pública a su cargo la entrega a su sustituto o al archivo correspondiente. Si se retiene indebidamente en manos privadas, la Administración titular ordena su traslado a un archivo público, sin perjuicio de responsabilidades.
+- La Junta confecciona el censo en coordinación con las demás administraciones. Incluye la entidad y naturaleza de los fondos, su conservación y seguridad. Deben colaborar y comunicar cambios tanto las autoridades y empleados públicos como los particulares propietarios o poseedores de documentos del patrimonio documental.
+
+### Transferencia frente a eliminación (arts. 45–49)
+
+- **Transferir** cambia el archivo custodio y con él la responsabilidad de conservación; la entrega se documenta mediante relación escrita (art. 45). Los máximos de custodia antes de pasar a la fase siguiente son **5 años** en oficina, **15** en el central y **30** en el intermedio (art. 46.1).
+- **Inicio del cómputo:** en expedientes administrativos cuenta el acto que pone fin al procedimiento, no la fecha de apertura. Si el expediente es de información y carece de acto final, cuenta el primer documento. Para un fichero automatizado, el primer dato incorporado (art. 46.2–3).
+- **Excepciones:** el custodio motiva la ampliación por necesidades de eficacia y la aprueba la Comisión de Acceso correspondiente. Si se traspasan funciones, se entrega la documentación imprescindible para la gestión y se levanta acta. En caso de supresión, extinción o privatización, pasa al archivo público correspondiente la documentación no imprescindible para la gestión (art. 47).
+- **Eliminar** es un procedimiento especial, no un efecto automático del vencimiento de los plazos. Los responsables de archivos públicos pueden proponer la eliminación a la Comisión Calificadora cuando falte utilidad administrativa. Su dictamen es vinculante, pero la resolución corresponde al órgano competente y se publica en el DOCM. Tras la destrucción autorizada se expide certificado para la Secretaría de la Comisión. Si se ordena conservar permanentemente, el destino es el archivo histórico (arts. 48–49).
+
+### Infracciones, sanciones y caducidad (arts. 50–55)
+
+| Nivel | Ejemplos del art. 51 | Multa (art. 52) | Prescripción de la infracción (art. 55.1) |
+|---|---|---|---|
+| Leve | No colaborar en el censo; causar daño por incumplir obligaciones si otra norma no tipifica el hecho. | 90,15 a 3.005,06 € | 1 año |
+| Grave | Daño grave a archivos; retener indebidamente documentos públicos tras cesar o desde una entidad privada; obstaculizar el préstamo a la institución productora; quebrantar un deber de secreto; reiterar dos leves. | 3.005,07 a 150.253,03 € | 5 años |
+| Muy grave | Divulgar o utilizar indebidamente secretos oficiales; no conservar el patrimonio documental; impedir el acceso ciudadano o permitirlo a documentos restringidos; reiterar dos graves. | 150.253,04 a 901.518,16 € | 10 años |
+
+- **No confundas multa y reparación.** La responsabilidad administrativa es compatible con reponer lo alterado al estado anterior e indemnizar los daños a la documentación pública. Para graduar la multa se valoran, entre otros, intencionalidad, beneficio pretendido, alcance del daño y reparación espontánea. La reincidencia exige más de una infracción de igual naturaleza cometida en un año y sanción firme (arts. 52–53).
+- **Competencia:** como regla, la Administración titular del archivo inicia, tramita y resuelve. El art. 54 reserva a la Junta la falta de colaboración con el censo, determinados daños graves, la retención indebida por particulares o entidades privadas y el incumplimiento del deber de conservación (art. 51.1.a, 51.2.a y e, 51.3.b). La retención al cesar (51.2.b) no es esa excepción.
+- **Prescripción no es caducidad.** El art. 55.2 fija **seis meses** como máximo del procedimiento sancionador. Su remisión a la Ley 30/1992 es histórica: la caducidad y el archivo se estudian hoy con los arts. 25.1.b y 95.3 de la [Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a25). La caducidad no provoca por sí sola la prescripción; el expediente caducado no interrumpe el plazo de prescripción.
+
 ## Fuentes y pendientes
 
 - Cotejo focal 06/12/2026: [Ley 4/2016](https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373), arts. 2.1.g, 4.1.c, 5.1.c, 6.1.a, 23.1.a y 24.1; [Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887), arts. 14.2 y 15.4.
 - [Ley 4/2016 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373), arts. 7–22, 23.1.a y 29–33 (cotejo focal de arts. 25–28, 31–33 y 64 el 03/12/2026).
 - [Análisis de reformas](https://www.boe.es/buscar/doc.php?id=BOE-A-2017-1373): Ley 4/2024 derogó art. 10.2.e con efectos **30/08/2024**; Ley 1/2026 de **26/03/2026** modifica art. 61. La vista consultada del consolidado advierte actualización en proceso.
-- [Ley 19/2002 consolidada](https://www.boe.es/eli/es-cm/l/2002/10/24/19/con/20250415), arts. 5–17 y 34–42 (cotejo focal), actualización **15/04/2025**.
+- [Ley 19/2002 consolidada](https://www.boe.es/eli/es-cm/l/2002/10/24/19/con/20250415), arts. 1–55 (cotejo focal por materias), actualización **15/04/2025**.
 
 Pendiente: detalle y cotejo final de publicidad, procedimiento, conciliación final del banco de límites y vigencia aplicable, organización y conservación no cubiertas por el cotejo focal, y CI/Pages. El banco y la ficha son de entrenamiento parcial. No acredita cobertura integral.

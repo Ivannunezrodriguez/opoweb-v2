@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 31 · Ley 6/2020 y servicios electrónicos de confianza",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-09",
   "status": "COTEJO_FOCAL_ARTICULOS_BOE_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-31/manual.md",
   "source": {
@@ -73,6 +73,54 @@
       "articles": "Reglamento (UE) 2024/1183",
       "fact": "Incorpora identidad digital europea, declaraciones electrónicas de atributos, archivo electrónico y libros mayores electrónicos, entre otros.",
       "trap": "No limitar catálogo de confianza exclusivamente a firmas y certificados."
+    },
+    {
+      "title": "Revocación frente a suspensión",
+      "articles": "Ley 6/2020 art. 5",
+      "fact": "La suspensión requiere previsión en la declaración de prácticas y causas tasadas; revocar extingue vigencia.",
+      "trap": "No todas las causas de revocación permiten suspensión."
+    },
+    {
+      "title": "Prestadores y supervisión",
+      "articles": "Ley 6/2020 arts. 12, 16 y 17",
+      "fact": "No cualificados: comunicación en 3 meses; verificación previa: 6 meses y silencio negativo; informe anual cualificados hasta 1 de febrero.",
+      "trap": "Distinguir comunicación de verificación previa."
+    },
+    {
+      "title": "Actuación automatizada",
+      "articles": "Ley 40/2015 arts. 41–43",
+      "fact": "Sello electrónico o CSV; designación previa de órganos responsables.",
+      "trap": "La firma personal se regula en art. 43, no en art. 42."
+    },
+    {
+      "title": "Sanciones y procedimiento",
+      "articles": "Ley 6/2020 arts. 19–20",
+      "fact": "Leves hasta 50.000 €; graves 50.001–150.000 €; muy graves 150.001–300.000 €. Procedimiento 9 meses, simplificado 3.",
+      "trap": "Apercibimiento del art. 19 bis solo para leves o graves."
+    },
+    {
+      "title": "Identidad y pseudónimo",
+      "articles": "Ley 6/2020 arts. 6–8",
+      "fact": "Se comprueban identidad real y representación; posible dispensa de nueva comprobación en relación previa bajo requisitos del art. 7.6 y menos de cinco años.",
+      "trap": "Pseudónimo no significa anonimato frente al prestador."
+    },
+    {
+      "title": "Fin de suspensión",
+      "articles": "Ley 6/2020 art. 5.3",
+      "fact": "Si no se levanta la suspensión al vencer su plazo, se extingue la vigencia.",
+      "trap": "No se reactiva automáticamente."
+    },
+    {
+      "title": "Responsabilidad delegada",
+      "articles": "Ley 6/2020 arts. 10–11",
+      "fact": "El prestador responde frente a terceros de funciones delegadas; límites legales por negligencia y otras circunstancias.",
+      "trap": "Delegar no exonera."
+    },
+    {
+      "title": "Incidentes y cualificación",
+      "articles": "Ley 6/2020 arts. 13.3 y 16.3",
+      "fact": "Ampliación de información del incidente en un mes según art. 13.3; retirada de cualificación independiente del régimen sancionador.",
+      "trap": "No confundir retirada de la lista con multa."
     }
   ],
   "editorialNote": "Ficha focal basada en manual y fuentes de referencia; pendiente cotejo integral de alternativas, integración web y pruebas técnicas E2E."

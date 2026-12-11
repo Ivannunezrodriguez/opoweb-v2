@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 30 · IVTM, IIVTNU y tasas locales",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "status": "COTEJO_FOCAL_ARTICULOS_BOE_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-30/manual.md",
   "source": {
@@ -71,8 +71,32 @@
     {
       "title": "Límite tasas por servicios",
       "articles": "TRLRHL art. 24.2",
-      "fact": "El importe total de tasas por servicios o actividades no puede exceder en su conjunto el coste real o previsible del servicio o actividad o el valor de la prestación recibida.",
+      "fact": "El importe total no excede en conjunto el coste real o previsible o, en su defecto, el valor de la prestación.",
       "trap": "No se configura como precio privado para obtener libremente beneficio."
+    },
+    {
+      "title": "IVTM: exenciones y tarifas",
+      "articles": "TRLRHL arts. 92–95",
+      "fact": "Ciclomotor: cuota legal fija 4,42 €; motocicleta: cilindrada. Exenciones art. 93.1.e y g a solicitud; discapacidad reconocida de al menos 33 % en el supuesto de uso exclusivo.",
+      "trap": "No confundir cuota legal y cuota municipal ni exención con no sujeción."
+    },
+    {
+      "title": "IIVTNU: incremento del suelo",
+      "articles": "TRLRHL art. 104.5",
+      "fact": "Comparar valores de adquisición y transmisión; si hay suelo y construcción, aplicar a ambos la proporción catastral del suelo al devengo.",
+      "trap": "Sin incremento acreditado no hay sujeción. No descontar gastos ni tributos."
+    },
+    {
+      "title": "Tasas: sustitutos",
+      "articles": "TRLRHL art. 23.2",
+      "fact": "Propietarios por servicios a ocupantes o accesos de vehículos; constructores y contratistas por licencias urbanísticas; aseguradoras por servicios de incendios y salvamento en los supuestos legales.",
+      "trap": "No confundir contribuyente con sustituto."
+    },
+    {
+      "title": "Tasas: suministros",
+      "articles": "TRLRHL art. 24.1.c",
+      "fact": "Régimen especial del 1,5 % de facturación bruta anual municipal para determinados suministros sobre vías públicas; telefonía móvil excluida.",
+      "trap": "No es un porcentaje del beneficio ni una regla general de todas las tasas."
     }
   ],
   "editorialNote": "Ficha focal basada en manual y fuentes de referencia; pendiente cotejo integral de alternativas, integración web y pruebas técnicas E2E."

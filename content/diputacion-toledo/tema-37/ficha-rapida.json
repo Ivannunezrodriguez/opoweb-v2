@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 37 · LibreOffice 24 Base",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-09",
   "status": "COTEJO_FOCAL_FUENTES_TECNICAS_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-37/manual.md",
   "source": {
@@ -69,6 +69,30 @@
       "articles": "LibreOffice Base, fuentes externas",
       "fact": "Base puede trabajar con bases incrustadas o conectar sistemas externos mediante interfaces como JDBC y ODBC según controladores.",
       "trap": "Base no exige que todas las bases sean internas en ODB."
+    },
+    {
+      "title": "Motor y Java",
+      "articles": "Guía de iniciación 24.8, cap. 8",
+      "fact": "Base es una interfaz; HSQLDB y generación de informes necesitan JRE.",
+      "trap": "No todas las conexiones requieren Java."
+    },
+    {
+      "title": "Índices",
+      "articles": "Ayuda actual de Base; conceptos relacionales",
+      "fact": "Índice único restringe duplicados según motor; no único permite repetidos.",
+      "trap": "Índice y clave primaria son conceptos distintos."
+    },
+    {
+      "title": "WHERE y HAVING",
+      "articles": "SQL, ejemplo didáctico",
+      "fact": "WHERE filtra filas; HAVING filtra grupos; GROUP BY agrupa.",
+      "trap": "IS NULL no equivale a = NULL."
+    },
+    {
+      "title": "Calc como fuente y registro",
+      "articles": "Guía de iniciación 24.8, cap. 8",
+      "fact": "Conexión a hoja de cálculo: solo lectura; registrar ODB en Herramientas > Opciones > LibreOffice Base > Bases de datos.",
+      "trap": "Registrar no publica ni copia los datos."
     }
   ],
   "editorialNote": "Ficha técnica focal apoyada en manual y fuentes oficiales. No acredita prueba funcional, certificación integral de distractores ni despliegue público."

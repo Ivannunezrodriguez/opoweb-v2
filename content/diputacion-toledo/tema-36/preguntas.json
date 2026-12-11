@@ -162,7 +162,7 @@
         "Filas de texto"
       ],
       "correcta": 2,
-      "justificacion": "CSV almacena datos tabulares simples separados por delimitadores, pero no conserva varias hojas, estilos, fórmulas como tales ni gráficos.",
+      "justificacion": "CSV guarda texto tabular de una sola hoja y no conserva varias hojas, gráficos ni estilos. Calc puede exportar resultados o escribir expresiones de fórmula como texto; el CSV no conserva el modelo de cálculo del libro original.",
       "trampa": "CSV no es un formato completo de libro de cálculo como ODS o XLSX.",
       "referencia": "content/diputacion-toledo/tema-36/manual.md#16-importación-exportación-y-compatibilidad",
       "respuestaLiteral": "Varias hojas y gráficos"
