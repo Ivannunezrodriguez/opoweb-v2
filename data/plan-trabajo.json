@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "policy": {
     "purpose": "Registro MAESTRO único, editable solo en repositorio privado opoweb-dev. opoweb-v2/data/plan-trabajo.json es copia filtrada y derivada para plan.html, nunca se edita directamente.",
     "states": [
@@ -1188,7 +1188,7 @@
             "Separar modalidad, fase y convocatoria; no fusionar por parecido sin evidencia documental.",
             "Prueba de no duplicación y muestra de expedientes reales; registrar métricas y límites."
           ],
-          "nextAction": "Verificar eliminación del falso aviso de enlace de contratación en Valdemoro en el próximo ciclo; no dar por validado Ontígola hasta una lectura efectiva. Ciruelos no legible en 09/12; recuperar evidencia municipal antes de clasificar. Mantener envíos deshabilitados."
+          "nextAction": "Verificar en el siguiente rastreo natural que los enlaces incrustados de Instagram en Ciruelos no generan candidatos ni revisiones. Identificar por separado si la entrada histórica persiste acumulada; conservar los avisos de sedes oficiales. Valdemoro y Ontígola siguen con lectura parcial; mantener envíos deshabilitados."
         },
         {
           "id": "RAD-JCCM-2026",
@@ -7109,6 +7109,34 @@
       "summary": "Radar natural: 49 fuentes legibles, 155 parciales y 5 fallidas de 209. Cotejadas alertas de Diputación: nueva distribución de aulas C1, sin cambiar el llamamiento, y provisional C2 ya registrada. Valdemoro sin repetición del falso aviso en lectura parcial; Ciruelos produjo un falso aviso social.",
       "evidence": [],
       "limit": "No demuestra cobertura mensual ni exhaustividad de Valdemoro u Ontígola. El ciclo no despliega C1; prioridad de publicación y tareas cerradas intactas."
+    },
+    {
+      "id": "LOG-20261211-QA-PUBLICADOR-C1-PAGES-52",
+      "at": "2026-12-11",
+      "taskIds": [
+        "DIP-C1-01",
+        "JCCM-2026-01",
+        "STUDY-CASARRUBIOS-C2-01",
+        "OPS-ACTIONS-QUOTA-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Una publicación agrupada desde ae2d5bda7c08, site f067aeaf3192: 52/52 copias directas coinciden en la rama pública y por HTTP en Pages. Chromium a 390 y 1280 verifica reloj y corrección de un simulacro largo C1, test general de Casarrubios y 100 preguntas de JCCM Tema 6. Tres rutas internas de control devuelven 404.",
+      "evidence": [
+        "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/48734709315"
+      ],
+      "limit": "Validación focal del sitio real, no auditoría jurídica integral ni batería de salud/E2E completa. No se repitió el publicador ni se cambiaron ajustes de facturación."
+    },
+    {
+      "id": "LOG-20261211-RAD-CIRUELOS-INSTAGRAM",
+      "at": "2026-12-11",
+      "taskIds": [
+        "RAD-13",
+        "RAD-07"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Reproducido el falso candidato de Ciruelos observado en el ciclo natural: un enlace incrustado de Instagram se interpretaba como convocatoria. El filtro por host exacto y ruta excluye estos enlaces de candidatos y revisiones; la regresión conserva un anuncio y una rectificación municipales. Sintaxis y suite Python de Radar pasan en local.",
+      "evidence": [],
+      "limit": "Prueba local con el enlace observado y avisos municipales de prueba. Pendiente el siguiente rastreo natural y comprobar la entrada histórica acumulada. Sin envíos, publicación ni ejecución manual."
     }
   ],
   "decisions": [
@@ -7415,5 +7443,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-10T21:02:46.000Z"
+  "updatedAtUtc": "2026-12-11T08:00:34.000Z"
 }
