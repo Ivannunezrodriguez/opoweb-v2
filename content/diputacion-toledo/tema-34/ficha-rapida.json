@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 34 · Windows 11 Pro: impresión y escaneado",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-09",
   "status": "COTEJO_FOCAL_FUENTES_TECNICAS_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-34/manual.md",
   "source": {
@@ -68,7 +68,25 @@
       "title": "Resolución y formato",
       "articles": "Microsoft Support: opciones escáner",
       "fact": "DPI indica resolución de captura; PDF sirve para documentos y formatos de imagen para fotografías según tarea.",
-      "trap": "Aumentar DPI siempre incrementa peso y no garantiza mejorar legibilidad de original deficiente."
+      "trap": "Aumentar DPI suele aumentar el peso y no garantiza mejorar la legibilidad."
+    },
+    {
+      "title": "Windows Scan: formatos",
+      "articles": "Microsoft Support: instalar y usar un escáner",
+      "fact": "JPEG, PNG, TIFF y BMP son los formatos documentados de Escáner de Windows.",
+      "trap": "PDF multipágina es un formato general, no figura en las opciones documentadas de esta aplicación."
+    },
+    {
+      "title": "Intercalado y páginas por hoja",
+      "articles": "Ejemplo didáctico de configuración de impresión",
+      "fact": "Intercalar agrupa copias completas; páginas por hoja agrupa páginas en una cara; dúplex usa ambas caras.",
+      "trap": "Dos páginas por cara y dúplex permiten cuatro páginas por hoja."
+    },
+    {
+      "title": "OCR y digitalización",
+      "articles": "Conceptos de digitalización",
+      "fact": "OCR reconoce caracteres en imágenes; un PDF escaneado puede contener solo imágenes.",
+      "trap": "Escanear o guardar PDF no implica reconocimiento de texto."
     }
   ],
   "editorialNote": "Ficha técnica basada en manual específico y fuentes oficiales de proveedor; atajos dependientes del idioma/configuración cuando se indique. Sin certificación E2E."

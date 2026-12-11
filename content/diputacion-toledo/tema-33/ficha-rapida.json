@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 33 · Microsoft Edge y OpenText GroupWise 24",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-09",
   "status": "COTEJO_FOCAL_FUENTES_TECNICAS_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-33/manual.md",
   "source": {
@@ -69,6 +69,24 @@
       "articles": "GroupWise 24 Client User Guide",
       "fact": "Integra correo, calendario, contactos, tareas, citas y carpetas compartidas según permisos.",
       "trap": "Una cita personal no envía invitaciones a asistentes por sí sola."
+    },
+    {
+      "title": "Edge: prevención de seguimiento",
+      "articles": "Microsoft Support",
+      "fact": "Básico, Equilibrado (predeterminado) y Estricto.",
+      "trap": "Estricto puede afectar a sitios; no equivale a InPrivate."
+    },
+    {
+      "title": "GroupWise: reglas",
+      "articles": "GroupWise 24 Client User Guide §67.1",
+      "fact": "Herramientas > Reglas > Nueva; evento, tipos, condiciones si procede, acciones y habilitación.",
+      "trap": "Guardar no basta si la regla está deshabilitada."
+    },
+    {
+      "title": "GroupWise: acceso Proxy",
+      "articles": "GroupWise 24 Client User Guide §73",
+      "fact": "Titular concede permisos diferenciados de lectura, escritura y otros; acceso a elementos privados requiere derecho específico.",
+      "trap": "Proxy no supone acceso ilimitado al buzón."
     }
   ],
   "editorialNote": "Ficha técnica basada en manual específico y fuentes oficiales de proveedor; atajos dependientes del idioma/configuración cuando se indique. Sin certificación E2E."

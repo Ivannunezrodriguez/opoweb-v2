@@ -39,6 +39,19 @@ La impresora transforma información digital en una salida física. Sus parámet
 | Térmica | Actúa mediante calor | Tiques y etiquetas |
 | Matricial | Golpea una cinta entintada | Formularios autocopiativos |
 
+### Impresión térmica directa y transferencia térmica
+
+| Tecnología | Funcionamiento | Consumible |
+|---|---|---|
+| Térmica directa | El cabezal calienta un soporte termosensible | Soporte específico, sin cinta de transferencia |
+| Transferencia térmica | El cabezal calienta una cinta que transfiere material al soporte | Cinta y soporte compatibles |
+
+La primera se utiliza habitualmente en tiques y etiquetas de duración limitada; la segunda permite obtener etiquetas más duraderas según los materiales empleados.
+
+> ⚠️ **¡Foco Examen!:** No todas las impresoras térmicas funcionan sin cinta: la transferencia térmica sí la requiere.
+
+[Documentación técnica Zebra](https://www.zebra.com/us/en/resource-library/faq/difference-between-direct-thermal-and-thermal-transfer-printing.html).
+
 La **impresora multifunción** integra varias funciones, normalmente impresión, escaneado y copia. Sus indicadores **ppp (dpi)** y **ppm** no miden lo mismo: el primero indica **resolución** y el segundo **velocidad nominal de impresión**, en páginas por minuto.
 
 > ⚠️ **¡Foco Examen!:** El **tóner** corresponde normalmente a la impresora láser; los **cartuchos de tinta**, a la de inyección.
@@ -83,6 +96,22 @@ Sistemas de archivos frecuentes:
 - **FAT32**: muy compatible, pero con límite de **4 GiB menos 1 byte (4.294.967.295 bytes) por archivo**.
 
 > ⚠️ **¡Foco Examen!:** La capacidad total del dispositivo no es el límite de tamaño por archivo. En FAT32, el máximo real por archivo es **4 GiB menos 1 byte** (2^32 − 1 bytes), no **4 GB decimales**. Una unidad FAT32 puede tener capacidad total mayor que ese límite de archivo.
+
+### Comparativa de funciones de los sistemas de archivos
+
+| Característica | FAT32 | exFAT | NTFS |
+|---|---|---|---|
+| Archivos superiores a 4 GiB | No | Sí | Sí |
+| Listas de control de acceso (ACL) | No | No | Sí |
+| Registro de cambios de archivos | No | No | Sí |
+| Compresión integrada | No | No | Sí |
+| Cifrado a nivel del sistema de archivos | No | No | Sí |
+
+La última fila se refiere a funciones propias del sistema de archivos, no a todas las posibilidades de cifrado de un volumen o dispositivo mediante otras herramientas.
+
+> ⚠️ **¡Foco Examen!:** exFAT admite archivos grandes, pero no ofrece las ACL ni la compresión integrada de NTFS.
+
+[Microsoft Learn: comparación de sistemas de archivos](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison).
 
 ## Lectores y grabadores de CD y DVD
 
@@ -236,3 +265,5 @@ Un cable con conector **USB-C** puede estar limitado a **USB 2.0**, con velocida
 **Fuentes primarias de esta revisión:** [Microsoft, sistemas de archivos](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison), [Microsoft, políticas de retirada](https://learn.microsoft.com/en-us/windows/client-management/client-tools/change-default-removal-policy-external-storage-media), [Microsoft, extracción segura](https://support.microsoft.com/es-es/windows/hardware/safely-remove-hardware-in-windows), [USB-IF, USB-C](https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf), [Epson, matriciales](https://support.epson.com/select/For-Work/Printers/Impact-Dot-Matrix/LX-300%2B-II-Impact-Printer/p/C11C640001), [Microsoft, instalación de controladores](https://support.microsoft.com/es-es/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) y [Microsoft, escáneres](https://support.microsoft.com/es-es/windows/hardware/printer/install-and-use-a-scanner-in-windows).
 
 **Cierre editorial técnico-pedagógico:** **06/11/2026**, [informe detallado](../cierre-editorial-40-2026-11-06.md). Pendiente certificación funcional transversal en navegador/móvil/PWA y accesibilidad.
+
+**Revisión focal 09/12/2026:** documentación técnica Zebra y Microsoft Learn sobre tecnologías térmicas y sistemas de archivos. Se conservan los supuestos, claves y límites previos; no implica certificación integral ni pruebas reales.

@@ -69,7 +69,16 @@
     "titularSello": "persona jurídica",
     "listaConfianza": "identifica prestadores y servicios cualificados",
     "firmaObligatoria": "solicitudes, declaraciones responsables, comunicaciones, recursos, desistimientos y renuncias",
-    "identificacion": "no equivale siempre a firma"
+    "identificacion": "no equivale siempre a firma",
+    "comunicacionNoCualificados": "3 meses",
+    "verificacionPrevia": "6 meses; silencio desestimatorio",
+    "informeAnual": "hasta 1 de febrero",
+    "procedimientoSancionador": "9 meses; simplificado 3",
+    "firmaAutomatizada": "sello o CSV, art. 42 Ley 40/2015",
+    "identificacionPrevia": "menos de 5 años, condiciones art. 7.6",
+    "suspensionNoLevantada": "extinción de vigencia al vencer plazo",
+    "responsabilidadDelegada": "prestador responde frente a terceros",
+    "ampliacionIncidente": "máximo 1 mes, art. 13.3"
   },
   "controlCalidad": {
     "manualCompleto": true,
@@ -90,6 +99,14 @@
     "fecha": "2026-11-05",
     "estado": "AUDITADO_JURIDICO_PEDAGOGICO",
     "informe": "content/diputacion-toledo/cierre-editorial-28-31-2026-11-05.md",
+    "certificacionIntegral": false
+  },
+  "cotejoFocal20261209": {
+    "alcance": "Arts. 5,12,16,17,19–20 Ley 6/2020 y 41–43 Ley 40/2015; manual y ficha; banco intacto",
+    "certificacionIntegral": false
+  },
+  "cotejoFocal20261209B": {
+    "alcance": "Arts. 5.3,6–11,13.3,16.3; manual/ficha/matriz; banco intacto",
     "certificacionIntegral": false
   }
 }

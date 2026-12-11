@@ -74,7 +74,13 @@
     "pdf": "formato de distribución, no sustituto del ODP editable",
     "nuevaPresentacion": "Ctrl + U (guía española 24.8)",
     "agrupar": "Ctrl + Mayús + G",
-    "combinar": "Ctrl + Mayús + K"
+    "combinar": "Ctrl + Mayús + K",
+    "patronesMultiples": "una presentación admite varios patrones",
+    "estilosPresentacion": "modificables, no creables ni eliminables",
+    "multimedia": "Insertar > Audio o vídeo; Galería",
+    "ole": "vinculación o incrustación de objetos",
+    "consola": "dos pantallas compatibles; actual, siguiente, notas, miniaturas y temporizador",
+    "animaciones": "inicio, dirección según efecto, duración, demora y orden"
   },
   "controlCalidad": {
     "manualCompleto": true,
@@ -117,5 +123,10 @@
     "preguntas": 20,
     "alternativas": 80,
     "certificacionIntegral": false
+  },
+  "cotejoFocal20261209": {
+    "alcance": "Guía española 24.8 cap6; vistas, multimedia, OLE, patrones, estilos, animación y consola",
+    "certificacionIntegral": false,
+    "pendiente": "Atajos según instalación y cobertura directa multimedia en banco."
   }
 }

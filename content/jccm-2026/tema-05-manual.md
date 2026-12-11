@@ -93,11 +93,11 @@ La queja o sugerencia no constituye recurso, no detiene los plazos para recurrir
 |---|---|
 | Formulario electrónico | Registro y envío automático a la consejería; adjuntos y recibo descargable |
 | Teléfono **012** | El operador cumplimenta el formulario a petición del interesado y facilita los datos del recibo |
-| Escrito en registro presencial | El personal transcribe su contenido en la aplicación específica, sin un asiento previo duplicado; entrega o envía el recibo por correo postal |
+| Escrito en registro presencial | El personal transcribe su contenido en la aplicación específica, sin un asiento previo duplicado; entrega o envía el recibo por correo postal. Envía de inmediato a la consejería el escrito original y copia del recibo |
 
 Se admite un escrito distinto del formulario normalizado si aporta información suficiente. La remisión original de la Orden a la Ley 30/1992 debe leerse conforme al régimen vigente de la Ley 39/2015.
 
-La **consejería competente** contesta por el canal elegido o, en su defecto, por el utilizado al presentar la comunicación. Si vence el plazo de **15 días hábiles** sin contestación, el interesado puede acudir a la **Inspección General de Servicios** para conocer el motivo y que esta proponga medidas a los órganos competentes. La contestación debe abordar las medidas de mejora o las limitaciones que las impidan, así como ofrecer excusas por el funcionamiento anómalo.
+La **consejería competente** contesta por el canal elegido o, en su defecto, por el utilizado al presentar la comunicación. Si vence el plazo de **15 días hábiles** sin contestación, el interesado puede acudir a la **Inspección General de Servicios** para conocer el motivo y que esta proponga medidas a los órganos competentes. La contestación a la queja también indica los derechos y deberes de la persona, las mejoras previstas o los límites para aplicarlas, y ofrece disculpas por el funcionamiento anómalo.
 
 > ⚠️ **¡Foco Examen!:** Una queja no paraliza el plazo de recurso. La Inspección General de Servicios interviene ante la falta de respuesta, pero no sustituye automáticamente a la consejería competente.
 
@@ -105,7 +105,7 @@ La **consejería competente** contesta por el canal elegido o, en su defecto, po
 
 Versan sobre cuestiones generales de organización, competencias y directorios, no sobre un expediente concreto ni datos especialmente protegidos. El órgano o unidad competente responde al correo electrónico facilitado. Se excluyen materias con procedimientos sectoriales propios de consulta.
 
-**Alcance:** arts. 1–9 y disposiciones leídos en la [reproducción jurídica de la Orden](https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1053694); la sede IZY sigue identificándola como normativa aplicable. PDF original del DOCM no accesible en esta consulta.
+**Cotejo 10/12/2026:** se consultaron los arts. 1–9 y la disposición adicional en el facsímil del **DOCM n.º 211 de 27/10/2011, NID 2011/15078, pp. 35590–35593**. La [ficha del DOCM](https://docm.jccm.es/docm/descargarArchivo.do?ruta=2011%2F10%2F27%2Fpdf%2F2011_15078.pdf&tipo=rutaDocm) no respondió en la consulta; las páginas se leyeron en una [copia facsimilar en un servidor externo](https://dateas.s3.eu-west-2.amazonaws.com/diario-oficial-de-castilla-la-mancha/2011/10/diario-oficial-de-castilla-la-mancha-2011-10-27.pdf#page=12). El cotejo de publicación original no sustituye la comprobación de vigencia y desarrollo posterior.
 
 > ⚠️ **¡Foco Examen!:** El plazo particular de respuesta prometido en una carta puede diferir del régimen general. No confundir ambos.
 

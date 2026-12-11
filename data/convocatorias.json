@@ -129,7 +129,16 @@
       "expediente": null,
       "titulacion": null,
       "permisoConducir": null,
-      "fase": null,
+      "fase": "LISTA_PROVISIONAL",
+      "listaProvisional": {
+        "fechaPublicacion": "2026-12-09",
+        "bopNumero": 234,
+        "admitidos": 786,
+        "excluidos": 105,
+        "plazoSubsanacionDiasHabiles": 10,
+        "fechaFinSubsanacionEstimada": "2026-12-23",
+        "urlOficial": "https://bop.diputoledo.es/webEbop/DocGet?id=26125698%3B0&insert_number=5708&insert_year=2026"
+      },
       "desglosePlazas": null,
       "publicacionConvocatoria": null,
       "fuenteOEP": null,

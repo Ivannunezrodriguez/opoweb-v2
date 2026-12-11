@@ -71,7 +71,13 @@
     "iivtnuOnerosa": "transmitente",
     "iivtnuLucrativa": "adquirente",
     "tasasServicios": "importe total no superior al coste real o previsible",
-    "iivtnuCoeficientesMaximosDesde": "2026-12-01"
+    "iivtnuCoeficientesMaximosDesde": "2026-12-01",
+    "ivtmCiclomotor": "4,42 € cuota legal",
+    "ivtmDiscapacidad": "33 % mínimo en supuesto art. 93.1.e",
+    "ivtmExencionesRogadas": "art. 93.1.e y g",
+    "iivtnuProporcionSuelo": "proporción catastral al devengo aplicada a adquisición y transmisión",
+    "tasasSustitutos": "cuatro supuestos art. 23.2",
+    "tasasSuministros": "1,5 % facturación bruta anual municipal, excluida telefonía móvil"
   },
   "controlCalidad": {
     "manualCompleto": true,
@@ -97,5 +103,10 @@
   "cotejoFocal20261208": {
     "alcance": "TRLRHL arts. 95.6, 98–99 y RDL 29/2026 art. 10; manual y ficha. No certificación integral.",
     "fuente": "https://www.boe.es/eli/es/rdl/2026/10/06/29"
+  },
+  "cotejoFocal20261209": {
+    "alcance": "IVTM, tasas y no sujeción IIVTNU; manual, ficha y matriz. Banco y tabla de coeficientes sin cambios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+    "certificacionIntegral": false
   }
 }

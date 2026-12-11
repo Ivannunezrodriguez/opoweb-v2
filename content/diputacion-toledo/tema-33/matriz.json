@@ -71,7 +71,11 @@
     "buscarPagina": "Ctrl + F",
     "cco": "oculta destinatarios a los demás receptores",
     "citaPersonal": "no invita a otros usuarios",
-    "purgar": "eliminación definitiva según configuración"
+    "purgar": "eliminación definitiva según configuración",
+    "prevencionSeguimiento": "Básico, Equilibrado (predeterminado), Estricto",
+    "responderTodos": "remitente y destinatarios visibles; no CCO automáticamente",
+    "reglas": "evento, tipos, condiciones opcionales, acciones; habilitada",
+    "proxy": "derechos concedidos por titular; privados requieren permiso específico"
   },
   "controlCalidad": {
     "manualCompleto": true,
@@ -120,5 +124,10 @@
       "preguntasIDs": "DIP-T33 [007–012,018–020]",
       "estado": "COTEJADO_2026_11_05"
     }
-  ]
+  ],
+  "cotejoFocal20261209": {
+    "alcance": "Edge seguimiento; GroupWise 24 reglas y Proxy; coherencia CCO",
+    "certificacionIntegral": false,
+    "pendiente": "Retracción de elementos de calendario: captura PDF fallida; no se ha modificado este apartado ni banco."
+  }
 }

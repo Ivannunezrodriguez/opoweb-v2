@@ -33,7 +33,9 @@ La ventana de Impress incluye, entre otros elementos:
 | Esquema | Trabajar con la estructura textual |
 | Notas | Añadir notas para el presentador |
 | Clasificador de diapositivas | Reordenar, copiar o eliminar diapositivas |
-| Patrón | Definir elementos comunes |
+| Patrón de diapositiva | Definir elementos comunes de las diapositivas |
+| Patrón de notas | Configurar el modelo de notas |
+| Patrón de folleto | Configurar el modelo de folletos |
 
 > ⚠️ **¡Foco Examen!:** El **Clasificador de diapositivas** facilita la reorganización global; la vista **Normal** se utiliza para editar el contenido de una diapositiva.
 
@@ -93,7 +95,7 @@ El **patrón de diapositivas** controla los elementos comunes de varias diaposit
 - numeración;
 - estilos generales.
 
-Una **plantilla** sirve como punto de partida reutilizable para nuevas presentaciones.
+Una presentación puede utilizar **varios patrones de diapositiva**. Una **plantilla** sirve como punto de partida reutilizable para nuevas presentaciones.
 
 | Concepto | Función |
 |---|---|
@@ -116,7 +118,14 @@ El texto puede introducirse en marcadores o cuadros de texto. Puede modificarse:
 - viñetas;
 - numeración.
 
-El uso de estilos permite mantener uniformidad. El formato directo actúa solo sobre el objeto o texto seleccionado.
+El uso de estilos permite mantener uniformidad.
+
+| Tipo de estilo | Modificar | Crear | Eliminar |
+|---|---|---|---|
+| Estilo de presentación | Sí | No | No |
+| Estilo de dibujo incluido | Sí | No se crea otro estilo predefinido | No |
+| Estilo de dibujo personalizado | Sí | Sí | Sí |
+ El formato directo actúa solo sobre el objeto o texto seleccionado.
 
 > ⚠️ **¡Foco Examen!:** Aplicar formato directo no modifica automáticamente el patrón ni el resto de diapositivas.
 
@@ -152,6 +161,14 @@ Los objetos pueden:
 
 > ⚠️ **¡Foco Examen!:** Agrupar objetos no los fusiona de forma irreversible.
 
+### 7.1. Multimedia y OLE
+
+Para añadir contenido audiovisual, usar **Insertar > Audio o vídeo**, escoger un archivo compatible y confirmar. Al seleccionarlo se dispone de controles de reproducción multimedia. También se pueden arrastrar recursos compatibles desde la Galería.
+
+OLE permite incorporar objetos de otros módulos, por ejemplo una hoja Calc o una fórmula Math. Un objeto incrustado conserva su contenido dentro del documento de presentación; uno vinculado depende del origen externo. La edición puede utilizar herramientas del módulo correspondiente.
+
+> ⚠️ **¡Foco Examen!:** Un objeto OLE editable no equivale a una captura de pantalla.
+
 ## 8. Tablas y gráficos
 
 Las tablas organizan información en filas y columnas. Los gráficos representan visualmente datos y pueden estar vinculados a datos editables.
@@ -171,7 +188,7 @@ La **transición** afecta al cambio entre diapositivas. La **animación** afecta
 
 Las transiciones pueden configurarse por clic, automáticamente tras un tiempo o según la configuración de la presentación.
 
-Las animaciones pueden definir entrada, énfasis, salida o trayectoria.
+Las animaciones pueden definir entrada, énfasis, salida o trayectoria. El panel Animación permite ajustar el orden de los efectos, el inicio, la dirección cuando proceda, la duración y la demora. Duración es el tiempo que ocupa el efecto; demora es el retraso antes de iniciarse.
 
 > ⚠️ **¡Foco Examen!:** Transición y animación son conceptos distintos.
 
@@ -183,6 +200,10 @@ La presentación puede iniciarse:
 - desde la diapositiva actual con **Mayús + F5**.
 
 Durante la presentación pueden utilizarse controles para avanzar, retroceder, finalizar o acceder a diapositivas concretas.
+
+### Consola de presentación
+
+En un sistema con dos pantallas compatibles, la consola permite consultar las diapositivas actual y siguiente, notas, miniaturas y un temporizador sin mostrar necesariamente esos controles al público. Se habilita en la configuración del pase de diapositivas; puede intercambiarse la pantalla asignada a la consola.
 
 ### Presentación personalizada
 
@@ -319,3 +340,5 @@ IMPRESS
 > ⚠️ **¡Foco Examen!:** La tecla **G** en **Ctrl + Mayús + G** es para **agrupar**, mientras **Ctrl + Mayús + K** sirve para **combinar**. Las animaciones afectan a **objetos** y las transiciones a **diapositivas**.
 
 **Fuentes oficiales:** [teclado de Impress](https://help.libreoffice.org/latest/es/text/simpress/04/01020000.html), [transiciones](https://help.libreoffice.org/latest/es/text/simpress/01/06040000.html) y [guía española 24.8](https://books.libreoffice.org/es/GS248/GS24814-AtajosDeTeclado.html). **Cierre editorial:** [informe C1 36–39](../cierre-editorial-36-39-2026-11-05.md).
+
+**Revisión focal 09/12/2026:** [Guía de iniciación 24.8, capítulo 6](https://books.libreoffice.org/es/GS248/GS24806-IniciacionAImpress.html). Sin prueba en instalación real; atajos dependientes de configuración pendientes de comprobación.

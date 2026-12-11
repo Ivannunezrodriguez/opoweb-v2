@@ -63,7 +63,7 @@
   "datosTest": {
     "formatoNativo": "ODB",
     "campo": "columna",
-    "registro": "fila",
+    "registro": "Herramientas > Opciones > LibreOffice Base > Bases de datos",
     "clavePrimaria": "identifica de forma única cada registro",
     "claveAjena": "referencia una clave de otra tabla",
     "tabla": "almacena datos",
@@ -72,7 +72,11 @@
     "informe": "presenta datos",
     "relacionHabitual": "uno a muchos",
     "filtro": "oculta temporalmente, no elimina",
-    "guardar": "Ctrl + G (guía española 24.8)"
+    "guardar": "Ctrl + G (guía española 24.8)",
+    "motor": "Base es interfaz; HSQLDB y generación de informes requieren JRE",
+    "indice": "único restringe duplicados según motor, no único permite repetición",
+    "consultaAgrupada": "WHERE filtra filas, GROUP BY agrupa, HAVING filtra grupos",
+    "calcFuente": "solo lectura en conexión a hoja de cálculo"
   },
   "controlCalidad": {
     "manualCompleto": true,
@@ -114,6 +118,10 @@
     "informe": "content/diputacion-toledo/cierre-editorial-36-39-2026-11-05.md",
     "preguntas": 20,
     "alternativas": 80,
+    "certificacionIntegral": false
+  },
+  "cotejoFocal20261209": {
+    "alcance": "Guía 24.8 Java, conexión Calc, registro; ayuda actual índices/consultas; ejemplos SQL didácticos no ejecutados",
     "certificacionIntegral": false
   }
 }

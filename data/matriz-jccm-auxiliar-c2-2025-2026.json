@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-09",
   "programaId": "jccm-2025-2026-auxiliar-c2",
   "fuentePrograma": "data/programa-jccm-auxiliar-c2-2025-2026.json",
   "criterio": "Los enlaces a manuales históricos son solo candidatos. Sin descomposición literal de incisos y cotejo normativo, no se acredita cobertura ni se reutilizan preguntas como verificadas.",
@@ -449,7 +449,7 @@
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "88 preguntas; cinco incisos desarrollados, cotejo focal del PDF oficial del Decreto 69/2012 mediante extracción textual; delimitación complementaria títulos IV–VI, DA 1.ª y 2.ª. Pendiente contraste visual y original Orden de quejas, vigencia de desarrollo y CI/Pages. No se cierran incisos.",
+      "pendiente": "88 preguntas y cinco incisos desarrollados. Orden de quejas: 17 preguntas cotejadas con el facsímil publicado en DOCM. Pendientes contraste visual del Decreto 69/2012, desarrollo reglamentario y CI/Pages. No se cierran incisos.",
       "manualPropio": "content/jccm-2026/tema-05-manual.md",
       "fichaPropia": "content/jccm-2026/tema-05-ficha.md",
       "bancoProvisional": "content/jccm-2026/tema-05-preguntas.json",
@@ -469,9 +469,10 @@
         },
         {
           "inciso": "Quejas y sugerencias",
-          "articulos": "Orden 11/10/2011 arts. 1–9 y disposiciones (reproducción Iustel); Decreto 69/2012 y sede IZY; cotejo original pendiente",
-          "fuente": "https://www.jccm.es/web/atencion-a-la-ciudadania/quejas-y-sugerencias",
-          "consulta": "2026-12-03"
+          "articulos": "Orden 11/10/2011 arts. 1–9 y DA; facsímil DOCM 211, pp. 35590–35593, NID 2011/15078. Se cotejan 17 preguntas sin cambiar claves.",
+          "fuente": "https://dateas.s3.eu-west-2.amazonaws.com/diario-oficial-de-castilla-la-mancha/2011/10/diario-oficial-de-castilla-la-mancha-2011-10-27.pdf#page=12",
+          "consulta": "2026-12-10",
+          "fuenteOficial": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2011%2F10%2F27%2Fpdf%2F2011_15078.pdf&tipo=rutaDocm"
         },
         {
           "inciso": "Sistema corporativo de información, atención y registro",
@@ -499,7 +500,11 @@
         "Publicidad activa (cotejo focal)",
         "Derecho de acceso y límites (cotejo focal)",
         "Régimen de archivos: personal, organización y sistema de gestión (cotejo focal arts. 5–17)",
-        "Acceso a documentos de archivo (cotejo focal arts. 34–42)"
+        "Acceso a documentos de archivo (cotejo focal arts. 34–42)",
+        "Subsistema de la Junta: coordinación, Comisión de Acceso y red de archivos (cotejo focal arts. 18–25)",
+        "Otros subsistemas y procedimientos de transferencia y eliminación (cotejo focal arts. 26–31 y 45–49)",
+        "Alcance, funciones, conservación y censo (cotejo focal arts. 1–4, 32–33, 43–44)",
+        "Régimen sancionador de archivos (cotejo focal arts. 50–55)"
       ],
       "normasYArticulosVerificados": [
         {
@@ -562,6 +567,82 @@
           "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-24540",
           "consulta": "2026-12-06",
           "alcance": "Cotejo focal de organización inicial del sistema y del acceso documental. No abarca por completo organización, gestión ni conservación."
+        },
+        {
+          "norma": "Ley 19/2002",
+          "articulos": [
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-24540",
+          "consulta": "2026-12-09",
+          "alcance": "Órganos y dependencias del subsistema de la Junta; no abarca todos los subsistemas ni la conservación documental."
+        },
+        {
+          "norma": "Ley 19/2002",
+          "articulos": [
+            "26.3",
+            "27.1–2",
+            "28.2",
+            "29.1",
+            "30.2–3",
+            "31.3",
+            "45",
+            "46.1",
+            "46.2–3",
+            "47.1",
+            "48",
+            "49.1–4"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-24540",
+          "consulta": "2026-12-09",
+          "alcance": "Subsistemas ajenos a la Junta y procedimientos especiales de transferencia y eliminación. No implica vigencia de todas las instituciones nominalmente citadas ni agotamiento del régimen."
+        },
+        {
+          "norma": "Ley 19/2002",
+          "articulos": [
+            "1",
+            "2.1–2",
+            "3.1–2",
+            "4.2",
+            "32",
+            "33.c",
+            "43.2–3",
+            "44.1–2"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-24540",
+          "consulta": "2026-12-09",
+          "alcance": "Régimen general y protección de documentos públicos; cotejo focal, no revisión integral por apartados."
+        },
+        {
+          "norma": "Ley 19/2002",
+          "articulos": [
+            "50",
+            "51",
+            "52",
+            "53",
+            "54",
+            "55"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-24540",
+          "consulta": "2026-12-09",
+          "alcance": "Régimen sancionador archivístico, no el de transparencia."
+        },
+        {
+          "norma": "Ley 39/2015",
+          "articulos": [
+            "25.1.b",
+            "95.3"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+          "consulta": "2026-12-09",
+          "alcance": "Caducidad en procedimientos sancionadores, se evita citar Ley 30/1992 como vigente."
         }
       ],
       "preguntasVerificadas": [
@@ -628,9 +709,45 @@
         "JCCM-C2-T06-61",
         "JCCM-C2-T06-62",
         "JCCM-C2-T06-63",
-        "JCCM-C2-T06-64"
+        "JCCM-C2-T06-64",
+        "JCCM-C2-T06-65",
+        "JCCM-C2-T06-66",
+        "JCCM-C2-T06-67",
+        "JCCM-C2-T06-68",
+        "JCCM-C2-T06-69",
+        "JCCM-C2-T06-70",
+        "JCCM-C2-T06-71",
+        "JCCM-C2-T06-72",
+        "JCCM-C2-T06-73",
+        "JCCM-C2-T06-74",
+        "JCCM-C2-T06-75",
+        "JCCM-C2-T06-76",
+        "JCCM-C2-T06-77",
+        "JCCM-C2-T06-78",
+        "JCCM-C2-T06-79",
+        "JCCM-C2-T06-80",
+        "JCCM-C2-T06-81",
+        "JCCM-C2-T06-82",
+        "JCCM-C2-T06-83",
+        "JCCM-C2-T06-84",
+        "JCCM-C2-T06-85",
+        "JCCM-C2-T06-86",
+        "JCCM-C2-T06-87",
+        "JCCM-C2-T06-88",
+        "JCCM-C2-T06-89",
+        "JCCM-C2-T06-90",
+        "JCCM-C2-T06-91",
+        "JCCM-C2-T06-92",
+        "JCCM-C2-T06-93",
+        "JCCM-C2-T06-94",
+        "JCCM-C2-T06-95",
+        "JCCM-C2-T06-96",
+        "JCCM-C2-T06-97",
+        "JCCM-C2-T06-98",
+        "JCCM-C2-T06-99",
+        "JCCM-C2-T06-100"
       ],
-      "pendiente": "64 preguntas de práctica parcial. Cotejar organización y conservación restantes, vigencia y coherencia de todo el banco; CI y Pages pendientes.",
+      "pendiente": "100 preguntas de práctica parcial. Revisar coherencia y vigencia de todo el banco y del desarrollo normativo; falta verificación CI/Pages.",
       "manualPropio": "content/jccm-2026/tema-06-manual.md",
       "fichaPropia": "content/jccm-2026/tema-06-ficha.md",
       "bancoProvisional": "content/jccm-2026/tema-06-preguntas.json"

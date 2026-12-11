@@ -94,18 +94,18 @@
     },
     {
       "id": "DIP-T39-007",
-      "pregunta": "¿Qué hace la memoria virtual?",
+      "pregunta": "¿Para qué puede usar Windows el archivo de paginación?",
       "opciones": [
-        "Utiliza almacenamiento como apoyo a la RAM",
+        "Respaldar páginas modificadas poco utilizadas y ampliar el límite de memoria comprometida",
         "Sustituye físicamente la CPU",
         "Convierte HDD en memoria caché L1",
         "Elimina la necesidad de sistema operativo"
       ],
       "correcta": 0,
-      "justificacion": "La memoria virtual utiliza espacio de almacenamiento como apoyo para complementar la memoria RAM disponible.",
-      "trampa": "Es más lenta que la RAM y no equivale a instalar físicamente más memoria principal.",
+      "justificacion": "El archivo de paginación permite liberar RAM para páginas más usadas al respaldar páginas modificadas poco utilizadas. También puede elevar el límite de memoria comprometida del sistema.",
+      "trampa": "El archivo de paginación no añade RAM física ni crea el espacio de direcciones virtuales. Este existe aunque el archivo esté desactivado.",
       "referencia": "content/diputacion-toledo/tema-39/manual.md#53-memoria-virtual",
-      "respuestaLiteral": "Utiliza almacenamiento como apoyo a la RAM"
+      "respuestaLiteral": "Respaldar páginas modificadas poco utilizadas y ampliar el límite de memoria comprometida"
     },
     {
       "id": "DIP-T39-008",

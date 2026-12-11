@@ -64,8 +64,8 @@
     "formatoNativo": "ODT",
     "guardar": "Ctrl + G (guía oficial 24.8 española; hay variantes de teclado)",
     "guardarComo": "Ctrl + Mayús + S",
-    "buscar": "Ctrl + F",
-    "reemplazar": "Ctrl + H",
+    "buscar": "Ctrl + B según guía española 24.8; Ctrl + F en otras configuraciones",
+    "reemplazar": "Ctrl + H o Ctrl + Alt + B, guía española 24.8",
     "insertarTabla": "Ctrl + F12",
     "marcasNoImprimibles": "Ctrl + F10",
     "estiloPagina": "controla orientación, márgenes, encabezados y pies",
@@ -73,7 +73,12 @@
     "exportarPDF": "crea un archivo de distribución sin sustituir necesariamente el original editable",
     "formatoNegrita": "Ctrl + N, guía española 24.8",
     "nuevoDocumento": "Ctrl + U, guía española 24.8",
-    "seleccionarTodo": "Ctrl + E, guía española 24.8"
+    "seleccionarTodo": "Ctrl + E, guía española 24.8",
+    "limpiarFormatoDirecto": "Ctrl + M",
+    "pegadoEspecial": "Ctrl + Mayús + V",
+    "pegarTextoSinFormato": "Ctrl + Alt + Mayús + V",
+    "plantillas": "Ctrl + Mayús + N",
+    "correspondencia": "documento modelo, fuente, campos, selección de registros y salida"
   },
   "controlCalidad": {
     "manualCompleto": true,
@@ -123,5 +128,10 @@
       "preguntasIDs": "DIP-T35 [010–011]",
       "estado": "COTEJADO_2026_11_05"
     }
-  ]
+  ],
+  "cotejoFocal20261209": {
+    "alcance": "Atajos tablas 7–8, control de cambios y combinación de correspondencia; banco intacto",
+    "certificacionIntegral": false,
+    "pendiente": "Sumarios con estilos adicionales, cotejo de versión y prueba real."
+  }
 }

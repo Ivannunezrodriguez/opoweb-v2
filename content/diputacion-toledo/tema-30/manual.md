@@ -33,7 +33,7 @@ Constituye el hecho imponible la titularidad de vehículos de tracción mecánic
 - matriculados en los registros públicos correspondientes;
 - mientras no hayan causado baja.
 
-Se considera apto para circular el vehículo matriculado que no haya causado baja en el registro.
+Se considera apto para circular el vehículo matriculado que no haya causado baja en el registro. También se incluyen los vehículos con **permisos temporales o matrícula turística** (art. 92.2).
 
 ### 3.1. Supuestos de no sujeción
 
@@ -57,6 +57,8 @@ Están exentos, entre otros:
 
 > ⚠️ **¡Foco Examen!:** La exención por discapacidad exige uso exclusivo y solo puede aplicarse a **un vehículo simultáneamente** por beneficiario.
 
+Para el supuesto de vehículos matriculados a nombre de personas con discapacidad, el grado reconocido debe ser de al menos **33 %**; comprende tanto la conducción por la persona beneficiaria como su transporte exclusivo. Las exenciones del art. 93.1.e y g son **rogadas**: se solicitan al **ayuntamiento**, identificando vehículo, matrícula y causa. Para la exención del segundo párrafo de la letra e se aporta certificado de discapacidad y se justifica el destino del vehículo conforme a la ordenanza.
+
 ## 5. Sujeto pasivo
 
 Es sujeto pasivo la persona física, jurídica o entidad del artículo 35.4 de la Ley General Tributaria a cuyo nombre conste el vehículo en el permiso de circulación.
@@ -74,9 +76,12 @@ El IVTM no utiliza una base imponible monetaria uniforme. La cuota se determina 
 | Camiones | Carga útil |
 | Tractores | Potencia fiscal |
 | Remolques y semirremolques | Carga útil |
-| Ciclomotores y motocicletas | Cilindrada |
+| Ciclomotores | Cuota legal fija de **4,42 €** |
+| Motocicletas | Cilindrada |
 
-Los ayuntamientos pueden incrementar las cuotas legales mediante un coeficiente que no puede exceder de **2**.
+Los ayuntamientos pueden incrementar las cuotas legales mediante un coeficiente que no puede exceder de **2**, diferenciable por clase y tramo de vehículo. Si no ejercen esta facultad, rigen las cuotas legales (art. 95.4–5).
+
+> ⚠️ **¡Foco Examen!:** El ciclomotor tiene cuota legal fija; las motocicletas se clasifican por cilindrada. No confundir la cuota legal con la cuota resultante del coeficiente municipal.
 
 Las ordenanzas fiscales pueden establecer estas bonificaciones sobre la cuota, incrementada o no por el coeficiente municipal (art. 95.6 TRLRHL):
 
@@ -146,7 +151,13 @@ Para comparar se toma, con carácter general:
 - o el comprobado por la Administración, si es mayor;
 - sin computar gastos ni tributos asociados.
 
-> ⚠️ **¡Foco Examen!:** Desde la reforma del impuesto, si se acredita que no existe incremento de valor, no hay sujeción.
+El interesado debe declarar la transmisión y presentar los títulos de adquisición y transmisión. Si existe suelo y construcción, se utiliza la proporción del valor catastral del suelo respecto del total **en la fecha del devengo**, aplicándola a ambos valores. En operaciones lucrativas se toma, cuando corresponda, el valor declarado en el Impuesto sobre Sucesiones y Donaciones para compararlo con el comprobado. En una transmisión posterior a otra no sujeta por inexistencia de incremento, no se computa el período anterior a la adquisición, con las excepciones legales del art. 104.5.
+
+**Ejemplo:** inmueble adquirido por 200.000 € y transmitido por 220.000 €, sin valores comprobados superiores. Si el suelo supone el 40 % del valor catastral total al devengo, los valores del suelo son 80.000 € y 88.000 €, respectivamente. Incremento real: **8.000 €**. No se utilizan los 20.000 € de incremento del inmueble completo.
+
+> ⚠️ **¡Foco Examen!:** La inexistencia de incremento es un supuesto de **no sujeción**, no una exención. Si el inmueble tiene suelo y construcción, se utiliza la misma proporción catastral del suelo al devengo para ambas operaciones.
+
+Fuente: [art. 104.5 TRLRHL](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a104).
 
 ## 12. Sujetos pasivos
 
@@ -240,7 +251,18 @@ Son sujetos pasivos:
 - quienes disfruten, utilicen o aprovechen especialmente el dominio público;
 - quienes soliciten o resulten beneficiados o afectados por el servicio o actividad.
 
-La ley puede prever sustitutos del contribuyente, por ejemplo propietarios de inmuebles en determinados servicios que benefician a ocupantes.
+### 17.1. Sustitutos del contribuyente (art. 23.2)
+
+| Supuesto de tasa | Sustituto |
+|---|---|
+| Servicios a ocupantes de viviendas o locales | Propietarios de los inmuebles |
+| Licencias urbanísticas | Constructores y contratistas |
+| Incendios, salvamentos y protección de personas y bienes, incluido mantenimiento | Aseguradoras del riesgo |
+| Entradas de vehículos por aceras y actuaciones sobre ellas | Propietarios de fincas o locales a los que dan acceso |
+
+En los supuestos de ocupantes y entradas de vehículos, los propietarios pueden repercutir las cuotas a los beneficiarios.
+
+> ⚠️ **¡Foco Examen!:** En licencias urbanísticas, el sustituto es el constructor o contratista; en servicios de incendios, la aseguradora del riesgo.
 
 ## 18. Devengo
 
@@ -261,11 +283,21 @@ Si el servicio o actividad no llega a prestarse por causas no imputables al suje
 
 ### 19.1. Dominio público
 
-La cuantía se fija tomando como referencia el valor que tendría en el mercado la utilidad derivada del uso o aprovechamiento, salvo reglas especiales.
+La cuantía se fija tomando como referencia el valor que tendría en el mercado la utilidad derivada del uso o aprovechamiento, salvo reglas especiales (art. 24.1).
+
+| Supuesto | Cuantificación |
+|---|---|
+| Regla general | Valor de mercado de la utilidad |
+| Licitación pública | Valor económico de la oferta adjudicada |
+| Suministros de interés general en suelo, subsuelo o vuelo de vías municipales | **1,5 %** de la facturación bruta anual imputable al municipio, según exclusiones legales |
+
+El régimen especial comprende distribuidoras y comercializadoras, incluso con redes ajenas, pero excluye la **telefonía móvil**. No incluye impuestos indirectos ni cobros por cuenta ajena que no sean ingresos propios; se aplican las restantes exclusiones y ajustes del art. 24.1.c. Su importe no puede repercutirse a usuarios. Si el aprovechamiento deteriora el dominio público, se reintegra el coste de reparación y se deposita previamente su importe; si es irreparable, procede indemnización. No cabe condonación total ni parcial (art. 24.5).
+
+> ⚠️ **¡Foco Examen!:** El **1,5 %** es una regla especial de cuantificación, no un máximo general de todas las tasas ni un porcentaje del beneficio neto.
 
 ### 19.2. Servicios y actividades
 
-El importe total no puede exceder, en conjunto, del coste real o previsible del servicio o actividad o del valor de la prestación recibida.
+El importe total no puede exceder, en conjunto, del coste real o previsible del servicio o actividad o, en su defecto, del valor de la prestación recibida.
 
 Para determinarlo se consideran:
 
@@ -340,3 +372,5 @@ Los artículos **20–27** (tasas), **92–99** (IVTM) y **104–110** (IIVTNU) 
 > ⚠️ **¡Foco Examen!:** No mezclar los **30 días hábiles** y **6 meses** del IIVTNU con las condiciones del IBI reformadas en **octubre de 2026**.
 
 **Cierre editorial:** [C1 28–31, **05/11/2026**](../cierre-editorial-28-31-2026-11-05.md). El control funcional real de navegador/móvil sigue pendiente.
+
+**Cotejo focal 09/12/2026:** [TRLRHL consolidado, arts. 23–24 y 92–95](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214), actualización publicada 07/10/2026. Correcciones de IVTM y tasas; sin recertificación integral ni modificación de coeficientes IIVTNU.

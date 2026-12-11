@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 35 · LibreOffice 24 Writer: documentos de texto",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-09",
   "status": "COTEJO_FOCAL_FUENTES_TECNICAS_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-35/manual.md",
   "source": {
@@ -69,6 +69,36 @@
       "articles": "LibreOffice Writer",
       "fact": "Sumario automático usa estilos de títulos; exportación a PDF crea documento de distribución.",
       "trap": "La exportación PDF no reemplaza copia editable nativa."
+    },
+    {
+      "title": "Limpiar formato directo",
+      "articles": "Guía española 24.8, tabla 8",
+      "fact": "Ctrl + M elimina formato directo sin eliminar el estilo aplicado.",
+      "trap": "No equivale a borrar texto ni a eliminar un estilo."
+    },
+    {
+      "title": "Pegado especial y texto sin formato",
+      "articles": "Guía española 24.8, tabla 8",
+      "fact": "Ctrl + Mayús + V abre Pegado especial; Ctrl + Alt + Mayús + V pega texto sin formato.",
+      "trap": "Son operaciones distintas."
+    },
+    {
+      "title": "Plantillas y reemplazar",
+      "articles": "Guía española 24.8, tabla 7",
+      "fact": "Ctrl + Mayús + N abre Plantillas; Ctrl + H o Ctrl + Alt + B abre Buscar y reemplazar.",
+      "trap": "Ctrl + B abre Buscar en la guía española; no atribuir los atajos ingleses indiscriminadamente."
+    },
+    {
+      "title": "Combinación de correspondencia",
+      "articles": "Writer Guide 24.8, capítulo 14",
+      "fact": "Documento modelo + fuente de datos + campos + registros seleccionados = documentos personalizados.",
+      "trap": "No exige un documento modelo distinto para cada destinatario."
+    },
+    {
+      "title": "Control de cambios",
+      "articles": "Guía de iniciación 24.8, Writer",
+      "fact": "Registrar, mostrar y aceptar/rechazar cambios son operaciones diferentes.",
+      "trap": "Un comentario no equivale a un cambio registrado."
     }
   ],
   "editorialNote": "Ficha técnica basada en manual específico y fuentes oficiales de proveedor; atajos dependientes del idioma/configuración cuando se indique. Sin certificación E2E."

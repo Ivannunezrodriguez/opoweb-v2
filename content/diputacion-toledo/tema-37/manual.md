@@ -43,6 +43,10 @@ Cuando Base se conecta a una base externa, el archivo ODB puede actuar principal
 
 > ⚠️ **¡Foco Examen!:** Guardar un archivo ODB conectado a una base externa no significa que todos los datos del servidor se copien dentro del archivo.
 
+### 2.1. Interfaz y motor
+
+Base es la interfaz de trabajo, no un motor único. La guía 24.8 ejemplifica la creación de una base incrustada HSQLDB mediante el asistente. HSQLDB y la generación de informes requieren JRE; se selecciona una instalación de Java en **Herramientas > Opciones > LibreOffice > Avanzado**. No debe deducirse que toda conexión de Base requiere Java.
+
 ## 3. Objetos principales de Base
 
 La ventana principal organiza el trabajo en cuatro objetos esenciales:
@@ -171,6 +175,14 @@ Genera automáticamente valores, normalmente consecutivos, para campos identific
 
 > ⚠️ **¡Foco Examen!:** Valor predeterminado no equivale a campo obligatorio: un campo puede tener valor predeterminado y, aun así, permitir su modificación.
 
+### 7.1. Índices
+
+Un índice es una estructura auxiliar que facilita la localización de registros; puede incrementar el coste de las escrituras y ocupar espacio adicional. Un índice único restringe duplicados según las reglas del motor; uno no único permite valores repetidos. Puede abarcar varios campos. No es lo mismo un índice que una clave primaria.
+
+La ayuda actual de Base describe un diálogo de diseño de índice accesible desde el diseño de tabla, con opciones de creación, eliminación, nombre, campos, orden y unicidad. La disponibilidad depende del motor. [Ayuda oficial actual](https://help.libreoffice.org/latest/es/text/sdatabase/05010100.html?DbPAR=BASIC&System=MAC); no se ha probado la interfaz exacta en 24.8.
+
+> ⚠️ **¡Foco Examen!:** Un índice no único no impide valores repetidos.
+
 ## 8. Relaciones entre tablas
 
 Las relaciones permiten conectar datos de varias tablas sin repetir información innecesariamente.
@@ -291,6 +303,36 @@ Sentencias básicas:
 
 > ⚠️ **¡Foco Examen!:** `DELETE` elimina registros; `DROP TABLE` elimina la tabla completa, si el motor lo permite.
 
+### 11.1. SQL: ejemplo didáctico relacional
+
+Para estos ejemplos se supone un esquema independiente con tablas DEPARTAMENTO (ID_DEPARTAMENTO, NOMBRE) y EMPLEADO (ID_EMPLEADO, NOMBRE, ID_DEPARTAMENTO). Se usan identificadores SQL sin espacios. Si las tablas reales se crearon con nombres entrecomillados y distinta capitalización, adaptar los identificadores al motor.
+
+```sql
+SELECT e.NOMBRE, d.NOMBRE AS DEPARTAMENTO
+FROM EMPLEADO e
+INNER JOIN DEPARTAMENTO d
+ON e.ID_DEPARTAMENTO = d.ID_DEPARTAMENTO;
+```
+
+```sql
+SELECT ID_DEPARTAMENTO, COUNT(*) AS TOTAL
+FROM EMPLEADO
+GROUP BY ID_DEPARTAMENTO
+HAVING COUNT(*) >= 2;
+```
+
+| Cláusula | Función |
+|---|---|
+| WHERE | Filtra registros antes de agrupar |
+| INNER JOIN | Combina registros con coincidencia |
+| GROUP BY | Agrupa por valores |
+| HAVING | Filtra los grupos |
+| IS NULL | Comprueba si falta un valor; no se sustituye por = NULL |
+
+La ayuda actual del diseñador de consultas confirma que las funciones y uniones disponibles dependen del motor y del controlador. Estos ejemplos son SQL didáctico, no se han ejecutado en Base 24.8. [Ayuda oficial de diseño de consultas](https://help.libreoffice.org/latest/en-GB/text/sdatabase/02010100.html).
+
+> ⚠️ **¡Foco Examen!:** WHERE y HAVING no son intercambiables.
+
 ## 12. Formularios
 
 Los formularios facilitan la interacción con los datos.
@@ -381,9 +423,13 @@ Utiliza la infraestructura de conectividad de bases de datos del sistema operati
 
 > ⚠️ **¡Foco Examen!:** Conectarse por JDBC u ODBC no convierte automáticamente la base externa en una base incrustada dentro del ODB.
 
+### 15.1. Conectar una hoja de cálculo
+
+En el asistente, seleccionar la conexión a una base existente de tipo hoja de cálculo, elegir el archivo y guardar el ODB. La guía 24.8 establece que esta conexión es **de solo lectura** respecto a los datos: se pueden consultar y generar informes, pero la edición de la hoja se realiza en Calc. Un formulario sobre una fuente de solo lectura no adquiere por ello capacidad de modificarla.
+
 ## 16. Registro de bases de datos
 
-Una base registrada puede utilizarse como fuente de datos desde otros componentes de LibreOffice, especialmente Writer.
+Una base registrada puede utilizarse como fuente de datos desde otros componentes de LibreOffice, especialmente Writer. En **Herramientas > Opciones > LibreOffice Base > Bases de datos**, seleccionar Nuevo, localizar el ODB, asignar un nombre de registro y aceptar. En Writer o Calc, **Ctrl + Mayús + F4** o **Ver > Orígenes de datos** muestra las fuentes registradas.
 
 Esto permite, por ejemplo:
 
@@ -500,3 +546,5 @@ La disponibilidad de funciones puede depender del **motor y controlador**. La co
 > ⚠️ **¡Foco Examen!:** **COUNT(*)** cuenta filas aunque el campo tenga **NULL**; **COUNT(campo)** no cuenta los nulos. **:Departamento** es un parámetro que se solicita al ejecutar.
 
 **Cierre editorial:** [informe de lote **05/11/2026**](../cierre-editorial-36-39-2026-11-05.md). Validación funcional transversal aún pendiente.
+
+**Revisión focal 09/12/2026:** [Guía de iniciación 24.8, capítulo 8](https://books.libreoffice.org/es/GS248/GS24808-IniciacionABase.html); ayuda actual 26.2 de diseño de consultas e índices, diferenciada de la versión exigida. Ejemplos SQL didácticos no ejecutados en Base 24.8.

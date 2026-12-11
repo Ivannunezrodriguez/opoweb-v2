@@ -75,7 +75,10 @@
     "politicasUsb": "extracción rápida sin caché de escritura; mejor rendimiento con caché y expulsión segura necesaria",
     "usb2TypeC": "cable USB2 Type-C hasta 480 Mb/s, no USB3.2/USB4",
     "ppp": "resolución",
-    "ppm": "páginas por minuto, velocidad"
+    "ppm": "páginas por minuto, velocidad",
+    "termicaDirecta": "soporte termosensible sin cinta",
+    "transferenciaTermica": "cinta calentada y soporte compatible",
+    "funcionesNTFS": "ACL, registro de cambios, compresión y cifrado a nivel de sistema de archivos"
   },
   "controlCalidad": {
     "manualCompleto": true,
@@ -130,6 +133,14 @@
     "preguntas": 20,
     "alternativas": 80,
     "reformuladas": 8,
+    "certificacionIntegral": false
+  },
+  "cotejoFocal20261209": {
+    "alcance": "Tecnologías térmicas y comparación sistemas de archivos; banco preservado",
+    "fuentes": [
+      "https://www.zebra.com/us/en/resource-library/faq/difference-between-direct-thermal-and-thermal-transfer-printing.html",
+      "https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison"
+    ],
     "certificacionIntegral": false
   }
 }

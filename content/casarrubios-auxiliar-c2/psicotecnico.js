@@ -1,8 +1,25 @@
 'use strict';
 const byId=id=>document.getElementById(id);
 const start=byId('cas-start'), status=byId('cas-state'), attempt=byId('cas-attempt'), form=byId('cas-form'), items=byId('cas-items'), clock=byId('cas-time'), result=byId('cas-result'), reset=byId('cas-reset'), submit=byId('cas-submit');
-const bankFile=form.dataset.bank==='practico-01.json'?'practico-01.json':'psicotecnico-01.json';
-const expected=bankFile==='practico-01.json'?20:50, minutes=bankFile==='practico-01.json'?25:40;
+const settings={
+ 'practico-01.json':{questions:20,minutes:25},
+ 'psicotecnico-01.json':{questions:50,minutes:40},
+ 'test-general-01.json':{questions:50,minutes:40},
+};
+const bankFile=Object.hasOwn(settings,form.dataset.bank)?form.dataset.bank:'psicotecnico-01.json';
+const mode=settings[bankFile];
+const {questions:expected,minutes}=mode;
+function sourceUrl(value){
+ if(typeof value!=='string')return null;
+ try{
+  const url=new URL(value);
+  if(url.protocol!=='https:'||url.port||url.username||url.password)return null;
+  if(url.hostname==='www.boe.es'&&url.pathname==='/buscar/act.php'&&/^(BOE-A-\d{4}-\d+|DOCM-q-\d{4}-\d+)$/.test(url.searchParams.get('id')||''))return url.href;
+  if(url.hostname==='casarrubiosdelmonte.es'&&url.pathname.startsWith('/documentos/ordenanzas/')&&url.pathname.endsWith('.pdf'))return url.href;
+  if(['support.microsoft.com','learn.microsoft.com'].includes(url.hostname)&&url.pathname.startsWith('/es-es/'))return url.href;
+ }catch{}
+ return null;
+}
 let bank=[], interval=0, deadline=0, running=false;
 function el(tag, text, cls){
  const node=document.createElement(tag); if(text!==undefined) node.textContent=text; if(cls)node.className=cls; return node;
@@ -31,13 +48,13 @@ function finish(timeout){
   const note=fields[i].querySelector('.answer-feedback');
   note.classList.add(correct?'correct':raw===null?'unanswered':'incorrect');
   note.textContent=(correct?'Correcta. ':raw===null?'En blanco. ':'Incorrecta. ')+'Respuesta: '+q.opciones[q.correcta]+' '+q.explicacion;
-  if(q.fuente?.texto && /^https:\/\/www\.boe\.es\/buscar\/act\.php\?id=BOE-A-2015-10565#a\d+$/.test(q.fuente.url||'')){
-   const source=el('a',q.fuente.texto);source.href=q.fuente.url;note.append(' ',source);
-  }
+  const sourceLink=q.fuente?.texto?sourceUrl(q.fuente.url):null;
+  if(sourceLink){const source=el('a',q.fuente.texto);source.href=sourceLink;note.append(' ',source);}
   note.hidden=false; fields[i].disabled=true;
  });
  const direct=aciertos-errores/3, decimal=n=>n.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2});
  result.replaceChildren(el('h3', timeout?'Tiempo agotado · intento entregado':'Intento corregido'),el('p',aciertos+' aciertos · '+errores+' errores · '+blancos+' en blanco'),el('p','Puntuación directa: ' +decimal(direct)+' de '+expected+'. Equivalencia orientativa: '+decimal(Math.max(0,direct*10/expected))+'/10.'));
+ status.textContent=timeout?'Tiempo agotado.':'Intento entregado.';
  result.hidden=false; reset.hidden=false; submit.disabled=true; result.focus();
 }
 function tick(){

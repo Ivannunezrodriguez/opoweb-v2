@@ -50,6 +50,10 @@ Windows no permite en nombres de archivo los caracteres:
 
 > ⚠️ **¡Foco Examen!:** La extensión ayuda a identificar el tipo de archivo, pero puede estar oculta en la vista del Explorador.
 
+### Nombres reservados
+
+En el Explorador no deben usarse nombres de dispositivo reservados como `CON`, `PRN`, `AUX`, `NUL`, `COM1`–`COM9` o `LPT1`–`LPT9`, incluso con extensión (por ejemplo, `NUL.txt`). Evitar nombres terminados en punto o espacio. [Microsoft Learn: nombres de archivo y rutas](https://learn.microsoft.com/es-es/windows/win32/fileio/naming-a-file).
+
 ## 3. Crear archivos y carpetas
 
 ### Crear una carpeta
@@ -103,7 +107,7 @@ También puede usarse arrastrar y soltar. Como regla práctica:
 - dentro de la misma unidad, suele mover;
 - entre unidades distintas, suele copiar.
 
-El comportamiento puede modificarse con teclas y opciones contextuales.
+El comportamiento puede modificarse con teclas y opciones contextuales. En operaciones ordinarias de arrastre en el Explorador, **Ctrl** fuerza copiar, **Mayús** fuerza mover y **Alt** crea un acceso directo, cuando la ubicación y los permisos lo permiten. Comprobar el indicador de la operación antes de soltar.
 
 | Operación | Original | Resultado |
 |---|---|---|
@@ -147,7 +151,7 @@ Los archivos eliminados desde determinadas unidades de red, soportes extraíbles
 - Deshacer: **Ctrl + Z**.
 - Rehacer: **Ctrl + Y**.
 
-Estas órdenes pueden revertir operaciones recientes como mover, copiar, eliminar o renombrar, siempre que Windows conserve la acción en el historial de la sesión.
+Estas órdenes pueden revertir determinadas operaciones recientes, como mover, copiar o renombrar, si el Explorador permite deshacerlas. Una eliminación normal puede deshacerse cuando el elemento sigue recuperable. **Ctrl + Z no garantiza recuperar archivos eliminados permanentemente**, ni archivos de una ubicación de red sin Papelera. No sustituye a una copia de seguridad.
 
 ## 9. Rutas y ubicaciones
 
@@ -191,6 +195,15 @@ Conceptos básicos:
 - **letra de unidad**.
 
 Los sistemas de archivos habituales incluyen **NTFS**, **FAT32** y **exFAT**.
+
+| Característica | NTFS | FAT32 | exFAT |
+|---|---|---|---|
+| Archivos de más de 4 GiB | Sí | No | Sí |
+| Listas de control de acceso (ACL) | Sí | No | No |
+| Registro de cambios (journaling de metadatos) | Sí | No | No |
+| Compresión integrada | Sí | No | No |
+
+**Ejemplo práctico:** un archivo de 5 GiB no cabe como archivo individual en FAT32 aunque sobre espacio libre; NTFS y exFAT sí admiten ese tamaño. [Comparación oficial de Microsoft](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison/).
 
 > ⚠️ **¡Foco Examen!:** La letra identifica la unidad lógica; no implica necesariamente un disco físico distinto.
 
@@ -254,6 +267,8 @@ El Explorador permite:
 
 > ⚠️ **¡Foco Examen!:** Ocultar un archivo no equivale a protegerlo mediante permisos o cifrado.
 
+Para mostrar extensiones y archivos ocultos en Windows 11: **Ver > Mostrar > Extensiones de nombre de archivo** o **Elementos ocultos**, respectivamente. No confundir mostrar archivos ocultos con mostrar todos los archivos protegidos del sistema.
+
 ## 14. Atajos esenciales
 
 | Acción | Atajo |
@@ -314,9 +329,9 @@ WINDOWS 11 · ARCHIVOS Y CARPETAS
 
 | Ejemplo | Significado |
 |---|---|
-| `C:\\Users\\Ana\\Documents` | Ruta de unidad **local** con letra |
-| `\\\\servidor\\departamento\\expedientes` | Ruta de red **UNC**, identifica servidor y recurso compartido |
-| `Z:\\expedientes` | Unidad de red **asignada** a una letra, si existe su asociación |
+| `C:\Users\Ana\Documents` | Ruta de unidad **local** con letra |
+| `\\servidor\departamento\expedientes` | Ruta de red **UNC**, identifica servidor y recurso compartido |
+| `Z:\expedientes` | Unidad de red **asignada** a una letra, si existe su asociación |
 
 La letra de una unidad **asignada** no garantiza disponibilidad: el acceso depende del servidor, la red y los **permisos**. La ruta UNC permite referirse al recurso por nombre de servidor y recurso compartido sin exigir asignación previa de letra.
 
@@ -354,3 +369,5 @@ El acceso puede fallar incluso si aparece la letra mapeada: **servidor apagado**
 **Fuentes oficiales:** [Explorador Windows 11](https://support.microsoft.com/es-es/windows/experience/fileexplorer/file-explorer-in-windows) y [uso compartido y asignación de unidad](https://support.microsoft.com/es-es/windows/experience/connectivity-networking/file-sharing-over-a-network-in-windows).
 
 **Auditoría editorial por bloque:** **05/11/2026**. [Informe C1 32–35](../cierre-editorial-32-35-2026-11-05.md). Validación técnica de navegador/móvil pendiente, transversal a la web.
+
+**Revisión focal 09/12/2026:** [nombres y rutas](https://learn.microsoft.com/es-es/windows/win32/fileio/naming-a-file), [Explorador](https://support.microsoft.com/es-es/windows/experience/fileexplorer/file-explorer-in-windows), [atajos](https://support.microsoft.com/es-es/accessibility/windows/keyboard-shortcuts-in-windows), [sistemas de archivos](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison/). Sin prueba en instalación real de Windows 11.

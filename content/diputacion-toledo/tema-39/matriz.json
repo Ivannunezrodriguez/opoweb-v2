@@ -67,11 +67,12 @@
     "cpu": "ejecuta instrucciones",
     "gpu": "procesa gráficos y cargas paralelas",
     "m2": "formato físico o conector",
-    "nvme": "protocolo de almacenamiento sobre PCIe",
+    "nvme": "protocolo de almacenamiento no volátil; PCIe habitual local, también RDMA/TCP",
     "usbC": "forma del conector, no garantía de velocidad",
-    "uefi": "firmware previo al sistema operativo",
+    "uefi": "especificación de interfaz entre firmware y sistema operativo",
     "rj45": "conector habitual de Ethernet",
-    "memoriaVirtual": "usa almacenamiento como apoyo a la RAM"
+    "memoriaVirtual": "espacio de direcciones virtuales traducidas a físicas; distinto del archivo de paginación",
+    "secureBoot": "verifica firmas del software de arranque conforme a la confianza configurada"
   },
   "controlCalidad": {
     "manualCompleto": true,
@@ -113,6 +114,23 @@
     "informe": "content/diputacion-toledo/cierre-editorial-36-39-2026-11-05.md",
     "preguntas": 20,
     "alternativas": 80,
+    "certificacionIntegral": false
+  },
+  "cotejoFocal20261209": {
+    "alcance": "Memoria virtual, NVMe y UEFI/Secure Boot; banco intacto",
+    "certificacionIntegral": false,
+    "pendiente": "Registros CPU y verificación de la corrección del banco y simulacro en el siguiente despliegue."
+  },
+  "cotejoPregunta00720261210": {
+    "ids": [
+      "DIP-T39-007",
+      "DIP-SIM-013-Q42"
+    ],
+    "alcance": "Archivo de paginación como respaldo y límite de memoria comprometida; distinto del espacio virtual. Enunciado y explicación sincronizados con el manual; IDs, claves, posiciones y distractores conservados.",
+    "fuentes": [
+      "https://learn.microsoft.com/en-us/windows/win32/memory/virtual-address-space",
+      "https://learn.microsoft.com/es-es/troubleshoot/windows-client/performance/introduction-to-the-page-file"
+    ],
     "certificacionIntegral": false
   }
 }

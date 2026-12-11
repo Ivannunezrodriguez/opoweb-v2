@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 38 · LibreOffice 24 Impress",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-09",
   "status": "COTEJO_FOCAL_FUENTES_TECNICAS_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-38/manual.md",
   "source": {
@@ -79,6 +79,30 @@
       "articles": "Guía LibreOffice 24.8 española",
       "fact": "Ctrl + U nueva presentación y Ctrl + G guardar, frente a otras combinaciones en perfiles internacionales.",
       "trap": "No memorizar Ctrl + N o Ctrl + S como universales sin contexto."
+    },
+    {
+      "title": "Multimedia y OLE",
+      "articles": "Guía 24.8 cap. 6",
+      "fact": "Insertar > Audio o vídeo; OLE permite vincular o incrustar objetos editables.",
+      "trap": "Un objeto editable no equivale a una imagen."
+    },
+    {
+      "title": "Patrones y estilos",
+      "articles": "Guía 24.8 cap. 6",
+      "fact": "Puede haber varios patrones; estilos de presentación modificables, no creables ni eliminables; estilos de dibujo personalizados sí.",
+      "trap": "Un patrón no es una plantilla."
+    },
+    {
+      "title": "Configuración de animación",
+      "articles": "Guía 24.8 cap. 6",
+      "fact": "Inicio, dirección según efecto, duración, demora y orden.",
+      "trap": "Duración y demora son distintas."
+    },
+    {
+      "title": "Consola de presentación",
+      "articles": "Guía 24.8 cap. 6",
+      "fact": "Con dos pantallas compatibles permite ver diapositiva actual, siguiente, notas, miniaturas y temporizador.",
+      "trap": "No equivale a proyectar notas al público."
     }
   ],
   "editorialNote": "Ficha técnica focal apoyada en manual y fuentes oficiales. No acredita prueba funcional, certificación integral de distractores ni despliegue público."

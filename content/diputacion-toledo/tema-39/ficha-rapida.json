@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 39 · Componentes del ordenador personal",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-09",
   "status": "COTEJO_FOCAL_FUENTES_TECNICAS_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-39/manual.md",
   "source": {
@@ -36,7 +36,7 @@
       "title": "RAM frente a SSD/HDD",
       "articles": "Manual T39: memorias",
       "fact": "RAM es memoria de trabajo normalmente volátil; SSD y HDD conservan datos tras apagar el equipo.",
-      "trap": "La memoria virtual usa almacenamiento pero no añade módulos físicos de RAM."
+      "trap": "El archivo de paginación puede respaldar memoria comprometida; no añade módulos físicos de RAM ni equivale a toda la memoria virtual."
     },
     {
       "title": "GPU integrada y dedicada",
@@ -59,7 +59,7 @@
     {
       "title": "UEFI y Secure Boot",
       "articles": "Microsoft Learn, UEFI y arranque seguro",
-      "fact": "UEFI inicializa hardware y establece entorno de arranque; Secure Boot verifica confianza del software de arranque cuando está habilitado.",
+      "fact": "UEFI especifica la interfaz entre firmware y sistema operativo; Secure Boot verifica firmas del software de arranque cuando está habilitado.",
       "trap": "UEFI no es el sistema operativo ni equivale automáticamente a Secure Boot."
     },
     {
@@ -79,6 +79,18 @@
       "articles": "Intel: refrigeración",
       "fact": "La pasta térmica facilita transferencia entre chip y disipador; ventilación/disipación evacuan calor.",
       "trap": "La pasta térmica no enfría activamente como un ventilador."
+    },
+    {
+      "title": "Memoria virtual y paginación",
+      "articles": "Microsoft Learn: Virtual Address Space y Introduction to page files",
+      "fact": "Direcciones virtuales traducidas a físicas mediante tablas de páginas; archivo de paginación opcional que amplía el límite comprometido.",
+      "trap": "Memoria virtual no equivale a archivo de paginación."
+    },
+    {
+      "title": "Transportes de NVMe",
+      "articles": "NVM Express: especificación base",
+      "fact": "PCIe es el transporte habitual en SSD locales; NVMe también contempla RDMA y TCP.",
+      "trap": "NVMe no significa necesariamente M.2 ni exclusivamente PCIe."
     }
   ],
   "editorialNote": "Tarjetas de repaso focal basadas en manual y fuentes técnicas de referencia. Pendiente cotejo exhaustivo de alternativas, CI, E2E y despliegue público."
