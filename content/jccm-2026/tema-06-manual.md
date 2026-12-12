@@ -113,6 +113,12 @@ La Ley 37/2007 delimita el ámbito y los límites de reutilización. El Portal o
 
 > ⚠️ **¡Foco Examen!:** Reutilizar no autoriza a desnaturalizar la información; tampoco exime de citar fuente y actualización.
 
+### Consejo Regional de Transparencia y Buen Gobierno (art. 61)
+
+El [art. 4 de la Ley 1/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23387) dio nueva redacción al art. 61 de la Ley 4/2016, aplicable desde el 31/03/2026. El Consejo es un órgano colegiado adscrito a las **Cortes de Castilla-La Mancha** y actúa con autonomía e independencia. Tiene Presidencia y las adjuntías que establezca su reglamento. Las Cortes aprueban ese reglamento, que se publica en el **Boletín Oficial de las Cortes y en el DOCM**. No atribuir la aprobación al Consejo de Gobierno ni deducir del artículo un número fijo de adjuntías.
+
+La [modificación reglamentaria publicada el 05/12/2025](https://www.consejotransparenciaclm.es/documentos/regalmento_modificado.pdf) desarrolla la función del Consejo como autoridad de protección del informante. El canal externo de informaciones de la Ley 2/2023 no es la reclamación por denegación de acceso de la Ley 4/2016.
+
 ### Reclamación (art. 64)
 | Elemento | Regla |
 |---|---|
@@ -221,6 +227,13 @@ El art. 41 obliga a valorar si se puede dar copia suprimiendo información confi
 - **Excepciones:** el custodio motiva la ampliación por necesidades de eficacia y la aprueba la Comisión de Acceso correspondiente. Si se traspasan funciones, se entrega la documentación imprescindible para la gestión y se levanta acta. En caso de supresión, extinción o privatización, pasa al archivo público correspondiente la documentación no imprescindible para la gestión (art. 47).
 - **Eliminar** es un procedimiento especial, no un efecto automático del vencimiento de los plazos. Los responsables de archivos públicos pueden proponer la eliminación a la Comisión Calificadora cuando falte utilidad administrativa. Su dictamen es vinculante, pero la resolución corresponde al órgano competente y se publica en el DOCM. Tras la destrucción autorizada se expide certificado para la Secretaría de la Comisión. Si se ordena conservar permanentemente, el destino es el archivo histórico (arts. 48–49).
 
+### Copia electrónica auténtica y sustitución del original en la Junta
+
+La [Orden 97/2024, arts. 2–5, DOCM 114, pp. 19026–19027](https://archivos.castillalamancha.es/sites/default/files/2025-08/Orden%2097-2024_0.pdf#page=2) desarrolla la sustitución en el subsistema de la Junta; no es una autorización general para eliminar documentos en cualquier archivo. Quedan fuera los documentos de procedimientos no finalizados, los de carácter auxiliar sin valor documental, las propuestas con dictamen negativo y las copias electrónicas auténticas parciales.
+
+- **Copia:** se expide a partir de un original o de otra copia auténtica, con la misma validez y eficacia. El escaneo por sí solo no basta: la digitalización para este fin integra una firma o un sello electrónico avanzado. La copia se transfiere al Archivo Electrónico Único (arts. 3–4 y punto 6.7.2 del Decreto 89/2017).
+- **Eliminación:** obtener la copia no permite destruir el original. Rige el procedimiento del Decreto 26/2017; el dictamen de la Comisión Calificadora vincula. Si el procedimiento ya fue valorado y se cumplen las condiciones de ese dictamen, no se pide otro (art. 5).
+
 ### Infracciones, sanciones y caducidad (arts. 50–55)
 
 | Nivel | Ejemplos del art. 51 | Multa (art. 52) | Prescripción de la infracción (art. 55.1) |
@@ -237,7 +250,7 @@ El art. 41 obliga a valorar si se puede dar copia suprimiendo información confi
 
 - Cotejo focal 06/12/2026: [Ley 4/2016](https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373), arts. 2.1.g, 4.1.c, 5.1.c, 6.1.a, 23.1.a y 24.1; [Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887), arts. 14.2 y 15.4.
 - [Ley 4/2016 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373), arts. 7–22, 23.1.a y 29–33 (cotejo focal de arts. 25–28, 31–33 y 64 el 03/12/2026).
-- [Análisis de reformas](https://www.boe.es/buscar/doc.php?id=BOE-A-2017-1373): Ley 4/2024 derogó art. 10.2.e con efectos **30/08/2024**; Ley 1/2026 de **26/03/2026** modifica art. 61. La vista consultada del consolidado advierte actualización en proceso.
+- [Análisis de reformas](https://www.boe.es/buscar/doc.php?id=BOE-A-2017-1373): Ley 4/2024 derogó art. 10.2.e con efectos **30/08/2024**; Ley 1/2026 de **26/03/2026** modifica art. 61. La redacción del art. 61 se cotejó directamente con la ley modificadora publicada en el BOE.
 - [Ley 19/2002 consolidada](https://www.boe.es/eli/es-cm/l/2002/10/24/19/con/20250415), arts. 1–55 (cotejo focal por materias), actualización **15/04/2025**.
 
 Pendiente: detalle y cotejo final de publicidad, procedimiento, conciliación final del banco de límites y vigencia aplicable, organización y conservación no cubiertas por el cotejo focal, y CI/Pages. El banco y la ficha son de entrenamiento parcial. No acredita cobertura integral.
