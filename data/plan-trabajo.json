@@ -476,7 +476,7 @@
             "Informática C1: mapear 10 temas comunes y 27 específicos; completar manual/ficha/banco por tema y pruebas, después simulacros y E2E.",
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial."
           ],
-          "nextAction": "Verificar publicación agrupada del manual y la ficha T06 con art. 61 y Orden 97/2024 (copia auténtica y eliminación). El banco de 100 preguntas no se modificó; no declarar auditoría integral de transparencia ni archivos.",
+          "nextAction": "Continuar el itinerario JCCM con fuentes oficiales de la convocatoria y verificar su siguiente recorrido E2E; manual y ficha T06 actualizados y publicados, banco de 100 preguntas sin cambios.",
           "priority": "ALTA"
         },
         {
@@ -532,7 +532,7 @@
             "UC3M: 0/20 declaradas; mantener aparcada salvo instrucción expresa.",
             "Verificar visor, claves, publicación y cobertura real por tema."
           ],
-          "nextAction": "Tema 5: confirmar en la próxima publicación agrupada las notas del manual y la ficha. Solo revisar la regla transitoria cuando se acredite la aprobación y publicación del desarrollo de la Comisión; no sumar preguntas por volumen. No dar por auditado el tema completo.",
+          "nextAction": "Las notas del Tema 5 ya están publicadas. Recotejar su regla transitoria solo si se acredita la aprobación y publicación del desarrollo de la Comisión; no dar por auditado el tema completo.",
           "priority": "ALTA"
         },
         {
@@ -641,7 +641,7 @@
           "title": "Hemeroteca de exámenes reales y pool transversal de preguntas oficiales",
           "state": "EN_CURSO",
           "acceptance": "Primera entrega usable: localizar al menos tres cuestionarios reales de dos organismos distintos, incluyendo reutilización del examen La Puebla existente sin duplicarlo, y al menos una nueva pareja cuestionario/plantilla oficial. Catálogo con organismo, puesto/subgrupo, convocatoria, fecha, ejercicio, URL oficial, versión, procedencia y condiciones de reutilización. Importador normalizado e idempotente para preguntas/opciones, claves definitivas/provisionales/no acreditadas, reservas y anulaciones; conservar texto original, número y versión, tema y referencias al corte normativo. No incorporar preguntas con clave dudosa, anulada o desactualizada al pool activo salvo etiqueta y modo histórico no puntuable; mantener simulacro histórico fiel a la plantilla aplicable. Detectar duplicados exactos y proponer equivalencias semánticas para revisión sin perder procedencia. Integrar filtro por tema/organismo/año y modo solo preguntas oficiales en práctica existente; distinguir preguntas propias y adaptadas. Verificar conteos, deduplicación, corrección, navegación móvil/escritorio y publicación filtrada mediante CI agrupada. No copiar material de terceros sin permiso; enlazar cuando no haya reutilización autorizada.",
-          "nextAction": "Verificar en Pages los enlaces de La Puebla y Toledo tras la publicación agrupada. Preparar filtros solo de metadatos cuando aporten valor; no habilitar enunciados ni pool activo sin acreditar permisos y revisión normativa.",
+          "nextAction": "Los accesos oficiales de Hemeroteca están publicados y verificados. Priorizar filtros de metadatos de organismo y año; no habilitar preguntas ni banco activo sin acreditar permisos y revisión normativa.",
           "evidencePaths": [
             "data/plan-trabajo.json",
             "content/la-puebla/simulacros.json",
@@ -7439,6 +7439,23 @@
       "summary": "Pasó la batería local completa de navegación de la publicación y las nueve pruebas de importación sobre el mismo SHA. Quedaron comprobados los accesos de Hemeroteca, siete expedientes privados con 675 referencias y las 100 claves evaluables del corrector JCCM C2.",
       "evidence": [],
       "limit": "Pruebas locales sobre 20 blobs comprobados; no CI, navegación móvil real ni despliegue. No concede permisos ni incorpora preguntas al banco."
+    },
+    {
+      "id": "LOG-20261212-HEMEROTECA-JCCM-OLIAS-PAGES",
+      "at": "2026-12-12",
+      "taskIds": [
+        "QA-PUBLISH-02",
+        "JCCM-2026-01",
+        "STUDY-RECAP-01",
+        "STUDY-EXAM-ARCHIVE-01",
+        "RAD-02"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Publicación agrupada Hemeroteca, manuales y fichas JCCM 5–6 y rectificación BOP de Olías. 9/9 blobs coinciden con HTTPS (6 cambios, 3 controles sin cambios); ambas ramas públicas comparten árbol. Siete rutas privadas devuelven 404. Accesos La Puebla, Toledo y JCCM comprobados.",
+      "evidence": [
+        "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/48949756221"
+      ],
+      "limit": "Paridad focal y enlaces HTTPS, no batería integral de navegador ni permiso para incorporar preguntas. Olías: cuatro plazas, sin datos personales ni fecha confirmada de plazo o admisión. No se cierran las tareas padre."
     }
   ],
   "decisions": [
@@ -7745,5 +7762,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-12T07:05:49.000Z"
+  "updatedAtUtc": "2026-12-12T07:59:56.000Z"
 }
