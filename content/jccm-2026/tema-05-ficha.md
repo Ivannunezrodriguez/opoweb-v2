@@ -21,7 +21,7 @@ Consulta **03/12/2026**. Material parcial; contrastados apartados del Decreto me
 | Arts. 17–19 | Declaración o comunicación, no ambas; efectos desde presentación, control posterior y audiencia |
 | Derogatoria única.2 | Ley 7/2013 y Decreto 22/2015 subsisten limitadamente hasta revisión del silencio |
 | Ley 4/2025 art. 8 | Buzón en sede; **consejería competente en calidad** |
-| Ley 4/2025 derogatoria | Arts. 2–5 Decreto 69/2012 subsisten hasta el desarrollo de la Comisión del art. 5; verificar desarrollo |
+| Ley 4/2025 derogatoria | Arts. 2–5 del Decreto 69/2012 se mantienen hasta aprobarse la normativa de desarrollo de la Comisión del art. 5; el proyecto no equivale a aprobación |
 | Decreto 69/2012 art. 8 | Decisión de elaborar carta: **titular del órgano gestor responsable** |
 | Decreto 69/2012 art. 10 | Revisión **anual**; validez máxima **dos años**; prórrogas **anuales** por resolución del **órgano aprobador** si no hay cambio sustancial |
 | Orden 11/10/2011 | Contestación: **15 días hábiles** desde día siguiente al registro; consejería competente |
