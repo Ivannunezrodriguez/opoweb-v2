@@ -3,6 +3,8 @@ import {assessOpportunityEvidence} from './radar-provenance.js';
 import {matchTrackedCall,trackingState,decorateTracking} from './radar-tracking.js?v=2';
 import {orderRadar,deadlineAlert} from './radar-sort.js?v=1';
 
+import {employmentDefaults,employmentFields,employmentLabels,employmentOf,matchesEmployment} from './radar-employment.mjs?v=1';
+
 const app=document.querySelector('#radar-app');
 const THEME_KEY='opoweb-theme';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -104,12 +106,14 @@ function matchesVacancies(o){
  const minimum=Number(filters.vacancies);
  return Number.isInteger(minimum)&&count>=minimum;
 }
+let employmentFilters={...employmentDefaults};
 function visible(o,query){
  return matchView(o)&&
   (filters.state==='TODAS'||o.state===filters.state)&&
   (filters.zone==='TODAS'||o.zone===filters.zone)&&
   (filters.kind==='TODAS'||o.kind===filters.kind)&&
   matchesVacancies(o)&&
+  matchesEmployment(o,employmentFilters)&&
   (!query||searchableText(o).includes(query));
 }
 function meta(label,value){return '<div><span>'+esc(label)+'</span><strong>'+esc(value??missing)+'</strong></div>';}
@@ -155,6 +159,32 @@ function bindAdmissionReviews(){
   panel.querySelector('[data-admission-result]').textContent=result;
   try{localStorage.setItem(key,JSON.stringify({answers,complete}));}catch{}
  }));
+}
+let employmentOpen=false;
+function employmentMarkup(o){
+ const e=employmentOf(o);
+ const rows=Object.entries(employmentFields).map(([key,label])=>meta(label,employmentLabels[key][e[key]])).join('');
+ const pool=e.pool?'<p><strong>Bolsa asociada:</strong> '+esc(employmentLabels.regime[e.pool.regime])+' · '+esc(employmentLabels.link[e.pool.link])+'</p>':'';
+ const source=e.source?'<p><a href="'+esc(e.source.url)+'" target="_blank" rel="noopener noreferrer">'+esc(e.source.label)+'</a></p>':'';
+ return '<details class="radar-source"><summary><strong>Régimen, vínculo, modalidad y sistema</strong></summary><div class="radar-meta">'+rows+'</div>'+pool+source+'</details>';
+}
+function employmentControls(){
+ const active=Object.values(employmentFilters).filter(s=>s!=='TODAS').length;
+ const controls=Object.entries(employmentFields).map(([key,label])=>'<label><span id="radar-label-'+key+'">'+esc(label)+'</span><select id="radar-employment-'+key+'" aria-labelledby="radar-label-'+key+'" data-employment-filter="'+key+'"><option value="TODAS">Cualquiera</option>'+
+ Object.entries(employmentLabels[key]).map(([code,text])=>'<option value="'+code+'">'+esc(text)+'</option>').join('')+'</select></label>').join('');
+ return '<details id="radar-employment-controls"'+(employmentOpen?' open':'')+'><summary><strong>Filtrar por régimen de empleo</strong>'+(active?' ('+active+' activos)':'')+'</summary><div class="radar-controls">'+controls+'</div><p class="radar-note">«Sin verificar» significa que Radar no ha acreditado ese dato. El vínculo principal no incluye el de la bolsa asociada.</p></details>';
+}
+function bindEmploymentControls(){
+ const panel=document.querySelector('#radar-employment-controls');
+ panel?.addEventListener('toggle',()=>{if(panel.isConnected)employmentOpen=panel.open});
+ panel?.querySelectorAll('[data-employment-filter]').forEach(select=>{
+  const key=select.dataset.employmentFilter;
+  select.value=employmentFilters[key];
+  select.addEventListener('change',()=>{
+   employmentFilters[key]=select.value;employmentOpen=true;shown=40;render();
+   document.getElementById(select.id)?.focus({preventScroll:true});
+  });
+ });
 }
 function card(o){
  const heading=o.position||'Puesto no identificado en el anuncio';
@@ -212,6 +242,7 @@ function card(o){
   '</div>'+ 
   '<p class="radar-note">'+esc([!o.deadline?'Fecha límite sin acreditar':null,!o.qualification?'Titulación pendiente':null,o.group==='REVISAR'?'Grupo pendiente':null].filter(Boolean).join(' · ')||'Datos principales extraídos; revisar posibles rectificaciones oficiales.')+'</p>'+
   '<p class="radar-note">'+esc(confirmation)+'</p>'+
+  employmentMarkup(o)+
   qualificationEvidenceMarkup(o)+
   additionalRequirementsMarkup(o)+
   admissionReviewMarkup(o)+
@@ -331,7 +362,7 @@ function render(){
  '<label><span>Tipo</span><select id="rk"><option value="TODAS">Cualquiera</option><option value="Oposición / proceso selectivo">Oposición / proceso selectivo</option><option value="Bolsa">Bolsas de empleo</option><option value="Interinidad">Interinidad</option><option value="Sustitución">Sustitución</option><option value="Temporal">Otra contratación temporal</option><option value="Laboral fijo">Laboral fijo</option><option value="Funcionario de carrera">Funcionario de carrera</option><option value="Oferta de empleo (sin convocatoria)">OEP sin convocatoria</option></select></label>',
  '<label><span>Número de plazas</span><select id="rp"><option value="TODAS">Todas las cantidades</option><option value="UNA">Exactamente 1 plaza</option><option value="2">2 o más plazas</option><option value="3">3 o más plazas</option><option value="5">5 o más plazas</option><option value="10">10 o más plazas</option><option value="SIN_DATO">Plazas sin verificar</option></select></label>',
  '<label><span>Ordenar por</span><select id="ro"><option value="RELEVANCIA">Relevancia para el opositor</option><option value="CIERRE">Fecha de cierre más próxima</option><option value="PLAZAS">Mayor número de plazas</option><option value="PUBLICACION">Publicación oficial más reciente</option><option value="DETECCION">Última detección</option></select></label>',
- '</div><p class="radar-note">Los estados de «Mis procesos» se guardan <strong>solo en este navegador</strong>; no se sincronizan entre dispositivos. Si faltan el plazo, grupo o titulación, Radar <strong>no los ha comprobado</strong>. No se confirma compatibilidad con DAM sin leer los requisitos.</p></section>',
+ '</div>'+employmentControls()+'<p class="radar-note">Los estados de «Mis procesos» se guardan <strong>solo en este navegador</strong>; no se sincronizan entre dispositivos. Si faltan el plazo, grupo o titulación, Radar <strong>no los ha comprobado</strong>. No se confirma compatibilidad con DAM sin leer los requisitos.</p></section>',
  '<div class="radar-actions"><button type="button" class="btn secondary" id="radar-dismissed-view">'+(filters.view==='DESCARTADAS'?'Volver a oportunidades':'Ver descartadas ('+dismissedCount+')')+'</button></div>',
  '<p class="radar-note" role="status">'+esc(dismissalMessage||'Las ofertas descartadas se ocultan en las demás vistas y se guardan en este navegador. No se eliminan del Radar ni se modifican los avisos por correo.')+'</p>',
  '<div class="radar-results-summary"><strong>'+list.length+'</strong> registros coinciden; se muestran '+Math.min(shown,list.length)+'.</div>',
@@ -343,6 +374,7 @@ function render(){
   select.value=filters[key];
   select.addEventListener('change',e=>{filters[key]=e.target.value;shown=40;render()});
  }
+ bindEmploymentControls();
  document.querySelector('#rq')?.addEventListener('input',e=>{
   filters.q=e.target.value;
   shown=40;
@@ -359,6 +391,7 @@ function render(){
  });
  document.querySelector('#radar-more')?.addEventListener('click',()=>{shown+=40;render()});
  document.querySelector('#radar-dismissed-view')?.addEventListener('click',()=>{
+  employmentFilters={...employmentDefaults};employmentOpen=false;
   filters={...filters,view:filters.view==='DESCARTADAS'?'OPORTUNIDADES':'DESCARTADAS',q:'',state:'TODAS',zone:'TODAS',kind:'TODAS',vacancies:'TODAS'};
   shown=40;render();document.querySelector('#radar-dismissed-view')?.focus({preventScroll:true});
  });

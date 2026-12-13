@@ -60,9 +60,17 @@ En el supuesto de selección o promoción, su duración máxima es de **3 meses*
 | Formación en alternancia | Trabajo retribuido compatible con formación | Entre **3 meses** y **2 años** |
 | Práctica profesional | Práctica adecuada a estudios previos | Entre **6 meses** y **1 año** |
 
-La formación en alternancia exige coordinación entre actividad laboral y formativa y no admite, con carácter general, periodo de prueba. El contrato para práctica profesional debe celebrarse dentro de los **3 años** siguientes a la terminación de los estudios, o **5 años** si se concierta con persona con discapacidad.
+La formación en alternancia exige coordinación entre actividad laboral y formativa y **no permite pactar período de prueba** (art. 11.2.l ET). El contrato para práctica profesional debe celebrarse dentro de los **3 años** siguientes a la terminación de los estudios, o **5 años** si se concierta con persona con discapacidad.
 
 > ⚠️ **¡Foco Examen!:** Formación en alternancia y práctica profesional son modalidades distintas: una combina formación y empleo; la otra aplica conocimientos ya adquiridos.
+
+### 1.5. Tiempo parcial y paso a otra modalidad: reforma vigente desde el 19/11/2026
+
+- **Horas complementarias pactadas (art. 12.5.d ET).** Hay que conocer día y hora con **3 días de preaviso** como mínimo, salvo que el convenio fije un plazo inferior. Si no se cumplen esos requisitos, se pueden rechazar sin perjuicio. Si cancela la empresa, se mantiene el derecho a cobrar las horas canceladas.
+- **Cambio a una vacante (art. 21 bis ET).** Se puede solicitar, entre otros, el cambio voluntario entre jornada completa y parcial, más jornada a tiempo parcial, el paso de temporal o formativo a indefinido (también fijo-discontinuo) o de fijo-discontinuo a indefinido ordinario. La antigüedad de **6 meses** se exige en el supuesto residual de acceso a un trabajo más previsible, duradero o estable (letra d), no como condición general de las letras a–c.
+- **Respuesta e información de vacantes.** La empresa responde por escrito y con motivación en **1 mes** como máximo, o **3 meses** si la plantilla no supera **10** personas. Informa de las vacantes a trabajadores y a su representación por un medio que asegure la recepción. Derecho a solicitar no equivale a conversión automática. Para el personal empleado público rige su normativa específica, incluidas las incompatibilidades (DA 30.ª ET).
+
+Fuentes: [RDL 39/2026, art. 1](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121), [convalidación](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25022); ET consolidado [art. 12](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a12), [art. 21 bis](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a2-3) y [DA 30.ª](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#da-9).
 
 ## 2. El Régimen General de la Seguridad Social
 

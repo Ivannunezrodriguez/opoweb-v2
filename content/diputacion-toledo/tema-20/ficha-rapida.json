@@ -2,14 +2,23 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 20 · Contrato de trabajo, modificaciones, suspensiones y extinción",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-12",
   "status": "COTEJO_FOCAL_ARTICULOS_BOE_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-20/manual.md",
   "source": {
     "label": "Estatuto de los Trabajadores, RDL 2/2015",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430"
   },
-  "additionalSources": [],
+  "additionalSources": [
+    {
+      "label": "Real Decreto-ley 39/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121"
+    },
+    {
+      "label": "Acuerdo de convalidación",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25022"
+    }
+  ],
   "cards": [
     {
       "title": "Elementos del contrato",
@@ -88,6 +97,24 @@
       "articles": "ET arts. 48.2 y 49.1.n",
       "fact": "No es automática. Diez días naturales del trabajador para pedir por escrito continuidad; tres meses de la empresa para ajuste o cambio desde su notificación.",
       "trap": "No confundir las dos notificaciones ni los dos plazos. La decisión extintiva por carga excesiva o falta de vacante se motiva por escrito."
+    },
+    {
+      "title": "Información contractual",
+      "articles": "ET 8.5; RDL 39/2026 DT 2.ª",
+      "fact": "Informar por escrito al trabajador y a su representación al inicio y cuando cambien los elementos esenciales que no consten en el contrato escrito. No hay umbral general de cuatro semanas.",
+      "trap": "Para relaciones inferiores a cuatro semanas ya vigentes el 19/11, la transitoria da 10 días hábiles desde la solicitud recibida si la persona no tenía la información."
+    },
+    {
+      "title": "Período de prueba",
+      "articles": "ET 14.1",
+      "fact": "Pacto escrito. Temporal de seis meses o más: máximo ordinario un mes; si dura menos, se reduce en proporción.",
+      "trap": "No usar el antiguo umbral en sentido contrario. La excepcional ampliación exige justificación legal en el propio convenio; no se repite para las mismas funciones."
+    },
+    {
+      "title": "Caducidad y prescripción",
+      "articles": "ET 59.3 y 59.4",
+      "fact": "Despido: 20 días hábiles de caducidad, ahora en el 59.4. Discriminación retributiva: tres años de prescripción desde que cesa, en el 59.3.",
+      "trap": "Los 20 días del despido no cambiaron; cambió el apartado. No confundirlos con indemnización por año."
     }
   ],
   "editorialNote": "Tarjetas focalizadas en trampas normativas. Auditoría completa de distractores y pruebas E2E pendientes."

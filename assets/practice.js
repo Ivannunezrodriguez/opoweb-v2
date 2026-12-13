@@ -539,6 +539,22 @@ function callSelector() {
   return `<label class="search-box convocatoria-selector"><span>Convocatoria</span><select id="practice-call-selector">${CALLS.map(call => `<option value="${call.id}" ${call.id === activeCall.id ? 'selected' : ''}>${escapeHtml(call.label)}</option>`).join('')}</select></label>`;
 }
 
+function renderC1CallNotice() {
+  const notice = programme.convocatoria?.primerEjercicio;
+  const officialPdf = value => typeof value === 'string' && /^https:\/\/www\.diputoledo\.es\/global\/ver-pdf\/\d+$/.test(value);
+  if (!notice || !/^\d{4}-\d{2}-\d{2}$/.test(notice.fecha) ||
+      !/^\d{2}:\d{2}$/.test(notice.horaLlamamiento) || notice.zonaHoraria !== 'Europe/Madrid' ||
+      typeof notice.lugar !== 'string' || !officialPdf(notice.urlLlamamiento) || !officialPdf(notice.urlDistribucion)) return '';
+  const shownDate = notice.fecha.split('-').reverse().join('/');
+  return `<section class="panel" id="c1-official-call" aria-labelledby="c1-official-call-title">
+    <h2 id="c1-official-call-title">Diputación C1 · llamamiento al primer ejercicio</h2>
+    <p><strong><time datetime="${escapeHtml(notice.fecha)}T${escapeHtml(notice.horaLlamamiento)}">${escapeHtml(shownDate)} a las ${escapeHtml(notice.horaLlamamiento)}</time> (hora peninsular).</strong> Es la hora del llamamiento, no la hora exacta de inicio. ${escapeHtml(notice.lugar)}.</p>
+    <p>Lleva DNI o documento identificativo y bolígrafo azul o negro, no Pilot. No se admite el acceso una vez terminado el llamamiento. Consulta en el aviso de distribución la nave o aula asignada.</p>
+    <p><strong>Dispositivos electrónicos.</strong> No puedes llevarlos encima durante el ejercicio. Si llevas móvil, reloj inteligente, gafas inteligentes o similar, entrégalo al Tribunal para que lo custodie hasta que termine el ejercicio (<a href="https://www.diputoledo.es/global/ver-pdf/37527#page=10">base 9.7</a>).</p>
+    <p><a href="${escapeHtml(notice.urlLlamamiento)}">Llamamiento oficial</a> · <a href="${escapeHtml(notice.urlDistribucion)}">Distribución oficial por nave o aula</a></p>
+  </section>`;
+}
+
 function renderHub(smartQuery = '') {
   // Retirar parámetros de ejercicio obsoletos, conservando enlaces de entrenamiento inteligente al entrar.
   history.replaceState(null, '', `practice.html?convocatoria=${encodeURIComponent(activeCall.id)}${smartQuery}`);
@@ -570,6 +586,7 @@ function renderHub(smartQuery = '') {
     <section class="panel intro"><div class="intro-row"><div><h2>Centro de entrenamiento · ${escapeHtml(activeCall.shortLabel)}</h2><p>Tests por tema, supuestos prácticos y simulacros con justificación, trampa y referencia.</p></div>${callSelector()}</div><div class="summary-grid"><div class="summary-card"><strong>${supuestos.supuestos.length}</strong><span>${lpNextExercise ? "casos complementarios" : "supuestos prácticos"}</span></div><div class="summary-card"><strong>${simulacros.simulacros.length + practicalModels.length}</strong><span>${lpNextExercise ? "modelos anteriores" : "simulacros"}</span></div><div class="summary-card"><strong>${progress.attempts.length}</strong><span>intentos guardados</span></div></div></section>
     ${lpNextExercise ? '<section class="panel" id="lp-next-exercise"><h2>La Puebla C2 · preparación activa del segundo ejercicio</h2><p><strong>15/01/2027 · 10:00 · dos bloques de hasta 40 minutos.</strong> Rectificación del Tribunal de 04/12/2026: 25 preguntas y cinco reservas en cada bloque. Se entrega el primero antes de comenzar el segundo y la nota final es la media de ambos. Cálculo de entrenamiento por supuesto: +0,40 acierto, −0,10 error, blanco 0.</p><p><a href="https://lapueblademontalban.sedelectronica.es/preview-document/893bfce4-e68e-4543-860a-cd15384906c2">Anuncio oficial del 3 de diciembre</a> · <a href="https://lapueblademontalban.sedelectronica.es/preview-document/4d342b8d-b0d8-4d42-ae98-ee341677f9b4">Rectificación oficial del 4 de diciembre</a></p><p><strong>Modelos nuevos ajustados: '+lpSecondModels.length+' disponibles.</strong> Los modelos anteriores no reproducen este formato y no se contabilizan como preparación específica. '+(lpSecondModels.length ? '' : 'Pendiente de revisión e incorporación de los nuevos ejercicios. ')+'Entrenamiento no oficial: se aplica la escala de 0 a 10 por supuesto del anuncio del 03/12/2026, antes de calcular la media. Mínimo 5/10 de media, sin mínimo individual. Las bases exigen la legislación vigente en la fecha del examen; pendiente cotejo final antes del 15/01/2027.</p>'+lpSecondModels.map(m=>'<p><button class="btn" type="button" data-lp-second="'+escapeHtml(m.id)+'">'+escapeHtml(m.titulo)+' · 2 × (25 + 5)</button></p>').join('')+'<p><button id="lp-second-errors" class="btn secondary" type="button" '+(lpReviewItems.length?'':'disabled')+'>Repasar fallos del segundo ejercicio ('+lpReviewItems.length+')</button></p><p class="small">Repaso específico sin nota de simulacro; las preguntas de reserva no se incluyen en el historial ordinario.</p><p>El temario oficial continúa siendo la referencia; no se excluyen epígrafes sin respaldo del programa o las bases.</p></section><details class="panel"><summary>Consultar información histórica del primer ejercicio</summary>'+examBanner+'</details>' : examBanner}
     ${activeCall.id === 'diputacion-toledo-administrativo-c1-2026' ? `
+      ${renderC1CallNotice()}
       <section class="panel" id="c1-final-review" aria-labelledby="c1-final-review-title">
         <h2 id="c1-final-review-title">Diputación C1 · ruta de repaso final</h2>
         <p>Itinerario de entrenamiento recomendado, no ponderación oficial del temario. Utiliza los bancos existentes y registra tus resultados en este navegador.</p>

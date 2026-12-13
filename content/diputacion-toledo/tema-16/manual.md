@@ -305,7 +305,19 @@ Son causas de resolución, entre otras:
 - demora culpable;
 - incumplimiento de la obligación principal;
 - imposibilidad de ejecutar la prestación en los términos pactados cuando no sea posible modificar el contrato;
-- impago de salarios o incumplimiento de convenios colectivos en los supuestos legales.
+- impago de salarios o incumplimiento de convenios colectivos en los supuestos legales (art. 211.1.i);
+- incumplimiento grave en igualdad retributiva en los casos del art. 211.1.j, incorporado en noviembre de 2026.
+
+
+### Reforma de noviembre de 2026: igualdad retributiva en la ejecución
+
+La disposición final segunda del [RDL 39/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121) entró en vigor el **19 de noviembre** y el Congreso la [convalidó el 26 de noviembre](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25022). Cambia tres puntos de la LCSP:
+
+- **[Art. 201](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261118&tn=1#a2-13):** el órgano de contratación vigila las obligaciones de igualdad de retribución y transparencia aplicables a contratistas y subcontratistas durante la ejecución. Los pliegos administrativos prevén controles y penalidades proporcionadas.
+- **[Art. 211.1.j](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261118&tn=1#a2-23):** un incumplimiento grave en esta materia puede causar resolución si se acredita discriminación salarial por razón de sexo mediante resolución administrativa o judicial firme, o si se repite el incumplimiento de obligaciones de transparencia tras su constatación, requerimiento y falta de subsanación en plazo. Se oye previamente al contratista y se valoran la gravedad, la persistencia, las personas afectadas y las medidas correctoras.
+- **[Art. 212.1](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261118&tn=1#a2-24):** para esta letra **j)** el expediente puede iniciarse de oficio por el órgano de contratación o a instancia de la representación legal de la plantilla de la contratista, que también tiene audiencia previa a la resolución.
+
+> ⚠️ **¡Foco Examen!:** penalidad no significa resolución automática. La nueva letra **j)** no sustituye al supuesto de impago salarial o convenio de la letra **i)**, ni cambia el apartado **a)**. Si el enunciado cita la letra **j)**, identifica primero la circunstancia que concurre y las dos audiencias.
 
 La resolución puede producir:
 

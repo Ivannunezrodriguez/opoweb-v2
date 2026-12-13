@@ -16,7 +16,14 @@
     "boe": "BOE número 162, de 4 de julio de 2026",
     "plazoSolicitudes": "20 días hábiles",
     "tasa": "26,00 euros",
-    "usuarioInscrito": true
+    "primerEjercicio": {
+      "fecha": "2026-12-15",
+      "horaLlamamiento": "16:00",
+      "zonaHoraria": "Europe/Madrid",
+      "lugar": "Academia de Infantería de Toledo, Cerro de San Servando s/n",
+      "urlLlamamiento": "https://www.diputoledo.es/global/ver-pdf/37765",
+      "urlDistribucion": "https://www.diputoledo.es/global/ver-pdf/37892"
+    }
   },
   "temas": [
     {
@@ -384,6 +391,8 @@
       "manual": "content/diputacion-toledo/tema-22/manual.md",
       "fuentes": "content/diputacion-toledo/tema-22/fuentes.md",
       "matriz": "content/diputacion-toledo/tema-22/matriz.json",
+      "preguntasDisponible": false,
+      "preguntasMotivo": "Repaso documental: el test temático no está disponible mientras no se complete la comprobación de los Estatutos del OAPGT.",
       "preguntas": "content/diputacion-toledo/tema-22/preguntas.json",
       "metodo": "GENERACION_DESDE_CERO",
       "cierreBloque20261105": {

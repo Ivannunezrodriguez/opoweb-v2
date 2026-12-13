@@ -35,6 +35,15 @@ Cualquiera de las partes puede exigir que el contrato se formalice por escrito, 
 
 > ⚠️ **¡Foco Examen!:** La ausencia de forma escrita no provoca automáticamente nulidad: la consecuencia típica es la presunción de contrato indefinido y a jornada completa.
 
+### Reforma laboral vigente desde el 19/11/2026
+
+- **Información del contrato (art. 8.5 ET).** Si los elementos esenciales no constan en el contrato escrito, la empresa debe informarlos por escrito a la persona trabajadora y a su representación legal al inicio y cuando cambien. Desaparece el umbral general de cuatro semanas. Para relaciones inferiores a cuatro semanas que ya estaban vigentes al entrar en vigor, la DT 2.ª del RDL establece **10 días hábiles desde que la empresa recibe la solicitud**, si la persona no tenía ya la información.
+- **Período de prueba (art. 14 ET).** Pacto escrito. Límites ordinarios: **6 meses** para técnicos titulados y **2 meses** para el resto (**3 meses** para no titulados en empresas de menos de 25 personas). En contratos temporales de **6 meses o más**, máximo **1 mes**; si duran menos, se reduce en la misma proporción (p. ej., contrato de tres meses: medio mes). Solo cabe superar estos límites si el propio convenio lo justifica por alguna causa legal. Es nulo pactar otra prueba para las mismas funciones ya desempeñadas en la empresa.
+- **Trabajo para otra empresa (art. 21.1 ET).** No se prohíbe ni penaliza por defecto; caben restricciones objetivas de incompatibilidad y pacto de plena dedicación con compensación económica.
+- **Dos plazos distintos (art. 59 ET).** Despido o resolución del contrato temporal: **20 días hábiles de caducidad**, ahora en el **apartado 4**. Igualdad y no discriminación retributiva: **3 años de prescripción** desde que cesa la situación discriminatoria, en el **apartado 3**.
+
+Fuentes: [RDL 39/2026, art. 1 y DT 2.ª](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121), [convalidación](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25022); ET consolidado [art. 8](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a8), [art. 14](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a14), [art. 21](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a21) y [art. 59](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a59).
+
 ## 3. Contenido de la relación laboral
 
 ### 3.1. Derechos básicos
@@ -215,7 +224,7 @@ Requisitos generales:
 
 ## 9. Auditoría de plazos e indemnizaciones — **29/10/2026**
 
-**Advertencia de vigencia:** el texto consolidado del **Estatuto de los Trabajadores** del **BOE** tiene última actualización publicada el **21/10/2026**, posterior a la versión de **04/12/2025** empleada inicialmente en el tema. Este cuadro se ha elaborado con referencia a la edición consolidada disponible en esta fecha.
+**Referencia histórica de este cotejo (29/10/2026):** entonces se utilizó la actualización del ET publicada el **21/10/2026**. Para el examen, aplicar las actualizaciones posteriores incorporadas en este manual.
 
 | Supuesto | Preaviso y/o indemnización general | Referencia |
 |---|---|---|
@@ -231,11 +240,11 @@ Requisitos generales:
 
 > ⚠️ **¡Foco Examen!:** **20 días por año / 12 mensualidades** corresponde a varios supuestos tasados (por ejemplo, traslado con extinción o despido objetivo procedente); **33 días por año / 24 mensualidades** es la regla general del **despido improcedente**, con especialidad transitoria cuando existe antigüedad anterior a **12/02/2012**.
 
-**Fuente primaria:** [Estatuto de los Trabajadores, BOE consolidado, última actualización publicada el **21/10/2026**](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430). Banco ampliado a **20 preguntas**. Pendientes auditoría jurídica integral y prueba funcional del sitio antes de cerrar el estado editorial.
+**Fuente primaria:** [Estatuto de los Trabajadores, BOE consolidado; consulta histórica de octubre de 2026](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430). Banco ampliado a **20 preguntas**. Pendientes auditoría jurídica integral y prueba funcional del sitio antes de cerrar el estado editorial.
 
 ## 10. Cotejo de cierre jurídico-pedagógico — **05/11/2026**
 
-La [**redacción vigente del Estatuto de los Trabajadores**](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430) incorpora modificaciones publicadas el **21/10/2026** (vigentes, para los preceptos correspondientes, desde el **23/10/2026**). No debe estudiarse usando como última fecha de referencia **04/12/2025**. Las modificaciones laborales de octubre no alteran por sí solas todos los plazos de la tabla anterior; cada supuesto se comprueba por artículo.
+El [**Estatuto de los Trabajadores**](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430) incorporó modificaciones publicadas el **21/10/2026** (vigentes, para los preceptos correspondientes, desde el **23/10/2026**). No debe estudiarse usando como última fecha de referencia **04/12/2025**. Las modificaciones laborales de octubre no alteran por sí solas todos los plazos de la tabla anterior; cada supuesto se comprueba por artículo.
 
 | Institución | Plazo o requisito | Norma |
 |---|---|---|
@@ -247,7 +256,7 @@ La [**redacción vigente del Estatuto de los Trabajadores**](https://www.boe.es/
 
 **Cómo se reparten las 20/34 semanas (ET 48.4):** **6 + 11 + 3** por progenitor y **6 + 22 + 6** en monoparentalidad. Las primeras seis son obligatorias, continuas y a jornada completa inmediatamente después del parto; el segundo tramo termina al cumplir doce meses (con el anticipo previsto para la madre biológica); el tercero puede disfrutarse por semanas hasta los ocho años. No confundas ese tercer tramo completo con la parte adicional del RDL (una semana o dos en monoparentalidad), para la que rige la solicitud desde el 1/03/2027. El art. 48.5 aplica el mismo reparto a adopción, guarda con fines de adopción y acogimiento, con sus hechos iniciales propios.
 | Dimisión | Preaviso del **convenio colectivo o costumbre del lugar**, no un plazo universal | **ET 49.1.d** |
-| Acción contra despido | **20 días hábiles** de caducidad, con especialidades de conciliación | **ET 59.3** |
+| Acción contra despido | **20 días hábiles** de caducidad, con especialidades de conciliación | **ET 59.4** |
 | Faltas laborales del personal trabajador | **10 días leves**, **20 graves**, **60 muy graves** desde conocimiento empresarial; máximo **6 meses** desde comisión | **ET 60.2** |
 | Opción de readmisión/indemnización en despido improcedente | **5 días** desde notificación de sentencia; especialidad de representantes | **ET 56.1–4** |
 | Extinción por modificaciones sustanciales perjudiciales tasadas | **20 días/año**, máximo **9 mensualidades** | **ET 41.3** |
