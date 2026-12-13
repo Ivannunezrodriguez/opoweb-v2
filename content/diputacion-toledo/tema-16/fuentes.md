@@ -10,8 +10,7 @@
 
 1. **Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público**.
    - BOE-A-2017-12902.
-   - Texto consolidado consultado en julio de 2026.
-   - Última actualización publicada por el BOE: **9 de abril de 2026**.
+   - Texto consolidado consultado de forma focal el 12/12/2026 en arts. 201, 211.1 y 212.1: [redacción actualizada publicada el 18/11/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261118&tn=1). La consulta inicial de julio de 2026 se conserva como antecedente.
    - Materias utilizadas: principios, tipos contractuales, preparación, adjudicación, garantías, efectos, modificación, suspensión, revisión de precios, invalidez, cumplimiento y resolución.
 
 2. **Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local**.
@@ -54,3 +53,9 @@
 [**Informe conjunto C1 16–19**](https://github.com/Ivannunezrodriguez/opoweb-v2/blob/main/content/diputacion-toledo/cierre-editorial-16-19-2026-11-05.md). Tema **16**: **20 preguntas y 80 alternativas** con referencias oficiales por precepto. Última actualización consolidada BOE de norma principal: **09/04/2026**. Cierre **AUDITADO jurídico-pedagógico**; solo reabrir por error real o modificación normativa. Navegador y accesibilidad quedan como controles técnicos separados.
 
 > ⚠️ **¡Foco Examen!:** Ver las excepciones legales a los plazos y porcentajes: no extrapolar de un procedimiento a otro.
+
+## Reforma LCSP de noviembre — cotejo focal de 12/12/2026
+
+- [RDL 39/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121), disposición final segunda (arts. 201, 211.1.j y 212.1 LCSP), y disposición final séptima (vigente desde el 19/11/2026).
+- [Convalidación, BOE-A-2026-25022](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25022), acordada el 26/11 y publicada el 28/11/2026.
+- El cotejo de esta reforma no cambia la clave de DIP-T16-020 (art. 211.1.a) ni acredita una nueva auditoría integral del banco.

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación de Toledo · Administrativo C1 · Tema 21 · Modalidades de contratación laboral y Seguridad Social",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-12",
   "status": "COTEJO_FOCAL_ARTICULOS_BOE_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-21/manual.md",
   "source": {
@@ -17,6 +17,14 @@
     {
       "label": "Reglamento afiliación y altas, RD 84/1996",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447"
+    },
+    {
+      "label": "Real Decreto-ley 39/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121"
+    },
+    {
+      "label": "Acuerdo de convalidación",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25022"
     }
   ],
   "cards": [
@@ -79,6 +87,18 @@
       "articles": "LGSS art. 24",
       "fact": "El derecho a determinar y exigir cuotas prescribe, con carácter general, a los cuatro años, con causas de interrupción.",
       "trap": "No confundir cuatro años de cotización con duración de un contrato de trabajo."
+    },
+    {
+      "title": "Complementarias pactadas",
+      "articles": "ET 12.5.d",
+      "fact": "Preaviso de día y hora de tres días salvo plazo inferior de convenio. Si no se cumple, cabe rechazar sin perjuicio; si cancela la empresa, se conserva la retribución.",
+      "trap": "No es una regla sobre horas extraordinarias ni sobre jornada completa."
+    },
+    {
+      "title": "Solicitud de cambio a una vacante",
+      "articles": "ET 21 bis; DA 30.ª",
+      "fact": "Respuesta escrita y motivada en un mes; tres meses si la empresa tiene hasta diez personas. Se informa también a la representación legal.",
+      "trap": "Seis meses de antigüedad solo en el supuesto residual del 21 bis.1.d. No hay conversión automática; en empleo público rige su normativa específica."
     }
   ],
   "editorialNote": "Tarjetas de apoyo focal; pendiente revisión semántica completa de alternativas y pruebas E2E. No extrapolar excepciones ni especialidades del sector público."

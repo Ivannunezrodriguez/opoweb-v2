@@ -424,7 +424,7 @@ function renderProgramme(query = activeSearchQuery) {
     ? '<section class="panel"><h2>Olías C2 · Inscripción y convocatoria</h2><p><strong>4 plazas de personal laboral fijo · Oposición libre · Tasa 10 €.</strong> <strong>Atención:</strong> las bases del BOP indican 20 días naturales y el anuncio del BOE 20 días hábiles. No hay plazo final unificado oficialmente aclarado: <strong>presenta antes del 20/11/2026 por prudencia</strong>.</p><p>Utiliza el <strong>Anexo I de Auxiliar de edificios del BOP (página 58)</strong>, con DNI, título, carné B, certificado negativo de delitos sexuales y justificante de tasa. <a href="https://bop.diputoledo.es/webEbop/csv.jsp" target="_blank" rel="noopener noreferrer">Verificar BOP código 2026.00004833</a> · <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22826" target="_blank" rel="noopener noreferrer">BOE oficial</a> · <a href="https://oliasdelrey.sedelectronica.es/" target="_blank" rel="noopener noreferrer">Sede electrónica municipal</a>.</p><p><strong>Examen:</strong> 50 preguntas de temario y 20 psicotécnicas, dos pruebas eliminatorias con mínimo 25/50 cada una. Los 22 temas cuentan con manuales en auditoría, no equivalentes aún a una certificación editorial definitiva.</p></section>'
     : '';
   const callSheet=activeCall.callSheetUrl
-    ? '<section class="panel"><h2>Inscripción pendiente del BOE</h2><p>3 plazas de carrera por oposición libre. En la ficha están los entrenamientos de la convocatoria. Los manuales adaptados a Casarrubios siguen pendientes.</p><a class="btn secondary" href="'+escapeHtml(activeCall.callSheetUrl)+'">Ver ficha y entrenamientos</a></section>'
+    ? '<section class="panel"><h2>Inscripción pendiente del BOE</h2><p>3 plazas de carrera por oposición libre. En la ficha están los entrenamientos de la convocatoria. El mapa de la ficha indica qué temas tienen manual específico y cuáles reutilizan material.</p><a class="btn secondary" href="'+escapeHtml(activeCall.callSheetUrl)+'">Ver ficha y entrenamientos</a></section>'
     : '';
   const infoOnly=activeCall.infoUrl
     ? '<section class="panel"><h2>Situación de la OEP y fuentes de los programas</h2><p>La OEP 2026 no abre el plazo de inscripción. Los epígrafes de JCCM se muestran como referencia, pendientes de cotejo editorial; en SESCAM no se atribuye un temario definitivo que no se haya verificado.</p><a class="btn secondary" href="'+escapeHtml(activeCall.infoUrl)+'">Ver plazas, situación de inscripción y fuentes JCCM / SESCAM</a></section>'
@@ -623,6 +623,12 @@ async function loadSources(theme) {
 async function loadQuestions(theme) {
   const slot = document.querySelector('#test-slot');
   if (!slot) return;
+  if (theme.preguntasDisponible === false) {
+    if (theme.preguntasMotivo) {
+      slot.innerHTML = '<p class="panel notice" id="theme-test-unavailable">'+escapeHtml(theme.preguntasMotivo)+'</p>';
+    }
+    return;
+  }
   slot.innerHTML = '<section class="panel"><p>Cargando test…</p></section>';
   try {
     const response = await fetchWithTimeout(themePath(theme, 'preguntas'), { cache: 'no-cache' });
@@ -644,7 +650,7 @@ async function loadQuestions(theme) {
 function openTheme(theme, { push = true } = {}) {
   const url = `#${activeCall.id}/tema-${theme.numero}`;
   if (push) history.pushState({ view: 'theme', callId: activeCall.id, theme: theme.numero }, '', url);
-  app.innerHTML = `<div class="toolbar sticky-toolbar"><button id="back" class="btn secondary" type="button">← Programa</button><button id="top" class="btn secondary" type="button">↑ Inicio</button></div><section class="panel">${badge(theme)}<h2>Tema ${theme.numero}. ${escapeHtml(theme.titulo)}</h2><p class="notice">Contenido conectado a la convocatoria ${escapeHtml(activeCall.shortLabel)}.</p></section><section class="panel quick-recap" id="quick-recap" aria-label="Resumen rápido del tema"><h3>Conceptos clave · repaso rápido</h3><p>Cargando resumen del manual…</p></section><article id="manual" class="panel manual"><p>Cargando manual…</p></article><section id="sources-slot" class="panel manual" hidden></section><section id="test-slot"></section>`;
+  app.innerHTML = `<div class="toolbar sticky-toolbar"><button id="back" class="btn secondary" type="button">← Programa</button><button id="top" class="btn secondary" type="button">↑ Inicio</button></div><section class="panel" data-theme-test-available="${theme.preguntasDisponible !== false}">${badge(theme)}<h2>Tema ${theme.numero}. ${escapeHtml(theme.titulo)}</h2><p class="notice">Contenido conectado a la convocatoria ${escapeHtml(activeCall.shortLabel)}.</p></section><section class="panel quick-recap" id="quick-recap" aria-label="Resumen rápido del tema"><h3>Conceptos clave · repaso rápido</h3><p>Cargando resumen del manual…</p></section><article id="manual" class="panel manual"><p>Cargando manual…</p></article><section id="sources-slot" class="panel manual" hidden></section><section id="test-slot"></section>`;
   document.querySelector('#back')?.addEventListener('click', () => {
     history.pushState({ view: 'programme', callId: activeCall.id }, '', location.pathname);
     renderProgramme(activeSearchQuery);

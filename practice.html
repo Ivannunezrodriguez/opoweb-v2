@@ -33,15 +33,29 @@
   <section id="official-exam-archive" class="panel" style="max-width:1100px;margin:1rem auto;padding:1rem" aria-labelledby="official-exam-archive-title">
     <h2 id="official-exam-archive-title">Hemeroteca de exámenes oficiales</h2>
     <p>Practica con exámenes de convocatorias anteriores o consulta el cuestionario y la plantilla en su portal oficial. Son materiales históricos, no preguntas del banco vigente.</p>
-    <p><a class="btn secondary" href="content/la-puebla/examen-real-2026.html#practica-recuperada">Abrir simulacro histórico de La Puebla C2 (2026)</a></p>
-    <p><a class="btn secondary" href="content/jccm-c2-examen-2025.html">Abrir corrector histórico JCCM Auxiliar C2 2025</a></p>
-    <details>
+    <fieldset id="exam-archive-filters" hidden>
+      <legend>Filtrar por organismo, año del examen o puesto</legend>
+      <p><label for="exam-archive-org">Organismo</label>
+        <select id="exam-archive-org">
+          <option value="">Todos</option><option value="la-puebla">La Puebla de Montalbán</option>
+          <option value="toledo">Ayuntamiento de Toledo</option><option value="jccm">JCCM</option><option value="sescam">SESCAM</option>
+        </select></p>
+      <p><label for="exam-archive-year">Año del examen</label>
+        <select id="exam-archive-year"><option value="">Todos</option><option value="2025">2025</option><option value="2026">2026</option></select></p>
+      <p><label for="exam-archive-role">Puesto</label>
+        <select id="exam-archive-role"><option value="">Todos</option><option value="auxiliar">Auxiliar administrativo</option><option value="informatica">Informática</option></select></p>
+      <button id="exam-archive-clear" type="button" class="btn secondary">Quitar filtros</button>
+      <p id="exam-archive-count" role="status"></p>
+    </fieldset>
+    <p data-exam-org="la-puebla" data-exam-year="2026" data-exam-role="auxiliar"><a class="btn secondary" href="content/la-puebla/examen-real-2026.html#practica-recuperada">Abrir simulacro histórico de La Puebla C2 (2026)</a></p>
+    <p data-exam-org="jccm" data-exam-year="2025" data-exam-role="auxiliar"><a class="btn secondary" href="content/jccm-c2-examen-2025.html">Abrir corrector histórico JCCM Auxiliar C2 2025</a></p>
+    <details id="exam-archive-source-links">
       <summary>Consultar exámenes y plantillas oficiales</summary>
       <ul>
-        <li><a href="https://empleopublico.castillalamancha.es/procesos-selectivos/abiertos/turno-libre/2023-2024-cuerpo-auxiliar-auxiliar-turno-libre">JCCM · Auxiliar C2, OEP 2023–2024</a>: cuestionarios y plantillas de las pruebas ordinaria y extraordinaria de 2025.</li>
-        <li><a href="https://empleopublico.castillalamancha.es/procesos-selectivos/abiertos/turno-libre/2023-2024-cuerpo-ejecutivo-escala-administrativa-de-0">JCCM · Escala Administrativa de Informática C1, OEP 2023–2024</a>: teoría, casos y plantillas de 2025.</li>
-        <li><a href="https://sanidad.castillalamancha.es/profesionales/atencion-al-profesional/oferta-de-empleo-publico-2023-2024/gestion?field_categoria_profesional_tid=9279&amp;field_sistema_de_acceso_tid=4770">SESCAM · Grupo Auxiliar de la Función Administrativa</a>: cuestionario de 2026 y plantilla definitiva publicada el 12/06/2026.</li>
-        <li><a href="https://www.toledo.es/empleo_publico/auxiliar-administrativo-oep-2023-2024/">Ayuntamiento de Toledo · Auxiliar C2, OEP 2023–2024</a>: en «Primera prueba → Acceso libre/discapacidad», cuestionario del 26/10/2025 y plantilla definitiva identificada como acceso libre.</li>
+        <li data-exam-org="jccm" data-exam-year="2025" data-exam-role="auxiliar"><a href="https://empleopublico.castillalamancha.es/procesos-selectivos/abiertos/turno-libre/2023-2024-cuerpo-auxiliar-auxiliar-turno-libre">JCCM · Auxiliar C2, OEP 2023–2024</a>: cuestionarios y plantillas de las pruebas ordinaria y extraordinaria de 2025.</li>
+        <li data-exam-org="jccm" data-exam-year="2025" data-exam-role="informatica"><a href="https://empleopublico.castillalamancha.es/procesos-selectivos/abiertos/turno-libre/2023-2024-cuerpo-ejecutivo-escala-administrativa-de-0">JCCM · Escala Administrativa de Informática C1, OEP 2023–2024</a>: teoría, casos y plantillas de 2025.</li>
+        <li data-exam-org="sescam" data-exam-year="2026" data-exam-role="auxiliar"><a href="https://sanidad.castillalamancha.es/profesionales/atencion-al-profesional/oferta-de-empleo-publico-2023-2024/gestion?field_categoria_profesional_tid=9279&amp;field_sistema_de_acceso_tid=4770">SESCAM · Grupo Auxiliar de la Función Administrativa</a>: cuestionario de 2026 y plantilla definitiva publicada el 12/06/2026.</li>
+        <li data-exam-org="toledo" data-exam-year="2025" data-exam-role="auxiliar"><a href="https://www.toledo.es/empleo_publico/auxiliar-administrativo-oep-2023-2024/">Ayuntamiento de Toledo · Auxiliar C2, OEP 2023–2024</a>: en «Primera prueba → Acceso libre/discapacidad», cuestionario del 26/10/2025 y plantilla definitiva identificada como acceso libre.</li>
         <li><a href="https://empleopublico.castillalamancha.es/examenes">Catálogo general de exámenes de la JCCM</a>.</li>
       </ul>
       <p>Fuentes consultadas el 02/12/2026 (JCCM y SESCAM) y el 11/12/2026 (Toledo). Para corregir un examen histórico, utiliza su plantilla definitiva y las anulaciones oficiales. Para estudiar normativa vigente, utiliza el temario de la convocatoria actual.</p>
@@ -51,8 +65,9 @@
     <section class="panel intro"><h2>Cargando entrenamiento…</h2></section>
   </main>
   <footer><p>Las respuestas se corrigen contra los bancos trazables de OpoWeb. El historial se guarda solo en este dispositivo.</p></footer>
+  <script type="module" src="assets/exam-archive-filters.mjs?v=2026.12.12.1"></script>
   <script type="module" src="assets/practice-route.js?v=0.27.28"></script>
-  <script type="module" src="assets/practice.js?v=2026.12.07.01"></script>
+  <script type="module" src="assets/practice.js?v=2026.12.13.01"></script>
   <script type="module" src="assets/practice-review.js?v=2026.11.05.1"></script>
 </body>
 </html>

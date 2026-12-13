@@ -30,7 +30,7 @@ const addThemeTestLink = () => {
   if (!heading) return;
 
   const panel = heading.closest('.panel');
-  if (!panel || panel.querySelector('[data-theme-test-link]')) return;
+  if (!panel || panel.dataset.themeTestAvailable === 'false' || panel.querySelector('[data-theme-test-link]')) return;
 
   const link = document.createElement('a');
   link.className = 'btn';

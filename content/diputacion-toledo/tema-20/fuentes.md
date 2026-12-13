@@ -6,7 +6,7 @@
 
 - Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de los Trabajadores.
 - Referencia BOE: `BOE-A-2015-11430`.
-- Texto consolidado consultado con última actualización publicada el **4 de diciembre de 2025**.
+- Primera edición del texto consolidado utilizada en la auditoría histórica: **4 de diciembre de 2025**.
 
 ## Preceptos nucleares
 
@@ -25,3 +25,8 @@ El tema se ha redactado de forma autónoma a partir de la legislación estatal v
 [**Informe del bloque C1 20–23**](https://github.com/Ivannunezrodriguez/opoweb-v2/blob/main/content/diputacion-toledo/cotejo-bloque-20-23-2026-11-05.md). **Auditoría jurídico-pedagógica cerrada**, con **20 preguntas, 80 alternativas**. Pruebas de navegador y accesibilidad transversales.
 
 > ⚠️ **¡Foco Examen!:** No confundir normas estatales con las cláusulas especiales de la Diputación ni con excepciones jurídicas.
+
+## Cotejo focal de 12/12/2026
+
+- [Estatuto de los Trabajadores](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430): BOE consolidado con última actualización publicada el **25/11/2026**. Para este cotejo, se distingue esa fecha de la reforma laboral del [RDL 39/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121), publicada el **18/11/2026**, vigente desde el **19/11/2026** y [convalidada](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25022).
+- ET arts. 8.5, 14, 21.1 y 59.3–4, más DT 2.ª del RDL. La caducidad de despido se trasladó al 59.4.

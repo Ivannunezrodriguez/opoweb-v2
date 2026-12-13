@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
   "title": "Diputación Toledo · Administrativo C1 · Tema 16 · Contratación pública local: órganos, garantías, ejecución y revisión",
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-12",
   "status": "COTEJO_FOCAL_ARTICULOS_BOE_NO_CERTIFICACION_INTEGRAL",
   "manual": "content/diputacion-toledo/tema-16/manual.md",
   "source": {
@@ -13,6 +13,14 @@
     {
       "label": "Ley 7/1985 régimen local",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    {
+      "label": "RDL 39/2026 · reforma de los arts. 201, 211.1 y 212.1 LCSP",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121"
+    },
+    {
+      "label": "Convalidación del RDL 39/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25022"
     }
   ],
   "cards": [
@@ -75,6 +83,12 @@
       "articles": "LCSP arts. 208–213",
       "fact": "La suspensión documenta paralización e indemnizaciones legalmente debidas; la extinción se produce por cumplimiento o resolución en los casos legales.",
       "trap": "Suspender no extingue automáticamente el contrato."
+    },
+    {
+      "title": "Igualdad retributiva y resolución del contrato",
+      "articles": "LCSP arts. 201, 211.1.j y 212.1",
+      "fact": "Los pliegos prevén penalidades. Puede haber resolución por incumplimiento grave con discriminación salarial acreditada por resolución firme o transparencia incumplida reiteradamente y no subsanada tras requerimiento. En la letra j), cabe inicio de oficio o a instancia de la representación laboral.",
+      "trap": "No basta cualquier incumplimiento. Antes de resolver hay audiencia del contratista y de la representación laboral; no confundir con el impago de la letra i)."
     }
   ],
   "editorialNote": "Ficha de repaso focal contrastada contra manual y fuentes documentadas. No acredita auditoría jurídica integral del banco ni prueba E2E."

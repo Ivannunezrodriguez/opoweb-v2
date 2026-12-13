@@ -7,7 +7,7 @@ const modules = [
 ];
 
 function loadEnhancements() {
-  Promise.allSettled(modules.map(module => import(`${module}?v=${VERSION}`)));
+  Promise.allSettled(modules.map(module => import(`${module}?v=${module === './theme-test-link.js' ? '2026.12.13.02' : VERSION}`)));
 }
 
 if ('requestIdleCallback' in window) {
