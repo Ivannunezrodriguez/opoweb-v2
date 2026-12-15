@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Olías · Auxiliar de Edificios e Instalaciones · Tema 8 · Recepción, visitantes y custodia de llaves",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/olias-auxiliar-edificios/tema-08/manual.md",
+  "source": {
+    "label": "TREBEP · Respeto e información",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a54"
+  },
+  "additionalSources": [
+    {
+      "label": "LPRL · Medidas de emergencia",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a20"
+    },
+    {
+      "label": "RD 486/1997 · Seguridad de vías y salidas",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#ani"
+    },
+    {
+      "label": "RGPD · Minimización y confidencialidad",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Recepción y entrada autorizada",
+      "articles": "TREBEP, art. 54.1 y 54.4; procedimiento del centro",
+      "fact": "Orienta y comprueba el motivo de la visita y la autorización que proceda según la zona. Facilita únicamente la información que la persona tiene derecho a conocer.",
+      "trap": "Trato correcto no obliga a permitir el acceso a una zona restringida ni autoriza a inventar requisitos."
+    },
+    {
+      "title": "Registro de visitas: mínimos y confidencialidad",
+      "articles": "RGPD, art. 5.1.c y f",
+      "fact": "Si existe un registro autorizado, anota los datos necesarios para la finalidad definida, limita el acceso a ellos y evita que otros visitantes los vean.",
+      "trap": "Registrar una visita no justifica automáticamente copiar un documento de identidad ni dejar la lista a la vista."
+    },
+    {
+      "title": "Custodia y préstamo de llaves",
+      "articles": "Procedimiento del centro · Manual del tema",
+      "fact": "Entrega o recibe llaves solo dentro del procedimiento autorizado. Cuando corresponda, deja trazabilidad de qué se entrega, a quién y de su devolución.",
+      "trap": "La identificación de la llave o del puesto no sustituye la autorización, ni la trazabilidad obliga a publicar quién la tiene."
+    },
+    {
+      "title": "Llave no devuelta o incidencia de acceso",
+      "articles": "Procedimiento del centro · Manual del tema",
+      "fact": "Comunica la incidencia al responsable según el canal previsto y deja constancia objetiva del hecho. No difundas información de custodia a personas que no deban tenerla.",
+      "trap": "No improvises cambios en el sistema de acceso o nuevas autorizaciones."
+    },
+    {
+      "title": "Recepción durante una emergencia",
+      "articles": "LPRL, art. 20; RD 486/1997, anexo I.A.10",
+      "fact": "La evacuación debe seguir el procedimiento de emergencia, también cuando haya visitantes. Mantén expeditas las rutas y colabora dentro de las funciones asignadas.",
+      "trap": "No retrases la salida para completar el registro de visitas o recuperar una llave."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo II. No reproduce instrucciones internas, credenciales ni horarios de centros concretos."
+}

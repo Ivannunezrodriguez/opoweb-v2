@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Diputación de Toledo · Auxiliar C2 · Tema 18 · LibreOffice 24 Writer",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/diputacion-toledo-auxiliar-c2/tema-18/manual.md",
+  "source": {
+    "label": "LibreOffice 24.2 · Introducción a Writer",
+    "url": "https://books.libreoffice.org/en/WG24/WG2401-IntroducingWriter.html"
+  },
+  "additionalSources": [
+    {
+      "label": "LibreOffice 24.2 · Formato de páginas",
+      "url": "https://books.libreoffice.org/en/WG24/WG2405-FormattingPagesBasics.html"
+    },
+    {
+      "label": "LibreOffice 24.2 · Trabajo con estilos",
+      "url": "https://books.libreoffice.org/en/WG24/WG2409-WorkingWithStyles.html"
+    },
+    {
+      "label": "LibreOffice 24.2 · Plantillas",
+      "url": "https://books.libreoffice.org/en/WG24/WG2410-WorkingWithTemplates.html"
+    },
+    {
+      "label": "LibreOffice · Exportar a PDF",
+      "url": "https://help.libreoffice.org/latest/es/text/shared/01/01070002.html"
+    },
+    {
+      "label": "LibreOffice · Combinar correspondencia",
+      "url": "https://help.libreoffice.org/latest/es/text/swriter/01/01150000.html"
+    }
+  ],
+  "cards": [
+    {
+      "title": "ODT y plantilla",
+      "articles": "LibreOffice 24.2 · Introducción y plantillas",
+      "fact": "ODT es el formato nativo de documento de Writer; una plantilla OTT sirve como punto de partida reutilizable para nuevos documentos.",
+      "trap": "Guardar como PDF no sustituye al ODT si hay que seguir editando."
+    },
+    {
+      "title": "Estilo frente a formato directo",
+      "articles": "LibreOffice · Formato y estilos de Writer",
+      "fact": "El estilo de párrafo reúne formato reutilizable como sangría, espaciado y tipografía. El formato directo se aplica a una selección; no se convierte por sí solo en un estilo reutilizable.",
+      "trap": "Poner un título grande y en negrita no le asigna automáticamente un estilo de título ni su nivel en el esquema."
+    },
+    {
+      "title": "Salto y estilo de página",
+      "articles": "LibreOffice 24.2 · Formato de páginas",
+      "fact": "Puedes insertar un salto de página y seleccionar el estilo siguiente si necesitas orientación, encabezados o márgenes distintos.",
+      "trap": "Un salto ordinario empieza otra página, pero no cambia por sí solo el estilo ni reinicia la numeración."
+    },
+    {
+      "title": "Encabezados, pies y número de página",
+      "articles": "LibreOffice 24.2 · Formato de páginas",
+      "fact": "El encabezado y el pie se configuran para un estilo de página. Para numeración automática, inserta el campo de número en la ubicación elegida.",
+      "trap": "Escribir «1» manualmente en un pie no crea numeración automática."
+    },
+    {
+      "title": "Combinar correspondencia",
+      "articles": "LibreOffice · Combinar correspondencia",
+      "fact": "El documento principal proporciona el texto y los campos; los registros de la fuente de datos aportan los valores de cada destinatario.",
+      "trap": "El campo visible en la plantilla no es el dato definitivo de todos los documentos."
+    },
+    {
+      "title": "Exportar a PDF",
+      "articles": "LibreOffice · Exportar a PDF",
+      "fact": "La exportación genera una copia PDF que se puede distribuir. Conserva el documento de trabajo para editar y volver a exportar cuando haya cambios.",
+      "trap": "Exportar a PDF no es lo mismo que guardar como archivo editable; tampoco implica firma electrónica."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo XI para Diputación C2. No sustituye el manual ni modifica las preguntas puntuables."
+}

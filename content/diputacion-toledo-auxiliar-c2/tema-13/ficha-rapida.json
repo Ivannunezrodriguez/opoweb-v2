@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Diputación de Toledo · Auxiliar C2 · Tema 13 · IBI, IAE, IVTM y plusvalía municipal",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/diputacion-toledo-auxiliar-c2/tema-13/manual.md",
+  "source": {
+    "label": "BOE · Impuestos municipales obligatorios y potestativos",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a59"
+  },
+  "additionalSources": [
+    {
+      "label": "BOE · IBI",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a61"
+    },
+    {
+      "label": "BOE · IAE",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a78"
+    },
+    {
+      "label": "BOE · IVTM",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a92"
+    },
+    {
+      "label": "BOE · IIVTNU",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a104"
+    },
+    {
+      "label": "BOE · Ordenanza y exposición pública",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a17"
+    },
+    {
+      "label": "BOE · Orden de derechos y contribuyente del IBI",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a63"
+    },
+    {
+      "label": "BOE · Sujeto pasivo de la plusvalía",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a106"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Ordenanza fiscal: publicidad",
+      "articles": "TRLRHL, arts. 15–17",
+      "fact": "El acuerdo provisional se expone al público al menos treinta días para examinarlo y reclamar. Si no se presentan reclamaciones se entiende elevado a definitivo, pero se publica el acuerdo y el texto íntegro en el boletín oficial correspondiente.",
+      "trap": "El fin de la exposición no hace entrar en vigor por sí solo la ordenanza."
+    },
+    {
+      "title": "Qué impuestos son obligatorios",
+      "articles": "TRLRHL, art. 59",
+      "fact": "El ayuntamiento exige IBI, IAE e IVTM. Puede establecer y exigir ICIO e IIVTNU conforme a la ley y a la ordenanza fiscal.",
+      "trap": "No confundas obligatoriedad para el municipio con inexistencia de exenciones para sujetos concretos."
+    },
+    {
+      "title": "IBI: prelación de derechos",
+      "articles": "TRLRHL, arts. 60–61 y 63",
+      "fact": "Impuesto real y directo. El hecho imponible es la titularidad, por orden legal, de concesión administrativa, superficie, usufructo o propiedad. Es contribuyente quien tiene el derecho que constituye el hecho imponible.",
+      "trap": "En inmuebles urbanos y rústicos, realizar el primer derecho aplicable excluye sujeción por los posteriores. Comprueba la especialidad de los bienes de características especiales."
+    },
+    {
+      "title": "IAE: ejercicio y exenciones",
+      "articles": "TRLRHL, arts. 78, 82 y 83",
+      "fact": "Impuesto directo y real que grava el mero ejercicio de actividades empresariales, profesionales o artísticas. Son sujetos pasivos quienes las realizan. Las personas físicas están exentas; también ciertos sujetos con cifra de negocios inferior a un millón de euros, con condiciones.",
+      "trap": "Exención no significa que no haya actividad sujeta. El mero ejercicio puede darse sin local determinado."
+    },
+    {
+      "title": "IVTM: aptitud y permiso",
+      "articles": "TRLRHL, arts. 92 y 94",
+      "fact": "Impuesto directo sobre la titularidad de vehículos de tracción mecánica aptos para circular. Se considera apto el matriculado mientras no cause baja. El sujeto pasivo es quien figure en el permiso de circulación.",
+      "trap": "No es un impuesto sobre kilómetros recorridos. Identifica al titular que figura en el permiso, no al conductor."
+    },
+    {
+      "title": "Plusvalía: terreno urbano e incremento",
+      "articles": "TRLRHL, arts. 104.1–2, 104.5 y 107.5",
+      "fact": "El IIVTNU grava incremento de valor de terreno urbano puesto de manifiesto al transmitirlo o constituir o transmitir un derecho real de goce limitativo. No hay sujeción si se acredita inexistencia de incremento en los términos legales.",
+      "trap": "Terreno rústico a efectos del IBI y falta acreditada de incremento son supuestos distintos de no sujeción. Si hay incremento, pero es menor que la base objetiva, puede aplicarse el art. 107.5 a instancia del sujeto pasivo."
+    },
+    {
+      "title": "Plusvalía: contribuyente y sustituto",
+      "articles": "TRLRHL, art. 106",
+      "fact": "En transmisión gratuita, contribuye quien adquiere el terreno o el derecho; en onerosa, quien transmite o constituye el derecho. En onerosa, si el contribuyente es persona física no residente en España, el adquirente actúa como sustituto.",
+      "trap": "No apliques el sustituto por no residencia a cualquier transmisión ni confundas el sujeto con el del IBI."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo XI de Diputación C2. Consulta el manual para los supuestos y excepciones no incluidos."
+}

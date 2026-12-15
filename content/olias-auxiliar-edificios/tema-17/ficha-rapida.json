@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Olías · Auxiliar de Edificios e Instalaciones · Tema 17 · Fontanería y elementos sanitarios",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/olias-auxiliar-edificios/tema-17/manual.md",
+  "source": {
+    "label": "CTE · salubridad",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515"
+  },
+  "additionalSources": [
+    {
+      "label": "RD 3/2023 · agua de consumo",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-628"
+    },
+    {
+      "label": "RD 1215/1997 · equipos de trabajo",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-17824"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Suministro y evacuación",
+      "articles": "CTE, art. 13.4–5 · HS 4 y HS 5",
+      "fact": "HS 4 trata del suministro de agua. HS 5 trata de evacuar aguas residuales y, según la instalación, pluviales.",
+      "trap": "Un fallo de desagüe no es necesariamente una falta de presión en la red de suministro."
+    },
+    {
+      "title": "Grifo, cisterna y sifón",
+      "articles": "Manual del tema · terminología técnica",
+      "fact": "El grifo regula la salida de agua; la cisterna almacena y descarga agua. El sifón conserva un cierre hidráulico para limitar el paso de gases del desagüe.",
+      "trap": "El sifón no regula la presión de suministro ni sustituye una válvula de corte."
+    },
+    {
+      "title": "Herramientas e incidencia visible",
+      "articles": "RD 1215/1997; manual del tema",
+      "fact": "Una llave ajustable actúa sobre caras compatibles; los útiles se eligen según pieza y material. Describe al responsable si la fuga aparece al alimentar, accionar o evacuar agua.",
+      "trap": "No fuerces conexiones ni presupongas que cualquier material puede usarse en contacto con agua de consumo."
+    },
+    {
+      "title": "Instalación interior y calidad",
+      "articles": "RD 3/2023 · instalaciones interiores",
+      "fact": "La instalación interior no debe empeorar la calidad del agua de consumo. Deben atenderse el mantenimiento y las responsabilidades que correspondan al titular o propietario.",
+      "trap": "Una modificación de la instalación no se deduce de una tarea ordinaria del auxiliar."
+    }
+  ],
+  "editorialNote": "Repaso focal para el Anexo II. No sustituye la formación, las instrucciones del fabricante ni el protocolo del centro."
+}

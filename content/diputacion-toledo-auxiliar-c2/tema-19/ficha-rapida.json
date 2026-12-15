@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Diputación de Toledo · Auxiliar C2 · Tema 19 · LibreOffice 24 Calc",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/diputacion-toledo-auxiliar-c2/tema-19/manual.md",
+  "source": {
+    "label": "LibreOffice 24.2 · Introducción a Calc",
+    "url": "https://books.libreoffice.org/en/CG24/CG2401-Introduction.html"
+  },
+  "additionalSources": [
+    {
+      "label": "LibreOffice 24.2 · Datos y filtros",
+      "url": "https://books.libreoffice.org/en/CG24/CG2402-EnteringandEditingData.html"
+    },
+    {
+      "label": "LibreOffice 24.2 · Fórmulas y funciones",
+      "url": "https://books.libreoffice.org/en/CG24/CG2408-FormulasAndFunctions.html"
+    },
+    {
+      "label": "LibreOffice 24.2 · Tablas dinámicas",
+      "url": "https://books.libreoffice.org/en/CG24/CG2409-PivotTables.html"
+    },
+    {
+      "label": "LibreOffice · Referencias absolutas y relativas",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/guide/relativ_absolut_ref.html"
+    },
+    {
+      "label": "LibreOffice · Formato condicional",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/01/05120000.html"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Referencias al copiar",
+      "articles": "LibreOffice 24.2 · Fórmulas y referencias",
+      "fact": "A1 ajusta fila y columna al copiar una fórmula; $A$1 conserva ambas. $A1 fija columna y A$1 fija fila.",
+      "trap": "El signo de dólar protege el eje que sigue al signo, no toda la referencia si aparece solo una vez."
+    },
+    {
+      "title": "Fórmula frente a valor estático",
+      "articles": "LibreOffice 24.2 · Fórmulas y funciones",
+      "fact": "Una fórmula usa operadores, funciones o referencias y puede volver a calcularse al cambiar sus datos. Pegar solo el resultado conserva el valor actual.",
+      "trap": "Que dos celdas muestren el mismo número no demuestra que ambas contengan la misma fórmula."
+    },
+    {
+      "title": "Ordenar sin deshacer registros",
+      "articles": "LibreOffice · Datos",
+      "fact": "Ordenar cambia el orden de los registros según una clave. Para ordenar una relación de nombres e importes, trabaja con el rango completo que representa la tabla.",
+      "trap": "Ordenar solo los importes por separado puede romper su correspondencia con los nombres."
+    },
+    {
+      "title": "Filtrar y resumir",
+      "articles": "LibreOffice · Datos y tablas dinámicas",
+      "fact": "Un filtro muestra solo filas que cumplen un criterio sin eliminarlas. Una tabla dinámica resume datos agrupados, por ejemplo el importe total por oficina.",
+      "trap": "Filtrar no ordena por sí solo ni borra registros; la tabla dinámica no sustituye la tabla de origen."
+    },
+    {
+      "title": "Estilo según una condición",
+      "articles": "LibreOffice · Formato condicional",
+      "fact": "Las reglas cambian el formato visible según una condición. Sirven, por ejemplo, para resaltar importes que superan un límite.",
+      "trap": "Resaltar un valor no lo cambia, no lo elimina y no impide que se introduzca."
+    },
+    {
+      "title": "ODS frente a CSV",
+      "articles": "LibreOffice 24.2 · Introducción a Calc",
+      "fact": "ODS es el formato de trabajo de Calc y admite hojas, fórmulas y estilos. CSV guarda datos de texto separados y requiere elegir delimitadores al exportar o importar.",
+      "trap": "No uses CSV como copia fiel de un libro con varias hojas, formato o fórmulas que deban recalcularse."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo XI para Diputación C2. No sustituye el manual ni modifica las preguntas puntuables."
+}

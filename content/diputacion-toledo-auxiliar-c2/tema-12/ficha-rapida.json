@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Diputación de Toledo · Auxiliar C2 · Tema 12 · Recaudación voluntaria, devoluciones y apremio",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/diputacion-toledo-auxiliar-c2/tema-12/manual.md",
+  "source": {
+    "label": "BOE · Plazos de pago",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a62"
+  },
+  "additionalSources": [
+    {
+      "label": "BOE · Aplazamiento",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a65"
+    },
+    {
+      "label": "BOE · Inicio del periodo ejecutivo",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a161"
+    },
+    {
+      "label": "BOE · Providencia de apremio",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a167"
+    },
+    {
+      "label": "BOE · Recargos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a28"
+    },
+    {
+      "label": "BOE · Reglamento General de Recaudación",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803#a68"
+    },
+    {
+      "label": "BOE · RDL 43/2026 y efecto previsto desde 2027",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701"
+    },
+    {
+      "label": "BOE · Devolución de ingresos indebidos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a32"
+    },
+    {
+      "label": "BOE · Compensación a instancia",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a72"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Voluntaria: liquidación notificada",
+      "articles": "LGT, art. 62.2–3",
+      "fact": "Si se notifica del día 1 al 15, el pago voluntario llega hasta el 20 del mes siguiente. Si se notifica del 16 al último, hasta el 5 del segundo mes siguiente. Si el día final no es hábil, pasa al inmediato hábil.",
+      "trap": "Para recibos colectivos y periódicos sin plazo específico rige del 1 de septiembre al 20 de noviembre (o inmediato hábil si corresponde); el plazo modificado no puede ser menor de dos meses."
+    },
+    {
+      "title": "Ejecutiva no es apremio",
+      "articles": "LGT, arts. 161.1–2 y 167.1",
+      "fact": "En liquidaciones, el periodo ejecutivo empieza al día siguiente de vencer el ingreso voluntario. El procedimiento de apremio empieza después con la providencia notificada. En autoliquidaciones sin ingreso rige la regla específica del art. 161.1.b.",
+      "trap": "No necesitas esperar a una providencia para que empiece el periodo ejecutivo. Una solicitud presentada en voluntaria puede impedir su inicio en los términos y con las excepciones del art. 161.2."
+    },
+    {
+      "title": "Tres recargos, no acumulables",
+      "articles": "LGT, arts. 28 y 62.5",
+      "fact": "Recargo ejecutivo del 5 % si se paga todo el principal antes de notificarse la providencia; apremio reducido del 10 % si se pagan principal y recargo en el plazo del art. 62.5; ordinario del 20 % en los demás casos.",
+      "trap": "Los recargos son incompatibles. Solo el ordinario es compatible con los intereses de demora devengados desde el inicio del ejecutivo."
+    },
+    {
+      "title": "Apremio: plazos y motivos de oposición",
+      "articles": "LGT, arts. 62.5 y 167.3",
+      "fact": "Providencia notificada del 1 al 15: hasta el 20 del mismo mes; del 16 al último: hasta el 5 del mes siguiente. Si ese último día es inhábil, pasa al inmediato hábil en ambos supuestos. Solo caben motivos tasados de oposición.",
+      "trap": "No uses los plazos del ingreso voluntario. La oposición a la providencia no permite reabrir cualquier discusión sobre el fondo de la liquidación."
+    },
+    {
+      "title": "Aplazamiento y fraccionamiento",
+      "articles": "LGT, art. 65; RDL 43/2026, art. 4",
+      "fact": "Cabe solicitarlo en voluntaria o ejecutiva si la situación económico-financiera impide transitoriamente pagar y la deuda no está excluida. El BOE señala que la ampliación de la letra f) sobre pagos a cuenta del régimen anual de IVA tiene efectos previstos desde el 1/01/2027.",
+      "trap": "No anticipes la reforma al corte de diciembre ni extiendas la exclusión a cualquier deuda municipal. Revalidar su vigencia al corte del examen."
+    },
+    {
+      "title": "Compensación y devolución",
+      "articles": "LGT, arts. 31–32, 71–73 y 221",
+      "fact": "El deudor puede pedir compensación en voluntaria o ejecutiva si tiene un crédito reconocido y cumple los requisitos. La devolución de ingresos indebidos incluye intereses desde el ingreso hasta la orden de pago, descontadas demoras imputables al interesado.",
+      "trap": "No es igual a una devolución derivada de la normativa de un tributo, cuyo interés se rige por el art. 31."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo XI de Diputación C2. Consulta el manual para los supuestos y excepciones no incluidos."
+}

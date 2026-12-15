@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Olías · Auxiliar de Edificios e Instalaciones · Tema 12 · Máquinas auxiliares y preparación de salas",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/olias-auxiliar-edificios/tema-12/manual.md",
+  "source": {
+    "label": "RD 1215/1997 · Equipos y mantenimiento",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-17824#a3"
+  },
+  "additionalSources": [
+    {
+      "label": "RD 1215/1997 · Formación e información",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-17824#a5"
+    },
+    {
+      "label": "RD 486/1997 · Vías y salidas",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#ani"
+    },
+    {
+      "label": "RD 486/1997 · Orden, limpieza y mantenimiento",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#anii"
+    },
+    {
+      "label": "RGPD · Principios del tratamiento",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Preparar una sala según el uso",
+      "articles": "RD 486/1997, anexos I–II; manual del tema",
+      "fact": "Contrasta reserva, necesidad de accesibilidad y distribución del mobiliario. Comprueba la capacidad autorizada y preserva los recorridos y salidas.",
+      "trap": "El número de sillas disponibles no determina el aforo permitido."
+    },
+    {
+      "title": "El cableado no debe crear obstáculos",
+      "articles": "RD 486/1997, anexos I–II",
+      "fact": "Organiza mesas, equipos y cables para que se pueda circular con seguridad. Las zonas de paso y evacuación se mantienen sin obstáculos antes y durante el uso.",
+      "trap": "No bloquees una salida por una instalación temporal o porque solo vaya a utilizarse durante la reunión."
+    },
+    {
+      "title": "Comprobar el equipo antes de usarlo",
+      "articles": "RD 1215/1997, arts. 3 y 5 y anexo II",
+      "fact": "Comprueba estado, protecciones y funcionamiento siguiendo las instrucciones aplicables. Efectúa una prueba sencilla de pantalla, sonido u otro recurso que se vaya a usar.",
+      "trap": "Probar el uso ordinario no autoriza a manipular el interior ni a sustituir una revisión técnica."
+    },
+    {
+      "title": "Anomalía de máquina auxiliar",
+      "articles": "RD 1215/1997, art. 3 y anexo II",
+      "fact": "Si aparece un defecto relevante, deja de usar el equipo, informa por el canal asignado y evita que otros lo usen según el procedimiento.",
+      "trap": "El mantenimiento de riesgo se reserva a personal capacitado; no improvises una reparación."
+    },
+    {
+      "title": "Cierre de sala y documentación",
+      "articles": "RD 486/1997, anexo II; RGPD, art. 5.1.f",
+      "fact": "Al terminar recoloca el mobiliario sin bloquear pasos, revisa el material y gestiona por el canal previsto los documentos que hayan quedado.",
+      "trap": "No leas ni difundas documentos ajenos por el mero hecho de encontrarlos en la sala."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo II. No modifica bancos ni reproduce procedimientos, tarifas o capacidades del centro."
+}

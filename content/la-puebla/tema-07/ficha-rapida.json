@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "La Puebla de Montalbán · Auxiliar C2 · Tema 7 · Prevención de riesgos laborales",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/la-puebla/tema-07/manual.md",
+  "source": {
+    "label": "BOE · Derechos y obligaciones",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a14"
+  },
+  "additionalSources": [
+    {
+      "label": "BOE · Riesgo grave e inminente",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a21"
+    },
+    {
+      "label": "BOE · Organización preventiva",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a30"
+    },
+    {
+      "label": "BOE · Delegados de Prevención",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a35"
+    },
+    {
+      "label": "BOE · Comité de Seguridad y Salud",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a38"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Protección y formación",
+      "articles": "Ley 31/1995, arts. 14 y 19",
+      "fact": "El empresario debe garantizar protección eficaz. La formación ha de ser suficiente, práctica y teórica, al contratar y cuando cambian funciones, tecnologías o equipos; se adapta a los riesgos y se repite si es necesario.",
+      "trap": "Si no puede hacerse en jornada, se descuenta de esta el tiempo de formación. El coste no recae en el trabajador."
+    },
+    {
+      "title": "Evaluar, planificar y proteger",
+      "articles": "Ley 31/1995, arts. 15–17",
+      "fact": "Primero se intenta evitar el riesgo; se evalúa el que no puede evitarse y se planifican medidas con plazos, responsables y recursos. Se antepone protección colectiva a individual.",
+      "trap": "Un EPI no sustituye las medidas colectivas u organizativas cuando estas pueden evitar o limitar suficientemente el riesgo."
+    },
+    {
+      "title": "Riesgo grave e inminente",
+      "articles": "Ley 31/1995, art. 21",
+      "fact": "El trabajador puede interrumpir su actividad y abandonar el lugar si es necesario. Si el empresario no actúa, la mayoría de los representantes puede acordar la paralización; si no pueden reunirse con urgencia, puede acordarla la mayoría de los delegados de prevención.",
+      "trap": "La autoridad laboral ratifica o anula en 24 horas tras la comunicación. Ese plazo no obliga al trabajador a esperar para interrumpir su actividad."
+    },
+    {
+      "title": "Vigilancia de la salud",
+      "articles": "Ley 31/1995, art. 22",
+      "fact": "Parte del consentimiento del trabajador, con excepciones tasadas y previo informe de sus representantes. Al empresario se le comunican las conclusiones de aptitud o necesidad de medidas, no los datos clínicos sin consentimiento.",
+      "trap": "Voluntaria no significa que nunca pueda ser obligatoria; tampoco autoriza acceso empresarial general al historial médico."
+    },
+    {
+      "title": "Organización de la prevención",
+      "articles": "Ley 31/1995, arts. 30–31",
+      "fact": "El empresario puede designar trabajadores, constituir un servicio de prevención o concertarlo con entidad ajena. La asunción personal exige requisitos específicos y no abarca la vigilancia de la salud.",
+      "trap": "Contratar un servicio de prevención ajeno no transfiere el deber empresarial de protección."
+    },
+    {
+      "title": "Delegados y Comité",
+      "articles": "Ley 31/1995, arts. 35 y 38",
+      "fact": "Los Delegados de Prevención representan a los trabajadores en prevención. El Comité se constituye en empresas o centros con 50 o más trabajadores, es paritario y se reúne trimestralmente y cuando lo solicita alguna representación.",
+      "trap": "El Comité no equivale a los delegados: integra también a la empresa en igual número."
+    },
+    {
+      "title": "Obligaciones del trabajador",
+      "articles": "Ley 31/1995, art. 29",
+      "fact": "Debe usar correctamente equipos y protecciones, no inutilizar dispositivos de seguridad, informar de inmediato de riesgos detectados a los responsables y cooperar con la empresa.",
+      "trap": "El deber de cooperación no convierte al trabajador en titular del deber general de garantía del empresario."
+    }
+  ],
+  "editorialNote": "Repaso focal para el segundo ejercicio. Consulta el manual para los supuestos y excepciones no incluidos."
+}

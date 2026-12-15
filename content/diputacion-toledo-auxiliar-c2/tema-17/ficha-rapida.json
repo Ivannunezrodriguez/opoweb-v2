@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Diputación de Toledo · Auxiliar C2 · Tema 17 · Edge y GroupWise 24",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/diputacion-toledo-auxiliar-c2/tema-17/manual.md",
+  "source": {
+    "label": "Microsoft · Atajos de Edge",
+    "url": "https://support.microsoft.com/es-es/edge/keyboard-shortcuts-in-microsoft-edge"
+  },
+  "additionalSources": [
+    {
+      "label": "Microsoft · Exploración InPrivate",
+      "url": "https://support.microsoft.com/es-es/edge/browse-inprivate-in-microsoft-edge"
+    },
+    {
+      "label": "Microsoft · Historial y datos",
+      "url": "https://support.microsoft.com/es-es/edge/view-and-delete-browser-history-in-microsoft-edge"
+    },
+    {
+      "label": "Novell · Redactar correo en GroupWise 24",
+      "url": "https://www.novell.com/documentation/groupwise24/gw_guide_userwin/data/email_sending_composing.html"
+    },
+    {
+      "label": "Novell · Adjuntos de GroupWise 24",
+      "url": "https://www.novell.com/documentation/groupwise24/gw_guide_userwin/data/email_sending_attachingfiles.html"
+    },
+    {
+      "label": "Novell · Recibir y responder correo",
+      "url": "https://www.novell.com/documentation/groupwise24/pdfdoc/gw_guide_userwin/gw_guide_userwin.pdf#page=156"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Atajos por tarea",
+      "articles": "Microsoft · Atajos de Edge",
+      "fact": "Ctrl + L lleva a la barra de direcciones, Ctrl + T abre una pestaña, Ctrl + J abre descargas y Ctrl + H abre el historial.",
+      "trap": "Ctrl + Mayús + T recupera la última pestaña cerrada; no abre una ventana InPrivate."
+    },
+    {
+      "title": "Favoritos y descargas",
+      "articles": "Microsoft · Atajos de Edge e InPrivate",
+      "fact": "Ctrl + D agrega la página actual a favoritos. Borrar el historial de descargas quita la lista del navegador, no los archivos guardados en el equipo.",
+      "trap": "Un favorito es una referencia al sitio, no una copia de la página disponible sin conexión."
+    },
+    {
+      "title": "Qué borra InPrivate",
+      "articles": "Microsoft · Exploración InPrivate",
+      "fact": "Al cerrar todas las ventanas InPrivate se eliminan el historial de exploración y otros datos locales de esa sesión, como cookies y datos de sitios. Los archivos descargados y los favoritos guardados permanecen.",
+      "trap": "Cerrar una sola pestaña no finaliza todas las sesiones InPrivate. No es un sistema de anonimato ante el centro de trabajo, el proveedor de Internet o el sitio web."
+    },
+    {
+      "title": "Cookies y caché se borran por separado",
+      "articles": "Microsoft · Historial y datos",
+      "fact": "En el borrado se eligen el intervalo y las categorías. Las cookies son datos de sitio y su borrado puede cerrar sesiones; las imágenes y archivos en caché son otra categoría.",
+      "trap": "Borrar caché no equivale automáticamente a borrar historial, contraseñas y cookies."
+    },
+    {
+      "title": "GroupWise 24: destinatarios principales, copia y copia oculta",
+      "articles": "Novell · Redactar correo",
+      "fact": "Para identifica a los destinatarios principales. CC remite una copia visible para el resto; CCO oculta ese destinatario a los demás. La libreta de direcciones permite escoger personas o grupos.",
+      "trap": "Responder a todos no vuelve a incluir al destinatario oculto del mensaje original."
+    },
+    {
+      "title": "GroupWise 24: responder, responder a todos y reenviar",
+      "articles": "Novell · Recibir y responder correo",
+      "fact": "Responder contesta al remitente. Responder a todos incluye al remitente y a los destinatarios visibles pertinentes. Reenviar permite enviar el mensaje a otros destinatarios.",
+      "trap": "Antes de enviar, verifica destinatarios y adjuntos; reenviar no es sinónimo de responder a todos."
+    },
+    {
+      "title": "GroupWise 24: adjuntar al componer",
+      "articles": "Novell · Adjuntos",
+      "fact": "Usa Agregar archivo adjunto en la ventana de composición y verifica que el elemento figure en la lista.",
+      "trap": "Una referencia a un documento de biblioteca no es lo mismo que adjuntar expresamente un archivo local."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo XI para Diputación C2. No sustituye el manual ni modifica las preguntas puntuables."
+}

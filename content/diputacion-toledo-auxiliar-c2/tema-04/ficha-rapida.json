@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Diputación de Toledo · Auxiliar C2 · Tema 4 · Revisión de oficio y recursos administrativos",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/diputacion-toledo-auxiliar-c2/tema-04/manual.md",
+  "source": {
+    "label": "BOE · Revisión de oficio",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a106"
+  },
+  "additionalSources": [
+    {
+      "label": "BOE · Recursos comunes",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a112"
+    },
+    {
+      "label": "BOE · Alzada, reposición y revisión",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a121"
+    },
+    {
+      "label": "BOE · Fin de la vía administrativa local",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a52"
+    },
+    {
+      "label": "BOE · Suspensión de la ejecución",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a117"
+    },
+    {
+      "label": "BOE · Recurso extraordinario de revisión",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a125"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Nulidad y lesividad",
+      "articles": "Ley 39/2015, arts. 106 y 107",
+      "fact": "Los actos nulos que ponen fin a la vía o no se recurrieron en plazo pueden revisarse con dictamen favorable del órgano consultivo. Si el acto favorable es anulable, se declara lesivo y luego se impugna ante la jurisdicción.",
+      "trap": "La lesividad se declara antes de cuatro años desde el acto y su procedimiento caduca a los seis meses. En revisión de nulidad, a los seis meses hay caducidad si se inició de oficio y silencio desestimatorio si se inició a solicitud."
+    },
+    {
+      "title": "Revocar o rectificar",
+      "articles": "Ley 39/2015, art. 109",
+      "fact": "Se pueden revocar actos desfavorables o de gravamen mientras no prescriba y dentro de los límites legales. Los errores materiales, de hecho o aritméticos pueden rectificarse en cualquier momento.",
+      "trap": "Rectificar un error evidente no es una vía para cambiar la valoración jurídica de una resolución."
+    },
+    {
+      "title": "Actos recurribles y suspensión",
+      "articles": "Ley 39/2015, arts. 112 y 117",
+      "fact": "Las resoluciones y ciertos trámites cualificados son recurribles. Presentar un recurso no suspende en general. Si pasa un mes desde la entrada de la solicitud de suspensión en el registro electrónico de la Administración u organismo competente, sin que se dicte y notifique resolución expresa, se entiende suspendida la ejecución.",
+      "trap": "La suspensión automática por ese mes requiere haber pedido la suspensión, no solo haber recurrido."
+    },
+    {
+      "title": "Alzada y excepción de doble silencio",
+      "articles": "Ley 39/2015, arts. 24.1 y 121–122",
+      "fact": "La alzada procede contra actos que no ponen fin a la vía. Si el acto es expreso hay un mes para recurrir; si no, en cualquier momento desde el día siguiente a aquel en que opere el silencio. Plazo para resolver y notificar: tres meses.",
+      "trap": "Si la alzada impugna la desestimación presunta de una solicitud y tampoco se resuelve en plazo, puede estimarse, salvo materias excluidas por el art. 24.1."
+    },
+    {
+      "title": "Reposición potestativa",
+      "articles": "Ley 39/2015, arts. 123–124; Ley 7/1985, art. 52",
+      "fact": "Para un acto que agota la vía: reposición ante el mismo órgano o contencioso directo. Contra acto expreso, reposición en un mes; si no es expreso, desde el día siguiente al acto presunto, sin el límite de un mes. Se resuelve y notifica en un mes.",
+      "trap": "En vía local agotan la vía los actos del Pleno, la Alcaldía o Presidencia y la Junta de Gobierno, salvo las excepciones legales. Si eliges reposición, espera a resolución expresa o silencio para ir al contencioso."
+    },
+    {
+      "title": "Extraordinario de revisión",
+      "articles": "Ley 39/2015, art. 125",
+      "fact": "Recae sobre actos firmes en vía administrativa y por causas tasadas. Error de hecho resultante de documentos del expediente: cuatro años desde la notificación. Otras causas: tres meses desde que se conocen los documentos o la sentencia queda firme, según proceda.",
+      "trap": "No sirve para alegar una mera discrepancia jurídica ni para reabrir cualquier recurso ordinario vencido."
+    }
+  ],
+  "editorialNote": "Repaso focal para el segundo ejercicio. Consulta el manual para los supuestos y excepciones no incluidos."
+}

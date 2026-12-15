@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Olías · Auxiliar de Edificios e Instalaciones · Tema 9 · Distribución y servicios postales",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/olias-auxiliar-edificios/tema-09/manual.md",
+  "source": {
+    "label": "Reglamento postal · Franqueo y pago",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-10010#a1-6"
+  },
+  "additionalSources": [
+    {
+      "label": "Reglamento postal · Entrega de certificados",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-10010#a2-2"
+    },
+    {
+      "label": "Reglamento postal · Transitoria de notificaciones",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-10010#dt"
+    },
+    {
+      "label": "Ley 39/2015 · Notificación en papel",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a42"
+    },
+    {
+      "label": "Ley 43/2010 · Ámbito del servicio postal universal",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-20139#a21"
+    },
+    {
+      "label": "RGPD · Principios del tratamiento",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Reparto interno y trazabilidad",
+      "articles": "Técnica de oficina · RGPD, art. 5.1.c y f",
+      "fact": "Comprueba destinatario y unidad sin revelar contenido reservado. Registra la entrega solo si el circuito exige constancia y limita el dato a lo necesario.",
+      "trap": "Dar curso interno a un documento no acredita la recepción de una notificación administrativa."
+    },
+    {
+      "title": "Franqueo y tarifa",
+      "articles": "RD 437/2024, art. 14",
+      "fact": "El franqueo acredita el pago del servicio postal. Para calcular el importe consulta la tarifa vigente del operador según producto, destino, peso, medidas y servicios añadidos.",
+      "trap": "Un precio de una carta ordinaria no sirve automáticamente para un envío certificado, internacional o de otro tramo."
+    },
+    {
+      "title": "Entrega de un certificado",
+      "articles": "RD 437/2024, art. 20",
+      "fact": "Se entrega previa firma al destinatario o a su autorizado. Si la persona no puede o no sabe firmar, firma un testigo identificado; si no se encuentra, el empleado postal identifica a quien recibe y deja constancia.",
+      "trap": "No poder firmar no es lo mismo que rechazar el envío."
+    },
+    {
+      "title": "Notificación administrativa en papel",
+      "articles": "Ley 39/2015, art. 42; RD 437/2024, transitoria única",
+      "fact": "La notificación administrativa se rige por sus reglas propias. Para admisión y entrega postal, la transitoria mantiene la sección indicada del reglamento de 1999 hasta el desarrollo previsto.",
+      "trap": "No apliques sin más la regla de entrega de un certificado ordinario ni trates como vigente todo el reglamento de 1999."
+    },
+    {
+      "title": "Servicio universal no equivale a cualquier producto",
+      "articles": "Ley 43/2010, art. 21",
+      "fact": "El ámbito universal se define por los envíos y prestaciones recogidos en la ley. Verifica el producto y si es un servicio básico o adicional antes de elegirlo.",
+      "trap": "Que un operador venda el producto no significa que todas sus modalidades sean parte del servicio universal."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo II. No modifica bancos ni reproduce procedimientos, tarifas o capacidades del centro."
+}

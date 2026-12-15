@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "La Puebla de Montalbán · Auxiliar C2 · Tema 3 · Iniciación, instrucción y finalización",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/la-puebla/tema-03/manual.md",
+  "source": {
+    "label": "BOE · Procedimiento común",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a53"
+  },
+  "additionalSources": [
+    {
+      "label": "BOE · Subsanación de solicitudes",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68"
+    },
+    {
+      "label": "BOE · Tramitación simplificada",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a96"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Vías de inicio de oficio",
+      "articles": "Ley 39/2015, arts. 58–62",
+      "fact": "El acuerdo de iniciación de oficio puede responder a iniciativa propia, orden superior, petición razonada o denuncia. La denuncia expone hechos, pero no da por sí sola la condición de interesado.",
+      "trap": "Una denuncia no equivale al acuerdo de inicio ni el procedimiento se convierte en iniciado por el denunciante."
+    },
+    {
+      "title": "Solicitud incompleta o canal incorrecto",
+      "articles": "Ley 39/2015, art. 68.1–2 y 68.4",
+      "fact": "La subsanación de la solicitud se requiere por diez días; si no se atiende, cabe tener por desistida a la persona previa resolución. Si un obligado presenta en papel, debe corregir por vía electrónica.",
+      "trap": "En ese supuesto cuenta la fecha de subsanación electrónica, no la entrada en papel. Si aportar documentos tiene especial dificultad, la ampliación de hasta cinco días no rige en procedimientos selectivos ni de concurrencia competitiva."
+    },
+    {
+      "title": "Ordenación y cuestiones incidentales",
+      "articles": "Ley 39/2015, arts. 71, 73 y 74",
+      "fact": "El procedimiento se impulsa de oficio. Para cumplir trámites, el plazo general del interesado es diez días salvo regla distinta. Las cuestiones incidentales no suspenden la tramitación, excepto la recusación.",
+      "trap": "No todas las incidencias paran el expediente. Distingue el plazo de un trámite del plazo máximo para resolver."
+    },
+    {
+      "title": "Prueba y audiencia",
+      "articles": "Ley 39/2015, arts. 77.2 y 82.1–4",
+      "fact": "El período ordinario de prueba, cuando procede, dura entre diez y treinta días. La audiencia se abre antes de la propuesta de resolución, por entre diez y quince días.",
+      "trap": "Puede omitirse audiencia si no figuran ni se toman en cuenta otros hechos, alegaciones o pruebas que los aportados por el interesado."
+    },
+    {
+      "title": "Caducidad por inactividad y prescripción",
+      "articles": "Ley 39/2015, art. 95",
+      "fact": "En procedimiento a solicitud paralizado por causa del interesado, se le advierte de caducidad si pasan tres meses. No basta omitir un trámite que no sea indispensable para resolver.",
+      "trap": "La caducidad no produce por sí sola prescripción, pero el procedimiento caducado no interrumpe su plazo."
+    },
+    {
+      "title": "Simplificado: plazo y trámites",
+      "articles": "Ley 39/2015, art. 96.2–6",
+      "fact": "Salvo que reste menos para el ordinario, hay treinta días desde el siguiente a la notificación de la tramitación simplificada. Las alegaciones al inicio son cinco días; audiencia solo si la resolución será desfavorable.",
+      "trap": "Si hace falta un trámite ajeno al listado legal, se vuelve al ordinario. La oposición del interesado a la simplificación de oficio tiene una excepción en el supuesto sancionador del art. 96.5."
+    }
+  ],
+  "editorialNote": "Repaso focal para el segundo ejercicio. Consulta el manual para los supuestos y excepciones no incluidos."
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Diputación de Toledo · Auxiliar C2 · Tema 16 · Windows 11 Pro I",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/diputacion-toledo-auxiliar-c2/tema-16/manual.md",
+  "source": {
+    "label": "Microsoft · Métodos abreviados de Windows",
+    "url": "https://support.microsoft.com/es-es/accessibility/windows/keyboard-shortcuts-in-windows"
+  },
+  "additionalSources": [
+    {
+      "label": "Microsoft · Archivos compartidos y unidades de red",
+      "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/file-sharing-over-a-network-in-windows"
+    },
+    {
+      "label": "Microsoft · Impresora predeterminada",
+      "url": "https://support.microsoft.com/es-es/windows/hardware/printer/set-a-default-printer-in-windows"
+    },
+    {
+      "label": "Microsoft · Cola de impresión",
+      "url": "https://support.microsoft.com/es-es/windows/hardware/printer/view-a-printer-s-print-queue-in-windows"
+    },
+    {
+      "label": "Microsoft · Instalar y usar un escáner",
+      "url": "https://support.microsoft.com/es-es/windows/hardware/printer/install-and-use-a-scanner-in-windows"
+    },
+    {
+      "label": "Microsoft · Explorador y extensiones",
+      "url": "https://support.microsoft.com/es-es/windows/experience/fileexplorer/file-explorer-in-windows"
+    },
+    {
+      "label": "Microsoft · Agregar una impresora",
+      "url": "https://support.microsoft.com/es-es/windows/hardware/printer/add-or-install-a-printer-in-windows"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Crear una carpeta y renombrar",
+      "articles": "Microsoft · Atajos del Explorador",
+      "fact": "Windows + E abre el Explorador; Ctrl + Mayús + N crea una carpeta en la ubicación activa; F2 cambia el nombre del elemento seleccionado.",
+      "trap": "Renombrar la extensión no convierte el tipo de archivo. Antes de crear la carpeta comprueba en qué ubicación estás."
+    },
+    {
+      "title": "Copiar frente a mover",
+      "articles": "Microsoft · Atajos del Explorador",
+      "fact": "Ctrl + C y Ctrl + V duplican el elemento. Para moverlo con el portapapeles, usa Ctrl + X en el origen y Ctrl + V en el destino.",
+      "trap": "Cortar no completa el traslado hasta pegar. No uses solo la dirección del arrastre para decidir si el resultado fue copia o movimiento."
+    },
+    {
+      "title": "Papelera y eliminación directa",
+      "articles": "Microsoft · Atajos del Explorador",
+      "fact": "Mayús + Supr elimina el elemento sin enviarlo primero a la Papelera. Para un borrado ordinario, la posibilidad de restituirlo depende de que haya llegado a la Papelera.",
+      "trap": "No prometas recuperar un archivo solo porque se usó Supr; comprueba el destino y el tipo de ubicación."
+    },
+    {
+      "title": "Conectar unidad de red",
+      "articles": "Microsoft · Uso compartido de archivos",
+      "fact": "Desde Este equipo puedes asignar una letra a una carpeta compartida. Indica la ruta de red; la opción de reconectar al iniciar sesión guarda la asignación para volver a usarla.",
+      "trap": "La letra no crea una copia local: siguen haciendo falta conectividad, un recurso disponible y permisos."
+    },
+    {
+      "title": "Impresora predeterminada",
+      "articles": "Microsoft · Configuración de impresoras",
+      "fact": "En Windows 11 puede elegirse una impresora predeterminada manualmente si Windows no administra esa elección. Si dejas que Windows la administre, puede seleccionar la usada más recientemente.",
+      "trap": "Predeterminada no significa única: para un documento concreto se puede elegir otra en el cuadro de impresión."
+    },
+    {
+      "title": "Cancelar un trabajo de impresión",
+      "articles": "Microsoft · Cola de impresión",
+      "fact": "Abre la cola de la impresora que recibió el trabajo y localiza el documento. Si sigue pendiente, cancela ese trabajo, no hace falta eliminar el dispositivo.",
+      "trap": "Cambiar la impresora predeterminada después de enviar el trabajo no lo mueve a otra cola, ni deshace páginas ya impresas."
+    },
+    {
+      "title": "Escanear y guardar",
+      "articles": "Microsoft · Escáner de Windows",
+      "fact": "Selecciona escáner, origen, formato de archivo y carpeta donde guardarlo. Tras digitalizar, comprueba el archivo generado y su ubicación.",
+      "trap": "Escanear genera un archivo digital, pero no garantiza texto editable ni seleccionable. Para extraer texto de una imagen hace falta OCR u otra función equivalente."
+    },
+    {
+      "title": "Instalar el dispositivo correcto",
+      "articles": "Microsoft · Impresoras y escáneres",
+      "fact": "Windows 11 centraliza la incorporación de impresoras y escáneres en Configuración → Bluetooth y dispositivos → Impresoras y escáneres. Si la detección no encuentra la impresora, puede añadirse manualmente.",
+      "trap": "Que una multifunción imprima no acredita que ya se pueda digitalizar; comprueba el escáner, su controlador y el destino del archivo."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo XI para Diputación C2. No sustituye el manual ni modifica las preguntas puntuables."
+}

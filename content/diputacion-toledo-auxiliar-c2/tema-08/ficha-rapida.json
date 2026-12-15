@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Diputación de Toledo · Auxiliar C2 · Tema 8 · Prevención de riesgos: protección, servicios y participación",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/diputacion-toledo-auxiliar-c2/tema-08/manual.md",
+  "source": {
+    "label": "BOE · Protección eficaz",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a14"
+  },
+  "additionalSources": [
+    {
+      "label": "BOE · Riesgo grave e inminente",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a21"
+    },
+    {
+      "label": "BOE · Vigilancia de la salud",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22"
+    },
+    {
+      "label": "BOE · Delegados de Prevención",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a35"
+    },
+    {
+      "label": "BOE · Comité de Seguridad y Salud",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a38"
+    },
+    {
+      "label": "BOE · Servicio de prevención propio",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-1853#a14"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Derecho a protección y coste",
+      "articles": "Ley 31/1995, arts. 14–19",
+      "fact": "La protección eficaz exige integrar la prevención, evaluar y planificar; la protección colectiva tiene preferencia frente a la individual. La formación preventiva suficiente y adecuada no se paga por el trabajador.",
+      "trap": "La gravedad del riesgo valora conjuntamente probabilidad y severidad (art. 4.2); la ley no ordena sumarlas."
+    },
+    {
+      "title": "Riesgo grave e inminente",
+      "articles": "Ley 31/1995, art. 21",
+      "fact": "El trabajador puede interrumpir su actividad y abandonar el lugar, si es necesario, ante un riesgo grave e inminente. En el supuesto legal, los representantes pueden acordar la paralización.",
+      "trap": "Las 24 horas son para que la autoridad laboral ratifique o anule el acuerdo de paralización comunicado, no una espera para interrumpir la actividad."
+    },
+    {
+      "title": "Vigilancia de la salud",
+      "articles": "Ley 31/1995, art. 22",
+      "fact": "Es voluntaria como regla, con excepciones tasadas y previo informe de los representantes. Al empleador le llegan conclusiones de aptitud o necesidad de prevención, no la información clínica personal.",
+      "trap": "No basta con que la empresa prefiera un reconocimiento obligatorio."
+    },
+    {
+      "title": "Obligaciones del trabajador",
+      "articles": "Ley 31/1995, art. 29",
+      "fact": "Debe usar correctamente equipos, dispositivos de seguridad y protecciones, e informar de inmediato de situaciones que, por motivos razonables, entrañen un riesgo.",
+      "trap": "El deber del trabajador no elimina el deber de protección del empleador."
+    },
+    {
+      "title": "Cómo se organiza la prevención",
+      "articles": "Ley 31/1995, arts. 30–31; RD 39/1997, art. 14",
+      "fact": "La actividad puede organizarse mediante asunción cuando proceda, designación de trabajadores, servicio propio o ajeno. Es obligatorio el propio en empresas de más de 500 trabajadores y de 250 a 500 con actividades del anexo I, además del supuesto de decisión de la autoridad laboral en los términos del reglamento.",
+      "trap": "Más de 500 no es lo mismo que 500 exactos; con 500 comprueba la actividad y el resto de supuestos."
+    },
+    {
+      "title": "Delegados de Prevención",
+      "articles": "Ley 31/1995, arts. 35–36",
+      "fact": "Son representantes con funciones específicas de prevención. De 31 a 49 trabajadores hay un delegado; de 50 a 100, dos. Cuando proceda su informe, el plazo normal es de 15 días.",
+      "trap": "Ante riesgos inminentes se informa en el tiempo imprescindible; no se esperan necesariamente 15 días."
+    },
+    {
+      "title": "Comité de Seguridad y Salud",
+      "articles": "Ley 31/1995, art. 38",
+      "fact": "Es un órgano paritario y colegiado de consulta. Se constituye en empresas o centros de trabajo de 50 o más trabajadores y se reúne trimestralmente y cuando lo solicite alguna representación.",
+      "trap": "El Comité no sustituye a los delegados: lo integran ellos y la representación empresarial en igual número."
+    }
+  ]
+}

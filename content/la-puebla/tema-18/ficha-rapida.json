@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "La Puebla de Montalbán · Auxiliar C2 · Tema 18 · Excel y Calc",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/la-puebla/tema-18/manual.md",
+  "source": {
+    "label": "Microsoft · Información general sobre fórmulas",
+    "url": "https://support.microsoft.com/es-es/excel/get-started/overview-of-formulas-in-excel"
+  },
+  "additionalSources": [
+    {
+      "label": "LibreOffice · Referencias absolutas y relativas",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/guide/relativ_absolut_ref.html"
+    },
+    {
+      "label": "LibreOffice · Ordenar, filtrar y tablas dinámicas",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/main0112.html"
+    },
+    {
+      "label": "Microsoft · Validación de datos",
+      "url": "https://support.microsoft.com/es-es/excel/get-started/apply-data-validation-to-cells"
+    },
+    {
+      "label": "Microsoft · Exportar TXT o CSV",
+      "url": "https://support.microsoft.com/es-es/excel/get-started/import-or-export-text-txt-or-csv-files"
+    },
+    {
+      "label": "LibreOffice · Formato condicional",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/01/05120000.html"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Referencias al copiar",
+      "articles": "Microsoft · Fórmulas; LibreOffice · Referencias",
+      "fact": "A1 es relativa, $A$1 fija fila y columna, $A1 solo fija la columna y A$1 solo fija la fila. Al copiar hacia abajo una fila, =$A1+B$2 pasa a =$A2+B$2.",
+      "trap": "El símbolo de dólar fija solo la parte que le sigue."
+    },
+    {
+      "title": "Fórmula frente a valor estático",
+      "articles": "Microsoft · Fórmulas; LibreOffice · Referencias",
+      "fact": "Una fórmula comienza con igual y puede usar referencias. Una operación básica es =A2*B2. Si se pega solo su valor, se conserva el resultado del momento, no el cálculo.",
+      "trap": "El número que ves en pantalla puede venir de una fórmula: no es necesariamente un valor introducido a mano."
+    },
+    {
+      "title": "Ordenar sin deshacer registros",
+      "articles": "LibreOffice · Datos",
+      "fact": "Ordenar cambia el orden de los registros según una clave. Para ordenar una relación de nombres e importes, trabaja con el rango completo que representa la tabla.",
+      "trap": "Ordenar solo los importes por separado puede romper su correspondencia con los nombres."
+    },
+    {
+      "title": "Filtrar y resumir",
+      "articles": "LibreOffice · Datos y tablas dinámicas",
+      "fact": "Un filtro muestra solo filas que cumplen un criterio sin eliminarlas. Una tabla dinámica resume datos agrupados, por ejemplo el importe total por oficina.",
+      "trap": "Filtrar no ordena por sí solo ni borra registros; la tabla dinámica no sustituye la tabla de origen."
+    },
+    {
+      "title": "Validación y formato condicional",
+      "articles": "Microsoft · Validación; LibreOffice · Formato condicional",
+      "fact": "La validación establece lo que se admite introducir, por ejemplo valores de una lista; el formato condicional cambia el aspecto al cumplirse una regla.",
+      "trap": "Resaltar un valor no lo convierte en válido ni impide escribirlo. Son herramientas distintas."
+    },
+    {
+      "title": "CSV y separador",
+      "articles": "Microsoft · Importar o exportar TXT/CSV",
+      "fact": "CSV es un formato de intercambio de texto. Al importarlo comprueba el delimitador y la interpretación de las columnas. La exportación a CSV no guarda un libro completo con varias hojas y su formato.",
+      "trap": "No confundas el separador del archivo con el separador de argumentos de una fórmula. Revisa códigos con ceros iniciales antes de confirmar la importación."
+    }
+  ],
+  "editorialNote": "Las referencias del ejemplo son iguales en ambos programas. Los menús y algunos separadores dependen de la configuración."
+}

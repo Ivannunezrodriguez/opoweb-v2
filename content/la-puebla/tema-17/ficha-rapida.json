@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "La Puebla de Montalbán · Auxiliar C2 · Tema 17 · Word y Writer",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/la-puebla/tema-17/manual.md",
+  "source": {
+    "label": "Microsoft · Secciones y encabezados",
+    "url": "https://support.microsoft.com/en-gb/word/configure-headers-and-footers-for-different-sections-of-a-word-document"
+  },
+  "additionalSources": [
+    {
+      "label": "Microsoft · Combinación de correspondencia",
+      "url": "https://support.microsoft.com/es-es/word/mail-merge-using-an-excel-spreadsheet"
+    },
+    {
+      "label": "Microsoft · Formatos de Word",
+      "url": "https://support.microsoft.com/es-es/word/file-formats-for-saving-documents"
+    },
+    {
+      "label": "LibreOffice · Formato y estilos de Writer",
+      "url": "https://help.libreoffice.org/latest/es/text/swriter/01/style_inspector.html"
+    },
+    {
+      "label": "LibreOffice · Exportar a PDF",
+      "url": "https://help.libreoffice.org/latest/es/text/shared/01/01070002.html"
+    },
+    {
+      "label": "LibreOffice · Combinar correspondencia",
+      "url": "https://help.libreoffice.org/latest/es/text/swriter/01/01150000.html"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Saltos de página y sección",
+      "articles": "Microsoft · Secciones y encabezados",
+      "fact": "Un salto de página mueve contenido a la página siguiente. Para cambiar el encabezado a partir de una página, Word usa un salto de sección y desactiva Vincular a anterior en el elemento que se quiera independizar.",
+      "trap": "Encabezado y pie tienen vínculos por separado. Desvincular uno no desvincula el otro."
+    },
+    {
+      "title": "Estilo frente a formato directo",
+      "articles": "LibreOffice · Formato y estilos de Writer",
+      "fact": "El estilo de párrafo reúne formato reutilizable como sangría, espaciado y tipografía. El formato directo se aplica a una selección; no se convierte por sí solo en un estilo reutilizable.",
+      "trap": "Poner un título grande y en negrita no le asigna automáticamente un estilo de título ni su nivel en el esquema."
+    },
+    {
+      "title": "Plantilla de combinación y fuente de datos",
+      "articles": "Microsoft y LibreOffice · Correspondencia",
+      "fact": "Para cartas personalizadas se combina un documento principal con campos y una fuente de registros. Antes de finalizar, se revisa el resultado con distintos destinatarios.",
+      "trap": "Cambiar el contenido de un campo en el documento no equivale a corregir todos los datos del listado original."
+    },
+    {
+      "title": "Formato de trabajo e intercambio",
+      "articles": "Microsoft · Formatos de Word; LibreOffice · Guardar",
+      "fact": "DOCX es el formato habitual de Word y ODT es el formato de texto OpenDocument. Abrir o guardar en otro formato permite intercambio, pero exige revisar el resultado si hay diseño complejo.",
+      "trap": "Cambiar el nombre de la extensión no convierte el archivo ni garantiza que se mantenga el diseño."
+    },
+    {
+      "title": "Exportar a PDF",
+      "articles": "LibreOffice · Exportar a PDF",
+      "fact": "La exportación genera una copia PDF que se puede distribuir. Conserva el documento de trabajo para editar y volver a exportar cuando haya cambios.",
+      "trap": "Exportar a PDF no es lo mismo que guardar como archivo editable; tampoco implica firma electrónica."
+    }
+  ],
+  "editorialNote": "Los pasos citados de Word se refieren a escritorio. Writer puede resolver la misma tarea de forma distinta."
+}

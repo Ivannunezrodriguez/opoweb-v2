@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "La Puebla de Montalbán · Auxiliar C2 · Tema 5 · Municipio, provincia y elecciones",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/la-puebla/tema-05/manual.md",
+  "source": {
+    "label": "BOE · Organización municipal",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a20"
+  },
+  "additionalSources": [
+    {
+      "label": "BOE · Competencias y servicios mínimos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a25"
+    },
+    {
+      "label": "BOE · Competencias provinciales",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a36"
+    },
+    {
+      "label": "BOE · Sesiones y acuerdos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a46"
+    },
+    {
+      "label": "BOE · Elección de la Alcaldía",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#acientonoventayseis"
+    },
+    {
+      "label": "BOE · Elección provincial",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#adoscientoscuatro"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Órganos municipales",
+      "articles": "Ley 7/1985, arts. 20–23",
+      "fact": "Alcalde, tenientes de alcalde y Pleno existen en todos los ayuntamientos. La Junta de Gobierno Local existe donde hay más de 5.000 habitantes y en municipios menores cuando lo dispone su reglamento orgánico o lo acuerda el Pleno.",
+      "trap": "Más de 5.000 no incluye exactamente 5.000. La Comisión Especial de Cuentas existe en todos los municipios."
+    },
+    {
+      "title": "Servicios mínimos por población",
+      "articles": "Ley 7/1985, art. 26.1",
+      "fact": "Alumbrado y recogida de residuos son mínimos de todos los municipios. Por encima de 5.000 se añaden parque, biblioteca y tratamiento de residuos; por encima de 20.000, entre otros, protección civil e instalaciones deportivas de uso público.",
+      "trap": "No confundas recogida con tratamiento de residuos, ni servicios mínimos con todas las competencias propias del art. 25."
+    },
+    {
+      "title": "Accesibilidad de la información local",
+      "articles": "Ley 7/1985, arts. 25.2.o–q y 69.1",
+      "fact": "Desde el 23/10/2026, el art. 25.2.q recoge igualdad de oportunidades, no discriminación y accesibilidad universal de personas con discapacidad. El art. 69.1 exige facilitar información en formatos accesibles y comprensibles.",
+      "trap": "No lo confundas con el art. 25.2.o, relativo a igualdad entre mujeres y hombres y actuaciones contra la violencia de género."
+    },
+    {
+      "title": "La Diputación y sus funciones",
+      "articles": "Ley 7/1985, arts. 32 y 36.1",
+      "fact": "Presidencia, vicepresidencias, Junta de Gobierno y Pleno existen en toda diputación. Entre sus competencias propias está asistir y cooperar jurídica, económica y técnicamente con municipios, especialmente los de menor capacidad.",
+      "trap": "Asistir y coordinar no significa sustituir al ayuntamiento en todas sus competencias."
+    },
+    {
+      "title": "Frecuencia y votación del Pleno",
+      "articles": "Ley 7/1985, arts. 46.2.a y 47",
+      "fact": "Sesión ordinaria mínima: cada mes en diputaciones y municipios de más de 20.000; cada dos meses de 5.001 a 20.000; cada tres hasta 5.000. Como regla, los acuerdos se adoptan por mayoría simple de los presentes.",
+      "trap": "La mayoría absoluta del número legal de miembros solo se exige para los supuestos legalmente previstos; no se calcula solo con asistentes."
+    },
+    {
+      "title": "Elección de alcalde",
+      "articles": "LOREG, art. 196",
+      "fact": "En la regla general, pueden ser candidatos los concejales que encabecen listas. Gana quien obtiene mayoría absoluta de votos de concejales. Si nadie llega, se proclama al cabeza de la lista más votada por el electorado; empate, sorteo.",
+      "trap": "El propio art. 196 prevé una regla para municipios entre 100 y 250 habitantes. No apliques la regla general a todos los supuestos."
+    },
+    {
+      "title": "Diputados provinciales: elección indirecta",
+      "articles": "LOREG, arts. 204–207",
+      "fact": "El reparto de escaños se organiza por partidos judiciales. Tras constituirse los ayuntamientos, las juntas electorales distribuyen puestos a grupos con concejales y los concejales del grupo eligen a sus diputados entre las candidaturas legalmente presentadas.",
+      "trap": "No hay una papeleta provincial separada del elector para elegir directamente a los diputados de la Diputación."
+    }
+  ],
+  "editorialNote": "Repaso focal para el segundo ejercicio. Consulta el manual para los supuestos y excepciones no incluidos."
+}

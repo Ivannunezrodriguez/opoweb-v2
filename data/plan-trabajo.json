@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-15",
   "policy": {
     "purpose": "Registro MAESTRO único, editable solo en repositorio privado opoweb-dev. opoweb-v2/data/plan-trabajo.json es copia filtrada y derivada para plan.html, nunca se edita directamente.",
     "states": [
@@ -384,9 +384,9 @@
         },
         {
           "id": "JCCM-2026-01",
-          "title": "Incorporar tres itinerarios 2026: Auxiliar JCCM C2, Auxiliar SESCAM C2 e Informática JCCM C1",
+          "title": "Preparar Auxiliar C2, Administrativo C1 e Informática C1 de la JCCM con tronco común",
           "state": "EN_CURSO",
-          "acceptance": "Fichas OEP verificadas publicadas, contenidos troncales reutilizados sin duplicar, programa definitivo no atribuido hasta convocatoria, simulacros y E2E por itinerario",
+          "acceptance": "Tres itinerarios JCCM con fuentes y fichas publicadas, tronco común reutilizado por incisos sin duplicar, específicos y simulacros según formato oficial con E2E. SESCAM conserva seguimiento y material existente, sin ampliar este lote.",
           "evidencePaths": [
             "data/convocatorias.json",
             "content/jccm-2026/index.html",
@@ -407,7 +407,20 @@
             "content/jccm-2026/tema-03-manual.md",
             "content/jccm-2026/tema-03-ficha.md",
             "content/jccm-2026/tema-06-manual.md",
-            "content/jccm-2026/guia-temas-01-02.html"
+            "content/jccm-2026/guia-temas-01-02.html",
+            "content/jccm-2026/igualdad-comun.html",
+            "content/jccm-2026/presupuesto-comun.html",
+            "content/jccm-2026/participacion-informatica.html",
+            "data/programa-jccm-administrativo-c1-2025-2026.json",
+            "data/matriz-jccm-administrativo-c1-2025-2026.json",
+            "content/jccm-2026/diagnostico-informatica.html",
+            "content/jccm-2026/administrativo-c1-supuesto-01.html",
+            "content/jccm-2026/administrativo-c1-supuesto-02.html",
+            "content/jccm-2026/informatica-c1-supuesto-01.html",
+            "content/jccm-2026/informatica-c1-supuesto-02.html",
+            "content/jccm-2026/auxiliar-c2-excel-2019-01.html",
+            "content/jccm-2026/inscripcion-turno-libre-2026.html",
+            "content/jccm-2026/union-europea-comun.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -465,7 +478,28 @@
             "09/12: T06 ampliado 84→92 con alcance, gestión, conservación y censo (arts. 1–4, 32–33 y 43–44 Ley 19/2002). Banco, manual, ficha y matriz actualizados. Pendiente ciclo de publicación.",
             "09/12: T06 ampliado 92→100 con ocho casos del régimen sancionador en archivos (arts. 50–55), diferenciada caducidad vigente de la remisión histórica a Ley 30/1992. Banco, ficha, manual y matriz conciliados; Pages pendiente.",
             "11/12: manual y ficha T06 separan copia electrónica auténtica, transferencia y autorización para eliminar el original, según arts. 2–5 de Orden 97/2024 (DOCM 114, 2024/4723). Banco sin edición.",
-            "12/12: mapeo de T1 Constitución y los seis incisos de T2 Ley 39/2015 con el PDF oficial corregido y el BOE; guía de reutilización enlazada desde Auxiliar C2 y cuatro manuales de La Puebla. No se toca el epígrafe ni se acredita un banco específico."
+            "12/12: mapeo de T1 Constitución y los seis incisos de T2 Ley 39/2015 con el PDF oficial corregido y el BOE; guía de reutilización enlazada desde Auxiliar C2 y cuatro manuales de La Puebla. No se toca el epígrafe ni se acredita un banco específico.",
+            "13/12: guía T01–02 y referencias oficiales publicadas. Se comprobaron los cuatro destinos declarados, y navegación a manual La Puebla T4 en Chromium 390/1280.",
+            "14/12: publicada convocatoria oficial 2025–2026 (DOCM 238). Auxiliar 423 plazas generales, oposición 100+5 en 140 min (50/50) y concurso hasta 25 puntos; Informática 29 plazas generales, 80+5 y 2×(10+2) en 190 min. No confundir con SESCAM.",
+            "14/12: ocho cruces contrastados con los PDF oficiales (dos idénticos y seis parciales), incorporados al visor con ancla, formatos y enlaces a los recursos existentes. Node y Chromium 390/1280 superados. Sin duplicar materiales ni acreditar cobertura total.",
+            "14/12: seis casos sin puntuación, un solo recurso para T8 Auxiliar y T6 común Informática, con ocho enlaces BOE comprobados, diferencia nominal 9/18 TREBEP frente a 6/12 Ley 4/2011 para acumulación, y límites de interinidad, reserva y RPT. Matrices con constatación focal, no tema completo ni banco.",
+            "14/12: ruta común de igualdad para Auxiliar T12 e Informática común T8: seis casos sin puntuación, diez enlaces BOE comprobados y un solo manual reutilizado. Node y Chromium 390/1280 PASS. Matrices con cobertura no acreditada.",
+            "14/12: presupuesto autonómico en ruta única, 3 casos comunes (prórroga, ejecución y presupuesto bruto), 2 adicionales de Informática (remisión y control interno), 1 de Auxiliar (subvenciones). Ocho artículos cotejados; Node y Chromium 390/1280 PASS. Sin banco y pendiente Pages.",
+            "14/12: añadido específico Informática común T9, título preliminar Ley 8/2019 arts. 1–4 (art. 5 ya en Título I): cinco casos sin puntuación y acceso al manual de transparencia existente. Node y Chromium 390/1280 PASS. Auxiliar T6 y bancos intactos.",
+            "14/12: decisión vigente de tres itinerarios. PDF corregido Administrativo: 36 epígrafes cotejados, diez comunes idénticos a Informática, seis cruces literales de ofimática con Auxiliar. Anexo II leído y visor de 24/36/37 temas probado en Chromium 390/1280; sin cobertura íntegra ni banco.",
+            "14/12: tres parejas cuadernillo/plantilla definitiva ordinaria de JCCM, OEP 2023–2024. Cotejados seis PDF, fechas, turno y recuentos; se registran solo enlaces, diferencias de formato y sustituciones, sin copiar claves o enunciados. Node pasa y rechaza provisional.",
+            "14/12: diagnóstico técnico de Informática C1, 12 casos originales de 11 epígrafes en cuatro bloques con solución y prioridad según fallos. Node, SQLite, IPv4 y Chromium 390/1280 PASS. No equivale a cubrir 27 temas ni a simulacro.",
+            "14/12: prueba agrupada contra copia local con 9 blobs literales del lote JCCM, 3 selectores, filtro Chrome, 4 guías, 6 enlaces históricos y 390/1280. Una alteración de un byte se rechaza. Preparada para repetir una sola vez cuando el ciclo ordinario sirva el lote.",
+            "14/12: corregida portada que aún mostraba OEP y convocatorias pendientes. DOCM 238, plazo 15–29/12, 423/71/29 plazas de turno general, sedes y visor actual. SESCAM conserva OEP histórica fuera del plazo JCCM. Node y Chromium 390/1280 PASS; versión anterior rechazada.",
+            "14/12: rúbrica reutilizable y aislada para los dos C1 según Anexo II. Nota teórica y práctica, reservas y coeficientes recalculados, mínimos exactos sin redondear, corte de tribunal no simulado. Node PASS y contraprueba del límite 10,5.",
+            "14/12: rúbrica Auxiliar C2 100+5, 140 minutos, 50/50 y una sola bolsa de reservas. Umbral ordinario 37,5/75, 30 exactos no activan corte excepcional. Corrector y comparación compartidos con C1; pruebas de ambos PASS.",
+            "14/12: supuesto original de Administrativo C1 (T5–6 específicos), 10+2, cuatro opciones, soluciones y once artículos LPAC cotejados. Node y Chromium 390/1280 PASS. Corrección manual; no equivale a simulacro ni abre banco.",
+            "15/12: segundo supuesto original de Administrativo C1, contratación (común T5 y específicos T8–9), 10+2, corrección manual, ocho artículos LCSP cotejados con el BOE; Node y Chromium 390/1280 PASS. Pendiente Pages, sin tocar bancos.",
+            "15/12: primer supuesto original de Informática C1, modelo relacional y SQL (específicos 15–17), 10+2, corrección manual. SQLite ejecuta consultas literales del HTML, comprueba PK/FK y detecta la mutación ON→WHERE. Navegación y teclado Chromium 390/1280 PASS. Pendiente Pages, sin tocar bancos.",
+            "15/12: segundo supuesto original de Informática C1, semántica HTTP (específicos 8 y 26), 10+2, corrección manual. Cotejadas 12 secciones RFC 9110/9111; Node y navegación/teclado Chromium 390/1280 PASS. Pendiente Pages, sin tocar bancos.",
+            "15/12: práctica Auxiliar C2 de Excel 2019 (temas 19–20), 10 originales. Sintaxis y comportamiento cotejados con Microsoft, recuentos en Node, navegación y teclado Chromium 390/1280 PASS. Corregido desbordamiento de tabla detectado en prueba. Pendiente Pages, sin tocar bancos.",
+            "15/12: ensayo del exportador real (89 archivos privados superpuestos, 677 rutas declaradas y 20 fichas despersonalizadas), cinco prácticas idénticas a origen y enlazadas, 50+8 didácticas. Mutación de un byte rechazada. Olías 22/22 PASS; sin atestación del runner ni feed nuevo.",
+            "15/12: guía de solicitud de los tres procesos, con fichas oficiales exactas, última solicitud válida por proceso, registro separado del 046, bonificación general y exención especial. La URL 1014757 devolvió el buscador en consulta directa; se prioriza el portal oficial. DOCM, pruebas de portada y guía, Chromium 390/1280 PASS. No se inició ningún trámite."
           ],
           "remainingSubsteps": [
             "Tras QA-PUBLISH-01, cerrar T03: manual por seis incisos y arts. 1–53, ficha rápida, cotejo de las 60 preguntas y alternativas con BOE, corregir referencias, matriz y E2E.",
@@ -476,9 +510,10 @@
             "C2 JCCM: simulacros trazables, repaso inteligente, publicación y E2E; ajustar formato al publicarse convocatoria definitiva.",
             "SESCAM: localizar programa oficial aplicable; conservar histórico 2023/24 claramente diferenciado, no asignar porcentaje sin denominador; reutilizar núcleo común como entrenamiento no oficial; completar temas y simulacros cuando acreditado.",
             "Informática C1: mapear 10 temas comunes y 27 específicos; completar manual/ficha/banco por tema y pruebas, después simulacros y E2E.",
-            "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial."
+            "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
+            "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Verificar en Pages la guía de T1–2 y sus cuatro destinos cuando salga el lote ordinario. Continuar el cotejo del itinerario Auxiliar por alcance; T06 publicado con 100 preguntas sin cambios.",
+          "nextAction": "Verificar publicación ordinaria (portada y supuesto Administrativo JCCM, nueve blobs, 60 fichas, salud Radar) sin despachar Actions. Preservar Diputación C1 y La Puebla práctico. Ampliar modelos propios verificables y conectar rúbricas solo cuando el formato completo esté preparado.",
           "priority": "ALTA"
         },
         {
@@ -498,7 +533,66 @@
             "content/diputacion-toledo/tema-03/ficha-rapida.json",
             "content/diputacion-toledo/tema-16/manual.md",
             "content/diputacion-toledo/tema-16/ficha-rapida.json",
-            "content/diputacion-toledo/tema-16/fuentes.md"
+            "content/diputacion-toledo/tema-16/fuentes.md",
+            "content/la-puebla/tema-13/ficha-rapida.json",
+            "content/la-puebla/tema-14/ficha-rapida.json",
+            "content/la-puebla/tema-15/ficha-rapida.json",
+            "content/la-puebla/tema-16/ficha-rapida.json",
+            "content/la-puebla/tema-17/ficha-rapida.json",
+            "content/la-puebla/tema-18/ficha-rapida.json",
+            "content/la-puebla/tema-02/ficha-rapida.json",
+            "content/la-puebla/tema-03/ficha-rapida.json",
+            "content/la-puebla/tema-04/ficha-rapida.json",
+            "content/la-puebla/tema-19/ficha-rapida.json",
+            "content/la-puebla/tema-05/ficha-rapida.json",
+            "content/la-puebla/tema-06/ficha-rapida.json",
+            "content/la-puebla/tema-07/ficha-rapida.json",
+            "content/la-puebla/tema-08/ficha-rapida.json",
+            "content/la-puebla/tema-09/ficha-rapida.json",
+            "content/la-puebla/tema-01/ficha-rapida.json",
+            "content/la-puebla/tema-10/ficha-rapida.json",
+            "content/la-puebla/tema-11/ficha-rapida.json",
+            "content/la-puebla/tema-12/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-01/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-02/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-03/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-04/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-05/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-07/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-08/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-09/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-10/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-11/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-12/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-13/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-14/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-15/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-16/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-17/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-18/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-19/ficha-rapida.json",
+            "content/diputacion-toledo-auxiliar-c2/tema-20/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-02/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-03/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-04/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-06/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-05/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-07/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-08/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-10/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-09/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-11/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-12/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-13/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-14/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-15/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-16/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-17/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-18/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-19/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-20/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-21/ficha-rapida.json",
+            "content/olias-auxiliar-edificios/tema-22/ficha-rapida.json"
           ],
           "completedSubsteps": [
             "21/11/2026: componente extractivo de hasta siete conceptos del manual real incorporado a la vista de tema, validado en test y navegador; NO resume de forma completa artículos, plazos y trampas.",
@@ -529,16 +623,40 @@
             "06/12: T06 44→52, ampliado manual y ficha sobre personal, gestión, órganos y doble soporte, Ley 19/2002 consolidada. Permanecen abiertos acceso documental y resto del régimen, límites básicos y Pages.",
             "06/12: T06 52→60, módulo de acceso a documentos de archivo (Ley 19/2002 arts. 34–42) con ocho casos, ficha, manual y fuentes BOE. Sin cobertura integral.",
             "06/12: límites estatales y protección de datos, arts. 14–16 Ley 19/2013 y remisión del art. 25 autonómico; manual y ficha ampliados, cuatro casos nuevos (64 en total). Regresión focal Node superada. Sin cierre integral.",
-            "12/12: actualizado el manual y la ficha C1 T16 con arts. 201, 211.1.j y 212.1 LCSP (RDL 39/2026, vigente desde 19/11 y convalidado). Cotejo focal de claves: no se altera DIP-T16-020, art. 211.1.a; bancos intactos. Chromium 390/1280 en exportación local."
+            "12/12: actualizado el manual y la ficha C1 T16 con arts. 201, 211.1.j y 212.1 LCSP (RDL 39/2026, vigente desde 19/11 y convalidado). Cotejo focal de claves: no se altera DIP-T16-020, art. 211.1.a; bancos intactos. Chromium 390/1280 en exportación local.",
+            "13/12: manuales y fichas T16, T20, T21 de Diputación C1 publicados y abiertos a 390/1280; pregunta DIP-T20-015 enlaza el art. 59.4 en los bytes reales. Revisión focal de cambios, no auditoría integral.",
+            "13/12: inventario de manifiestos/archivos La Puebla (1/19 tras el lote), Diputación C2 (0/20) y Olías (1/22). Nueva ficha La Puebla T13: siete tarjetas focales para el práctico, con eIDAS y tres leyes enlazadas; bancos intactos. Exportación local, Chromium 390/1280 y caída simulada de ficha comprobados; pendiente Pages.",
+            "13/12: La Puebla T14 órganos/AGE (8 tarjetas con BOE) y T15 Windows (7 con Microsoft); 3/19 fichas estructuradas, 6 páginas fuente HTTP 200, Chromium 390/1280 y exportación local 621 rutas. Bancos T14/T15 intactos. Pendiente Pages.",
+            "13/12: incorporadas fichas La Puebla T16 (5 tarjetas Edge/IE), T17 (5 Word/Writer) y T18 (6 Excel/Calc), con 16 fuentes oficiales accesibles. La Puebla 6/19 estructuradas; exportación local 624 rutas y Chromium 390/1280. No se modifican bancos.",
+            "13/12: cuatro fichas La Puebla T02–T04 y T19 con 24 tarjetas sobre procedimiento, recursos y periféricos. Dieciséis enlaces a ocho páginas primarias HTTP 200 y anclas BOE comprobadas. La Puebla 10/19; exportación local 628 rutas y Chromium 390/1280. Sin cambios en los cuatro bancos.",
+            "13/12: tres fichas La Puebla T05–T07, 20 tarjetas sobre régimen local, empleo público CLM y prevención. Cinco textos BOE HTTP 200 y anclas precisas comprobados. Cobertura 13/19; exportación local 631 rutas y Chromium 390/1280. Sin cambios en bancos.",
+            "13/12: La Puebla T08 y T09, 14 tarjetas para igualdad y protección de datos, cuatro textos primarios y 11 enlaces verificados. Distinción de 72 h entre grabación y brecha. Cobertura 15/19; exportación local 633 rutas y Chromium 390/1280. Sin cambios en bancos.",
+            "13/12: La Puebla T01 y T10–T12, otras 24 tarjetas sobre Constitución y fiscalidad. Cobertura local 19/19, 120 tarjetas y 19 bancos idénticos al exportar. Cinco textos BOE y 20 enlaces; exportación 637 rutas, Chromium 390/1280 del lote. Pendiente Pages.",
+            "13/12/2026: precisión focal LP-T11-005 y bloque 4A. El 10 % exige pagar principal pendiente íntegro y recargo en plazo; no cambian respuesta, opciones ni los cinco modelos del segundo ejercicio.",
+            "13/12/2026: primeras cuatro fichas rápidas de Diputación C2, 27 tarjetas y 24 referencias, con Anexo XI, Constitución y Ley 39/2015; bancos, manuales y bloqueo T06 intactos.",
+            "13/12/2026: Diputación C2 T05/T07/T08, 20 tarjetas de régimen local, empleo autonómico y prevención. Acumuladas siete fichas (47 tarjetas); T06 se mantiene excluido.",
+            "13/12/2026: Diputación C2 T09/T10, 14 tarjetas de igualdad y protección de datos. Diferencia informe presupuestario de la Comisión de Igualdad y plazos de videovigilancia/brechas. Acumuladas nueve fichas (61 tarjetas); T06 excluido.",
+            "13/12/2026: Diputación C2 T11–T13, 20 tarjetas de fiscalidad local. Manual T12 armonizado: principal más recargo reducido dentro de plazo y traslado a hábil. Banco ya correcto e intacto. 12 fichas (81 tarjetas); T06 excluido.",
+            "14/12/2026: Diputación C2 T14–T16, 25 tarjetas y 18 enlaces oficiales: certificados, órganos/AGE y Windows 11 Pro I. 15 de 20 fichas y 106 tarjetas en origen; 652 rutas, Chromium 390/1280, manuales y bancos intactos, T06 excluido. Pendiente Pages.",
+            "14/12/2026: Diputación C2 T17–T20, 26 tarjetas y 25 enlaces oficiales. Completadas en origen 19/19 fichas habilitadas (132 tarjetas sobre 20 temas); T06 conserva guarda documental. Chromium local 390/1280 y exportación 656 rutas. No acredita publicación ni certificación integral.",
+            "14/12/2026: Olías T02–T04, 18 tarjetas; 4/22 fichas estructuradas (24 tarjetas) en origen. Anexo II de Auxiliar de Edificios, no Limpieza; 21 anclas BOE, exportación 659 rutas, Chromium 390/1280. Sin cambios en convocatoria, manuales ni bancos.",
+            "14/12/2026: Olías T06, seis tarjetas sobre evacuación, formación, emergencias y cargas, seis anclas de tres textos primarios; 5/22 fichas y 30 tarjetas en origen, 660 rutas y Chromium 390/1280. Banco intacto. Pendiente Pages.",
+            "14/12/2026: Olías T05 y T07, 12 tarjetas. Cotejados tres BOP de delegaciones (2023–2025) y normativa de ordenanzas, orientación y datos. Temas 1–7 cubiertos en origen con 42 tarjetas. Exportación de 662 rutas, Chromium 390/1280. Sin cambios en manuales, bancos ni convocatoria.",
+            "14/12/2026: Olías T08/T10, diez tarjetas, diferencian recepción y custodia de apertura y cierre. 9/22 fichas y 52 tarjetas en origen, 664 rutas y Chromium 390/1280. Manuales y bancos intactos; pendiente Pages.",
+            "14/12/2026: Olías T09/T11/T12, 15 tarjetas. Franqueo, certificado frente a notificación, reprografía y preparación de salas. T01–T12 cubiertos en origen con 67 tarjetas. Exportación de 667 rutas, Chromium 390/1280 y tres bancos intactos.",
+            "14/12/2026: Olías T13/T14, diez tarjetas de callejero fechado y mecánica segura. Comprobados 280 códigos de vías y 202 CALLE en inventario existente, sin certificar portales. T01–T14 en origen, 77 tarjetas, 669 rutas y Chromium 390/1280. Manuales y bancos intactos.",
+            "14/12/2026: Olías T15–T18, 16 tarjetas de electricidad, carpintería metálica, fontanería y calefacción. T01–T18 cubiertos en origen con 93 tarjetas. Exportación de 673 rutas, Chromium 390/1280 y cuatro bancos intactos.",
+            "14/12/2026: Olías T19–T22, 20 tarjetas de carpintería, jardín, pintura, cultura general y ofimática básica. 22/22 fichas y 113 tarjetas en origen, paridad de 22 fichas, 677 rutas y Chromium 390/1280 del lote. Bancos y manuales intactos; falta publicación.",
+            "14/12: Prueba conjunta: 60 fichas, 365 tarjetas, paridad de bytes y 7 rutas en Chromium a 390 y 1280 px. La prueba rechaza una ficha con bytes alterados; exportación local de 677 rutas. T06 C2 conserva manual y no descarga ficha ni banco.",
+            "14/12: corregida aserción de cobertura piloto Olías; 22 fichas validadas, con rechazo de ausencia y contenido inválido. Falta publicación ordinaria."
           ],
           "remainingSubsteps": [
             "JCCM T03/T04 dentro de JCCM-2026-01.",
-            "Inventariar fichas existentes por convocatoria y distinguir documentos de fichas estructuradas.",
-            "La Puebla: 0/19 declaradas; Diputación C2: 0/20 declaradas, T06 reservado; Olías: 1/22 declarada. Crear o enlazar tras cotejo, según prioridad.",
             "UC3M: 0/20 declaradas; mantener aparcada salvo instrucción expresa.",
-            "Verificar visor, claves, publicación y cobertura real por tema."
+            "Verificar visor, claves, publicación y cobertura real por tema.",
+            "La Puebla: 19/19 y Diputación C2: 19/19 fichas de temas habilitados (T06 reservado), ambos pendientes de verificación en Pages. Olías: 22/22 en origen, pendiente Pages; no contar los extractos como fichas."
           ],
-          "nextAction": "Verificar en Pages manual/ficha T16 tras publicación ordinaria. Para JCCM Tema 5, recotejar la regla transitoria solo si se acredita la aprobación y publicación del desarrollo de la Comisión; no dar por auditado el tema completo.",
+          "nextAction": "Tras publicación ordinaria, ejecutar un único cotejo de las 60 fichas (La Puebla 19, Diputación C2 19, Olías 22): contrastar blobs en site y ejecutar tests/e2e-lote-fichas-repaso-2026-12-14.mjs con OPOWEB_E2E_BASE_URL de Pages. Confirmar además corrección LP-T11-005, manual C2 T12 y no activar T06 C2. Hasta entonces, no repetir lotes; pasar a otra prioridad viable según el maestro. Revalidar LGT 65.2.f al corte de examen.",
           "priority": "ALTA"
         },
         {
@@ -647,13 +765,14 @@
           "title": "Hemeroteca de exámenes reales y pool transversal de preguntas oficiales",
           "state": "EN_CURSO",
           "acceptance": "Primera entrega usable: localizar al menos tres cuestionarios reales de dos organismos distintos, incluyendo reutilización del examen La Puebla existente sin duplicarlo, y al menos una nueva pareja cuestionario/plantilla oficial. Catálogo con organismo, puesto/subgrupo, convocatoria, fecha, ejercicio, URL oficial, versión, procedencia y condiciones de reutilización. Importador normalizado e idempotente para preguntas/opciones, claves definitivas/provisionales/no acreditadas, reservas y anulaciones; conservar texto original, número y versión, tema y referencias al corte normativo. No incorporar preguntas con clave dudosa, anulada o desactualizada al pool activo salvo etiqueta y modo histórico no puntuable; mantener simulacro histórico fiel a la plantilla aplicable. Detectar duplicados exactos y proponer equivalencias semánticas para revisión sin perder procedencia. Integrar filtro por tema/organismo/año y modo solo preguntas oficiales en práctica existente; distinguir preguntas propias y adaptadas. Verificar conteos, deduplicación, corrección, navegación móvil/escritorio y publicación filtrada mediante CI agrupada. No copiar material de terceros sin permiso; enlazar cuando no haya reutilización autorizada.",
-          "nextAction": "Verificar en Pages el filtro de organismo, año del examen y puesto de los seis recursos de Hemeroteca en la siguiente publicación ordinaria. No habilitar filtrado por tema de preguntas ni modo banco oficial sin permisos y revisión normativa.",
+          "nextAction": "Conservar uso enlazado y procedencia por versión. No habilitar filtrado por tema de preguntas ni modo banco oficial sin permisos y revisión normativa.",
           "evidencePaths": [
             "data/plan-trabajo.json",
             "content/la-puebla/simulacros.json",
             "practice.html",
             "assets/historical-jccm-c2-2025.js",
-            "content/jccm-c2-examen-2025.html"
+            "content/jccm-c2-examen-2025.html",
+            "content/jccm-2026/programas.html"
           ],
           "completedSubsteps": [
             "02/12: usuario aporta captura oficial de Toledo con pestañas acceso libre, promoción interna, bolsas y repositorio de exámenes; consulta pública confirma pestaña y UCLM confirma repositorio PTGAS por OEP y escala. Aún no se ha importado ningún cuestionario.",
@@ -667,7 +786,10 @@
             "11/12: cotejados con la ficha municipal el cuestionario de 11 páginas de Toledo C2 (26/10/2025) y la plantilla definitiva de acceso libre: ambos SHA-256 y 45/45 posiciones coinciden con el inventario privado. Añadido enlace a la ficha oficial en practice, sin publicar enunciados.",
             "11/12: prueba local del importador: JSON idéntico al repetir o invertir filas, sustitución ordenada y rechazo de extracción incorrecta. Tres casos de selección sin clave definitiva y completa fallaron antes del ajuste y pasan después (6/6).",
             "11/12: índice inicial privado de tres exámenes y tres organismos (La Puebla, JCCM, Toledo), con versión de plantilla, procedencia y límites de reutilización. Referencia los dos recursos existentes sin copiar preguntas ni abrir el banco.",
-            "11/12: acceso directo desde Hemeroteca al simulacro histórico existente de La Puebla C2, sin duplicar la ruta del selector ni el cuestionario; regresión estructural de enlaces La Puebla, JCCM y Toledo."
+            "11/12: acceso directo desde Hemeroteca al simulacro histórico existente de La Puebla C2, sin duplicar la ruta del selector ni el cuestionario; regresión estructural de enlaces La Puebla, JCCM y Toledo.",
+            "13/12: Hemeroteca en Pages con seis recursos; filtro de organismo/año/puesto, combinación sin resultados y reinicio verificados a 390/1280.",
+            "14/12: Indexadas las tres plantillas definitivas oficiales del proceso histórico de Casarrubios, BOE-A-2025-21489; sin cuadernillos ni importación. Primero anula 22 y usa R1; tercero corrige pregunta 2 del supuesto 2. Se mantiene separado de las bases de diciembre de 2026.",
+            "14/12: tres parejas cuadernillo/plantilla definitiva ordinaria de JCCM, OEP 2023–2024. Cotejados seis PDF, fechas, turno y recuentos; se registran solo enlaces, diferencias de formato y sustituciones, sin copiar claves o enunciados. Node pasa y rechaza provisional."
           ]
         },
         {
@@ -808,7 +930,9 @@
             "content/casarrubios-auxiliar-c2/tema-31/manual.md",
             "content/casarrubios-auxiliar-c2/tema-32/manual.md",
             "content/casarrubios-auxiliar-c2/tema-33/manual.md",
-            "content/casarrubios-auxiliar-c2/tema-23/manual.md"
+            "content/casarrubios-auxiliar-c2/tema-23/manual.md",
+            "content/casarrubios-auxiliar-c2/tema-41/access-practica.html",
+            "content/casarrubios-auxiliar-c2/tema-37/prevencion-puesto.html"
           ],
           "completedSubsteps": [
             "07/12: ficha de bases e inscripción, estructura de los tres ejercicios y bolsa, 41 temas en títulos abreviados con Anexo I completo enlazado, ruta inicial de reutilización y huecos. Preparación específica incompleta.",
@@ -827,9 +951,11 @@
             "09/12: selector corregido para indicar que la ficha ya incluye entrenamiento y mantener pendiente la adaptación de manuales. Validada la entrada desde el índice en Chromium a 390/1280 px con la corrección superpuesta; publicación pendiente.",
             "11/12: CAS-TG01 comprobado en GitHub Pages desde la ficha a 390 y 1280 px en Chromium: 50 preguntas, temporizador 40 min, corrección 1 acierto/1 error/48 blancos = 0,67 directos, entrega automática al llegar a 00:00 con reloj acelerado, bloqueo de 50 preguntas y reinicio sin respuestas ni corrección anterior.",
             "12/12: bloque autonómico de urbanismo T31–33 integrado con 17 preguntas resueltas; casos de licencias/silencio, disciplina y conservación/ruina con referencias directas. Verificación local a 390/1280 px; publicación pendiente.",
-            "12/12 UTC: T23 de contratación incorporado a mapa y programa con manual específico, 32 anclas de LCSP y siete preguntas resueltas. Cotejo de BOP p. 26, mapa 41 y Chromium 390/1280; no activa banco. Queda publicación ordinaria de siete manuales (45 preguntas resueltas acumuladas)."
+            "12/12 UTC: T23 de contratación incorporado a mapa y programa con manual específico, 32 anclas de LCSP y siete preguntas resueltas. Cotejo de BOP p. 26, mapa 41 y Chromium 390/1280; no activa banco. Queda publicación ordinaria de siete manuales (45 preguntas resueltas acumuladas).",
+            "13/12: siete manuales T21–23/T31–34 (45 preguntas resueltas) coinciden con la rama servida. Mapa 41 temas y salto al T23 verificados en Chromium 390/1280.",
+            "15/12: práctica focal Access T41, ocho preguntas originales sobre relaciones, criterios, Null, selección, formularios e informes. Cotejo Microsoft y Node de la tabla, teclado/navegación 390/1280 PASS. No acredita ejecución de Access ni cubre el tema completo. Pendiente Pages."
           ],
-          "nextAction": "Verificar en Pages el lote agrupado de siete manuales T21–23 y T31–34 cuando se publique de forma ordinaria. Mantener vigilancia del BOE existente y continuar la adaptación según prioridades, sin repetir entrenamientos verificados."
+          "nextAction": "Mantener vigilancia del BOE existente y continuar adaptación del temario según prioridades, sin repetir entrenamientos verificados. Los siete manuales publicados no acreditan el temario completo."
         }
       ]
     },
@@ -1157,7 +1283,11 @@
             "07/12: priorización de lectura y previsualización para tres o más plazas cuando el recuento institucional explícito coincide y no presenta conflicto; una bolsa sin cifra conserva el mismo nivel. No se descartan ofertas por debajo de tres ni se amplían topes de lectura o alertas. Pruebas focales locales.",
             "08/12: comprobado snapshot fc8e05d (07/12 17:06 UTC, posterior a la corrección de Quintanar): 209 fuentes únicas, 50 leídas, 155 parciales y 4 fallidas. Parrillas: 2 páginas y respaldo leído con sede en bucle 302; Talavera: 1 página alternativa y timeout en fuente de empleo, sin candidaturas verificadas; Diputación de Toledo: 5 páginas y 2 listados pendientes; Tragsa temporal: timeout, 0 páginas. No se convierte lectura parcial en cero novedades.",
             "09/12: comparado el resultado real del run 48380202232: 32 legibles, 111 parciales y 66 fallidas más directorio auxiliar fallido. Hubo 12 candidatos nuevos en flujo combinado; 10 de 16 lecturas de bases. No se da cobertura a fuentes que devolvieron menú o timeout.",
-            "12/12 noche: captura natural 20:50 UTC: 209 fuentes únicas, 51 READABLE / 141 PARTIAL / 17 ERROR; 12 descensos a ERROR y Yuncler de ERROR a PARTIAL. Comparación exacta por ID, no cobertura total. Dos lecturas de bases, sin datos nucleares; no incluye los nueve SERMAS."
+            "12/12 noche: captura natural 20:50 UTC: 209 fuentes únicas, 51 READABLE / 141 PARTIAL / 17 ERROR; 12 descensos a ERROR y Yuncler de ERROR a PARTIAL. Comparación exacta por ID, no cobertura total. Dos lecturas de bases, sin datos nucleares; no incluye los nueve SERMAS.",
+            "13/12 noche: run 49156342866, 209 fuentes únicas (51 READABLE / 144 PARTIAL / 14 ERROR), 1.148 anuncios y cero altas. Cero lecturas de bases elegibles; tres huellas PDF municipales acordes, métrica separada. 21 transiciones por ID, entre ellas Urda/Yuncler a ERROR y Nambroca/Gálvez a PARTIAL; nunca se da por recuperado el 404 SERMAS.",
+            "14/12: ciclo 49411252070 SUCCESS, 1209 anuncios, 14 altas, 12/12 bases leídas y feed aún no público. Corregida lectura focal BOP 5735: el plazo procede de 4.1 (20 hábiles tras BOE), no de la mención previa de titulación. Prueba real PDF PASS con contraprueba. No se afirma apertura ni reintento de SERMAS.",
+            "15/12: habilitada una relectura acotada del registro histórico BOP 5735 dentro del cupo ordinario; PDF oficial, control de versión y suite general PASS. Sin nueva medición real o fecha de apertura.",
+            "15/12: Yuncler web 500 y /info.0 sin contenido en consulta directa; tablón oficial /board 200 y fue analizado localmente. Ruta principal y caché ajustadas al tablón con mismo ID/cupo; no hay 0 ofertas inferidas de 0 candidatos, ni avisos de primera lectura. Urda /board respondió localmente; sin cambio. Falta siguiente ciclo habitual."
           ],
           "remainingSubsteps": [
             "Clasificar 40 ERROR por timeout, DNS/SSL, HTTP, bloqueo, URL y parseo; separar caída temporal de fallo persistente.",
@@ -1166,7 +1296,7 @@
             "Clasificar 123 PARTIAL por causa; mejorar extracción HTML/PDF, enlaces y texto cuando exista fuente oficial; no inventar datos.",
             "Validar muestra de expedientes y ofertas nuevas, sin confundir cobertura semanal con permanente; objetivo editorial: reducir errores y parciales con evidencia, no declarar cobertura total."
           ],
-          "nextAction": "Contrastar las nueve fichas SERMAS cuando vuelvan a ser elegibles en un rastreo normal (regla vigente: siete días desde la última lectura fallida); mientras tanto no repetir pruebas ni ampliar el fallback sin reproducir el 404 en el runner."
+          "nextAction": "Comprobar el próximo ciclo ordinario para confirmar el único intento BOP 5735, sus hechos y que no se abre sin BOE. Revalidar los nueve SERMAS sólo cuando sean elegibles; no forzar rastreo ni alterar presupuesto."
         },
         {
           "id": "RAD-13",
@@ -1208,15 +1338,19 @@
             "12/12: cierre verificable del subpaso Ciruelos en ciclo natural 49024046139. Revisión histórica REVIEWED/INCRUSTADO_SOCIAL con procedencia; no aparece en vista previa ni avisos y cuatro incrustaciones conocidas ausentes del acumulado. Contraprueba PENDING vuelve a mostrar el evento en reproducción Node. No cierra el régimen/modalidades globales.",
             "13/12: metadatos independientes de régimen, vínculo, modalidad y sistema en párrafos de vacantes BOE. Dos puestos reales de Olías y tres de La Puebla no se fusionan; los datos no expresos quedan como desconocidos. Regresiones mixtos, procedencia, indefinido no fijo y reaparición de un registro pasan; categoría de UI y avisos sin cambios.",
             "13/12: cotejo de bases por puesto para Olías y La Puebla; el vínculo de la plaza se separa del de la bolsa. Integración en Radar por ID+URL+puesto+recuento exactos, sin cambiar isNew ni generar filas históricas faltantes. Local sobre las dos entradas reales ya existentes de Olías, fixture de La Puebla y controles de conflicto.",
-            "13/12: cuatro filtros accesibles y desglose de empleo por ficha con fuente oficial y vínculo de la bolsa separado; desconocido explícito sin inferir por la etiqueta previa. Pruebas independientes y Chromium 390/1280 sobre las dos filas históricas de Olías revisadas localmente; sin editar el feed ni reactivar oportunidades."
+            "13/12: cuatro filtros accesibles y desglose de empleo por ficha con fuente oficial y vínculo de la bolsa separado; desconocido explícito sin inferir por la etiqueta previa. Pruebas independientes y Chromium 390/1280 sobre las dos filas históricas de Olías revisadas localmente; sin editar el feed ni reactivar oportunidades.",
+            "13/12: el publicador ordinario incluyó ficha/filtros; los dos registros históricos de Olías conservan ID e isNew=false y todavía no traen clasificación porque el feed corresponde al rastreo anterior a la integración.",
+            "13/12: auditada cobertura de expediente reproducible sobre 1.657 registros brutos, 1.628 tras excluir navegación. Dos tienen campo de evidencia, ninguno cumple las condiciones de la clave de notificación; cero grupos observables. Subcohortes: 241 recientes (1 con evidencia), 632 accionables por clasificador (1). Fixtures de turnos, IDs y URLs; diagnóstico agregado no altera selección, rastreo ni avisos.",
+            "13/12: primera pareja oficial real BOE-A-2026-24345 y BOP 218, anuncio 5248, El Viso 2860/2026. Dos IDs históricos y una clave de aviso verificada localmente con ambos documentos íntegros. No se fusiona el feed; alias de aviso acotado y compatible con el registro previo por cualquiera de los dos IDs. El expediente anterior y casos ambiguos no se enlazan.",
+            "13/12 noche: el feed exacto del run 49156342866 mantuvo ambos IDs de Olías como históricos (3+4) y clasificó plazas laborales fijas por oposición con bolsa temporal separada. La pareja El Viso conservó IDs y fuentes, con una clave común usable (2/1.628 registros, sin fusionar). Selector de candidatos: 0. Envíos desactivados."
           ],
           "remainingSubsteps": [
-            "Medir cobertura real de expediente y referencias con denominador y ejemplos.",
+            "Verificar la misma pareja BOE/BOP en el siguiente ciclo natural; ya hay cotejo documental y reproducción local sobre el feed real.",
             "Verificar migración limitada ya implementada en rastreo real; corregir reglas de extracción si procede.",
             "Separar modalidad, fase y convocatoria; no fusionar por parecido sin evidencia documental.",
             "Prueba de no duplicación y muestra de expedientes reales; registrar métricas y límites."
           ],
-          "nextAction": "Verificar en el siguiente Radar ordinario que las dos filas de Olías conservan ID e isNew=false y reciben la clasificación; después comprobar el desglose y filtros en Pages agrupado. Medir cobertura real de expediente según subpasos pendientes; La Puebla no se reintroduce."
+          "nextAction": "Verificar en Pages el siguiente publicado con los dos registros de Olías clasificados y sin falsear antigüedad; comparar bytes y probar filtros de plaza fija frente a bolsa temporal. Mantener La Puebla como fixture cotejado sin inyectar fila ausente; no extrapolar la única pareja real de El Viso a todo el histórico."
         },
         {
           "id": "RAD-JCCM-2026",
@@ -1234,12 +1368,15 @@
             "22/11/2026: fuente privada incorpora desglose oficial de cupos y fechas límite de publicación en cuatro fichas OEP; no se abre inscripción ni se dan por comprobadas notificaciones.",
             "22/11/2026: añadidas aserciones de exportación pública para tres OEP prioritarias (plazas, cupo general, fechas límite y no inscripción) y cierre de plazo Diputación C2.",
             "22/11/2026: diagnóstico de Actions 45052820983: error real en validate-public-export por omisión de desglosePlazas del exportador. Se incluyen exclusivamente cupos, fase OEP, fuente y límites públicos, sin trasladar campo de seguimiento reservado ni datos privados.",
-            "22/11/2026: exportación y validación SUCCESS en Actions 45054938970/45054939037 para commit 7b26e6f; ramas públicas site/main tienen árbol Git idéntico 31778468ac04c998db0fc6bcf563acb065728ca2."
+            "22/11/2026: exportación y validación SUCCESS en Actions 45054938970/45054939037 para commit 7b26e6f; ramas públicas site/main tienen árbol Git idéntico 31778468ac04c998db0fc6bcf563acb065728ca2.",
+            "14/12: cotejados anexos oficiales DOCM 238 NID 8747 (funcionario) y 8752 (laboral); 423 C2, 71 Administrativo C1 y 29 Informática C1 de turno libre, no suma de OEP.",
+            "14/12: catálogo separa cinco convocatorias de turno libre DOCM 238 de las fichas OEP (incluida la estatal SESCAM pendiente). Fechas 15–29/12, 23:59, plazas del anexo y tasas oficiales, sin importar preferencias ni emitir alerta repetida.",
+            "15/12/2026: cotejadas las tres fichas oficiales de turno libre vinculadas al NID 8747 e incorporadas al seguimiento por proceso de Web Alert, sin alterar frecuencia ni duplicar OpoRadar."
           ],
           "remainingSubsteps": [
             "Confirmar notificaciones y cambios reales desde fuentes oficiales"
           ],
-          "nextAction": "Vigilar publicación de convocatoria que abra solicitudes en JCCM; solo modificar estado tras documento oficial. Los controles OEP ya están publicados y probados."
+          "nextAction": "Verificar las cinco fichas públicas del DOCM 238 en la próxima publicación y la detección en el ciclo ordinario Radar. Web Alert sigue por separado los tres procesos activos (Auxiliar C2, Administrativo C1 e Informática C1) en sus fichas oficiales: listas, subsanación, calendario, resultados y otros cambios accionables. No reiterar el aviso de apertura ni confundir inscripción con admisión."
         },
         {
           "id": "RAD-DISMISS-01",
@@ -1566,7 +1703,7 @@
             "Verificar navegación, corrección, persistencia, accesibilidad, privacidad y publicación con evidencia individual.",
             "Registrar excepciones y estados pendientes; no cerrar por mera igualdad visual."
           ],
-          "nextAction": "Verificar en Pages el próximo lote de C1/Casarrubios/JCCM y que T22 C1 y T06 C2 conserven sus manuales sin formulario ni enlace de test desde Temarios. Completar C02/C06/C07 pendientes sin repetir C04, modelos ya verificados ni esta muestra salvo regresión.",
+          "nextAction": "Completar C02/C06/C07 pendientes por convocatoria y mantener pendiente otro motor de navegador. No repetir pruebas ya verificadas sin regresión.",
           "completedSubsteps": [
             "26/11: publicación 45859764282 y Pages 45859852618 SUCCESS, plan.html público incluye uniform-standard. Norma C01–C10 visible; no acredita adaptación de convocatorias.",
             "06/12: inventariados C01–C10 para las ocho convocatorias o itinerarios, distinguiendo verificación documental, pruebas locales, bloqueo y aparcamiento. Corregido C04: la navegación conserva la convocatoria al entrar a práctica; JCCM/SESCAM de referencia van a su ficha en lugar de abrir ejercicios de otra convocatoria. Ocho selecciones comprobadas en Chromium a 390 y 1280 px.",
@@ -1577,7 +1714,8 @@
             "13/12: muestra distinta C06/C07 de Diputación C1 en Pages a 390/1280 con DIP-SIM-007: 4,95 no alcanza y 5,00 sí (dos combinaciones); cinco reservas acertadas no mueven la nota ordinaria. Prueba focal reproducible y tres blobs públicos comprobados; no relanza CI.",
             "13/12: completado el bloque de llamamiento C1 con la custodia de dispositivos según base 9.7, verificada sobre la copia filtrada a 390/1280 y ausente en C2. Contraprueba del aviso eliminado falla; pendiente Pages agrupada.",
             "13/12: C02 de C1, 40 manuales + 40 fichas y cinco recursos concuerdan con Pages. Defecto material reproducido: Temarios ofrecía un test puntuable de 23 ítems del T22 pese a mantenerse reservado en Practicar. Arreglado en origen: sin formulario, petición ni enlace, con aviso y material intactos. Chromium 390/1280, T1 y T40 intactos, exportador con contraprueba.",
-            "13/12: C02 de Diputación C2, 20 manuales + 20 documentos de fuentes y programa coinciden con la rama servida. Temarios ofrecía 29 preguntas puntuables del T06 reservado en Practicar. Se activa el repaso documental sin formulario, petición ni enlace, con T05 y T07 intactos. Chromium 390/1280 y exportador con contraprueba; banco sin cambios."
+            "13/12: C02 de Diputación C2, 20 manuales + 20 documentos de fuentes y programa coinciden con la rama servida. Temarios ofrecía 29 preguntas puntuables del T06 reservado en Practicar. Se activa el repaso documental sin formulario, petición ni enlace, con T05 y T07 intactos. Chromium 390/1280 y exportador con contraprueba; banco sin cambios.",
+            "13/12: publicador ordinario 49079861805 y Pages 49079896215. 43 recursos frente a árbol publicado; Chromium 390/1280 confirma llamamiento C1 con custodia y T22 C1/T06 C2 como repaso sin formulario ni enlace desde Temarios. No equivale a batería completa ni a certificación OAPGT."
           ]
         },
         {
@@ -1728,14 +1866,18 @@
             "02/12: run Chromium 46916483848 tardó más de 5 min hasta fallo C2; optimizadas selecciones repetitivas C1/C2 con clic nativo de navegador agrupado, conservando controles Playwright representativos, todas las rúbricas, puntuaciones, modelos y anchuras. Sin cambios de cron/timeout ni ejecución adicional; ahorro por medir.",
             "03/12: publicación puntual 47058025956, job 144086214442, 18 s de runner (estimación 1 min Linux redondeado); cron diario intacto. No acredita consumo mensual facturado.",
             "10/12 corte 04:00 UTC: 46 ejecuciones, 59 jobs Linux con medidas, 8758 s y 183 minutos redondeados por job en el repositorio privado. Radar 110 min; E2E 48; publicación 12; salud 8; otros 5. No acredita facturación, saldo ni gasto adicional.",
-            "11/12: E2E natural 48756639868 sobre 5372b149: exportación, privacidad y batería local completas; en Pages pasó la batería general, repaso inteligente, La Puebla y JCCM T03, pero el trabajo se canceló a ~12 minutos durante C1, sin llegar a C2 en vivo. Se optimiza la prueba C1 usando la vuelta integrada, sin recargar la página entre modelos."
+            "11/12: E2E natural 48756639868 sobre 5372b149: exportación, privacidad y batería local completas; en Pages pasó la batería general, repaso inteligente, La Puebla y JCCM T03, pero el trabajo se canceló a ~12 minutos durante C1, sin llegar a C2 en vivo. Se optimiza la prueba C1 usando la vuelta integrada, sin recargar la página entre modelos.",
+            "13/12: run ordinario 49084454959 confirma procedencia real del checkout y batería local/privacidad. Pages llega al repaso T5 C1 de escritorio y se cancela al cumplirse ~12 min, antes de C2 público. El bloque local C1 original ocupó ~257 s por marcas. Agrupados eventos de los IDs repetitivos en el navegador; se mantienen clics físicos representativos, todos los 20 supuestos, 10 modelos y dos anchuras. El bloque revisado completa una copia local en 46,759 s y Pages en 92,225 s en el entorno de comprobación, no en CI; contraprueba de nota en DIP-SIM-007 falla.",
+            "14/12: corregido en local el falso bloqueo de publicación 49232982418; se conserva T01 y ahora se valida la cobertura de 22 fichas. Salud 49233165926 marca desfase site, no se silencia. Sin Actions nuevas.",
+            "14/12: E2E ordinario 49245498051 SUCCESS en un intento (job 151502254840), 578 s total. Procedencia, privacidad, 20 supuestos y 10 modelos C1 y seis test y seis prácticos C2 superados a 390/1280 local y en el Pages anterior. C1: 40,432 s local y 41,628 s Pages de marcas del bloque, no de todo el job.",
+            "15/12: 68 runs privados y 86/86 jobs medidos, 303 minutos en estimación por job (120 añadidos al corte del 10/12). Dos ciclos Radar pasaron de 7 a 19–20 minutos; su paso de rastreo subió de 254 a 824–830 s, navegador de 69 a 185–194 s. Sin afirmar causa, facturación o saldo."
           ],
           "remainingSubsteps": [
             "Revisar si dos rastreos diarios caben en el objetivo; reducir costes de preflight/rastreo sin sacrificar cobertura o ajustar frecuencia expresamente.",
             "Separar pruebas públicas compatibles de pruebas privadas; no publicar código de radar privado, datos, secretos ni evidencias personales.",
             "Tras 01/12, validar ejecución de cron, gates, privacidad, publicación y E2E; revisar consumo semanal y ajustar. No relanzar trabajos mientras cuota agotada."
           ],
-          "nextAction": "Verificar si la siguiente batería programada completa Pages tras eliminar 20 recargas completas del recorrido C1. Si sigue agotando el tiempo, medir los bloques restantes antes de cambiar límites o ejecución. No volver a despachar este run."
+          "nextAction": "E2E ordinario completo verificado. Esperar publicación ordinaria con la corrección Olías; comprobar salud Radar y paridad site/main/Pages sin dispatch. Mantener revisión semanal de consumo y no atribuir facturación a los tiempos observados."
         }
       ]
     }
@@ -7794,6 +7936,755 @@
       "summary": "C02 público de Diputación C2: 20 manuales y 20 documentos de fuentes íntegros. Detectado formulario puntuable en Temarios del T06 OAPGT; el arreglo local conserva el repaso documental y elimina el test de ese tema.",
       "evidence": [],
       "limit": "Pages seguía mostrando el defecto al comprobarla, pendiente la publicación ordinaria. No declara la vigencia estatutaria ni cambia el banco."
+    },
+    {
+      "id": "LOG-20261213-PAGES-LOTE-C1-Y-RECURSOS",
+      "at": "2026-12-13",
+      "taskIds": [
+        "QA-SYMMETRY-01",
+        "STUDY-RECAP-01",
+        "JCCM-2026-01",
+        "STUDY-EXAM-ARCHIVE-01",
+        "STUDY-CASARRUBIOS-C2-01",
+        "RAD-13"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Publicador ordinario, Pages y salud en verde: 43 recursos coinciden con el árbol servido. Verificados en navegador el llamamiento y el repaso C1, guardas T22/T06, Hemeroteca, una ruta Casarrubios y guía JCCM.",
+      "evidence": [],
+      "limit": "No equivale a batería E2E completa, vigencia de OAPGT o apertura de procesos. La interfaz Radar ya está publicada, pero el feed aún no trae la clasificación de Olías."
+    },
+    {
+      "id": "LOG-20261213-RAD13-COBERTURA-EXPEDIENTE",
+      "at": "2026-12-13",
+      "taskIds": [
+        "RAD-13"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auditoría de expediente integrada como diagnóstico: 1.628 registros no navegacionales, 559 leídos, dos con campo de evidencia y ninguno con clave utilizable; cohortes y grupos reproducibles.",
+      "evidence": [],
+      "limit": "Cero grupos observables no demuestra ausencia de duplicados. Sin cambio de selección, datos, envíos ni Actions. Continúa PARCIAL."
+    },
+    {
+      "id": "LOG-20261213-E2E-C1-TIEMPOS-LIMITE",
+      "at": "2026-12-13",
+      "taskIds": [
+        "OPS-ACTIONS-QUOTA-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Procedencia, batería local y privacidad en verde en el run ordinario; el tramo Pages se canceló durante C1. El recorrido revisado conserva casos, modelos y comprobaciones, y termina en copia local y Pages desde Chromium en 47 y 92 segundos.",
+      "evidence": [],
+      "limit": "Comparación entre entornos distintos, no acredita duración de la próxima batería integral, ahorro facturado ni C2 en Pages. Cron, timeout, código del sitio y gasto adicional sin cambios."
+    },
+    {
+      "id": "LOG-20261213-RAD13-EL-VISO-PAREJA-REAL",
+      "at": "2026-12-13",
+      "taskIds": [
+        "RAD-13"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Vinculados para deduplicación los avisos BOE y BOP del expediente 2860/2026 de El Viso, sin fusionar registros. Históricos intactos; el acumulado real reproducido da dos claves utilizables y un grupo documental.",
+      "evidence": [],
+      "limit": "Dos registros con la misma clave, no dos convocatorias; la prueba operativa es local. No abre plazo ni modifica el feed, el ledger o los envíos."
+    },
+    {
+      "id": "LOG-20261213-LP-T13-RECAP",
+      "at": "2026-12-13",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Ficha rápida La Puebla T13 enlazada e inventario de 61 temas contrastado por manifiesto y archivo; sin activar ni editar bancos.",
+      "evidence": [
+        "content/la-puebla/tema-13/ficha-rapida.json"
+      ],
+      "limit": "Cotejo focal, no certificación jurídica. Pendiente verificación en publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261213-LP-T14-T15-RECAP",
+      "at": "2026-12-13",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 15 tarjetas de La Puebla T14 y T15, con fuentes oficiales y navegación probada a 390/1280. Cobertura estructurada: 3/19.",
+      "evidence": [],
+      "limit": "Cotejo focal y verificación local; no acredita publicación en Pages ni certificación integral. Bancos intactos."
+    },
+    {
+      "id": "LOG-20261213-LP-T16-T18-RECAP",
+      "at": "2026-12-13",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 16 tarjetas de La Puebla T16–T18 en temario para el segundo ejercicio: Edge/IE, Word/Writer y Excel/Calc. Seis fichas estructuradas de 19.",
+      "evidence": [],
+      "limit": "Cotejo focal con documentación oficial. Exportación y navegador en local; falta verificación de Pages. Bancos sin cambios."
+    },
+    {
+      "id": "LOG-20261213-LP-T02-T04-T19-RECAP",
+      "at": "2026-12-13",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 24 tarjetas de La Puebla sobre procedimiento, recursos y hardware/periféricos. Diez de 19 temas con ficha estructurada; bancos sin cambios.",
+      "evidence": [],
+      "limit": "Cotejo focal y prueba local. Falta publicación y verificación real en Pages; no certificación jurídica integral."
+    },
+    {
+      "id": "LOG-20261213-LP-T05-T07-RECAP",
+      "at": "2026-12-13",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 20 tarjetas de La Puebla sobre régimen local, empleo público CLM y prevención. Trece de 19 temas con ficha estructurada; bancos sin cambios.",
+      "evidence": [],
+      "limit": "Cotejo focal y prueba local. Falta publicación y verificación real en Pages; no certificación jurídica integral."
+    },
+    {
+      "id": "LOG-20261213-LP-T08-T09-RECAP",
+      "at": "2026-12-13",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 14 tarjetas de La Puebla sobre igualdad y datos, aplicables al supuesto LP-P2-M04. Quince de 19 temas con ficha estructurada; bancos sin cambios.",
+      "evidence": [],
+      "limit": "Cotejo focal y prueba local. Falta publicación y verificación real en Pages; no certificación jurídica integral."
+    },
+    {
+      "id": "LOG-20261213-LP-T01-T10-T12-RECAP",
+      "at": "2026-12-13",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 24 tarjetas de Constitución y fiscalidad, completando localmente las 19 fichas de La Puebla (120 tarjetas). Los 19 bancos se conservan.",
+      "evidence": [],
+      "limit": "Cotejo focal y prueba local. Falta publicación y verificación real en Pages; no certificación jurídica integral."
+    },
+    {
+      "id": "LOG-20261213-LP-T11-RECARGO-REDUCIDO",
+      "at": "2026-12-13",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Precisado en La Puebla T11 el pago del principal pendiente y del recargo del 10 % en el plazo de apremio. Clave, opciones y modelos intactos.",
+      "evidence": [],
+      "limit": "Cotejo de arts. 28 y 62.5 LGT y prueba focal; pendiente Pages. No cambia el estado del plan."
+    },
+    {
+      "id": "LOG-20261213-DIP-C2-T01-T04-RECAP",
+      "at": "2026-12-13",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas cuatro fichas de Diputación Auxiliar C2: 27 tarjetas de Constitución, procedimiento y recursos, con 24 enlaces BOE comprobados. T06 no se activa.",
+      "evidence": [],
+      "limit": "Cotejo focal, exportación y comprobación Chromium local; sin publicación ni certificación integral."
+    },
+    {
+      "id": "LOG-20261213-DIP-C2-T05-T07-T08-RECAP",
+      "at": "2026-12-13",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 20 tarjetas de régimen local, empleo autonómico y prevención en Diputación C2 T05/T07/T08; siete fichas en origen. T06 no se activa.",
+      "evidence": [],
+      "limit": "Cotejo de 19 enlaces oficiales, exportación y comprobación Chromium local; sin publicación ni certificación integral."
+    },
+    {
+      "id": "LOG-20261213-RAD-RUN-NOCHE-49156342866",
+      "at": "2026-12-13",
+      "taskIds": [
+        "RAD-12",
+        "RAD-13"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Ciclo de Radar en verde: verificados cambios de cobertura, identidad de El Viso y clasificación de Olías sobre el feed privado exacto. Cero altas y cero envíos.",
+      "evidence": [],
+      "limit": "209 fuentes únicas, 14 en ERROR; 0/0 lecturas de bases en el ciclo. SERMAS no reintentado y falta verificar la clasificación en Pages."
+    },
+    {
+      "id": "LOG-20261213-DIP-C2-T09-T10-RECAP",
+      "at": "2026-12-13",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 14 tarjetas de igualdad y protección de datos en Diputación C2 T09–T10; nueve fichas con 61 tarjetas en origen. T06 no se activa.",
+      "evidence": [],
+      "limit": "Cotejo de 14 enlaces oficiales, exportación y comprobación Chromium local; sin publicación ni certificación integral."
+    },
+    {
+      "id": "LOG-20261213-DIP-C2-T11-T13-RECAP",
+      "at": "2026-12-13",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 20 tarjetas de fiscalidad local en Diputación C2 T11–T13 y armonizado el requisito del 10 % en el manual T12. Doce fichas y 81 tarjetas en origen; bancos intactos.",
+      "evidence": [],
+      "limit": "Cotejo de 25 enlaces oficiales, exportación y comprobación Chromium local; sin publicación ni certificación integral."
+    },
+    {
+      "id": "LOG-20261214-DIP-C2-T14-T16-RECAP",
+      "at": "2026-12-14",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 25 tarjetas en Diputación C2 T14–T16; 15 fichas y 106 tarjetas en origen con manuales y bancos intactos.",
+      "evidence": [],
+      "limit": "Cotejo focal, exportación y comprobación Chromium local; sin publicación ni certificación integral."
+    },
+    {
+      "id": "LOG-20261214-DIP-C2-T17-T20-RECAP",
+      "at": "2026-12-14",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 26 tarjetas C2 T17–T20. En origen están las 19 fichas de temas habilitados (132 tarjetas); T06 sigue excluido y los bancos no cambian.",
+      "evidence": [],
+      "limit": "Cotejo documental de 25 fuentes, exportación y comprobación Chromium local; no acredita Pages ni pruebas de los equipos o programas reales."
+    },
+    {
+      "id": "LOG-20261214-OLIAS-T02-T04-RECAP",
+      "at": "2026-12-14",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 18 tarjetas de organización local/hacienda, empleo y prevención e igualdad AGE en Olías T02–T04. Cuatro fichas estructuradas en origen (24 tarjetas); manuales y bancos no cambian.",
+      "evidence": [],
+      "limit": "Cotejo focal, exportación y comprobación Chromium local; no acredita publicación, certificación integral ni novedades de la convocatoria."
+    },
+    {
+      "id": "LOG-20261214-OLIAS-T06-RECAP",
+      "at": "2026-12-14",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integrada ficha Olías T06 con seis tarjetas de evacuación y cargas; cinco fichas estructuradas y 30 tarjetas en origen. Banco intacto.",
+      "evidence": [],
+      "limit": "Cotejo focal, exportación y comprobación Chromium local; no acredita publicación ni protocolos o certificación integral."
+    },
+    {
+      "id": "LOG-20261214-OLIAS-T05-T07-RECAP",
+      "at": "2026-12-14",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 12 tarjetas de organización municipal y atención a la ciudadanía en Olías T05/T07; 7/22 fichas y 42 tarjetas en origen, bancos intactos.",
+      "evidence": [],
+      "limit": "Cotejo focal, exportación y comprobación Chromium local; no acredita publicación, vigencia de cada delegación ni certificación integral."
+    },
+    {
+      "id": "LOG-20261214-OLIAS-T08-T10-RECAP",
+      "at": "2026-12-14",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas diez tarjetas de recepción, custodia, apertura y cierre en Olías T08/T10. Cobertura de fichas estructuradas 9/22 (52 tarjetas), bancos intactos.",
+      "evidence": [],
+      "limit": "Cotejo focal, exportación y comprobación Chromium local; no acredita publicación ni protocolos internos concretos."
+    },
+    {
+      "id": "LOG-20261214-OLIAS-T09-T11-T12-RECAP",
+      "at": "2026-12-14",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 15 tarjetas de correspondencia, reprografía y salas en Olías T09/T11/T12; 12/22 fichas y 67 tarjetas en origen, bancos intactos.",
+      "evidence": [],
+      "limit": "Cotejo focal, exportación y comprobación Chromium local; no acredita publicación, tarifas fijas ni protocolos de un centro."
+    },
+    {
+      "id": "LOG-20261214-OLIAS-T13-T14-RECAP",
+      "at": "2026-12-14",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas diez tarjetas de callejero y mecánica en Olías T13/T14. Cobertura de fichas estructuradas 14/22 (77 tarjetas), bancos intactos.",
+      "evidence": [],
+      "limit": "Cotejo focal, exportación y comprobación Chromium local; no acredita publicación, portales actuales ni certificación integral."
+    },
+    {
+      "id": "LOG-20261214-OLIAS-T15-T18-RECAP",
+      "at": "2026-12-14",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 16 tarjetas de instalaciones y carpintería en Olías T15–T18; 18/22 fichas y 93 tarjetas en origen, bancos intactos.",
+      "evidence": [],
+      "limit": "Cotejo focal, exportación y comprobación Chromium local; no acredita publicación, protocolos internos ni habilitación."
+    },
+    {
+      "id": "LOG-20261214-OLIAS-T19-T22-RECAP",
+      "at": "2026-12-14",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas 20 tarjetas de Olías T19–T22; 22/22 fichas y 113 tarjetas en origen, bancos intactos.",
+      "evidence": [],
+      "limit": "Cotejo focal, exportación y comprobación Chromium local; no acredita publicación, cobertura integral de cultura general ni habilitación."
+    },
+    {
+      "id": "LOG-20261214-RECAP-LOTE-PARIDAD",
+      "at": "2026-12-14",
+      "taskIds": [
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Prueba conjunta: 60 fichas, 365 tarjetas, paridad de bytes y 7 rutas en Chromium a 390 y 1280 px.",
+      "evidence": [],
+      "limit": "Control de exportación local; no acredita publicación en Pages ni certificación jurídica. No se repiten ni alteran fichas o bancos."
+    },
+    {
+      "id": "LOG-20261214-CASARRUBIOS-ARCHIVE-KEYS",
+      "at": "2026-12-14",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Indexadas las tres plantillas definitivas oficiales del proceso histórico de Casarrubios, BOE-A-2025-21489; sin cuadernillos ni importación.",
+      "evidence": [
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21489"
+      ],
+      "limit": "Control de tres enlaces municipales a PDF y sus acuerdos; no se ha verificado un cuadernillo íntegro ni autorizado corrector, banco, publicación o aviso de nueva inscripción."
+    },
+    {
+      "id": "LOG-20261214-OLIAS-PUBLICACION-GATE",
+      "at": "2026-12-14",
+      "taskIds": [
+        "OPS-ACTIONS-QUOTA-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Regresión de publicación reproducida y corregida: de la aserción obsoleta de una ficha a validar las 22 sin debilitar T01.",
+      "evidence": [],
+      "limit": "Verificación local; faltan corrida ordinaria, salud y Pages."
+    },
+    {
+      "id": "LOG-20261214-JCCM-DOCM238",
+      "at": "2026-12-14",
+      "taskIds": [
+        "RAD-JCCM-2026",
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Convocatoria de turno libre cotejada con anexos funcionario y laboral, tasas y fechas; no equivale a inscripción.",
+      "evidence": [],
+      "limit": "Evidencia en origen; no modifica ni publica catálogo ni Radar."
+    },
+    {
+      "id": "LOG-20261214-E2E-ORDINARIO-C1-C2",
+      "at": "2026-12-14",
+      "taskIds": [
+        "OPS-ACTIONS-QUOTA-01",
+        "STUDY-DIP-FINAL-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "E2E ordinario completo en 578 segundos con prueba C1/C2 y privacidad, sin relanzar.",
+      "evidence": [],
+      "limit": "El E2E online correspondía al sitio anteriormente publicado; no acredita el último lote ni la factura."
+    },
+    {
+      "id": "LOG-20261214-JCCM-DOCM238-CATALOGO",
+      "at": "2026-12-14",
+      "taskIds": [
+        "RAD-JCCM-2026",
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Cinco convocatorias DOCM 238 añadidas como registros de turno libre distintos de las OEP, con calendario y tasas oficiales.",
+      "evidence": [
+        "data/convocatorias.json"
+      ],
+      "limit": "Paridad de exportación local; pendiente publicación ordinaria. No equivale a inscripción, a aviso de Radar ni a plazas en Toledo."
+    },
+    {
+      "id": "LOG-20261214-JCCM-TRONCO-COMUN",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Visor con dos epígrafes idénticos y seis parcialmente comunes; separa los bloques exclusivos y ofrece enlaces reutilizados.",
+      "evidence": [
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Cotejo de epígrafes y validación local; no acredita Pages, cobertura jurídica integral ni banco nuevo."
+    },
+    {
+      "id": "LOG-20261214-JCCM-PERSONAL-COMUN",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Seis casos de personal compartidos entre Auxiliar T8 e Informática T6, con ocho anclas BOE y extensión focal en matrices.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "data/matriz-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Comprobación estructural y ocho anclas oficiales. No se acredita cobertura completa, activación de banco ni publicación en Pages."
+    },
+    {
+      "id": "LOG-20261214-JCCM-IGUALDAD-COMUN",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Ruta única de igualdad con seis casos cotejados y enlaces a las dos leyes y al manual existente.",
+      "evidence": [
+        "content/jccm-2026/igualdad-comun.html",
+        "content/jccm-2026/programas.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "data/matriz-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Comprobación estructural y navegador en copia local; no acredita cobertura integral, activación de banco ni publicación en Pages."
+    },
+    {
+      "id": "LOG-20261214-JCCM-PRESUPUESTO-COMUN",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integrados seis casos de presupuesto autonómico en un itinerario con tres comunes y diferencias Auxiliar e Informática, con ocho artículos BOE cotejados.",
+      "evidence": [
+        "content/jccm-2026/presupuesto-comun.html",
+        "content/jccm-2026/programas.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "data/matriz-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Node y Chromium en copia local; sin cobertura integral, banco, publicación verificada ni Actions manuales."
+    },
+    {
+      "id": "LOG-20261214-JCCM-PARTICIPACION-INFORMATICA",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Cinco casos sobre las disposiciones generales de la Ley 8/2019 para Informática T9, con referencias a los cuatro artículos y sin duplicar transparencia.",
+      "evidence": [
+        "content/jccm-2026/participacion-informatica.html",
+        "content/jccm-2026/programas.html",
+        "data/matriz-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Node y Chromium en copia local; sin banco, cobertura total de T9, publicación verificada o Actions manuales."
+    },
+    {
+      "id": "LOG-20261214-JCCM-TRES-ITINERARIOS",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Incorporado Administrativo C1 con 36 epígrafes cotejados, 10 comunes C1 idénticos y seis cruces de ofimática con Auxiliar. Visor y formatos verificados.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "data/programa-jccm-administrativo-c1-2025-2026.json",
+        "data/matriz-jccm-administrativo-c1-2025-2026.json"
+      ],
+      "limit": "Copia local: no acredita Pages, bancos completos, cobertura editorial ni compatibilidad horaria."
+    },
+    {
+      "id": "LOG-20261214-JCCM-TRES-EXAMENES-ORDINARIOS",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-EXAM-ARCHIVE-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Cotejadas tres parejas oficiales ordinarias de 2025 y enlazadas en el visor con formato histórico diferenciado.",
+      "evidence": [
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Enlaces y metadatos; sin banco activo, cobertura integral o Pages verificado."
+    },
+    {
+      "id": "LOG-20261214-JCCM-DIAGNOSTICO-INFORMATICA",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Doce casos diagnósticos de Informática C1 en cuatro bloques con repaso orientado por fallos.",
+      "evidence": [
+        "content/jccm-2026/diagnostico-informatica.html",
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Node y Chromium en copia local; sin simulacro oficial ni Pages verificado."
+    },
+    {
+      "id": "LOG-20261214-JCCM-PRUEBA-LOTE",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Preparada y probada verificación de nueve blobs del lote JCCM y sus recorridos a dos anchos, con contraprueba de alteración.",
+      "evidence": [],
+      "limit": "Copia local de Pages anterior superpuesta con los nueve recursos exactos; no es publicación ni prueba de todo el export."
+    },
+    {
+      "id": "LOG-20261214-JCCM-PORTADA-CONVOCATORIA",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Portada alineada con convocatoria DOCM 238 y las tres vías JCCM, con SESCAM separado.",
+      "evidence": [
+        "content/jccm-2026/index.html"
+      ],
+      "limit": "Validación local y contraste de anuncio; pendiente publicación, sin afirmar inscripción ni calendario de examen."
+    },
+    {
+      "id": "LOG-20261214-JCCM-RUBRICA-C1",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Implementada y probada rúbrica común de los dos C1 JCCM con umbrales exactos y reservas.",
+      "evidence": [],
+      "limit": "Módulo privado y unitario: sin simulacro activo, méritos, corte colectivo ni cambios en publicaciones."
+    },
+    {
+      "id": "LOG-20261214-JCCM-RUBRICA-C2",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Implementada y probada rúbrica Auxiliar C2 reutilizando penalización y reservas de C1, con límites exactos.",
+      "evidence": [],
+      "limit": "Node local y contraprueba; sin banco activo, méritos, corte colectivo ni cambios en publicaciones."
+    },
+    {
+      "id": "LOG-20261214-JCCM-SUPUESTO-ADMINISTRATIVO-01",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Primer supuesto original Administrativo C1 de procedimiento y revisión, con diez preguntas y dos reservas.",
+      "evidence": [
+        "content/jccm-2026/administrativo-c1-supuesto-01.html",
+        "content/jccm-2026/index.html"
+      ],
+      "limit": "Node y Chromium en servidor local; no es simulacro, cobertura completa, banco activo ni publicación."
+    },
+    {
+      "id": "LOG-20261214-RADAR-49411252070-BOP5735",
+      "at": "2026-12-14",
+      "taskIds": [
+        "RAD-12"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Ciclo de Radar guardado y corregido el extractor tras cotejar la regla 4.1 del BOP de Añover de Tajo.",
+      "evidence": [],
+      "limit": "Parche local probado sobre documento oficial; aún no acredita efecto en el feed ni apertura de solicitudes."
+    },
+    {
+      "id": "LOG-20261215-RADAR-RELECTURA-BOP5735",
+      "at": "2026-12-15",
+      "taskIds": [
+        "RAD-12"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Habilitada y probada una única relectura ordinaria para corregir el plazo relativo de un anuncio de Añover ya guardado.",
+      "evidence": [],
+      "limit": "Pruebas locales; sigue sin acreditarse nuevo rastreo, apertura por BOE ni cambio en Pages."
+    },
+    {
+      "id": "LOG-20261215-JCCM-ADMIN-C1-SUPUESTO-02",
+      "at": "2026-12-15",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Segundo caso original de Administrativo C1: contratación, con diez preguntas y dos reservas explicadas.",
+      "evidence": [
+        "content/jccm-2026/administrativo-c1-supuesto-02.html",
+        "content/jccm-2026/index.html"
+      ],
+      "limit": "Original didáctico probado localmente; no es banco, simulacro completo ni publicación acreditada."
+    },
+    {
+      "id": "LOG-20261215-JCCM-INFORMATICA-C1-SUPUESTO-01",
+      "at": "2026-12-15",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Primer supuesto original de Informática C1: modelo relacional y SQL, 10 preguntas y 2 reservas explicadas.",
+      "evidence": [
+        "content/jccm-2026/informatica-c1-supuesto-01.html",
+        "content/jccm-2026/index.html"
+      ],
+      "limit": "Original didáctico probado localmente; no es banco, simulacro completo ni publicación acreditada."
+    },
+    {
+      "id": "LOG-20261215-JCCM-INFORMATICA-C1-SUPUESTO-02",
+      "at": "2026-12-15",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Segundo supuesto original de Informática C1: semántica HTTP, 10 preguntas y 2 reservas explicadas.",
+      "evidence": [
+        "content/jccm-2026/informatica-c1-supuesto-02.html",
+        "content/jccm-2026/index.html"
+      ],
+      "limit": "Original didáctico probado localmente; no es banco, simulacro completo ni publicación acreditada."
+    },
+    {
+      "id": "LOG-20261215-JCCM-AUX-C2-EXCEL-2019-01",
+      "at": "2026-12-15",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Práctica focal de Auxiliar C2: diez preguntas explicadas de Excel 2019 sobre una tabla de gastos.",
+      "evidence": [
+        "content/jccm-2026/auxiliar-c2-excel-2019-01.html",
+        "content/jccm-2026/index.html"
+      ],
+      "limit": "Cotejo documental, aritmético y de navegador; no se ejecutó Microsoft Excel, no es simulacro ni publicación acreditada."
+    },
+    {
+      "id": "LOG-20261215-JCCM-CINCO-PRACTICAS-EXPORT",
+      "at": "2026-12-15",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Exportación local conserva cinco prácticas nuevas enlazadas e idénticas al origen, con 50 preguntas ordinarias y 8 reservas didácticas.",
+      "evidence": [],
+      "limit": "Es un ensayo local y no acredita Pages, salud ni paridad de Radar."
+    },
+    {
+      "id": "LOG-20261215-JCCM-GUIA-INSCRIPCION",
+      "at": "2026-12-15",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Preparada una guía con accesos oficiales a los tres procesos de JCCM, tasas, número de registro y justificante 046.",
+      "evidence": [
+        "content/jccm-2026/inscripcion-turno-libre-2026.html",
+        "content/jccm-2026/index.html"
+      ],
+      "limit": "Información verificada en DOCM y portal; no hay solicitud, pago ni publicación de la guía acreditada."
+    },
+    {
+      "id": "LOG-20261215-RADAR-YUNCLER-TABLON",
+      "at": "2026-12-15",
+      "taskIds": [
+        "RAD-12"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Yuncler pasa al tablón institucional que respondió: conserva ID, presupuesto y estado histórico.",
+      "evidence": [],
+      "limit": "Validación local del HTML; no acredita el próximo resultado en GitHub ni cobertura total."
+    },
+    {
+      "id": "LOG-20261215-ACTIONS-MINUTOS",
+      "at": "2026-12-15",
+      "taskIds": [
+        "OPS-ACTIONS-QUOTA-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Consumo operativo privado conciliado: 303 minutos estimados en 68 ejecuciones de diciembre; dos rastreos recientes más lentos.",
+      "evidence": [],
+      "limit": "No equivale a facturación o saldo. Esperar siguiente ciclo natural; no modificar workflow ni frecuencia."
+    },
+    {
+      "id": "LOG-20261215-CASARRUBIOS-ACCESS-T41",
+      "at": "2026-12-15",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Añadida práctica focal de Access con ocho preguntas resueltas desde el mapa del tema 41 de Casarrubios.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-41/access-practica.html",
+        "content/casarrubios-auxiliar-c2/index.html"
+      ],
+      "limit": "Cotejo documental, de datos y navegador. No es manual completo ni cambia convocatoria, simulacro o calendario."
+    },
+    {
+      "id": "LOG-20261215-JCCM-UE-COMUN",
+      "at": "2026-12-15",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Ocho preguntas originales de Unión Europea del tema 1 compartido por Administrativo e Informática C1, con enlace en portada, corrección y referencias al TUE y TFUE.",
+      "evidence": [
+        "content/jccm-2026/union-europea-comun.html",
+        "content/jccm-2026/index.html"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS. Repaso focal sin banco ni examen completo; pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261215-JCCM-SEGUIMIENTO-TRES",
+      "at": "2026-12-15",
+      "taskIds": [
+        "RAD-JCCM-2026",
+        "RAD-07"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Corregida la referencia obsoleta al seguimiento de dos cuerpos. Web Alert incluye los tres procesos de turno libre por separado, con prioridad para anuncios oficiales accionables.",
+      "evidence": [
+        "data/convocatorias.json"
+      ],
+      "limit": "No acredita listas, fechas de examen ni una próxima entrega real. La verificación en publicación ordinaria sigue pendiente."
+    },
+    {
+      "id": "LOG-20261215-CASARRUBIOS-PREVENCION-T37",
+      "at": "2026-12-15",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Adaptado el tema 37 de Casarrubios con ocho situaciones de prevención en oficina, pantallas y reconocimiento específico de las bases, desde el mapa de estudio.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-37/prevencion-puesto.html",
+        "content/casarrubios-auxiliar-c2/index.html"
+      ],
+      "limit": "Cotejo BOP y BOE, Node y Chromium 390/1280. No es manual completo ni cambia calendario, bancos o simulacros. Pendiente publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261215-RADAR-ONTIGOLA-RUTAS",
+      "at": "2026-12-15",
+      "taskIds": [
+        "RAD-12"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Ontígola: comprobadas y corregidas las rutas de navegación obsoletas de sede y bolsa sin tocar IDs de anuncios, origen ni presupuesto de páginas. Reproducción local del lector: 2 → 4 páginas oficiales leídas.",
+      "evidence": [],
+      "limit": "Pruebas locales. Quedan rutas fuera de la captura y falta confirmar el próximo ciclo ordinario; no se lanzó rastreo ni se emitieron avisos."
     }
   ],
   "decisions": [
@@ -7936,6 +8827,30 @@
       ],
       "state": "VIGENTE",
       "decision": "El usuario indica que ChatGPT cubre vigilancia de Radar, sedes, publicación y progreso, sin modificar GitHub ni lanzar Actions. Dot concentra desarrollo, integración y cierre técnico; no duplica ni reactiva vigilancias rutinarias. El maestro conserva hechos y aceptación. Integrar auditoría jurídica/editorial solo con ID de ítem o criterio, fuente primaria, alcance, cambio comprobable y resultado tras la prueba. GitHub Actions solo justificadas, por lotes y sin gasto adicional."
+    },
+    {
+      "id": "DEC-20261214-JCCM-SOLO-AUX-INFORMATICA",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01",
+        "RAD-JCCM-2026"
+      ],
+      "summary": "Iván elige preparar solo Auxiliar C2 e Informática C1 dentro de la convocatoria JCCM 2025–2026. No preparar Administrativo C1 JCCM ni ampliar a personal laboral. Se conserva el catálogo informativo y se mantienen Diputación C1, La Puebla, Casarrubios, Olías y vigilancia general.",
+      "evidence": [
+        "https://github.com/Ivannunezrodriguez/opoweb-dev/issues/53#issuecomment-7693512106"
+      ]
+    },
+    {
+      "id": "DEC-20261214-JCCM-TRES-ITINERARIOS",
+      "at": "2026-12-14",
+      "taskIds": [
+        "JCCM-2026-01",
+        "RAD-JCCM-2026"
+      ],
+      "summary": "Iván decide preparar Auxiliar C2, Administrativo C1 e Informática C1 de JCCM con un tronco común. Sustituye DEC-20261214-JCCM-SOLO-AUX-INFORMATICA. Mantiene Diputación C1 y La Puebla, sin nuevos gastos ni ampliación a laborales.",
+      "evidence": [
+        "https://github.com/Ivannunezrodriguez/opoweb-dev/issues/53#issuecomment-7702721366"
+      ]
     }
   ],
   "executionBoard": {
@@ -8100,5 +9015,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-13T05:57:29.000Z"
+  "updatedAtUtc": "2026-12-15T12:58:31.000Z"
 }

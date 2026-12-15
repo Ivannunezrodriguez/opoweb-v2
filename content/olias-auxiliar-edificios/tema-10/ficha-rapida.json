@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Olías · Auxiliar de Edificios e Instalaciones · Tema 10 · Apertura y cierre seguro de edificios",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/olias-auxiliar-edificios/tema-10/manual.md",
+  "source": {
+    "label": "TREBEP · Respeto e información",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a54"
+  },
+  "additionalSources": [
+    {
+      "label": "LPRL · Medidas de emergencia",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a20"
+    },
+    {
+      "label": "RD 486/1997 · Seguridad de vías y salidas",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#ani"
+    },
+    {
+      "label": "RGPD · Minimización y confidencialidad",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Apertura: verificar antes de atender",
+      "articles": "Procedimiento del centro; RD 486/1997, anexo I.A.10",
+      "fact": "Abre según las instrucciones autorizadas y confirma que se puede utilizar el centro con seguridad: accesos del público disponibles y vías de evacuación sin obstáculos.",
+      "trap": "Que la puerta principal pueda abrirse no acredita que el recorrido de evacuación esté libre."
+    },
+    {
+      "title": "Cierre: ocupación y servicios autorizados",
+      "articles": "Procedimiento del centro · Manual del tema",
+      "fact": "Verifica ocupación y servicios autorizados antes del cierre; registra y comunica las anomalías. No des por vacía una dependencia solo porque terminó el horario general.",
+      "trap": "Cerrar por fuera y mantener una salida segura desde dentro son cuestiones distintas."
+    },
+    {
+      "title": "Diferenciar control de entrada y salida de emergencia",
+      "articles": "RD 486/1997, anexo I.A.10",
+      "fact": "Controlar la entrada limita el acceso no autorizado; las salidas de emergencia deben quedar disponibles para evacuar de forma fácil e inmediata conforme a la norma.",
+      "trap": "No dejes una salida de emergencia inutilizable con el pretexto de reforzar el control de entrada."
+    },
+    {
+      "title": "Si queda personal en una zona",
+      "articles": "LPRL, art. 20; procedimiento del centro",
+      "fact": "Aplica el procedimiento de ocupación y verifica que se mantiene una vía de evacuación utilizable para las personas autorizadas. Si no está claro, informa al responsable antes de completar el cierre.",
+      "trap": "No presupongas que la presencia fuera del horario normal es ilícita ni cierres sin comprobar la situación."
+    },
+    {
+      "title": "Parte de cierre y minimización",
+      "articles": "RGPD, art. 5.1.c y f; procedimiento del centro",
+      "fact": "Anota los hechos necesarios sobre la incidencia y las actuaciones realizadas, y usa el canal previsto para entregarlos.",
+      "trap": "Un parte interno no debe reproducir datos ajenos a la incidencia ni detalles que no corresponda difundir."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo II. No reproduce instrucciones internas, credenciales ni horarios de centros concretos."
+}

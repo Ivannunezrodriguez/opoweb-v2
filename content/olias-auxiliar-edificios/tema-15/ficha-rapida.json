@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Olías · Auxiliar de Edificios e Instalaciones · Tema 15 · Electricidad básica y protecciones",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/olias-auxiliar-edificios/tema-15/manual.md",
+  "source": {
+    "label": "REBT · instalaciones de baja tensión",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099"
+  },
+  "additionalSources": [
+    {
+      "label": "RD 614/2001 · riesgo eléctrico",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881"
+    },
+    {
+      "label": "RD 486/1997 · lugares de trabajo",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Magnetotérmico, diferencial e ICP",
+      "articles": "REBT · ITC-BT-17, 24 y 25",
+      "fact": "El magnetotérmico protege frente a sobrecargas y cortocircuitos. El diferencial detecta un desequilibrio de corriente. El ICP limita la potencia demandada según la contratación.",
+      "trap": "Un diferencial no sustituye al magnetotérmico ni la toma de tierra. La ITC-BT-25 es de viviendas."
+    },
+    {
+      "title": "Mandos, avisos y alumbrado",
+      "articles": "REBT y manual del tema",
+      "fact": "El interruptor acciona desde un punto; la conmutación permite controlar un punto de luz desde ubicaciones distintas. Un pulsador de timbre normalmente da una orden momentánea. En fluorescencia convencional, reactancia y cebador cumplen funciones distintas.",
+      "trap": "No supongas que todos los equipos fluorescentes llevan cebador ni que el alumbrado de emergencia es un circuito de uso ordinario."
+    },
+    {
+      "title": "Emergencia y evacuación",
+      "articles": "REBT · ITC-BT-28, 3.1.1–3.1.3",
+      "fact": "En el ámbito de la ITC, el alumbrado de evacuación exige al menos una hora y 1 lux en el eje de los pasos principales. El alumbrado ambiente o antipánico tiene otros requisitos.",
+      "trap": "No traslades el dato de 1 lux a la iluminación de zonas de alto riesgo ni a cualquier edificio sin clasificar su uso."
+    },
+    {
+      "title": "Herramientas y límites de intervención",
+      "articles": "RD 614/2001, art. 4 y anexo II",
+      "fact": "Destornilladores, tijeras y alicates tienen funciones distintas. Como regla general, el trabajo en una instalación que conlleve riesgo eléctrico se realiza sin tensión, con las excepciones reglamentarias.",
+      "trap": "Una herramienta aislada no habilita a intervenir en el cuadro. Avisa al responsable y respeta la cualificación exigida."
+    }
+  ],
+  "editorialNote": "Repaso focal para el Anexo II. No sustituye la formación, las instrucciones del fabricante ni el protocolo del centro."
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Olías · Auxiliar de Edificios e Instalaciones · Tema 11 · Reprografía, fotocopias y encuadernación",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/olias-auxiliar-edificios/tema-11/manual.md",
+  "source": {
+    "label": "RD 1215/1997 · Equipos adecuados y mantenimiento",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-17824#a3"
+  },
+  "additionalSources": [
+    {
+      "label": "RD 1215/1997 · Uso y desbloqueo seguros",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-17824#anii"
+    },
+    {
+      "label": "LPRL · Formación preventiva",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a19"
+    },
+    {
+      "label": "RGPD · Principios del tratamiento",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    },
+    {
+      "label": "Microsoft · Impresión a doble cara",
+      "url": "https://support.microsoft.com/es-es/word/print-on-both-sides-of-the-paper-duplex-printing-in-word"
+    }
+  ],
+  "cards": [
+    {
+      "title": "ADF, escaneo y dúplex",
+      "articles": "Técnica de reprografía · Manual del tema",
+      "fact": "El alimentador automático introduce originales; escanear crea un archivo; imprimir a doble cara coloca contenido en ambas caras de la hoja de salida.",
+      "trap": "Que exista ADF o impresión dúplex no garantiza que el equipo capture ambos lados del original."
+    },
+    {
+      "title": "Copiar un lote con control",
+      "articles": "Técnica de reprografía · Manual del tema",
+      "fact": "Comprueba número de originales, orden, tamaño y modo de copia. Para una tirada larga, revisa una copia de prueba antes del lote.",
+      "trap": "Intercalar distingue juegos ordenados de paquetes con todas las copias de una sola página."
+    },
+    {
+      "title": "Atasco y resguardos",
+      "articles": "RD 1215/1997, anexo II.1.3, 1.4 y 1.14",
+      "fact": "Sigue las instrucciones del fabricante para incidencias de usuario. Para desbloqueo con peligro, se requiere parar o desconectar, controlar energías residuales y prevenir la puesta en marcha accidental, por personal habilitado según corresponda.",
+      "trap": "No uses el equipo sin protecciones ni fuerces piezas o zonas no destinadas a intervención de usuario."
+    },
+    {
+      "title": "Encuadernar sin dañar el original",
+      "articles": "Técnica de reprografía · Manual del tema",
+      "fact": "Verifica el orden y el margen; revisa la capacidad de perforación de la máquina y usa tandas adecuadas. Comprueba la primera tanda antes de continuar.",
+      "trap": "El grosor admisible de un lote de perforación no es necesariamente la capacidad final del sistema de encuadernación."
+    },
+    {
+      "title": "Documentos y bandejas",
+      "articles": "RGPD, art. 5.1.c y f",
+      "fact": "Recoge las copias al terminar, protege los originales y gestiona las pruebas o sobrantes por el procedimiento del centro.",
+      "trap": "No dejes datos personales en una bandeja compartida ni los lleves a un destino ajeno al trabajo."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo II. No modifica bancos ni reproduce procedimientos, tarifas o capacidades del centro."
+}

@@ -40,8 +40,8 @@ Para detener las actuaciones debe existir:
 | Recargo | Requisito | Intereses ejecutivos |
 |---|---|---|
 | Ejecutivo, 5 % | pago total antes de notificarse providencia | no |
-| Apremio reducido, 10 % | pago total dentro del plazo de la providencia | no |
-| Apremio ordinario, 20 % | cuando no procede alguno de los anteriores | sí |
+| Apremio reducido, 10 % | pago íntegro de la deuda pendiente y del propio recargo dentro del plazo del art. 62.5 LGT | no |
+| Apremio ordinario, 20 % | no se cumplen los requisitos ni del ejecutivo ni del reducido | sí |
 
 Los tres recargos son incompatibles entre sí.
 
@@ -165,10 +165,10 @@ La notificación informa además sobre:
 
 | Notificación | Límite |
 |---|---:|
-| Días 1–15 | Día 20 del mismo mes |
-| Días 16–último | Día 5 del mes siguiente |
+| Días 1–15 | Hasta el día 20 del mismo mes, o el inmediato hábil siguiente si es inhábil |
+| Días 16–último | Hasta el día 5 del mes siguiente, o el inmediato hábil siguiente si es inhábil |
 
-El pago total dentro de ese plazo permite aplicar el recargo reducido del 10 %.
+El [art. 62.5 LGT](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a62) fija el plazo. Para aplicar el recargo reducido del 10 %, el [art. 28.3 LGT](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a28) exige ingresar en ese plazo tanto la deuda pendiente íntegra como el propio recargo.
 
 ## 16. Artículo 168 LGT · ejecución de garantías
 
@@ -187,9 +187,9 @@ Puede optarse por otros bienes cuando:
 
 Recargo ejecutivo del 5 %, sin interés ejecutivo.
 
-### Pago en plazo de providencia
+### Pago del principal y del recargo en plazo de providencia
 
-Recargo reducido del 10 %, sin interés ejecutivo.
+Si se ingresan ambos importes en el plazo del art. 62.5 LGT, procede el recargo reducido del 10 %, sin intereses devengados desde el inicio del período ejecutivo.
 
 ### Recurso sin suspensión
 
