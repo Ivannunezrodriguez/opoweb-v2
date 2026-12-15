@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Olías · Auxiliar de Edificios e Instalaciones · Tema 6 · Emergencia, evacuación y cargas",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/olias-auxiliar-edificios/tema-06/manual.md",
+  "source": {
+    "label": "RD 486/1997 · Vías y salidas de evacuación",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#ani"
+  },
+  "additionalSources": [
+    {
+      "label": "LPRL · Medidas de emergencia",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a20"
+    },
+    {
+      "label": "LPRL · Riesgo grave e inminente",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a21"
+    },
+    {
+      "label": "RD 487/1997 · Evaluación y medidas sobre cargas",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8670#a3"
+    },
+    {
+      "label": "RD 487/1997 · Información y formación",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8670#a4"
+    },
+    {
+      "label": "LPRL · Obligaciones del trabajador",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a29"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Vías de evacuación expeditas",
+      "articles": "RD 486/1997, anexo I.A.10",
+      "fact": "Mantén libres las vías, salidas y accesos que conducen a ellas. La evacuación debe permitir llegar rápidamente y con seguridad al exterior o a una zona segura.",
+      "trap": "No uses temporalmente un pasillo de evacuación como almacén, aunque la salida final esté libre."
+    },
+    {
+      "title": "Puerta, señalización y alumbrado",
+      "articles": "RD 486/1997, anexo I.A.10",
+      "fact": "Las puertas específicamente de emergencia abren hacia el exterior, no serán correderas ni giratorias y deben poder abrirse fácil e inmediatamente desde el interior. Las rutas y salidas específicas se señalizan; las que necesiten iluminación cuentan con alumbrado de seguridad en caso de avería.",
+      "trap": "La regla específica sobre la puerta de emergencia no describe cualquier puerta interior del edificio."
+    },
+    {
+      "title": "Organización de emergencias",
+      "articles": "LPRL, art. 20",
+      "fact": "El empleador analiza las emergencias y organiza primeros auxilios, lucha contra incendios y evacuación. Designa personal suficiente y formado y prevé coordinación con servicios externos.",
+      "trap": "No basta con comprar equipos; hay que organizar y comprobar las medidas y tener en cuenta a las personas ajenas al centro."
+    },
+    {
+      "title": "Riesgo grave e inminente",
+      "articles": "LPRL, arts. 21 y 29",
+      "fact": "Cuando la actividad entraña un riesgo grave e inminente, el trabajador puede interrumpirla y abandonar el lugar si es necesario. Debe informar de inmediato de situaciones que razonablemente supongan un riesgo.",
+      "trap": "No esperes autorización para la interrupción individual en esos supuestos. Organizar la emergencia no autoriza a improvisar un rescate fuera de la propia formación."
+    },
+    {
+      "title": "Traslado de cargas: primero evitar, después evaluar",
+      "articles": "RD 487/1997, arts. 2–3",
+      "fact": "También son manipulación manual el empuje y la tracción si entrañan riesgo. Primero se intenta evitar la manipulación con medidas técnicas u organizativas. Si no puede evitarse, se evalúa y se reduce el riesgo con medios adecuados.",
+      "trap": "El RD no fija 25 kg como límite legal universal; también cuentan el agarre, postura, frecuencia y entorno."
+    },
+    {
+      "title": "Formación y datos sobre la carga",
+      "articles": "RD 487/1997, art. 4 y anexo",
+      "fact": "La información y formación incluye cómo manipular la carga y los riesgos. Si es posible, se informa con precisión del peso y, si el peso se reparte desigualmente, del centro de gravedad o el lado más pesado.",
+      "trap": "Conocer el peso no sustituye la evaluación ni implica que manipular la carga a mano sea la mejor opción."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo II. No reproduce protocolos de centros concretos ni sustituye la formación práctica."
+}

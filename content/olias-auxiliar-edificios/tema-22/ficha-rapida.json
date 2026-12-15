@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Olías · Auxiliar de Edificios e Instalaciones · Tema 22 · Cultura general y ofimática básica",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/olias-auxiliar-edificios/tema-22/manual.md",
+  "source": {
+    "label": "Constitución · organización territorial",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137"
+  },
+  "additionalSources": [
+    {
+      "label": "LibreOffice · referencias relativas y absolutas",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/guide/relativ_absolut_ref.html"
+    },
+    {
+      "label": "RGPD · principios de tratamiento",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Orden de operaciones",
+      "articles": "Aritmética básica · Manual del tema",
+      "fact": "Primero se resuelven los paréntesis. Multiplicaciones y divisiones preceden a sumas y restas; operaciones del mismo nivel se hacen de izquierda a derecha.",
+      "trap": "2 + 3 × 4 es 14, no 20."
+    },
+    {
+      "title": "Por qué, porque y porqué",
+      "articles": "RAE · Diccionario panhispánico de dudas",
+      "fact": "Por qué introduce preguntas directas o indirectas; porque introduce una causa; el porqué es el motivo. Por que también puede aparecer cuando coinciden la preposición por y la conjunción que.",
+      "trap": "«No consta por qué falló» lleva tilde aunque no haya signos de interrogación."
+    },
+    {
+      "title": "Geografía y organización territorial",
+      "articles": "Constitución, art. 137; manual del tema",
+      "fact": "Olías del Rey pertenece a la provincia de Toledo, en Castilla-La Mancha. La Constitución distingue municipios, provincias y comunidades autónomas en la organización territorial.",
+      "trap": "Municipio, provincia y comunidad autónoma no designan la misma unidad."
+    },
+    {
+      "title": "Hoja de cálculo: copiar referencias",
+      "articles": "LibreOffice Calc · referencias",
+      "fact": "A1 es relativa; $A$1 conserva columna y fila al copiar la fórmula. En $A1 se fija la columna; en A$1, la fila.",
+      "trap": "Una referencia fija no impide que la fórmula se recalcule si cambia el contenido de la celda."
+    },
+    {
+      "title": "Documentos, PDF y correo",
+      "articles": "Ofimática básica; RGPD, art. 5.1.c y f",
+      "fact": "Conserva el original editable si deberá modificarse. Al enviar una copia, verifica destinatario, archivo y permisos o datos que incorpora.",
+      "trap": "PDF no significa que el documento carezca de datos personales, comentarios o contenido no destinado al receptor."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo II. No agota el epígrafe ni sustituye el manual, las instrucciones del equipo o el procedimiento del centro."
+}

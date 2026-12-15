@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "La Puebla de Montalbán · Auxiliar C2 · Tema 16 · Edge e Internet Explorer",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/la-puebla/tema-16/manual.md",
+  "source": {
+    "label": "Microsoft · Atajos de Edge",
+    "url": "https://support.microsoft.com/es-es/edge/keyboard-shortcuts-in-microsoft-edge"
+  },
+  "additionalSources": [
+    {
+      "label": "Microsoft · Exploración InPrivate",
+      "url": "https://support.microsoft.com/es-es/edge/browse-inprivate-in-microsoft-edge"
+    },
+    {
+      "label": "Microsoft · Historial y datos",
+      "url": "https://support.microsoft.com/es-es/edge/view-and-delete-browser-history-in-microsoft-edge"
+    },
+    {
+      "label": "Microsoft Learn · Ciclo de vida y modo IE",
+      "url": "https://learn.microsoft.com/es-es/lifecycle/faq/internet-explorer-microsoft-edge"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Atajos por tarea",
+      "articles": "Microsoft · Atajos de Edge",
+      "fact": "Ctrl + L lleva a la barra de direcciones, Ctrl + T abre una pestaña, Ctrl + J abre descargas y Ctrl + H abre el historial.",
+      "trap": "Ctrl + Mayús + T recupera la última pestaña cerrada; no abre una ventana InPrivate."
+    },
+    {
+      "title": "Favoritos y descargas",
+      "articles": "Microsoft · Atajos de Edge e InPrivate",
+      "fact": "Ctrl + D agrega la página actual a favoritos. Borrar el historial de descargas quita la lista del navegador, no los archivos guardados en el equipo.",
+      "trap": "Un favorito es una referencia al sitio, no una copia de la página disponible sin conexión."
+    },
+    {
+      "title": "Qué borra InPrivate",
+      "articles": "Microsoft · Exploración InPrivate",
+      "fact": "Al cerrar todas las ventanas InPrivate se eliminan el historial de exploración y otros datos locales de esa sesión, como cookies y datos de sitios. Los archivos descargados y los favoritos guardados permanecen.",
+      "trap": "Cerrar una sola pestaña no finaliza todas las sesiones InPrivate. No es un sistema de anonimato ante el centro de trabajo, el proveedor de Internet o el sitio web."
+    },
+    {
+      "title": "Cookies y caché se borran por separado",
+      "articles": "Microsoft · Historial y datos",
+      "fact": "En el borrado se eligen el intervalo y las categorías. Las cookies son datos de sitio y su borrado puede cerrar sesiones; las imágenes y archivos en caché son otra categoría.",
+      "trap": "Borrar caché no equivale automáticamente a borrar historial, contraseñas y cookies."
+    },
+    {
+      "title": "Internet Explorer frente a modo IE",
+      "articles": "Microsoft Learn · Ciclo de vida y modo IE",
+      "fact": "La aplicación independiente IE11 se retiró en las versiones afectadas de Windows. El modo IE de Edge sirve para compatibilidad con sitios heredados y Microsoft indica soporte al menos hasta 2029 en sistemas compatibles.",
+      "trap": "2029 no es una fecha anunciada de fin de soporte. Modo IE es una función de Edge, no reinstalar el navegador Internet Explorer."
+    }
+  ],
+  "editorialNote": "El temario cita Internet Explorer. Se distingue su papel histórico del modo de compatibilidad vigente."
+}

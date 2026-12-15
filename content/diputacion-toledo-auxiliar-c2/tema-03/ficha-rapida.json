@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Diputación de Toledo · Auxiliar C2 · Tema 3 · Procedimiento común: garantías, especialidades y ejecución",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/diputacion-toledo-auxiliar-c2/tema-03/manual.md",
+  "source": {
+    "label": "BOE · Procedimiento común",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a53"
+  },
+  "additionalSources": [
+    {
+      "label": "BOE · Subsanación de solicitudes",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68"
+    },
+    {
+      "label": "BOE · Tramitación simplificada",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a96"
+    },
+    {
+      "label": "BOE · Inicio del sancionador",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a63"
+    },
+    {
+      "label": "BOE · Iniciación de responsabilidad patrimonial",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a67"
+    },
+    {
+      "label": "BOE · Informes en responsabilidad patrimonial",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a81"
+    },
+    {
+      "label": "BOE · Resolución en responsabilidad patrimonial",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a91"
+    },
+    {
+      "label": "BOE · Ejecución",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a97"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Derechos y posición del acusado",
+      "articles": "Ley 39/2015, art. 53.1 y 53.2",
+      "fact": "El interesado puede conocer el estado del procedimiento, acceder a documentos y obtener copia. En un sancionador, el presunto responsable tiene derecho a conocer la imputación y a la presunción de inexistencia de responsabilidad mientras no se demuestre lo contrario.",
+      "trap": "Que se notifiquen hechos y posibles sanciones no significa que la Administración ya haya probado la infracción."
+    },
+    {
+      "title": "Vías de inicio de oficio",
+      "articles": "Ley 39/2015, arts. 58–62",
+      "fact": "El acuerdo de iniciación de oficio puede responder a iniciativa propia, orden superior, petición razonada o denuncia. La denuncia expone hechos, pero no da por sí sola la condición de interesado.",
+      "trap": "Una denuncia no equivale al acuerdo de inicio ni el procedimiento se convierte en iniciado por el denunciante."
+    },
+    {
+      "title": "Solicitud incompleta o canal incorrecto",
+      "articles": "Ley 39/2015, art. 68.1–2 y 68.4",
+      "fact": "La subsanación de la solicitud se requiere por diez días; si no se atiende, cabe tener por desistida a la persona previa resolución. Si un obligado presenta en papel, debe corregir por vía electrónica.",
+      "trap": "En ese supuesto cuenta la fecha de subsanación electrónica, no la entrada en papel. Si aportar documentos tiene especial dificultad, la ampliación de hasta cinco días no rige en procedimientos selectivos ni de concurrencia competitiva."
+    },
+    {
+      "title": "Prueba y audiencia",
+      "articles": "Ley 39/2015, arts. 71, 77.2 y 82",
+      "fact": "El procedimiento se impulsa de oficio. Cuando se abre período ordinario de prueba, dura entre diez y treinta días; la audiencia, tras la instrucción y antes de redactar la propuesta, entre diez y quince días.",
+      "trap": "La audiencia se puede omitir si no constan ni se toman en cuenta otros hechos, alegaciones o pruebas que los aportados por el interesado."
+    },
+    {
+      "title": "Especialidades: sanción y responsabilidad",
+      "articles": "Ley 39/2015, arts. 63, 67, 81 y 91",
+      "fact": "El sancionador se inicia siempre de oficio y separa instrucción y resolución. En responsabilidad patrimonial, la reclamación está sujeta al plazo de un año, con regla específica para daños físicos o psíquicos; el informe al servicio causante es preceptivo.",
+      "trap": "En responsabilidad patrimonial, seis meses sin resolución notificada permiten entender desestimada la indemnización; no confundirlos con el año para reclamar."
+    },
+    {
+      "title": "Resolución y ejecución",
+      "articles": "Ley 39/2015, arts. 88, 90.3 y 97–100",
+      "fact": "La ejecución material que limite derechos exige una resolución previa que le sirva de fundamento y se debe notificar al interesado. La resolución sancionadora es ejecutiva cuando no cabe recurso ordinario en vía administrativa.",
+      "trap": "No uses la regla general de ejecutividad para dar por ejecutiva cualquier sanción recién notificada. En ejecución forzosa rige la proporcionalidad."
+    },
+    {
+      "title": "Simplificado: plazo y trámites",
+      "articles": "Ley 39/2015, art. 96.2–6",
+      "fact": "Salvo que reste menos para el ordinario, hay treinta días desde el siguiente a la notificación de la tramitación simplificada. Las alegaciones al inicio son cinco días; audiencia solo si la resolución será desfavorable.",
+      "trap": "Si hace falta un trámite ajeno al listado legal, se vuelve al ordinario. La oposición del interesado a la simplificación de oficio tiene una excepción en el supuesto sancionador del art. 96.5."
+    }
+  ],
+  "editorialNote": "Repaso focal para el segundo ejercicio. Consulta el manual para los supuestos y excepciones no incluidos."
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Diputación de Toledo · Auxiliar C2 · Tema 20 · Ordenador personal y periféricos",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/diputacion-toledo-auxiliar-c2/tema-20/manual.md",
+  "source": {
+    "label": "Microsoft Learn · Hardware de un PC de sobremesa",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/design/form-factors/desktop-pc"
+  },
+  "additionalSources": [
+    {
+      "label": "Microsoft Support · Procesador, RAM y almacenamiento",
+      "url": "https://support.microsoft.com/en-gb/windows/experience/compatibility/windows-11-system-requirements"
+    },
+    {
+      "label": "Microsoft Learn · Discos y volúmenes",
+      "url": "https://learn.microsoft.com/en-us/windows-server/storage/disk-management/overview-of-disk-management"
+    },
+    {
+      "label": "USB-IF · Conector USB Type-C",
+      "url": "https://www.usb.org/usb-type-cr-cable-and-connector-specification"
+    },
+    {
+      "label": "Microsoft · Lectura y grabación de CD/DVD",
+      "url": "https://support.microsoft.com/es-es/windows/apps/windowsmediaplayer/burn-and-rip-cds"
+    },
+    {
+      "label": "Microsoft · Escáneres",
+      "url": "https://support.microsoft.com/es-es/windows/hardware/printer/install-and-use-a-scanner-in-windows"
+    },
+    {
+      "label": "Microsoft · Impresoras en Windows",
+      "url": "https://support.microsoft.com/es-es/windows/hardware/printer/add-or-install-a-printer-in-windows"
+    }
+  ],
+  "cards": [
+    {
+      "title": "CPU, placa y alimentación",
+      "articles": "Microsoft Learn · Hardware de un PC de sobremesa",
+      "fact": "La CPU ejecuta instrucciones, la placa enlaza los componentes y la fuente entrega alimentación. La GPU procesa gráficos y puede estar integrada o en una tarjeta separada.",
+      "trap": "La RAM no ejecuta instrucciones por sí misma. Refrigerar y alimentar son funciones distintas."
+    },
+    {
+      "title": "RAM y almacenamiento externo",
+      "articles": "Microsoft Support · Procesador, RAM y almacenamiento",
+      "fact": "La RAM de uso general es volátil; HDD, SSD y memorias USB conservan datos sin alimentación. El HDD usa un medio magnético mecánico; el SSD y la memoria USB de uso común usan memoria flash.",
+      "trap": "Dos dispositivos pueden tener igual capacidad de almacenamiento y prestaciones distintas. Un SSD externo no pasa a ser RAM por ser rápido."
+    },
+    {
+      "title": "Disco, volumen y letra",
+      "articles": "Microsoft Learn · Administración de discos",
+      "fact": "El disco es un dispositivo de almacenamiento. Un volumen es una unidad lógica formateable. Windows puede asignarle una letra o un punto de montaje.",
+      "trap": "No deduzcas que C: y D: sean dos discos físicos: pueden ser volúmenes del mismo dispositivo."
+    },
+    {
+      "title": "USB-C no indica velocidad",
+      "articles": "USB-IF · Conectores y cables",
+      "fact": "USB-C identifica el tipo de conector reversible, no una velocidad concreta. Las prestaciones dependen del puerto, el cable y el periférico.",
+      "trap": "Dos conectores con la misma forma no garantizan la misma transferencia, carga o salida de vídeo."
+    },
+    {
+      "title": "Escáner e impresora",
+      "articles": "Microsoft · Escáneres",
+      "fact": "Escanear convierte un original físico en un archivo; imprimir lleva un documento digital a papel. El alimentador permite pasar hojas sueltas si el equipo lo admite, mientras que la cama plana recibe el original sobre el cristal.",
+      "trap": "La multifunción tiene entrada y salida. Digitalizar genera imagen o documento, no garantiza texto editable."
+    },
+    {
+      "title": "Lectura y grabación de soportes ópticos",
+      "articles": "Microsoft · Grabar y copiar CD",
+      "fact": "Un lector lee los formatos compatibles; para grabar necesitas una grabadora compatible y un medio grabable. R identifica un medio de grabación no regrabable; RW permite regrabación compatible.",
+      "trap": "Que una unidad lea DVD no significa que pueda grabarlo. Copiar pistas del disco al equipo y grabar un disco son operaciones en sentidos opuestos."
+    },
+    {
+      "title": "Impresora y escáner hacen tareas distintas",
+      "articles": "Microsoft · Impresoras y escáneres",
+      "fact": "La impresora produce una copia física; el escáner convierte el original en un archivo. Una multifunción combina funciones en un mismo equipo.",
+      "trap": "Poder imprimir no demuestra que el controlador, la alimentación de hojas o la ruta de guardado del escáner estén listos."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo XI para Diputación C2. No sustituye el manual ni modifica las preguntas puntuables."
+}

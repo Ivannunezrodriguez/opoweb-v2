@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Olías · Auxiliar de Edificios e Instalaciones · Tema 16 · Carpintería metálica y herrajes",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/olias-auxiliar-edificios/tema-16/manual.md",
+  "source": {
+    "label": "RD 1215/1997 · equipos de trabajo",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-17824"
+  },
+  "additionalSources": [
+    {
+      "label": "LPRL · prevención y equipos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+    },
+    {
+      "label": "RD 486/1997 · lugares de trabajo",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Hoja, marco y herrajes",
+      "articles": "Manual del tema · terminología técnica",
+      "fact": "La hoja es la parte móvil; el marco la recibe. Bisagras o pernios la sustentan y permiten el giro. Los puntos de contacto ayudan a describir un roce o desajuste.",
+      "trap": "Una puerta que roza no demuestra que la cerradura esté averiada."
+    },
+    {
+      "title": "Cerradura, cilindro y resbalón",
+      "articles": "Manual del tema · terminología técnica",
+      "fact": "La cerradura es el mecanismo de cierre; el bombín o cilindro es un componente accionado por la llave. El resbalón retiene la hoja al cerrar; el cerrojo o paletón cumple una función distinta.",
+      "trap": "Identificar una pieza no autoriza a sustituirla ni a modificar controles de acceso."
+    },
+    {
+      "title": "Conservación de mobiliario metálico",
+      "articles": "RD 1215/1997, art. 3 y anexo II",
+      "fact": "Revisa tornillería visible, estabilidad y deterioro superficial según las instrucciones. Comunica deformación, aristas peligrosas o pérdida de estabilidad y evita que se use el elemento si no es seguro.",
+      "trap": "No confundas limpieza y conservación con intervenciones estructurales o reparaciones de riesgo."
+    },
+    {
+      "title": "Puerta de evacuación o cortafuegos",
+      "articles": "RD 486/1997, anexo I.A.10; documentación del equipo",
+      "fact": "Mantén las salidas utilizables y comunica fallos de cierre o apertura por el cauce previsto.",
+      "trap": "No inmovilices una puerta cortafuegos con una cuña ni alteres su herraje por iniciativa propia."
+    }
+  ],
+  "editorialNote": "Repaso focal para el Anexo II. No sustituye la formación, las instrucciones del fabricante ni el protocolo del centro."
+}

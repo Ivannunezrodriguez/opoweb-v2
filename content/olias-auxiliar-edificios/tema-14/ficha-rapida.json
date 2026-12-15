@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Olías · Auxiliar de Edificios e Instalaciones · Tema 14 · Mecánica básica y herramientas",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/olias-auxiliar-edificios/tema-14/manual.md",
+  "source": {
+    "label": "RD 1215/1997 · Adecuación y mantenimiento",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-17824#a3"
+  },
+  "additionalSources": [
+    {
+      "label": "RD 1215/1997 · Utilización de equipos de trabajo",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-17824#anii"
+    },
+    {
+      "label": "LPRL · Principios de prevención",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15"
+    },
+    {
+      "label": "LPRL · Equipos de trabajo y protección",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a17"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Elegir la herramienta que ajusta",
+      "articles": "Técnica de taller · Manual del tema",
+      "fact": "La llave fija tiene abertura determinada, la inglesa se ajusta al tamaño y la Allen actúa sobre el hexágono interior. El destornillador se escoge por tipo y tamaño de huella.",
+      "trap": "Una llave que baila o una punta que no encaja aumenta el riesgo de resbalar y dañar la pieza."
+    },
+    {
+      "title": "Martillo, sierra y sujeción de la pieza",
+      "articles": "RD 1215/1997, anexo II; técnica de taller",
+      "fact": "Comprueba el estado del mango, cabeza y elemento de corte antes del uso. Usa apoyo o sujeción adecuada a la pieza y mantén la zona despejada.",
+      "trap": "No improvises un martillo con otra herramienta ni continúes con un mango flojo o una hoja dañada."
+    },
+    {
+      "title": "Taladro portátil y accesorio",
+      "articles": "RD 1215/1997, anexo II; técnica de taller",
+      "fact": "La broca se elige para el material y el equipo. Sigue sus instrucciones, fija la pieza y cambia accesorios con el equipo parado y sin posibilidad de arranque accidental.",
+      "trap": "No sujetes con la mano una pieza que requiere fijación, ni fuerces una broca o equipo incompatible."
+    },
+    {
+      "title": "Mantenimiento de usuario frente a reparación",
+      "articles": "RD 1215/1997, art. 3.5 y anexo II.1.14",
+      "fact": "Limpieza, inspección y conservación según instrucciones son distintas de una intervención peligrosa, que exige medidas de seguridad y personal capacitado.",
+      "trap": "Ante daño de cable, resguardo defectuoso o funcionamiento anómalo, deja de usar la herramienta y comunica la incidencia."
+    },
+    {
+      "title": "Prevenir antes de proteger individualmente",
+      "articles": "LPRL, arts. 15 y 17",
+      "fact": "Primero adopta medidas sobre el riesgo y prima la protección colectiva. Usa los equipos de protección individual indicados si el riesgo no puede evitarse o limitarse suficientemente por otros medios.",
+      "trap": "Un equipo de protección no vuelve aceptable una herramienta dañada ni permite retirar sus resguardos."
+    }
+  ],
+  "editorialNote": "Repaso focal del Anexo II. No sustituye las instrucciones del fabricante ni la formación de seguridad."
+}

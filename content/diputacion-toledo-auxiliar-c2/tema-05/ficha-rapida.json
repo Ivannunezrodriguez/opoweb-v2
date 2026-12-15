@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Diputación de Toledo · Auxiliar C2 · Tema 5 · Régimen local y Diputación de Toledo",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/diputacion-toledo-auxiliar-c2/tema-05/manual.md",
+  "source": {
+    "label": "BOE · Organización municipal",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a20"
+  },
+  "additionalSources": [
+    {
+      "label": "BOE · Servicios mínimos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a26"
+    },
+    {
+      "label": "BOE · Organización provincial",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a32"
+    },
+    {
+      "label": "BOE · Competencias provinciales",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a36"
+    },
+    {
+      "label": "BOE · Sesiones y acuerdos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a46"
+    },
+    {
+      "label": "BOE · Elección de alcalde",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#acientonoventayseis"
+    },
+    {
+      "label": "BOE · Elección de diputados provinciales",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#adoscientosseis"
+    },
+    {
+      "label": "BOP · Reglamento de Organización Administrativa",
+      "url": "https://www.diputoledo.es/archivos/transparencia/pdf/4e469-06-anuncio-bop-14-02-2024.pdf#page=2"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Órganos municipales",
+      "articles": "Ley 7/1985, arts. 20–23",
+      "fact": "Alcaldía, Tenencias de Alcaldía y Pleno existen en todos los ayuntamientos. La Junta de Gobierno Local existe en municipios de más de 5.000 habitantes y en los de menos cuando lo prevea el reglamento orgánico o lo acuerde el Pleno.",
+      "trap": "No conviertas el umbral de más de 5.000 en 5.000 exactos; consulta también cuándo proceden comisiones informativas."
+    },
+    {
+      "title": "Servicios mínimos",
+      "articles": "Ley 7/1985, art. 26",
+      "fact": "Alumbrado, cementerio, residuos, limpieza viaria, agua potable, alcantarillado, acceso a núcleos y pavimentación son mínimos en todos. Se añaden otros por tramos de más de 5.000, 20.000 y 50.000 habitantes.",
+      "trap": "La biblioteca pública se añade por encima de 5.000 habitantes. No es un servicio mínimo universal."
+    },
+    {
+      "title": "Órganos y competencia provincial",
+      "articles": "Ley 7/1985, arts. 32–36",
+      "fact": "Presidencia, Vicepresidencias, Junta de Gobierno y Pleno existen en todas las diputaciones. Entre sus competencias propias están la asistencia jurídica, económica y técnica a municipios y la coordinación de servicios municipales en los términos legales.",
+      "trap": "La provincia no sustituye con carácter general al municipio: la asistencia atiende especialmente a los de menor capacidad."
+    },
+    {
+      "title": "Presidencia y estructura de Toledo",
+      "articles": "Reglamento de Organización Administrativa provincial, arts. 1–2; Ley 7/1985, art. 34",
+      "fact": "La Presidencia dirige gobierno y administración, ejerce la jefatura superior del personal y representa a la Diputación; el Reglamento distribuye la gestión administrativa.",
+      "trap": "No confundas las áreas administrativas del Reglamento con órganos políticos necesarios ni con un organigrama de delegaciones de una legislatura."
+    },
+    {
+      "title": "Sesiones y mayorías",
+      "articles": "Ley 7/1985, arts. 46 y 47",
+      "fact": "El Pleno de la Diputación se reúne ordinariamente al menos una vez al mes. En general, los acuerdos se adoptan por mayoría simple de los miembros presentes.",
+      "trap": "Las materias tasadas del art. 47.2 exigen mayoría absoluta del número legal de miembros, no de los asistentes."
+    },
+    {
+      "title": "Elección de alcalde",
+      "articles": "LOREG, art. 196",
+      "fact": "Pueden ser candidatos los concejales que encabecen sus listas; resulta elegido quien alcanza mayoría absoluta de los votos de los concejales. Si nadie la logra, se proclama al cabeza de la lista más votada por los vecinos, con sorteo en empate.",
+      "trap": "Esa regla general no elimina la especialidad prevista para municipios de 100 a 250 habitantes."
+    },
+    {
+      "title": "Diputados provinciales: elección indirecta",
+      "articles": "LOREG, arts. 204–206",
+      "fact": "Las plazas se asignan por partidos judiciales. Los concejales de cada formación con puestos eligen de entre listas avaladas por al menos un tercio de esos concejales. Se eligen también tres suplentes.",
+      "trap": "No hay voto directo de los vecinos para nombrar a los diputados provinciales."
+    }
+  ]
+}

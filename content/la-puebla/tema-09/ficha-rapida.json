@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "La Puebla de Montalbán · Auxiliar C2 · Tema 9 · Protección de datos y derechos digitales",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/la-puebla/tema-09/manual.md",
+  "source": {
+    "label": "BOE · Obligación legal e interés público",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a8"
+  },
+  "additionalSources": [
+    {
+      "label": "BOE · Videovigilancia",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a2-4"
+    },
+    {
+      "label": "BOE · Delegado de protección de datos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-6"
+    },
+    {
+      "label": "BOE · Desconexión digital",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a8-10"
+    },
+    {
+      "label": "BOE · Reglamento (UE) 2016/679, publicación del DOUE",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Minimización y base jurídica",
+      "articles": "RGPD, arts. 5–6; LO 3/2018, art. 8",
+      "fact": "Recoge solo los datos adecuados y necesarios para el fin. Una administración puede tratar sin consentimiento si concurre una base como obligación legal o misión de interés público, en las condiciones legales.",
+      "trap": "Consentimiento no es un requisito universal ni el fin público justifica recoger datos innecesarios."
+    },
+    {
+      "title": "Información por capas y ejercicio de derechos",
+      "articles": "LO 3/2018, arts. 11–12; RGPD, art. 12.3 y 12.5",
+      "fact": "La información básica puede acompañarse de un acceso fácil e inmediato al resto. Los derechos se atienden sin demora y como máximo en un mes, ampliable otros dos por complejidad o número, comunicando la prórroga en el primer mes.",
+      "trap": "La gratuidad es general. Las solicitudes manifiestamente infundadas o excesivas admiten las excepciones del RGPD; no se cobra por rutina."
+    },
+    {
+      "title": "Videovigilancia: dos cómputos",
+      "articles": "LO 3/2018, art. 22.3",
+      "fact": "Las imágenes se suprimen en un máximo de un mes desde la captación, salvo conservación para acreditar actos contra personas, bienes o instalaciones. En este último supuesto se ponen a disposición de la autoridad en un máximo de 72 horas desde conocer la grabación.",
+      "trap": "No cuentes esas 72 horas desde la captación ni las confundas con el reloj de una brecha de seguridad."
+    },
+    {
+      "title": "Brecha: autoridad e interesados",
+      "articles": "RGPD, arts. 33–34",
+      "fact": "El responsable notifica a la autoridad sin dilación y, si es posible, dentro de 72 horas desde que tiene constancia, salvo que sea improbable el riesgo. A la persona afectada se comunica sin dilación si es probable un alto riesgo, con las excepciones del art. 34.",
+      "trap": "Las 72 horas no son un plazo general para avisar a todas las personas. El encargado informa al responsable sin dilación indebida."
+    },
+    {
+      "title": "Responsable, encargado y delegado",
+      "articles": "RGPD, arts. 4.7–8, 28 y 37–39; LO 3/2018, art. 34",
+      "fact": "El responsable determina fines y medios; el encargado trata por cuenta del responsable. Una autoridad u organismo público debe designar delegado, salvo tribunales cuando actúen en función judicial.",
+      "trap": "El delegado asesora y supervisa, no asume la decisión del tratamiento ni sustituye al responsable."
+    },
+    {
+      "title": "Tratamiento bloqueado frente a borrado definitivo",
+      "articles": "LO 3/2018, art. 32",
+      "fact": "Al rectificar o suprimir se bloquean los datos en los términos de la ley, reservándolos para posibles responsabilidades y evitando su uso ordinario. Después del plazo de prescripción procede su destrucción.",
+      "trap": "Bloquear no es conservar una copia para seguir usándola ni borrar sin atender las responsabilidades pendientes."
+    },
+    {
+      "title": "Desconexión digital",
+      "articles": "LO 3/2018, art. 88",
+      "fact": "También protege a los empleados públicos: fuera del tiempo de trabajo respeta descanso, permisos, vacaciones e intimidad. La política interna se elabora previa audiencia de la representación de los trabajadores.",
+      "trap": "No se limita al teletrabajo, aunque la ley exige preservar especialmente el derecho en el trabajo a distancia o en el domicilio."
+    }
+  ],
+  "editorialNote": "Repaso focal para el segundo ejercicio. Consulta el manual para los supuestos y excepciones no incluidos."
+}

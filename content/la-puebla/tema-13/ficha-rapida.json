@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "La Puebla de Montalbán · Auxiliar C2 · Tema 13 · Certificados electrónicos",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_ARTICULOS_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/la-puebla/tema-13/manual.md",
+  "source": {
+    "label": "Reglamento eIDAS, texto consolidado",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX:02014R0910-20241018"
+  },
+  "additionalSources": [
+    {
+      "label": "Ley 39/2015 · Identificación y firma",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a11"
+    },
+    {
+      "label": "Ley 6/2020 · Vigencia de certificados",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046#a4"
+    },
+    {
+      "label": "Ley 40/2015 · Sede electrónica y sellos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a38"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Identificar no es firmar",
+      "articles": "Ley 39/2015, arts. 9, 10.4 y 11",
+      "fact": "Para actuar en general basta acreditar la identidad. Se exige firma en solicitudes, declaraciones responsables o comunicaciones, recursos, desistimientos y renuncias.",
+      "trap": "Cuando se usa un sistema de firma admitido, la identidad ya queda acreditada por el propio acto de firmar."
+    },
+    {
+      "title": "Certificado, firma y dispositivo",
+      "articles": "eIDAS, arts. 3.10, 3.12, 3.14 y 3.15",
+      "fact": "El certificado de firma vincula los datos de validación con una persona física. La firma cualificada es avanzada, usa un dispositivo cualificado y se basa en un certificado cualificado.",
+      "trap": "Ni tener un certificado ni usar una tarjeta o un dispositivo remoto convierte por sí solo cualquier firma en cualificada."
+    },
+    {
+      "title": "Firma no cualificada y equivalencia",
+      "articles": "eIDAS, art. 25.1–2",
+      "fact": "No puede negarse a una firma efecto jurídico o admisión como prueba solo por ser electrónica o no cualificada. La cualificada equivale jurídicamente a la manuscrita.",
+      "trap": "La equivalencia automática del apartado 2 no se extiende a todas las firmas electrónicas."
+    },
+    {
+      "title": "Sellos de entidad y de tiempo",
+      "articles": "eIDAS, arts. 3.24, 35.2 y 41.2",
+      "fact": "El sello cualificado acredita por presunción integridad y origen. El sello cualificado de tiempo presume la exactitud de fecha y hora y la integridad de los datos vinculados.",
+      "trap": "Un sello de tiempo no firma en nombre de la persona ni acredita por sí solo su voluntad."
+    },
+    {
+      "title": "Vigencia, revocación y validación",
+      "articles": "Ley 6/2020, art. 4; eIDAS, arts. 24.3 y 32.1",
+      "fact": "El certificado se extingue por caducidad o revocación; los certificados cualificados tienen una vigencia máxima de cinco años. La validación comprueba si el certificado era válido al firmar.",
+      "trap": "No confundir la caducidad actual con la invalidez automática de una firma histórica."
+    },
+    {
+      "title": "Prestador cualificado y lista de confianza",
+      "articles": "eIDAS, arts. 21.3 y 22",
+      "fact": "El prestador puede comenzar a prestar el servicio cualificado cuando la condición se ha indicado en la lista de confianza. La lista identifica prestadores y servicios cualificados.",
+      "trap": "Que un prestador figure en la lista no convierte todos sus servicios en cualificados: comprueba el servicio concreto."
+    },
+    {
+      "title": "Sede electrónica y actuación automatizada",
+      "articles": "Ley 40/2015, arts. 38.6, 40 y 42",
+      "fact": "La sede se identifica y comunica de forma segura mediante certificado de autenticación de sitio web reconocido o cualificado, o medio equivalente. En actuación automatizada puede emplearse sello electrónico o código seguro de verificación, según lo que se determine.",
+      "trap": "El certificado de la sede no sustituye la firma de la persona interesada; un CSV permite contrastar el documento en la sede correspondiente."
+    }
+  ],
+  "editorialNote": "Repaso para el segundo ejercicio. La ficha no sustituye el manual ni modifica las preguntas puntuables."
+}

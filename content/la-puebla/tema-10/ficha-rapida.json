@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "La Puebla de Montalbán · Auxiliar C2 · Tema 10 · Tributación y gestión local",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/la-puebla/tema-10/manual.md",
+  "source": {
+    "label": "BOE · Delegación, colaboración y beneficios locales",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a7"
+  },
+  "additionalSources": [
+    {
+      "label": "BOE · Obligaciones tributarias",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a19"
+    },
+    {
+      "label": "BOE · Obligados tributarios",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a35"
+    },
+    {
+      "label": "BOE · Extinción de la deuda",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a59"
+    },
+    {
+      "label": "BOE · Procedimientos de gestión",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a117"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Delegación y colaboración",
+      "articles": "TRLRHL, arts. 7–8",
+      "fact": "Una entidad local puede delegar gestión, liquidación, inspección y recaudación tributarias en la comunidad autónoma o en otra entidad local en cuyo territorio esté integrada. La colaboración entre administraciones también cabe sin delegar.",
+      "trap": "Delegar facultades exige acuerdo y aceptación en los términos del art. 7; colaborar mediante intercambio de información no transfiere automáticamente la competencia."
+    },
+    {
+      "title": "Beneficios y compensación",
+      "articles": "TRLRHL, art. 9",
+      "fact": "Los beneficios fiscales en tributos locales deben estar previstos por ley o tratado, o en ordenanza en los supuestos expresamente autorizados por ley. Las leyes que establezcan beneficios determinan las fórmulas de compensación procedentes.",
+      "trap": "No confundas la compensación a la entidad local con la compensación de una deuda del contribuyente mediante un crédito reconocido."
+    },
+    {
+      "title": "Hecho imponible y devengo",
+      "articles": "LGT, arts. 19–22",
+      "fact": "El hecho imponible es el presupuesto legal cuya realización origina la obligación principal. El devengo es el momento en que se entiende realizado y en que nace la obligación. En la exención se realiza el hecho imponible, pero no nace el deber de pagar la obligación principal.",
+      "trap": "En la no sujeción no se realiza el hecho imponible. Devengo, exigibilidad y plazo de pago no son necesariamente el mismo momento."
+    },
+    {
+      "title": "Contribuyente, sustituto y responsable",
+      "articles": "LGT, arts. 35–36 y 41",
+      "fact": "Contribuyente es quien realiza el hecho imponible; el sustituto ocupa su lugar frente a la Administración si lo establece la ley. El responsable responde junto a los deudores principales en los supuestos legales.",
+      "trap": "El sustituto no es un responsable solidario por definición. Salvo norma legal expresa, la responsabilidad es subsidiaria."
+    },
+    {
+      "title": "Autoliquidación frente a declaración",
+      "articles": "LGT, arts. 117 y 119–120",
+      "fact": "En la declaración se comunican hechos relevantes. En la autoliquidación, además, el obligado califica y cuantifica para determinar un ingreso, devolución o compensación. La gestión incluye actuaciones como verificación de datos y comprobación limitada.",
+      "trap": "Autoliquidar no convierte el cálculo del obligado en liquidación practicada por la Administración."
+    },
+    {
+      "title": "Formas de extinción y alcance de la deuda",
+      "articles": "LGT, arts. 58–59 y 66",
+      "fact": "La deuda puede extinguirse por pago, prescripción, compensación, condonación y los demás medios legales. En general prescriben a los cuatro años los derechos del art. 66.",
+      "trap": "Las sanciones tributarias no forman parte de la deuda tributaria, aunque se aplique a su recaudación el régimen legal correspondiente."
+    }
+  ],
+  "editorialNote": "Repaso focal para el segundo ejercicio. Consulta el manual para los supuestos y excepciones no incluidos."
+}

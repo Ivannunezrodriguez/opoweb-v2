@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "La Puebla de Montalbán · Auxiliar C2 · Tema 2 · Interesados, actividad y plazos",
+  "asOf": "2026-12-13",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/la-puebla/tema-02/manual.md",
+  "source": {
+    "label": "BOE · Representación",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a5"
+  },
+  "additionalSources": [
+    {
+      "label": "BOE · Silencio administrativo",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24"
+    },
+    {
+      "label": "BOE · Cómputo de plazos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Representación y subsanación",
+      "articles": "Ley 39/2015, art. 5.3 y 5.6",
+      "fact": "Para solicitudes, declaraciones, comunicaciones, recursos, desistimientos y renuncias hay que acreditar la representación; para actos de mero trámite se presume.",
+      "trap": "Si falta acreditación, se concede diez días, o un plazo superior si procede. Es un trámite distinto de subsanar el contenido de una solicitud."
+    },
+    {
+      "title": "Quién debe tramitar electrónicamente",
+      "articles": "Ley 39/2015, arts. 12 y 14",
+      "fact": "La persona física puede elegir y cambiar de canal salvo obligación. Están obligadas, entre otras, las personas jurídicas y quienes representan a un interesado que deba relacionarse electrónicamente.",
+      "trap": "Ser representante no obliga por sí solo: comprueba si el representado está obligado y si concurre otra obligación propia."
+    },
+    {
+      "title": "Plazo máximo y obligación de resolver",
+      "articles": "Ley 39/2015, art. 21",
+      "fact": "Si la norma del procedimiento no fija plazo máximo para notificar, son tres meses. Si se fija, en general no supera seis meses salvo previsión con rango de ley o Derecho de la UE.",
+      "trap": "El silencio no elimina el deber de resolver expresamente. No confundas plazo máximo de notificación con plazo de un trámite."
+    },
+    {
+      "title": "Silencio y efectos de la resolución posterior",
+      "articles": "Ley 39/2015, art. 24.1–3",
+      "fact": "En procedimientos a solicitud, la estimación es la regla salvo excepción. La desestimación presunta permite recurrir. Tras silencio positivo, la resolución expresa posterior solo puede confirmarlo.",
+      "trap": "Responsabilidad patrimonial, derecho de petición y transferencia de facultades sobre dominio o servicio públicos son excepciones, entre otras."
+    },
+    {
+      "title": "Días y meses",
+      "articles": "Ley 39/2015, art. 30.2–5",
+      "fact": "Si un plazo se expresa en días, se entiende hábil salvo regla legal o de la UE distinta; se excluyen sábados, domingos y festivos. En meses o años vence el día de ordinal equivalente; si no existe, el último del mes.",
+      "trap": "El cómputo empieza al día siguiente, pero eso no desplaza un día el ordinal de vencimiento en meses. Si el último es inhábil, pasa al primer hábil siguiente."
+    },
+    {
+      "title": "Presentación electrónica en inhábil",
+      "articles": "Ley 39/2015, art. 31.2–3",
+      "fact": "El registro admite escritos todo el año. Para cumplir plazos del interesado en días hábiles, la entrada en inhábil cuenta en la primera hora del siguiente hábil salvo norma que autorice expresamente recepción en inhábil.",
+      "trap": "Para el registro electrónico se aplica su calendario publicado. No traslades automáticamente la regla general de discrepancia entre municipio del interesado y sede."
+    }
+  ],
+  "editorialNote": "Repaso focal para el segundo ejercicio. Consulta el manual para los supuestos y excepciones no incluidos."
+}

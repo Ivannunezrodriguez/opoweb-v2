@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Olías · Auxiliar de Edificios e Instalaciones · Tema 13 · Callejero y localización de servicios",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/olias-auxiliar-edificios/tema-13/manual.md",
+  "source": {
+    "label": "BOP Toledo · Temario de Olías, Anexo II",
+    "url": "https://bop.diputoledo.es/webEbop/DocGet?id=26104817%3B0&insert_number=4833&insert_year=2026#page=11"
+  },
+  "additionalSources": [
+    {
+      "label": "RD 1690/1986 · Nomenclatura, portales y cartografía",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-21944#art75"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Provincia, municipio y fecha del inventario",
+      "articles": "INE · Callejero del Censo Electoral, referencia 30/06/2026",
+      "fact": "Olías del Rey es el municipio 45122, provincia 45 (Toledo). La publicación de julio de 2026 del INE refleja la situación a 30 de junio de 2026.",
+      "trap": "La fecha de publicación de julio no es la fecha a la que corresponden los datos."
+    },
+    {
+      "title": "Vía, tramo y tipo de vía",
+      "articles": "INE · Inventario con referencia 30/06/2026",
+      "fact": "El inventario filtrado de Olías contiene 280 códigos VIAS, 427 registros TRAM y 202 registros con tipo CALLE. Una vía puede aparecer en varios tramos y hay otros tipos de vía.",
+      "trap": "427 tramos no son 427 calles. Tampoco todos los 280 registros VIAS tienen tipo CALLE."
+    },
+    {
+      "title": "Higares: nombre y tipo",
+      "articles": "INE · VIAS 4512200042 y 4512200122",
+      "fact": "El inventario distingue CMNO HIGARES de CALLE HIGARES. El tipo y la denominación, juntos, ayudan a identificar el registro.",
+      "trap": "No unas dos resultados solo porque coincida la palabra Higares."
+    },
+    {
+      "title": "Localizar un servicio no equivale a certificar un portal",
+      "articles": "Directorio municipal y manual temático",
+      "fact": "En el material contrastado se asocia la Casa de la Cultura con Flor, la Escuela Infantil Árbol Mágico con Arenal y la biblioteca con Higares. Comprueba el centro y el acceso actual en el directorio o en la ficha municipal.",
+      "trap": "Si dos páginas municipales discrepan en el número, no inventes un portal exacto ni uses el INE como directorio de servicios."
+    },
+    {
+      "title": "Quién actualiza nombres y numeración",
+      "articles": "RD 1690/1986, art. 75",
+      "fact": "El Ayuntamiento mantiene actualizadas la nomenclatura, rotulación y numeración de edificios e informa a las Administraciones interesadas. Debe mantener cartografía o referencia precisa de direcciones a la cartografía competente.",
+      "trap": "Un plano histórico no sustituye al inventario fechado ni a una comprobación actual del acceso."
+    }
+  ],
+  "editorialNote": "El inventario INE y el directorio municipal están enlazados en el manual. No acredita portales actuales."
+}

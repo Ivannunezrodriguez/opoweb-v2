@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "title": "Olías · Auxiliar de Edificios e Instalaciones · Tema 18 · Calefacción, radiadores y mantenimiento",
+  "asOf": "2026-12-14",
+  "status": "COTEJO_FOCAL_NO_CERTIFICACION_INTEGRAL",
+  "manual": "content/olias-auxiliar-edificios/tema-18/manual.md",
+  "source": {
+    "label": "RITE · instalaciones térmicas",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+  },
+  "additionalSources": [
+    {
+      "label": "RD 1215/1997 · equipos de trabajo",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-17824"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Ida, retorno y radiador",
+      "articles": "RITE y manual del tema",
+      "fact": "En la calefacción por agua, la ida lleva el fluido a los emisores y el retorno lo devuelve. El radiador cede calor al local.",
+      "trap": "El radiador no genera por sí mismo el calor del circuito."
+    },
+    {
+      "title": "Llenar no es purgar",
+      "articles": "RITE · IT 3; manual del equipo",
+      "fact": "Llenar incorpora fluido; purgar elimina aire acumulado. Presiones, maniobras y autorizaciones dependen de la instalación e instrucciones.",
+      "trap": "Un radiador que no calienta no prueba que falte agua. No generalices una presión ni manipules el generador por tu cuenta."
+    },
+    {
+      "title": "Sala técnica y mantenimiento",
+      "articles": "RITE, arts. 25–26",
+      "fact": "El mantenimiento se realiza conforme al manual y por la empresa mantenedora habilitada en los términos del RITE. Para identificar una anomalía distingue generador, circulación, expansión, control y elementos de seguridad.",
+      "trap": "Identificar un componente no autoriza a regular combustión, intervenir en gas ni alterar elementos de seguridad."
+    },
+    {
+      "title": "Contrato, registro y certificado",
+      "articles": "RITE, arts. 26.6, 27 y 28",
+      "fact": "El art. 26.6 distingue entre 5 a 70 kW inclusive y más de 70 kW en las instalaciones que regula. El registro conserva las operaciones al menos cinco años desde cada operación. Cuando sea obligatorio contrato, se emite certificado de mantenimiento anual.",
+      "trap": "No confundas la conservación del registro con la periodicidad del certificado o la de las operaciones concretas."
+    }
+  ],
+  "editorialNote": "Repaso focal para el Anexo II. No sustituye la formación, las instrucciones del fabricante ni el protocolo del centro."
+}
