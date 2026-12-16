@@ -540,6 +540,17 @@ function callSelector() {
 }
 
 function renderC1CallNotice() {
+  const phase = programme.convocatoria?.plantillaProvisional;
+  if (phase?.estado === 'PLANTILLA_PROVISIONAL_PUBLICADA' &&
+      phase.urlOficial === 'https://www.diputoledo.es/global/ver-pdf/37913' &&
+      phase.fechaFirma === '2026-12-16' && phase.plazoAlegacionesDiasHabiles === 5) {
+    return `<section class="panel" id="c1-official-call" aria-labelledby="c1-official-call-title">
+      <h2 id="c1-official-call-title">Diputación C1 · plantilla provisional del primer ejercicio</h2>
+      <p>El Tribunal ha publicado la clave provisional. La plantilla definitiva y las notas no se deducen de este anuncio.</p>
+      <p><strong>Alegaciones: cinco días hábiles</strong> desde el día siguiente a la publicación por el Tribunal, según el anuncio. No se cuentan desde el examen.</p>
+      <p><a href="${phase.urlOficial}">Anuncio y plantilla provisional oficiales (PDF)</a> · <a href="https://www.diputoledo.es/global/50/1964/7099/opcion">Tablón de Empleo Público: apartado Administrativo/a</a></p>
+    </section>`;
+  }
   const notice = programme.convocatoria?.primerEjercicio;
   const officialPdf = value => typeof value === 'string' && /^https:\/\/www\.diputoledo\.es\/global\/ver-pdf\/\d+$/.test(value);
   if (!notice || !/^\d{4}-\d{2}-\d{2}$/.test(notice.fecha) ||

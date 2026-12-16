@@ -1,10 +1,10 @@
 # Tema 3 · Ley 40/2015
 
-Programa de referencia Auxiliar JCCM C2 2025–2026. Desarrollo por seis incisos, con banco temático y ficha rápida. Programa de referencia; la cobertura de artículos no equivale a una auditoría exhaustiva de todos sus apartados ni a programa definitivo futuro. Fuente normativa para contraste: [BOE consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566).
+Auxiliar C2 JCCM, turno libre, convocatoria DOCM 238, anuncio 2026/8747. El [programa oficial corregido](https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf#page=1) fija seis incisos del tema 3. Este material prepara los artículos 1–53 (incluido el 46 bis) de la [Ley 40/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566). El banco temático tiene 79 preguntas; la revisión de todos los apartados no se da por cerrada.
 
 ## Disposiciones generales
 
-Cotejo documental de los artículos **1–4**: **02/12/2026**, [Ley 40/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566). Programa de referencia, no convocatoria futura confirmada.
+Cotejo documental de los artículos **1–4**: **02/12/2026**, [Ley 40/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566).
 
 ### Artículo 1. Objeto
 
@@ -477,6 +477,8 @@ Si hay actuaciones en curso, las partes pueden acordar su continuación a propue
 Remisión electrónica al **Tribunal de Cuentas** u **órgano autonómico de fiscalización externa** correspondiente cuando los compromisos económicos superen **600.000 euros**, dentro de los **3 meses** siguientes a suscripción. Se comunican también modificaciones, prórrogas, variaciones de plazos, importes y extinción. El órgano fiscalizador conserva sus facultades de recabar documentación.
 
 > ⚠️ **¡Foco Examen!:** Exactamente 600.000 euros no supera el umbral. No confundir suscripción con inscripción ni tres meses con los plazos del art. 48.8.
+
+**Ejemplo.** Un organismo público estatal formaliza un convenio con compromisos económicos de 600.001 euros. El consentimiento lo perfecciona; la inscripción le da eficacia en el supuesto del art. 48.8. Inscripción (5 días hábiles) y publicación en el BOE (10 días hábiles) se cuentan desde la formalización. Además procede la remisión electrónica para fiscalización externa (3 meses desde la suscripción). Son trámites distintos: cumplir uno no sustituye los demás.
 
 [Fuente del bloque](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a47)
 

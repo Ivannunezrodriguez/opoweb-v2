@@ -2,7 +2,11 @@
 
 **Estado de esta guía administrativa:** EN_AUDITORIA por discrepancias de bases; **el temario tiene 22/22 temas AUDITADO a nivel documental, sin certificación funcional E2E**. · **Fuente principal:** **BOP Toledo 204, de 23/10/2026, anuncio 2026/4833, código de verificación 2026.00004833**, páginas **54–59**. **Fuentes de apertura y corroboración:** [BOE-A-2026-22826, de 31/10/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22826) y [DOCM n.º 212, 05/11/2026, anuncio 2026/7843](https://docm.jccm.es/docm/verArchivoHtml.do?ruta=2026%2F11%2F05%2Fhtml%2F2026_7843.html&tipo=rutaDocm).
 
-## Inscripción: dónde y con qué documentación
+## Estado actual y siguiente paso
+
+**Solicitudes cerradas.** Ambos cómputos posibles terminaban en noviembre; queda sin confirmar cuál fue el día exacto. No procede presentar una nueva solicitud ni pagar la tasa con cargo a este plazo. El siguiente hito que debe verificarse es la lista provisional en el [tablón municipal](https://www.ayuntamientodeoliasdelrey.com/tablon-de-anuncios/) y el [Portal de Transparencia](https://oliasdelrey.sedelectronica.es/transparency/f9555900-5318-47e2-9e8a-cb5968ffab2b/). Si una persona no figura o aparece excluida, las bases prevén **10 días hábiles de subsanación desde el día siguiente a la publicación**.
+
+## Inscripción: documentación del plazo ya cerrado
 
 La solicitud se dirige a la **Sra. Concejala de Personal del Ayuntamiento de Olías del Rey** y utiliza el **Anexo I de Auxiliar de edificios (página 58 del BOP)**. Se presenta en el **Registro de Entrada del Ayuntamiento**, de forma presencial o desde la [sede electrónica municipal](https://oliasdelrey.sedelectronica.es/), u otros medios previstos en el **artículo 16.4 de la Ley 39/2015**. Las bases citan para atención presencial **Plaza de la Constitución, 12**; verificar ubicación y horario antes de desplazarse.
 
@@ -18,7 +22,7 @@ La tasa debe pagarse **telemáticamente mediante web municipal o presencialmente
 
 > ⚠️ **¡Foco Examen!:** El Anexo I correcto para la plaza **C2** está en la **página 58**; el de **Limpiador/a AP** es diferente y aparece en la **página 53**.
 
-## Plazo: discrepancia jurídica abierta
+## Plazo histórico: discrepancia de cómputo
 
 | Publicación oficial | Redacción literal | Fecha de cierre deducida, pendiente de confirmación |
 |---|---|---|
@@ -26,13 +30,11 @@ La tasa debe pagarse **telemáticamente mediante web municipal o presencialmente
 | **BOE 271, 31/10/2026**, BOE-A-2026-22826 | **20 días hábiles** desde el día siguiente de la publicación | **30/11/2026**, cómputo orientativo sujeto al calendario aplicable y aclaración oficial |
 | **DOCM 212, 05/11/2026**, anuncio 2026/7843, firmado el **27/10/2026** | **20 días hábiles** desde el día siguiente al anuncio en el **BOE** | Reafirma la regla del **BOE**; **no abre** un nuevo plazo desde el DOCM |
 
-**Nueva evidencia primaria de 05/11/2026:** el **DOCM** reproduce expresamente **20 días hábiles**, lo que coincide con el **BOE** y contradice la mención de **20 días naturales** de la base tercera del **BOP**. **No es una rectificación expresa de esa base**, ni permite borrar la divergencia. La fecha de **20/11/2026** se mantiene **solo como límite prudente de actuación**, no como cierre legal confirmado. Solicitar aclaración por escrito al **Ayuntamiento de Olías del Rey** y conservar justificante de registro. No utilizar calendarios de webs privadas para certificar un día de cierre.
+El DOCM coincide con el BOE en los días hábiles, pero no rectifica expresamente la base del BOP. Las dos fechas de la tabla son referencias históricas, no fechas certificadas. No confundir el plazo de solicitudes con el futuro plazo de subsanación, que empieza con su propio anuncio.
 
-> ⚠️ **¡Foco Examen!:** No presentar el 30/11 como una fecha formalmente certificada mientras exista contradicción literal entre bases y extracto. Lo prudente es **registrar antes del 20/11**.
+## Número de plazas: cuatro
 
-## Número de plazas: discrepancia textual
-
-**BOE de 31/10/2026**, **DOCM de 05/11/2026** y **encabezado del BOP p. 54**: **CUATRO plazas** de Auxiliar de edificios. En cambio, **base 1.1** y título del **Anexo I** mencionan **una plaza**. La cifra de seguimiento **4** procede del BOE y de la oferta pública de empleo, con discrepancia expresamente documentada. El Ayuntamiento puede aclararla o rectificarla.
+La [rectificación del BOP n.º 209, anuncio 4999](https://bop.diputoledo.es/webEbop/DocGet?id=26104983%3B0&insert_number=4999&insert_year=2026) corrige el apartado 1.1: son **cuatro plazas de Auxiliar de edificios e instalaciones**, tal como recogen también el BOE y el DOCM. No son las tres plazas de Limpiador/a. La rectificación no modifica el cómputo del plazo de solicitudes.
 
 ## Ejercicios y valoración
 
@@ -44,7 +46,7 @@ La tasa debe pagarse **telemáticamente mediante web municipal o presencialmente
 - En ambas hay **4 alternativas**, **una válida**. **Un error penaliza 1/3 del valor del acierto** y la pregunta sin responder **no se especifica como penalizada**.
 - Las **dos pruebas son obligatorias y eliminatorias**, se hacen **el mismo día** consecutivamente; la duración la fija el tribunal antes de cada prueba.
 - **Llamamiento único**; llevar **DNI** y **bolígrafo de tinta azul**. Bases prohíben consulta de textos, diccionarios, calculadoras y otro material.
-- Tras publicar resultados, las bases prevén **5 días hábiles** para alegaciones telemáticas; la subsanación de excluidos es de **10 días hábiles** desde su publicación en portal y web municipal.
+- Tras publicar resultados, las bases prevén **5 días hábiles** para alegaciones telemáticas; la subsanación de excluidos es de **10 días hábiles** desde el día siguiente a su publicación en el portal y en la web municipal.
 
 > ⚠️ **¡Foco Examen!:** No sumar las notas si se ha suspendido una de las dos pruebas. La oposición requiere alcanzar al menos **25/50 en CADA prueba**; no basta una media de **50/100**.
 
@@ -66,7 +68,7 @@ El programa **C2** está transcrito literalmente en [data/programa-olias-auxilia
 
 | Punto controlado | Fuente primaria nueva | Resultado y reserva |
 |---|---|---|
-| **Número de plazas** | [DOCM 2026/7843, 05/11](https://docm.jccm.es/docm/verArchivoHtml.do?ruta=2026%2F11%2F05%2Fhtml%2F2026_7843.html&tipo=rutaDocm) | Confirma **4** auxiliares de edificios y **3** limpiadores; subsiste el **1** que figura en una base y en el modelo del BOP |
+| **Número de plazas** | [DOCM 2026/7843, 05/11](https://docm.jccm.es/docm/verArchivoHtml.do?ruta=2026%2F11%2F05%2Fhtml%2F2026_7843.html&tipo=rutaDocm) | Confirma **4** auxiliares de edificios y **3** limpiadores; el apartado 1.1 del BOP original se corrige en el BOP 209 |
 | **Plazo de solicitudes** | [DOCM 2026/7843](https://docm.jccm.es/docm/verArchivoHtml.do?ruta=2026%2F11%2F05%2Fhtml%2F2026_7843.html&tipo=rutaDocm) y [BOE-A-2026-22826](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22826) | Ambas publicaciones disponen **20 días hábiles desde BOE**; BOP contiene **20 naturales**. Divergencia **sin fe de erratas expresa localizada en este contraste** |
 | **Inicio del cómputo** | Ambos anuncios oficiales | La referencia es **31/10/2026 (BOE)**, **no** 05/11/2026 (DOCM) |
 

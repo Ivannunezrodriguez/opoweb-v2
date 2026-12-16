@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Casarrubios C2 · Tema 41 · Práctica de Excel</title><link rel="stylesheet" href="../../../assets/styles.css"><style>
+main{width:min(54rem,calc(100% - 2rem));margin:1rem auto 3rem}#pagos{min-width:0;width:100%;max-width:38rem;table-layout:fixed;border-collapse:collapse}th,td{text-align:left;padding:.3rem;border:1px solid currentColor;overflow-wrap:anywhere}code,li{overflow-wrap:anywhere}summary{cursor:pointer}details{margin:.5rem 0 1rem}
+</style></head>
+<body><main id="contenido">
+<p><a href="../index.html">Volver a Casarrubios C2</a></p>
+<h1>Tema 41: práctica de Excel</h1>
+<p>Un ayuntamiento ficticio prepara el informe mensual de pagos. Intenta resolver los seis ejercicios antes de desplegar sus soluciones. Es un repaso focal, no un simulacro oficial ni una indicación del programa o versión que usará el tribunal.</p>
+<h2>Datos de partida</h2>
+<p>En A2:D9 hay fechas reales de Excel e importes numéricos. H1 contiene 01/11/2026, I1 contiene 01/12/2026 y G2/G3 contienen Obras/Cultura. Los ejemplos usan nombres de función en español y punto y coma como separador.</p>
+<table id="pagos"><caption>Registro ficticio de pagos, celdas A2:D9</caption><thead><tr><th scope="col">Fecha y hora</th><th scope="col">Área</th><th scope="col">Estado</th><th scope="col">Importe (€)</th></tr></thead><tbody>
+<tr><td>01/11/2026</td><td>Obras</td><td>Pagado</td><td>120</td></tr>
+<tr><td>15/11/2026</td><td>Obras</td><td>Pendiente</td><td>80</td></tr>
+<tr><td>29/11/2026</td><td>Cultura</td><td>Pagado</td><td>60</td></tr>
+<tr><td>30/11/2026 15:30</td><td>Obras</td><td>Pagado</td><td>90</td></tr>
+<tr><td>01/12/2026</td><td>Obras</td><td>Pagado</td><td>50</td></tr>
+<tr><td>07/11/2026</td><td>Cultura</td><td>Pendiente</td><td>30</td></tr>
+<tr><td>20/11/2026</td><td>Cultura</td><td>Pagado</td><td>40</td></tr>
+<tr><td>31/10/2026</td><td>Obras</td><td>Pagado</td><td>70</td></tr>
+</tbody></table>
+<h2>Ejercicios resueltos</h2>
+<ol><li data-ejercicio="1"><h3>Total pagado de Obras en noviembre</h3><details><summary>Ver solución del ejercicio 1</summary><p><strong>210 €</strong></p><p><code>=SUMAR.SI.CONJUNTO($D$2:$D$9;$B$2:$B$9;G2;$C$2:$C$9;"Pagado";$A$2:$A$9;"&gt;="&amp;$H$1;$A$2:$A$9;"&lt;"&amp;$I$1)</code></p><p>Solo entran 120 y 90. No entra el pendiente de 80, ni el de octubre ni el de diciembre.</p></details></li>
+<li data-ejercicio="2"><h3>Número de pagos de Obras en noviembre</h3><details><summary>Ver solución del ejercicio 2</summary><p><strong>2</strong></p><p><code>=CONTAR.SI.CONJUNTO($B$2:$B$9;G2;$C$2:$C$9;"Pagado";$A$2:$A$9;"&gt;="&amp;$H$1;$A$2:$A$9;"&lt;"&amp;$I$1)</code></p><p>Los criterios se aplican conjuntamente. Para contar filas no se añade un rango de importes.</p></details></li>
+<li data-ejercicio="3"><h3>Copiar a la fila de Cultura</h3><details><summary>Ver solución del ejercicio 3</summary><p><strong>100 €</strong></p><p><code>=SUMAR.SI.CONJUNTO($D$2:$D$9;$B$2:$B$9;G3;$C$2:$C$9;"Pagado";$A$2:$A$9;"&gt;="&amp;$H$1;$A$2:$A$9;"&lt;"&amp;$I$1)</code></p><p>Solo cambia G2 a G3; los rangos y los límites fijos conservan sus direcciones. Cultura tiene dos pagos (60 y 40).</p></details></li>
+<li data-ejercicio="4"><h3>Incluir operaciones con hora</h3><details><summary>Ver solución del ejercicio 4</summary><p><strong>Intervalo: desde H1 incluido hasta I1 excluido</strong></p><p>La fila del 30/11 a las 15:30 cuenta. Usar &lt;=30/11 como límite excluiría las horas posteriores a medianoche de ese día si las celdas contienen fecha y hora reales.</p></details></li>
+<li data-ejercicio="5"><h3>Importe medio por pago de Obras</h3><details><summary>Ver solución del ejercicio 5</summary><p><strong>105 €</strong></p><p><code>=SI.ERROR(J2/K2;"Sin pagos")</code></p><p>Si J2 contiene la suma y K2 el recuento, 210/2 = 105. Para un área sin pagos, 0/0 da error y la fórmula muestra el texto. SI.ERROR puede ocultar otros errores: antes de dar un informe por válido, revisa rangos y tipos.</p></details></li>
+<li data-ejercicio="6"><h3>Resaltar expedientes pendientes</h3><details><summary>Ver solución del ejercicio 6</summary><p><strong>Fórmula de formato condicional: =$C2="Pendiente"</strong></p><p>Selecciona A2:D9 con A2 como primera celda del rango. La columna C queda fija y la fila cambia; se destacan las filas 3 y 7 completas.</p></details></li></ol>
+<h2>Documentación oficial de Microsoft</h2><ul><li><a href="https://support.microsoft.com/es-es/excel/functions/sumifs-function">SUMAR.SI.CONJUNTO</a></li><li><a href="https://support.microsoft.com/es-es/excel/functions/countifs-function">CONTAR.SI.CONJUNTO</a></li><li><a href="https://support.microsoft.com/es-es/excel/switch-between-relative-and-absolute-references">Referencias de celda</a></li><li><a href="https://support.microsoft.com/es-es/excel/functions/iferror-function">SI.ERROR</a></li></ul>
+</main></body></html>
