@@ -1,6 +1,6 @@
 # Ficha rápida · JCCM C2 · Tema 4
 
-Programa de referencia. Repaso cotejado con el BOE consolidado el **02/12/2026**; pendiente de validación técnica. No sustituye el manual.
+Repaso de los cuatro incisos del tema 4 del [programa oficial corregido de Auxiliar C2, turno libre](https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf#page=1). Cotejo editorial con el BOE de 02/12/2026. La práctica de 45 preguntas se ha probado en móvil y escritorio; esta ficha no sustituye el manual.
 
 ## 140. Principios generales
 

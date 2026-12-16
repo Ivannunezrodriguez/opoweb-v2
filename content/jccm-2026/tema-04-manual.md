@@ -1,6 +1,6 @@
 # Tema 4 · Relaciones interadministrativas
 
-Programa de referencia Auxiliar JCCM C2 2025–2026. Desarrollo de los 19 artículos del título III. Fuente: [Ley 40/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566), consulta **02/12/2026**. Contraste de los cuatro incisos y 19 artículos con el texto consolidado; pendiente de validación técnica del conjunto y sin atribuir programa definitivo futuro.
+Auxiliar C2 JCCM, turno libre de la convocatoria publicada en el DOCM 238, anuncio 2026/8747. El [programa oficial corregido](https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf#page=1) incluye cuatro incisos en el tema 4. Este manual desarrolla los artículos 140–158 del título III de la [Ley 40/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a140), con cotejo editorial de 02/12/2026 y referencias revalidadas el 15/12/2026. El test de 45 preguntas es práctica temática, no un simulacro oficial.
 
 ## 140. Principios generales
 

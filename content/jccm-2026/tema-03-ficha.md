@@ -1,6 +1,6 @@
 # Ficha rápida · JCCM C2 · Tema 3
 
-Programa de referencia 2025–2026. Repaso del manual T03; pendiente de cotejo jurídico integral y publicación.
+Repaso de los seis incisos del [programa oficial corregido de Auxiliar C2, turno libre](https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf#page=1). La práctica tiene 79 preguntas y funciona en móvil y escritorio; esta ficha no sustituye el manual ni acredita el cotejo de todos los apartados.
 
 ## Disposiciones generales (arts. 1–4)
 
