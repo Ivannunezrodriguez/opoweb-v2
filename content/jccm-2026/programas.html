@@ -87,8 +87,24 @@ try{
    const m=byNumber.get(t.numero),manuals=m?.manualesCandidatos||[];
    const guide=kind==='c2'&&[1,2].includes(t.numero)?'<p><a href="guia-temas-01-02.html#tema-'+t.numero+'">Guía de estudio del tema '+t.numero+'</a> · ruta por artículos y manuales comunes</p>':'';
    const commonC2Reviews={7:['seguridad-datos-comun.html','Seguridad y derechos; completa ficheros de titularidad pública'],9:['presupuesto-comun.html','Presupuesto y subvenciones'],12:['igualdad-comun.html','Igualdad y políticas públicas']};
-   const review=kind==='c2'?commonC2Reviews[t.numero]:(kind==='admin'||kind==='c1')&&t.bloque==='Parte común del Subgrupo C1'?commonC1Reviews.get(t.numero):null;
-   const reviewLink=review?'<p><a href="'+review[0]+'">Repaso focal: '+review[1]+'</a> · no sustituye al temario completo</p>':'';
+   const review=kind==='c2'?commonC2Reviews[t.numero]:t.bloque==='Parte común del Subgrupo C1'?commonC1Reviews.get(t.numero):kind==='admin'&&t.bloque==='Parte específica'&&t.numero===13&&t.numeroEnBloque===3?['organos-competencia-administrativo.html','Órganos, competencia y sesiones colegiadas']:null;
+   const reused=kind==='admin'&&t.bloque==='Parte específica'?([[11,1,['ley40-repaso.html#relaciones-interadministrativas','Relaciones interadministrativas y cooperación']],[12,2,['ley40-repaso.html#actuacion-automatizada','Actuación automatizada y sistemas de firma']],[14,4,['ley40-repaso.html#convenios','Convenios (no incluye sector público institucional)']]].find(([num,local])=>t.numero===num&&t.numeroEnBloque===local)?.[2]):null;
+   const reviewOfActs=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===16&&t.numeroEnBloque===6?['revision-impugnacion-administrativo.html','Revisión de oficio, lesividad y recurso extraordinario']:null;
+   const sanctions=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===17&&t.numeroEnBloque===7?['sanciones-responsabilidad-administrativo.html','Sanciones y responsabilidad patrimonial']:null;
+   const contractAmounts=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===18&&t.numeroEnBloque===8?['importes-garantias-administrativo.html','Presupuesto, valor estimado, precio y garantías']:null;
+   const powers=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===19&&t.numeroEnBloque===9?['prerrogativas-revision-administrativo.html','Prerrogativas y revisión de precios']:null;
+   const procedure=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===15&&t.numeroEnBloque===5?['procedimiento-administrativo.html','Prueba, audiencia y tramitación simplificada']:null;
+   const publicDuties=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===20&&t.numeroEnBloque===10?['derechos-deberes-administrativo.html','Derechos y deberes del personal público']:null;
+   const discipline=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===21&&t.numeroEnBloque===11?['situaciones-disciplina-administrativo.html','Excedencias y disciplina del personal funcionario']:null;
+   const pay=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===22&&t.numeroEnBloque===12?['retribuciones-administrativo.html','Retribuciones: sueldo, complementos y nómina']:null;
+   const labour=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===23&&t.numeroEnBloque===13?['contrato-convenio-administrativo.html','Contrato laboral e IX Convenio de la Junta']:null;
+   const social=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===24&&t.numeroEnBloque===14?['seguridad-social-administrativo.html','Seguridad Social: afiliación, cuotas y MUFACE']:null;
+   const benefits=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===25&&t.numeroEnBloque===15?['prestaciones-administrativo.html','Prestaciones del Régimen General: alta e incapacidad temporal']:null;
+   const amendments=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===26&&t.numeroEnBloque===16?['modificaciones-presupuesto-administrativo.html','Presupuesto: plurianuales y modificaciones de crédito']:null;
+   const expenditure=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===27&&t.numeroEnBloque===17?['ejecucion-gasto-administrativo.html','Ejecución del gasto: órganos y documentos contables']:null;
+   const grants=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===28&&t.numeroEnBloque===18?['subvenciones-administrativo.html','Subvenciones de la Junta: bases, crédito y pago']:null;
+   const focused=review||reused||reviewOfActs||sanctions||contractAmounts||powers||procedure||publicDuties||discipline||pay||labour||social||benefits||amendments||expenditure||grants;
+   const reviewLink=focused?'<p><a href="'+focused[0]+'">Repaso focal: '+focused[1]+'</a> · no sustituye al temario completo</p>':'';
    const links=manuals.length?'<p><strong>Manuales relacionados (sin cotejar):</strong> '+
      manuals.map(path=>'<a href="https://github.com/Ivannunezrodriguez/opoweb-v2/blob/main/'+encodeURI(path)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(path.split('/').slice(-3,-1).join(' · '))+'</a>').join(' · ')+'</p>':(m?.manualPropio?'':'<p class="muted">Sin manual candidato identificado en OpoWeb.</p>');
    return '<article class="item"><h3>Tema '+escapeHtml(t.numeroEnBloque)+': '+escapeHtml(t.titulo)+'</h3>'+

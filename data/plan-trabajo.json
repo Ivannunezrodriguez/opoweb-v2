@@ -9245,6 +9245,347 @@
         "content/casarrubios-auxiliar-c2/index.html"
       ],
       "limit": "Node y Chromium 390/1280 PASS: siete soluciones por teclado, vuelta y ancho. Probado el selector de exportación, no el paquete entero ni Pages. Es complemento focal, no todo el tema; no toca bancos, plazos ni Actions manuales."
+    },
+    {
+      "id": "LOG-20261217-PUBLICACION-JCCM-CASARRUBIOS",
+      "at": "2026-12-17",
+      "taskIds": [
+        "QA-PUBLISH-02",
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Publicador ordinario, Pages y salud independiente correctos para el lote 4fdd8ad. Los 23 recursos cotejados en producción devuelven HTTP 200 y coinciden con el SHA de su blob en site.",
+      "evidence": [
+        "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/49932631672"
+      ],
+      "limit": "Paridad de bytes de la muestra y despliegue, no nueva batería Chromium ni cobertura integral de los temarios. No modifica estados de tareas ni activa Actions adicionales."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-ORGANOS-COMPETENCIA",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Siete casos originales del tema 3 específico de Administrativo C1: competencia, desconcentración, delegación, avocación, encomienda, firma y acuerdos colegiados. Seis artículos contrastados en el BOE; acceso solo desde el epígrafe correspondiente del selector.",
+      "evidence": [
+        "content/jccm-2026/organos-competencia-administrativo.html",
+        "content/jccm-2026/programas.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+      ],
+      "limit": "Nodo y navegador Chromium local a 390/1280 px: enlace correcto, siete soluciones por teclado, vuelta y selectores restantes sin contaminación. No cubre el tema completo; no añade banco ni rúbrica. Pendiente de publicación agrupada."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-REUSO-LEY40",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Tres enlaces del específico de Administrativo C1 reutilizan secciones ya existentes sobre relaciones interadministrativas, actuación automatizada y convenios. Las 32 preguntas del repaso siguen idénticas y no se marcan temarios como cubiertos.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/ley40-repaso.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+      ],
+      "limit": "Node y Chromium 390/1280: tres epígrafes y saltos exactos; repaso de órganos intacto. Es parcial: no incluye toda administración electrónica ni Sector Público Institucional. Pendiente de publicación."
+    },
+    {
+      "id": "LOG-20261217-E2E-ORDINARIA-PAGES-49945777049",
+      "at": "2026-12-17",
+      "taskIds": [
+        "QA-PUBLISH-02",
+        "LP-PRACT-02",
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "La batería ordinaria Chromium y axe 49945777049 terminó correctamente, en local y Pages. Los marcadores de La Puebla P2 rectificado y JCCM C2 T03 constan en ambos anchos.",
+      "evidence": [],
+      "limit": "Ciclo sobre 34ccf5a; no certifica material posterior ni cotejo jurídico al día del examen. No se repitió ni se reabrió UC3M."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-REVISION-IMPUGNACION",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Ocho casos originales del tema 6 específico de Administrativo C1: revisión de nulidad, caducidad y silencio, lesividad y sus plazos, rectificación, revocación y recurso extraordinario. Cinco artículos oficiales; enlace complementario al repaso de recursos ordinarios.",
+      "evidence": [
+        "content/jccm-2026/revision-impugnacion-administrativo.html",
+        "content/jccm-2026/programas.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      ],
+      "limit": "Node y Chromium 390/1280: enlace solo en Administrativo, ocho soluciones por teclado, navegación al repaso común y vuelta. No cubre la jurisdicción completa ni modifica banco, formato, rúbrica ni Actions; pendiente de Pages."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-SANCIONES-RESPONSABILIDAD",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Siete casos originales del tema 7 específico de Administrativo C1: incoación y separación de órganos, cómputo e interrupción de prescripción, secuelas, informe del servicio, silencio y contenido de la resolución patrimonial.",
+      "evidence": [
+        "content/jccm-2026/sanciones-responsabilidad-administrativo.html",
+        "content/jccm-2026/programas.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+      ],
+      "limit": "Prueba focal Node y navegador Chromium 390/1280. Es complemento de Ley 40/2015, no cobertura íntegra, banco ni rúbrica. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-IMPORTES-GARANTIAS",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Seis casos originales del tema 8 específico de Administrativo C1 distinguen presupuesto base, valor estimado, precio y garantías con ejemplos de IVA, prórroga, garantía provisional y definitiva.",
+      "evidence": [
+        "content/jccm-2026/importes-garantias-administrativo.html",
+        "content/jccm-2026/programas.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+      ],
+      "limit": "Validación focal del selector contra el programa oficial y de seis enlaces BOE; no se modifica banco ni rúbrica. No cubre todo el epígrafe. Navegador y despliegue pendientes."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-IMPORTES-GARANTIAS-CHROMIUM",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Prueba pendiente del tema 8 completada en Chromium (390 y 1280 px), contra árbol 1d4623f9f878: enlace exclusivo de Administrativo, enlaces de temas 3, 6 y 7 intactos, seis soluciones accionables por teclado, importes visibles, sin desbordamiento ni errores JS y retorno al repaso común y al selector.",
+      "evidence": [
+        "content/jccm-2026/importes-garantias-administrativo.html"
+      ],
+      "limit": "14 archivos de producción y prueba cotejados con sus blobs del repositorio. Validación focal Node y navegador local; no es verificación de Pages, ni auditoría completa de accesibilidad. Sin ejecución adicional en GitHub Actions."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-PRERROGATIVAS-REVISION",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Cuatro casos originales del tema 9 específico de Administrativo C1: interpretación, audiencia y dictamen ante oposición, revisión periódica con el doble requisito y fórmula del pliego. El repaso común conserva los casos de modificación y extinción.",
+      "evidence": [
+        "content/jccm-2026/prerrogativas-revision-administrativo.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/contratos-comun.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+      ],
+      "limit": "Node focal y Chromium 390/1280: exclusivo de Administrativo, cuatro soluciones con teclado, sin desbordamiento, ancla del repaso común y retorno. No cubre todo el epígrafe ni cambia banco o rúbrica; pendiente publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-PROCEDIMIENTO",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Siete casos originales del tema 5 específico de Administrativo C1: período y práctica de la prueba, excepción de audiencia y cuatro decisiones de tramitación simplificada. Reutiliza el repaso común sin copiarlo.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/procedimiento-administrativo.html",
+        "content/jccm-2026/ley39-actos-recursos-comun.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+      ],
+      "limit": "Node focal y Chromium 390/1280: exclusivo de Administrativo, siete soluciones accesibles con teclado, navegación de ida y vuelta y sin desbordamiento ni errores JS. No cubre las fuentes del Derecho ni cambia bancos o calificación; pendiente Pages."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-DERECHOS-DEBERES",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Siete casos originales del tema 10 específico de Administrativo C1: derechos profesionales y colectivos, abstención, prioridad indebida, órdenes manifiestamente ilegales y regalos. Reutiliza el repaso autonómico de clases de personal.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/derechos-deberes-administrativo.html",
+        "content/jccm-2026/personal-junta-comun.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+      ],
+      "limit": "Node focal y Chromium 390/1280: exclusivo de Administrativo, siete soluciones por teclado, enlaces y retorno, sin desbordamiento ni errores JS. No cubre toda la organización autonómica ni disciplina; sin cambiar banco o calificación. Pendiente Pages."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-SITUACIONES-DISCIPLINA",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Siete casos originales del tema 11 específico de Administrativo C1: agrupación familiar y cuidado de familiares, reserva de plaza, prescripción de faltas y sanciones, audiencia y separación de órganos.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/situaciones-disciplina-administrativo.html",
+        "content/jccm-2026/derechos-deberes-administrativo.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+      ],
+      "limit": "Node focal y Chromium 390/1280: exclusivo de Administrativo, siete soluciones por teclado, enlaces y retorno, sin desbordamiento ni errores JS. No cubre todas las situaciones, faltas y sanciones; sin cambiar banco o calificación. Pendiente Pages."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-RETRIBUCIONES",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Siete casos originales del tema 12 específico de Administrativo C1: básicas, régimen transitorio de complementos, incentivos, gratificaciones, personal laboral, huelga y pago indebido.",
+      "evidence": [
+        "content/jccm-2026/retribuciones-administrativo.html",
+        "content/jccm-2026/programas.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+      ],
+      "limit": "Node focal y Chromium 390/1280: exclusivo de Administrativo, siete soluciones por teclado, enlaces y retorno, sin desbordamiento ni errores JS. No incluye tablas ni el régimen íntegro del devengo y pago; no modifica bancos ni calificación. Pendiente Pages."
+    },
+    {
+      "id": "LOG-20261217-RADAR-ORDINARIO-50044452629",
+      "at": "2026-12-17",
+      "taskIds": [
+        "RAD-12",
+        "RAD-13",
+        "OPS-ACTIONS-QUOTA-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Ciclo de Radar 50044452629: 1253 anuncios, 1711 candidatos, 12 nuevos y 12/13 bases leídas. Verificada la retirada de la charla de Nambroca; único 404 identificado como enlace de suscripción, no como convocatoria.",
+      "evidence": [],
+      "limit": "20 minutos operativos redondeados por job, no facturación. E3707 no se leyó en este ciclo. Sin envíos, Actions adicionales ni verificación de Pages."
+    },
+    {
+      "id": "LOG-20261217-RADAR-LEGADO-SUSCRIPCION-MADRID",
+      "at": "2026-12-17",
+      "taskIds": [
+        "RAD-12",
+        "RAD-13"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Exclusión exacta del enlace de suscripción RSS de bolsas de Madrid en el merge DIRECT. El rastreador ya lo descartaba; la ficha heredada seguía llegando al lector con HTTP 404. Se preservan índice, fichas, otros dominios y otros orígenes.",
+      "evidence": [],
+      "limit": "Prueba focal reproduce el fallo y pasa con la corrección; regresión Nambroca y suite Python completas. Pendiente comprobar retirada del ID 66bd6997c9716f01e976 en el siguiente ciclo natural; sin editar derivados ni ejecutar Actions."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-CONTRATO-CONVENIO",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Siete casos originales del tema 13 específico de Administrativo C1: relación laboral, causa temporal, sustitución, fijo-discontinuo y ámbito y vigencia del IX Convenio (DOCM 145, NID 2026/5749).",
+      "evidence": [
+        "content/jccm-2026/contrato-convenio-administrativo.html",
+        "content/jccm-2026/programas.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS: selector exacto, siete soluciones por teclado, enlaces y retorno sin errores ni desbordamiento. No cubre todas las modalidades ni el convenio íntegro; no modifica bancos ni calificación. Pendiente Pages."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-SEGURIDAD-SOCIAL",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Siete casos originales del tema 14 específico de Administrativo C1: afiliación única, Régimen General, período de prueba, responsable del ingreso, liquidación directa, RETA y MUFACE frente a Clases Pasivas.",
+      "evidence": [
+        "content/jccm-2026/seguridad-social-administrativo.html",
+        "content/jccm-2026/programas.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS: selector exacto, siete soluciones por teclado, enlaces y retorno sin errores ni desbordamiento. No incluye tablas ni el régimen íntegro de cotización y prestaciones. Sin modificar bancos ni calificación; pendiente Pages."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-PRESTACIONES",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Siete casos originales del tema 15 específico de Administrativo C1: alta de pleno derecho, carencia por enfermedad común frente a accidente, comienzo del subsidio, prórroga y agotamiento de incapacidad temporal.",
+      "evidence": [
+        "content/jccm-2026/prestaciones-administrativo.html",
+        "content/jccm-2026/programas.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS: selector exacto, siete soluciones por teclado, enlaces y retorno sin errores ni desbordamiento. No cubre todas las prestaciones ni situaciones especiales; no modifica bancos ni calificación. Pendiente Pages."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-PREFLIGHT-T01-T15",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01",
+        "OPS-ACTIONS-QUOTA-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Preflight conjunto de repaso específico T01–T15: corregidos siete validadores que exigían que su enlace fuera el último. Resultado original 7/13; tras corregir, 13/13. Simular un enlace posterior conserva 13/13; retirar la conexión de prestaciones hace fallar su prueba.",
+      "evidence": [
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Node local sobre el lote exacto. No modifica páginas, bancos ni calificación; no sustituye exportación ni comprobación posterior en Pages. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-MODIFICACIONES-PRESUPUESTO",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Siete casos originales del tema 16 específico de Administrativo C1: plurianuales, extraordinario frente a suplemento, anticipo, ampliación, transferencia e incorporación. Enlaza el repaso común sin duplicarlo.",
+      "evidence": [
+        "content/jccm-2026/modificaciones-presupuesto-administrativo.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/presupuesto-comun.html",
+        "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS. Selector de Administrativo, siete soluciones por teclado, enlaces y retorno sin errores ni desbordamiento. No cubre todas las excepciones anuales; no modifica bancos ni calificación. Pendiente Pages."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-EJECUCION-GASTO",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Siete casos originales del tema 17 específico de Administrativo C1: delegación y gestión de gasto, ordenador general, plan de fondos, documentos D/O/AD, propuesta y prueba de pago material.",
+      "evidence": [
+        "content/jccm-2026/ejecucion-gasto-administrativo.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/presupuesto-comun.html",
+        "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS. Selector de Administrativo, siete soluciones por teclado, enlace preciso al caso común y retorno sin errores ni desbordamiento. No abarca todos los procedimientos especiales; no modifica bancos ni calificación. Pendiente Pages."
+    },
+    {
+      "id": "LOG-20261217-JCCM-ADMIN-C1-SUBVENCIONES",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Siete casos originales del tema 18 específico de Administrativo C1: bases, concurrencia simplificada, ayuda singular inferior a 60.000 euros, crédito anual, declaración responsable, plazo/silencio y requisito de pago.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/subvenciones-administrativo.html",
+        "content/jccm-2026/presupuesto-comun.html",
+        "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS. Selector de Administrativo, siete soluciones por teclado, enlace preciso al caso común y retorno. No cubre el régimen completo ni cambia bancos, notas o estados. Pendiente Pages."
+    },
+    {
+      "id": "LOG-20261217-RADAR-ORDINARIO-50141729678",
+      "at": "2026-12-17",
+      "taskIds": [
+        "RAD-12",
+        "OPS-ACTIONS-QUOTA-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "El ciclo ordinario 50141729678 confirma que el enlace de suscripción madrileño con 404 fue el único ID retirado; no aparece en oportunidades, intentos ni directo.",
+      "evidence": [],
+      "limit": "1237 anuncios, 1710 candidatos, 0 nuevos y 0 intentos de bases. 18 minutos redondeados por job, no facturación. Sin prueba en vivo de E3707, cierre general ni publicación Pages."
     }
   ],
   "decisions": [
@@ -9602,5 +9943,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-16T22:58:39.000Z"
+  "updatedAtUtc": "2026-12-17T21:04:53.000Z"
 }
