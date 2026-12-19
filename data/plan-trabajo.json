@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-18",
   "policy": {
     "purpose": "Registro MAESTRO único, editable solo en repositorio privado opoweb-dev. opoweb-v2/data/plan-trabajo.json es copia filtrada y derivada para plan.html, nunca se edita directamente.",
     "states": [
@@ -14,7 +14,7 @@
     "deduplication": "Usar id estable; buscar tarea existente antes de crear otra. Nuevos hallazgos se agregan como tareas sólo si tienen entregable y criterio de cierre.",
     "closePhases": "Una fase se considera completada únicamente cuando TODAS sus tareas están HECHO; los bloqueos pendientes impiden el cierre.",
     "sourceOfTruth": "Fuente editable única: opoweb-dev/main/data/plan-trabajo.json. La publicación pública la genera tools/build-public-site.mjs; AUDITORIA_CONTINUA.md, docs/PLAN_UNICO_OPOWEB_RADAR.md y demás planes son históricos, no colas activas.",
-    "priorities": "Desde 04/12/2026 OpoWeb concentra entregas en Diputación C1 y La Puebla C2 segundo ejercicio según executionBoard; alternar con preferencia temporal a C1 hasta su examen. QA y publicación necesarios, presupuesto adicional 0, sin lanzamientos manuales rutinarios. Radar conserva prioridades propias.",
+    "priorities": "Desde 18/12/2026: preparación La Puebla segundo ejercicio prioritaria ante cambios o comprobación programada; Casarrubios, Diputación C2 si fuente nueva, JCCM y materiales reutilizables. Radar mantiene oportunidades compatibles y seguimiento oficial. Reparto orientativo de esfuerzo 60% preparación, 25% detección/bolsas, 10% auditoría jurídica, 5% mantenimiento técnico; adaptar a fechas oficiales e incidencias materiales, sin cuotas rígidas. QA imprescindible, gasto adicional cero, sin lanzamientos manuales rutinarios.",
     "evidenceStandard": "HECHO acredita estrictamente la entrega definida, PARCIAL ejecución incompleta con hito verificable, EN_CURSO trabajo activo, BLOQUEADA dependencia objetiva, PENDIENTE sin entregar. Un archivo existente no prueba revisión jurídica, E2E o CI.",
     "syncRule": "NUNCA editar opoweb-v2/main ni site como repositorio fuente; toda corrección pasa por privado, filtro de privacidad, pruebas y publicación que sincroniza ambas ramas públicas.",
     "notGoingBackward": "Antes de iniciar tarea comprobar clave estable, hitos completados, variantes de archivos por SHA, notas históricas ya cerradas, resultado de última CI y si la tarea fue implementada en herramientas privadas.",
@@ -25,7 +25,7 @@
     "nextAction": "Cada tarea abierta puede declarar nextAction y blockers: una sola acción siguiente concreta, sin duplicar el trabajo ya registrado en completedSubsteps.",
     "decisionRule": "Las decisiones del selector, fuentes, privacidad y estados se conservan en decisions con clave estable. Cambiar una decisión exige evento posterior que indique motivo y referencia previa.",
     "priorityRule": "Priorizar trabajo con evidencia legal y utilidad de estudio; no cerrar tareas por publicación de UI o prueba parcial. No equiparar OEP a convocatoria ni manual relacionado a tema auditado.",
-    "executionOrder": "CIERRE_PRIMERO: respetar executionBoard como orden único; HECHO queda fuera del tablero activo, evidencias y bitácora accesibles como histórico. No ampliar tareas salvo incidencia sustantiva y verificable.",
+    "executionOrder": "CIERRE_PRIMERO: respetar executionBoard. Si una tarea depende de fecha, fuente externa o ciclo ordinario, avanzar en la siguiente viable. HECHO fuera de ejecución; APARCADA fuera de alcance activo con estado histórico intacto. Priorizar entregables útiles y no ampliar alcance sin necesidad verificable. Informar resultados reales y separar trabajo ejecutable, esperas, vigilancia y retiradas/aplazadas; no perseguir el 100% histórico ni cambiar el denominador para simular cierres.",
     "publicReadOnly": true
   },
   "phases": [
@@ -322,7 +322,7 @@
             "07/12: añadidas diez preguntas compartidas de autocorrección, con soluciones y fuentes fechadas: ocho sobre la reforma publicada en BOP 284/2011 y dos sobre el convenio tipo de BOP 46/2021. No habilita el banco oficial ni altera T06 reservado.",
             "08/12: la matriz compartida con diez preguntas y autocorrección no puntuable está accesible en Pages; no cambia el banco activo ni cierra la cadena normativa."
           ],
-          "nextAction": "El repaso no puntuable ya está publicado. Para cierre integral, incorporar únicamente nueva evidencia oficial pública sobre la eficacia de las reformas y cotejar el banco sin habilitar ítems dudosos."
+          "nextAction": "El repaso no puntuable ya está publicado. Para cierre integral, incorporar únicamente nueva evidencia oficial pública sobre la eficacia de las reformas y cotejar el banco sin habilitar ítems dudosos. Tras el primer ejercicio del 15/12, conservar histórico; no buscar de forma repetitiva si no hay nueva fuente oficial o necesidad de reutilización en preparación activa. Mantener seguimiento oficial del proceso y plazos de alegaciones/resultados."
         },
         {
           "id": "UC3M-01",
@@ -816,7 +816,7 @@
             "https://lapueblademontalban.sedelectronica.es/preview-document/4d342b8d-b0d8-4d42-ae98-ee341677f9b4",
             "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/47996951261"
           ],
-          "nextAction": "Recotejar la normativa aplicable al 15/01/2027 en la comprobación programada, a partir del índice privado de fuentes y preceptos por ID. Comparar primero el blob y revisar cualquier cambio aplicable también en reservas. No repetir pruebas funcionales salvo modificación.",
+          "nextAction": "Prioridad máxima: revisar solo cambios oficiales, defectos materiales o lagunas ejecutables. La siguiente comprobación normativa integral está prevista para el 14/01/2027 y vigencia aplicable al 15/01/2027. Mientras no haya novedad, reutilizar pruebas existentes y avanzar en Casarrubios/JCCM.",
           "completedSubsteps": [
             "04/12: separación inicial en visor de preparación activa segundo ejercicio, información histórica del primero y material complementario plegable; contador provisional explícito 0, deberá sustituirse por contador de modelos nuevos al integrarlos. Conservados diez modelos anteriores. Sintaxis de renderHub comprobada en JS; no E2E ni publicación.",
             "04/12: redactado borrador LP-P2-M01 supuesto A: 25 preguntas contextualizadas, cuatro alternativas, solución y artículos Ley 39/2015; validación estructural de número y opciones distintas. Guardado en borradoresSegundoEjercicio, no evaluable. Consulta del índice BOE consolidado, pendiente cotejo individual de artículos, segundo supuesto, reservas y motor. Commit 6668551.",
@@ -937,7 +937,10 @@
             "content/casarrubios-auxiliar-c2/tema-33/manual.md",
             "content/casarrubios-auxiliar-c2/tema-23/manual.md",
             "content/casarrubios-auxiliar-c2/tema-41/access-practica.html",
-            "content/casarrubios-auxiliar-c2/tema-37/prevencion-puesto.html"
+            "content/casarrubios-auxiliar-c2/tema-37/prevencion-puesto.html",
+            "content/casarrubios-auxiliar-c2/tema-39/datos-municipales.html",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a77",
+            "https://www.boe.es/buscar/act.php?id=BOE-A-2023-11022#df-9"
           ],
           "completedSubsteps": [
             "07/12: ficha de bases e inscripción, estructura de los tres ejercicios y bolsa, 41 temas en títulos abreviados con Anexo I completo enlazado, ruta inicial de reutilización y huecos. Preparación específica incompleta.",
@@ -959,7 +962,8 @@
             "12/12 UTC: T23 de contratación incorporado a mapa y programa con manual específico, 32 anclas de LCSP y siete preguntas resueltas. Cotejo de BOP p. 26, mapa 41 y Chromium 390/1280; no activa banco. Queda publicación ordinaria de siete manuales (45 preguntas resueltas acumuladas).",
             "13/12: siete manuales T21–23/T31–34 (45 preguntas resueltas) coinciden con la rama servida. Mapa 41 temas y salto al T23 verificados en Chromium 390/1280.",
             "15/12: práctica focal Access T41, ocho preguntas originales sobre relaciones, criterios, Null, selección, formularios e informes. Cotejo Microsoft y Node de la tabla, teclado/navegación 390/1280 PASS. No acredita ejecución de Access ni cubre el tema completo. Pendiente Pages.",
-            "15/12: en Pages las prácticas T37 prevención y T41 Access con blobs exactos, previamente verificadas en Chromium."
+            "15/12: en Pages las prácticas T37 prevención y T41 Access con blobs exactos, previamente verificadas en Chromium.",
+            "18/12: supervisión focal de siete situaciones de protección de datos T39. Se corrige caso 7 por art. 77.2 LO 3/2018 vigente desde 10/05/2023 y se conserva distinción de potestades generales RGPD. El error estaba también en manual C2 T10, DT-C2-T10-014 y su copia DIP-C2-SIM-005-Q28; corregidos en lote con misma clave. Prueba Node de mapa y página PASS, confrontación JSON de todos los IDs/claves y copia PASS. Pendiente verificar publicación corregida."
           ],
           "nextAction": "Mantener vigilancia del BOE existente y continuar adaptación del temario según prioridades, sin repetir entrenamientos verificados. Los siete manuales publicados no acreditan el temario completo."
         }
@@ -1207,7 +1211,10 @@
           "state": "PENDIENTE",
           "acceptance": "Añadir datos únicamente si origen/destino, medio, fuente y momento de cálculo están comprobados.",
           "evidencePaths": [],
-          "nextAction": "Mantener en reserva hasta disponer de método y fuente de rutas; no mostrar distancias inferidas."
+          "nextAction": "Ninguna. Retirada del alcance activo por decisión del usuario el 18/12/2026. No desarrollar ni reactivar automáticamente.",
+          "priority": "APARCADA_POR_DECISION_USUARIO",
+          "deferredUntil": "NUEVA_AUTORIZACION_EXPRESA_DEL_USUARIO",
+          "note": "RETIRADA DEL ALCANCE ACTIVO — decisión del 18/12/2026. Se conserva ID, estado histórico, aceptación y evidencias; no computar como HECHO."
         },
         {
           "id": "RAD-11",
@@ -1414,19 +1421,21 @@
           "id": "RAD-UI-VENCIMIENTOS-01",
           "title": "Mejora incremental del panel OpoRadar: convocatorias y vencimientos",
           "state": "PENDIENTE",
-          "priority": "MEDIA",
+          "priority": "APARCADA_POR_DECISION_USUARIO",
           "acceptance": "En radar.html y componentes existentes, sin nuevo portal ni migración: contadores separados de convocatorias abiertas y plazas acreditadas (desconocidas aparte), cierre próximo y días restantes solo con vencimiento verificado, fecha de actualización real, orden por cierre y filtros compatibles con los actuales. Distinguir OEP, bolsa, régimen, vínculo, modalidad y fases; no sumar duplicados ni exposición personal. Verificar sobre datos reales y fixtures, móvil/escritorio, privacidad y publicación ordinaria.",
           "evidencePaths": [],
-          "nextAction": "Tras cerrar prioridades vigentes, inventariar contadores/filtros ya existentes y añadir solo lagunas verificadas."
+          "nextAction": "Ninguna por ahora. Aplazada por decisión del usuario el 18/12/2026. No ejecutar automáticamente; reevaluar solo por necesidad real y decisión expresa.",
+          "deferredUntil": "REVISION_EXPRESA_DE_PRIORIDAD_Y_NECESIDAD_REAL",
+          "note": "APLAZADA — decisión del 18/12/2026. Se conserva ID, estado histórico, aceptación y evidencias; no computar como HECHO."
         },
         {
           "id": "RAD-DIRECTORIO-BOLSAS-01",
           "title": "Directorio incremental de bolsas públicas y acceso",
           "state": "PENDIENTE",
           "priority": "MEDIA",
-          "acceptance": "Ampliar Radar existente con fichas oficiales de bolsas de Toledo y sur de Madrid, incluidos SESCAM/SELECTA, SERMAS y entidades locales: categoría, inscripción permanente o temporal, estado, fechas, bases, actualización de méritos, requisitos y reglas de llamamiento/renuncia solo acreditadas, enlaces oficiales y última revisión; separar oportunidad nueva de seguimiento personal. No crear un segundo rastreador ni aviso duplicado. Validar navegación, procedencia, cobertura declarada y publicación.",
+          "acceptance": "Ampliar Radar existente con fichas oficiales de bolsas de Toledo y sur de Madrid, incluidos SESCAM/SELECTA, SERMAS y entidades locales: categoría, inscripción permanente o temporal, estado, fechas, bases, actualización de méritos, requisitos y reglas de llamamiento/renuncia solo acreditadas, enlaces oficiales y última revisión; separar oportunidad nueva de seguimiento personal. No crear un segundo rastreador ni aviso duplicado. Validar navegación, procedencia, cobertura declarada y publicación. Alcance práctico 18/12/2026: enriquecer las fichas y filtros de Radar que ya existen solo con bolsas compatibles, útiles y verificadas; priorizar apertura/inscripción, requisitos, plazos y enlace oficial. No crear un portal o censo exhaustivo de bolsas ni duplicar información entre fichas.",
           "evidencePaths": [],
-          "nextAction": "Reutilizar RAD-07/RAD-12/RAD-13 y su inventario tras sus entregas prioritarias; comprobar directorios existentes antes de crear vistas."
+          "nextAction": "Integrar, cuando haya una oportunidad real o registro útil verificado, los datos de bolsas en Radar existente, reutilizando RAD-07/RAD-12/RAD-13 y sus fuentes. No abrir un desarrollo separado."
         }
       ],
       "operatingMode": "OPERATIVO_EN_MANTENIMIENTO_CON_BRECHAS_DE_CALIDAD",
@@ -1713,8 +1722,8 @@
           "id": "QA-SYMMETRY-01",
           "title": "Homogeneizar experiencia y estructura de convocatorias",
           "state": "PARCIAL",
-          "priority": "ALTA",
-          "acceptance": "Matriz C01–C10 por cada convocatoria seleccionada con evidencias, navegación y componentes comunes, recursos propios o reutilización trazable, no aplica motivado, pruebas local/Pages y publicación filtrada. UC3M solo conservar sin reabrir.",
+          "priority": "MEDIA",
+          "acceptance": "Matriz C01–C10 por cada convocatoria seleccionada con evidencias, navegación y componentes comunes, recursos propios o reutilización trazable, no aplica motivado, pruebas local/Pages y publicación filtrada. UC3M solo conservar sin reabrir. Alcance simplificado por decisión 18/12/2026: reutilizar comprobaciones C01–C10 válidas, validar cambios y dependencias reales en convocatorias activas y corregir regresiones, navegación, corrección, accesibilidad o riesgos jurídicos materiales. No exigir igualdad estética exhaustiva, repetir matrices de componentes compartidos ni añadir otro navegador sin un defecto o necesidad concreta.",
           "evidencePaths": [
             "plan.html",
             "data/plan-trabajo.json",
@@ -1724,12 +1733,11 @@
             "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/48954975759"
           ],
           "remainingSubsteps": [
-            "Unificar la presentación y enlaces de recursos, conservando formatos oficiales particulares.",
-            "Resolver diferencias pendientes mediante tareas existentes; no duplicar JCCM, fichas, C2 práctica ni manifiestos.",
-            "Verificar navegación, corrección, persistencia, accesibilidad, privacidad y publicación con evidencia individual.",
-            "Registrar excepciones y estados pendientes; no cerrar por mera igualdad visual."
+            "Resolver lagunas funcionales verificadas mediante tareas existentes y componentes comunes.",
+            "Verificar los cambios relevantes de navegación, corrección, persistencia, accesibilidad, privacidad y publicación; reutilizar pruebas válidas.",
+            "Registrar excepciones y evidencias, sin exigir uniformidad visual exhaustiva."
           ],
-          "nextAction": "Completar C02/C06/C07 pendientes por convocatoria y mantener pendiente otro motor de navegador. No repetir pruebas ya verificadas sin regresión.",
+          "nextAction": "Atender únicamente lagunas funcionales comprobadas de las convocatorias activas conforme a C01–C10, reutilizando pruebas existentes. Sin campañas de simetría visual ni pruebas adicionales por rutina.",
           "completedSubsteps": [
             "26/11: publicación 45859764282 y Pages 45859852618 SUCCESS, plan.html público incluye uniform-standard. Norma C01–C10 visible; no acredita adaptación de convocatorias.",
             "06/12: inventariados C01–C10 para las ocho convocatorias o itinerarios, distinguiendo verificación documental, pruebas locales, bloqueo y aparcamiento. Corregido C04: la navegación conserva la convocatoria al entrar a práctica; JCCM/SESCAM de referencia van a su ficha en lugar de abrir ejercicios de otra convocatoria. Ocho selecciones comprobadas en Chromium a 390 y 1280 px.",
@@ -1780,19 +1788,23 @@
           "id": "QA-PLAZOS-CALC-01",
           "title": "Calculadora de plazos administrativos integrada",
           "state": "PENDIENTE",
-          "priority": "MEDIA",
+          "priority": "APARCADA_POR_DECISION_USUARIO",
           "acceptance": "Añadir herramienta accesible desde Radar/estudio reutilizando detector de RAD-06 y comprobaciones RAD-02; no sustituir motor existente. Casos de días hábiles/naturales, meses y años, inicio y vencimiento, calendarios oficiales estatal/autonómico/local, ámbito del registro electrónico y art. 30/31 Ley 39/2015; indicar calendario incompleto, discrepancias y vencimiento orientativo/no confirmado. Pruebas de festivos, fin de mes, fin de semana, cambio de año y caso oficial, navegador móvil/escritorio y publicación agrupada.",
           "evidencePaths": [],
-          "nextAction": "Inventariar cálculo y calendarios existentes; preparar casos de regresión sin reabrir RAD-06."
+          "nextAction": "Ninguna por ahora. Aplazada por decisión del usuario el 18/12/2026. No ejecutar automáticamente; reevaluar solo por necesidad real y decisión expresa.",
+          "deferredUntil": "REVISION_EXPRESA_DE_PRIORIDAD_Y_NECESIDAD_REAL",
+          "note": "APLAZADA — decisión del 18/12/2026. Se conserva ID, estado histórico, aceptación y evidencias; no computar como HECHO."
         },
         {
           "id": "QA-RETRIBUCIONES-01",
           "title": "Estimador orientativo de retribuciones públicas",
           "state": "PENDIENTE",
-          "priority": "BAJA",
+          "priority": "APARCADA_POR_DECISION_USUARIO",
           "acceptance": "Herramienta complementaria con fuentes presupuestarias oficiales fechadas, subgrupo/régimen y administración, sueldo base, destino/específico cuando consten, trienios, extras y bruto anual; neto solo estimado con supuestos de IRPF/cotización explícitos y sin guardar datos personales. No inventar complementos ni garantizar salario. Reutilizar UI, probar cálculos y publicar por lote ordinario; no incluir calculadoras generalistas de despido/paro.",
           "evidencePaths": [],
-          "nextAction": "Posponer hasta completar estudio y Radar prioritarios; comprobar si ya existe estimador reutilizable."
+          "nextAction": "Ninguna. Retirada del alcance activo por decisión del usuario el 18/12/2026. No desarrollar ni reactivar automáticamente.",
+          "deferredUntil": "NUEVA_AUTORIZACION_EXPRESA_DEL_USUARIO",
+          "note": "RETIRADA DEL ALCANCE ACTIVO — decisión del 18/12/2026. Se conserva ID, estado histórico, aceptación y evidencias; no computar como HECHO."
         }
       ]
     },
@@ -1881,7 +1893,7 @@
           "evidencePaths": [
             "data/plan-trabajo.json"
           ],
-          "note": "Se ha completado inventario de metadatos y lectura de fuentes de planificación principales; no se afirma lectura textual de cada uno de los 1.905 blobs.",
+          "note": "Se ha completado inventario de metadatos y lectura de fuentes de planificación principales; no se afirma lectura textual de cada uno de los 1.905 blobs.\nAPLAZADA — decisión del 18/12/2026. Se conserva ID, estado histórico, aceptación y evidencias; no computar como HECHO.",
           "completedSubsteps": [
             "37/37 informes históricos audit/*.md leídos y reconciliados con los manifiestos y planes",
             "Comparación de SHA/rutas para 824 públicos y 1081 privados en snapshot inicial",
@@ -1893,7 +1905,9 @@
             "Revisar por riesgo los scripts y pruebas exclusivos del privado, no solo nombres y SHA",
             "Cerrar dependencias nuevas detectadas sin reiniciar temas ya auditados"
           ],
-          "nextAction": "Auditar ramas históricas y dependencias PR antes de borrar; mantener main+site en público porque Pages se sirve desde site y no comparten ancestro aunque los archivos sean iguales. Simplificar a una rama solo mediante migración separada con rollback y prueba de Pages."
+          "nextAction": "Ninguna por ahora. Aplazada por decisión del usuario el 18/12/2026. No ejecutar automáticamente; reevaluar solo por necesidad real y decisión expresa.",
+          "priority": "APARCADA_POR_DECISION_USUARIO",
+          "deferredUntil": "REVISION_EXPRESA_DE_PRIORIDAD_Y_NECESIDAD_REAL"
         },
         {
           "id": "OPS-ACTIONS-QUOTA-01",
@@ -1922,7 +1936,7 @@
             "Separar pruebas públicas compatibles de pruebas privadas; no publicar código de radar privado, datos, secretos ni evidencias personales.",
             "Tras 01/12, validar ejecución de cron, gates, privacidad, publicación y E2E; revisar consumo semanal y ajustar. No relanzar trabajos mientras cuota agotada."
           ],
-          "nextAction": "Mantener revisión semanal: 817 s en el tercer ciclo comparable tras el salto confirman deriva sostenida del paso de rastreo. Usar telemetría existente, sin atribuir causa, facturación ni relanzar acciones."
+          "nextAction": "Medir ahorro real de la optimización de Chromium en el siguiente ciclo ordinario; revisar telemetría existente semanalmente. Actuar solo ante evidencia de riesgo de superar cuota o pérdida de cobertura; sin nuevas optimizaciones especulativas ni Actions adicionales."
         }
       ]
     }
@@ -2317,7 +2331,7 @@
       "sources": "Contrastar hechos jurídico-test (plazos, órganos, mayorías, cuantías, excepciones) contra BOE/BOP/DOCM/BOCM y boletines oficiales consolidados aplicables. Fecha de corte normativa específica por convocatoria cuando la base la fija. No inventar reforma, entrada en vigor ni fecha de publicación.",
       "fidelity": "Mantener literalidad de definiciones normativas esenciales sin copiar legislación ajena ilimitadamente. Explicar reglas, excepciones, efectos y supuestos de examen.",
       "markup": "Markdown limpio, títulos ##/###, párrafos cortos y viñetas, negrita en plazos, fechas, cuantías, mayorías y órganos; tablas comparativas para conceptos confundibles; cierre de subapartado clave mediante cita exacta > ⚠️ **¡Foco Examen!:** solo con trampa real.",
-      "coverage": "Para cada tema: programa literal, resumen, manual por bloques, matrices inciso→norma→artículo→contenido, tablas, esquema final, preguntas, respuestas justificadas, supuestos/simulacros pertinentes y referencias.",
+      "coverage": "Para cada tema: programa literal, resumen, manual por bloques, matrices inciso→norma→artículo→contenido, tablas, esquema final, preguntas, respuestas justificadas, supuestos/simulacros pertinentes y referencias. Reutilizar un único núcleo normativo/manual/banco cuando coincida contenido y corte jurídico, con mapa del programa específico y adaptaciones necesarias; evitar copias, matrices o auditorías redundantes. Mantener todos los epígrafes exigibles y verificación de fuentes, preguntas y formato oficial.",
       "questions": "Una única respuesta inequívoca por pregunta, cuatro opciones cuando lo exija convocatoria, clave y fundamento trazable; distractores plausibles sin otra respuesta defendible. No atribuir preguntas propias a exámenes oficiales. Nunca duplicar bancos ni contar repetidas como nueva cobertura.",
       "status": "AUDITADO es etiqueta documental; no significa certificación E2E, vigencia jurídica integral ni apto. Mantener estados de cada tema en manifiestos y el resumen de trabajo solo aquí.",
       "prioritization": "Priorización pragmática por fecha de examen. Dudas de corte legal se señalan y tratan de forma proporcional sin impedir estudiar, salvo respuestas materialmente dudosas.",
@@ -2348,16 +2362,12 @@
           "C10 Evidencia por convocatoria y control: fecha, alcance, commit/run, resultado HECHO/PARCIAL/PENDIENTE/BLOQUEADA o NO_APLICA justificado. No confundir existencia con auditoría."
         ],
         "order": [
-          "STUDY-DIP-C1-REVIEW-01",
           "LP-PRACT-02",
-          "STUDY-DIP-FINAL-01",
-          "STUDY-DIP-C2-PRACT-01",
+          "STUDY-CASARRUBIOS-C2-01",
           "JCCM-2026-01",
           "STUDY-RECAP-01",
-          "QA-MANIFEST-01",
-          "QA-SYMMETRY-01",
-          "QA-02",
-          "OPS-05"
+          "STUDY-EXAM-ARCHIVE-01",
+          "QA-SYMMETRY-01"
         ],
         "scope": [
           "La Puebla C2",
@@ -2389,9 +2399,9 @@
       "deletion": "Comprobar imports, enlaces, test y workflows antes de eliminar; en el maestro anotar path, SHA, commit y restauración. Fuentes jurídicas y evidencias técnicas no son redundancia de estado: conservar si sustentan calidad.",
       "delivery": "Terminar entregables completos antes de abrir nuevas líneas. Agrupar cambios y compartir una validación de CI, sin gasto adicional ni ejecuciones manuales rutinarias. Distinguir pruebas locales, exportadas y públicas.",
       "priorities": [
-        "OpoWeb: repaso final Diputación C1 y adaptación oficial segundo ejercicio La Puebla C2, con QA/publicación imprescindible. Tras ambos, DIP C2, JCCM, fichas, manifiestos, simetría y QA según tablero.",
-        "OpoRadar: RAD-12 recuperación fuentes, RAD-13 expedientes, RAD-JCCM-2026 vigilancia; después RAD-07/RAD-10.",
-        "UC3M aparcada; OAPGT espera oficial. No reabrir entregas cerradas sin incidencia concreta."
+        "OpoWeb: La Puebla 15/01, cotejo 14/01 y novedades materiales; durante espera, Casarrubios, Diputación C2 si fuente nueva y JCCM. Fichas, bancos y simulacros reutilizables para convocatorias activas.",
+        "OpoRadar: nuevas oportunidades compatibles y bolsas/sustituciones; Web Alert sigue cambios de procesos activos. RAD-12/13/07 y seguimiento JCCM según riesgo y plazos, sin duplicar rastreos.",
+        "QA selectiva por versión y riesgo, preservar rigor jurídico, funcionalidad, privacidad y publicación agrupada; usar pruebas ya válidas. No reauditar oposiciones celebradas salvo necesidad vigente, oficial o reutilización real; OAPGT en espera oficial, UC3M aparcada."
       ],
       "reviewScope": "Un árbol por SHA y un informe histórico leído no equivalen a auditoría completa del contenido de cada archivo. No inflar cobertura.",
       "bitacora": "Antes de cada tanda: consultar IDs, bitácora, decisiones y último CI; actualizar la misma tarea y añadir solo un evento verificable; no duplicar tareas ni informes. Una fase HECHO requiere todas sus tareas HECHO.",
@@ -2406,7 +2416,7 @@
       "archive": "Historial Git y documentos técnicos necesarios; no se consultan para decidir siguiente tarea cuando contradigan este plan."
     },
     "priorities": {},
-    "pausedScope": "UC3M: sin trabajo activo ni seguimientos por decisión del usuario (22/11/2026). Mantener materiales históricos y estado pendiente sin reabrir hasta petición expresa."
+    "pausedScope": "UC3M: sin trabajo activo ni seguimientos por decisión del usuario (22/11/2026). Mantener materiales históricos y estado pendiente sin reabrir hasta petición expresa. Desde 18/12/2026 se retiran RAD-10 y QA-RETRIBUCIONES-01; se aplazan QA-PLAZOS-CALC-01, OPS-05 y RAD-UI-VENCIMIENTOS-01. Conservar historial, no reactivar automáticamente."
   },
   "bitacora": [
     {
@@ -9586,6 +9596,788 @@
       "summary": "El ciclo ordinario 50141729678 confirma que el enlace de suscripción madrileño con 404 fue el único ID retirado; no aparece en oportunidades, intentos ni directo.",
       "evidence": [],
       "limit": "1237 anuncios, 1710 candidatos, 0 nuevos y 0 intentos de bases. 18 minutos redondeados por job, no facturación. Sin prueba en vivo de E3707, cierre general ni publicación Pages."
+    },
+    {
+      "id": "LOG-20261217-PAGES-ORDINARIA-50161949549",
+      "at": "2026-12-17",
+      "taskIds": [
+        "JCCM-2026-01",
+        "OPS-ACTIONS-QUOTA-01",
+        "RAD-12"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Pages ordinaria verificada: 15 repasos nuevos de Administrativo C1 JCCM, 102 casos resueltos, y enlaces focales para los temas específicos 1–18.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/50162021017"
+      ],
+      "limit": "22 HTTP 200 con bytes idénticos a site, 20 idénticos también a la fuente privada. Sin certificación del temario completo, sin cambio de estados ni Actions adicionales."
+    },
+    {
+      "id": "LOG-20261218-JCCM-ADMIN-C1-TERRITORIO",
+      "at": "2026-12-18",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Siete casos originales del tema 19 específico de Administrativo C1: comarca, límites provinciales, delegación y coordinación de Diputaciones, urbanismo, policía local y régimen local.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/territorio-administrativo.html",
+        "content/jccm-2026/estatuto-organizacion-comun.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1982-20820"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS. Selector exacto, soluciones por teclado, enlace al caso común y vuelta. No abarca el régimen local completo ni modifica bancos, notas o estados. Pendiente Pages."
+    },
+    {
+      "id": "LOG-20261218-E2E-ORDINARIA-50176302729",
+      "at": "2026-12-18",
+      "taskIds": [
+        "OPS-ACTIONS-QUOTA-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "E2E ordinaria 50176302729 exitosa con exportación filtrada, privacidad local, navegación y accesibilidad en Pages.",
+      "evidence": [],
+      "limit": "Todo el job 154737219945 pasó; no equivale a cubrir cada repaso ni incluye el nuevo tema 19. Sin ejecución manual."
+    },
+    {
+      "id": "LOG-20261218-JCCM-INFORMATICA-BASICA-C1",
+      "at": "2026-12-18",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculado el repaso de informática básica al tema específico 20 de Administrativo C1: ocho casos de hardware, sistemas, almacenamiento y protección de archivos.",
+      "evidence": [
+        "content/jccm-2026/informatica-basica-administrativo.html",
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Node y Chromium 390/1280: tema exacto, teclado, enlace de seguridad y aislamiento de las otras escalas. Pendiente publicación ordinaria; no es temario completo ni activa banco. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261218-JCCM-WINDOWS11-ESCRITORIO-C1",
+      "at": "2026-12-18",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculado el repaso focal del tema específico 21 de Administrativo C1: siete casos cotejados con Microsoft sobre ventanas, escritorios, Inicio, menús, cuadros de diálogo y ayuda de Windows 11.",
+      "evidence": [
+        "content/jccm-2026/windows11-escritorio-administrativo.html",
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS para enlace al epígrafe exacto, teclado, retorno y separación de otras escalas. Pendiente publicación ordinaria; no es temario completo ni cubre el Explorador del tema 22. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261218-JCCM-WINDOWS11-EXPLORADOR-C1",
+      "at": "2026-12-18",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculado el repaso focal del tema específico 22 de Administrativo C1: ocho casos cotejados con Microsoft sobre Explorador, archivos, búsqueda, impresoras, Administrador de tareas y Recortes.",
+      "evidence": [
+        "content/jccm-2026/windows11-explorador-administrativo.html",
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS para enlace al epígrafe exacto, teclado, retorno y separación de otras escalas. Pendiente publicación ordinaria; no es temario completo. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261218-JCCM-WORD2019-C1",
+      "at": "2026-12-18",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculado el repaso focal del tema específico 23 de Administrativo C1: cinco casos de Word 2019 y tres ejercicios reutilizados de Casarrubios, con referencias Microsoft.",
+      "evidence": [
+        "content/jccm-2026/word2019-administrativo.html",
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS para epígrafe exacto, teclado, tres enlaces con ancla, retorno y separación de otras escalas. Pendiente publicación ordinaria; no es temario completo. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261218-JCCM-EXCEL2019-C1",
+      "at": "2026-12-18",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculado el repaso focal del tema específico 24 de Administrativo C1: seis casos de Excel 2019 y seis ejercicios de fórmulas reutilizados de Casarrubios, con referencias Microsoft.",
+      "evidence": [
+        "content/jccm-2026/excel2019-administrativo.html",
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS para epígrafe, teclado, enlace al registro ficticio, retorno y separación de otras escalas. Pendiente publicación ordinaria; no es temario completo. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261218-JCCM-INTERNET-NAVEGADORES-C1",
+      "at": "2026-12-18",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculado el repaso focal del tema específico 25 de Administrativo C1: siete casos de DNS y HTTP/HTTPS, favoritos y marcadores, historial y búsqueda en Edge y Chrome, con IETF, Microsoft y Google.",
+      "evidence": [
+        "content/jccm-2026/internet-navegadores-administrativo.html",
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS para epígrafe, teclado, dos fuentes de atajos, enlace de repaso, retorno y separación de otras escalas. Pendiente publicación ordinaria; no es temario completo. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261218-JCCM-CORREO-COLABORACION-C1",
+      "at": "2026-12-18",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculado el repaso focal del tema específico 26 de Administrativo C1: siete casos sobre correo, Outlook clásico 2019, OneDrive y Teams, cotejados con Microsoft y RFC.",
+      "evidence": [
+        "content/jccm-2026/correo-colaboracion-administrativo.html",
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS para epígrafe, teclado, enlace de repaso, retorno y separación de otras escalas. Pendiente publicación ordinaria; no es temario completo. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261218-JCCM-PREFLIGHT-T19-T26",
+      "at": "2026-12-18",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Prevalidado el lote de 55 casos de Administrativo C1 (temas específicos 19–26): ocho validadores PASS sobre la copia filtrada y 14 archivos coincidentes.",
+      "evidence": [
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Prueba focal con las reglas vigentes de inclusión y privacidad; no equivale a exportación completa ni a publicación en Pages. Sin Actions adicionales; no cambia el estado de la tarea."
+    },
+    {
+      "id": "LOG-20261218-RADAR-DERIVA-CHROMIUM",
+      "at": "2026-12-18",
+      "taskIds": [
+        "OPS-ACTIONS-QUOTA-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Comparados ocho ciclos ordinarios: Chromium pasó de 69 a 194 s con once tiempos de espera secuenciales; el último ciclo sigue con diez. Los archivos del preflight no cambiaron en el salto.",
+      "evidence": [],
+      "limit": "La causa del aumento de 254 a 824 s en el rastreo principal no está verificada; 18–20 minutos recientes son redondeo por jobs, no facturación. Sin relanzamientos ni cambios de frecuencia."
+    },
+    {
+      "id": "LOG-20261218-RADAR-PREFLIGHT-PARALELO-ACOTADO",
+      "at": "2026-12-18",
+      "taskIds": [
+        "OPS-ACTIONS-QUOTA-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Preflight Chromium permite dos contextos como máximo, sin solapar host, proveedor de sedes electrónicas ni municipio. Conserva el orden y las 17 navegaciones originales.",
+      "evidence": [],
+      "limit": "Fixture Node PASS y contraprueba secuencial falla. Sin añadir reintentos, reducir tiempos de espera ni saltar controles HTTP/CAPTCHA; no se ha medido ahorro real. Pendiente siguiente ciclo ordinario; sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261218-SIMPLIFICACION-POR-UTILIDAD",
+      "at": "2026-12-18",
+      "taskIds": [
+        "RAD-10",
+        "QA-RETRIBUCIONES-01",
+        "QA-PLAZOS-CALC-01",
+        "OPS-05",
+        "RAD-UI-VENCIMIENTOS-01",
+        "QA-SYMMETRY-01",
+        "RAD-DIRECTORIO-BOLSAS-01",
+        "LP-PRACT-02",
+        "DIP-C1-02",
+        "OPS-ACTIONS-QUOTA-01",
+        "STUDY-CASARRUBIOS-C2-01",
+        "JCCM-2026-01",
+        "STUDY-RECAP-01",
+        "STUDY-EXAM-ARCHIVE-01",
+        "RAD-07",
+        "RAD-12",
+        "RAD-13",
+        "RAD-JCCM-2026"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Reordenado el tablero de ejecución por decisión de Iván, con dos retiradas de alcance y tres aplazamientos; simplificada QA/bolsas y distinguidas dependencias, vigilancia y tareas viables. Sin cierres artificiales.",
+      "evidence": [],
+      "limit": "No cambia el estado de ninguna tarea, no elimina archivos ni altera publicación, fuentes legales ni código. La decisión no acredita despliegue público."
+    },
+    {
+      "id": "LOG-20261218-LOPDGDD-77-REFORMA-2023-CAS-C2",
+      "at": "2026-12-18",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01",
+        "QA-SYMMETRY-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Cotejo por precepto de siete situaciones de Casarrubios T39: 1–6 correctas; caso 7 utilizaba redacción original derogada de art. 77.2. Reforma Ley 11/2023 DF 9.9 vigente 10/05/2023: declaración infracción y medidas procedentes, excluida multa art. 58.2.i RGPD; potestades generales art. 58 siguen vigentes. Se corrige también el manual C2 T10, DT-C2-T10-014 y copia DIP-C2-SIM-005-Q28 conservando ID y posición correcta, explicación y trampa alineadas.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-39/datos-municipales.html",
+        "content/diputacion-toledo-auxiliar-c2/tema-10/manual.md",
+        "content/diputacion-toledo-auxiliar-c2/tema-10/preguntas.json",
+        "content/diputacion-toledo-auxiliar-c2/simulacros.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a77",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2023-11022#df-9",
+        "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+      ],
+      "limit": "Prueba focal Node CAS_T39_PRACTICA_Y_MAPA_OK ejecutada en scratch con mapa actual. Comparación de JSON completos: solo opción 0, justificación y trampa de los dos IDs, claves intactas y copia equivalente. Se revisó búsqueda de la expresión en manual/banco/ficha/matriz de La Puebla T09, C1 T28 y C2 T10, LP/C2 simulacros, LP supuestos y JCCM seguridad común. Apercibimiento de art. 58 en C1 correcto. Búsqueda global GitHub no devolvió resultados incluso para el archivo conocido; no se acredita cobertura global. No se repite E2E; pendiente publicación ordinaria y verificación Pages, sin lanzamiento manual de Actions."
+    },
+    {
+      "id": "LOG-20261218-CASARRUBIOS-T40-REDES",
+      "at": "2026-12-18",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T40: cinco casos nuevos de redes de oficina y reutilización de repaso de hardware, sistema operativo y DNS ya existente.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-40/redes-oficina.html",
+        "content/casarrubios-auxiliar-c2/index.html"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS para el enlace, vuelta, teclado, tamaño y cuatro anclas reutilizadas. Sin cambios en bancos, convocatoria ni T39. Pendiente publicación ordinaria; no es cobertura integral."
+    },
+    {
+      "id": "LOG-20261218-CASARRUBIOS-T18-PLENO",
+      "at": "2026-12-18",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T18 de Casarrubios: cinco casos originales sobre convocatoria, mayoría simple, acta y certificación, contrastados con LRBRL y ROF.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-18/sesiones-pleno.html",
+        "content/casarrubios-auxiliar-c2/index.html"
+      ],
+      "limit": "Node y Chromium 390/1280 PASS para enlace, vuelta, teclado y ancho. Marco general, no reglamento local ni examen oficial. No modifica bancos. Pendiente publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261218-CASARRUBIOS-T38-REUSO",
+      "at": "2026-12-18",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculados en el tema 38 cuatro casos existentes de la LO 3/2007: discriminación indirecta, embarazo y maternidad, represalias y acciones positivas.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/index.html",
+        "content/jccm-2026/igualdad-comun.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115"
+      ],
+      "limit": "Chromium 390/1280: 4/4 destinos, acceso y apertura con teclado, retorno y ancho correctos. No se duplican casos ni se recomiendan los dos autonómicos para este epígrafe. Pendiente publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261218-RADAR-PREFLIGHT-CICLO-50284464812",
+      "at": "2026-12-18",
+      "taskIds": [
+        "OPS-ACTIONS-QUOTA-01",
+        "RAD-12"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Primer ciclo ordinario posterior al preflight acotado: Chromium 167 s frente a 187 s, sin ahorro global (19 vs 18 min redondeados por job). Se verificó el encaje de La Pueblanueva y Arroyomolinos en sus boletines.",
+      "evidence": [],
+      "limit": "9 nuevos no equivalen a 9 oportunidades válidas; 8/18 bases leídas y persisten 9 HTTP 404 de bolsas. Sin cierre de RAD-12 ni nuevas ejecuciones."
+    },
+    {
+      "id": "LOG-20261218-CASARRUBIOS-T28-PRESUPUESTO",
+      "at": "2026-12-18",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T28: cinco casos originales sobre crédito extraordinario/suplemento, incorporación afectada, aprobación y remisión de la liquidación y remanente negativo.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-28/modificar-liquidar-presupuesto.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+      ],
+      "limit": "Chromium 390/1280: navegación, cinco soluciones por teclado, retorno y ancho correctos. No duplica CAS-TG01-34 (aprobación del presupuesto); no altera bancos. Pendiente publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261218-CASARRUBIOS-T27-GASTO",
+      "at": "2026-12-18",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T27: cinco casos originales sobre fases A/D y O/P, pagos a justificar, reparos y rendición contable.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-27/gasto-pagos-control.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1990-9664",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+      ],
+      "limit": "Chromium 390/1280: navegación, cinco soluciones por teclado, retorno y ancho correctos. No duplica CAS-TG01-33 (especialidad de créditos) ni modifica bancos. Pendiente publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261218-CASARRUBIOS-T24-REGISTRO-ARCHIVO",
+      "at": "2026-12-18",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T24 con cinco casos originales sobre cauce especial de presentación, conservación y migración documental, comunicación de inicio, doble canal electrónico y notificación infructuosa.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-24/registro-archivo-notificaciones.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032"
+      ],
+      "limit": "BOP 232/5564 y artículos cotejados con fuentes oficiales. Chromium local 390/1280: navegación, 5/5 soluciones por teclado, retorno y ancho correctos. No duplica las preguntas del práctico ni la regla de archivo único del test general. No cubre clasificación archivística completa. Pendiente Pages ordinaria."
+    },
+    {
+      "id": "LOG-20261218-CASARRUBIOS-T25-ATENCION-SEDE",
+      "at": "2026-12-18",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T25: cinco casos originales sobre orientación previa, firma asistida, queja frente a recurso, contenido exigido en la sede municipal y diferencia entre consultar y presentar.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-25/atencion-quejas-sede.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+        "https://casarrubiosdelmonte.es/documentos/ordenanzas%20municipales/21-NF-ADMINISTRACION-ELECTRONICA.pdf",
+        "https://casarrubiosdelmonte.sedelectronica.es/info.0"
+      ],
+      "limit": "BOP 232/5564 y ordenanza municipal arts. 5 y 6.j cotejados; no se presume un formulario concreto ni se trasladan plazos de la AGE. Chromium local 390/1280: navegación, 5/5 soluciones por teclado, retorno y ancho correctos. Bancos intactos; pendiente Pages ordinaria."
+    },
+    {
+      "id": "LOG-20261218-CASARRUBIOS-T26-INGRESOS",
+      "at": "2026-12-18",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T26: cinco casos originales sobre ingresos patrimoniales y multas, tasas y precios públicos, contribuciones especiales, aprobación/publicación de ordenanzas e ICIO frente a tasa urbanística.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-26/ingresos-ordenanzas-fiscales.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+        "https://casarrubiosdelmonte.es/ayuntamiento/ordenanzas-municipales/"
+      ],
+      "limit": "BOP 232/5564, TRLRHL y catálogo cotejados. Sin afirmaciones de tarifas vigentes; no duplica la pregunta del test general sobre impuestos obligatorios ni la definición de la tasa local. Chromium 390/1280: navegación, 5/5 soluciones, teclado, retorno y ancho correctos. Pendiente Pages ordinaria."
+    },
+    {
+      "id": "LOG-20261218-CASARRUBIOS-T30-BIENES",
+      "at": "2026-12-18",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada primera práctica específica de T30: cinco casos originales sobre clasificación, desafectación, inventario, uso y recuperación posesoria de bienes municipales.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-30/dominio-publico-patrimonio.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1986-17958"
+      ],
+      "limit": "BOP 232/5564 y artículos cotejados con fuentes oficiales. Chromium 390/1280: navegación, 5/5 soluciones, teclado, retorno y ancho correctos. No describe inventario municipal real ni cubre toda la adquisición de bienes. Bancos intactos; pendiente Pages ordinaria."
+    },
+    {
+      "id": "LOG-20261218-CASARRUBIOS-T29-SERVICIOS",
+      "at": "2026-12-18",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada primera práctica específica de T29: cinco casos originales sobre intervención, servicios mínimos, gestión directa y responsabilidad patrimonial.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-29/accion-servicios-responsabilidad.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+      ],
+      "limit": "BOP 232/5564 y artículos cotejados con fuentes oficiales. Chromium 390/1280: navegación, 5/5 soluciones, teclado, retorno y ancho correctos. No cubre fomento ni toda la gestión indirecta. Bancos intactos; pendiente Pages ordinaria."
+    },
+    {
+      "id": "LOG-20261218-RADAR-50374712487-REINTENTO-FETCH",
+      "at": "2026-12-18",
+      "taskIds": [
+        "OPS-ACTIONS-QUOTA-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Ciclo Radar 50374712487: 1240 anuncios, 1719 candidatos, 0 nuevos. El primer push no era fast-forward y falló la conexión durante el fetch; el job abortó sin guardar el resultado. Se acota el reintento de fetch en el registro principal de Radar.",
+      "evidence": [],
+      "limit": "Bash: reproducido el 128 original y recuperación con reintento; fallos persistentes limitados a cinco intentos, conflicto real abortado y éxito inicial sin operaciones adicionales. No se repitió el rastreo ni se publicó el ciclo fallido; verificar persistencia en el siguiente ordinario. Si Radar está ejecutándose, evitar avanzar main hasta que acabe el registro."
+    },
+    {
+      "id": "LOG-20261218-PUBLICACION-50390360932-EVIDENCIAS",
+      "at": "2026-12-18",
+      "taskIds": [
+        "QA-PUBLISH-02",
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "El publicador ordinario 50390360932 no llegó a sincronizar: el validador rechazó una URL oficial citada en la bitácora. Se corrigen las cuatro referencias exactas del lote de Casarrubios sin autorizar dominios completos.",
+      "evidence": [],
+      "limit": "Validador completo de bitácora en Node con contenidos y rutas del árbol Git; conserva rechazo de parámetros, fragmentos, credenciales y rutas alternativas. Sin nuevo despliegue ni lanzamiento manual; verificar próximo publicador ordinario."
+    },
+    {
+      "id": "LOG-20261218-CASARRUBIOS-T19-PROVINCIA",
+      "at": "2026-12-18",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada primera práctica específica de T19: cinco casos originales sobre órganos provinciales, secretaría e intervención, servicios a municipios, plan provincial y régimen uniprovincial.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-19/provincia-competencias.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "BOP 232/5564 y artículos 32, 36 y 40–41 cotejados. Chromium 390/1280: navegación, 5/5 soluciones, teclado, retorno y ancho correctos. Bancos intactos; no describe órganos concretos de Toledo ni cubre todos los regímenes especiales. Pendiente Pages ordinaria."
+    },
+    {
+      "id": "LOG-20261218-E2E-50404002359-EXPORTACION",
+      "at": "2026-12-18",
+      "taskIds": [
+        "QA-PUBLISH-02"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "E2E ordinario 50404002359 en fe69d9f: exportación filtrada completa en el runner, verificación de procedencia, privacidad local y navegación/axe en Pages correctas.",
+      "evidence": [],
+      "limit": "El exportado de fe69d9f es local al runner, y los E2E de Pages prueban la versión ya publicada. No hubo despliegue nuevo ni verificación pública del lote pendiente."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T20-OTRAS-ENTIDADES",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada primera práctica específica de T20: cinco casos originales sobre adopción del concejo abierto, comarcas, áreas metropolitanas, mancomunidades y entes desconcentrados.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-20/entidades-locales-concejo-abierto.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "BOP 232/5564 y Ley 7/1985 arts. 24 bis, 29 y 42–44 cotejados. Chromium 390/1280 PASS: 5/5, teclado, retorno y ancho. No duplica CAS-TG01-26, no cubre todos los regímenes transitorios o autonómicos; bancos intactos, pendiente Pages ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T10-T14-REUSO",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculados seis casos resueltos ya existentes, tres para T10 (eficacia, defecto de forma y lesividad) y tres para T14 (actos de trámite, alzada frente a reposición y revisión extraordinaria).",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/index.html",
+        "content/jccm-2026/ley39-actos-recursos-comun.html",
+        "content/jccm-2026/revision-impugnacion-administrativo.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "BOP 232/5564 y Ley 39/2015 cotejados. Chromium 390/1280 PASS: 6/6 enlaces por teclado, solución, retorno y ancho. Reutiliza dos páginas sin duplicar materiales ni alterar bancos. Cobertura focal, pendiente de Pages ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T08-T13-REUSO",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculados siete casos ya existentes desde el mapa: tres de delegación, avocación y encomienda (T8) y cuatro de prueba, audiencia, actuaciones complementarias y vía simplificada (T13).",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/index.html",
+        "content/jccm-2026/organos-competencia-administrativo.html",
+        "content/jccm-2026/procedimiento-administrativo.html",
+        "content/jccm-2026/ley39-actos-recursos-comun.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564 y Leyes 39/2015 y 40/2015 cotejados. Exportación aislada 5/5 archivos idénticos y Chromium 390/1280 PASS 7/7 con teclado, solución, retorno y ancho. Caso focal: no cubre toda la tutela local ni el silencio administrativo. Bancos intactos; pendiente de Pages ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T13-SILENCIO",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada la práctica de silencio del T13: cuatro casos diferenciados sobre resolución tardía, certificado, caducidad sancionadora y efectos de la inactividad en procedimientos favorables de oficio.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-13/silencio-deber-resolver.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564 y Ley 39/2015 arts. 24–25 y 95 cotejados. Chromium 390/1280 PASS 4/4: teclado, solución, retorno y ancho. Complementa el repaso de instrucción sin duplicar la pregunta del práctico sobre si subsiste el deber general de resolver. Pendiente de Pages ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T12-ACCESO",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T12: cuatro situaciones de acceso al expediente en curso, transparencia sin condición de interesado, remisión al órgano competente y acceso parcial.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-12/acceso-expediente-archivos.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564, Ley 39/2015 art. 53 y Ley 19/2013 arts. 12–13, 16, 19.1 y DA 1.ª. Chromium 390/1280 PASS 4/4: teclado, solución, retorno y ancho. No duplica los ítems de motivación ni archivo electrónico único; no cubre todos los regímenes sectoriales. Pendiente de Pages ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T11-CAPACIDAD",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T11: cuatro casos sobre capacidad del menor, sucesión del interesado, duración del apoderamiento inscrito y diferencia entre identificación y firma.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-11/capacidad-apoderamiento-firma.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564 y Ley 39/2015 arts. 3.b, 4.3, 6.6 y 11. Chromium 390/1280 PASS 4/4: teclado, solución, retorno y ancho. No duplica comparecencia, acreditación y subsanación del práctico/test; no cubre toda la pluralidad de interesados. Pendiente de Pages ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T16-PADRON",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T16: cuatro casos sobre residencia en varios municipios, cesión de datos, residencia legal y gestión informatizada del padrón.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-16/padron-municipal.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564 y Ley 7/1985 arts. 15–18. Chromium 390/1280 PASS 4/4: teclado, soluciones, vuelta al mapa y ancho. Conserva el manual reutilizado y el test general; no cubre todo el T16. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T17-ORGANOS",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T17: cuatro casos sobre aprobación del reglamento orgánico, separación del servicio, sustitución de Alcaldía e informes de los órganos de estudio.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-17/organos-competencias.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564 y Ley 7/1985 arts. 20–23. Chromium 390/1280 PASS 4/4: teclado, soluciones, fuentes, vuelta al mapa y ancho. Práctica de régimen común; no cubre todo el T17. Bancos y manuales reutilizados intactos. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T15-FUENTES",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada una cronología de siete normas del régimen local desde la Constitución, con dos consultas de repaso sobre clases de entidades y fuentes aplicables.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-15/evolucion-fuentes.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1986-9865",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1986-33252",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1991-10111",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23103",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2013-13756",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564 y referencias oficiales BOE cotejados. Chromium 390/1280 PASS: siete enlaces de fuentes, dos respuestas por teclado, vuelta al mapa y ancho. Complementa los manuales C1 reutilizados; no es una historia exhaustiva ni modifica los bancos. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T05-PODER-JUDICIAL",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada la primera práctica focal T5: cuatro casos sobre cumplimiento de resoluciones, motivación de sentencias, Tribunal Supremo y Tribunales de Instancia.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-05/poder-judicial.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564, Constitución arts. 118, 120 y 123 y LO 6/1985 art. 84 contrastados. Chromium 390/1280 PASS 4/4: teclado, soluciones, fuentes, vuelta al mapa y ancho. Sin duplicar la pregunta del test general sobre independencia judicial; no cubre todo el T5. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T02-T04-REUSO",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculados cinco casos constitucionales de JCCM en el mapa de Casarrubios: cuatro en T2 sobre garantías, Defensor y reforma y uno en T4 sobre confianza y censura.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/index.html",
+        "content/jccm-2026/constitucion-comun.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564 cotejado. Exportación aislada por lista positiva 3/3 idénticos; Chromium 390/1280 PASS 5/5 con teclado, apertura de soluciones y vuelta. No modifica la página fuente ni los bancos; no acredita cobertura íntegra de T2/T4 ni despliegue. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T05-EVITAR-DUPLICADO",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Sustituido el segundo caso de Poder Judicial, redundante con la pregunta de motivación del test general, por uno sobre revocación e indemnización del Estado.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-05/poder-judicial.html",
+        "content/casarrubios-auxiliar-c2/test-general-01.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666"
+      ],
+      "limit": "Constitución art. 121 y Ley Orgánica 6/1985 art. 292.3 contrastados. Chromium 390/1280 PASS en la solución y dos enlaces. Identificadores, otros tres casos y test intactos. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261219-RADAR-50477961411-PERSISTENCIA",
+      "at": "2026-12-19",
+      "taskIds": [
+        "OPS-ACTIONS-QUOTA-01",
+        "RAD-12"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Ciclo ordinario 50477961411 completado y actualización privada de Radar confirmada; 1257 anuncios, 1721 candidatos, 2 nuevos y 2/2 lecturas de bases.",
+      "evidence": [
+        "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26602.pdf"
+      ],
+      "limit": "Push normal exitoso; no se ejercitó el reintento de fetch. No acredita resolución de fichas SERMAS históricas, ni Pages ni costes facturados. Sin Actions manuales."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T04-AGE",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T4 de órganos centrales y periféricos de la AGE: cuatro casos sobre subdirección, secretaría general técnica, subdelegación uniprovincial y dependencia del delegado.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-04/organizacion-age.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564 y Ley 40/2015 arts. 55, 65, 69 y 72. Chromium 390/1280 PASS 4/4: teclado, soluciones, fuentes, vuelta al mapa y ancho. T7, manuales y bancos no se modifican. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T07-ORGANOS-GOBIERNO",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T7 con cuatro casos de atribuciones: creación de órganos, asistencia convocada al Consejo de Ministros, suplencia ministerial y nombramiento de subdirectores.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-07/organos-gobierno.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564, Ley 50/1997 arts. 1, 2, 5 y 13 y Ley 40/2015 art. 62. Chromium 390/1280 PASS 4/4: teclado, soluciones, fuentes, vuelta al mapa y ancho. Manuales y bancos intactos. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T03-CORONA-CORTES",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T3 con cuatro casos de tutela y Regencia, sesión extraordinaria, acuerdo de cooperación autonómica y Diputación Permanente tras la disolución.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-03/corona-cortes.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564 y Constitución arts. 60, 73, 74, 78 y 145. Chromium 390/1280 PASS 4/4: teclado, soluciones, fuentes, vuelta al mapa y ancho. Manuales y bancos intactos. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T06-ESTATUTOS",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculada práctica T6 sobre contenido mínimo del Estatuto, doble publicación de leyes regionales, coordinación de Diputaciones y prórroga presupuestaria.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-06/estatutos-autonomia.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1982-20820",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564, Constitución art. 147 y Ley Orgánica 9/1982 arts. 12, 30 y 51. Chromium 390/1280 PASS 4/4: teclado, soluciones, fuentes, vuelta al mapa y ancho. Manuales y bancos intactos. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T01-REUSO-ART49",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Vinculado desde T1 el caso existente de JCCM sobre igualdad y la aplicación del art. 49 de la Constitución, sin duplicar la práctica ni modificar bancos.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/index.html",
+        "content/jccm-2026/constitucion-comun.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+        "https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026"
+      ],
+      "limit": "Anexo BOP 232/5564 y Constitución arts. 14, 49 y 53. Exportación aislada 3/3 idénticos y Chromium 390/1280 PASS: enlace, teclado, solución, ancho y vuelta. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261219-PREPUBLICACION-LOTE-CAS-JCCM-DIP",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Prevalidado el maestro del lote y registrada una línea base de 44 archivos: exportación aislada 44/44; el árbol público anterior tiene 30 ausentes, 6 diferentes y 8 idénticos.",
+      "evidence": [],
+      "limit": "Comparación con árbol site anterior; no acredita publicación ni completa la tarea. Los 44 incluyen dependencias ya presentes; no equivalen a 44 novedades. Sin Actions manuales."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-T09-FUENTES-REGLAMENTO",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Cuatro casos focales del tema 9 sobre objetividad, acreditación de la costumbre, límites del reglamento sancionador y diario oficial. Cotejo del anexo del BOP 232/5564 y artículos del BOE; navegación y soluciones probadas a 390 y 1280 px.",
+      "evidence": [
+        "data/programa-casarrubios-auxiliar-c2-2026.json",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "content/casarrubios-auxiliar-c2/tema-09/principios-fuentes-reglamento.html"
+      ],
+      "limit": "Práctica focal, no temario completo. Enlaces de reutilización y bancos intactos; pendiente de publicación ordinaria. Sin Actions manuales."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-COBERTURA-MAPA",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Mapa privado de Casarrubios: los 41 temas enlazan práctica o repaso (34 directos y siete manuales con soluciones). Comprobados 123 destinos internos y 23 fragmentos reutilizados; inventario con blobs listo para cotejar en el ciclo ordinario.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/index.html",
+        "data/programa-casarrubios-auxiliar-c2-2026.json"
+      ],
+      "limit": "Comprobación estática de rutas y anclas. No acredita temario completo ni apertura de los enlaces SPA sobre el lote nuevo en Pages. 38/58 sin cambios; no se ejecutó Actions manualmente."
     }
   ],
   "decisions": [
@@ -9775,58 +10567,86 @@
         "https://github.com/Ivannunezrodriguez/opoweb-dev/issues/53#issuecomment-7737495422",
         "https://grupodeempleo.es/oposiciones-plazo-abierto/"
       ]
+    },
+    {
+      "id": "DEC-20261218-SIMPLIFICACION-POR-UTILIDAD",
+      "at": "2026-12-18",
+      "taskIds": [
+        "RAD-10",
+        "QA-RETRIBUCIONES-01",
+        "QA-PLAZOS-CALC-01",
+        "OPS-05",
+        "RAD-UI-VENCIMIENTOS-01",
+        "QA-SYMMETRY-01",
+        "RAD-DIRECTORIO-BOLSAS-01",
+        "LP-PRACT-02",
+        "DIP-C1-02",
+        "OPS-ACTIONS-QUOTA-01",
+        "STUDY-CASARRUBIOS-C2-01",
+        "JCCM-2026-01",
+        "STUDY-RECAP-01",
+        "STUDY-EXAM-ARCHIVE-01",
+        "RAD-07",
+        "RAD-12",
+        "RAD-13",
+        "RAD-JCCM-2026"
+      ],
+      "summary": "Decisión expresa de Iván: orientar OpoWeb a preparar las oposiciones en las que participa y OpoRadar a encontrar empleo. Retirar RAD-10 y QA-RETRIBUCIONES-01; aplazar QA-PLAZOS-CALC-01, OPS-05 y RAD-UI-VENCIMIENTOS-01; QA-SYMMETRY-01 solo funcional, Radar bolsas integrado sin directorio exhaustivo. Mantener IDs, estados históricos, fuentes, datos y evidencias; no registrar retiradas/aplazadas como HECHO. Reutilizar tronco común y auditoría por cambios; no reabrir entregas válidas ni oposiciones celebradas salvo nueva necesidad o acto oficial. Prioridad La Puebla, Casarrubios, Diputación C2 si evidencia nueva, JCCM, Radar. Distribución orientativa 60/25/10/5; gasto 0, publicaciones agrupadas, sin Actions manuales. Complementa y modifica el alcance de DEC-20261215-MEJORAS-INCREMENTALES-GRUPO-EMPLEO.",
+      "evidence": [
+        "https://github.com/ivannunezrodriguez/opoweb-dev/issues/53#issuecomment-7836515435"
+      ]
     }
   ],
   "executionBoard": {
-    "date": "2026-12-08",
-    "description": "Vista de ejecución: los HECHO permanecen exclusivamente como historial consultable; no se repiten. Cada tarea abierta pertenece a una sola cola.",
+    "date": "2026-12-18",
+    "description": "Vista de ejecución vigente: los HECHO se conservan como histórico y las tareas fuera del alcance activo en APARCADA, con su estado histórico sin falsear cierres. Cada tarea abierta pertenece a una sola cola. Informar trabajo ejecutable, dependencias, vigilancia y cancelaciones por separado.",
     "lanes": [
       {
         "id": "AHORA",
-        "title": "Prioridad operativa",
-        "description": "En estudio, terminar La Puebla y mantener operativo Diputación C1 ya publicado para el examen; no abrir repaso duplicado. En soporte, agrupar cambios para publicar y validar sin gasto extra. Radar: priorizar 3 plazas acreditadas y bolsas, mantener las comprobaciones Web Alert en el sistema existente. Casarrubios sigue incorporado sin desplazar a C1/La Puebla.",
+        "title": "Trabajo activo y vigilancia prioritaria",
+        "description": "La Puebla tiene prioridad máxima ante una novedad, con cotejo programado en ESPERA_OFICIAL. Concentrar elaboración en Casarrubios y JCCM, fichas de convocatorias activas, preguntas oficiales y Radar (oportunidades compatibles, bolsas y plazos). RAD-JCCM-2026 es vigilancia recurrente, no un entregable de cierre inmediato.",
         "taskIds": [
-          "LP-PRACT-02",
-          "OPS-ACTIONS-QUOTA-01",
+          "STUDY-CASARRUBIOS-C2-01",
+          "JCCM-2026-01",
+          "STUDY-RECAP-01",
+          "STUDY-EXAM-ARCHIVE-01",
           "RAD-12",
           "RAD-13",
           "RAD-07",
-          "JCCM-2026-01",
-          "RAD-JCCM-2026",
-          "STUDY-RECAP-01",
-          "STUDY-EXAM-ARCHIVE-01"
+          "RAD-JCCM-2026"
         ]
       },
       {
         "id": "ESPERA_OFICIAL",
-        "title": "Bloqueos y dependencias oficiales",
-        "description": "No consumir tiempo sin fuente oficial o entrega de la tarea precedente; conservar pruebas existentes.",
+        "title": "Dependencias oficiales o comprobación programada",
+        "description": "La Puebla: revisar cambios relevantes y cotejo normativo 14/01 con vigencia al examen. OAPGT: esperar fuente nueva; C1 conservar histórico y vigilancia de resultados/plazos. Cuota Actions: medir próximo ciclo ordinario y actuar al acreditar necesidad. No repetir comprobaciones sin cambio; avanzar en otro ID.",
         "taskIds": [
+          "LP-PRACT-02",
+          "DIP-C2-01",
           "DIP-C1-02",
-          "DIP-C2-01"
+          "OPS-ACTIONS-QUOTA-01"
         ]
       },
       {
         "id": "DESPUES",
-        "title": "Mejoras secundarias",
-        "description": "No ejecutar hasta cerrar lo prioritario; accesibilidad en navegadores adicionales sí tiene alcance concreto.",
+        "title": "Mejoras funcionales acotadas",
+        "description": "Solo según utilidad real, después de los cierres de preparación y Radar. Simetría funcional selectiva; integrar datos de bolsas en el Radar existente, sin portal ni catálogo exhaustivo.",
         "taskIds": [
           "QA-SYMMETRY-01",
-          "RAD-10",
-          "OPS-05",
-          "STUDY-CASARRUBIOS-C2-01",
-          "RAD-UI-VENCIMIENTOS-01",
-          "RAD-DIRECTORIO-BOLSAS-01",
-          "QA-PLAZOS-CALC-01",
-          "QA-RETRIBUCIONES-01"
+          "RAD-DIRECTORIO-BOLSAS-01"
         ]
       },
       {
         "id": "APARCADA",
         "title": "Suspendido por decisión del usuario",
-        "description": "No reabrir UC3M sin instrucción expresa. Entregables históricos terminados se preservan.",
+        "description": "UC3M aparcada por decisión anterior; RAD-10 y QA-RETRIBUCIONES-01 retiradas del alcance activo; QA-PLAZOS-CALC-01, OPS-05 y RAD-UI-VENCIMIENTOS-01 aplazadas. No desarrollar ni reactivar automáticamente. Conservar estado, entregables, IDs y evidencia histórica; no contabilizar como HECHO.",
         "taskIds": [
-          "UC3M-01"
+          "UC3M-01",
+          "RAD-10",
+          "QA-RETRIBUCIONES-01",
+          "QA-PLAZOS-CALC-01",
+          "OPS-05",
+          "RAD-UI-VENCIMIENTOS-01"
         ]
       }
     ],
@@ -9943,5 +10763,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-17T21:04:53.000Z"
+  "updatedAtUtc": "2026-12-19T19:56:58.000Z"
 }

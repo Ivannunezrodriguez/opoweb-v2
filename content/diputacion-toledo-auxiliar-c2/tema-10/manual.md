@@ -382,9 +382,9 @@ El usuario aprobó expresamente el tema mediante la respuesta **«Tema 9 aprobad
 | Respuesta a ejercicio de derechos | **Un mes** desde recepción; ampliación de **dos meses** en supuestos complejos o numerosas solicitudes con información al interesado | **RGPD, art. 12.3** |
 | Conservación de videovigilancia | Supresión en **plazo máximo de un mes**, salvo excepciones; para acreditar actos contra personas, bienes o instalaciones, a disposición de autoridad competente en **72 horas** desde conocimiento de su existencia | **LO 3/2018, art. 22.3** |
 | Autoridad estatal | **Agencia Española de Protección de Datos (AEPD)** | **LO 3/2018, art. 44** |
-| Protección de datos en ámbito público | Régimen especial de **apercibimiento y medidas correctoras** para entidades del art. 77 | **LO 3/2018, art. 77** |
+| Protección de datos en ámbito público | **Declaración de infracción** y, si proceden, medidas correctoras; se excluye la multa administrativa del art. 58.2.i RGPD | **LO 3/2018, art. 77.2** (reforma vigente desde **10/05/2023**) |
 
-> ⚠️ **¡Foco Examen!:** **72 horas** en notificación de brechas del RGPD no es el **mes** máximo ordinario de conservación de imágenes. El plazo para responder a derechos es **un mes**, ampliable en casos legales.
+> ⚠️ **¡Foco Examen!:** **72 horas** en notificación de brechas del RGPD no es el **mes** máximo ordinario de conservación de imágenes. El plazo para responder a derechos es **un mes**, ampliable en casos legales. Conforme al **art. 77.2** vigente desde el **10/05/2023** ([Ley 11/2023, DF 9.9](https://www.boe.es/buscar/act.php?id=BOE-A-2023-11022#df-9)), la autoridad competente declara la infracción y puede fijar medidas correctoras; queda excluida la multa del **art. 58.2.i RGPD**. El apercibimiento sigue siendo una potestad general del RGPD, pero la redacción anterior del art. 77.2 ya no es la vigente.
 
 ### Derechos fundamentales y obligaciones de la Administración
 
