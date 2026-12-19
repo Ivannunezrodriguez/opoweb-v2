@@ -103,7 +103,15 @@ try{
    const amendments=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===26&&t.numeroEnBloque===16?['modificaciones-presupuesto-administrativo.html','Presupuesto: plurianuales y modificaciones de crédito']:null;
    const expenditure=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===27&&t.numeroEnBloque===17?['ejecucion-gasto-administrativo.html','Ejecución del gasto: órganos y documentos contables']:null;
    const grants=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===28&&t.numeroEnBloque===18?['subvenciones-administrativo.html','Subvenciones de la Junta: bases, crédito y pago']:null;
-   const focused=review||reused||reviewOfActs||sanctions||contractAmounts||powers||procedure||publicDuties||discipline||pay||labour||social||benefits||amendments||expenditure||grants;
+   const territory=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===29&&t.numeroEnBloque===19?['territorio-administrativo.html','Estatuto: territorio y competencias de la Junta']:null;
+   const basicIT=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===30&&t.numeroEnBloque===20?['informatica-basica-administrativo.html','Hardware, almacenamiento y protección de archivos']:null;
+   const winDesktop=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===31&&t.numeroEnBloque===21?['windows11-escritorio-administrativo.html','Windows 11: escritorio, ventanas y menú Inicio']:null;
+   const winExplorer=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===32&&t.numeroEnBloque===22?['windows11-explorador-administrativo.html','Windows 11: Explorador, archivos e impresoras']:null;
+   const word2019=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===33&&t.numeroEnBloque===23?['word2019-administrativo.html','Word 2019: del borrador a la entrega']:null;
+   const excel2019=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===34&&t.numeroEnBloque===24?['excel2019-administrativo.html','Excel 2019: datos, impresión y vínculos']:null;
+   const netBrowsers=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===35&&t.numeroEnBloque===25?['internet-navegadores-administrativo.html','Internet: protocolos, Edge y Chrome']:null;
+   const mailCollab=kind==='admin'&&t.bloque==='Parte específica'&&t.numero===36&&t.numeroEnBloque===26?['correo-colaboracion-administrativo.html','Correo, Outlook 2019, OneDrive y Teams']:null;
+   const focused=review||reused||reviewOfActs||sanctions||contractAmounts||powers||procedure||publicDuties||discipline||pay||labour||social||benefits||amendments||expenditure||grants||territory||basicIT||winDesktop||winExplorer||word2019||excel2019||netBrowsers||mailCollab;
    const reviewLink=focused?'<p><a href="'+focused[0]+'">Repaso focal: '+focused[1]+'</a> · no sustituye al temario completo</p>':'';
    const links=manuals.length?'<p><strong>Manuales relacionados (sin cotejar):</strong> '+
      manuals.map(path=>'<a href="https://github.com/Ivannunezrodriguez/opoweb-v2/blob/main/'+encodeURI(path)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(path.split('/').slice(-3,-1).join(' · '))+'</a>').join(' · ')+'</p>':(m?.manualPropio?'':'<p class="muted">Sin manual candidato identificado en OpoWeb.</p>');
