@@ -1,4 +1,4 @@
-import {classifyRadarEntries,evaluateReviewedAdmission} from './radar-quality.js?v=2026.12.02.2';
+import {classifyRadarEntries,evaluateReviewedAdmission,groupReviewedToledoCards} from './radar-quality.js?v=2026.12.20.2';
 import {assessOpportunityEvidence} from './radar-provenance.js';
 import {matchTrackedCall,trackingState,decorateTracking} from './radar-tracking.js?v=2';
 import {orderRadar,deadlineAlert} from './radar-sort.js?v=1';
@@ -46,10 +46,15 @@ let dismissalMessage='';
 window.addEventListener('storage',event=>{
  if(event.key===DISMISSED_KEY||event.key===null){dismissedIds=readDismissed();render();}
 });
-const isDismissed=o=>o.id!=null&&dismissedIds.has(String(o.id));
+const isDismissed=o=>o.id!=null&&(dismissedIds.has(String(o.id))||
+ (o.relatedDismissalId!=null&&dismissedIds.has(String(o.relatedDismissalId))));
 function toggleDismissed(id){
  const next=new Set(dismissedIds);
- if(next.has(id))next.delete(id);else next.add(id);
+ const row=entries.find(o=>String(o.id)===id);
+ if(row&&isDismissed(row)){
+  next.delete(id);
+  if(row.relatedDismissalId)next.delete(String(row.relatedDismissalId));
+ }else next.add(id);
  try{localStorage.setItem(DISMISSED_KEY,JSON.stringify([...next]));}
  catch{dismissalMessage='No se ha podido guardar el cambio en este navegador.';return;}
  dismissalMessage=next.has(id)?'Oferta descartada. Puedes recuperarla en Descartadas.':'Oferta recuperada.';
@@ -122,7 +127,7 @@ function qualificationEvidenceMarkup(o){
  if(!r||typeof r.literal!=='string'||!r.literal.trim()||r.qualification!==o.qualification)return '';
  let link='';
  try{const url=new URL(r.sourceUrl);if(url.protocol==='https:'&&!url.username&&!url.password)link='<a href="'+esc(url.href)+'" target="_blank" rel="noopener noreferrer">Documento de procedencia</a>';}catch{}
- return '<details class="radar-source"><summary><strong>Procedencia de la titulación</strong></summary><p>'+esc(r.literal)+'</p><p>'+link+' · Lectura automática parcial; comprobar el apartado íntegro y sus equivalencias.</p></details>';
+ return '<details class="radar-source"><summary><strong>Procedencia de la titulación</strong></summary><p>'+esc(r.literal)+'</p><p>'+link+(r.reviewedBase==='2.c'?' · Cotejado con la base 2.c; comprobar el apartado íntegro y los demás requisitos.':' · Lectura automática parcial; comprobar el apartado íntegro y sus equivalencias.')+'</p></details>';
 }
 function additionalRequirementsMarkup(o){
  const requirements=Array.isArray(o.additionalRequirements)?o.additionalRequirements:[];
@@ -414,7 +419,7 @@ try{
    const t=await fetch('data/convocatorias.json',{cache:'no-cache'});
    if(t.ok){const body=await t.json();trackedCalls=Array.isArray(body.convocatorias)?body.convocatorias:[];}
  }catch(e){console.warn('Seguimiento no disponible',e);}
- entries=classifyRadarEntries(data.opportunities||[],new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'}))
+ entries=classifyRadarEntries(groupReviewedToledoCards(data.opportunities||[]),new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'}))
    .filter(o=>!o.navigationOnly)
    .map(o=>{
      const match=matchTrackedCall(o,trackedCalls);

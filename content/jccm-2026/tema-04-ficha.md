@@ -88,7 +88,7 @@ Representación paritaria AGE y comunidad o ciudad autónoma. Consulta y acuerdo
 
 ## 154. Comisiones Territoriales
 
-Multilaterales para territorios coincidentes o limítrofes y funciones concurrentes o proximidad. Composición Estado-local, comunidad-local o los tres niveles. Acuerdos certificados y obligatorios para firmantes. Convocatoria y secretaría conforme a arts. 149–150 salvo designación de secretario por reglamento interno.
+Multilaterales entre Administraciones con territorios coincidentes o limítrofes, cuando lo requiera la proximidad territorial o la concurrencia de funciones administrativas. Su finalidad es coordinar mejor los servicios, prevenir duplicidades y mejorar su eficiencia y calidad. Composición Estado-local, comunidad-local o los tres niveles. Acuerdos certificados y obligatorios para firmantes. Convocatoria y secretaría conforme a arts. 149–150 salvo designación de secretario por reglamento interno.
 
 > ⚠️ **¡Foco Examen!:** No exigir paridad ni previsión expresa como en las bilaterales.
 

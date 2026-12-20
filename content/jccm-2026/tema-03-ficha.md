@@ -116,7 +116,7 @@ Cotejo BOE **02/12/2026**.
 | 49 | Modificación: unanimidad si no hay régimen expreso. Vigencia **4 años** salvo norma superior en duración; prórroga unánime previa de hasta **4 años adicionales**. |
 | 50 | Memoria justificativa; informes y autorización estatales **7 días hábiles** desde solicitud; incorporar antes de perfeccionar si preceptivos. |
 | 51 | Extinción por cumplimiento o resolución; vencimiento sin prórroga, unanimidad, incumplimiento, nulidad judicial u otra causa. |
-| 52 | Liquidación; compensar diferencias sin superar compromisos; continuación acordada con plazo improrrogable. |
+| [52](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a52) | Si lo ejecutado cuesta menos que los fondos recibidos, devuelve quien recibió el exceso. Si cuesta más, abonan las demás partes hasta su compromiso. El mes, cuando proceda, parte de la aprobación de la liquidación. |
 | 53 | Compromisos superiores a **600.000 €**: remisión electrónica en **3 meses** desde suscripción al Tribunal de Cuentas u órgano autonómico equivalente. |
 
 **STC 132/2018, FJ 8.b:** los incisos mensuales del art. 52.2 no son aplicables a convenios de Administraciones autonómicas, locales y sus entidades vinculadas en los términos del fallo. No quedaron anulados; el resto de la liquidación conserva su alcance.

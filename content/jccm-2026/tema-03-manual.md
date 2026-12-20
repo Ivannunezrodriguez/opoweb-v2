@@ -464,7 +464,12 @@ Por cumplimiento del objeto o causa de resolución: vencimiento sin prórroga, a
 
 ### Artículo 52. Liquidación
 
-Cumplimiento o resolución conducen a liquidación. En convenios financieros, se compensan diferencias entre actuaciones ejecutadas y aportaciones, sin exigir más de lo comprometido. El art. 52.2 contiene plazos mensuales de reintegro, intereses por demora y abono de diferencias.
+Cumplimiento o resolución conducen a liquidación. En convenios financieros, el [art. 52.2](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a52) distingue dos supuestos:
+
+- **Lo ejecutado cuesta menos que los fondos recibidos:** quien los recibió devuelve a cada parte su exceso. Si no reintegra a tiempo, debe pagar el interés de demora.
+- **Lo ejecutado cuesta más que los fondos recibidos:** las demás partes abonan su parte de la diferencia, sin que ninguna supere su aportación comprometida.
+
+Cuando los plazos del precepto resulten aplicables, el mes para devolver el exceso o abonar la diferencia se cuenta desde la **aprobación de la liquidación**. Si no se devuelve el exceso, el mes para pagar el interés empieza cuando vence el primer plazo. No se cuenta desde la fecha de resolución del convenio.
 
 **Especialidad constitucional:** la [STC 132/2018, de 13/12/2018, FJ 8.b y fallo (BOE-A-2019-457)](https://www.boe.es/buscar/doc.php?id=BOE-A-2019-457) declaró contrarios al orden competencial los incisos que fijan esos plazos de **1 mes**, sin anularlos. No son aplicables como tales a convenios suscritos por Administraciones autonómicas, corporaciones locales y entidades vinculadas a unas y otras. La regla de compensación y los intereses no quedaron invalidados.
 
