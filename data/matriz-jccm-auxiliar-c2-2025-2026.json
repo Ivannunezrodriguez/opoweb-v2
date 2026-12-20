@@ -330,7 +330,7 @@
         "JCCM-C2-T03-78",
         "JCCM-C2-T03-79"
       ],
-      "pendiente": "Seis incisos del programa oficial corregido, 79 preguntas y 54 artículos referenciados. E2E ordinario 49565570394 en local y Pages a 390/1280 con lógica y preguntas inalteradas. Pendientes publicación de avisos y cotejo jurídico exhaustivo de apartados.",
+      "pendiente": "Seis incisos del programa oficial corregido, 79 preguntas y 54 artículos referenciados. E2E ordinario 49565570394 en local y Pages a 390/1280 con lógica y preguntas inalteradas. Manual y ficha distinguen reintegro y abono de diferencia en el art. 52.2, con el límite competencial de la STC 132/2018. La corrección enlaza el artículo de referencia de las 79 preguntas. Pendientes paridad de la versión en Pages y cotejo jurídico exhaustivo de apartados.",
       "mapaNormativoPreliminar": [
         {
           "inciso": "Disposiciones generales",
@@ -490,7 +490,7 @@
         "JCCM-C2-T04-44",
         "JCCM-C2-T04-45"
       ],
-      "pendiente": "Programa Auxiliar C2 corregido confirmado para los cuatro incisos. Título III (19 artículos) y 45 preguntas con matriz de fuentes. Funcionamiento del test verificado en local y Pages en el E2E ordinario 49565570394. Los avisos y enlaces actualizados quedan pendientes del próximo despliegue. No equivale a certificar normativa complementaria ni todo el temario.",
+      "pendiente": "Cuatro incisos, título III (19 artículos) y 45 preguntas ya cotejadas. E2E ordinario 49565570394 verificó corrección y reinicio en local y Pages. Revisado el alcance del art. 154.1 y enlazadas las 45 referencias BOE desde la corrección. La versión actualizada espera verificación en publicación ordinaria; no se acredita normativa complementaria ni todo el temario.",
       "mapaNormativoPreliminar": [
         {
           "inciso": "Principios generales",
@@ -533,7 +533,7 @@
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "88 preguntas y cinco incisos desarrollados. Orden de quejas: 17 preguntas cotejadas con el facsímil publicado en DOCM. Pendientes contraste visual del Decreto 69/2012, desarrollo reglamentario y CI/Pages. No se cierran incisos.",
+      "pendiente": "88 preguntas y cinco incisos desarrollados. Orden de quejas: 17 preguntas cotejadas con el PDF original de DOCM n.º 211 (20/12/2026); no implica vigencia integral. Decreto 69/2012: originales DOCM n.º 68, pp. 11684–11685, 11687 y 11691–11692, cotejados con 11 referencias (20/12/2026). Pendientes desarrollo reglamentario, vigencia de disposiciones posteriores y CI/Pages. No se cierran incisos.",
       "manualPropio": "content/jccm-2026/tema-05-manual.md",
       "fichaPropia": "content/jccm-2026/tema-05-ficha.md",
       "bancoProvisional": "content/jccm-2026/tema-05-preguntas.json",
@@ -553,10 +553,11 @@
         },
         {
           "inciso": "Quejas y sugerencias",
-          "articulos": "Orden 11/10/2011 arts. 1–9 y DA; facsímil DOCM 211, pp. 35590–35593, NID 2011/15078. Se cotejan 17 preguntas sin cambiar claves.",
-          "fuente": "https://dateas.s3.eu-west-2.amazonaws.com/diario-oficial-de-castilla-la-mancha/2011/10/diario-oficial-de-castilla-la-mancha-2011-10-27.pdf#page=12",
-          "consulta": "2026-12-10",
-          "fuenteOficial": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2011%2F10%2F27%2Fpdf%2F2011_15078.pdf&tipo=rutaDocm"
+          "articulos": "Orden 11/10/2011 arts. 1–9 y DA; publicación original DOCM 211, pp. 35590–35593, NID 2011/15078. Las 17 preguntas conservan claves y enlazan a la página oficial.",
+          "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2011%2F10%2F27%2Fpdf%2F2011_15078.pdf&tipo=rutaDocm#page=1",
+          "consulta": "2026-12-20",
+          "fuenteOficial": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2011%2F10%2F27%2Fpdf%2F2011_15078.pdf&tipo=rutaDocm",
+          "facsimilRespaldo": "https://dateas.s3.eu-west-2.amazonaws.com/diario-oficial-de-castilla-la-mancha/2011/10/diario-oficial-de-castilla-la-mancha-2011-10-27.pdf#page=12"
         },
         {
           "inciso": "Sistema corporativo de información, atención y registro",

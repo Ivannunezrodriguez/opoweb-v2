@@ -965,7 +965,7 @@
             "15/12: en Pages las prácticas T37 prevención y T41 Access con blobs exactos, previamente verificadas en Chromium.",
             "18/12: supervisión focal de siete situaciones de protección de datos T39. Se corrige caso 7 por art. 77.2 LO 3/2018 vigente desde 10/05/2023 y se conserva distinción de potestades generales RGPD. El error estaba también en manual C2 T10, DT-C2-T10-014 y su copia DIP-C2-SIM-005-Q28; corregidos en lote con misma clave. Prueba Node de mapa y página PASS, confrontación JSON de todos los IDs/claves y copia PASS. Pendiente verificar publicación corregida."
           ],
-          "nextAction": "Mantener vigilancia del BOE existente y continuar adaptación del temario según prioridades, sin repetir entrenamientos verificados. Los siete manuales publicados no acreditan el temario completo."
+          "nextAction": "Mantener vigilancia del BOE existente. Las tres prácticas se verificaron en Pages y el mapa ofrece recursos en los 41 temas; esto no acredita todos los epígrafes. Ampliar solo ante un hueco concreto de estudio o instrucciones del tribunal; no repetir entrenamientos ni auditorías ya verificados."
         }
       ]
     },
@@ -10378,6 +10378,330 @@
         "data/programa-casarrubios-auxiliar-c2-2026.json"
       ],
       "limit": "Comprobación estática de rutas y anclas. No acredita temario completo ni apertura de los enlaces SPA sobre el lote nuevo en Pages. 38/58 sin cambios; no se ejecutó Actions manualmente."
+    },
+    {
+      "id": "LOG-20261219-PUBLICACION-50536057696-CAS-JCCM-DIP",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Desplegado el lote Casarrubios/JCCM/DIP C2. 59 rutas con igualdad fuente/site/HTTP y huella correcta; siete manuales y solución T9 probados a 390/1280 en copia exacta de site. Salud independiente PASS.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/index.html",
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Las 59 rutas no son 59 novedades; comprobación web por bytes y navegación en copia exacta, no E2E directo a Pages. 38/58 sin cambios, sin Actions manuales."
+    },
+    {
+      "id": "LOG-20261219-CASARRUBIOS-RUTA-PRACTICAS",
+      "at": "2026-12-19",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Ficha de Casarrubios: ruta inicial con tres prácticas ordenadas y accesos directos a ocho temas específicos; se distingue el bloque de 25 minutos del examen oficial. Se mantiene la vigilancia del BOE y el estado PARCIAL.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/index.html"
+      ],
+      "limit": "Sin cambios de bancos, sin cierre ni atribución de cobertura íntegra. Ajuste de navegación pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261219-JCCM-C2-T05-ART17-19",
+      "at": "2026-12-19",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejo focal de los arts. 17–19 de la Ley 4/2025 en Auxiliar C2 T05: ficha y manual, y tres explicaciones del banco (-79, -81, -82). Se separa la audiencia del art. 19.3 de los posibles efectos del 19.4.",
+      "evidence": [
+        "content/jccm-2026/tema-05-ficha.md",
+        "content/jccm-2026/tema-05-manual.md",
+        "content/jccm-2026/tema-05-preguntas.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2025-18966#a1-11"
+      ],
+      "limit": "Sin cambios de enunciado, opciones, claves ni activación; no revalida el resto del tema ni la vigencia del desarrollo reglamentario. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261220-JCCM-C2-T05-FUENTES-CORRECCION",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "El test de Auxiliar C2 T05 enlaza la referencia consultada desde la corrección; en las preguntas de la Orden de quejas distingue copia facsimilar y publicación oficial del DOCM. Se mantiene la corrección provisional.",
+      "evidence": [
+        "content/jccm-2026/tema-05-test.html",
+        "content/jccm-2026/tema-05-preguntas.json"
+      ],
+      "limit": "No altera preguntas, activación, claves ni cálculo. Los enlaces no acreditan por sí solos vigencia ni disponibilidad de todos los documentos; pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261220-JCCM-C2-T05-DOCM-ORIGINAL",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Recuperado el PDF original de la Orden 11/10/2011 (DOCM 211, NID 2011/15078); 17 referencias pasan a la página oficial pertinente, con copia facsimilar de respaldo. Manual y matriz actualizados sin cambiar preguntas ni claves.",
+      "evidence": [
+        "content/jccm-2026/tema-05-manual.md",
+        "content/jccm-2026/tema-05-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json"
+      ],
+      "limit": "Original DOCM HTTP 200 y coincidente byte a byte con la copia institucional de SESCAM. No acredita vigencia íntegra ni el Decreto 69/2012. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261220-JCCM-C2-T05-DECRETO69-ORIGINAL",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Sustituido un PDF roto del Decreto 69/2012 por su original (DOCM 68, NID 2012/5027). Cotejadas 11 referencias en cinco páginas del PDF; ficha, manual y matriz distinguen texto original de vigencia.",
+      "evidence": [
+        "content/jccm-2026/tema-05-manual.md",
+        "content/jccm-2026/tema-05-ficha.md",
+        "content/jccm-2026/tema-05-preguntas.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json"
+      ],
+      "limit": "Original HTTP 200, texto y páginas renderizadas contrastadas. Sin cambios de claves ni de preguntas; no se certifica el desarrollo posterior ni se cierran incisos. Pendiente de publicación."
+    },
+    {
+      "id": "LOG-20261220-RADAR-TOLEDO-DOS-FICHAS",
+      "at": "2026-12-20",
+      "taskIds": [
+        "RAD-13"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Radar presenta dos fichas, TIC C1 y Vigilante C2, donde el BOE 314/26602 y el BOP 235/5689–5690 se mostraban en cuatro registros. Cada puesto conserva sus bases sin confundir el anuncio estatal compartido.",
+      "evidence": [
+        "assets/radar-quality.js",
+        "assets/radar.js",
+        "radar.html"
+      ],
+      "limit": "Dos BOP cotejados con el BOE; regresión Node y Chromium 390/1280 sobre copia del sitio público con el parche: enlaces separados, descarte heredado y recuperación. Sin fecha final inferida. Feed, historial, avisos y workflows intactos. Pendiente de publicación ordinaria; RAD-13 sigue parcial."
+    },
+    {
+      "id": "LOG-20261220-RADAR-TOLEDO-TITULACIONES",
+      "at": "2026-12-20",
+      "taskIds": [
+        "RAD-13"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Las dos fichas muestran la titulación propia: Bachiller o Técnico para TIC C1 y Graduado en ESO o equivalente para Vigilante C2. Cada ficha enlaza la página de su base 2.c; una discrepancia futura impide la agrupación.",
+      "evidence": [
+        "radar.html",
+        "assets/radar.js",
+        "assets/radar-quality.js"
+      ],
+      "limit": "BOP 235/5689 y 5690 cotejados con sus PDF. PASS Node y Chromium 390/1280 local con datos públicos: titulación, enlace y compatibilidad en revisión. Sin fecha final ni admisión inferidas; feed, avisos y workflows intactos. Pendiente de publicación."
+    },
+    {
+      "id": "LOG-20261220-CASARRUBIOS-DOCM-NO-APERTURA",
+      "at": "2026-12-20",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Ficha y registro identifican DOCM 240/2026-8840, p. 43148, como aviso de las bases de tres plazas del BOP 232/5564, no como apertura. El plazo sigue pendiente del BOE.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/index.html",
+        "data/convocatorias.json"
+      ],
+      "limit": "PDF original del DOCM y regla de 20 días comprobados; BOE 19/12 comprobado, 20/12 no disponible en la consulta. Sin fecha final ni aviso de apertura. No cambia vigilancia, práctica o Actions. Pendiente de publicación."
+    },
+    {
+      "id": "LOG-20261220-CASARRUBIOS-LISTA-INSCRIPCION",
+      "at": "2026-12-20",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Ficha de Casarrubios: lista de inscripción separa modelo 24 y DNI, acreditación de la tasa y registro. Advierte que el pago no sustituye la presentación y que la falta de justificación en plazo no es subsanable.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/index.html"
+      ],
+      "limit": "Cotejadas bases 4.1–4.4 y Anexo II del PDF BOP 232/5564. Sigue pendiente del BOE; no se añade fecha, canal electrónico específico, datos bancarios o alertas. Pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261220-JCCM-CORTES-ORDINARIOS-EXCEPCIONALES",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Visor JCCM distingue mínimos ordinarios y corte excepcional por orden de puntuación en C1 y Auxiliar C2. Los umbrales excepcionales son estrictos; el práctico C1 mantiene sus mínimos.",
+      "evidence": [
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Cotejado PDF DOCM 238/2026-8747, pp. impresas 42559 y 42561, con enlaces directos a ambas páginas y prueba estática de correspondencia. Sin cambios en rúbricas, bancos ni CI. Pendiente de publicación."
+    },
+    {
+      "id": "LOG-20261220-JCCM-C2-REUTILIZAR-OFIMATICA",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Visor Auxiliar C2 enlaza desde nueve temas de ofimática a siete repasos de Administrativo C1 ya publicados; separa Excel T19/T20 y Outlook T23 de colaboración T24 mediante anclas.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "data/programa-jccm-auxiliar-c2-2025-2026.json",
+        "data/programa-jccm-administrativo-c1-2025-2026.json"
+      ],
+      "limit": "Cotejados títulos de ambos programas y enlaces/anclas en las siete páginas. Ejecutado módulo real con datos y DOM mínimo: nueve fichas de 24 cambian solo en el enlace; ambos C1 idénticos. No acredita cobertura ni añade bancos. Pendiente de publicación."
+    },
+    {
+      "id": "LOG-20261220-JCCM-C2-T17-WORD-2019",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Tres casos de Word 2019 para Auxiliar C2 T17: origen Excel y campos, filtrado y vista previa antes de combinar, y ajuste de imágenes. Reutiliza el ejercicio de jerarquía e índice.",
+      "evidence": [
+        "content/jccm-2026/word2019-auxiliar-t17.html",
+        "content/jccm-2026/programas.html",
+        "data/programa-jccm-auxiliar-c2-2025-2026.json"
+      ],
+      "limit": "Documentación de Microsoft para Word 2019. Módulo real con seis datos canónicos y DOM mínimo: solo T17 gana el enlace; ambas vistas C1 y contadores idénticos. Ancla reutilizada y lista positiva de exportación comprobadas. Sin bancos ni cobertura integral; pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261220-JCCM-C2-T18-T21-OFFICE-2019",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cinco casos focales completan los enlaces de ofimática C2: Word T18 (cinta, acceso rápido, revisión) y Excel T21 (inmovilizar paneles y cálculo).",
+      "evidence": [
+        "content/jccm-2026/office2019-configuracion-auxiliar.html",
+        "content/jccm-2026/programas.html",
+        "data/programa-jccm-auxiliar-c2-2025-2026.json"
+      ],
+      "limit": "Documentación de Microsoft aplicable a Office 2019. Módulo real con seis datos canónicos y DOM mínimo: solo T18/T21 ganan sus enlaces, contadores y C1 idénticos. Anclas y lista positiva de exportación verificadas. No acredita cobertura integral ni cambia bancos. Pendiente de publicación."
+    },
+    {
+      "id": "LOG-20261220-HEMEROTECA-UCM-C2-PRACTICO-2023",
+      "at": "2026-12-20",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Cotejada la pareja oficial UCM Auxiliar C2 libre 2022, práctico de 06/05/2023, con plantilla definitiva de 17/05: P23 anulada, P26 entra como reserva.",
+      "evidence": [],
+      "limit": "Tres bloques de 25+5, se elegían dos en 2023; no equivale al formato 2026. Metadatos privados y solo enlaces; no se copian preguntas o claves ni se habilita puntuación, sin cierre ni publicación."
+    },
+    {
+      "id": "LOG-20261220-HEMEROTECA-UCM-C2-TEORIA-2023",
+      "at": "2026-12-20",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Completada la referencia documental UCM Auxiliar C2 libre 2022: primer ejercicio de 11/03/2023 (100+10), plantilla definitiva de 23/03 y tres sustituciones de reserva; queda diferenciado del práctico.",
+      "evidence": [],
+      "limit": "Catálogo privado, solo enlaces; no se copian preguntas o claves ni se habilita puntuación. Sin cambio de estado ni publicación. No seguir añadiendo variantes UCM si no aportan utilidad nueva."
+    },
+    {
+      "id": "LOG-20261220-RAD-07-ONTIGOLA-REVISION-50615548724",
+      "at": "2026-12-20",
+      "taskIds": [
+        "RAD-07"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Ciclo ordinario 50615548724: cotejadas seis revisiones exactas de Ontígola con páginas municipales (tres avisos históricos y tres ofertas de empresa). Registradas sus decisiones sin excluir futuros cambios de las mismas URL.",
+      "evidence": [],
+      "limit": "Cuatro índices de Ontígola y uno de Quintanar se conservan para revisión. El tablón de la sede de Ontígola sigue parcial por timeout. No se toca el snapshot, no se envían avisos ni se acredita que el siguiente rastreo haya aplicado las decisiones."
+    },
+    {
+      "id": "LOG-20261220-PREPUBLICACION-LOTE-CAS-JCCM-RADAR",
+      "at": "2026-12-20",
+      "taskIds": [
+        "QA-PUBLISH-02"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Prevalidado en local el lote ordinario de Casarrubios, JCCM y Radar: 13 rutas cambiadas conservan los bytes y las 1046 rutas permitidas aparecen en la exportación. Plan y exclusiones privadas conformes.",
+      "evidence": [],
+      "limit": "Prevalidación aislada, no equivale a despliegue en Pages. Casarrubios sigue pendiente del BOE. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261220-JCCM-C2-T10-REUTILIZAR-ESTATUTO-TERRITORIO",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auxiliar C2 T10 ofrece dos accesos directos a repasos ya existentes: Estatuto y Gobierno regional, y organización territorial y Administración local. Se reutilizan sin copiar casos ni alterar los itinerarios C1.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/estatuto-organizacion-comun.html",
+        "content/jccm-2026/territorio-administrativo.html"
+      ],
+      "limit": "Repaso focal, no cobertura íntegra. Probado el módulo del visor con sus seis JSON y DOM simulado: cambia una de 24 tarjetas C2, contadores y dos C1 intactos. Pendiente publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261220-JCCM-C2-T11-REGION-FOCAL",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Primer repaso de Auxiliar C2 T11: cuatro ejercicios de historia autonómica, relieve, patrimonio mundial y lectura de la Contabilidad Regional. Siete fuentes primarias BOE, JCCM, UNESCO e INE, enlazadas desde cada ejercicio.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/region-auxiliar-t11.html"
+      ],
+      "limit": "Repaso focal sin puntuación, sin cifras coyunturales y sin acreditar cobertura total. Probado el módulo con los seis JSON y DOM simulado: cambia solo T11; recuentos y ambos C1 intactos. Pendiente publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261220-JCCM-C2-T04-CONSULTA-BOE-CORRECCION",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auxiliar C2 T4: precisado el alcance de las Comisiones Territoriales (art. 154.1) en manual y ficha. Las 45 correcciones enlazan su artículo BOE; Chromium local 390/1280 verifica enlaces exactos, recorrección, puntuación y reinicio.",
+      "evidence": [
+        "content/jccm-2026/tema-04-manual.md",
+        "content/jccm-2026/tema-04-ficha.md",
+        "content/jccm-2026/tema-04-test.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a154"
+      ],
+      "limit": "Banco y claves intactos. Se acredita el bloque temático local y queda pendiente su versión en Pages; no se cierra el itinerario ni la tarea general."
+    },
+    {
+      "id": "LOG-20261220-JCCM-C2-T03-LIQUIDACION-BOE",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auxiliar C2 T3: manual y ficha distinguen reintegro, abono de diferencia y fecha inicial aplicable del art. 52.2, con el límite de la STC 132/2018. Corrección con 79 referencias consultables (54 artículos); Chromium local 390/1280 verifica enlaces exactos, resultado, recorrección y reinicio.",
+      "evidence": [
+        "content/jccm-2026/tema-03-manual.md",
+        "content/jccm-2026/tema-03-ficha.md",
+        "content/jccm-2026/tema-03-test.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a52",
+        "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-457"
+      ],
+      "limit": "Banco y claves intactos. Pendiente paridad en Pages; no se cierra el itinerario ni la tarea general."
+    },
+    {
+      "id": "LOG-20261220-RAD-07-SESENA-ONTIGOLA-50668765182",
+      "at": "2026-12-20",
+      "taskIds": [
+        "RAD-07"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Ciclo ordinario 50668765182: 1258 anuncios, 1722 candidatos, una novedad y lectura 1/1. Las seis decisiones de Ontígola siguen en configuración y sus IDs ya no aparecen en los cambios pendientes. El único alta fue un concierto aplazado de Seseña, confirmado en la nota municipal. Se excluye solo su URL en rastreo y fusión; suites Python y Node pasan.",
+      "evidence": [],
+      "limit": "Ontígola PARTIAL (4 páginas y 38 enlaces); Urda y Yuncler ERROR por timeout. No inferir cobertura de las sedes, no reintentar fuera de cadencia. No se editaron snapshots ni feeds generados; retirar la ficha legada en la próxima fusión ordinaria. No se cierra RAD-07."
     }
   ],
   "decisions": [
@@ -10763,5 +11087,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-19T19:56:58.000Z"
+  "updatedAtUtc": "2026-12-20T19:59:25.000Z"
 }

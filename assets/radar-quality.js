@@ -5,7 +5,7 @@ const followup = /\b(?:acta(?:s)?(?:\s+(?:final|de|del))?|lista(?:do)?s?\s+(?:pr
 const existingBagStatus=/\b(?:estado\s+(?:actual\s+)?de\s+(?:la\s+)?bolsa|diligencia\s+(?:de\s+)?activaci[oó]n\s+(?:de\s+)?(?:la\s+)?bolsa|relaci[oó]n\s+de\s+integrantes\s+de\s+(?:la\s+)?bolsa|bolsa\s+(?:ya\s+)?constituida|orden\s+de\s+llamamiento\s+(?:de\s+)?(?:la\s+)?bolsa)\b/i;
 const qualificationDefault=/^(?:revisar bases|por revisar|pendiente|no consta|—)$/i;
 const amendNotice=/\b(?:acumulaci[oó]n\s+de\s+(?:una\s+)?plaza|ampliaci[oó]n\s+del\s+plazo|modificaci[oó]n\s+de\s+(?:bases|convocatoria)|rectificaci[oó]n\s+de\s+(?:bases|convocatoria)|ampliaci[oó]n\s+de\s+bolsa)\b/i;
-const roleNames=/\b(?:auxiliar(?:es)?(?:\s+administrativ[oa]s?)?|administrativ[oa]s?|limpiador(?:a|es|as)?|conserje(?:s)?|ordenanza(?:s)?|subaltern[oa]s?|pe[oó]n(?:es)?|oficial(?:es)?\s+(?:de|primera|segunda)|t[eé]cnic[oa]s?(?:\s+(?:auxiliar|de apoyo|inform[aá]tic[oa]|de sistemas|de mantenimiento))?|programador(?:a|es)?|inform[aá]tic[oa]s?|electronic[oa]s?|jardiner[oa]s?|electricista(?:s)?|socorrista(?:s)?|personal\s+de\s+(?:limpieza|mantenimiento)|operari[oa]s?|trabajador(?:a|es|as)?\s+social(?:es)?)\b/i;
+const roleNames=/\b(?:auxiliar(?:es)?(?:\s+administrativ[oa]s?)?|administrativ[oa]s?|limpiador(?:a|es|as)?|conserje(?:s)?|ordenanza(?:s)?|subaltern[oa]s?|pe[oó]n(?:es)?|oficial(?:es)?\s+(?:de|primera|segunda)|t[eé]cnic[oa]s?(?:\s+(?:auxiliar|de apoyo|inform[aá]tic[oa]|de sistemas|de mantenimiento))?|programador(?:a|es)?|inform[aá]tic[oa]s?|electronic[oa]s?|vigilante(?:s)?\s*\/?(?:a)?\s+controlador|jardiner[oa]s?|electricista(?:s)?|socorrista(?:s)?|personal\s+de\s+(?:limpieza|mantenimiento)|operari[oa]s?|trabajador(?:a|es|as)?\s+social(?:es)?)\b/i;
 const numbers={un:1,uno:1,una:1,dos:2,tres:3,cuatro:4,cinco:5,seis:6,siete:7,ocho:8,nueve:9,diez:10,once:11,doce:12,quince:15,veinte:20};
 const generic=/^(?:resoluci[oó]n|anuncio|convocatoria|oferta de empleo p[uú]blico|aprobaci[oó]n de bases|plazas?\s+(?:de|para)\s+(?:personal|la plantilla))\b/i;
 
@@ -156,4 +156,64 @@ export function classifyRadarEntries(items,asOf){
     priorityScore(b)-priorityScore(a)||b.completeness-a.completeness||
     String(b.firstSeen||'').localeCompare(String(a.firstSeen||''));
  });
+}
+
+const TOLEDO_BOE='https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26602';
+// Requisitos cotejados con la base 2.c de los dos anuncios, página inicial.
+const toledoQualifications={
+ '5689':{
+  qualification:'Bachiller o Técnico',
+  literal:'Bachiller o Técnico expedido por la Administración Educativa competente',
+  accepted:/^Bachiller o T[eé]cnico$/i
+ },
+ '5690':{
+  qualification:'Graduado en Educación Secundaria Obligatoria o equivalente',
+  literal:'Graduado en Educación Secundaria Obligatoria o equivalente',
+  accepted:/^Graduado en Educaci[oó]n Secundaria Obligatoria o equivalente(?:, o estar en condiciones de obtenerlo en la fecha en que finalice el plazo de presentaci[oó]n de solicitudes)?$/i
+ }
+};
+const reviewedToledoPairs=[
+ ['9c29637580d355580923','d88e12797eaac125e0ea','26125674','5689','C1',
+  /Tecnolog[ií]as de la Informaci[oó]n y Comunicaciones/i,/Especialista TIC.*F\/AE\/C1\/22/i,
+  'Técnico/a Especialista en Tecnologías de la Información y Comunicaciones'],
+ ['12684533122106303f2a','018fada4f712b2970e65','26125675','5690','C2',
+  /Vigilante\/a Controlador de la Estaci[oó]n de Autobuses/i,/Vigilante\/a Controlador\/a de la Estaci[oó]n de Autobuses/i,
+  'Vigilante/a Controlador/a de la Estación de Autobuses']
+];
+// BOE 314/26602 remite al BOP 235 y enumera dos puestos distintos. Emparejar solo
+// sus registros cotejados, no por URL BOE común ni por similitud de títulos.
+export function groupReviewedToledoCards(rows){
+ const byId=new Map(), repeated=new Set(), replacements=new Map(), hidden=new Set();
+ for(const row of rows){
+  if(byId.has(row.id))repeated.add(row.id);
+  byId.set(row.id,row);
+ }
+ const cleanRow=r=>r&&/^ayuntamiento de toledo$/i.test(clean(r.organism))&&r.vacancies===2&&
+  !r.phaseFollowup&&!r.offerWithoutCall&&!r.navigationOnly&&!r.vacancyConflict&&!r.vacanciesDisputed&&
+  !r.deadlineConflict&&!r.deadlineDisputed&&!r.applicationRuleConflict;
+ for(const [boeId,bopId,doc,number,group,boeRole,bopRole,position] of reviewedToledoPairs){
+  const a=byId.get(boeId), b=byId.get(bopId);
+  const bop='https://bop.diputoledo.es/webEbop/DocGet?id='+doc+';0&insert_number='+number+'&insert_year=2026';
+  if(repeated.has(boeId)||repeated.has(bopId)||!cleanRow(a)||!cleanRow(b)||
+     a.source!=='BOE'||a.officialUrl!==TOLEDO_BOE||!boeRole.test(a.title||'')||
+     b.source!=='BOP Toledo'||String(b.officialUrl).replace('%3B',';')!==bop||!bopRole.test(b.title||'')||
+     b.group!==group||!['REVISAR',group].includes(a.group)||b.deadline||b.deadlineIso||
+     (b.applicationRule?.trigger&&!['SIN_IDENTIFICAR','BOE'].includes(b.applicationRule.trigger))||
+     (b.applicationRule?.days!=null&&b.applicationRule.days!==20)||
+     (b.applicationRule?.unit&&!['SIN_IDENTIFICAR','HABILES'].includes(b.applicationRule.unit)))continue;
+  const q=toledoQualifications[number];
+  const baseUrl=bop.replace(';','%3B');
+  // If the feed starts reporting a different academic requirement, leave both
+  // notices available rather than obscuring the discrepancy.
+  if([a,b].some(r=>clean(r.qualification)&&!qualificationDefault.test(clean(r.qualification))&&
+    !q.accepted.test(clean(r.qualification))))continue;
+  replacements.set(boeId,{...a,position,group,relatedDismissalId:bopId,isNew:!!(a.isNew||b.isNew),
+   qualification:q.qualification,
+   qualificationEvidence:{qualification:q.qualification,literal:q.literal,sourceUrl:baseUrl+'#page=1',reviewedBase:'2.c',checkedAt:'2026-12-20'},
+   sourceReferences:[...(Array.isArray(a.sourceReferences)?a.sourceReferences:[]),
+    {source:'BOP Toledo',label:'Bases · BOP Toledo '+number+'/2026',url:baseUrl}]
+  });
+  hidden.add(bopId);
+ }
+ return rows.filter(r=>!hidden.has(r.id)).map(r=>replacements.get(r.id)||r);
 }

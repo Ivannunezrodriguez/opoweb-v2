@@ -1,6 +1,6 @@
 # Ficha rápida · JCCM C2 · Tema 5
 
-Consulta **03/12/2026**. Material parcial; contrastados apartados del Decreto mediante extracción del PDF oficial, sin inspección visual; la Orden de quejas y la vigencia reglamentaria requieren comprobación final.
+Consulta inicial **03/12/2026**; arts. 17–19 de la Ley 4/2025 cotejados con el BOE el **19/12/2026**. Material parcial; contrastadas 11 referencias del Decreto 69/2012 y 17 de la Orden de quejas en sus originales del DOCM el **20/12/2026**. El cotejo del texto publicado no acredita vigencia integral ni el desarrollo reglamentario.
 
 | Bloque | Memorizar |
 |---|---|
@@ -18,7 +18,9 @@ Consulta **03/12/2026**. Material parcial; contrastados apartados del Decreto me
 | Arts. 12–13 | Certificado **15 días**; silencio positivo: confirmación; oficio favorable: negativo; gravamen: caducidad |
 | Art. 14 | Máximo **6 meses**, excepción ley/UE; supletorio **3 meses** |
 | Arts. 15–16 | Informes **10 días** salvo excepción; preceptivo impide continuar; simultáneos y uno por órgano |
-| Arts. 17–19 | Declaración o comunicación, no ambas; efectos desde presentación, control posterior y audiencia |
+| Art. 17.4 | Órgano competente por materia: aprueba, publica y actualiza modelos de fácil acceso |
+| Art. 18 | Una figura, no ambas. Efectos desde la presentación, sujetos a control. Solo la comunicación puede presentarse tras el inicio si la legislación lo prevé expresamente |
+| Art. 19.3–4 | Resolución de no continuación tras audiencia; puede añadir restitución e impedir iniciar otro procedimiento con el mismo objeto por el tiempo que fije la ley, según las normas sectoriales |
 | Derogatoria única.2 | Ley 7/2013 y Decreto 22/2015 subsisten limitadamente hasta revisión del silencio |
 | Ley 4/2025 art. 8 | Buzón en sede; **consejería competente en calidad** |
 | Ley 4/2025 derogatoria | Arts. 2–5 del Decreto 69/2012 se mantienen hasta aprobarse la normativa de desarrollo de la Comisión del art. 5; el proyecto no equivale a aprobación |
