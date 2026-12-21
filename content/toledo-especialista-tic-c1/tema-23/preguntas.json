@@ -1,0 +1,173 @@
+{
+  "tema": 23,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T23-001",
+      "enunciado": "¿Cuál es un requisito de calidad verificable?",
+      "opciones": [
+        "La aplicación será intuitiva",
+        "Se utilizará una interfaz moderna",
+        "El 95 % de respuestas tardará menos de 2 s a 20 entradas/s en el entorno acordado",
+        "El sistema será rápido"
+      ],
+      "correcta": 2,
+      "justificacion": "Fija una medida, umbral y condición de prueba.",
+      "trampa": "La intención de rapidez no permite aceptación objetiva.",
+      "referencia": "https://swehb.nasa.gov/pages/viewpage.action?pageId=207291050"
+    },
+    {
+      "id": "TOL-TIC-T23-002",
+      "enunciado": "¿Qué diagrama muestra Portal → Registro → Portal y el orden de dichos mensajes?",
+      "opciones": [
+        "Secuencia",
+        "Clases",
+        "Casos de uso",
+        "Entidad-relación"
+      ],
+      "correcta": 0,
+      "justificacion": "Las líneas de vida y mensajes muestran la interacción ordenada.",
+      "trampa": "Un caso de uso expresa el objetivo y no este orden.",
+      "referencia": "https://www.omg.org/spec/UML/2.5.1/About-UML"
+    },
+    {
+      "id": "TOL-TIC-T23-003",
+      "enunciado": "Cada expediente tiene una unidad y cada unidad admite cero o muchos expedientes. En UML, ¿qué multiplicidad va junto a Unidad?",
+      "opciones": [
+        "0..*",
+        "0..1",
+        "1..*",
+        "1"
+      ],
+      "correcta": 3,
+      "justificacion": "Desde cada expediente se cuenta exactamente una instancia del extremo Unidad.",
+      "trampa": "El 0..* va junto a Expediente.",
+      "referencia": "https://www.omg.org/spec/UML/2.5.1/About-UML"
+    },
+    {
+      "id": "TOL-TIC-T23-004",
+      "enunciado": "¿Qué flecha expresa que Registrar siempre reutiliza el comportamiento común Verificar identidad en su punto de inclusión?",
+      "opciones": [
+        "«extend» de Registrar a Verificar",
+        "«include» de Registrar a Verificar",
+        "«include» de Verificar a Registrar",
+        "Agregación de roles"
+      ],
+      "correcta": 1,
+      "justificacion": "Include apunta desde el caso que incorpora hacia el incluido.",
+      "trampa": "Extend añade comportamiento condicionado desde el caso extensor.",
+      "referencia": "https://www.omg.org/spec/UML/2.5.1/About-UML"
+    },
+    {
+      "id": "TOL-TIC-T23-005",
+      "enunciado": "Queremos etiquetar expedientes y registrar la fecha de asignación para cada pareja sin duplicarla. ¿Qué diseño conviene?",
+      "opciones": [
+        "Un texto con todas las etiquetas",
+        "Poner fecha única en Etiqueta",
+        "Una FK única Expediente dentro de Etiqueta",
+        "Entidad asociativa con dos FK, fecha y unicidad de la pareja"
+      ],
+      "correcta": 3,
+      "justificacion": "La fecha pertenece a la relación, no a cada etiqueta o expediente aisladamente.",
+      "trampa": "Una lista de texto no garantiza integridad ni unicidad de parejas.",
+      "referencia": "https://openstax.org/books/introduction-computer-science/pages/8-3-relational-database-management-systems"
+    },
+    {
+      "id": "TOL-TIC-T23-006",
+      "enunciado": "¿Qué conector o nodo representa una selección exclusiva entre válido e inválido en el diagrama de flujo?",
+      "opciones": [
+        "Decisión con ramas rotuladas y excluyentes",
+        "Operación de inicio sin condiciones",
+        "Fin duplicado sin flechas",
+        "Sincronización paralela"
+      ],
+      "correcta": 0,
+      "justificacion": "Un nodo de decisión expresa la condición y el destino para cada resultado.",
+      "trampa": "Una barra de sincronización no toma decisiones.",
+      "referencia": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN"
+    },
+    {
+      "id": "TOL-TIC-T23-007",
+      "enunciado": "En BPMN, Registro y Unidad son carriles del mismo participante Ayuntamiento. ¿Cómo conecta sus tareas el propio proceso?",
+      "opciones": [
+        "Mensaje",
+        "Flujo de secuencia",
+        "Asociación de datos necesariamente",
+        "No puede atravesar carriles"
+      ],
+      "correcta": 1,
+      "justificacion": "El flujo de secuencia cruza carriles dentro de un mismo pool.",
+      "trampa": "El flujo de mensaje se reserva para participantes separados.",
+      "referencia": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN"
+    },
+    {
+      "id": "TOL-TIC-T23-008",
+      "enunciado": "Dos ramas se eligieron con XOR y solo llega una. ¿Cuál es la forma apropiada de reunirlas sin esperar la otra?",
+      "opciones": [
+        "Una compuerta AND de unión",
+        "Dos eventos de inicio nuevos",
+        "Una fusión exclusiva",
+        "Un mensaje a sí mismo"
+      ],
+      "correcta": 2,
+      "justificacion": "Una fusión exclusiva no sincroniza las ramas mutuamente excluyentes.",
+      "trampa": "AND esperaría también la otra entrada.",
+      "referencia": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN"
+    },
+    {
+      "id": "TOL-TIC-T23-009",
+      "enunciado": "¿Qué diagrama distingue Recibido, En revisión y Cerrado, y las transiciones debidas a eventos?",
+      "opciones": [
+        "Clases",
+        "Entidad-relación",
+        "Máquina de estados",
+        "Casos de uso"
+      ],
+      "correcta": 2,
+      "justificacion": "La máquina de estados modela el ciclo de vida y sus transiciones.",
+      "trampa": "Una secuencia puede mostrar mensajes sin representar todo el ciclo de vida.",
+      "referencia": "https://www.omg.org/spec/UML/2.5.1/About-UML"
+    },
+    {
+      "id": "TOL-TIC-T23-010",
+      "enunciado": "Dos diagramas vigentes se contradicen sobre el campo obligatorio. ¿Qué conviene hacer?",
+      "opciones": [
+        "Elegir el más reciente sin verificar",
+        "Consultar el requisito y la versión de referencia, resolver la discrepancia y actualizar artefactos afectados",
+        "Hacer opcional el campo en ambos automáticamente",
+        "Cambiar el dibujo sin revisar interfaces ni pruebas"
+      ],
+      "correcta": 1,
+      "justificacion": "El requisito de referencia y la gestión de cambios permiten resolver el conflicto y mantener consistencia.",
+      "trampa": "Cambiar el dibujo no cambia automáticamente el comportamiento implementado.",
+      "referencia": "https://swehb.nasa.gov/pages/viewpage.action?pageId=207291050"
+    },
+    {
+      "id": "TOL-TIC-T23-011",
+      "enunciado": "Tras modificar el plazo de respuesta, ¿dónde buscas qué temporizadores y pruebas actualizar?",
+      "opciones": [
+        "En los vínculos del requisito hacia diseño y verificación",
+        "Solo en archivos con el texto anterior",
+        "Únicamente en el diagrama de clases",
+        "En las pruebas sin revisar el origen"
+      ],
+      "correcta": 0,
+      "justificacion": "La trazabilidad hacia delante identifica artefactos y pruebas afectados.",
+      "trampa": "Una búsqueda por texto puede confundir plazos de otros requisitos.",
+      "referencia": "https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695427/SWE-052%2B-%2BBidirectional%2BTraceability"
+    },
+    {
+      "id": "TOL-TIC-T23-012",
+      "enunciado": "La prueba VER-03 está enlazada a RF-03. ¿Qué acredita ese vínculo por sí solo?",
+      "opciones": [
+        "Que se ejecutó en la última versión",
+        "Que cubre todos los casos límite",
+        "Que se aprobó el requisito",
+        "Que se declaró una relación; el resultado necesita evidencia aparte"
+      ],
+      "correcta": 3,
+      "justificacion": "La matriz identifica la cobertura prevista. Fecha, versión y salida de la prueba documentan la ejecución.",
+      "trampa": "Un enlace no es un resultado de verificación.",
+      "referencia": "https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695427/SWE-052%2B-%2BBidirectional%2BTraceability"
+    }
+  ]
+}

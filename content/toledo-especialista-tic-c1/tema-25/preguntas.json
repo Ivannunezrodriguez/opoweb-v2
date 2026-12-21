@@ -1,0 +1,173 @@
+{
+  "tema": 25,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T25-001",
+      "enunciado": "Presentación, aplicación y persistencia se ejecutan en un único proceso. ¿Qué describe el diseño?",
+      "opciones": [
+        "Varias capas lógicas en un nivel de despliegue",
+        "Tres niveles físicos necesariamente",
+        "Tres microservicios por definición",
+        "Una sola capa lógica"
+      ],
+      "correcta": 0,
+      "justificacion": "La separación de responsabilidades no implica despliegue separado.",
+      "trampa": "No equipares capa con proceso.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier"
+    },
+    {
+      "id": "TOL-TIC-T25-002",
+      "enunciado": "¿Qué cambio reduce el acoplamiento entre un núcleo y su base de datos?",
+      "opciones": [
+        "Importar el controlador SQL en el caso de uso",
+        "Ubicar HTTP en todas las entidades",
+        "Palabras de dominio en un puerto y SQL en un adaptador",
+        "Mover los SELECT de fichero sin cambiar dependencias"
+      ],
+      "correcta": 2,
+      "justificacion": "El núcleo trabaja con su propio contrato y no con el controlador.",
+      "trampa": "Mover ficheros no invierte dependencias.",
+      "referencia": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/hexagonal-architecture.html"
+    },
+    {
+      "id": "TOL-TIC-T25-003",
+      "enunciado": "Registro y Archivo necesitan compartir una capacidad estable. ¿Qué facilita una integración orientada a servicios?",
+      "opciones": [
+        "Publicar tablas y permitirles escribir en ambas",
+        "Un contrato versionable con esquema, operaciones y significado común",
+        "Exigir el mismo lenguaje en ambos sistemas",
+        "Compartir un fichero sin reglas de evolución"
+      ],
+      "correcta": 1,
+      "justificacion": "Una capacidad queda disponible a través de un contrato, sin acoplarse al almacenamiento.",
+      "trampa": "Compartir lenguaje o sintaxis no soluciona la semántica.",
+      "referencia": "https://spec.openapis.org/oas/latest.html"
+    },
+    {
+      "id": "TOL-TIC-T25-004",
+      "enunciado": "¿Qué indicio cuestiona que Registro y Avisos sean desplegables de forma independiente?",
+      "opciones": [
+        "Exponen contratos HTTP documentados",
+        "Se observan con un identificador común de trazas",
+        "Pueden escalar a ritmos distintos",
+        "Ambos ejecutan consultas directas sobre las mismas tablas internas"
+      ],
+      "correcta": 3,
+      "justificacion": "Cambios de esquema de uno pueden romper al otro y obligar a coordinar despliegues.",
+      "trampa": "La correlación de trazas no es acoplamiento de almacenamiento.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices"
+    },
+    {
+      "id": "TOL-TIC-T25-005",
+      "enunciado": "Auditoría y Avisos deben recibir cada uno el mismo hecho. ¿Qué mecanismo encaja?",
+      "opciones": [
+        "Una cola con dos trabajadores que compiten por un mensaje",
+        "Dos suscripciones independientes al mismo evento",
+        "Un contador compartido entre procesos",
+        "Una cola con un solo trabajador sin difusión"
+      ],
+      "correcta": 1,
+      "justificacion": "Cada suscripción recibe una copia lógica; los trabajadores de una sola cola se reparten mensajes.",
+      "trampa": "Dos consumidores no significan dos entregas del mismo mensaje.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven"
+    },
+    {
+      "id": "TOL-TIC-T25-006",
+      "enunciado": "El consumidor recibe dos veces el mismo evento. ¿Qué debe evitar duplicar el efecto?",
+      "opciones": [
+        "La hora de llegada como única clave",
+        "Enviar primero y guardar el identificador sin atomicidad ni idempotencia externa",
+        "Desactivar la confirmación de mensajes",
+        "Una clave estable por efecto y una operación idempotente o deduplicada de forma atómica"
+      ],
+      "correcta": 3,
+      "justificacion": "La reentrega puede ser normal. Identifica el efecto y protégelo en la frontera donde se aplica.",
+      "trampa": "El registro separado puede dejar una ventana de duplicidad.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven"
+    },
+    {
+      "id": "TOL-TIC-T25-007",
+      "enunciado": "La edad de la cola sube y el proveedor ya limita a 20 envíos por minuto. ¿Qué decisión es más útil?",
+      "opciones": [
+        "Respetar la cuota y vigilar la cola; negociar capacidad o reducir la demanda si persiste",
+        "Duplicar consumidores sin límite",
+        "Aumentar el tamaño de la cola y dar el problema por resuelto",
+        "Subir la RAM solo en la pantalla de registro"
+      ],
+      "correcta": 0,
+      "justificacion": "Más consumidores no crean capacidad externa; mide y actúa sobre el cuello de botella.",
+      "trampa": "Cola mayor no implica mayor rendimiento.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers"
+    },
+    {
+      "id": "TOL-TIC-T25-008",
+      "enunciado": "Tras fallos repetidos de un servicio remoto, ¿qué diferencia al cortacircuitos del reintento?",
+      "opciones": [
+        "Reintenta indefinidamente hasta recuperar el servicio",
+        "Concede más memoria a cada proceso",
+        "Falla rápido durante la apertura y luego prueba la recuperación",
+        "Elimina la necesidad de plazos máximos"
+      ],
+      "correcta": 2,
+      "justificacion": "Limita nuevas llamadas ante fallo persistente y permite sondas controladas.",
+      "trampa": "No equivale a repetir llamadas ni sustituye un timeout.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker"
+    },
+    {
+      "id": "TOL-TIC-T25-009",
+      "enunciado": "¿Qué medida reduce el riesgo de que Avisos agote los recursos de Registro?",
+      "opciones": [
+        "Una cola ilimitada para todo",
+        "Una única bolsa de conexiones indiferenciada",
+        "El mismo plazo largo para ambos",
+        "Separar y limitar los grupos de trabajadores o conexiones"
+      ],
+      "correcta": 3,
+      "justificacion": "El aislamiento reserva recursos para el flujo que debe seguir funcionando.",
+      "trampa": "Reutilizar un pool no crea compartimentos.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead"
+    },
+    {
+      "id": "TOL-TIC-T25-010",
+      "enunciado": "Dos sistemas usan CloudEvents, pero interpretan distinto «fechaRecepción». ¿Qué falta?",
+      "opciones": [
+        "Acordar semántica, zona y evolución del campo",
+        "Añadir otro intermediario sin tocar el contrato",
+        "Borrar metadatos de los eventos",
+        "Sustituir JSON por XML sin acordar significado"
+      ],
+      "correcta": 0,
+      "justificacion": "El formato común no fija el significado de datos propios del negocio.",
+      "trampa": "La interoperabilidad no es solo sintaxis.",
+      "referencia": "https://github.com/cloudevents/spec/blob/main/cloudevents/spec.md"
+    },
+    {
+      "id": "TOL-TIC-T25-011",
+      "enunciado": "¿Cómo reduce una outbox transaccional el riesgo de registrar sin publicar el evento?",
+      "opciones": [
+        "Publica primero y da por garantizado el registro",
+        "Garantiza que cada consumidor ejecuta una vez",
+        "Guarda estado y evento pendiente en la misma transacción; publica después",
+        "Elimina la necesidad de recuperar envíos pendientes"
+      ],
+      "correcta": 2,
+      "justificacion": "Acopla de modo atómico el cambio al evento pendiente, no al procesamiento final.",
+      "trampa": "El publicador todavía puede repetir la entrega.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven"
+    },
+    {
+      "id": "TOL-TIC-T25-012",
+      "enunciado": "Un equipo pequeño mantiene dos módulos con carga uniforme. ¿Qué inicio evita costes distribuidos prematuros?",
+      "opciones": [
+        "Separar en servicios cada tabla desde el principio",
+        "Monolito modular con contratos medidos y separación futura justificada",
+        "Desplegar cinco copias por módulo sin medir",
+        "Compartir estado mutable entre todos los módulos"
+      ],
+      "correcta": 1,
+      "justificacion": "Con autonomía operativa aún innecesaria, mantener una unidad de despliegue conserva simplicidad sin renunciar a fronteras.",
+      "trampa": "Microservicios no es un objetivo por sí mismo.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices"
+    }
+  ]
+}

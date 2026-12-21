@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "programaId": "toledo-especialista-tic-c1-2026",
+  "fechaExtraccion": "2026-12-21",
+  "fuente": {
+    "bop": 235,
+    "fecha": "2026-12-10",
+    "anuncio": "2026/5689",
+    "csv": "2026.00005689",
+    "paginas": "12–13",
+    "verificacion": "https://bop.diputoledo.es/webEbop/csv.jsp",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26602"
+  },
+  "totales": {
+    "general": 8,
+    "especifica": 32,
+    "total": 40,
+    "manualesIniciales": 1,
+    "coberturaAcreditada": 0
+  },
+  "temas": [
+    {
+      "numero": 1,
+      "bloque": "PARTE GENERAL",
+      "epigrafeLiteral": "La Constitución Española de 1978: estructura y contenido esencial. Valores superiores, principios constitucionales, derechos fundamentales y libertades públicas. Garantías constitucionales y organización territorial del Estado.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "La Constitución Española de 1978: estructura y contenido esencial"
+    },
+    {
+      "numero": 2,
+      "bloque": "PARTE GENERAL",
+      "epigrafeLiteral": "La Administración Local. Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, y normativa de desarrollo vigente. El municipio: organización y competencias.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "La Administración Local"
+    },
+    {
+      "numero": 3,
+      "bloque": "PARTE GENERAL",
+      "epigrafeLiteral": "La organización municipal del Ayuntamiento de Toledo: órganos de gobierno, estructura orgánica, competencias, áreas y servicios municipales conforme a la normativa organizativa vigente.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "La organización municipal del Ayuntamiento de Toledo: órganos de gobierno, estructura orgánica, competencias, áreas y servicios municipales conforme a la normativa organizativa vigente"
+    },
+    {
+      "numero": 4,
+      "bloque": "PARTE GENERAL",
+      "epigrafeLiteral": "El acto administrativo. Requisitos, eficacia, validez, nulidad y anulabilidad. Notificación y publicación. Derechos de las personas interesadas, obligación de resolver, silencio administrativo y responsabilidad en la tramitación.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "El acto administrativo"
+    },
+    {
+      "numero": 5,
+      "bloque": "PARTE GENERAL",
+      "epigrafeLiteral": "El procedimiento administrativo común conforme a la Ley 39/2015: interesados, actividad administrativa, términos y plazos, fases del procedimiento, revisión de actos y tramitación electrónica.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "El procedimiento administrativo común conforme a la Ley 39/2015: interesados, actividad administrativa, términos y plazos, fases del procedimiento, revisión de actos y tramitación electrónica"
+    },
+    {
+      "numero": 6,
+      "bloque": "PARTE GENERAL",
+      "epigrafeLiteral": "El personal al servicio de las entidades locales. TREBEP y Ley 4/2011 de Empleo Público de Castilla-La Mancha, en sus textos vigentes: derechos, deberes, código de conducta, incompatibilidades y régimen disciplinario.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "El personal al servicio de las entidades locales"
+    },
+    {
+      "numero": 7,
+      "bloque": "PARTE GENERAL",
+      "epigrafeLiteral": "Igualdad efectiva entre mujeres y hombres. Ley Orgánica 3/2007 y normativa de Castilla-La Mancha. Prevención y actuación frente a la violencia de género, el acoso y la discriminación por razón de sexo.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Igualdad efectiva entre mujeres y hombres"
+    },
+    {
+      "numero": 8,
+      "bloque": "PARTE GENERAL",
+      "epigrafeLiteral": "Seguridad y salud en el trabajo. Ley 31/1995, de Prevención de Riesgos Laborales, y normativa de desarrollo vigente: derechos, obligaciones, evaluación de riesgos y organización preventiva.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Seguridad y salud en el trabajo"
+    },
+    {
+      "numero": 9,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Protección de datos personales. Reglamento (UE) 2016/679 y Ley Orgánica 3/2018, en sus versiones vigentes. Principios, bases jurídicas, derechos, responsabilidad proactiva, privacidad desde el diseño, seguridad, evaluación de impacto y brechas de datos.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Protección de datos personales"
+    },
+    {
+      "numero": 10,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Administración electrónica. Leyes 39/2015 y 40/2015 y Real Decreto 203/2021, en sus textos vigentes. Sedes, registros, notificaciones, expediente, documento y archivo electrónicos, actuación automatizada e interoperabilidad administrativa.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Administración electrónica"
+    },
+    {
+      "numero": 11,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Esquema Nacional de Seguridad. Real Decreto 311/2022 y normativa técnica vigente. Principios, requisitos, categorización, análisis de riesgos, medidas de seguridad, auditoría, respuesta a incidentes, conformidad y guías CCN-STIC.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Esquema Nacional de Seguridad"
+    },
+    {
+      "numero": 12,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Esquema Nacional de Interoperabilidad. Real Decreto 4/2010 y Normas Técnicas de Interoperabilidad vigentes. Interoperabilidad organizativa, semántica, técnica y temporal, formatos, documentos electrónicos y conservación.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Esquema Nacional de Interoperabilidad"
+    },
+    {
+      "numero": 13,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Infraestructuras y servicios comunes de las Administraciones Públicas: Cl@ve, Carpeta Ciudadana, Sistema de Interconexión de Registros, Plataforma de Intermediación de Datos, DIR3, servicios de firma, notificaciones electrónicas y otras plataformas compartidas.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Infraestructuras y servicios comunes de las Administraciones Públicas: Cl@ve, Carpeta Ciudadana, Sistema de Interconexión de Registros, Plataforma de Intermediación de Datos, DIR3, servicios de firma, notificaciones electrónicas y otras plataformas compartidas"
+    },
+    {
+      "numero": 14,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Identificación, autenticación y firma electrónica. Reglamento eIDAS y Reglamento (UE) 2024/1183 sobre identidad digital, junto con el marco nacional vigente. Certificados, PKI, sellos, firma de código, LDAP, federación de identidades y autenticación multifactor.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Identificación, autenticación y firma electrónica"
+    },
+    {
+      "numero": 15,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Accesibilidad y usabilidad de servicios digitales. Directiva (UE) 2016/2102, Real Decreto 1112/2018, EN 301 549 y WCAG vigentes. Diseño universal y adaptativo, accesibilidad web y móvil, tecnologías de apoyo y evaluación de conformidad.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Accesibilidad y usabilidad de servicios digitales"
+    },
+    {
+      "numero": 16,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Transparencia, acceso a la información pública, buen gobierno, datos abiertos y reutilización de la información del sector público. Ley 19/2013, normativa autonómica aplicable, Ley 37/2007, Directiva (UE) 2019/1024 y Reglamento de Ejecución (UE) 2023/138.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Transparencia, acceso a la información pública, buen gobierno, datos abiertos y reutilización de la información del sector público"
+    },
+    {
+      "numero": 17,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Sistemas operativos. Arquitectura, procesos, memoria, almacenamiento y seguridad. Windows, GNU/Linux y sistemas para dispositivos móviles. Administración, automatización, gestión de usuarios, endurecimiento y actualización de sistemas.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Sistemas operativos"
+    },
+    {
+      "numero": 18,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Computación en la nube. IaaS, PaaS, SaaS, nube pública, privada, híbrida y multinube. Arquitecturas cloud-native, contenedores, orquestación, resiliencia, costes, soberanía del dato y responsabilidades compartidas.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Computación en la nube"
+    },
+    {
+      "numero": 19,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Virtualización de servidores, escritorios y aplicaciones. Hipervisores, máquinas virtuales, contenedores y orquestación. Alta disponibilidad, migración, continuidad de servicio y recuperación ante desastres.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Virtualización de servidores, escritorios y aplicaciones"
+    },
+    {
+      "numero": 20,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Arquitecturas de almacenamiento. DAS, NAS, SAN, almacenamiento de objetos y almacenamiento definido por software. Copias de seguridad, snapshots, replicación, deduplicación, protección, recuperación y objetivos RPO/RTO.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Arquitecturas de almacenamiento"
+    },
+    {
+      "numero": 21,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Sistemas gestores de bases de datos relacionales y NoSQL. Arquitectura, transacciones, concurrencia, replicación, disponibilidad, seguridad, cifrado, copias de seguridad, recuperación y administración.",
+      "estado": "VERIFICADO_LOCAL_PENDIENTE_PAGES",
+      "manual": "content/toledo-especialista-tic-c1/tema-21/manual.md",
+      "titulo": "Sistemas gestores de bases de datos relacionales y NoSQL",
+      "fichaRapida": "content/toledo-especialista-tic-c1/tema-21/ficha-rapida.json",
+      "preguntas": "content/toledo-especialista-tic-c1/tema-21/preguntas.json"
+    },
+    {
+      "numero": 22,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Modelo relacional y lenguaje SQL. Diseño, normalización, consultas, procedimientos, transacciones, optimización, índices, seguridad e interoperabilidad entre gestores de bases de datos.",
+      "estado": "VERIFICADO_LOCAL_PENDIENTE_PAGES",
+      "manual": "content/toledo-especialista-tic-c1/tema-22/manual.md",
+      "titulo": "Modelo relacional y lenguaje SQL",
+      "fichaRapida": "content/toledo-especialista-tic-c1/tema-22/ficha-rapida.json",
+      "preguntas": "content/toledo-especialista-tic-c1/tema-22/preguntas.json"
+    },
+    {
+      "numero": 23,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Modelado y análisis de sistemas y datos. UML, modelo entidad-relación, diagramas de flujo, BPMN, modelado de procesos, documentación técnica y trazabilidad de requisitos.",
+      "estado": "VERIFICADO_LOCAL_PENDIENTE_PAGES",
+      "manual": "content/toledo-especialista-tic-c1/tema-23/manual.md",
+      "titulo": "Modelado y análisis de sistemas y datos",
+      "fichaRapida": "content/toledo-especialista-tic-c1/tema-23/ficha-rapida.json",
+      "preguntas": "content/toledo-especialista-tic-c1/tema-23/preguntas.json"
+    },
+    {
+      "numero": 24,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Lenguajes y paradigmas de programación. Programación estructurada, orientada a objetos y funcional. Tipado, estructuras, funciones, excepciones, concurrencia, asincronía, principios SOLID y patrones de diseño.",
+      "estado": "VERIFICADO_LOCAL_PENDIENTE_PAGES",
+      "manual": "content/toledo-especialista-tic-c1/tema-24/manual.md",
+      "titulo": "Lenguajes y paradigmas de programación",
+      "fichaRapida": "content/toledo-especialista-tic-c1/tema-24/ficha-rapida.json",
+      "preguntas": "content/toledo-especialista-tic-c1/tema-24/preguntas.json"
+    },
+    {
+      "numero": 25,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Arquitectura de aplicaciones y sistemas. Arquitecturas multicapa, orientadas a servicios, hexagonales, microservicios y dirigidas por eventos. Modularidad, escalabilidad, resiliencia e interoperabilidad de componentes.",
+      "estado": "VERIFICADO_LOCAL_PENDIENTE_PAGES",
+      "manual": "content/toledo-especialista-tic-c1/tema-25/manual.md",
+      "titulo": "Arquitectura de aplicaciones y sistemas",
+      "fichaRapida": "content/toledo-especialista-tic-c1/tema-25/ficha-rapida.json",
+      "preguntas": "content/toledo-especialista-tic-c1/tema-25/preguntas.json"
+    },
+    {
+      "numero": 26,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Desarrollo de aplicaciones web. HTML, CSS, JavaScript/TypeScript, frameworks cliente y servidor, aplicaciones responsivas, accesibilidad, seguridad, rendimiento y compatibilidad entre navegadores.",
+      "estado": "VERIFICADO_LOCAL_PENDIENTE_PAGES",
+      "manual": "content/toledo-especialista-tic-c1/tema-26/manual.md",
+      "titulo": "Desarrollo de aplicaciones web",
+      "fichaRapida": "content/toledo-especialista-tic-c1/tema-26/ficha-rapida.json",
+      "preguntas": "content/toledo-especialista-tic-c1/tema-26/preguntas.json"
+    },
+    {
+      "numero": 27,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Integración de sistemas y APIs. REST, HTTP/HTTPS, JSON, XML, OpenAPI, mensajería y eventos. Autenticación y autorización de APIs, OAuth 2.0, OpenID Connect y gestión segura de servicios.",
+      "estado": "VERIFICADO_LOCAL_PENDIENTE_PAGES",
+      "manual": "content/toledo-especialista-tic-c1/tema-27/manual.md",
+      "titulo": "Integración de sistemas y APIs",
+      "fichaRapida": "content/toledo-especialista-tic-c1/tema-27/ficha-rapida.json",
+      "preguntas": "content/toledo-especialista-tic-c1/tema-27/preguntas.json"
+    },
+    {
+      "numero": 28,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Análisis funcional y requisitos. Casos de uso, historias de usuario, criterios de aceptación y trazabilidad. Ciclos de vida de desarrollo, metodologías ágiles y tradicionales, Scrum y Kanban.",
+      "estado": "VERIFICADO_LOCAL_PENDIENTE_PAGES",
+      "manual": "content/toledo-especialista-tic-c1/tema-28/manual.md",
+      "titulo": "Análisis funcional y requisitos",
+      "fichaRapida": "content/toledo-especialista-tic-c1/tema-28/ficha-rapida.json",
+      "preguntas": "content/toledo-especialista-tic-c1/tema-28/preguntas.json"
+    },
+    {
+      "numero": 29,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Integración, entrega y despliegue continuos (CI/CD). DevOps y DevSecOps. Automatización de compilación, pruebas, análisis de calidad y seguridad, despliegue, infraestructura como código y gestión de entornos.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Integración, entrega y despliegue continuos (CI/CD)"
+    },
+    {
+      "numero": 30,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Mantenimiento y operación de sistemas y aplicaciones. Mantenimiento correctivo, adaptativo, perfectivo y preventivo. Gestión de incidencias, observabilidad, métricas, logs, trazas, rendimiento, disponibilidad y continuidad.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Mantenimiento y operación de sistemas y aplicaciones"
+    },
+    {
+      "numero": 31,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Gestión de cambios y configuración de software. Control de versiones, Git, estrategias de ramas, artefactos, dependencias, entornos, versionado semántico, gestión de releases y trazabilidad de despliegues.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Gestión de cambios y configuración de software"
+    },
+    {
+      "numero": 32,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Calidad del software. Estrategia y niveles de prueba, pruebas unitarias, integración, sistema, aceptación, rendimiento y seguridad. Automatización, análisis estático y dinámico, cobertura, accesibilidad y criterios de aceptación.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Calidad del software"
+    },
+    {
+      "numero": 33,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Gestión y gobierno del dato. Calidad, catálogo, metadatos, linaje y datos maestros. Data warehouse, data lake/lakehouse, ETL/ELT, OLAP, inteligencia de negocio, cuadros de mando, analítica avanzada e inteligencia artificial.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Gestión y gobierno del dato"
+    },
+    {
+      "numero": 34,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Redes de comunicaciones. Medios, arquitecturas, direccionamiento, routing y switching. TCP/IP, IPv4/IPv6, DNS, DHCP, NAT, QoS, conectividad, redundancia y resolución de incidencias.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Redes de comunicaciones"
+    },
+    {
+      "numero": 35,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Redes de área local. Ethernet, Wi-Fi, VLAN, STP/RSTP, agregación, segmentación, control de acceso, autenticación 802.1X, administración de usuarios y dispositivos y seguridad inalámbrica.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Redes de área local"
+    },
+    {
+      "numero": 36,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Monitorización y gestión de redes. SNMP, syslog, telemetría, NetFlow/IPFIX, monitorización de disponibilidad y rendimiento, análisis de tráfico, alertas, inventario, capacidad y observabilidad.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Monitorización y gestión de redes"
+    },
+    {
+      "numero": 37,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Modelos de referencia OSI y TCP/IP. Capas, protocolos, interfaces, encapsulación, direccionamiento, enrutamiento, puertos y resolución de nombres. Diagnóstico de comunicaciones y análisis de tráfico.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Modelos de referencia OSI y TCP/IP"
+    },
+    {
+      "numero": 38,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Redes y servicios de comunicaciones de las Administraciones Públicas. Red SARA, interconexión, servicios comunes, planificación, segmentación, redundancia, monitorización y gestión de redes.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Redes y servicios de comunicaciones de las Administraciones Públicas"
+    },
+    {
+      "numero": 39,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Ciberseguridad de redes e infraestructuras. Segmentación, firewalls, IDS/IPS, VPN, acceso remoto, protección perimetral, Zero Trust, gestión de vulnerabilidades, detección de amenazas y respuesta a incidentes.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Ciberseguridad de redes e infraestructuras"
+    },
+    {
+      "numero": 40,
+      "bloque": "PARTE ESPECÍFICA",
+      "epigrafeLiteral": "Seguridad de aplicaciones y del ciclo de desarrollo. Vulnerabilidades y riesgos habituales en aplicaciones web y APIs, OWASP Top 10 y API Security Top 10 vigentes, gestión de identidades y privilegios, secretos, cifrado, desarrollo seguro, cadena de suministro, pruebas de seguridad y gestión de vulnerabilidades.",
+      "estado": "PENDIENTE_COTEJO",
+      "manual": null,
+      "titulo": "Seguridad de aplicaciones y del ciclo de desarrollo"
+    }
+  ],
+  "convocatoria": {
+    "bop": "BOP Toledo 235 · 10/12/2026 · anuncio 5689",
+    "codigoVerificacion": "2026.00005689"
+  }
+}

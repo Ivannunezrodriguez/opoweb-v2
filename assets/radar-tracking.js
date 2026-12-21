@@ -4,6 +4,7 @@ const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 const orgKey=s=>{
  const t=norm(s);
  if(/diputacion (provincial )?de toledo/.test(t))return 'diputacion-toledo';
+ if(/ayuntamiento de toledo\b/.test(t))return 'ayuntamiento-toledo';
  if(/la puebla de montalban/.test(t))return 'la-puebla';
  if(/olias del rey/.test(t))return 'olias';
  if(/las ventas con pena aguilera/.test(t))return 'las-ventas';
@@ -14,6 +15,7 @@ const orgKey=s=>{
 };
 const roleKey=s=>{
  const t=norm(s);
+ if(/especialista (?:tic|(?:en )?tecnologias de la informacion y comunicaciones)\b/.test(t))return 'especialista-tic';
  if(/limpiador/.test(t))return 'limpieza';
  if(/auxiliar de edificios|auxiliar edificios|edificios e instalaciones/.test(t))return 'edificios';
  if(/auxiliar administrativ/.test(t))return 'auxiliar-administrativo';
@@ -27,6 +29,8 @@ export function matchTrackedCall(o,calls){
  const candidates=calls.filter(c=>orgKey(c.nombre)===org && roleKey(c.nombre)===role);
  if(candidates.length!==1)return null; // Un solo candidato: no asignar seguimiento a procesos homónimos.
  const call=candidates[0];
+ // El BOE enumera TIC y Vigilante: exige el rol y la referencia de esta convocatoria concreta.
+ if(org==='ayuntamiento-toledo' && role==='especialista-tic' && (call.id!=='toledo-especialista-tic-c1-2026'||call.expediente!=='F/AE/C1/22'||!(/BOE-A-2026-26602$/.test(o.officialUrl||'')||/insert_number=5689&insert_year=2026$/.test(o.officialUrl||''))))return null;
  const boe=call.publicacionBOE?.referencia;
  const radarBoe=String(o.officialUrl||'').match(/BOE-A-\d{4}-\d+/i)?.[0];
  if(boe&&radarBoe&&boe.toUpperCase()!==radarBoe.toUpperCase())return null;
@@ -53,6 +57,7 @@ export function trackedDeadline(call){
  // Solo plazos concretos asentados en la ficha. Nunca convertir un margen de seguimiento en plazo legal.
  if(p.fechaConfirmada && /^\d{4}-\d{2}-\d{2}$/.test(p.fechaConfirmada))return {iso:p.fechaConfirmada,verified:true};
  if(p.hasta && /^\d{4}-\d{2}-\d{2}$/.test(p.hasta))return {iso:p.hasta,verified:true};
+ if(call?.id==='toledo-especialista-tic-c1-2026'&&p.estado==='ABIERTO'&&/^\d{4}-\d{2}-\d{2}$/.test(p.fechaTeoricaBOE||''))return {iso:p.fechaTeoricaBOE,verified:false,estimated:true,warning:p.advertencia||''};
  // Las bases de Olías contienen una contradicción; la fecha teórica BOE no es confirmación de cierre.
  if(p.fechaTeoricaBOE && /^\d{4}-\d{2}-\d{2}$/.test(p.fechaTeoricaBOE))return {iso:p.fechaTeoricaBOE,verified:false,disputed:true};
  return null;
@@ -66,6 +71,10 @@ export function decorateTracking(o,call,asOf){
    out.deadlineIso=out.deadlineIso||deadline.iso;
    if(deadline.iso<asOf)out.state='CERRADA';
    else if(out.state!=='NO_ACCESIBLE')out.state='PLAZO_ABIERTO';
+ }
+ if(deadline?.estimated && !out.deadlineIso && out.state!=='NO_ACCESIBLE' && !out.deadlineDisputed && !out.deadlineConflict){
+   out.state=deadline.iso<asOf?'CIERRE_PROBABLE':'PLAZO_ABIERTO_ESTIMADO';
+   out.applicationTerm=call.plazoSolicitudes.regla;
  }
  if(deadline?.disputed && !out.deadlineIso){
    out.applicationTerm=out.applicationTerm||'BOE: 20 días hábiles; BOP: 20 días naturales. Fecha final pendiente de aclaración.';

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "21/12/2026",
+  "source": {
+    "label": "PostgreSQL 19 · documentación oficial",
+    "url": "https://www.postgresql.org/docs/19/"
+  },
+  "additionalSources": [
+    {
+      "label": "SQLite · claves foráneas",
+      "url": "https://www.sqlite.org/foreignkeys.html"
+    },
+    {
+      "label": "OpenStax · diseño relacional",
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-3-relational-database-management-systems"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Diseño",
+      "articles": "Claves y restricciones",
+      "fact": "La PK identifica; una FK no nula referencia una clave permitida. Una N:M necesita tabla puente.",
+      "trap": "La FK no es automáticamente única."
+    },
+    {
+      "title": "Normalización",
+      "articles": "2FN / 3FN / FNBC",
+      "fact": "Detecta dependencias parciales y transitivas antes de separar tablas; comprueba unión sin pérdida.",
+      "trap": "No toda descomposición que evita duplicar texto conserva las dependencias."
+    },
+    {
+      "title": "Consultas",
+      "articles": "JOIN / NULL / agregación",
+      "fact": "En LEFT JOIN, filtros de la parte derecha dentro de ON pueden conservar filas sin coincidencia. COUNT(columna) no cuenta NULL.",
+      "trap": "Mover a WHERE el filtro de la parte derecha puede eliminar el grupo que necesitabas."
+    },
+    {
+      "title": "Rutinas",
+      "articles": "Procedimiento / función / disparador",
+      "fact": "En PostgreSQL, CALL invoca procedimientos; una función puede participar en expresiones; un disparador responde a eventos.",
+      "trap": "No presupongas que una rutina puede confirmar en cualquier contexto."
+    },
+    {
+      "title": "Transacciones",
+      "articles": "ACID / SAVEPOINT",
+      "fact": "El retroceso a un punto de salvaguarda conserva las operaciones anteriores no confirmadas.",
+      "trap": "SAVEPOINT no confirma nada; ROLLBACK general no se limita al último punto."
+    },
+    {
+      "title": "Rendimiento",
+      "articles": "Índice compuesto / EXPLAIN",
+      "fact": "Un índice por unidad y estado es candidato cuando ambas columnas aparecen en filtros; contrasta plan y filas.",
+      "trap": "EXPLAIN ANALYZE realmente ejecuta la sentencia; mide y no lo lances sobre escrituras reales."
+    },
+    {
+      "title": "Seguridad",
+      "articles": "Mínimo privilegio / parámetros",
+      "fact": "Concede las operaciones necesarias al rol de aplicación y usa parámetros para valores.",
+      "trap": "Los parámetros no sustituyen a una lista permitida para nombres de tabla."
+    },
+    {
+      "title": "Interoperabilidad",
+      "articles": "Portabilidad de esquema y pruebas",
+      "fact": "Comprueba tipos, colaciones, NULL, integridad, transacciones y resultados al cambiar de motor. SQLite permite comprobar la activación de FK por conexión.",
+      "trap": "Que el DDL se ejecute no demuestra equivalencia funcional."
+    }
+  ],
+  "editorialNote": "Resumen técnico original; PostgreSQL 19 y SQLite son ejemplos, no gestores prescritos por las bases."
+}

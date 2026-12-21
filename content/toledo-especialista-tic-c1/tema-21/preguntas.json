@@ -1,0 +1,173 @@
+{
+  "tema": 21,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T21-001",
+      "enunciado": "Para expedientes con claves foráneas, referencias cruzadas e informes transversales, ¿qué punto de partida está mejor justificado?",
+      "opciones": [
+        "Motor documental porque cualquier consulta es más rápida",
+        "Un índice sin datos",
+        "SGBD relacional con restricciones y transacciones",
+        "Una réplica sin almacén primario"
+      ],
+      "correcta": 2,
+      "justificacion": "El requisito principal es consistencia entre entidades relacionadas y consultas combinadas; no se elige por una etiqueta tecnológica.",
+      "trampa": "NoSQL no significa ausencia de garantías y no es una elección automática.",
+      "referencia": "https://www.postgresql.org/docs/18/tutorial-arch.html"
+    },
+    {
+      "id": "TOL-TIC-T21-002",
+      "enunciado": "En un SGBD cliente/servidor, ¿qué componente decide el plan de una consulta?",
+      "opciones": [
+        "Optimizador del motor",
+        "Capa de cifrado del disco",
+        "Gestor de copias",
+        "Aplicación cliente de copias"
+      ],
+      "correcta": 0,
+      "justificacion": "El optimizador estima alternativas de ejecución a partir de estadísticas; la ejecución del plan corresponde al motor.",
+      "trampa": "El cliente envía la consulta; no decide el plan interno.",
+      "referencia": "https://www.postgresql.org/docs/18/planner-optimizer.html"
+    },
+    {
+      "id": "TOL-TIC-T21-003",
+      "enunciado": "Una pantalla modifica un documento que agrupa los datos de un aviso. ¿Qué alcance confirma MongoDB para una escritura en un único documento?",
+      "opciones": [
+        "Toda la colección",
+        "Toda la base de datos",
+        "Cualquier llamada de red asociada",
+        "El documento afectado"
+      ],
+      "correcta": 3,
+      "justificacion": "La escritura es atómica en el documento, incluso si cambia varios campos. Varias escrituras no se vuelven atómicas en conjunto por pertenecer a la misma colección.",
+      "trampa": "Que cada modificación sea atómica no hace atómico el lote.",
+      "referencia": "https://www.mongodb.com/docs/manual/core/write-operations-atomicity/"
+    },
+    {
+      "id": "TOL-TIC-T21-004",
+      "enunciado": "Dos unidades intentan reservar simultáneamente la última plaza. ¿Qué criterio protege la regla de negocio?",
+      "opciones": [
+        "Leer el contador sin bloquear y restar después sin comprobar",
+        "Usar actualización condicional atómica o bloqueo de fila con revalidación",
+        "Ejecutar ambas reservas en un servidor de solo lectura",
+        "Añadir una copia diaria"
+      ],
+      "correcta": 1,
+      "justificacion": "La condición se hace cumplir en el origen transaccional: una actualización condicional acepta una sola reserva si queda una plaza, y se comprueba el número de filas afectadas.",
+      "trampa": "Una lectura previa sin control no impide que dos sesiones actúen sobre el mismo valor.",
+      "referencia": "https://www.postgresql.org/docs/18/transaction-iso.html"
+    },
+    {
+      "id": "TOL-TIC-T21-005",
+      "enunciado": "PostgreSQL cancela una transacción serializable por conflicto. ¿Qué debe prever la aplicación?",
+      "opciones": [
+        "Reintentar la transacción completa de manera acotada y evitar duplicar efectos externos",
+        "Repetir solo la última sentencia tras el error",
+        "Desactivar restricciones",
+        "Confirmar la operación como exitosa sin reintentar"
+      ],
+      "correcta": 0,
+      "justificacion": "Un fallo de serialización requiere rehacer también las lecturas que llevaron a la decisión. Los efectos externos deben coordinarse para no duplicarlos.",
+      "trampa": "Reintentar la última sentencia conserva premisas potencialmente obsoletas.",
+      "referencia": "https://www.postgresql.org/docs/18/transaction-iso.html"
+    },
+    {
+      "id": "TOL-TIC-T21-006",
+      "enunciado": "Hay réplica física asíncrona y el primario se pierde antes de que llegue el último cambio. ¿Qué puede ocurrir al promover la réplica?",
+      "opciones": [
+        "Rescate garantizado de todo cambio confirmado",
+        "El límite de pérdida siempre es una hora",
+        "La réplica se vuelve copia histórica automáticamente",
+        "Pueden faltar escrituras confirmadas que no llegaron a la réplica"
+      ],
+      "correcta": 3,
+      "justificacion": "El acuse al cliente no espera necesariamente a que el nodo secundario reciba el cambio.",
+      "trampa": "El desfase de replicación es relevante en el momento del fallo.",
+      "referencia": "https://www.postgresql.org/docs/18/warm-standby.html"
+    },
+    {
+      "id": "TOL-TIC-T21-007",
+      "enunciado": "¿Cuál es un coste potencial de exigir acuse síncrono a un secundario para confirmar?",
+      "opciones": [
+        "Dejar de usar registro de cambios",
+        "Mayor latencia de confirmación, o espera si faltan secundarios exigidos",
+        "Impedir toda lectura en el primario",
+        "Eliminar permanentemente la necesidad de copias"
+      ],
+      "correcta": 1,
+      "justificacion": "El acuse remoto añade espera y es sensible a red y disponibilidad del secundario. El punto exacto del acuse depende de la configuración.",
+      "trampa": "Más durabilidad frente a ciertos fallos no elimina todos los fallos.",
+      "referencia": "https://www.postgresql.org/docs/18/warm-standby.html"
+    },
+    {
+      "id": "TOL-TIC-T21-008",
+      "enunciado": "Un borrado accidental ya se propagó a la réplica. ¿Cuál es la medida adecuada para recuperar el estado anterior en PostgreSQL?",
+      "opciones": [
+        "Promover la réplica actual sin más",
+        "Crear una nueva réplica del estado actual",
+        "Restaurar una base válida y reproducir WAL hasta antes del borrado en un entorno aislado",
+        "Aumentar el número de lectores"
+      ],
+      "correcta": 2,
+      "justificacion": "PITR requiere una base compatible y una secuencia WAL sin huecos hasta el punto elegido. Después se comprueban los datos antes de recuperar el servicio.",
+      "trampa": "La alta disponibilidad mantiene el servicio, no el histórico por sí sola.",
+      "referencia": "https://www.postgresql.org/docs/18/continuous-archiving.html"
+    },
+    {
+      "id": "TOL-TIC-T21-009",
+      "enunciado": "Fallo a las 11:00, último estado recuperable a las 10:54 y servicio validado a las 11:27. ¿Qué se observa?",
+      "opciones": [
+        "Pérdida de 27 min y recuperación de 6 min",
+        "6 min de réplica obligatorios y cero caída",
+        "Pérdida de 33 min",
+        "Ventana de pérdida de 6 min y tiempo de restablecimiento de 27 min"
+      ],
+      "correcta": 3,
+      "justificacion": "Se compara el punto de datos recuperado con el fallo, y el tiempo del fallo al servicio validado. Se contrastan con RPO y RTO objetivo respectivamente.",
+      "trampa": "No se mide RTO desde la hora de la copia.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+    },
+    {
+      "id": "TOL-TIC-T21-010",
+      "enunciado": "¿Cómo limitar el impacto de una cuenta usada por una aplicación de consultas?",
+      "opciones": [
+        "Hacerla propietaria de las tablas",
+        "Reutilizar la cuenta de copias y administración",
+        "Conceder un rol separado con lectura estrictamente necesaria",
+        "Dar permisos globales y confiar en TLS"
+      ],
+      "correcta": 2,
+      "justificacion": "La autorización de mínimo privilegio complementa el cifrado en tránsito; cada servicio usa su propia identidad y permisos.",
+      "trampa": "TLS no autoriza ni reduce permisos de negocio.",
+      "referencia": "https://www.postgresql.org/docs/18/user-manag.html"
+    },
+    {
+      "id": "TOL-TIC-T21-011",
+      "enunciado": "¿Qué decisión distingue cifrado en tránsito de cifrado en reposo?",
+      "opciones": [
+        "Validar el servidor con TLS para el canal; cifrar almacenamiento y copias por separado",
+        "TLS cifra de forma automática las copias guardadas",
+        "El cifrado de disco valida identidades de red",
+        "La misma configuración protege todos los lugares donde se copia el dato"
+      ],
+      "correcta": 0,
+      "justificacion": "Son superficies diferentes. Se protege el canal frente a terceros y se aplican controles específicos sobre volúmenes y copias, con claves separadas de los datos.",
+      "trampa": "Un volumen cifrado no cifra automáticamente un archivo exportado fuera del volumen.",
+      "referencia": "https://www.postgresql.org/docs/18/ssl-tcp.html"
+    },
+    {
+      "id": "TOL-TIC-T21-012",
+      "enunciado": "¿Qué evidencia demuestra mejor que el plan de copias es operativo?",
+      "opciones": [
+        "Un job informa éxito pero el equipo nunca restaura",
+        "Restauración aislada con verificación de datos y servicio, claves disponibles y tiempos medidos",
+        "La copia tiene un nombre reciente",
+        "El almacenamiento de la copia no se supervisa"
+      ],
+      "correcta": 1,
+      "justificacion": "La restauración prueba la cadena real: acceso, claves, consistencia y arranque de la aplicación. Registrar el tiempo permite juzgar el objetivo de recuperación.",
+      "trampa": "El resultado de la tarea de copia solo verifica una etapa.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+    }
+  ]
+}

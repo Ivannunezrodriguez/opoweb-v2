@@ -1,0 +1,173 @@
+{
+  "tema": 22,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T22-001",
+      "enunciado": "Se quiere representar una relación N:M entre unidades y etiquetas y evitar asociaciones repetidas. ¿Qué diseño conviene?",
+      "opciones": [
+        "Un campo de texto con etiquetas",
+        "Una FK única a la unidad en etiqueta",
+        "Una tabla intermedia con las dos FK y PK compuesta",
+        "Una tabla sin restricciones"
+      ],
+      "correcta": 2,
+      "justificacion": "La tabla intermedia representa las dos relaciones 1:N y la PK evita repetir un par.",
+      "trampa": "Una FK no exige unicidad de la relación de origen.",
+      "referencia": "https://www.postgresql.org/docs/19/ddl-constraints.html"
+    },
+    {
+      "id": "TOL-TIC-T22-002",
+      "enunciado": "En R(expediente, etiqueta, nombreExpediente), la única clave candidata es (expediente, etiqueta) y expediente determina nombreExpediente. ¿Qué incumple primero?",
+      "opciones": [
+        "4FN por definición",
+        "2FN",
+        "Integridad referencial",
+        "Ninguna: declara PK"
+      ],
+      "correcta": 1,
+      "justificacion": "El atributo no primo depende de una parte propia de la única clave candidata.",
+      "trampa": "Una PK válida no prueba que la relación esté normalizada.",
+      "referencia": "https://openstax.org/books/introduction-computer-science/pages/8-3-relational-database-management-systems"
+    },
+    {
+      "id": "TOL-TIC-T22-003",
+      "enunciado": "Una consulta debe mostrar todas las unidades, incluso las que tienen cero expedientes abiertos. ¿Dónde filtrar el estado en un LEFT JOIN?",
+      "opciones": [
+        "En ON de la unión",
+        "En WHERE e.estado = 'ABIERTO'",
+        "En ORDER BY",
+        "Quitando la unión"
+      ],
+      "correcta": 0,
+      "justificacion": "La condición en ON no elimina las unidades de la izquierda que no tienen coincidencias.",
+      "trampa": "WHERE sobre el lado derecho elimina filas cuyo predicado evalúa a desconocido.",
+      "referencia": "https://www.postgresql.org/docs/19/queries-table-expressions.html"
+    },
+    {
+      "id": "TOL-TIC-T22-004",
+      "enunciado": "Tras LEFT JOIN, ¿qué expresión devuelve cero para una unidad sin expedientes, si e.id es PK?",
+      "opciones": [
+        "COUNT(*)",
+        "COUNT(1)",
+        "SUM(1)",
+        "COUNT(e.id)"
+      ],
+      "correcta": 3,
+      "justificacion": "Para unidades sin coincidencia, e.id es NULL en la fila externa y COUNT(e.id) la ignora.",
+      "trampa": "COUNT(*) cuenta la fila extendida.",
+      "referencia": "https://www.postgresql.org/docs/19/queries-table-expressions.html"
+    },
+    {
+      "id": "TOL-TIC-T22-005",
+      "enunciado": "En PostgreSQL, ¿qué orden invoca un procedimiento definido con CREATE PROCEDURE?",
+      "opciones": [
+        "SAVEPOINT",
+        "CALL",
+        "EXPLAIN ANALYZE necesariamente",
+        "SELECT DISTINCT"
+      ],
+      "correcta": 1,
+      "justificacion": "CALL ejecuta un procedimiento; SELECT puede usar funciones, no sustituye a CALL.",
+      "trampa": "No todos los gestores usan la misma sintaxis para rutinas.",
+      "referencia": "https://www.postgresql.org/docs/19/sql-createprocedure.html"
+    },
+    {
+      "id": "TOL-TIC-T22-006",
+      "enunciado": "Se actualiza A, se crea SAVEPOINT s, se actualiza B, se hace ROLLBACK TO s y luego COMMIT. ¿Qué queda?",
+      "opciones": [
+        "A y B",
+        "No queda nada",
+        "Solo A",
+        "Solo B"
+      ],
+      "correcta": 2,
+      "justificacion": "El retroceso parcial revierte B; el COMMIT posterior confirma A.",
+      "trampa": "SAVEPOINT no realiza un COMMIT intermedio.",
+      "referencia": "https://www.postgresql.org/docs/19/sql-savepoint.html"
+    },
+    {
+      "id": "TOL-TIC-T22-007",
+      "enunciado": "¿Qué restricción garantiza que una referencia no nula de expediente apunte a una unidad existente?",
+      "opciones": [
+        "FOREIGN KEY",
+        "ORDER BY",
+        "CHECK sobre el estado de expediente",
+        "DEFAULT 0"
+      ],
+      "correcta": 0,
+      "justificacion": "Una FK mantiene la integridad referencial entre filas.",
+      "trampa": "Un valor por defecto puede infringir la FK.",
+      "referencia": "https://www.postgresql.org/docs/19/sql-savepoint.html"
+    },
+    {
+      "id": "TOL-TIC-T22-008",
+      "enunciado": "¿Qué afirmación sobre EXPLAIN ANALYZE en PostgreSQL es correcta?",
+      "opciones": [
+        "Nunca ejecuta la sentencia",
+        "Obliga al uso de un índice",
+        "Equivale a ejecutar solo el parser",
+        "Ejecuta la sentencia y recoge medidas reales"
+      ],
+      "correcta": 3,
+      "justificacion": "Las cifras reales proceden de una ejecución; en escrituras puede haber efectos.",
+      "trampa": "Para empezar sin ejecutar la consulta usa EXPLAIN sin ANALYZE.",
+      "referencia": "https://www.postgresql.org/docs/19/using-explain.html"
+    },
+    {
+      "id": "TOL-TIC-T22-009",
+      "enunciado": "Existe un índice (unidad_id, estado). ¿Qué decide en último término usarlo?",
+      "opciones": [
+        "El plan con menor coste estimado según el optimizador",
+        "La sola presencia del índice",
+        "Que la tabla esté vacía",
+        "Que unidad_id sea un nombre reservado"
+      ],
+      "correcta": 0,
+      "justificacion": "Estadísticas, selectividad y coste esperado de acceso y alternativas guían el plan.",
+      "trampa": "No todos los filtros ni volúmenes se benefician del mismo índice.",
+      "referencia": "https://www.postgresql.org/docs/19/using-explain.html"
+    },
+    {
+      "id": "TOL-TIC-T22-010",
+      "enunciado": "Para una pantalla que solo necesita leer expedientes, ¿qué configuración es la más ajustada?",
+      "opciones": [
+        "Otorgar todos los privilegios",
+        "Conectar como propietario y ocultar botones",
+        "Rol con lectura necesaria y valores parametrizados",
+        "Dar permisos de escritura si la conexión usa TLS"
+      ],
+      "correcta": 2,
+      "justificacion": "La cuenta limitada no hereda permisos que la aplicación no usa. Los parámetros separan valores de la consulta.",
+      "trampa": "TLS protege transporte, no sustituye privilegios ni parámetros.",
+      "referencia": "https://www.postgresql.org/docs/19/sql-grant.html"
+    },
+    {
+      "id": "TOL-TIC-T22-011",
+      "enunciado": "Tras migrar una tabla a SQLite, ¿qué comprobación específica debe hacerse antes de dar por válida una FK?",
+      "opciones": [
+        "Que SELECT 1 funciona",
+        "Que el nombre del archivo no cambia",
+        "Que las columnas son visibles en el editor",
+        "Que la conexión activa FK y rechaza una fila huérfana de prueba"
+      ],
+      "correcta": 3,
+      "justificacion": "SQLite documenta cómo activar las restricciones por conexión; además conviene comprobar su efecto.",
+      "trampa": "Que CREATE TABLE acepte la definición no demuestra que la restricción esté aplicándose.",
+      "referencia": "https://www.sqlite.org/foreignkeys.html"
+    },
+    {
+      "id": "TOL-TIC-T22-012",
+      "enunciado": "Si una columna admite NULL, ¿qué condición localiza correctamente los valores ausentes?",
+      "opciones": [
+        "columna = NULL",
+        "columna IS NULL",
+        "columna <> NULL",
+        "columna IN (NULL)"
+      ],
+      "correcta": 1,
+      "justificacion": "IS NULL prueba explícitamente la ausencia; la comparación ordinaria con NULL da desconocido.",
+      "trampa": "NULL no es una cadena vacía ni un cero.",
+      "referencia": "https://www.postgresql.org/docs/19/queries-table-expressions.html"
+    }
+  ]
+}

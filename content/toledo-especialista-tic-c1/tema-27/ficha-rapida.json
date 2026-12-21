@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "21/12/2026",
+  "source": {
+    "label": "IETF · Semántica HTTP",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110"
+  },
+  "additionalSources": [
+    {
+      "label": "OpenAPI Initiative · OpenAPI",
+      "url": "https://spec.openapis.org/oas/v3.2.1.html"
+    },
+    {
+      "label": "IETF · Buenas prácticas OAuth 2.0",
+      "url": "https://www.rfc-editor.org/rfc/rfc9700"
+    },
+    {
+      "label": "OpenID Foundation · OpenID Connect",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Seguridad e idempotencia HTTP",
+      "articles": "Tema 27 · preparación técnica",
+      "fact": "GET consulta; PUT y DELETE son idempotentes.",
+      "trap": "Mismo efecto no significa misma respuesta."
+    },
+    {
+      "title": "HTTP y HTTPS",
+      "articles": "Tema 27 · preparación técnica",
+      "fact": "HTTP fija semántica; HTTPS protege tránsito e identidad del servidor.",
+      "trap": "TLS no da permiso sobre un expediente."
+    },
+    {
+      "title": "202 y 201",
+      "articles": "Tema 27 · preparación técnica",
+      "fact": "202 acepta trabajo pendiente; 201 confirma creación.",
+      "trap": "No anuncies terminado lo que solo está en cola."
+    },
+    {
+      "title": "JSON y XML",
+      "articles": "Tema 27 · preparación técnica",
+      "fact": "Forma y semántica se pactan en el contrato.",
+      "trap": "XML bien formado no implica válido frente a un esquema."
+    },
+    {
+      "title": "OpenAPI",
+      "articles": "Tema 27 · preparación técnica",
+      "fact": "Describe el contrato; las pruebas garantizan que el servidor se ajusta.",
+      "trap": "Documentar no prueba conformidad."
+    },
+    {
+      "title": "Eventos",
+      "articles": "Tema 27 · preparación técnica",
+      "fact": "Un hecho consumado puede difundirse con identificador estable.",
+      "trap": "El sobre estándar no fija datos de negocio."
+    },
+    {
+      "title": "OAuth 2.0 y OIDC",
+      "articles": "Tema 27 · preparación técnica",
+      "fact": "El access token se usa en la API; el ID token informa de identidad al cliente.",
+      "trap": "El refresh token no se presenta a la API."
+    },
+    {
+      "title": "Autorización de recursos",
+      "articles": "Tema 27 · preparación técnica",
+      "fact": "Valida token y permiso concreto sobre la operación y su recurso.",
+      "trap": "Un scope no concede acceso a todos los expedientes."
+    }
+  ]
+}

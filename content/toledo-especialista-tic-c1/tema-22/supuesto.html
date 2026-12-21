@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Supuesto T22 · Expedientes municipales · OpoWeb</title><link rel="stylesheet" href="../../../assets/styles.css"><style>pre{overflow:auto;max-width:100%;}code{overflow-wrap:anywhere}summary{cursor:pointer}details{margin:.8rem 0}main{overflow-wrap:anywhere}</style></head>
+<body><main id="contenido" class="layout"><section class="panel"><h1>Supuesto T22 · Expedientes municipales</h1><p>Práctica original y autocorregible; no es un examen oficial. <a href="../../../index.html#toledo-especialista-tic-c1-2026/tema-22">Volver a manual, ficha y test</a>.</p><h2>Datos de partida</h2><pre><code>CREATE TABLE unidad(id INTEGER PRIMARY KEY, nombre VARCHAR(80) NOT NULL);
+CREATE TABLE expediente(id INTEGER PRIMARY KEY,
+  unidad_id INTEGER NOT NULL REFERENCES unidad(id),
+  estado VARCHAR(10) NOT NULL CHECK(estado IN ('ABIERTO','CERRADO')));
+INSERT INTO unidad VALUES (1,'Registro'),(2,'Personal'),(3,'Tesorería');
+INSERT INTO expediente VALUES (101,1,'ABIERTO'),(102,2,'CERRADO'),
+  (103,1,'ABIERTO');</code></pre>
+<h2>Resuelve antes de abrir las soluciones</h2>
+<ol><li>Lista cada unidad con su número de expedientes abiertos, incluidas las unidades con cero.<details><summary>Ver solución 1</summary><pre><code>SELECT u.id, u.nombre, COUNT(e.id) AS abiertos
+FROM unidad AS u
+LEFT JOIN expediente AS e
+  ON e.unidad_id = u.id AND e.estado = 'ABIERTO'
+GROUP BY u.id, u.nombre
+ORDER BY u.id;</code></pre><p>Resultado: Registro 2, Personal 0, Tesorería 0. La condición de estado está en ON. COUNT(e.id) ignora los NULL sintéticos. Con WHERE e.estado = 'ABIERTO' desaparecen Personal y Tesorería.</p></details></li>
+<li>Cierra el expediente 101 y deshaz solo la reapertura del 102 antes de confirmar.<details><summary>Ver solución 2</summary><pre><code>BEGIN;
+UPDATE expediente SET estado = 'CERRADO' WHERE id = 101;
+SAVEPOINT control;
+UPDATE expediente SET estado = 'ABIERTO' WHERE id = 102;
+ROLLBACK TO control;
+COMMIT;</code></pre><p>101 y 102 quedan cerrados. SAVEPOINT no confirma; COMMIT ratifica el trabajo conservado.</p></details></li>
+<li>Para un volumen alto, propone un índice y cómo comprobar si ayuda sin modificar datos reales.<details><summary>Ver solución 3</summary><p>Candidato: <code>CREATE INDEX expediente_unidad_estado_idx ON expediente(unidad_id,estado);</code>. En un entorno de prueba representativo, compara el plan con EXPLAIN, estima selectividad, y verifica medidas y resultados. En PostgreSQL, EXPLAIN ANALYZE ejecuta la sentencia: no se emplea como si fuera inocuo sobre escrituras reales.</p></details></li>
+<li>Describe una medida de mínimo privilegio y dos comprobaciones al migrar este esquema a SQLite.<details><summary>Ver solución 4</summary><p>El rol del visor solo lee sus tablas o vistas necesarias; la aplicación parametriza los valores. En SQLite comprueba la activación de FK por conexión y que se rechaza una fila huérfana; comprueba también que el JOIN devuelve los mismos tres resultados, incluidos los dos ceros. No presupongas equivalencia de roles, rutinas o tipos.</p></details></li></ol>
+<h2>Rúbrica de autoevaluación (orientativa, 10 puntos)</h2><ol><li>Consulta (3): 1 por conservar las tres unidades, 1 por filtrar el estado sin eliminar los ceros y 1 por contar la PK y dar 2/0/0.</li><li>Transacción (3): 1 por delimitar la transacción, 1 por situar el punto de salvaguarda entre ambas escrituras y 1 por confirmar solo el cierre del 101.</li><li>Rendimiento (2): 1 por un índice justificado y 1 por contrastar el plan en entorno de prueba sin asumir que usará el índice.</li><li>Seguridad y migración (2): 1 por mínimo privilegio y 1 por verificar integridad referencial y resultados tras migrar.</li></ol>
+<p><a href="https://www.postgresql.org/docs/19/queries-table-expressions.html">PostgreSQL: expresiones de tabla</a> · <a href="https://www.postgresql.org/docs/19/using-explain.html">PostgreSQL: EXPLAIN</a> · <a href="https://www.sqlite.org/foreignkeys.html">SQLite: integridad referencial</a>.</p></section></main></body></html>
