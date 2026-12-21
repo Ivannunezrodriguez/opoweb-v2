@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "21/12/2026",
+  "source": {
+    "label": "Microsoft Learn · estilos de arquitectura",
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier"
+  },
+  "additionalSources": [
+    {
+      "label": "Microsoft Learn · eventos",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven"
+    },
+    {
+      "label": "Microsoft Learn · cortacircuitos",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker"
+    },
+    {
+      "label": "Microsoft Learn · microservicios",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Capas y niveles",
+      "articles": "Tema 25 · preparación técnica",
+      "fact": "Una capa es lógica; un nivel se despliega por separado.",
+      "trap": "Tres capas no exigen tres máquinas."
+    },
+    {
+      "title": "SOA",
+      "articles": "Tema 25 · preparación técnica",
+      "fact": "Integra capacidades de negocio mediante contratos reutilizables.",
+      "trap": "Un bus central no es requisito."
+    },
+    {
+      "title": "Puertos y adaptadores",
+      "articles": "Tema 25 · preparación técnica",
+      "fact": "El dominio fija el contrato; el adaptador traduce tecnología.",
+      "trap": "HTTP y SQL no son puertos del dominio."
+    },
+    {
+      "title": "Microservicios",
+      "articles": "Tema 25 · preparación técnica",
+      "fact": "Despliegue independiente y propiedad de datos por capacidad.",
+      "trap": "Compartir tablas amenaza la autonomía."
+    },
+    {
+      "title": "Eventos",
+      "articles": "Tema 25 · preparación técnica",
+      "fact": "Un hecho publicado puede llegar a varios suscriptores.",
+      "trap": "Una cola con trabajadores no equivale a difusión."
+    },
+    {
+      "title": "Escala",
+      "articles": "Tema 25 · preparación técnica",
+      "fact": "Mide y aumenta capacidad donde aparece el límite.",
+      "trap": "Más consumidores no aumentan la cuota del proveedor."
+    },
+    {
+      "title": "Resiliencia",
+      "articles": "Tema 25 · preparación técnica",
+      "fact": "Limita espera, aísla recursos y evita cascadas.",
+      "trap": "Reintentar más no siempre ayuda."
+    },
+    {
+      "title": "Interoperabilidad",
+      "articles": "Tema 25 · preparación técnica",
+      "fact": "Alinea contrato técnico y semántica.",
+      "trap": "Compartir JSON no significa entenderse."
+    }
+  ]
+}

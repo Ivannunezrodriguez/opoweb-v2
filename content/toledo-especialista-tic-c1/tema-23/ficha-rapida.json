@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "21/12/2026",
+  "source": {
+    "label": "OMG · UML 2.5.1",
+    "url": "https://www.omg.org/spec/UML/2.5.1/About-UML"
+  },
+  "additionalSources": [
+    {
+      "label": "OMG · BPMN 2.0.2",
+      "url": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN"
+    },
+    {
+      "label": "OpenStax · diseño relacional",
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-3-relational-database-management-systems"
+    },
+    {
+      "label": "NASA · trazabilidad",
+      "url": "https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695427/SWE-052%2B-%2BBidirectional%2BTraceability"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Requisito verificable",
+      "articles": "Análisis",
+      "fact": "Define condición, medida y criterio de aceptación.",
+      "trap": "«Rápido» no fija umbral ni carga."
+    },
+    {
+      "title": "Casos de uso",
+      "articles": "UML 2.5.1",
+      "fact": "Actor = rol externo. La secuencia de mensajes se muestra en su diagrama propio.",
+      "trap": "Include y extend no son sinónimos."
+    },
+    {
+      "title": "Multiplicidad y estados",
+      "articles": "UML 2.5.1",
+      "fact": "El número junto a un extremo cuenta instancias de ese extremo. Una transición puede tener evento, guarda y efecto.",
+      "trap": "Una clase no equivale por defecto a una tabla."
+    },
+    {
+      "title": "Modelo entidad-relación",
+      "articles": "Diseño lógico",
+      "fact": "La relación N:M se materializa con una entidad asociativa y dos FK.",
+      "trap": "Una FK no exige por sí misma que cada padre tenga hijos."
+    },
+    {
+      "title": "Decisión y espera",
+      "articles": "Flujo / BPMN",
+      "fact": "Nombra guardas y salidas; distingue espera, retorno, finalización y excepciones.",
+      "trap": "No cierres con AND ramas excluyentes."
+    },
+    {
+      "title": "Responsabilidad y colaboración",
+      "articles": "BPMN 2.0.2",
+      "fact": "Secuencia dentro del pool; mensaje entre participantes en pools distintos.",
+      "trap": "No uses mensaje para cruzar dos carriles del mismo participante."
+    },
+    {
+      "title": "Documentación",
+      "articles": "Especificación",
+      "fact": "Versiona diagramas, diccionario, interfaces, decisiones y condiciones asumidas.",
+      "trap": "Que un diseño esté dibujado no implica que esté aprobado."
+    },
+    {
+      "title": "Trazabilidad",
+      "articles": "Doble sentido",
+      "fact": "Une origen, requisito, diseño y prueba; conserva resultado y evidencia por separado.",
+      "trap": "Tener prueba enlazada no prueba que pasó."
+    }
+  ],
+  "editorialNote": "Modelos y ejemplos propios. NASA se cita como referencia de ingeniería, no como norma municipal."
+}

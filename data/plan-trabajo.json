@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-21",
   "policy": {
     "purpose": "Registro MAESTRO único, editable solo en repositorio privado opoweb-dev. opoweb-v2/data/plan-trabajo.json es copia filtrada y derivada para plan.html, nunca se edita directamente.",
     "states": [
@@ -14,7 +14,7 @@
     "deduplication": "Usar id estable; buscar tarea existente antes de crear otra. Nuevos hallazgos se agregan como tareas sólo si tienen entregable y criterio de cierre.",
     "closePhases": "Una fase se considera completada únicamente cuando TODAS sus tareas están HECHO; los bloqueos pendientes impiden el cierre.",
     "sourceOfTruth": "Fuente editable única: opoweb-dev/main/data/plan-trabajo.json. La publicación pública la genera tools/build-public-site.mjs; AUDITORIA_CONTINUA.md, docs/PLAN_UNICO_OPOWEB_RADAR.md y demás planes son históricos, no colas activas.",
-    "priorities": "Desde 18/12/2026: preparación La Puebla segundo ejercicio prioritaria ante cambios o comprobación programada; Casarrubios, Diputación C2 si fuente nueva, JCCM y materiales reutilizables. Radar mantiene oportunidades compatibles y seguimiento oficial. Reparto orientativo de esfuerzo 60% preparación, 25% detección/bolsas, 10% auditoría jurídica, 5% mantenimiento técnico; adaptar a fechas oficiales e incidencias materiales, sin cuotas rígidas. QA imprescindible, gasto adicional cero, sin lanzamientos manuales rutinarios.",
+    "priorities": "Desde 21/12/2026, decisión del usuario: prioridad urgente La Puebla segundo ejercicio 15/01/2027 (aprovechar cinco modelos ya publicados, no rehacerlos; resolver solo carencias y cotejo final 14/01); prioridad de generación TIC C1 Toledo (2 plazas), luego Casarrubios C2 (3 plazas), Olías y Diputación C2 según fecha/laguna oficial y utilidad. JCCM tres itinerarios sigue activo en preparación de fondo: previsión institucional último trimestre 2027, septiembre objetivo interno de disponibilidad, no fecha oficial. Reutilizar tronco común y específicos coincidentes; aumentar intensidad según calendario confirmado. Mantener Radar, bolsas y plazos, especialmente inscripciones JCCM 29/12/2026. Reparto orientativo de preparación editorial: 60% TIC Toledo, 25% municipales y La Puebla según carencias, 15% JCCM/tronco común; redistribuir al aparecer fecha oficial o bloqueo. No deteriorar vigilancia, QA ni cuota; cero gasto adicional, publicaciones agrupadas y sin Actions manuales rutinarias. Objetivo interno TIC: estudiar como si la prueba fuera en marzo de 2027, no fecha confirmada ni inferida del plazo de resolución. Tiempo de ESTUDIO orientativo distinto del reparto EDITORIAL: 45% TIC, 30% La Puebla/municipales próximas, 15% Diputación según fase y utilidad, 10% JCCM. Reajustar por examen oficial y rendimiento, intensificar La Puebla antes del 15/01.",
     "evidenceStandard": "HECHO acredita estrictamente la entrega definida, PARCIAL ejecución incompleta con hito verificable, EN_CURSO trabajo activo, BLOQUEADA dependencia objetiva, PENDIENTE sin entregar. Un archivo existente no prueba revisión jurídica, E2E o CI.",
     "syncRule": "NUNCA editar opoweb-v2/main ni site como repositorio fuente; toda corrección pasa por privado, filtro de privacidad, pruebas y publicación que sincroniza ambas ramas públicas.",
     "notGoingBackward": "Antes de iniciar tarea comprobar clave estable, hitos completados, variantes de archivos por SHA, notas históricas ya cerradas, resultado de última CI y si la tarea fue implementada en herramientas privadas.",
@@ -25,7 +25,7 @@
     "nextAction": "Cada tarea abierta puede declarar nextAction y blockers: una sola acción siguiente concreta, sin duplicar el trabajo ya registrado en completedSubsteps.",
     "decisionRule": "Las decisiones del selector, fuentes, privacidad y estados se conservan en decisions con clave estable. Cambiar una decisión exige evento posterior que indique motivo y referencia previa.",
     "priorityRule": "Priorizar trabajo con evidencia legal y utilidad de estudio; no cerrar tareas por publicación de UI o prueba parcial. No equiparar OEP a convocatoria ni manual relacionado a tema auditado.",
-    "executionOrder": "CIERRE_PRIMERO: respetar executionBoard. Si una tarea depende de fecha, fuente externa o ciclo ordinario, avanzar en la siguiente viable. HECHO fuera de ejecución; APARCADA fuera de alcance activo con estado histórico intacto. Priorizar entregables útiles y no ampliar alcance sin necesidad verificable. Informar resultados reales y separar trabajo ejecutable, esperas, vigilancia y retiradas/aplazadas; no perseguir el 100% histórico ni cambiar el denominador para simular cierres.",
+    "executionOrder": "CIERRE_PRIMERO: respetar executionBoard. Si una tarea depende de fecha, fuente externa o ciclo ordinario, avanzar en la siguiente viable. HECHO fuera de ejecución; APARCADA fuera de alcance activo con estado histórico intacto. Priorizar entregables útiles y no ampliar alcance sin necesidad verificable. Informar resultados reales y separar trabajo ejecutable, esperas, vigilancia y retiradas/aplazadas; no perseguir el 100% histórico ni cambiar el denominador para simular cierres. Cierre por tema: epígrafes completos cotejados con fuentes primarias, manual/ficha, banco de preguntas originales con cuatro alternativas y explicación, supuesto si procede, integridad y prueba de acceso/publicación; estado parcial explícito si falta alguno. No convertir entregas pequeñas o retirada en HECHO.",
     "publicReadOnly": true
   },
   "phases": [
@@ -517,7 +517,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Completar el temario y el formato de práctica por criterios verificables; reutilizar los bloques publicados y conectar rúbricas solo cuando el formato completo esté preparado.",
+          "nextAction": "Fondo activo (no suspender): aprovechar primero incisos comunes de TIC Toledo y legislación municipal; un bloque específico completo cuando no desplace prioridad inmediata. Objetivo de preparación interna septiembre 2027; previsión institucional último trimestre 2027, aún no fecha oficial. No generar nuevas microfichas aisladas ni repetir guía T1/T2; aumentar intensidad según calendario oficial y finalización de las municipales.",
           "priority": "ALTA"
         },
         {
@@ -660,7 +660,7 @@
             "UC3M: 0/20 declaradas; mantener aparcada salvo instrucción expresa.",
             "Verificar visor, claves, publicación y cobertura real por tema."
           ],
-          "nextAction": "Continuar con fichas que falten fuera del lote del 15/12, por ejemplo JCCM en su tarea existente; no repetir estas 60 sin cambios. Mantener el recotejo de La Puebla al corte programado.",
+          "nextAction": "Cerrar fichas solo junto al tema prioritario (TIC Toledo, Casarrubios, La Puebla si carencia), tras cotejo del manual y preguntas; no producir lotes generales ni fichas aisladas JCCM.",
           "priority": "ALTA"
         },
         {
@@ -769,7 +769,7 @@
           "title": "Hemeroteca de exámenes reales y pool transversal de preguntas oficiales",
           "state": "EN_CURSO",
           "acceptance": "Primera entrega usable: localizar al menos tres cuestionarios reales de dos organismos distintos, incluyendo reutilización del examen La Puebla existente sin duplicarlo, y al menos una nueva pareja cuestionario/plantilla oficial. Catálogo con organismo, puesto/subgrupo, convocatoria, fecha, ejercicio, URL oficial, versión, procedencia y condiciones de reutilización. Importador normalizado e idempotente para preguntas/opciones, claves definitivas/provisionales/no acreditadas, reservas y anulaciones; conservar texto original, número y versión, tema y referencias al corte normativo. No incorporar preguntas con clave dudosa, anulada o desactualizada al pool activo salvo etiqueta y modo histórico no puntuable; mantener simulacro histórico fiel a la plantilla aplicable. Detectar duplicados exactos y proponer equivalencias semánticas para revisión sin perder procedencia. Integrar filtro por tema/organismo/año y modo solo preguntas oficiales en práctica existente; distinguir preguntas propias y adaptadas. Verificar conteos, deduplicación, corrección, navegación móvil/escritorio y publicación filtrada mediante CI agrupada. No copiar material de terceros sin permiso; enlazar cuando no haya reutilización autorizada.",
-          "nextAction": "Conservar uso enlazado y procedencia por versión. No habilitar filtrado por tema de preguntas ni modo banco oficial sin permisos y revisión normativa.",
+          "nextAction": "Hemeroteca de fondo: solo exámenes y plantillas oficiales pertinentes para convocatorias activas cercanas, respetando procedencia/permisos y sin reutilizar ítems no cotejados. No dedicar ciclos a búsquedas generales ni procesos celebrados salvo acto oficial/valor directo.",
           "evidencePaths": [
             "data/plan-trabajo.json",
             "content/la-puebla/simulacros.json",
@@ -816,7 +816,7 @@
             "https://lapueblademontalban.sedelectronica.es/preview-document/4d342b8d-b0d8-4d42-ae98-ee341677f9b4",
             "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/47996951261"
           ],
-          "nextAction": "Prioridad máxima: revisar solo cambios oficiales, defectos materiales o lagunas ejecutables. La siguiente comprobación normativa integral está prevista para el 14/01/2027 y vigencia aplicable al 15/01/2027. Mientras no haya novedad, reutilizar pruebas existentes y avanzar en Casarrubios/JCCM.",
+          "nextAction": "Conservar cinco simulacros publicados y comprobados; solo defecto material o aviso oficial antes del 14/01. Cotejo de vigencia integral el 14/01 para examen 15/01. No crear más modelos por rutina; si no hay carencia, avanzar TIC Toledo.",
           "completedSubsteps": [
             "04/12: separación inicial en visor de preparación activa segundo ejercicio, información histórica del primero y material complementario plegable; contador provisional explícito 0, deberá sustituirse por contador de modelos nuevos al integrarlos. Conservados diez modelos anteriores. Sintaxis de renderHub comprobada en JS; no E2E ni publicación.",
             "04/12: redactado borrador LP-P2-M01 supuesto A: 25 preguntas contextualizadas, cuatro alternativas, solución y artículos Ley 39/2015; validación estructural de número y opciones distintas. Guardado en borradoresSegundoEjercicio, no evaluable. Consulta del índice BOE consolidado, pendiente cotejo individual de artículos, segundo supuesto, reservas y motor. Commit 6668551.",
@@ -965,7 +965,45 @@
             "15/12: en Pages las prácticas T37 prevención y T41 Access con blobs exactos, previamente verificadas en Chromium.",
             "18/12: supervisión focal de siete situaciones de protección de datos T39. Se corrige caso 7 por art. 77.2 LO 3/2018 vigente desde 10/05/2023 y se conserva distinción de potestades generales RGPD. El error estaba también en manual C2 T10, DT-C2-T10-014 y su copia DIP-C2-SIM-005-Q28; corregidos en lote con misma clave. Prueba Node de mapa y página PASS, confrontación JSON de todos los IDs/claves y copia PASS. Pendiente verificar publicación corregida."
           ],
-          "nextAction": "Mantener vigilancia del BOE existente. Las tres prácticas se verificaron en Pages y el mapa ofrece recursos en los 41 temas; esto no acredita todos los epígrafes. Ampliar solo ante un hueco concreto de estudio o instrucciones del tribunal; no repetir entrenamientos ni auditorías ya verificados."
+          "nextAction": "Segundo frente editorial: completar el siguiente hueco concreto de epígrafe activo con evidencia oficial y ejercicio verificable; no repetir mapa 41 temas ni tres prácticas verificadas. Mantener vigilancia de BOE y ajustar prioridad ante fecha."
+        },
+        {
+          "id": "STUDY-TOLEDO-TIC-C1-01",
+          "title": "Preparar Técnico/a Especialista TIC C1 Ayuntamiento de Toledo (2 plazas)",
+          "state": "EN_CURSO",
+          "priority": "ALTA",
+          "acceptance": "40 epígrafes del Anexo I cotejados con fuentes primarias; manuales, preguntas verificadas, simulacros 40+5/60 min A−E/3 y supuestos escritos 120 min con rúbrica, accesibles y probados en publicación; conservar fecha oficial pendiente y reutilización JCCM sin duplicar.",
+          "evidencePaths": [
+            "data/programa-toledo-especialista-tic-c1-2026.json",
+            "content/toledo-especialista-tic-c1/README.md",
+            "content/toledo-especialista-tic-c1/tema-22/manual.md",
+            "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26602",
+            "content/toledo-especialista-tic-c1/index.html",
+            "content/toledo-especialista-tic-c1/tema-22/ficha-rapida.json",
+            "content/toledo-especialista-tic-c1/tema-22/preguntas.json",
+            "content/toledo-especialista-tic-c1/tema-22/supuesto.html",
+            "content/toledo-especialista-tic-c1/tema-23/manual.md",
+            "content/toledo-especialista-tic-c1/tema-23/ficha-rapida.json",
+            "content/toledo-especialista-tic-c1/tema-23/preguntas.json",
+            "content/toledo-especialista-tic-c1/tema-23/supuesto.html",
+            "content/toledo-especialista-tic-c1/tema-21/manual.md",
+            "content/toledo-especialista-tic-c1/tema-21/ficha-rapida.json",
+            "content/toledo-especialista-tic-c1/tema-21/preguntas.json",
+            "content/toledo-especialista-tic-c1/tema-21/supuesto.html",
+            "content/toledo-especialista-tic-c1/tema-24/ficha-rapida.json",
+            "content/toledo-especialista-tic-c1/tema-24/preguntas.json",
+            "content/toledo-especialista-tic-c1/tema-24/manual.md",
+            "content/toledo-especialista-tic-c1/tema-24/supuesto.html"
+          ],
+          "completedSubsteps": [
+            "21/12/2026: extracción del PDF oficial BOP 235, anuncio 5689, CSV 2026.00005689: 40 temas (8 generales/32 específicos). Apertura BOE 19/12, plazo de 20 hábiles; fecha final calculada no oficial.",
+            "21/12/2026: primer manual del T22 (SQL y modelo relacional) y ocho preguntas de autoevaluación originales; pendiente revisión integral, integración y prueba.",
+            "21/12: T22 integrado en selector junto al Anexo I de 40 epígrafes (solo T22 con contenido), manual ampliado, ficha de 8 tarjetas, banco de 12 preguntas explicado y supuesto editorial con rúbrica. Chromium local 390/1280: carga, navegación, corrección 8C/3E/1B = 5,83 con −1/3 y soluciones con teclado. SQLite: 3 grupos incluyendo dos ceros, FK y SAVEPOINT. Pendiente exportación ordinaria y comprobación en Pages.",
+            "21/12: T23 integrado con manual por los siete incisos, ficha de 8 tarjetas, 12 preguntas explicadas y supuesto de tramitación con cuatro apartados y rúbrica. Node y Chromium 390/1280 PASS en selector, corrección −1/3, teclado, enlaces y regresión T22. Pendiente exportación ordinaria y Pages.",
+            "21/12: T21 integrado y cotejado: arquitectura relacional/NoSQL, concurrencia, disponibilidad, protección, copias, recuperación y administración. Manual, 8 tarjetas, 12 preguntas explicadas y supuesto con RPO/RTO y rúbrica. Node y Chromium 390/1280 PASS en navegación, ficha, corrección −1/3, teclado y regresión T22/T23. Pendiente exportación ordinaria y Pages.",
+            "21/12: T24 integrado con manual, 8 tarjetas, 12 preguntas explicadas y supuesto de priorización de solicitudes con rúbrica. Fuentes técnicas Python/Microsoft cotejadas; T21 y T23 JCCM Informática tienen solape parcial sin material equivalente terminado, sin copiar ni ampliar alcance JCCM. Node, Python para fórmula/desempate/validación y Chromium 390/1280 PASS. Pendiente publicación."
+          ],
+          "nextAction": "Verificar T21–T24, ficha y tarjeta OpoRadar en publicación ordinaria antes de acreditar cierres; contrastar estados personales filtrados. Siguiente T25: arquitectura y resiliencia, enlazando principios ya cubiertos en T24 sin duplicar, cotejar JCCM por inciso. La tarea de los 40 temas sigue EN_CURSO."
         }
       ]
     },
@@ -1391,7 +1429,7 @@
           "remainingSubsteps": [
             "Confirmar notificaciones y cambios reales desde fuentes oficiales"
           ],
-          "nextAction": "Mantener vigilancia oficial de los tres procesos activos. No reiterar apertura. Verificar evolución en el ciclo ordinario Radar sin confundir su feed con el catálogo público."
+          "nextAction": "Mantener vigilancia oficial de los tres procesos activos sin reducir frecuencia; priorizar que el plazo 29/12/2026 no se pierda. No reiterar apertura; alertar solo novedades verificadas y accionables, y reordenar estudio al confirmar fecha."
         },
         {
           "id": "RAD-DISMISS-01",
@@ -2362,6 +2400,7 @@
           "C10 Evidencia por convocatoria y control: fecha, alcance, commit/run, resultado HECHO/PARCIAL/PENDIENTE/BLOQUEADA o NO_APLICA justificado. No confundir existencia con auditoría."
         ],
         "order": [
+          "STUDY-TOLEDO-TIC-C1-01",
           "LP-PRACT-02",
           "STUDY-CASARRUBIOS-C2-01",
           "JCCM-2026-01",
@@ -2378,7 +2417,8 @@
           "SESCAM Auxiliar C2",
           "JCCM Informática C1",
           "UC3M C2 (aparcada: conservar, no reabrir)",
-          "Casarrubios del Monte Auxiliar Administrativo C2 (preparación inicial; tras prioridades vigentes)"
+          "Casarrubios del Monte Auxiliar Administrativo C2 (preparación inicial; tras prioridades vigentes)",
+          "Toledo Técnico/a Especialista TIC C1 (40 temas, preparación activa)"
         ]
       },
       "examSpecificView": "Separar en la interfaz los simulacros ajustados al segundo ejercicio vigente de los diez prácticos históricos/complementarios. No contabilizar estos últimos como preparación específica ni como modelos nuevos. Aplicar el mismo criterio al temario: núcleo reutilizable y vista por convocatoria/ejercicio basada en programa oficial literal; distinguir exigible, complementario y fuera de programa. No eliminar material reutilizable ni excluir epígrafes del segundo ejercicio sin fuente oficial. Priorizar ejercicios prácticos contextualizados, no tests teóricos rebautizados."
@@ -2399,7 +2439,7 @@
       "deletion": "Comprobar imports, enlaces, test y workflows antes de eliminar; en el maestro anotar path, SHA, commit y restauración. Fuentes jurídicas y evidencias técnicas no son redundancia de estado: conservar si sustentan calidad.",
       "delivery": "Terminar entregables completos antes de abrir nuevas líneas. Agrupar cambios y compartir una validación de CI, sin gasto adicional ni ejecuciones manuales rutinarias. Distinguir pruebas locales, exportadas y públicas.",
       "priorities": [
-        "OpoWeb: La Puebla 15/01, cotejo 14/01 y novedades materiales; durante espera, Casarrubios, Diputación C2 si fuente nueva y JCCM. Fichas, bancos y simulacros reutilizables para convocatorias activas.",
+        "OpoWeb: TIC Toledo C1 prioridad editorial; integrar y cerrar T22, continuar bloques con evidencia; La Puebla examen 15/01, cotejo 14/01 y novedades materiales; Casarrubios segundo frente, Diputación según fase y fuente nueva, JCCM fondo activo. Reutilizar fichas, bancos y simulacros, sin duplicar.",
         "OpoRadar: nuevas oportunidades compatibles y bolsas/sustituciones; Web Alert sigue cambios de procesos activos. RAD-12/13/07 y seguimiento JCCM según riesgo y plazos, sin duplicar rastreos.",
         "QA selectiva por versión y riesgo, preservar rigor jurídico, funcionalidad, privacidad y publicación agrupada; usar pruebas ya válidas. No reauditar oposiciones celebradas salvo necesidad vigente, oficial o reutilización real; OAPGT en espera oficial, UC3M aparcada."
       ],
@@ -10702,6 +10742,362 @@
       "summary": "Ciclo ordinario 50668765182: 1258 anuncios, 1722 candidatos, una novedad y lectura 1/1. Las seis decisiones de Ontígola siguen en configuración y sus IDs ya no aparecen en los cambios pendientes. El único alta fue un concierto aplazado de Seseña, confirmado en la nota municipal. Se excluye solo su URL en rastreo y fusión; suites Python y Node pasan.",
       "evidence": [],
       "limit": "Ontígola PARTIAL (4 páginas y 38 enlaces); Urda y Yuncler ERROR por timeout. No inferir cobertura de las sedes, no reintentar fuera de cadencia. No se editaron snapshots ni feeds generados; retirar la ficha legada en la próxima fusión ordinaria. No se cierra RAD-07."
+    },
+    {
+      "id": "LOG-20261220-PUBLICACION-ORDINARIA-50677438407",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01",
+        "RAD-07"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Pages ordinario: 22 rutas modificadas HTTP 200 y SHA de site idéntico, 20 exactas de fuente y dos derivadas. Publicados checklist de Casarrubios, repasos JCCM y correcciones con referencia en T3–T5. Plan público de solo lectura y siete exclusiones HTTP 404.",
+      "evidence": [
+        "content/jccm-2026/programas.html",
+        "content/casarrubios-auxiliar-c2/index.html",
+        "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/50677486885"
+      ],
+      "limit": "Casarrubios sigue PENDIENTE_BOE. El filtro de Seseña aún espera regeneración de Radar. Sin relanzamientos, sin aumento del contador de cierres."
+    },
+    {
+      "id": "LOG-20261220-JCCM-C1-AUTOCORRECCION-ADMINISTRATIVO",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Autocorrección en los dos supuestos ya escritos de Administrativo C1 (procedimiento y contratación). Diez ordinarias sobre 35 y dos reservas fuera de nota por supuesto. Rúbrica común reutilizada; preguntas, claves y fuentes sin cambios. Chromium 390/1280 y cuatro comprobaciones Node pasan.",
+      "evidence": [
+        "content/jccm-2026/administrativo-c1-supuesto-01.html",
+        "content/jccm-2026/administrativo-c1-supuesto-02.html",
+        "assets/jccm-c1-practica.mjs"
+      ],
+      "limit": "Prácticas independientes de autocorrección, no simulacro completo ni decisión de corte. Pendiente publicación ordinaria y cotejo HTTP. Sin Actions adicionales; sin cierre global."
+    },
+    {
+      "id": "LOG-20261220-JCCM-C1-AUTOCORRECCION-INFORMATICA",
+      "at": "2026-12-20",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Autocorrección en SQL y HTTP de Informática C1 JCCM, con el mismo motor que Administrativo. Cada práctica puntúa 10 ordinarias sobre 35 y corrige 2 reservas sin nota. 8/8 escenarios Chromium 390/1280 entre ambos cuerpos y validadores originales SQL y HTTP pasan. Preguntas, claves y fuentes sin cambios.",
+      "evidence": [
+        "content/jccm-2026/informatica-c1-supuesto-01.html",
+        "content/jccm-2026/informatica-c1-supuesto-02.html"
+      ],
+      "limit": "Prácticas independientes, no simulacro ni decisión de corte; falta publicación ordinaria y cotejo HTTP. Sin Actions adicionales ni aumento de cierres."
+    },
+    {
+      "id": "LOG-20261221-JCCM-C2-T01-ECONOMIA-HACIENDA",
+      "at": "2026-12-21",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auxiliar C2 JCCM, T1: el título VII pasa de enlace a bloque de estudio con mapa y siete casos razonados. Cotejado epígrafe en programa oficial y artículos 128–136 en BOE. Distingue PGE, tributos, estabilidad y control del presupuesto de Castilla-La Mancha. Prueba Chromium 390/1280 del teclado, soluciones, enlaces y anchura.",
+      "evidence": [
+        "content/jccm-2026/guia-temas-01-02.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a128"
+      ],
+      "limit": "Repaso focal sin puntuación. Tema íntegro y banco todavía no acreditados; T2 intacto. Pendiente publicación ordinaria. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261221-JCCM-C2-T01-REFORMA-CONSTITUCIONAL",
+      "at": "2026-12-21",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auxiliar C2 JCCM, T1: ficha y seis casos razonados sobre iniciativa, mayorías, referéndum y límites de la reforma constitucional, cotejados con el título X del BOE. Chromium local 390/1280 PASS en salto, seis despliegues y cierres por teclado, regresiones T1/T2 y anchura.",
+      "evidence": [
+        "content/jccm-2026/guia-temas-01-02.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166"
+      ],
+      "limit": "Repaso focal sin puntuación. Tema íntegro y banco todavía no acreditados; no se altera T2. Pendiente publicación ordinaria. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261221-JCCM-C2-T01-TRIBUNAL-CONSTITUCIONAL",
+      "at": "2026-12-21",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auxiliar C2 JCCM, T1: ficha y seis casos razonados del Tribunal Constitucional (arts. 159–165 y remisión al art. 53.2). Distingue recurso, cuestión y amparo, composición, suspensión autonómica y alcance de sentencias. Chromium local 390/1280 PASS en salto, seis despliegues y cierres por teclado, regresiones y anchura.",
+      "evidence": [
+        "content/jccm-2026/guia-temas-01-02.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159"
+      ],
+      "limit": "Repaso focal sin puntuación. Tema íntegro y banco todavía no acreditados; no se altera T2. Pendiente publicación ordinaria. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261221-JCCM-C2-T02-DISPOSICIONES-LPAC",
+      "at": "2026-12-21",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auxiliar C2 JCCM, T2: ficha y seis casos de disposiciones generales de la Ley 39/2015 (arts. 1–2). Distingue trámite adicional de especialidad reglamentaria y las reglas de ámbito subjetivo. Chromium local 390/1280 PASS en salto, seis despliegues y cierres con teclado, enlaces de solución, regresiones y anchura.",
+      "evidence": [
+        "content/jccm-2026/guia-temas-01-02.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a1"
+      ],
+      "limit": "Repaso focal sin puntuación. Tema íntegro y banco todavía no acreditados; T1 y manual de referencia intactos. Pendiente publicación ordinaria. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261221-JCCM-C2-T02-ITINERARIO-LPAC",
+      "at": "2026-12-21",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auxiliar C2 JCCM, T2: itinerario de 19 casos existentes seleccionados por cinco incisos (interesados, actividad, actos, procedimiento y revisión). Chromium local 390/1280 PASS en salto, cinco destinos con solución desplegable por teclado y retorno. Se conserva la ficha de disposiciones generales y T1.",
+      "evidence": [
+        "content/jccm-2026/guia-temas-01-02.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "content/casarrubios-auxiliar-c2/tema-11/capacidad-apoderamiento-firma.html",
+        "content/casarrubios-auxiliar-c2/tema-13/silencio-deber-resolver.html",
+        "content/jccm-2026/ley39-actos-recursos-comun.html",
+        "content/jccm-2026/procedimiento-administrativo.html"
+      ],
+      "limit": "Es reutilización de Ley 39/2015, no cobertura total ni banco propio; no importa formato, puntuación ni programa de origen. Pendiente publicación ordinaria. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261221-JCCM-C2-T02-VIAS-REVISION",
+      "at": "2026-12-21",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auxiliar C2 JCCM, T2: guía para elegir entre nulidad, lesividad, revocación, rectificación y recurso extraordinario. Cotejo BOE y acceso a ocho casos existentes, además de los dos de recursos ordinarios del itinerario. Chromium local 390/1280 PASS en salto, navegación, ocho soluciones por teclado y retorno.",
+      "evidence": [
+        "content/jccm-2026/guia-temas-01-02.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "content/jccm-2026/revision-impugnacion-administrativo.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a106"
+      ],
+      "limit": "Repaso focal con 27 supuestos reutilizados en el itinerario; no acredita cobertura integral ni banco propio. Pendiente publicación ordinaria. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261221-JCCM-C2-T02-NOTIFICACIONES",
+      "at": "2026-12-21",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auxiliar C2 JCCM, T2: cinco casos de eficacia, aviso, intentos en papel, rechazo electrónico y anuncio en el BOE (Ley 39/2015, arts. 40–44). Chromium local 390/1280 PASS en salto, cinco soluciones por teclado, enlaces y regresiones.",
+      "evidence": [
+        "content/jccm-2026/guia-temas-01-02.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a40"
+      ],
+      "limit": "Repaso focal sin puntuación. Tema íntegro y banco todavía no acreditados. Pendiente publicación ordinaria. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261221-JCCM-C2-T02-PLAZOS",
+      "at": "2026-12-21",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auxiliar C2 JCCM, T2: seis casos de cómputo, sede electrónica, ampliación e incidencia técnica y tramitación de urgencia (Ley 39/2015, arts. 30–33). Chromium local 390/1280 PASS en salto, seis soluciones por teclado, enlaces y regresiones.",
+      "evidence": [
+        "content/jccm-2026/guia-temas-01-02.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a31",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a32",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a33"
+      ],
+      "limit": "Repaso focal sin puntuación. Tema íntegro y banco todavía no acreditados. Pendiente publicación ordinaria. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261221-JCCM-C2-T02-INICIACION",
+      "at": "2026-12-21",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auxiliar C2 JCCM, T2: seis casos de iniciación de oficio, denuncia, medidas provisionales, subsanación y declaración responsable (Ley 39/2015). Chromium local 390/1280 PASS en salto, seis soluciones por teclado, enlaces y regresiones.",
+      "evidence": [
+        "content/jccm-2026/guia-temas-01-02.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a56",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a62",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a63",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a69"
+      ],
+      "limit": "Repaso focal sin puntuación. Tema íntegro y banco todavía no acreditados. Pendiente publicación ordinaria. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261221-JCCM-C2-T02-TERMINACION",
+      "at": "2026-12-21",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-RECAP-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Auxiliar C2 JCCM, T2: cinco casos de terminación a solicitud (congruencia, desistimiento plural, continuación por tercero, caducidad y prescripción). Chromium local 390/1280 PASS en salto, cinco soluciones por teclado, enlaces y regresiones.",
+      "evidence": [
+        "content/jccm-2026/guia-temas-01-02.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a84",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a88",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a94",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a95"
+      ],
+      "limit": "Repaso focal sin puntuación. Tema íntegro y banco todavía no acreditados. Pendiente publicación ordinaria. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261221-HEMEROTECA-UCM-ENLACES",
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integradas en la Hemeroteca dos parejas oficiales UCM Auxiliar C2 de 2023, con filtro UCM/año/puesto y aviso de formato histórico. Cuatro PDF HTTP 200; regresión focal Node y Chromium 390/1280 PASS (filtros, teclado, acceso sin JavaScript y La Puebla).",
+      "evidence": [
+        "practice.html"
+      ],
+      "limit": "Prueba focal sobre copia local y enlaces; no se copian preguntas ni claves, no se activa banco ni se cierra la tarea. Pendiente exportación y comprobación en Pages por el ciclo ordinario; sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261221-PAGES-COTEJO-ART77-CAS-C2",
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01",
+        "QA-SYMMETRY-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Corrección art. 77.2 publicada: cuatro respuestas HTTP de Pages coinciden byte a byte con los blobs de main/site (T39 Casarrubios, manual C2 T10, banco y simulacro). En los JSON públicos, DT-C2-T10-014 y DIP-C2-SIM-005-Q28 conservan la opción correcta 0 y la explicación vigente.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/tema-39/datos-municipales.html",
+        "content/diputacion-toledo-auxiliar-c2/tema-10/manual.md",
+        "content/diputacion-toledo-auxiliar-c2/tema-10/preguntas.json",
+        "content/diputacion-toledo-auxiliar-c2/simulacros.json"
+      ],
+      "limit": "Chromium 390/1280 PASS en copia exacta descargada de Pages (solución 7 por teclado y ancho); el navegador directo devolvió ERR_EMPTY_RESPONSE aunque las cuatro descargas HTTPS dieron 200. No es E2E general ni cambia estados. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261221-ARCHIVO-DIP-C1-PLANTILLA-PROVISIONAL",
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Vinculada la plantilla oficial provisional de 16/12 al registro privado Diputación C1 del primer ejercicio. Verificación estructurada del PDF del Tribunal: 25 filas con 50 posiciones ordinarias y 5 reservas completas; el inventario privado mantiene las 55 preguntas sin clave ni selección.",
+      "evidence": [],
+      "limit": "Metadatos y enlace únicamente. No se asignan respuestas, no se presume plantilla definitiva, validez jurídica, literalidad del cuestionario, reutilización, nota o publicación. Sin Actions adicionales."
+    },
+    {
+      "id": "LOG-20261221-TOLEDO-TIC-ALTA-T22",
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Alta de preparación TIC C1 Toledo: programa oficial de 40 temas íntegro extraído del PDF aportado, formato y bolsa; manual inicial T22 con 8 preguntas de autoevaluación.",
+      "evidence": [
+        "data/programa-toledo-especialista-tic-c1-2026.json",
+        "content/toledo-especialista-tic-c1/README.md",
+        "content/toledo-especialista-tic-c1/tema-22/manual.md",
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26602"
+      ],
+      "limit": "No acredita inscripción, cierre editorial, publicación, validación de banco ni examen oficial. No se disparan Actions manuales."
+    },
+    {
+      "id": "LOG-20261221-TOLEDO-TIC-C1-T22-INTEGRADO",
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Integrados selector TIC Toledo, ficha oficial y un primer tema completo en local: T22 (SQL), manual, 8 tarjetas, 12 preguntas justificadas y supuesto con cuatro apartados y rúbrica. Chromium local 390/1280: selector, enlaces, corrección −1/3, teclado y regreso; SQLite verifica filtro de JOIN, FK y retroceso parcial. BOP cotejado: 40+5/60 min y hasta 120 min de práctico.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/index.html",
+        "content/toledo-especialista-tic-c1/tema-22/manual.md",
+        "content/toledo-especialista-tic-c1/tema-22/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-22/preguntas.json",
+        "content/toledo-especialista-tic-c1/tema-22/supuesto.html",
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26602"
+      ],
+      "limit": "Material original, no notas ni examen oficial. No se ejecutan procedimientos PostgreSQL; su contraste es documental. Proyección focal del manifiesto sin datos personales; no se ejecuta la exportación integral ni se certifica Pages. Sin Actions adicionales; tarea de 40 temas permanece en curso."
+    },
+    {
+      "id": "LOG-20261221-TOLEDO-TIC-C1-T23-MODELADO",
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "T23 modelado desarrollado de principio a fin: UML, E-R, flujo, BPMN, procesos, documentación y trazabilidad; manual, 8 tarjetas, 12 preguntas explicadas y supuesto municipal con rúbrica. Node y Chromium 390/1280 PASS en selector, ficha, corrección, soluciones por teclado, navegación y regresión del T22.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-23/manual.md",
+        "content/toledo-especialista-tic-c1/tema-23/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-23/preguntas.json",
+        "content/toledo-especialista-tic-c1/tema-23/supuesto.html"
+      ],
+      "limit": "Simulación editorial, no examen oficial. Prueba focal local, no exportación integral ni Pages. Sin Actions adicionales; los 40 temas siguen en curso."
+    },
+    {
+      "id": "LOG-20261221-TOLEDO-TIC-C1-T21-SGBD",
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "T21 SGBD y operación: manual, 8 tarjetas, 12 preguntas explicadas y supuesto de continuidad con rúbrica; cierra el bloque editorial local T21–T23 sin duplicar transacciones del T22. Node y Chromium 390/1280 PASS en ficha, corrección 5,83, soluciones por teclado, navegación y regresión T22/T23.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-21/manual.md",
+        "content/toledo-especialista-tic-c1/tema-21/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-21/preguntas.json",
+        "content/toledo-especialista-tic-c1/tema-21/supuesto.html"
+      ],
+      "limit": "Supuesto original, no examen oficial. Prueba focal local en copia exacta del lote, no exportación integral ni Pages. Sin Actions adicionales; 38/59 sin nuevo cierre general."
+    },
+    {
+      "id": "LOG-20261221-PLAN-DECISIONES-CANONICAS",
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Resuelto el fallo previo de la puerta de publicación: dos decisiones del 21/12 estaban duplicadas en bitácora con un tipo no permitido. Las decisiones y sus límites se conservan en su sección canónica; no se amplían tipos ni evidencia autorizada.",
+      "evidence": [],
+      "limit": "Validación focal del maestro con referencias confirmadas en el árbol Git y archivos de lectura reales. No equivale a exportación integral o Pages."
+    },
+    {
+      "id": "LOG-20261221-TOLEDO-TIC-C1-T24-PROGRAMACION",
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "T24 programación: estructurada, objetos, funcional, tipado, estructuras, funciones, excepciones, concurrencia, asincronía, SOLID y patrones. Manual, 8 tarjetas, 12 preguntas y supuesto de priorización. Node y Python (fórmula/desempate/validación) PASS y Chromium 390/1280 PASS en ficha, corrección 5,83, teclado, navegación y regresión T23.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-24/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-24/preguntas.json",
+        "content/toledo-especialista-tic-c1/tema-24/manual.md",
+        "content/toledo-especialista-tic-c1/tema-24/supuesto.html"
+      ],
+      "limit": "Supuesto original; prueba focal local, no exportación ni Pages. Reutilización JCCM cotejada por epígrafe; no se le imputa cobertura. Sin Actions adicionales; 38/59 sin nuevo cierre general."
     }
   ],
   "decisions": [
@@ -10919,24 +11315,62 @@
       "evidence": [
         "https://github.com/ivannunezrodriguez/opoweb-dev/issues/53#issuecomment-7836515435"
       ]
+    },
+    {
+      "id": "DEC-20261221-PRIORIDAD-MUNICIPAL-JCCM-FONDO",
+      "at": "2026-12-21",
+      "taskIds": [
+        "LP-PRACT-02",
+        "STUDY-TOLEDO-TIC-C1-01",
+        "STUDY-CASARRUBIOS-C2-01",
+        "JCCM-2026-01",
+        "STUDY-RECAP-01",
+        "STUDY-EXAM-ARCHIVE-01",
+        "RAD-07",
+        "RAD-12",
+        "RAD-13",
+        "RAD-JCCM-2026"
+      ],
+      "summary": "Iván autoriza reorganizar prioridades sin abandonar JCCM. Desde 21/12/2026, decisión del usuario: prioridad urgente La Puebla segundo ejercicio 15/01/2027 (aprovechar cinco modelos ya publicados, no rehacerlos; resolver solo carencias y cotejo final 14/01); prioridad de generación TIC C1 Toledo (2 plazas), luego Casarrubios C2 (3 plazas), Olías y Diputación C2 según fecha/laguna oficial y utilidad. JCCM tres itinerarios sigue activo en preparación de fondo: previsión institucional último trimestre 2027, septiembre objetivo interno de disponibilidad, no fecha oficial. Reutilizar tronco común y específicos coincidentes; aumentar intensidad según calendario confirmado. Mantener Radar, bolsas y plazos, especialmente inscripciones JCCM 29/12/2026. Reparto orientativo de preparación editorial: 60% TIC Toledo, 25% municipales y La Puebla según carencias, 15% JCCM/tronco común; redistribuir al aparecer fecha oficial o bloqueo. No deteriorar vigilancia, QA ni cuota; cero gasto adicional, publicaciones agrupadas y sin Actions manuales rutinarias. Cierre por tema: epígrafes completos cotejados con fuentes primarias, manual/ficha, banco de preguntas originales con cuatro alternativas y explicación, supuesto si procede, integridad y prueba de acceso/publicación; estado parcial explícito si falta alguno. No convertir entregas pequeñas o retirada en HECHO. Complementa DEC-20261218-SIMPLIFICACION-POR-UTILIDAD.",
+      "evidence": [
+        "https://www.castillalamancha.es/actualidad/notasdeprensa/el-gobierno-regional-aprueba-la-oferta-de-empleo-publico-de-2026-con-3878-plazas-en-administracion",
+        "https://github.com/Ivannunezrodriguez/opoweb-dev/issues/53#issuecomment-7912034648"
+      ],
+      "limit": "No cambia HECHO ni denominador, no certifica cierre editorial ni fechas oficiales de examen; no se disparan Actions manuales."
+    },
+    {
+      "id": "DEC-20261221-CONFIRMA-PLAN-ESTUDIO-TIC",
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01",
+        "LP-PRACT-02",
+        "STUDY-CASARRUBIOS-C2-01",
+        "DIP-C1-02",
+        "DIP-C2-01",
+        "JCCM-2026-01"
+      ],
+      "summary": "Iván confirma iniciar y mantener el plan. Objetivo interno TIC marzo 2027 sin fecha oficial; cuatro meses de resolución en sede no fijan examen. Estudio inicial 45/30/15/10, distinto de generación editorial 60/25/15. Reajustar ante calendario y rendimiento; priorizar La Puebla al acercarse 15/01; mantener JCCM de fondo y vigilancia. Complementa DEC-20261221-PRIORIDAD-MUNICIPAL-JCCM-FONDO.",
+      "evidence": [
+        "https://github.com/ivannunezrodriguez/opoweb-dev/issues/53#issuecomment-7912160842"
+      ],
+      "limit": "No fecha oficial de TIC, no nuevos cierres, no publicación acreditada; no Actions manuales."
     }
   ],
   "executionBoard": {
-    "date": "2026-12-18",
-    "description": "Vista de ejecución vigente: los HECHO se conservan como histórico y las tareas fuera del alcance activo en APARCADA, con su estado histórico sin falsear cierres. Cada tarea abierta pertenece a una sola cola. Informar trabajo ejecutable, dependencias, vigilancia y cancelaciones por separado.",
+    "date": "2026-12-21",
+    "description": "Vista de ejecución vigente: los HECHO se conservan como histórico y las tareas fuera del alcance activo en APARCADA, con su estado histórico sin falsear cierres. Cada tarea abierta pertenece a una sola cola. Informar trabajo ejecutable, dependencias, vigilancia y cancelaciones por separado. Prioridades ajustadas a horizonte oficial y cierre por bloque el 21/12/2026.",
     "lanes": [
       {
         "id": "AHORA",
         "title": "Trabajo activo y vigilancia prioritaria",
-        "description": "La Puebla tiene prioridad máxima ante una novedad, con cotejo programado en ESPERA_OFICIAL. Concentrar elaboración en Casarrubios y JCCM, fichas de convocatorias activas, preguntas oficiales y Radar (oportunidades compatibles, bolsas y plazos). RAD-JCCM-2026 es vigilancia recurrente, no un entregable de cierre inmediato.",
+        "description": "Trabajo editorial por cierres: TIC Toledo C1 primero; Casarrubios y defectos funcionales de convocatorias municipales activas después, La Puebla ante laguna o novedad oficial. Radar y seguimiento oportuno no se demoran. JCCM comparte tronco y conserva vigilancia de plazos; su elaboración específica pasa a DESPUES como fondo activo, no suspensión.",
         "taskIds": [
+          "STUDY-TOLEDO-TIC-C1-01",
           "STUDY-CASARRUBIOS-C2-01",
-          "JCCM-2026-01",
           "STUDY-RECAP-01",
-          "STUDY-EXAM-ARCHIVE-01",
+          "RAD-07",
           "RAD-12",
           "RAD-13",
-          "RAD-07",
           "RAD-JCCM-2026"
         ]
       },
@@ -10953,9 +11387,11 @@
       },
       {
         "id": "DESPUES",
-        "title": "Mejoras funcionales acotadas",
-        "description": "Solo según utilidad real, después de los cierres de preparación y Radar. Simetría funcional selectiva; integrar datos de bolsas en el Radar existente, sin portal ni catálogo exhaustivo.",
+        "title": "Preparación de fondo y mejoras acotadas",
+        "description": "JCCM activa a ritmo de fondo, objetivo interno septiembre 2027; previsión institucional último trimestre 2027, no calendario confirmado. Solo generación compartida o siguiente bloque completo cuando no desplace prioridad inmediata; conservar vigilancia e inscripción. Hemeroteca: solo exámenes oficiales pertinentes para las activas, no campañas genéricas. Mejoras funcionales solo por defecto real; bolsas dentro de Radar existente.",
         "taskIds": [
+          "JCCM-2026-01",
+          "STUDY-EXAM-ARCHIVE-01",
           "QA-SYMMETRY-01",
           "RAD-DIRECTORIO-BOLSAS-01"
         ]
@@ -11087,5 +11523,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-20T19:59:25.000Z"
+  "updatedAtUtc": "2026-12-21T14:07:17.000Z"
 }

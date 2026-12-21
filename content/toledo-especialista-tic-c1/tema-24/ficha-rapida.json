@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "21/12/2026",
+  "source": {
+    "label": "Python · control de flujo",
+    "url": "https://docs.python.org/3/tutorial/controlflow.html"
+  },
+  "additionalSources": [
+    {
+      "label": "Python · funciones y diseño funcional",
+      "url": "https://docs.python.org/3/howto/functional.html"
+    },
+    {
+      "label": "Python · tareas asíncronas",
+      "url": "https://docs.python.org/3/library/asyncio-task.html"
+    },
+    {
+      "label": "Microsoft Learn · principios de arquitectura",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Estructurada",
+      "articles": "Tema 24 · preparación técnica",
+      "fact": "Secuencia, selección e iteración",
+      "trap": "Una función con condiciones y bucles no necesita herencia."
+    },
+    {
+      "title": "Objetos",
+      "articles": "Tema 24 · preparación técnica",
+      "fact": "Encapsula estado y reglas; compón objetos con contratos pequeños",
+      "trap": "Heredar implementación no garantiza sustituibilidad."
+    },
+    {
+      "title": "Funcional",
+      "articles": "Tema 24 · preparación técnica",
+      "fact": "Composición y funciones puras facilitan pruebas",
+      "trap": "Una función que consulta el reloj tiene dependencia externa."
+    },
+    {
+      "title": "Tipos y estructuras",
+      "articles": "Tema 24 · preparación técnica",
+      "fact": "Anotación estática y validación de entrada son controles distintos",
+      "trap": "No confundas lista ordenada con conjunto sin duplicados."
+    },
+    {
+      "title": "Excepciones",
+      "articles": "Tema 24 · preparación técnica",
+      "fact": "Captura lo esperado cerca de su origen; finally para limpiar",
+      "trap": "No conviertas cualquier error en un éxito aparente."
+    },
+    {
+      "title": "Concurrencia",
+      "articles": "Tema 24 · preparación técnica",
+      "fact": "Tareas solapadas no implican trabajo paralelo",
+      "trap": "No dejes una espera bloqueante dentro del bucle de eventos."
+    },
+    {
+      "title": "SOLID",
+      "articles": "Tema 24 · preparación técnica",
+      "fact": "Separa motivos de cambio y dependencias con contratos pequeños",
+      "trap": "Una interfaz por cada clase no es un objetivo."
+    },
+    {
+      "title": "Patrones",
+      "articles": "Tema 24 · preparación técnica",
+      "fact": "Estrategia cambia algoritmo; Adaptador integra un contrato externo",
+      "trap": "Usa el patrón por el problema, no por el nombre."
+    }
+  ]
+}

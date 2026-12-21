@@ -1,0 +1,173 @@
+{
+  "tema": 24,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T24-001",
+      "enunciado": "Una selección de tarifa y un bucle de expedientes con salida explícita son ejemplo de…",
+      "opciones": [
+        "Programación estructurada",
+        "Herencia múltiple",
+        "Paralelismo",
+        "Recursión obligatoria"
+      ],
+      "correcta": 0,
+      "justificacion": "Selección e iteración componen el flujo sin exigir saltos arbitrarios.",
+      "trampa": "Un bucle no implica recursión ni paralelismo.",
+      "referencia": "https://docs.python.org/3/tutorial/controlflow.html"
+    },
+    {
+      "id": "TOL-TIC-T24-002",
+      "enunciado": "¿Qué forma protege mejor el invariante de que un expediente cerrado no vuelve a borrador por accidente?",
+      "opciones": [
+        "Estado público mutable",
+        "Copiar el objeto cada minuto",
+        "Repetir la condición en cada pantalla",
+        "Transiciones públicas controladas y estado encapsulado"
+      ],
+      "correcta": 3,
+      "justificacion": "Centraliza la regla en el objeto; no depende de qué pantalla lo llama.",
+      "trampa": "Validar en la interfaz no protege a otros consumidores.",
+      "referencia": "https://docs.python.org/3/tutorial/classes.html"
+    },
+    {
+      "id": "TOL-TIC-T24-003",
+      "enunciado": "¿Cuál es una función pura?",
+      "opciones": [
+        "Calcula una tasa con argumentos explícitos sin leer ni modificar el exterior",
+        "Lee la hora del sistema",
+        "Añade una fila a un fichero",
+        "Consulta una variable global que cambia"
+      ],
+      "correcta": 0,
+      "justificacion": "Mismas entradas producen la misma salida, sin efectos observables externos.",
+      "trampa": "Mismo resultado no basta si hay efectos externos.",
+      "referencia": "https://docs.python.org/3/howto/functional.html"
+    },
+    {
+      "id": "TOL-TIC-T24-004",
+      "enunciado": "¿Qué afirman las anotaciones de tipos de Python sin un validador adicional?",
+      "opciones": [
+        "Validan en ejecución cada argumento",
+        "Pueden orientar al comprobador estático; no son por sí solas validación en ejecución",
+        "Hacen inmutable cualquier objeto",
+        "Sustituyen las pruebas"
+      ],
+      "correcta": 1,
+      "justificacion": "Una anotación documenta tipos y ayuda a herramientas; no cierra la frontera de entrada.",
+      "trampa": "Validación de datos externos y análisis estático son controles distintos.",
+      "referencia": "https://docs.python.org/3/library/typing.html"
+    },
+    {
+      "id": "TOL-TIC-T24-005",
+      "enunciado": "Se quiere comprobar repetidamente si un identificador aparece en una colección sin duplicados. ¿Qué estructura expresa mejor el requisito?",
+      "opciones": [
+        "Lista que conserva elementos repetidos",
+        "Cola FIFO",
+        "Conjunto",
+        "Una cadena separada por comas"
+      ],
+      "correcta": 2,
+      "justificacion": "Un conjunto representa pertenencia sin duplicados sin imponer orden de llegada.",
+      "trampa": "El orden de inserción no es el requisito principal.",
+      "referencia": "https://docs.python.org/3/tutorial/datastructures.html"
+    },
+    {
+      "id": "TOL-TIC-T24-006",
+      "enunciado": "Al convertir texto a entero solo se espera que el texto no sea válido. ¿Qué patrón facilita diagnosticar fallos distintos?",
+      "opciones": [
+        "Ignorar todas las excepciones del proceso",
+        "Capturar ValueError solo alrededor de la conversión",
+        "Reintentar todo siempre",
+        "Convertir cualquier fallo en cero"
+      ],
+      "correcta": 1,
+      "justificacion": "El manejador acotado no silencia errores ajenos a la operación prevista.",
+      "trampa": "Capturar demasiado convierte bugs en falsos datos.",
+      "referencia": "https://docs.python.org/3/tutorial/errors.html"
+    },
+    {
+      "id": "TOL-TIC-T24-007",
+      "enunciado": "Una corrutina ejecuta cálculo intensivo sin ceder control en un bucle de eventos. ¿Qué sucede?",
+      "opciones": [
+        "Se distribuye entre núcleos por usar async",
+        "Todas las otras tareas se vuelven hilos",
+        "El cálculo se convierte en entrada/salida",
+        "Puede bloquear el avance de las demás tareas del bucle"
+      ],
+      "correcta": 3,
+      "justificacion": "La concurrencia cooperativa necesita puntos efectivos de cesión; async no paraleliza por sí solo.",
+      "trampa": "Nombrar una función async no vuelve asíncrono el trabajo que contiene.",
+      "referencia": "https://docs.python.org/3/library/asyncio-task.html"
+    },
+    {
+      "id": "TOL-TIC-T24-008",
+      "enunciado": "Dos trabajadores incrementan un total mutable compartido mediante lectura y escritura separadas. ¿Qué hacer si las operaciones se pueden intercalar?",
+      "opciones": [
+        "Añadir una pausa en cada trabajador",
+        "Cambiar el nombre de la variable",
+        "Proteger la operación compuesta o evitar el estado compartido",
+        "Leer el total dos veces"
+      ],
+      "correcta": 2,
+      "justificacion": "La secuencia lectura–cálculo–escritura necesita coordinación o un diseño que elimine la competición.",
+      "trampa": "Dormir un hilo no convierte la operación compuesta en indivisible.",
+      "referencia": "https://docs.python.org/3/library/threading.html"
+    },
+    {
+      "id": "TOL-TIC-T24-009",
+      "enunciado": "El dominio llama directamente a una clase que envía correo. ¿Qué cambio ilustra inversión de dependencias?",
+      "opciones": [
+        "Acoplar también el dominio al SDK",
+        "Pasar la clave como propiedad pública",
+        "Hacer que el caso de uso dependa de un contrato de notificación e inyectar una implementación",
+        "Renombrar el SDK a interfaz sin cambiar su efecto"
+      ],
+      "correcta": 2,
+      "justificacion": "Regla y adaptador dependen de la abstracción, y el punto de composición elige la implementación.",
+      "trampa": "Inyectar una clase concreta no invierte por sí solo la dependencia.",
+      "referencia": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+    },
+    {
+      "id": "TOL-TIC-T24-010",
+      "enunciado": "Un consumidor acepta cualquier repositorio que promete devolver None cuando no hay datos. Un sustituto lanza en ese caso. ¿Qué propiedad rompe?",
+      "opciones": [
+        "Sustitución de Liskov",
+        "Inmutabilidad de colecciones",
+        "Paralelismo",
+        "Conversión de tipo"
+      ],
+      "correcta": 0,
+      "justificacion": "Un subtipo debe respetar el comportamiento comprometido por el contrato, no solo su firma.",
+      "trampa": "Coincidir en la firma no asegura el mismo comportamiento prometido.",
+      "referencia": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+    },
+    {
+      "id": "TOL-TIC-T24-011",
+      "enunciado": "Se cambia la política de prioridad sin tocar el caso de uso que la aplica. ¿Qué patrón representa mejor políticas intercambiables con el mismo contrato?",
+      "opciones": [
+        "Adaptador de formato",
+        "Estrategia",
+        "Observador de eventos",
+        "Bloqueo mutuo"
+      ],
+      "correcta": 1,
+      "justificacion": "Estrategia encapsula algoritmos alternativos; Adaptador traduce contratos incompatibles.",
+      "trampa": "Adaptar formatos no es lo mismo que cambiar la política de cálculo.",
+      "referencia": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+    },
+    {
+      "id": "TOL-TIC-T24-012",
+      "enunciado": "Un proveedor entrega un formato incompatible con la interfaz que usa el dominio. ¿Qué patrón lo traduce sin cambiar el dominio?",
+      "opciones": [
+        "Estrategia de tarifas",
+        "Estado mutable global",
+        "Decorador que deja el contrato externo sin traducir",
+        "Adaptador"
+      ],
+      "correcta": 3,
+      "justificacion": "El adaptador convierte el contrato del proveedor en el que entiende la aplicación.",
+      "trampa": "Conserva el contrato del consumidor: no propagues el formato del proveedor.",
+      "referencia": "https://learn.microsoft.com/azure/architecture/patterns/anti-corruption-layer"
+    }
+  ]
+}

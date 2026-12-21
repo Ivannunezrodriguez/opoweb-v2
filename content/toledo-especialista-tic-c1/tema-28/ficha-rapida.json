@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "21/12/2026",
+  "source": {
+    "label": "IREB · Ingeniería de requisitos",
+    "url": "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+  },
+  "additionalSources": [
+    {
+      "label": "Scrum Guide 2020",
+      "url": "https://scrumguides.org/scrum-guide.html"
+    },
+    {
+      "label": "The Kanban Guide",
+      "url": "https://kanbanguides.org/the-kanban-guide/"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Función, calidad, restricción",
+      "articles": "Tema 28 · preparación técnica",
+      "fact": "Comportamiento, condición medible y límite impuesto son conceptos distintos.",
+      "trap": "«Rápido» no acredita un rendimiento objetivo."
+    },
+    {
+      "title": "Caso de uso",
+      "articles": "Tema 28 · preparación técnica",
+      "fact": "Actor, objetivo, precondición, flujo principal, alternativas y resultado.",
+      "trap": "Una excepción con postcondición no es otro actor."
+    },
+    {
+      "title": "Historia y aceptación",
+      "articles": "Tema 28 · preparación técnica",
+      "fact": "La historia recoge valor; los criterios prueban condiciones concretas.",
+      "trap": "Estructurar la frase no sustituye la conversación."
+    },
+    {
+      "title": "Trazabilidad en dos sentidos",
+      "articles": "Tema 28 · preparación técnica",
+      "fact": "Origen → requisito → prueba; el camino inverso explica el motivo.",
+      "trap": "Un enlace a una prueba no demuestra que haya pasado."
+    },
+    {
+      "title": "Iterar e incrementar",
+      "articles": "Tema 28 · preparación técnica",
+      "fact": "Iterar refina; incrementar añade capacidad utilizable.",
+      "trap": "Un prototipo revisado puede no ser un Incremento usable."
+    },
+    {
+      "title": "Scrum: tres compromisos",
+      "articles": "Tema 28 · preparación técnica",
+      "fact": "Product Goal, Sprint Goal y Definition of Done.",
+      "trap": "La Review no es una autorización obligatoria de entrega."
+    },
+    {
+      "title": "Criterios y Definition of Done",
+      "articles": "Tema 28 · preparación técnica",
+      "fact": "Criterios: comportamiento del elemento; DoD: calidad del Incremento.",
+      "trap": "Cumplir criterios no dispensa de cumplir la DoD."
+    },
+    {
+      "title": "Kanban: flujo observable",
+      "articles": "Tema 28 · preparación técnica",
+      "fact": "WIP, throughput, edad abierta y ciclo terminado miden cosas distintas.",
+      "trap": "Bloqueado no equivale a terminado."
+    }
+  ]
+}

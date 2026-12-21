@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "21/12/2026",
+  "source": {
+    "label": "W3C · WCAG 2.2",
+    "url": "https://www.w3.org/TR/WCAG22/"
+  },
+  "additionalSources": [
+    {
+      "label": "TypeScript · Tipos y compilación",
+      "url": "https://www.typescriptlang.org/docs/handbook/2/basic-types.html"
+    },
+    {
+      "label": "Google · Web Vitals",
+      "url": "https://web.dev/articles/vitals"
+    },
+    {
+      "label": "React · Componentes",
+      "url": "https://react.dev/learn"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Semántica HTML",
+      "articles": "Tema 26 · preparación técnica",
+      "fact": "Enlace navega, botón ejecuta, etiqueta nombra el campo.",
+      "trap": "Un placeholder no es una etiqueta persistente."
+    },
+    {
+      "title": "Diseño responsivo",
+      "articles": "Tema 26 · preparación técnica",
+      "fact": "Base flexible y puntos de ruptura según el contenido.",
+      "trap": "Responsivo no es un ancho fijo por móvil."
+    },
+    {
+      "title": "JavaScript y TypeScript",
+      "articles": "Tema 26 · preparación técnica",
+      "fact": "Comprueba el estado HTTP y valida datos que llegan en ejecución.",
+      "trap": "Un tipo estático no verifica JSON externo."
+    },
+    {
+      "title": "Cliente y servidor",
+      "articles": "Tema 26 · preparación técnica",
+      "fact": "Cliente presenta y responde; servidor guarda y aplica permisos.",
+      "trap": "El cliente no decide si una operación está autorizada."
+    },
+    {
+      "title": "Accesibilidad",
+      "articles": "Tema 26 · preparación técnica",
+      "fact": "Verifica reflujo, foco, teclado y errores comprensibles.",
+      "trap": "Pasar un escáner no acredita conformidad."
+    },
+    {
+      "title": "Seguridad defensiva",
+      "articles": "Tema 26 · preparación técnica",
+      "fact": "Valida entrada en servidor y protege salidas y consultas en su contexto.",
+      "trap": "Validar no sustituye autorizar ni parametrizar."
+    },
+    {
+      "title": "Web Vitals",
+      "articles": "Tema 26 · preparación técnica",
+      "fact": "LCP: carga visible; INP: interacción; CLS: estabilidad.",
+      "trap": "Reducir el tamaño de una imagen no garantiza reducir CLS."
+    },
+    {
+      "title": "Compatibilidad",
+      "articles": "Tema 26 · preparación técnica",
+      "fact": "Matriz real, mejora progresiva y alternativas funcionales.",
+      "trap": "Baseline no cubre todos los dispositivos propios."
+    }
+  ]
+}

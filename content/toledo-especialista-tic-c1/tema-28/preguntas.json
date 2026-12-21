@@ -1,0 +1,173 @@
+{
+  "tema": 28,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T28-001",
+      "enunciado": "¿Qué requisito permite comprobar objetivamente la latencia?",
+      "opciones": [
+        "El percentil 95 será ≤2 s con 100 consultas concurrentes en el entorno acordado",
+        "La pantalla se abrirá rápidamente con carga normal",
+        "La respuesta será siempre óptima en producción",
+        "Se priorizará la experiencia ágil de consulta"
+      ],
+      "correcta": 0,
+      "justificacion": "Fija un umbral, un estadístico y una carga verificable.",
+      "trampa": "La intención de mejorar no es un criterio medible.",
+      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+    },
+    {
+      "id": "TOL-TIC-T28-002",
+      "enunciado": "Dos personas intentan confirmar la misma franja y solo puede quedar una. ¿Dónde se describe el resultado para la segunda?",
+      "opciones": [
+        "En el actor principal del caso",
+        "En la precondición de inicio",
+        "En el flujo alternativo con su postcondición",
+        "En el catálogo de pantallas"
+      ],
+      "correcta": 2,
+      "justificacion": "La colisión modifica el flujo y debe dejar claro que no crea otra reserva.",
+      "trampa": "Que una franja aparezca libre al comenzar no garantiza el alta.",
+      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+    },
+    {
+      "id": "TOL-TIC-T28-003",
+      "enunciado": "Una prueba sigue existiendo, pero no se sabe qué necesidad justifica ejecutarla. ¿Qué recorrido ayuda primero?",
+      "opciones": [
+        "Desde el diseño hasta todas las fechas acordadas",
+        "Desde la prueba al requisito y a su origen",
+        "Desde la necesidad hasta el registro de versiones solamente",
+        "Desde el actor al plan de comunicación"
+      ],
+      "correcta": 1,
+      "justificacion": "La trazabilidad hacia atrás permite justificar la prueba por su origen.",
+      "trampa": "Completar enlaces no sustituye demostrar que se ejecutó.",
+      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+    },
+    {
+      "id": "TOL-TIC-T28-004",
+      "enunciado": "¿Cuál es un criterio observable de la historia «avísame si mi plaza se libera»?",
+      "opciones": [
+        "El aviso se debe programar preferiblemente en Java",
+        "El sistema será flexible con los avisos",
+        "El rediseño cubrirá las necesidades del servicio",
+        "Dada una plaza en espera, al liberarse la anterior se emite un solo aviso al primero de la cola"
+      ],
+      "correcta": 3,
+      "justificacion": "Describe estado, desencadenante y resultado comprobable.",
+      "trampa": "Una elección técnica no especifica ese comportamiento.",
+      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+    },
+    {
+      "id": "TOL-TIC-T28-005",
+      "enunciado": "En dos rondas se corrige un prototipo, sin añadir capacidad utilizable al producto. ¿Qué se acredita?",
+      "opciones": [
+        "Una entrega incremental lista para uso",
+        "Iteración sobre el diseño",
+        "Un Incremento que cumple la Definition of Done",
+        "Una liberación validada en producción"
+      ],
+      "correcta": 1,
+      "justificacion": "Refinar una solución es iterar; añadir capacidad utilizable es incrementar.",
+      "trampa": "No toda iteración produce un Incremento.",
+      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+    },
+    {
+      "id": "TOL-TIC-T28-006",
+      "enunciado": "¿Qué compromiso corresponde al Sprint Backlog?",
+      "opciones": [
+        "Sprint Goal",
+        "Product Goal",
+        "Definition of Done",
+        "La aceptación de los interesados en Review"
+      ],
+      "correcta": 0,
+      "justificacion": "El Sprint Goal explica para qué se realiza el Sprint y centra su trabajo.",
+      "trampa": "Product Goal corresponde al Product Backlog.",
+      "referencia": "https://scrumguides.org/scrum-guide.html"
+    },
+    {
+      "id": "TOL-TIC-T28-007",
+      "enunciado": "El comportamiento acordado funciona, pero falla una prueba obligatoria de calidad de la DoD. ¿Cómo se trata?",
+      "opciones": [
+        "Se presenta como Incremento terminado en Review",
+        "Se presenta en Review como liberado si se adjunta una incidencia",
+        "Cuenta como terminado solo si lo acepta el Product Owner",
+        "No cuenta como Incremento terminado; vuelve al Product Backlog para consideración"
+      ],
+      "correcta": 3,
+      "justificacion": "Un elemento no forma parte del Incremento si no satisface la DoD.",
+      "trampa": "Los criterios del elemento y la DoD no se intercambian.",
+      "referencia": "https://scrumguides.org/scrum-guide.html"
+    },
+    {
+      "id": "TOL-TIC-T28-008",
+      "enunciado": "¿Qué evento inspecciona el resultado con los interesados y permite revisar el trabajo futuro?",
+      "opciones": [
+        "Daily Scrum",
+        "Sprint Planning",
+        "Sprint Review",
+        "Sprint Retrospective"
+      ],
+      "correcta": 2,
+      "justificacion": "La Review es una sesión de trabajo sobre el resultado y lo que cambió.",
+      "trampa": "La Retrospective se centra en mejorar calidad y efectividad del equipo.",
+      "referencia": "https://scrumguides.org/scrum-guide.html"
+    },
+    {
+      "id": "TOL-TIC-T28-009",
+      "enunciado": "Límite WIP 3: hay dos tareas activas y una bloqueada ya iniciada. ¿Qué corresponde?",
+      "opciones": [
+        "No iniciar otra: la bloqueada ocupa capacidad y debe atenderse",
+        "Iniciar otra porque la bloqueada no consume WIP",
+        "Iniciar otra si tiene una estimación menor",
+        "Excluir las activas sin progreso de WIP"
+      ],
+      "correcta": 0,
+      "justificacion": "Se cuentan todos los elementos iniciados y no terminados.",
+      "trampa": "Bloquear una tarea no la saca por sí solo del flujo.",
+      "referencia": "https://kanbanguides.org/the-kanban-guide/"
+    },
+    {
+      "id": "TOL-TIC-T28-010",
+      "enunciado": "Una tarea arrancó el lunes a las 10:00 y el jueves a las 10:00 sigue abierta. ¿Qué observación corresponde?",
+      "opciones": [
+        "Throughput de 3 tareas",
+        "Tiempo de ciclo cerrado de 3 días",
+        "Edad de 3 días",
+        "WIP de 3 tareas"
+      ],
+      "correcta": 2,
+      "justificacion": "La edad es el tiempo transcurrido mientras sigue sin acabar.",
+      "trampa": "El tiempo de ciclo se mide al terminar.",
+      "referencia": "https://kanbanguides.org/the-kanban-guide/"
+    },
+    {
+      "id": "TOL-TIC-T28-011",
+      "enunciado": "Esta semana terminan cinco elementos; siete siguen abiertos al cierre. ¿Cuál es el throughput semanal?",
+      "opciones": [
+        "12 elementos",
+        "5 elementos por semana",
+        "7 elementos por semana",
+        "2 elementos por semana"
+      ],
+      "correcta": 1,
+      "justificacion": "Se cuentan los elementos que terminaron durante el intervalo.",
+      "trampa": "Los siete abiertos describen WIP en el momento del corte.",
+      "referencia": "https://kanbanguides.org/the-kanban-guide/"
+    },
+    {
+      "id": "TOL-TIC-T28-012",
+      "enunciado": "¿Qué significa una SLE «85 % en ≤6 días»?",
+      "opciones": [
+        "Que todo elemento se garantiza en seis días",
+        "Que no puede entrar el séptimo elemento",
+        "Que el throughput siempre supera el 85 %",
+        "Que se espera terminar el 85 % en seis días o menos"
+      ],
+      "correcta": 3,
+      "justificacion": "Expresa una previsión probabilística de duración, desde inicio a fin definidos.",
+      "trampa": "No es una garantía individual ni un límite WIP.",
+      "referencia": "https://kanbanguides.org/the-kanban-guide/"
+    }
+  ]
+}

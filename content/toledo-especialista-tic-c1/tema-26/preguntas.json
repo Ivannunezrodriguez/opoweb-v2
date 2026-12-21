@@ -1,0 +1,173 @@
+{
+  "tema": 26,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T26-001",
+      "enunciado": "Una acción envía un formulario. ¿Qué elemento ofrece la semántica y activación nativas adecuadas?",
+      "opciones": [
+        "Un botón de envío",
+        "Un div con texto",
+        "Un enlace a la misma página",
+        "Un icono sin nombre"
+      ],
+      "correcta": 0,
+      "justificacion": "El botón de envío participa en el formulario y funciona con teclado.",
+      "referencia": "https://html.spec.whatwg.org/multipage/forms.html",
+      "trampa": "Parecer un botón no lo convierte en un control."
+    },
+    {
+      "id": "TOL-TIC-T26-002",
+      "enunciado": "¿Qué ayuda mantiene el nombre de un campo tras empezar a escribir?",
+      "opciones": [
+        "Un color de fondo",
+        "Un placeholder como único rótulo",
+        "Una etiqueta visible asociada al campo",
+        "Un dibujo sin alternativa"
+      ],
+      "correcta": 2,
+      "justificacion": "La etiqueta se conserva y relaciona nombre e instrucción con el control.",
+      "referencia": "https://www.w3.org/TR/WCAG22/",
+      "trampa": "El texto de ejemplo se pierde al escribir."
+    },
+    {
+      "id": "TOL-TIC-T26-003",
+      "enunciado": "Una API devuelve JSON y el cliente tiene declarada una interfaz TypeScript. ¿Qué garantía da esa interfaz en ejecución?",
+      "opciones": [
+        "Convierte todos los campos recibidos",
+        "Ninguna sobre los datos externos sin comprobarlos en ejecución",
+        "Valida automáticamente la firma del servidor",
+        "Descarta datos inesperados al recibir la respuesta"
+      ],
+      "correcta": 1,
+      "justificacion": "Las anotaciones se borran al compilar; comprobar el contrato es otra operación.",
+      "referencia": "https://www.typescriptlang.org/docs/handbook/2/basic-types.html",
+      "trampa": "Tipo declarado no es validación recibida."
+    },
+    {
+      "id": "TOL-TIC-T26-004",
+      "enunciado": "¿Para qué encaja un componente React en una cita municipal?",
+      "opciones": [
+        "Validar el permiso irrevocablemente en el navegador",
+        "Persistir sin consultar al servidor",
+        "Eliminar todas las etiquetas HTML",
+        "Representar una vista reutilizable con propiedades y estado"
+      ],
+      "correcta": 3,
+      "justificacion": "El componente organiza la interfaz; no es una autoridad sobre datos ni permisos.",
+      "referencia": "https://react.dev/learn",
+      "trampa": "Un estado cliente no concede permisos."
+    },
+    {
+      "id": "TOL-TIC-T26-005",
+      "enunciado": "¿Dónde debe decidirse si el ciudadano tiene permiso para modificar la cita?",
+      "opciones": [
+        "En el atributo de visibilidad del botón",
+        "En la hoja CSS",
+        "En servidor, por identidad, recurso y operación",
+        "Solo en la pantalla de confirmación"
+      ],
+      "correcta": 2,
+      "justificacion": "El servidor aplica la política al procesar cada petición.",
+      "referencia": "https://expressjs.com/en/guide/routing.html",
+      "trampa": "No confundas visibilidad con autorización."
+    },
+    {
+      "id": "TOL-TIC-T26-006",
+      "enunciado": "El día debe ser un entero dentro del rango de la convocatoria. ¿Qué validación se necesita?",
+      "opciones": [
+        "Comprobar tipo y rango en servidor, aunque exista ayuda de cliente",
+        "Aceptar el valor que trae un campo de tipo numérico sin comprobar",
+        "Aceptar todo si hubo inicio de sesión",
+        "Comprobar solo la longitud de la cadena"
+      ],
+      "correcta": 0,
+      "justificacion": "La comprobación cliente es auxiliar; tipo y reglas de negocio deben imponerse en servidor.",
+      "referencia": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+      "trampa": "La sesión no valida los datos."
+    },
+    {
+      "id": "TOL-TIC-T26-007",
+      "enunciado": "Un formulario ordinario requiere desplazamiento horizontal y vertical a 320 píxeles CSS. ¿Qué ajuste afronta el problema de reflujo?",
+      "opciones": [
+        "Impedir el zoom",
+        "Ocultar la mitad derecha",
+        "Reducir el tamaño de letra sin límite",
+        "Permitir que los campos se apilen y se adapten al ancho"
+      ],
+      "correcta": 3,
+      "justificacion": "El contenido ordinario debe seguir disponible sin desplazamiento bidimensional.",
+      "referencia": "https://www.w3.org/TR/WCAG22/",
+      "trampa": "Ocultar contenido no resuelve el reflujo."
+    },
+    {
+      "id": "TOL-TIC-T26-008",
+      "enunciado": "¿Qué prueba manual complementa mejor un escáner al detectar problemas de operación?",
+      "opciones": [
+        "Comprobar solo el código HTTP inicial",
+        "Completar y corregir el formulario con teclado siguiendo el foco",
+        "Añadir iconos decorativos",
+        "Medir únicamente el número de peticiones"
+      ],
+      "correcta": 1,
+      "justificacion": "La prueba recorre el uso efectivo y la recuperación de errores.",
+      "referencia": "https://www.w3.org/TR/WCAG22/",
+      "trampa": "Una comprobación automática no recorre el uso real."
+    },
+    {
+      "id": "TOL-TIC-T26-009",
+      "enunciado": "Imágenes sin dimensiones desplazan los botones al cargarse. ¿Qué métrica corresponde directamente?",
+      "opciones": [
+        "CLS",
+        "INP",
+        "LCP",
+        "Código HTTP"
+      ],
+      "correcta": 0,
+      "justificacion": "CLS trata de la inestabilidad visual; reservar espacio ataca este origen.",
+      "referencia": "https://web.dev/articles/vitals",
+      "trampa": "CLS mide cambios visuales, no la demora del clic."
+    },
+    {
+      "id": "TOL-TIC-T26-010",
+      "enunciado": "Un manejador bloquea el hilo principal durante un clic. ¿Qué métrica interesa especialmente?",
+      "opciones": [
+        "CLS",
+        "Tamaño de HTML únicamente",
+        "La anchura CSS del botón",
+        "INP"
+      ],
+      "correcta": 3,
+      "justificacion": "INP mide la latencia observada de las interacciones; el bloqueo puede retrasar la actualización de la interfaz.",
+      "referencia": "https://web.dev/articles/vitals",
+      "trampa": "INP no mide la posición de los elementos."
+    },
+    {
+      "id": "TOL-TIC-T26-011",
+      "enunciado": "¿Cómo usar CSS moderno sin perder una función básica en navegadores antiguos?",
+      "opciones": [
+        "Detectar por nombre de marca y abandonar el formulario",
+        "Ofrecer solo un aviso de actualizar navegador",
+        "Conservar una base funcional y habilitar la mejora con @supports",
+        "Eliminar la hoja de estilos para todos"
+      ],
+      "correcta": 2,
+      "justificacion": "La consulta de soporte añade mejoras; no reemplaza el funcionamiento básico.",
+      "referencia": "https://www.w3.org/TR/css-conditional-3/",
+      "trampa": "Una mejora opcional no debe ser requisito para reservar."
+    },
+    {
+      "id": "TOL-TIC-T26-012",
+      "enunciado": "Una función CSS figura en Baseline. ¿Qué queda antes de dar soporte a la aplicación?",
+      "opciones": [
+        "Nada, cubre todos los dispositivos existentes",
+        "Probarla en la matriz objetivo y verificar la alternativa funcional",
+        "Probar solo en el navegador del autor",
+        "Reescribirla siempre en JavaScript"
+      ],
+      "correcta": 1,
+      "justificacion": "Baseline informa de disponibilidad; el funcionamiento del flujo en el entorno objetivo se comprueba.",
+      "referencia": "https://web.dev/baseline",
+      "trampa": "Disponibilidad no es certificación del flujo."
+    }
+  ]
+}

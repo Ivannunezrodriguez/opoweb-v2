@@ -99,6 +99,18 @@ const CALLS = [
     contentRoot: 'content/casarrubios-auxiliar-c2',
     availableThemes: 0,
     practiceUrl: null
+  },
+  {
+    id: 'toledo-especialista-tic-c1-2026',
+    label: 'Ayuntamiento de Toledo · Técnico Especialista TIC C1',
+    shortLabel: 'Toledo · TIC C1',
+    programmeUrl: 'data/programa-toledo-especialista-tic-c1-2026.json',
+    callSheetUrl: 'content/toledo-especialista-tic-c1/index.html',
+    wrongAnswerPenalty: { value: 1/3, label: '−1/3' },
+    callSheetCopy: { title: 'Convocatoria publicada en el BOE', summary: 'Dos plazas por oposición libre. Consulta las bases, el trámite oficial y el primer bloque de preparación.' },
+    contentRoot: 'content/toledo-especialista-tic-c1',
+    availableThemes: 0,
+    practiceUrl: null
   }
 ];
 
@@ -424,7 +436,7 @@ function renderProgramme(query = activeSearchQuery) {
     ? '<section class="panel"><h2>Olías C2 · Inscripción y convocatoria</h2><p><strong>4 plazas de personal laboral fijo · Oposición libre · Tasa 10 €.</strong> <strong>Atención:</strong> las bases del BOP indican 20 días naturales y el anuncio del BOE 20 días hábiles. No hay plazo final unificado oficialmente aclarado: <strong>presenta antes del 20/11/2026 por prudencia</strong>.</p><p>Utiliza el <strong>Anexo I de Auxiliar de edificios del BOP (página 58)</strong>, con DNI, título, carné B, certificado negativo de delitos sexuales y justificante de tasa. <a href="https://bop.diputoledo.es/webEbop/csv.jsp" target="_blank" rel="noopener noreferrer">Verificar BOP código 2026.00004833</a> · <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22826" target="_blank" rel="noopener noreferrer">BOE oficial</a> · <a href="https://oliasdelrey.sedelectronica.es/" target="_blank" rel="noopener noreferrer">Sede electrónica municipal</a>.</p><p><strong>Examen:</strong> 50 preguntas de temario y 20 psicotécnicas, dos pruebas eliminatorias con mínimo 25/50 cada una. Los 22 temas cuentan con manuales en auditoría, no equivalentes aún a una certificación editorial definitiva.</p></section>'
     : '';
   const callSheet=activeCall.callSheetUrl
-    ? '<section class="panel"><h2>Inscripción pendiente del BOE</h2><p>3 plazas de carrera por oposición libre. En la ficha están los entrenamientos de la convocatoria. El mapa de la ficha indica qué temas tienen manual específico y cuáles reutilizan material.</p><a class="btn secondary" href="'+escapeHtml(activeCall.callSheetUrl)+'">Ver ficha y entrenamientos</a></section>'
+    ? '<section class="panel"><h2>'+escapeHtml(activeCall.callSheetCopy?.title || 'Inscripción pendiente del BOE')+'</h2><p>'+escapeHtml(activeCall.callSheetCopy?.summary || '3 plazas de carrera por oposición libre. En la ficha están los entrenamientos de la convocatoria. El mapa de la ficha indica qué temas tienen manual específico y cuáles reutilizan material.')+'</p><a class="btn secondary" href="'+escapeHtml(activeCall.callSheetUrl)+'">Ver ficha y entrenamientos</a></section>'
     : '';
   const infoOnly=activeCall.infoUrl
     ? '<section class="panel"><h2>Situación de la OEP y fuentes de los programas</h2><p>La OEP 2026 no abre el plazo de inscripción. Los epígrafes de JCCM se muestran como referencia, pendientes de cotejo editorial; en SESCAM no se atribuye un temario definitivo que no se haya verificado.</p><a class="btn secondary" href="'+escapeHtml(activeCall.infoUrl)+'">Ver plazas, situación de inscripción y fuentes JCCM / SESCAM</a></section>'
@@ -493,13 +505,13 @@ function activateTest(questions) {
         ? `<p><strong>Respuesta correcta: ${escapeHtml(correctOption)}</strong></p>` : '';
       feedback.innerHTML = `<strong>${verdict}.</strong>${answerDetail} ${inlineMarkdown(question.explanation)}${question.trap ? `<br><em>Trampa: ${inlineMarkdown(question.trap)}</em>` : ''}${question.reference ? `<br><small>Referencia: ${inlineMarkdown(question.reference)}</small>` : ''}`;
     });
-    // Convocatoria C2 Diputación: 50 preguntas, +0,20 por acierto y -0,05 por error.
-    // Los minitests se convierten a escala sobre diez preservando esa proporción.
-    const score10 = Math.max(0, (correctCount - wrongCount * 0.25) * 10 / questions.length);
+    // Minitest orientativo en escala de 10, con la penalización de la convocatoria.
+    const penalty = activeCall.wrongAnswerPenalty || {value: 0.25, label: '-0,25'};
+    const score10 = Math.max(0, (correctCount - wrongCount * penalty.value) * 10 / questions.length);
     const result = event.currentTarget.querySelector('.test-result') || document.createElement('div');
     result.className = 'notice test-result';
     result.setAttribute('role', 'status');
-    result.innerHTML = `<strong>Resultado: ${correctCount} aciertos, ${wrongCount} errores y ${blankCount} en blanco</strong> · Puntuación equivalente: ${score10.toFixed(2).replace('.', ',')}/10 (sin contestar: 0; error: -0,25 aciertos)`;
+    result.innerHTML = `<strong>Resultado: ${correctCount} aciertos, ${wrongCount} errores y ${blankCount} en blanco</strong> · Puntuación equivalente: ${score10.toFixed(2).replace('.', ',')}/10 (sin contestar: 0; error: ${penalty.label} aciertos)`;
     event.currentTarget.prepend(result);
     result.scrollIntoView({ behavior: 'smooth', block: 'center' });
   });
@@ -532,10 +544,10 @@ async function loadManualDocument(theme, rawFile) {
 const QUICK_FICHA_HOSTS = new Set([
   'www.boe.es', 'boe.es', 'eur-lex.europa.eu',
   'bop.diputoledo.es', 'www.diputoledo.es', 'diputoledo.es',
-  'support.microsoft.com', 'learn.microsoft.com',
+  'support.microsoft.com', 'www.rfc-editor.org', 'spec.openapis.org', 'openid.net', 'cpre.ireb.org', 'scrumguides.org', 'kanbanguides.org', 'learn.microsoft.com', 'www.w3.org', 'www.typescriptlang.org', 'web.dev', 'react.dev',
   'help.libreoffice.org', 'books.libreoffice.org',
   'www.novell.com', 'novell.com', 'www.usb.org', 'usb.org',
-  'www.intel.com', 'intel.com', 'nvmexpress.org', 'www.nvmexpress.org'
+  'www.intel.com', 'intel.com', 'nvmexpress.org', 'www.nvmexpress.org', 'www.postgresql.org', 'www.sqlite.org', 'openstax.org', 'www.omg.org', 'swehb.nasa.gov', 'www.mongodb.com', 'csrc.nist.gov', 'docs.python.org'
 ]);
 function validQuickFichaSource(source) {
   if (!source || typeof source.label !== 'string' || !source.label.trim()) return false;
@@ -650,7 +662,11 @@ async function loadQuestions(theme) {
 function openTheme(theme, { push = true } = {}) {
   const url = `#${activeCall.id}/tema-${theme.numero}`;
   if (push) history.pushState({ view: 'theme', callId: activeCall.id, theme: theme.numero }, '', url);
-  app.innerHTML = `<div class="toolbar sticky-toolbar"><button id="back" class="btn secondary" type="button">← Programa</button><button id="top" class="btn secondary" type="button">↑ Inicio</button></div><section class="panel" data-theme-test-available="${theme.preguntasDisponible !== false}">${badge(theme)}<h2>Tema ${theme.numero}. ${escapeHtml(theme.titulo)}</h2><p class="notice">Contenido conectado a la convocatoria ${escapeHtml(activeCall.shortLabel)}.</p></section><section class="panel quick-recap" id="quick-recap" aria-label="Resumen rápido del tema"><h3>Conceptos clave · repaso rápido</h3><p>Cargando resumen del manual…</p></section><article id="manual" class="panel manual"><p>Cargando manual…</p></article><section id="sources-slot" class="panel manual" hidden></section><section id="test-slot"></section>`;
+  const ticExercises = {21:'continuidad y recuperación', 22:'SQL', 23:'modelado y trazabilidad', 24:'programación y diseño', 25:'arquitectura y resiliencia', 26:'reserva web accesible', 27:'integración de inscripciones', 28:'requisitos y flujo'};
+  const exerciseLabel = activeCall.id === 'toledo-especialista-tic-c1-2026' ? ticExercises[theme.numero] : null;
+  const exerciseLink = exerciseLabel
+    ? '<a class="btn secondary" href="content/toledo-especialista-tic-c1/tema-'+theme.numero+'/supuesto.html">Resolver supuesto de '+exerciseLabel+'</a>' : '';
+  app.innerHTML = `<div class="toolbar sticky-toolbar"><button id="back" class="btn secondary" type="button">← Programa</button><button id="top" class="btn secondary" type="button">↑ Inicio</button></div><section class="panel" data-theme-test-available="${theme.preguntasDisponible !== false}">${badge(theme)}<h2>Tema ${theme.numero}. ${escapeHtml(theme.titulo)}</h2><p class="notice">Contenido conectado a la convocatoria ${escapeHtml(activeCall.shortLabel)}.</p>${exerciseLink}</section><section class="panel quick-recap" id="quick-recap" aria-label="Resumen rápido del tema"><h3>Conceptos clave · repaso rápido</h3><p>Cargando resumen del manual…</p></section><article id="manual" class="panel manual"><p>Cargando manual…</p></article><section id="sources-slot" class="panel manual" hidden></section><section id="test-slot"></section>`;
   document.querySelector('#back')?.addEventListener('click', () => {
     history.pushState({ view: 'programme', callId: activeCall.id }, '', location.pathname);
     renderProgramme(activeSearchQuery);

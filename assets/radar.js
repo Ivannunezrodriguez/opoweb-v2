@@ -1,6 +1,6 @@
 import {classifyRadarEntries,evaluateReviewedAdmission,groupReviewedToledoCards} from './radar-quality.js?v=2026.12.20.2';
 import {assessOpportunityEvidence} from './radar-provenance.js';
-import {matchTrackedCall,trackingState,decorateTracking} from './radar-tracking.js?v=2';
+import {matchTrackedCall,trackingState,decorateTracking} from './radar-tracking.js?v=3';
 import {orderRadar,deadlineAlert} from './radar-sort.js?v=1';
 
 import {employmentDefaults,employmentFields,employmentLabels,employmentOf,matchesEmployment} from './radar-employment.mjs?v=1';
@@ -86,7 +86,7 @@ function ageDays(iso,asOf){
  return Number.isFinite(n)?Math.floor(n):Infinity;
 }
 function stateLabel(v){
- return {PLAZO_ABIERTO:'Plazo con fecha publicada',REVISAR:'Plazo sin comprobar',PREVISTA:'OEP, aún sin convocatoria',CERRADA:'Plazo cerrado',CIERRE_PROBABLE:'Cierre probable · comprobar',SEGUIMIENTO:'Seguimiento / no es nueva oferta'}[v]||'Estado pendiente';
+ return {PLAZO_ABIERTO:'Plazo con fecha publicada',PLAZO_ABIERTO_ESTIMADO:'Inscripción abierta · cierre estimado',REVISAR:'Plazo sin comprobar',PREVISTA:'OEP, aún sin convocatoria',CERRADA:'Plazo cerrado',CIERRE_PROBABLE:'Cierre probable · comprobar',SEGUIMIENTO:'Seguimiento / no es nueva oferta'}[v]||'Estado pendiente';
 }
 function matchView(o){
  const asOf=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'});
@@ -212,6 +212,8 @@ function card(o){
    ? 'ALERTA DE DISCREPANCIA: las reglas de plazo extraídas de fuentes del mismo expediente no coinciden (días hábiles/naturales o publicación de inicio). Sin fecha de cierre confirmada hasta cotejo oficial.'
    : o.offerWithoutCall
    ? 'Oferta de empleo público: todavía no acredita convocatoria ni plazo de solicitudes. Consulta la resolución de convocatoria posterior.'
+   : o.trackingDeadline?.estimated
+   ? 'Fecha de cierre calculada según el BOE; pendiente de rectificación oficial de la errata municipal.'
    : o.deadlineDisputed
    ? 'Discrepancia entre BOP y BOE: no se confirma la fecha exacta de cierre hasta aclaración oficial.'
    : o.deadlineIso
@@ -225,7 +227,7 @@ function card(o){
   trackingTag,
   alert?'<span class="radar-tag urgent">'+esc(alert)+'</span>':'',
   oldTag,
-  '<span class="radar-tag '+(o.state==='PLAZO_ABIERTO'?'ok':o.state==='CERRADA'?'closed':'review')+'">'+esc(stateLabel(o.state))+'</span>',
+  '<span class="radar-tag '+(['PLAZO_ABIERTO','PLAZO_ABIERTO_ESTIMADO'].includes(o.state)?'ok':o.state==='CERRADA'?'closed':'review')+'">'+esc(stateLabel(o.state))+'</span>',
   '<span class="radar-tag">'+esc(o.kind)+'</span>',
   o.isNew?'<span class="radar-tag new">NUEVA EN RADAR</span>':'',
   o.informationPending?'<span class="radar-tag">Datos pendientes</span>':''
@@ -239,7 +241,7 @@ function card(o){
    meta('Localidad / destino',o.location)+meta('Tipo',o.kind)+
    (o.vacancies?meta('Plazas',o.vacancies):'')+
    (o.group&&o.group!=='REVISAR'?meta('Grupo',o.group):'')+
-   (o.deadline?meta('Fecha límite de solicitudes',day(o.deadline)):o.trackingDeadline?.disputed?meta('Fecha de cierre','Discrepancia entre fuentes: sin fecha confirmada'):'')+
+   (o.deadline?meta('Fecha límite de solicitudes',day(o.deadline)):o.trackingDeadline?.estimated?meta('Cierre estimado (no confirmado)',day(o.trackingDeadline.iso)):o.trackingDeadline?.disputed?meta('Fecha de cierre','Discrepancia entre fuentes: sin fecha confirmada'):'')+
    (o.applicationTerm?meta('Cómputo publicado',o.applicationTerm):'')+
    (o.access?meta('Forma de acceso',o.access):'')+
    (o.qualification?meta('Titulación requerida',o.qualification):'')+meta('Evaluación académica',o.qualificationAssessment==='NO_CUMPLE'?'NO CUMPLE · titulación universitaria identificada':o.qualificationAssessment==='SIN_ACREDITAR'?'SIN ACREDITAR · falta titulación':'REVISAR · cotejar titulación y equivalencias')+meta('Requisitos adicionales',o.additionalAdmissionPending?'REVISAR · requisitos obligatorios detectados':'No identificados automáticamente · consultar bases')+meta('Compatibilidad global',o.compatibility==='NO_CUMPLE'?'NO CUMPLE · incompatibilidad académica identificada':'REVISAR · comprobar bases completas')+
@@ -362,7 +364,7 @@ function render(){
  '<section class="panel"><div class="radar-controls">',
  '<label><span>Buscar puesto, localidad u organismo</span><input id="rq" type="search" value="'+esc(filters.q)+'" placeholder="Auxiliar, administrativo, Getafe, Toledo…"></label>',
  '<label><span>Ver</span><select id="rv"><option value="MIS_PROCESOS">Mis procesos (inscrito, pendiente o en seguimiento)</option><option value="CADUCADAS">Plazos cerrados / por revisar</option><option value="RECIENTES">Puestos recientes (30 días)</option><option value="OPORTUNIDADES">Oportunidades sin plazo vencido</option><option value="OEP_FUTURAS">OEP futuras · sin inscripción</option><option value="INCOMPLETAS">Anuncios pendientes de verificar</option><option value="SEGUIMIENTO">Actas y listas (ocultas)</option><option value="DESCARTADAS">Descartadas ('+dismissedCount+')</option><option value="TODAS">Todos los registros no descartados</option></select></label>',
- '<label><span>Plazo / estado</span><select id="rs"><option value="TODAS">Todos</option><option value="PLAZO_ABIERTO">Plazo con fecha publicada</option><option value="REVISAR">Plazo sin verificar</option><option value="PREVISTA">OEP sin convocatoria</option><option value="CERRADA">Plazo cerrado</option><option value="CIERRE_PROBABLE">Cierre probable (discrepancia)</option></select></label>',
+ '<label><span>Plazo / estado</span><select id="rs"><option value="TODAS">Todos</option><option value="PLAZO_ABIERTO">Plazo con fecha publicada</option><option value="PLAZO_ABIERTO_ESTIMADO">Inscripción abierta · cierre estimado</option><option value="REVISAR">Plazo sin verificar</option><option value="PREVISTA">OEP sin convocatoria</option><option value="CERRADA">Plazo cerrado</option><option value="CIERRE_PROBABLE">Cierre probable (discrepancia)</option></select></label>',
  '<label><span>Zona</span><select id="rz"><option value="TODAS">Todas</option><option value="TOLEDO">Provincia de Toledo</option><option value="MADRID_SUR">Sur de Madrid</option></select></label>',
  '<label><span>Tipo</span><select id="rk"><option value="TODAS">Cualquiera</option><option value="Oposición / proceso selectivo">Oposición / proceso selectivo</option><option value="Bolsa">Bolsas de empleo</option><option value="Interinidad">Interinidad</option><option value="Sustitución">Sustitución</option><option value="Temporal">Otra contratación temporal</option><option value="Laboral fijo">Laboral fijo</option><option value="Funcionario de carrera">Funcionario de carrera</option><option value="Oferta de empleo (sin convocatoria)">OEP sin convocatoria</option></select></label>',
  '<label><span>Número de plazas</span><select id="rp"><option value="TODAS">Todas las cantidades</option><option value="UNA">Exactamente 1 plaza</option><option value="2">2 o más plazas</option><option value="3">3 o más plazas</option><option value="5">5 o más plazas</option><option value="10">10 o más plazas</option><option value="SIN_DATO">Plazas sin verificar</option></select></label>',

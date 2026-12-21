@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "21/12/2026",
+  "source": {
+    "label": "PostgreSQL 18 · recuperación a un punto en el tiempo",
+    "url": "https://www.postgresql.org/docs/18/continuous-archiving.html"
+  },
+  "additionalSources": [
+    {
+      "label": "PostgreSQL 18 · aislamiento",
+      "url": "https://www.postgresql.org/docs/18/transaction-iso.html"
+    },
+    {
+      "label": "PostgreSQL 18 · réplica y disponibilidad",
+      "url": "https://www.postgresql.org/docs/18/warm-standby.html"
+    },
+    {
+      "label": "MongoDB · atomicidad",
+      "url": "https://www.mongodb.com/docs/manual/core/write-operations-atomicity/"
+    },
+    {
+      "label": "NIST SP 800-34 Rev. 1 · copias y recuperación",
+      "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Elegir motor",
+      "articles": "Relacional / NoSQL",
+      "fact": "Prima la integridad entre entidades para expedientes. Evalúa documentos para agregados que se leen y actualizan juntos.",
+      "trap": "Ni relacional ni documental gana por defecto."
+    },
+    {
+      "title": "Arquitectura",
+      "articles": "Procesamiento",
+      "fact": "Cliente → conexión → analizador y optimizador → ejecutor → búfer y almacenamiento; el registro permite proteger los cambios.",
+      "trap": "El índice no sustituye al optimizador."
+    },
+    {
+      "title": "Concurrencia",
+      "articles": "Invariante de negocio",
+      "fact": "Protege la última plaza con actualización condicional o bloqueo y revalidación; reintenta toda la transacción si es necesario.",
+      "trap": "Leer y escribir luego sin control puede vender dos veces la plaza."
+    },
+    {
+      "title": "Réplica",
+      "articles": "Alta disponibilidad",
+      "fact": "Asíncrona: puede faltar lo no replicado; síncrona: el acuse remoto tiene coste y condiciones.",
+      "trap": "Una réplica al día no conserva estados anteriores."
+    },
+    {
+      "title": "Recuperar a un punto",
+      "articles": "PITR",
+      "fact": "Base compatible y secuencia continua del registro; restauración aislada previa a la recuperación de servicio.",
+      "trap": "Un hueco en el WAL impide llegar a puntos posteriores de esa cadena."
+    },
+    {
+      "title": "Dos objetivos",
+      "articles": "RPO / RTO",
+      "fact": "RPO limita la ventana aceptable de pérdida; RTO, la duración tolerable hasta recuperar servicio.",
+      "trap": "Tiempo de arranque del motor no equivale a servicio validado."
+    },
+    {
+      "title": "Proteger por capas",
+      "articles": "Seguridad y cifrado",
+      "fact": "Roles mínimos, canal TLS con verificación de identidad, cifrado separado de datos y copias; claves recuperables.",
+      "trap": "TLS no sustituye al mínimo privilegio ni cifra una copia en disco."
+    },
+    {
+      "title": "Administrar y demostrar",
+      "articles": "Operación",
+      "fact": "Vigila esperas, retraso de réplica, fallos de archivo, espacio y edad de copia. Ensaya y mide restauraciones.",
+      "trap": "Un indicador verde de copia no prueba que la recuperación funcione."
+    }
+  ]
+}
