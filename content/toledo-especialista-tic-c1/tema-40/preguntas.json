@@ -1,0 +1,245 @@
+{
+  "tema": 40,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T40-001",
+      "enunciado": "¿Qué categoría ocupa A03 en OWASP Top 10 web 2025?",
+      "opciones": [
+        "Fallos en la cadena de suministro de software",
+        "Inyección",
+        "Fallos de autenticación",
+        "Inventario incorrecto de APIs"
+      ],
+      "correcta": 0,
+      "justificacion": "A03 amplía el riesgo de componentes al conjunto de dependencias, construcción y distribución.",
+      "trampa": "No mezclar el mapa web con el API.",
+      "referencia": "https://top10.owasp.org/2025/0x00_2025-Introduction/",
+      "explicacionesOpciones": [
+        null,
+        "Inyección se sitúa en A05 de la edición web de 2025.",
+        "Autenticación corresponde a la categoría A07 de 2025.",
+        "Inventario de APIs pertenece a API9 de 2023."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T40-002",
+      "enunciado": "¿Qué categoría nueva incorpora OWASP web 2025 como A10?",
+      "opciones": [
+        "Gestión incorrecta de inventario de APIs",
+        "Control de acceso deficiente",
+        "Gestión incorrecta de condiciones excepcionales",
+        "Consumo de recursos sin control"
+      ],
+      "correcta": 2,
+      "justificacion": "A10 aborda excepciones, errores lógicos y decisiones inseguras ante condiciones anómalas.",
+      "trampa": "A10 de 2025 no conserva el contenido de A10 de 2021.",
+      "referencia": "https://top10.owasp.org/2025/0x00_2025-Introduction/",
+      "explicacionesOpciones": [
+        "Inventario se recoge como API9 en la lista específica de APIs.",
+        "Acceso deficiente conserva la posición A01 de la lista web.",
+        null,
+        "Consumo de recursos corresponde a API4 de 2023."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T40-003",
+      "enunciado": "En una API de citas, ¿qué comprueba API1:2023?",
+      "opciones": [
+        "Solo si la conexión está cifrada",
+        "Si la identidad tiene permiso para el registro concreto",
+        "Solo si el JSON cumple el formato",
+        "Si el servidor tiene inventario de dependencias"
+      ],
+      "correcta": 1,
+      "justificacion": "API1 exige autorización aplicada al objeto concreto, no solo autenticación.",
+      "trampa": "Distingue acceso a la API de acceso al registro.",
+      "referencia": "https://api-security.owasp.org/editions/2023/en/0x11-t10/",
+      "explicacionesOpciones": [
+        "TLS protege el canal pero no concede derechos sobre citas.",
+        null,
+        "Validar estructura no decide quién tiene derecho a un objeto.",
+        "El inventario de dependencias aborda riesgos de suministro."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T40-004",
+      "enunciado": "Un servicio devuelve campos de un expediente no permitidos al rol. ¿Qué categoría API describe mejor ese fallo?",
+      "opciones": [
+        "API4 consumo de recursos",
+        "API7 SSRF",
+        "API9 inventario",
+        "API3 autorización de propiedades"
+      ],
+      "correcta": 3,
+      "justificacion": "API3 se ocupa de los permisos sobre propiedades legibles o modificables.",
+      "trampa": "Objeto y propiedades son controles distintos.",
+      "referencia": "https://api-security.owasp.org/editions/2023/en/0x11-t10/",
+      "explicacionesOpciones": [
+        "API4 trata agotamiento o consumo de recursos, no permisos de campos.",
+        "API7 trata peticiones del servidor a destinos no autorizados.",
+        "API9 aborda versiones y endpoints sin inventario adecuado.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T40-005",
+      "enunciado": "Un rol ordinario no debe ejecutar una operación reservada a gestores. ¿Qué control API es central?",
+      "opciones": [
+        "Autorización de función en servidor (API5)",
+        "Aumentar exclusivamente el ancho de banda",
+        "Cambiar el formato de respuesta a XML",
+        "Ocultar solo el botón en la interfaz"
+      ],
+      "correcta": 0,
+      "justificacion": "API5 exige comprobación de permisos a nivel de función, con independencia de la interfaz.",
+      "trampa": "Ocultar una opción no protege la función backend.",
+      "referencia": "https://api-security.owasp.org/editions/2023/en/0x11-t10/",
+      "explicacionesOpciones": [
+        null,
+        "Más capacidad no delimita operaciones autorizadas.",
+        "El formato no distingue roles ni permisos de negocio.",
+        "La interfaz no impide por sí sola el uso de una función."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T40-006",
+      "enunciado": "¿Qué distingue API4 y API6 en la edición 2023?",
+      "opciones": [
+        "API4 se ocupa de roles y API6 de cifrado",
+        "Ambas categorías describen solo fallos criptográficos",
+        "API4 aborda consumo de recursos; API6 uso perjudicial de flujos sensibles de negocio",
+        "API6 exige eliminar todo límite de reservas"
+      ],
+      "correcta": 2,
+      "justificacion": "Los recursos técnicos y los flujos de negocio requieren controles complementarios.",
+      "trampa": "No confundir saturación del sistema con abuso del flujo legítimo.",
+      "referencia": "https://api-security.owasp.org/editions/2023/en/0x11-t10/",
+      "explicacionesOpciones": [
+        "Los roles y el cifrado son controles distintos de estos dos riesgos.",
+        "La criptografía no define consumo ni protección del flujo de citas.",
+        null,
+        "Los límites de negocio pueden ser esenciales para impedir perjuicios."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T40-007",
+      "enunciado": "¿Dónde se sitúa SSRF en las ediciones cotejadas?",
+      "opciones": [
+        "Únicamente como API9:2023",
+        "A01 web 2025 y API7:2023 como categoría propia",
+        "Como A04 en web 2025",
+        "Como API3 en 2023"
+      ],
+      "correcta": 1,
+      "justificacion": "OWASP web 2025 consolida SSRF en A01 y API 2023 mantiene API7.",
+      "trampa": "Las numeraciones de ambos catálogos no son intercambiables.",
+      "referencia": "https://top10.owasp.org/2025/0x00_2025-Introduction/",
+      "explicacionesOpciones": [
+        "API9 se refiere a inventario de versiones y endpoints.",
+        null,
+        "A04 web 2025 corresponde a defectos criptográficos.",
+        "API3 se refiere a autorización a nivel de propiedades."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T40-008",
+      "enunciado": "Se descubre una credencial de producción en código ya publicado. ¿Qué tratamiento corresponde?",
+      "opciones": [
+        "Borrar la línea y dejar la credencial activa",
+        "Cambiar únicamente el nombre de la variable",
+        "Copiar la credencial a otra rama para reutilizarla",
+        "Revocar y sustituir la credencial, evaluar alcance y usar gestión segura de secretos"
+      ],
+      "correcta": 3,
+      "justificacion": "La exposición requiere invalidación efectiva y análisis; eliminar la copia visible no revoca.",
+      "trampa": "Un valor expuesto puede persistir en historial y otras copias.",
+      "referencia": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+      "explicacionesOpciones": [
+        "Eliminar la línea no invalida copias ni credenciales activas.",
+        "Renombrar la variable no modifica el secreto comprometido.",
+        "Reutilizar credenciales expuestas y duplicarlas aumenta riesgo.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T40-009",
+      "enunciado": "¿Cuál es una estrategia adecuada para almacenar contraseñas?",
+      "opciones": [
+        "Derivación/hash de contraseña con sal individual y parámetros apropiados",
+        "Cifrado reversible para recuperar todas las contraseñas en texto",
+        "Almacenarlas en un fichero de registros de acceso",
+        "Aplicar únicamente TLS durante el registro"
+      ],
+      "correcta": 0,
+      "justificacion": "Las contraseñas se verifican con funciones de derivación seguras y sal, sin recuperar el valor original.",
+      "trampa": "TLS no protege por sí solo las credenciales almacenadas.",
+      "referencia": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "explicacionesOpciones": [
+        null,
+        "La contraseña no necesita ser recuperable para comprobarla.",
+        "Los registros no deben contener contraseñas reutilizables.",
+        "TLS protege transporte, no el almacenamiento en reposo."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T40-010",
+      "enunciado": "¿Qué versión del SSDF NIST se identifica como final a fecha del cotejo?",
+      "opciones": [
+        "v1.2 rev.1, por haber terminado el comentario del borrador",
+        "La antigua nota CSWP 13 retirada como última versión",
+        "v1.1 de SP 800-218; la 1.2 rev.1 consultada es borrador",
+        "El catálogo OWASP API 2023 sustituye SSDF"
+      ],
+      "correcta": 2,
+      "justificacion": "NIST SP 800-218 1.1 es final y su revisión consultada tiene estado de borrador.",
+      "trampa": "Periodo de comentarios cerrado no convierte un borrador en final.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "explicacionesOpciones": [
+        "El cierre de comentarios no acredita la publicación final.",
+        "CSWP 13 fue sustituida por el documento SP 800-218.",
+        null,
+        "OWASP y SSDF tienen alcances y finalidades complementarias."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T40-011",
+      "enunciado": "¿Qué medida facilita la revisión de la cadena de suministro?",
+      "opciones": [
+        "Eliminar la lista de versiones usada en cada entrega",
+        "Inventario de componentes (SBOM), procedencia y comprobación de integridad",
+        "Aceptar cualquier paquete con el nombre esperado",
+        "Usar credenciales administrativas permanentes en compilación"
+      ],
+      "correcta": 1,
+      "justificacion": "SBOM y procedencia aportan trazabilidad; verificar integridad y riesgo sigue siendo necesario.",
+      "trampa": "Inventariar no equivale por sí mismo a asegurar.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "explicacionesOpciones": [
+        "Eliminar versiones impide identificar dependencias afectadas.",
+        null,
+        "El nombre del paquete no acredita origen ni integridad.",
+        "Privilegios permanentes amplios aumentan el impacto de incidentes."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T40-012",
+      "enunciado": "¿Qué combinación describe adecuadamente pruebas de seguridad del software?",
+      "opciones": [
+        "SAST ejecuta producción; SCA reemplaza toda revisión",
+        "DAST solo inventaría licencias; SAST solo hace copias",
+        "Un único escáner sin hallazgos demuestra seguridad",
+        "SAST revisa estáticamente, DAST observa ejecución autorizada, SCA analiza componentes; añadir pruebas de permisos"
+      ],
+      "correcta": 3,
+      "justificacion": "Los métodos tienen alcances complementarios; seguridad requiere controles y verificación efectiva.",
+      "trampa": "No convertir resultado de herramienta en garantía absoluta.",
+      "referencia": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Application_Development_Cheat_Sheet.html",
+      "explicacionesOpciones": [
+        "SAST es estático y SCA no reemplaza el resto de revisiones.",
+        "DAST observa comportamiento en ejecución; SAST analiza código o artefactos.",
+        "La ausencia de hallazgos no implica ausencia de vulnerabilidades.",
+        null
+      ]
+    }
+  ]
+}

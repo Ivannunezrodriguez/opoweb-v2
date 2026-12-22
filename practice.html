@@ -10,13 +10,14 @@
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/styles.css?v=2026.11.21.1">
   <link rel="stylesheet" href="assets/practice-progress.css?v=2026.11.23.smart1">
+  <link rel="stylesheet" href="assets/study-sync.css?v=1">
 </head>
 <body>
   <header class="site-header">
     <div>
       <p class="eyebrow">OpoWeb v2 · Entrenamiento</p>
       <h1>Supuestos prácticos y simulacros</h1>
-      <p class="subtitle">Corrección final, justificación, trampa de examen e historial local por convocatoria.</p>
+      <p class="subtitle">Corrección final, justificación, trampa de examen e historial por convocatoria con sincronización opcional.</p>
     </div>
     <div class="header-actions">
       <button id="theme-toggle" class="btn secondary" type="button" aria-label="Cambiar tema visual">🌙 Oscuro</button>
@@ -29,6 +30,30 @@
     <a href="radar.html">🔎 <span class="nav-full">OpoRadar · Empleo público</span><span class="nav-short">Radar</span></a>
     <a href="plan.html">📋 <span class="nav-full">Plan de trabajo</span><span class="nav-short">Plan</span></a>
   </nav>
+  <details id="cloud-study" class="panel">
+    <summary><strong>Mi progreso</strong> <output aria-live="polite">Solo en este navegador</output></summary>
+    <p data-message role="status"></p>
+    <form method="post" action="about:blank">
+      <p>Entra una vez en cada dispositivo para reunir tus resultados, fallos, repasos y temas estudiados. Se incluirá el historial local de este perfil. Usa un perfil personal.</p>
+      <fieldset disabled>
+        <legend>Sincronización privada con Supabase</legend>
+        <label>Correo <input name="email" type="email" autocomplete="username" required></label>
+        <label>Contraseña <input name="password" type="password" autocomplete="current-password" required></label>
+        <button type="submit" class="btn">Entrar y sincronizar</button>
+      </fieldset>
+    </form>
+    <div data-account hidden>
+      <p>Guardado automático al corregir. Si pierdes conexión, vuelve a abrir esta página con internet antes de borrar los datos del navegador.</p>
+      <label><input type="checkbox" data-mail> Usar mis resultados de los últimos 7 días para personalizar el correo de estudio. Solo se consultan totales de intentos, preguntas y aciertos por convocatoria o tema.</label>
+      <p><button class="btn" type="button" data-now>Sincronizar ahora</button>
+      <button class="btn secondary" type="button" data-list>Ver copias</button>
+      <button class="btn secondary" type="button" data-out>Cerrar sesión</button></p>
+      <p>Para importar una copia de práctica, selecciona su convocatoria en Practicar. Tendrás que confirmar la sustitución. Los archivos por tema son de consulta.</p>
+      <ul></ul>
+    </div>
+  </details>
+  <script type="module" src="assets/cloud-study.js?v=4"></script>
+
   <aside class="panel" style="max-width:1100px;margin:1rem auto;padding:1rem" aria-label="Examen real de La Puebla"><strong>Examen real de La Puebla de Montalbán 2026</strong><p>Simulacro histórico completo: 50 preguntas y 5 reservas, 60 minutos y corrección con plantilla definitiva de 24/11/2026. Anulaciones oficiales 18 y 34 sustituidas por reservas 1 y 2.</p><a href="content/la-puebla/examen-real-2026.html">Abrir examen real y comprobación de respuestas</a></aside>
   <section id="official-exam-archive" class="panel" style="max-width:1100px;margin:1rem auto;padding:1rem" aria-labelledby="official-exam-archive-title">
     <h2 id="official-exam-archive-title">Hemeroteca de exámenes oficiales</h2>
@@ -66,10 +91,10 @@
   <main id="practice-app" class="layout" aria-live="polite">
     <section class="panel intro"><h2>Cargando entrenamiento…</h2></section>
   </main>
-  <footer><p>Las respuestas se corrigen contra los bancos trazables de OpoWeb. El historial se guarda solo en este dispositivo.</p></footer>
+  <footer><p>Las respuestas se corrigen contra los bancos trazables de OpoWeb. La sincronización es opcional. Puedes practicar sin cuenta.</p></footer>
   <script type="module" src="assets/exam-archive-filters.mjs?v=2026.12.12.1"></script>
   <script type="module" src="assets/practice-route.js?v=0.27.28"></script>
-  <script type="module" src="assets/practice.js?v=2026.12.16.01"></script>
+  <script type="module" src="assets/practice.js?v=2026.12.22.02"></script>
   <script type="module" src="assets/practice-review.js?v=2026.11.05.1"></script>
 </body>
 </html>

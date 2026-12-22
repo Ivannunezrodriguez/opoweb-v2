@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "21/12/2026",
+  "source": {
+    "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+    "label": "GitHub Docs · GitHub Actions"
+  },
+  "additionalSources": [
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "label": "NIST · Secure Software Development Framework (SSDF)"
+    },
+    {
+      "url": "https://developer.hashicorp.com/terraform/intro",
+      "label": "HashiCorp · Introducción a Terraform"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Integración continua",
+      "articles": "Tema 29 · preparación técnica",
+      "fact": "Integrar cambios pequeños con frecuencia y validar cada integración.",
+      "trap": "Un programador puede compilar localmente sin integrar con el resto."
+    },
+    {
+      "title": "Entrega o despliegue",
+      "articles": "Tema 29 · preparación técnica",
+      "fact": "Entrega: versión lista y promoción a producción bajo control; despliegue continuo: promoción automática si supera las condiciones.",
+      "trap": "Tener automatizado el despliegue a pruebas no demuestra despliegue continuo a producción."
+    },
+    {
+      "title": "Artefacto y caché",
+      "articles": "Tema 29 · preparación técnica",
+      "fact": "Promueve el mismo artefacto versionado; la caché acelera el proceso y puede desecharse.",
+      "trap": "El mismo commit recompilado no garantiza un binario idéntico."
+    },
+    {
+      "title": "Pruebas",
+      "articles": "Tema 29 · preparación técnica",
+      "fact": "Unitarias: piezas; integración: colaboración; humo: funciones esenciales tras desplegar.",
+      "trap": "Una comprobación de salud no equivale a una regresión completa."
+    },
+    {
+      "title": "DevSecOps",
+      "articles": "Tema 29 · preparación técnica",
+      "fact": "Integra seguridad en el diseño, compilación, revisión, publicación y operación.",
+      "trap": "Un informe al final no sustituye los controles tempranos ni la responsabilidad compartida."
+    },
+    {
+      "title": "Entornos",
+      "articles": "Tema 29 · preparación técnica",
+      "fact": "Separa permisos, configuración, credenciales y datos; valida en preproducción con datos ficticios o debidamente anonimizados.",
+      "trap": "No uses credenciales de producción para que staging sea realista."
+    },
+    {
+      "title": "Infraestructura como código",
+      "articles": "Tema 29 · preparación técnica",
+      "fact": "Versiona el estado deseado, revisa el plan y protege el estado de la herramienta.",
+      "trap": "Un plan revisado no cambia por sí solo la infraestructura."
+    },
+    {
+      "title": "Recuperación",
+      "articles": "Tema 29 · preparación técnica",
+      "fact": "Valida con señales, detén la promoción si fallan y planifica recuperación de código y datos por separado.",
+      "trap": "Volver al binario anterior no deshace migraciones."
+    }
+  ]
+}

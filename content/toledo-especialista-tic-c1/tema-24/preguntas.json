@@ -13,7 +13,13 @@
       "correcta": 0,
       "justificacion": "Selección e iteración componen el flujo sin exigir saltos arbitrarios.",
       "trampa": "Un bucle no implica recursión ni paralelismo.",
-      "referencia": "https://docs.python.org/3/tutorial/controlflow.html"
+      "referencia": "https://docs.python.org/3/tutorial/controlflow.html",
+      "explicacionesOpciones": [
+        null,
+        "La herencia múltiple combina clases base. La elección de tarifa solo necesita una condición.",
+        "Un bucle puede tramitar todos los expedientes en un único hilo, uno tras otro.",
+        "La recursión requiere que una función se invoque directa o indirectamente. Un bucle basta para repetir el trámite."
+      ]
     },
     {
       "id": "TOL-TIC-T24-002",
@@ -27,7 +33,13 @@
       "correcta": 3,
       "justificacion": "Centraliza la regla en el objeto; no depende de qué pantalla lo llama.",
       "trampa": "Validar en la interfaz no protege a otros consumidores.",
-      "referencia": "https://docs.python.org/3/tutorial/classes.html"
+      "referencia": "https://docs.python.org/3/tutorial/classes.html",
+      "explicacionesOpciones": [
+        "Con escritura pública, cualquier parte del programa podría asignar borrador sin comprobar el estado anterior.",
+        "Una copia periódica permite recuperar datos, pero deja abierta la transición inválida entre dos copias.",
+        "Una importación o una API podría saltarse las pantallas y modificar el expediente directamente.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T24-003",
@@ -41,7 +53,13 @@
       "correcta": 0,
       "justificacion": "Mismas entradas producen la misma salida, sin efectos observables externos.",
       "trampa": "Mismo resultado no basta si hay efectos externos.",
-      "referencia": "https://docs.python.org/3/howto/functional.html"
+      "referencia": "https://docs.python.org/3/howto/functional.html",
+      "explicacionesOpciones": [
+        null,
+        "Con los mismos argumentos, dos llamadas a distinta hora pueden devolver valores distintos.",
+        "Escribir en un fichero modifica algo observable fuera de la función, aunque devuelva siempre el mismo valor.",
+        "El resultado depende de una variable que puede cambiar entre llamadas con los mismos argumentos."
+      ]
     },
     {
       "id": "TOL-TIC-T24-004",
@@ -55,7 +73,13 @@
       "correcta": 1,
       "justificacion": "Una anotación documenta tipos y ayuda a herramientas; no cierra la frontera de entrada.",
       "trampa": "Validación de datos externos y análisis estático son controles distintos.",
-      "referencia": "https://docs.python.org/3/library/typing.html"
+      "referencia": "https://docs.python.org/3/library/typing.html",
+      "explicacionesOpciones": [
+        "El intérprete permite pasar un argumento de otro tipo si el código no realiza una comprobación explícita.",
+        null,
+        "Anotar una lista como list[int] no impide añadir o eliminar elementos.",
+        "Los tipos pueden ser correctos y la fórmula de cálculo equivocada. Las pruebas detectan ese tipo de fallo."
+      ]
     },
     {
       "id": "TOL-TIC-T24-005",
@@ -69,7 +93,13 @@
       "correcta": 2,
       "justificacion": "Un conjunto representa pertenencia sin duplicados sin imponer orden de llegada.",
       "trampa": "El orden de inserción no es el requisito principal.",
-      "referencia": "https://docs.python.org/3/tutorial/datastructures.html"
+      "referencia": "https://docs.python.org/3/tutorial/datastructures.html",
+      "explicacionesOpciones": [
+        "Una lista admite identificadores repetidos y exige controlar su unicidad por separado.",
+        "FIFO define qué elemento sale primero. Dos entradas pueden tener el mismo identificador.",
+        null,
+        "Buscar texto puede confundir el identificador 12 con 112. Habría que separar y validar los valores."
+      ]
     },
     {
       "id": "TOL-TIC-T24-006",
@@ -83,7 +113,13 @@
       "correcta": 1,
       "justificacion": "El manejador acotado no silencia errores ajenos a la operación prevista.",
       "trampa": "Capturar demasiado convierte bugs en falsos datos.",
-      "referencia": "https://docs.python.org/3/tutorial/errors.html"
+      "referencia": "https://docs.python.org/3/tutorial/errors.html",
+      "explicacionesOpciones": [
+        "Ocultaría también errores de programación o de lectura ajenos al formato del número.",
+        null,
+        "Repetir la conversión del mismo texto inválido produce el mismo error.",
+        "El valor cero puede ser una entrada válida. Usarlo como señal de fallo impide distinguir ambos casos."
+      ]
     },
     {
       "id": "TOL-TIC-T24-007",
@@ -97,7 +133,13 @@
       "correcta": 3,
       "justificacion": "La concurrencia cooperativa necesita puntos efectivos de cesión; async no paraleliza por sí solo.",
       "trampa": "Nombrar una función async no vuelve asíncrono el trabajo que contiene.",
-      "referencia": "https://docs.python.org/3/library/asyncio-task.html"
+      "referencia": "https://docs.python.org/3/library/asyncio-task.html",
+      "explicacionesOpciones": [
+        "Declarar una función con async no reparte su cálculo entre procesadores.",
+        "Las demás tareas siguen dependiendo del bucle de eventos. No se crea un hilo por cada tarea.",
+        "El trabajo sigue consumiendo CPU y no se suspende por el hecho de estar dentro de una corrutina.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T24-008",
@@ -111,7 +153,13 @@
       "correcta": 2,
       "justificacion": "La secuencia lectura–cálculo–escritura necesita coordinación o un diseño que elimine la competición.",
       "trampa": "Dormir un hilo no convierte la operación compuesta en indivisible.",
-      "referencia": "https://docs.python.org/3/library/threading.html"
+      "referencia": "https://docs.python.org/3/library/threading.html",
+      "explicacionesOpciones": [
+        "Una pausa puede cambiar el orden de ejecución, pero ambos trabajadores aún pueden leer el mismo valor.",
+        "El nombre no modifica qué zona de memoria comparten los trabajadores.",
+        null,
+        "Tras la segunda lectura, otro trabajador aún puede escribir antes de que se guarde el incremento."
+      ]
     },
     {
       "id": "TOL-TIC-T24-009",
@@ -125,7 +173,13 @@
       "correcta": 2,
       "justificacion": "Regla y adaptador dependen de la abstracción, y el punto de composición elige la implementación.",
       "trampa": "Inyectar una clase concreta no invierte por sí solo la dependencia.",
-      "referencia": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+      "referencia": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles",
+      "explicacionesOpciones": [
+        "Importar el SDK en el dominio aumenta su dependencia de un proveedor concreto.",
+        "La visibilidad de una credencial no cambia la dirección de la dependencia y puede exponerla.",
+        null,
+        "Un cambio de nombre mantiene el acoplamiento si el caso de uso sigue creando o invocando directamente al proveedor."
+      ]
     },
     {
       "id": "TOL-TIC-T24-010",
@@ -139,7 +193,13 @@
       "correcta": 0,
       "justificacion": "Un subtipo debe respetar el comportamiento comprometido por el contrato, no solo su firma.",
       "trampa": "Coincidir en la firma no asegura el mismo comportamiento prometido.",
-      "referencia": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+      "referencia": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles",
+      "explicacionesOpciones": [
+        null,
+        "La diferencia está en la respuesta ante una búsqueda vacía. Ninguna colección necesita modificarse.",
+        "El incumplimiento también se produce con una sola llamada y un único hilo.",
+        "Lanzar una excepción altera el resultado prometido al consumidor, sin implicar conversión entre tipos."
+      ]
     },
     {
       "id": "TOL-TIC-T24-011",
@@ -153,7 +213,13 @@
       "correcta": 1,
       "justificacion": "Estrategia encapsula algoritmos alternativos; Adaptador traduce contratos incompatibles.",
       "trampa": "Adaptar formatos no es lo mismo que cambiar la política de cálculo.",
-      "referencia": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+      "referencia": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles",
+      "explicacionesOpciones": [
+        "Un adaptador traduce interfaces incompatibles. Aquí las políticas ya ofrecen la misma interfaz.",
+        null,
+        "Un observador recibe avisos de cambios. El caso de uso necesita elegir cómo calcular la prioridad.",
+        "Un bloqueo mutuo deja operaciones esperando entre sí. No proporciona una política intercambiable."
+      ]
     },
     {
       "id": "TOL-TIC-T24-012",
@@ -167,7 +233,13 @@
       "correcta": 3,
       "justificacion": "El adaptador convierte el contrato del proveedor en el que entiende la aplicación.",
       "trampa": "Conserva el contrato del consumidor: no propagues el formato del proveedor.",
-      "referencia": "https://learn.microsoft.com/azure/architecture/patterns/anti-corruption-layer"
+      "referencia": "https://learn.microsoft.com/azure/architecture/patterns/anti-corruption-layer",
+      "explicacionesOpciones": [
+        "Elegir otra regla de tarifas cambia el algoritmo aplicado, pero deja sin traducir la interfaz del proveedor.",
+        "Compartir una variable no convierte el formato de entrada ni las llamadas del proveedor.",
+        "El decorador conserva la interfaz que envuelve. Si sigue siendo incompatible, el dominio no podrá utilizarla.",
+        null
+      ]
     }
   ]
 }

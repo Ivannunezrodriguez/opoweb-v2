@@ -1,0 +1,245 @@
+{
+  "tema": 31,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T31-001",
+      "enunciado": "¿Qué representa una rama local en Git?",
+      "opciones": [
+        "Una referencia móvil al commit de su extremo",
+        "Una copia física de todos los archivos del repositorio",
+        "Una etiqueta fija de publicación",
+        "Una lista separada sin ancestros comunes"
+      ],
+      "correcta": 0,
+      "justificacion": "La referencia avanza normalmente al añadir commits en esa rama.",
+      "trampa": "Una rama no duplica el repositorio.",
+      "referencia": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+      "explicacionesOpciones": [
+        null,
+        "Git reutiliza los objetos del historial.",
+        "Las etiquetas identifican puntos y no son ramas.",
+        "Una rama puede compartir sus ancestros con otras."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T31-002",
+      "enunciado": "Un cambio defectuoso ya fue integrado en una rama compartida. ¿Qué operación conserva el historial y registra su reversión?",
+      "opciones": [
+        "Forzar el puntero al commit anterior",
+        "Borrar la etiqueta de versión",
+        "Crear un commit con git revert",
+        "Volver a clonar el repositorio"
+      ],
+      "correcta": 2,
+      "justificacion": "Revert registra un cambio compensatorio en lugar de reescribir lo publicado.",
+      "trampa": "Revertir no restaura automáticamente el entorno persistente.",
+      "referencia": "https://git-scm.com/docs/git-revert",
+      "explicacionesOpciones": [
+        "Forzar reescribe el historial compartido.",
+        "La etiqueta no elimina los efectos del commit.",
+        null,
+        "Clonar reproduce el historial, no deshace cambios."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T31-003",
+      "enunciado": "¿Qué exige una estrategia de ramas cortas eficaz?",
+      "opciones": [
+        "Mantener una rama de integración con cambios de varios meses",
+        "Integrar cambios frecuentes, pequeños y sometidos a revisiones y pruebas",
+        "Hacer un despliegue a producción con cada guardado local",
+        "Evitar mecanismos de control para no retrasar integraciones"
+      ],
+      "correcta": 1,
+      "justificacion": "Su objetivo es reducir divergencias y recibir retroalimentación temprana.",
+      "trampa": "Integrar pronto no significa activar toda función pronto.",
+      "referencia": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+      "explicacionesOpciones": [
+        "Las ramas de larga duración acumulan divergencias.",
+        null,
+        "Un guardado local no es una integración ni un despliegue.",
+        "Las revisiones y pruebas siguen siendo compatibles con la estrategia."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T31-004",
+      "enunciado": "Si aún se corrigen versiones 2.x y 3.x, ¿cómo se mantiene ambos linajes sin mezclar funcionalidad nueva en 2.x?",
+      "opciones": [
+        "Eliminar la línea 2.x después de corregir 3.x",
+        "Fusionar toda la rama principal en 2.x",
+        "Asignar la misma etiqueta a los dos commits finales",
+        "Usar ramas de mantenimiento, portar solo la corrección necesaria y validar cada serie"
+      ],
+      "correcta": 3,
+      "justificacion": "Permite controlar qué cambios llegan a cada línea y probar su compatibilidad.",
+      "trampa": "Un traslado puntual de un commit no copia toda la rama.",
+      "referencia": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+      "explicacionesOpciones": [
+        "Eliminar la línea no da soporte a 2.x.",
+        "La fusión arrastraría cambios no deseados.",
+        "Dos entregas distintas deben identificarse de modo inequívoco.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T31-005",
+      "enunciado": "Una API pública estable pasa de 2.4.3 a una versión con una mejora compatible. ¿Qué versión corresponde a esa mejora según SemVer?",
+      "opciones": [
+        "2.4.4",
+        "2.5.0",
+        "3.0.0",
+        "2.5.3"
+      ],
+      "correcta": 1,
+      "justificacion": "Una funcionalidad compatible sube MINOR y reinicia PATCH a cero.",
+      "trampa": "Se versiona según el contrato público, no por el número de ficheros.",
+      "referencia": "https://semver.org/spec/v2.0.0.html",
+      "explicacionesOpciones": [
+        "PATCH se reserva para arreglos compatibles.",
+        null,
+        "MAJOR indica cambios incompatibles.",
+        "Al incrementar MINOR, PATCH debe volver a cero."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T31-006",
+      "enunciado": "¿Cuál es la precedencia entre 1.4.0-rc.1 y 1.4.0 según SemVer?",
+      "opciones": [
+        "Ambas tienen la misma precedencia",
+        "rc.1 tiene mayor precedencia",
+        "Depende de la fecha de compilación",
+        "1.4.0 tiene mayor precedencia que 1.4.0-rc.1"
+      ],
+      "correcta": 3,
+      "justificacion": "La prepublicación precede a la versión normal con la misma tripleta.",
+      "trampa": "El sufijo de prepublicación no equivale a metadatos de compilación.",
+      "referencia": "https://semver.org/spec/v2.0.0.html",
+      "explicacionesOpciones": [
+        "El identificador de prepublicación afecta a la precedencia.",
+        "Los candidatos no superan a la versión normal correspondiente.",
+        "La especificación no ordena versiones por fecha.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T31-007",
+      "enunciado": "¿Para qué se conserva package-lock.json junto con package.json en una aplicación npm?",
+      "opciones": [
+        "Para registrar el árbol resuelto de dependencias, incluidas las transitivas",
+        "Para guardar los tokens con acceso a los paquetes",
+        "Para sustituir cualquier revisión de dependencias",
+        "Para documentar qué entorno tiene desplegada la aplicación"
+      ],
+      "correcta": 0,
+      "justificacion": "El lockfile fija la resolución que la instalación debe reproducir bajo condiciones consistentes.",
+      "trampa": "Un conjunto reproducible no es necesariamente seguro ni idéntico entre plataformas.",
+      "referencia": "https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json",
+      "explicacionesOpciones": [
+        null,
+        "Los secretos se gestionan por separado y no deben versionarse.",
+        "Un árbol fijado aún puede contener dependencias obsoletas.",
+        "El despliegue se registra fuera de la resolución de paquetes."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T31-008",
+      "enunciado": "Una misma etiqueta de la imagen se reutiliza al detectar una errata en la release. ¿Qué procedimiento es más trazable?",
+      "opciones": [
+        "Sobrescribir y no registrar la corrección",
+        "Cambiar solo las notas y no identificar el binario nuevo",
+        "Publicar una versión nueva con artefacto identificable y registrar qué sustituye",
+        "Borrar la release anterior junto con su evidencia"
+      ],
+      "correcta": 2,
+      "justificacion": "Los consumidores pueden distinguir versiones y saber exactamente qué se probó.",
+      "trampa": "No se debe alterar el contenido de una versión ya liberada.",
+      "referencia": "https://semver.org/spec/v2.0.0.html",
+      "explicacionesOpciones": [
+        "La misma etiqueta apuntaría a contenidos distintos según el momento.",
+        "Las notas por sí solas no distinguen bytes diferentes.",
+        null,
+        "Se pierde la capacidad de reconstruir entregas pasadas."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T31-009",
+      "enunciado": "¿Qué dato prueba qué revisión del código corresponde a una release, pero no prueba por sí solo que esté en producción?",
+      "opciones": [
+        "La fecha de la nota de versión",
+        "El nombre de la rama principal",
+        "El visto bueno del revisor",
+        "El commit referenciado por la etiqueta de release"
+      ],
+      "correcta": 3,
+      "justificacion": "La etiqueta identifica una revisión; un evento verificado del entorno acredita el despliegue.",
+      "trampa": "Una publicación en Git no demuestra un despliegue.",
+      "referencia": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+      "explicacionesOpciones": [
+        "Una fecha no identifica el código inequívocamente.",
+        "La rama es un puntero móvil.",
+        "Una aprobación expresa una decisión, no la revisión servida.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T31-010",
+      "enunciado": "¿Qué combinación favorece una instalación reproducible en un proyecto npm?",
+      "opciones": [
+        "Una caché antigua y versiones flotantes",
+        "Lockfile en el repositorio, versión de herramientas controlada y npm ci en un entorno equivalente",
+        "Instalar las últimas versiones disponibles en cada entorno",
+        "Resolver dependencias con distintos gestores indistintamente"
+      ],
+      "correcta": 1,
+      "justificacion": "La resolución registrada y un entorno consistente reducen diferencias; npm ci falla si manifiesto y lockfile no concuerdan.",
+      "trampa": "Reproducir la instalación no garantiza artefactos idénticos si cambian plataforma u otras entradas.",
+      "referencia": "https://docs.npmjs.com/cli/v11/commands/npm-ci",
+      "explicacionesOpciones": [
+        "Una caché no reemplaza el control de versiones ni la resolución.",
+        null,
+        "Actualizar automáticamente cambia el árbol de dependencias.",
+        "Los gestores pueden interpretar y resolver dependencias de forma distinta."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T31-011",
+      "enunciado": "Una API estable elimina un campo documentado que usaban consumidores. ¿Qué incremento SemVer exige en la versión publicada?",
+      "opciones": [
+        "PATCH si el cambio ocupa una sola línea",
+        "MINOR si la documentación nueva es correcta",
+        "MAJOR por incompatibilidad con la API pública",
+        "Solo añadir un metadato de compilación"
+      ],
+      "correcta": 2,
+      "justificacion": "El cliente ya no recibe parte del contrato público y podría fallar.",
+      "trampa": "La extensión del diff no determina la compatibilidad.",
+      "referencia": "https://semver.org/spec/v2.0.0.html",
+      "explicacionesOpciones": [
+        "Una modificación pequeña puede ser incompatible.",
+        "Documentar el cambio no lo hace compatible.",
+        null,
+        "Los metadatos no comunican el cambio de contrato."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T31-012",
+      "enunciado": "¿Qué registro demuestra con más solidez qué se entregó a producción?",
+      "opciones": [
+        "Commit, etiqueta, identificador del artefacto, entorno, momento, resultado y evidencia observada",
+        "Solo la fecha de cierre de la rama",
+        "Solo que se generó una release",
+        "El hash del commit, sin cotejar instalación ni servicio"
+      ],
+      "correcta": 0,
+      "justificacion": "Relaciona código, artefacto y ejecución con la versión realmente observada.",
+      "trampa": "Construido, liberado y desplegado son estados distintos.",
+      "referencia": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+      "explicacionesOpciones": [
+        null,
+        "Cerrar una rama no acredita ninguna entrega.",
+        "Generar una release no prueba que el servicio la sirva.",
+        "El commit identifica el código, no la versión instalada."
+      ]
+    }
+  ]
+}

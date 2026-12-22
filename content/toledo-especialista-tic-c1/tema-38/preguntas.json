@@ -1,0 +1,245 @@
+{
+  "tema": 38,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T38-001",
+      "enunciado": "Según el artículo 13 del RD 4/2010, ¿qué infraestructura presta la red de comunicaciones de las Administraciones públicas españolas?",
+      "opciones": [
+        "La Red SARA",
+        "La cuenta personal de correo de cada empleado",
+        "La red de invitados de cada ayuntamiento",
+        "El servicio de firma de cada aplicación"
+      ],
+      "correcta": 0,
+      "justificacion": "El ENI identifica SARA como infraestructura para esa red pública administrativa.",
+      "trampa": "No confundas la infraestructura con un servicio particular accesible por ella.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a13",
+      "explicacionesOpciones": [
+        null,
+        "Una cuenta de correo no es la red interadministrativa.",
+        "Una WLAN local no proporciona la interconexión común.",
+        "La firma es una función lógica, no la infraestructura de comunicaciones."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T38-002",
+      "enunciado": "¿Qué forma de uso de la red interadministrativa establece el artículo 13 del ENI?",
+      "opciones": [
+        "Exclusiva, prohibiendo cualquier otra comunicación en todos los casos",
+        "Solo para comunicaciones que se envíen fuera de España",
+        "Preferente para la comunicación entre Administraciones, mediante sus redes o nodos de interoperabilidad",
+        "Opcional únicamente para usuarios particulares ajenos a la Administración"
+      ],
+      "correcta": 2,
+      "justificacion": "El artículo indica preferencia y conexión de redes o nodos para favorecer el intercambio.",
+      "trampa": "Preferente no equivale por sí mismo a exclusivo.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a13",
+      "explicacionesOpciones": [
+        "El precepto no establece esa exclusividad absoluta.",
+        "También contempla la comunicación entre Administraciones españolas.",
+        null,
+        "El objeto es la comunicación administrativa, no un acceso general de particulares."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T38-003",
+      "enunciado": "¿Qué establece el artículo 14 del RD 4/2010 respecto a las redes de las Administraciones?",
+      "opciones": [
+        "Asignar cada organismo cualquier dirección sin coordinación",
+        "Aplicar el plan de direccionamiento e interconexión de la Administración al conectarse",
+        "Duplicar deliberadamente prefijos para ahorrar direcciones",
+        "Utilizar el plan únicamente si existe una red inalámbrica"
+      ],
+      "correcta": 1,
+      "justificacion": "La interconexión requiere direccionamiento coordinado para evitar conflictos y mantener rutas coherentes.",
+      "trampa": "El medio de acceso no cambia la necesidad del plan.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a13",
+      "explicacionesOpciones": [
+        "El desacuerdo de prefijos puede impedir la conectividad interadministrativa.",
+        null,
+        "Los prefijos duplicados crean ambigüedad y requieren resolución.",
+        "No se trata de una norma circunscrita a WLAN."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T38-004",
+      "enunciado": "En la NTI de requisitos de conexión de 2011, ¿a través de qué figura accede a SARA un órgano usuario final?",
+      "opciones": [
+        "Una cuenta en la plataforma de firma de cualquier organismo",
+        "Un centro de datos privado sin acuerdo de conexión",
+        "Una conexión de invitados pública",
+        "La organización que ejerce las funciones de proveedor de acceso (PAS)"
+      ],
+      "correcta": 3,
+      "justificacion": "La NTI distingue al usuario final de la organización que proporciona acceso y coordina las condiciones.",
+      "trampa": "No todo organismo debe convertirse en proveedor de acceso propio.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-13173",
+      "explicacionesOpciones": [
+        "Una cuenta de servicio no establece el enlace entre redes.",
+        "Un alojamiento privado no reemplaza el procedimiento previsto.",
+        "El acceso de una organización se articula a través del proveedor competente.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T38-005",
+      "enunciado": "Según la NTI de 2011, ¿a qué PAS se asignan las Administraciones locales por regla indicada en el apartado II.3?",
+      "opciones": [
+        "Al del Estado sin atender al territorio",
+        "Al de la Comunidad Autónoma correspondiente",
+        "Al proveedor comercial que elija libremente cualquier usuario",
+        "A ninguna figura porque las entidades locales quedan fuera de SARA"
+      ],
+      "correcta": 1,
+      "justificacion": "La NTI atribuye a los PAS autonómicos las entidades locales de su ámbito territorial.",
+      "trampa": "La tecnología concreta de conexión se acuerda con el PAS, no se presupone.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-13173",
+      "explicacionesOpciones": [
+        "No es la asignación territorial que establece el apartado.",
+        null,
+        "El operador del circuito no equivale necesariamente al PAS administrativo.",
+        "La norma sí incluye a las Administraciones locales."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T38-006",
+      "enunciado": "¿Cuál es la función del Área de Conexión descrita en la NTI para un PAS?",
+      "opciones": [
+        "Eliminar controles entre las redes de organismos",
+        "Asignar permisos jurídicos a los datos ciudadanos",
+        "Conectar cada puesto final directamente sin separación lógica",
+        "Articular la interconexión con una zona intermedia y controles perimetrales y servicios básicos"
+      ],
+      "correcta": 3,
+      "justificacion": "La separación entre red interior e interadministrativa permite gobernar los flujos y los servicios comunes.",
+      "trampa": "El esquema de la norma es lógico y no una ficha de inventario actual.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-13173",
+      "explicacionesOpciones": [
+        "La zona intermedia no elimina la necesidad de controles.",
+        "La autorización de una consulta depende de su finalidad y servicio.",
+        "Una conexión se integra a través de una arquitectura controlada, no necesariamente por puesto.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T38-007",
+      "enunciado": "Una aplicación municipal ya tiene conectividad hacia SARA. ¿Qué debe entenderse antes de consultar un dato de un ciudadano en un servicio común?",
+      "opciones": [
+        "Que se necesita la habilitación procedente según servicio, finalidad y garantías aplicables",
+        "Que la conectividad permite acceder a cualquier dato",
+        "Que los datos pueden compartirse con cualquier tercero por estar en una red administrativa",
+        "Que los permisos dejan de ser necesarios si el tráfico se cifra"
+      ],
+      "correcta": 0,
+      "justificacion": "La capacidad técnica de llegar al servicio no autoriza por sí sola el tratamiento ni el acceso a la información.",
+      "trampa": "Autorización de red y autorización sobre datos son distintas.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a155",
+      "explicacionesOpciones": [
+        null,
+        "El artículo 155 de la Ley 40/2015 exige condiciones y garantías.",
+        "El acceso administrativo no transforma los datos personales en datos públicos.",
+        "El cifrado protege comunicaciones, pero no concede derechos de acceso."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T38-008",
+      "enunciado": "¿Qué ejemplo distingue un servicio común de la infraestructura SARA?",
+      "opciones": [
+        "El cable del enlace constituye el servicio de firma",
+        "SARA e @firma son el mismo sistema",
+        "@firma ofrece validación de firma, mientras SARA permite la interconexión para servicios accesibles a través de ella",
+        "El servicio de identidad elimina todas las rutas de comunicación"
+      ],
+      "correcta": 2,
+      "justificacion": "La aplicación compartida cumple una función, y la red permite llegar a destinos de interconexión autorizados.",
+      "trampa": "No confundas conectividad con disponibilidad o permisos del servicio.",
+      "referencia": "https://administracionelectronica.gob.es/ctt/redsara/infoadicional",
+      "explicacionesOpciones": [
+        "El medio físico no verifica una firma.",
+        "La red y la plataforma cumplen funciones diferentes.",
+        null,
+        "Un servicio de identidad no sustituye las rutas necesarias."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T38-009",
+      "enunciado": "En un sistema sujeto al ENS, ¿qué principio apoya la vigilancia de una red que funciona aparentemente bien?",
+      "opciones": [
+        "Esperar al siguiente incidente antes de comprobarla",
+        "Registrar todos los contenidos personales de forma indefinida",
+        "Vigilar solo después de certificar",
+        "Vigilancia continua y reevaluación periódica"
+      ],
+      "correcta": 3,
+      "justificacion": "El artículo 10 incorpora el seguimiento continuo y la reevaluación para adaptar la protección.",
+      "trampa": "La vigilancia debe ser proporcionada, no una captura indiscriminada de datos.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        "La detección temprana evita actuar únicamente de forma reactiva.",
+        "La retención se limita a lo necesario conforme a las obligaciones aplicables.",
+        "Una certificación no sustituye la operación segura posterior.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T38-010",
+      "enunciado": "¿Qué medida favorece la continuidad de un servicio municipal conectado a otra Administración?",
+      "opciones": [
+        "Usar dos circuitos que dependan necesariamente del mismo conducto y sin pruebas",
+        "Diseñar rutas y alimentación independientes según riesgo, y comprobar la conmutación y el servicio",
+        "Asumir que la red del proveedor siempre está operativa",
+        "Eliminar el inventario para evitar dependencia de equipos"
+      ],
+      "correcta": 1,
+      "justificacion": "La dependencia común y la ausencia de pruebas pueden hacer ineficaz la redundancia.",
+      "trampa": "Una alta disponibilidad de la red no garantiza por sí sola una aplicación disponible.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        "El conducto común conserva un punto de fallo.",
+        null,
+        "Las dependencias ajenas también deben monitorizarse y coordinarse.",
+        "El inventario ayuda a identificar qué servicio depende de cada componente."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T38-011",
+      "enunciado": "Una entidad local detecta que falla una consulta compartida. ¿Cómo organizar la incidencia?",
+      "opciones": [
+        "Deshabilitar todos los controles de conexión del Ayuntamiento",
+        "Asumir que todo fallo es de la infraestructura SARA",
+        "Comprobar alcance local y servicio, coordinar con su PAS y responsable del servicio y verificar recuperación",
+        "Modificar las rutas sin verificar si otros organismos resultan afectados"
+      ],
+      "correcta": 2,
+      "justificacion": "La evidencia separa fallo local, acceso interadministrativo y servicio común, y facilita escalar con el interlocutor adecuado.",
+      "trampa": "Los flujos deben volver a comprobarse después de la mitigación.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-13173",
+      "explicacionesOpciones": [
+        "Rebajar controles no identifica la causa.",
+        "También puede fallar la aplicación o una dependencia local.",
+        null,
+        "Un cambio no evaluado puede ampliar el impacto."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T38-012",
+      "enunciado": "¿Qué información debería incluir un plan de conexión y operación de una red interadministrativa?",
+      "opciones": [
+        "Servicios y flujos necesarios, direccionamiento aprobado, responsables, capacidad, seguridad, contingencia y pruebas",
+        "Solo la marca de los routers",
+        "Las contraseñas de todos los equipos en un documento público",
+        "Una lista de direcciones sin responsables ni dependencias"
+      ],
+      "correcta": 0,
+      "justificacion": "La planificación relaciona el uso con controles, operación, capacidad y recuperación verificable.",
+      "trampa": "La documentación no debe exponer secretos ni conceder permisos indiscriminados.",
+      "referencia": "https://administracionelectronica.gob.es/ctt/redsara",
+      "explicacionesOpciones": [
+        null,
+        "La marca no define cómo operar o recuperar un servicio.",
+        "Los secretos se gestionan por mecanismos restringidos, no por publicación.",
+        "La lista aislada no permite valorar impacto ni escalar incidencias."
+      ]
+    }
+  ]
+}

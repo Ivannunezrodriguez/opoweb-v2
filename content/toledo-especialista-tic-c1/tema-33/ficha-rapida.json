@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "label": "W3C · Data Catalog Vocabulary (DCAT) 3",
+    "url": "https://www.w3.org/TR/vocab-dcat-3/"
+  },
+  "additionalSources": [
+    {
+      "label": "Microsoft Learn · Linaje de datos",
+      "url": "https://learn.microsoft.com/en-us/purview/data-gov-classic-lineage-user-guide"
+    },
+    {
+      "label": "Microsoft Learn · Modelado dimensional",
+      "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-fact-tables"
+    },
+    {
+      "label": "NIST · AI Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "label": "Microsoft Learn · Lakehouse",
+      "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/lakehouse-overview"
+    },
+    {
+      "label": "Comisión Europea · Metadata Quality Assessment",
+      "url": "https://data.europa.eu/mqa/"
+    },
+    {
+      "label": "Microsoft Learn · ETL y ELT",
+      "url": "https://learn.microsoft.com/en-us/fabric/data-factory/data-factory-overview"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Gobierno y gestión",
+      "fact": "Reglas y decisiones frente a su ejecución cotidiana.",
+      "trap": "Comprar una herramienta no asigna responsabilidades.",
+      "articles": "Tema 33 · preparación técnica"
+    },
+    {
+      "title": "Calidad",
+      "fact": "Define exactitud, completitud, unicidad, consistencia y actualidad con medidas.",
+      "trap": "Un campo completo no necesariamente contiene un valor exacto.",
+      "articles": "Tema 33 · preparación técnica"
+    },
+    {
+      "title": "Catálogo y metadatos",
+      "fact": "Inventario comprensible, propietario, definición, acceso y características técnicas.",
+      "trap": "Encontrar un activo no concede permiso.",
+      "articles": "Tema 33 · preparación técnica"
+    },
+    {
+      "title": "Linaje",
+      "fact": "Conecta origen, transformaciones y destino; ayuda a investigar impacto.",
+      "trap": "Un glosario no reconstruye cómo se calculó un valor.",
+      "articles": "Tema 33 · preparación técnica"
+    },
+    {
+      "title": "Datos maestros",
+      "fact": "Entidades compartidas, identificadores, equivalencias y reglas de actualización.",
+      "trap": "Una cita es un evento, su oficina puede ser una entidad maestra.",
+      "articles": "Tema 33 · preparación técnica"
+    },
+    {
+      "title": "Almacén, lago y lakehouse",
+      "fact": "Datos analíticos modelados, almacenamiento flexible y combinación gobernada con tablas.",
+      "trap": "No todas las capas requieren los mismos accesos ni garantías.",
+      "articles": "Tema 33 · preparación técnica"
+    },
+    {
+      "title": "ETL/ELT y OLAP",
+      "fact": "La transformación cambia de orden; OLAP analiza por dimensiones.",
+      "trap": "Si cambias el grano puedes duplicar las medidas.",
+      "articles": "Tema 33 · preparación técnica"
+    },
+    {
+      "title": "Paneles e IA",
+      "fact": "Define KPI, valida la predicción y controla deriva, sesgos y supervisión.",
+      "trap": "Una predicción no demuestra causa ni sustituye una decisión.",
+      "articles": "Tema 33 · preparación técnica"
+    }
+  ]
+}

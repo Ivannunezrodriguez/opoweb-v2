@@ -1,0 +1,245 @@
+{
+  "tema": 35,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T35-001",
+      "enunciado": "¿Qué distingue el funcionamiento habitual de Ethernet conmutado dúplex completo y una red Wi‑Fi compartida?",
+      "opciones": [
+        "Ethernet dúplex completo permite enviar y recibir simultáneamente; en Wi‑Fi los equipos comparten tiempo de radio",
+        "Ethernet dúplex completo exige detectar colisiones siempre",
+        "Cada cliente Wi‑Fi dispone de toda la capacidad de su canal en exclusiva",
+        "Wi‑Fi no transporta tráfico de red local"
+      ],
+      "correcta": 0,
+      "justificacion": "La transmisión por radio usa un medio compartido y el rendimiento depende del tiempo de uso, no solo de la tasa nominal.",
+      "trampa": "Un enlace Ethernet dúplex completo no funciona como el antiguo medio compartido.",
+      "referencia": "https://docs.kernel.org/networking/bridge.html",
+      "explicacionesOpciones": [
+        null,
+        "La detección de colisiones no se emplea en Ethernet dúplex completo.",
+        "Varios equipos pueden competir por el tiempo de uso del mismo canal.",
+        "El punto de acceso integra clientes de una red local inalámbrica."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T35-002",
+      "enunciado": "¿Cómo se suelen distinguir un puerto de acceso para un puesto y un troncal entre switches?",
+      "opciones": [
+        "El puerto de acceso enruta y el troncal resuelve DNS",
+        "Ambos obligan a que todos los equipos finales envíen varias etiquetas",
+        "El de acceso suele asociar tráfico no etiquetado a una VLAN; el troncal permite transportar varias VLAN etiquetadas",
+        "El enlace troncal convierte todas las VLAN en una sola"
+      ],
+      "correcta": 2,
+      "justificacion": "El puerto clasifica tramas según configuración; el troncal conserva la separación lógica.",
+      "trampa": "Puede existir una VLAN nativa o no etiquetada según configuración; no deduzcas que todo troncal trata todas las VLAN igual.",
+      "referencia": "https://docs.kernel.org/networking/bridge.html",
+      "explicacionesOpciones": [
+        "La diferencia es de conmutación, no de routing o DNS.",
+        "Un equipo final típico en acceso no necesita varias etiquetas.",
+        null,
+        "El propósito del troncal es transportar VLAN distintas sin fusionarlas."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T35-003",
+      "enunciado": "¿Para qué se usa STP en una red con caminos redundantes de capa 2?",
+      "opciones": [
+        "Para aumentar siempre el ancho de banda de un flujo",
+        "Para mantener una topología lógica sin bucles, dejando caminos alternativos cuando proceda",
+        "Para autenticar a cada persona",
+        "Para traducir direcciones IP privadas"
+      ],
+      "correcta": 1,
+      "justificacion": "El árbol de expansión limita los caminos activos para evitar bucles de conmutación.",
+      "trampa": "Si hay un lazo físico, no debe quedar necesariamente un lazo activo.",
+      "referencia": "https://docs.kernel.org/networking/bridge.html",
+      "explicacionesOpciones": [
+        "El mecanismo gobierna topología, no agrega caudal.",
+        null,
+        "Autenticación y topología se gestionan por mecanismos distintos.",
+        "La traducción de direcciones no evita bucles Ethernet."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T35-004",
+      "enunciado": "¿Qué distingue a RSTP de STP clásico?",
+      "opciones": [
+        "Deja activos todos los enlaces redundantes sin control",
+        "Funciona solo en redes inalámbricas",
+        "Sustituye el enrutamiento entre VLAN",
+        "Busca una convergencia más rápida manteniendo una topología libre de bucles"
+      ],
+      "correcta": 3,
+      "justificacion": "Mejora cómo se reorganizan los puertos sin eliminar la función de prevención de bucles.",
+      "trampa": "Más rápido no significa sin interrupción ni convergencia instantánea.",
+      "referencia": "https://www.ieee802.org/1/pages/802.1w.html",
+      "explicacionesOpciones": [
+        "Los enlaces redundantes siguen sujetos a decisión de reenvío.",
+        "Se aplica a redes conmutadas de capa 2.",
+        "No decide rutas IP entre redes.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T35-005",
+      "enunciado": "Se agregan dos enlaces de 1 Gbit/s con LACP. ¿Qué cabe esperar de un único flujo en una distribución habitual por hash?",
+      "opciones": [
+        "Siempre 2 Gbit/s en ese flujo",
+        "Puede quedarse en un miembro de 1 Gbit/s; la capacidad agregada se aprovecha entre flujos",
+        "Todos los paquetes de cada flujo se duplican al receptor",
+        "LACP asigna dinámicamente una VLAN nueva a cada paquete"
+      ],
+      "correcta": 1,
+      "justificacion": "Mantener un flujo en un miembro contribuye al orden; otros flujos pueden usar el otro enlace.",
+      "trampa": "Caudal agregado no equivale a caudal para cualquier flujo individual.",
+      "referencia": "https://docs.kernel.org/networking/bonding.html",
+      "explicacionesOpciones": [
+        "El agregado distribuye varios flujos y no promete duplicar cada uno.",
+        null,
+        "La agregación habitual no replica cada paquete.",
+        "LACP negocia la agregación, no clasifica VLAN por paquete."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T35-006",
+      "enunciado": "El Wi‑Fi de invitados y la red de personal están en VLAN distintas. ¿Qué falta para imponer que invitados no accedan a aplicaciones internas?",
+      "opciones": [
+        "Poner a ambas redes el mismo nombre",
+        "Permitir todo el tráfico inter-VLAN de forma predeterminada",
+        "Confiar en que ningún router puede enrutar entre VLAN",
+        "Definir y verificar políticas de filtrado en los puntos de comunicación entre redes"
+      ],
+      "correcta": 3,
+      "justificacion": "La separación de capa 2 no impide que una política de capa 3 permita un acceso no deseado.",
+      "trampa": "Separar dominios de difusión no garantiza autorización.",
+      "referencia": "https://docs.kernel.org/networking/bridge.html",
+      "explicacionesOpciones": [
+        "El nombre del servicio inalámbrico no determina reglas de acceso.",
+        "Permitir por defecto no aplica la necesidad de aislamiento.",
+        "Enrutar entre VLAN es posible si existen equipos y rutas adecuados.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T35-007",
+      "enunciado": "En un acceso de red 802.1X típico, ¿qué papel cumple el switch o punto de acceso entre el terminal y el servidor de autenticación?",
+      "opciones": [
+        "Autenticador que controla el acceso al puerto y comunica la autenticación",
+        "Servidor DNS de zona",
+        "Suplicante que presenta las credenciales de la persona al terminal",
+        "Autoridad certificadora obligatoria del municipio"
+      ],
+      "correcta": 0,
+      "justificacion": "El autenticador controla el acceso y comunica los mensajes del terminal con el servidor en el esquema habitual.",
+      "trampa": "El terminal es el suplicante; el servidor y el equipo que permite acceso tienen papeles distintos.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc3748",
+      "explicacionesOpciones": [
+        null,
+        "La resolución de nombres no decide el acceso 802.1X.",
+        "Es el cliente quien actúa como suplicante.",
+        "El dispositivo no necesita emitir los certificados utilizados por las personas."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T35-008",
+      "enunciado": "¿Qué comprueba una implantación EAP‑TLS con autenticación mutua bien configurada?",
+      "opciones": [
+        "Que nunca caduquen certificados",
+        "Solo que coincida el nombre de la red Wi‑Fi",
+        "Que cliente y servidor acrediten su identidad mediante certificados válidos según la política",
+        "Que cualquier equipo de la misma VLAN tenga acceso a todos los recursos"
+      ],
+      "correcta": 2,
+      "justificacion": "La validación de certificados de cliente y servidor es parte del método, no una autorización ilimitada.",
+      "trampa": "Validar el servidor es necesario; el nombre del SSID no lo autentica.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc9190",
+      "explicacionesOpciones": [
+        "Hay que gestionar caducidad, renovación y revocación.",
+        "El SSID es una etiqueta, no una prueba de identidad.",
+        null,
+        "La autenticación no reemplaza los permisos a aplicaciones y datos."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T35-009",
+      "enunciado": "¿Qué medida facilita retirar a una persona concreta el acceso corporativo sin cambiar la clave de toda la plantilla?",
+      "opciones": [
+        "Una contraseña inalámbrica única impresa en el despacho",
+        "Una lista de nombres de equipos sin caducidad ni revisión",
+        "Ocultar el SSID",
+        "Identidades individuales y procedimiento de baja con revocación y comprobación"
+      ],
+      "correcta": 3,
+      "justificacion": "Con identidad trazable se pueden retirar permisos sin afectar a todas las personas.",
+      "trampa": "Admitir un dispositivo no autoriza necesariamente todas sus acciones.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/153/final",
+      "explicacionesOpciones": [
+        "Compartir una clave obliga a rotarla al retirar a alguien que la conoce.",
+        "Una lista sin ciclo de vida no acredita retirada eficaz.",
+        "Ocultar el nombre no revoca credenciales.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T35-010",
+      "enunciado": "¿Qué despliegue encaja mejor para Wi‑Fi corporativo administrado?",
+      "opciones": [
+        "Red abierta para todos con acceso a sistemas internos",
+        "Autenticación empresarial, validación de servidor, configuración gestionada y red de invitados separada",
+        "Una única contraseña para personal, visitantes y dispositivos de gestión",
+        "Mantener métodos obsoletos para todos sin excepciones registradas"
+      ],
+      "correcta": 1,
+      "justificacion": "La identidad individual, la configuración robusta y la separación reducen exposición y facilitan altas y bajas.",
+      "trampa": "Autenticación empresarial no sustituye los controles de aplicaciones.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/153/final",
+      "explicacionesOpciones": [
+        "No separa invitados ni exige identidad para acceder.",
+        null,
+        "Mezcla perfiles y dificulta revocar un acceso concreto.",
+        "Una compatibilidad heredada requiere evaluación y control, no una excepción general."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T35-011",
+      "enunciado": "¿Qué hacer para un dispositivo municipal que no soporta 802.1X y es temporalmente imprescindible?",
+      "opciones": [
+        "Dar acceso de red general con la misma confianza que a la plantilla",
+        "Desactivar la autenticación en toda la organización",
+        "Inventariarlo y aprobar una excepción limitada a un segmento, servicios necesarios y fecha de revisión",
+        "Colocarlo sin control en la VLAN de administración"
+      ],
+      "correcta": 2,
+      "justificacion": "La excepción debe reducir el alcance y quedar sujeta a revisión y seguimiento.",
+      "trampa": "Un identificador de dispositivo no equivale a autenticación fuerte.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/153/final",
+      "explicacionesOpciones": [
+        "No reduce el riesgo de un equipo sin autenticar.",
+        "Extiende un problema puntual a toda la red.",
+        null,
+        "Los recursos de administración necesitan mayor segregación."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T35-012",
+      "enunciado": "Un puesto gestionado deja de autenticarse después de renovar su certificado. ¿Qué comprobación defensiva procede primero?",
+      "opciones": [
+        "Revisar el motivo de rechazo, reloj, vigencia y confianza de los certificados antes de realizar cambios",
+        "Desactivar la validación del servidor en todos los clientes",
+        "Mover el puesto a administración para evitar políticas",
+        "Restablecer todos los puntos de acceso sin analizar el alcance"
+      ],
+      "correcta": 0,
+      "justificacion": "El cambio reciente acota el diagnóstico y los registros permiten confirmar la hipótesis.",
+      "trampa": "El rechazo puede ser correcto si la política de confianza no se satisface.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/153/final",
+      "explicacionesOpciones": [
+        null,
+        "Reduciría la seguridad sin confirmar causa.",
+        "Eludiría la segmentación y no diagnostica el certificado.",
+        "Afectaría a usuarios no implicados y no explica la evidencia."
+      ]
+    }
+  ]
+}

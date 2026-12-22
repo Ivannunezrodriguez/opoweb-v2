@@ -1,0 +1,245 @@
+{
+  "tema": 29,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T29-001",
+      "enunciado": "¿Qué evidencia demuestra mejor que el servicio aplica integración continua?",
+      "opciones": [
+        "Cambios pequeños integrados frecuentemente y comprobados mediante un flujo automático",
+        "Compilar en cada portátil, sin compartir rama durante un mes",
+        "Publicar automáticamente a producción una vez al trimestre",
+        "Ejecutar pruebas solo cuando aumenta el número de incidencias"
+      ],
+      "correcta": 0,
+      "justificacion": "Integra y detecta incompatibilidades con frecuencia.",
+      "trampa": "Automatizar una publicación aislada no demuestra CI.",
+      "referencia": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+      "explicacionesOpciones": [
+        null,
+        "Una compilación local no comprueba la integración con otros cambios.",
+        "Desplegar no sustituye integrar cambios pequeños y validarlos.",
+        "Un control reactivo no valida cada integración."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T29-002",
+      "enunciado": "La versión queda lista y probada; una persona autoriza su paso a producción. ¿Qué describe esto?",
+      "opciones": [
+        "Despliegue continuo a producción",
+        "Solo compilación manual",
+        "Entrega continua con aprobación de producción",
+        "Solo mantenimiento correctivo"
+      ],
+      "correcta": 2,
+      "justificacion": "La cadena deja una versión desplegable y la aprobación gobierna su promoción.",
+      "trampa": "Observa quién decide la promoción a producción, no el número de pasos automáticos.",
+      "referencia": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+      "explicacionesOpciones": [
+        "El pase a producción no ocurre automáticamente.",
+        "El caso incluye toda una cadena de validación y preparación.",
+        null,
+        "No se describe la reparación de una incidencia."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T29-003",
+      "enunciado": "¿Qué se promociona para que producción reciba lo que se probó en preproducción?",
+      "opciones": [
+        "Un nuevo binario compilado desde el mismo nombre de rama",
+        "El artefacto de la ejecución aprobada identificado por versión y huella",
+        "La caché de dependencias del último ejecutor",
+        "La etiqueta latest sin verificar a qué imagen apunta"
+      ],
+      "correcta": 1,
+      "justificacion": "La identidad verificable permite promover el mismo resultado probado.",
+      "trampa": "Misma fuente nominal no implica mismo producto.",
+      "referencia": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+      "explicacionesOpciones": [
+        "Una rama puede cambiar y una nueva compilación no garantiza identidad.",
+        null,
+        "Una caché es una optimización, no un entregable verificado.",
+        "Una etiqueta mutable no identifica de forma inequívoca el contenido."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T29-004",
+      "enunciado": "Tras desplegar, se comprueba que la portada responde y que se crea una reserva ficticia. ¿Qué tipo de comprobación es?",
+      "opciones": [
+        "Unitarias sobre una clase aislada",
+        "Regresión exhaustiva de todas las reglas",
+        "Auditoría de licencias de dependencias",
+        "Prueba de humo del servicio desplegado"
+      ],
+      "correcta": 3,
+      "justificacion": "Verifica caminos críticos del sistema ya desplegado.",
+      "trampa": "Un resultado válido no cubre todos los casos límite.",
+      "referencia": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+      "explicacionesOpciones": [
+        "El escenario atraviesa el servicio desplegado, no una unidad aislada.",
+        "Solo se recorren funciones esenciales.",
+        "La prueba verifica funcionamiento, no licencias.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T29-005",
+      "enunciado": "¿Cómo debe actuar un flujo si encuentra una dependencia vulnerable y no existe actualización inmediata?",
+      "opciones": [
+        "Aceptar automáticamente todo hallazgo durante 90 días",
+        "Evaluar alcance, bloquear según política y, si procede, aprobar una excepción con mitigación, responsable y caducidad",
+        "Eliminar el informe de la compilación",
+        "Considerar que una prueba funcional correcta elimina el riesgo"
+      ],
+      "correcta": 1,
+      "justificacion": "La decisión deja trazabilidad y no transforma la excepción en permiso indefinido.",
+      "trampa": "Una alerta no demuestra por sí sola el impacto; ignorarla tampoco lo descarta.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "explicacionesOpciones": [
+        "Una exención automática omite los criterios de riesgo.",
+        null,
+        "Ocultar el hallazgo impide vigilar su tratamiento.",
+        "Una prueba funcional no acredita ausencia de una vulnerabilidad."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T29-006",
+      "enunciado": "¿Qué configuración reduce el impacto de una ejecución rutinaria comprometida?",
+      "opciones": [
+        "Compartir un token de producción entre todos los trabajos",
+        "Mantener credenciales permanentes visibles para simplificar soporte",
+        "Dar permiso de escritura a cada trabajo por defecto",
+        "Limitar permisos por trabajo y reservar credenciales de producción para la promoción autorizada"
+      ],
+      "correcta": 3,
+      "justificacion": "El mínimo privilegio y la separación de fases reducen el alcance de cada credencial.",
+      "trampa": "Una credencial centralizada no tiene necesariamente menor alcance.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "explicacionesOpciones": [
+        "Cada fase podría operar en producción aunque no lo necesite.",
+        "Los secretos no deben exponerse en logs ni mantenerse sin control de rotación.",
+        "La compilación y las pruebas suelen necesitar menos permisos que el despliegue.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T29-007",
+      "enunciado": "Al preparar un cambio de IaC, ¿qué diferencia hay entre el plan y la aplicación?",
+      "opciones": [
+        "El plan muestra cambios previstos; la aplicación los ejecuta",
+        "El plan crea recursos y la aplicación solo los documenta",
+        "El plan sustituye el estado remoto al terminar",
+        "Ambos modifican los recursos por diseño"
+      ],
+      "correcta": 0,
+      "justificacion": "Revisar el plan permite detectar efectos antes de modificar el entorno.",
+      "trampa": "Comprobar el plan no significa que el cambio se haya aplicado.",
+      "referencia": "https://developer.hashicorp.com/terraform/intro",
+      "explicacionesOpciones": [
+        null,
+        "Se invierte la función de ambos pasos.",
+        "La lectura y comparación no equivale a reemplazar el estado.",
+        "La revisión del plan no aplica las modificaciones."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T29-008",
+      "enunciado": "Un recurso cambió manualmente y no coincide con lo declarado. ¿Qué procede primero?",
+      "opciones": [
+        "Volver a aplicar a ciegas y aceptar cualquier borrado",
+        "Eliminar el estado para que desaparezca el problema",
+        "Detectar la deriva, revisar su origen y decidir si reconciliar o formalizar el cambio",
+        "Copiar los parámetros de producción a desarrollo para que coincidan"
+      ],
+      "correcta": 2,
+      "justificacion": "La deriva describe una divergencia que se debe entender antes de actuar.",
+      "trampa": "Corregir sin revisar puede revertir un cambio urgente legítimo.",
+      "referencia": "https://developer.hashicorp.com/terraform/intro",
+      "explicacionesOpciones": [
+        "Puede causar pérdida de recursos o interrumpir servicio.",
+        "Perder el estado no elimina el cambio real.",
+        null,
+        "Los entornos pueden diferir legítimamente y copiar su configuración no resuelve la deriva."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T29-009",
+      "enunciado": "¿Qué práctica permite probar una migración sin trasladar datos personales a preproducción?",
+      "opciones": [
+        "Restaurar una copia íntegra de producción en un entorno abierto",
+        "Enmascarar solo el nombre y asumir que ya es anónima",
+        "Compartir los mismos secretos por si fallan las pruebas",
+        "Generar datos sintéticos representativos y usar credenciales propias del entorno"
+      ],
+      "correcta": 3,
+      "justificacion": "Preserva casos límite sin depender de datos reales ni compartir secretos.",
+      "trampa": "Quitar un único identificador no garantiza anonimización.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "explicacionesOpciones": [
+        "La copia mantiene todos los datos expuestos.",
+        "Otros identificadores pueden permitir reidentificación.",
+        "Compartir secretos rompe la separación y no mejora el realismo de las pruebas.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T29-010",
+      "enunciado": "Durante un despliegue gradual crecen los errores por encima del umbral previsto. ¿Qué acción inicial es más adecuada?",
+      "opciones": [
+        "Completar la promoción para que la muestra sea mayor",
+        "Pausar la ampliación, limitar el impacto y decidir recuperación según evidencias",
+        "Ignorar la métrica mientras la compilación esté verde",
+        "Cambiar el umbral en caliente para aceptar el resultado"
+      ],
+      "correcta": 1,
+      "justificacion": "El umbral operativo acordado evita extender una versión degradada.",
+      "trampa": "Una compilación exitosa no sustituye la salud en producción.",
+      "referencia": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+      "explicacionesOpciones": [
+        "Aumenta el número de usuarios expuestos antes de entender el fallo.",
+        null,
+        "Un resultado previo no invalida errores observados después.",
+        "Mover el umbral después contradice el criterio de aceptación."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T29-011",
+      "enunciado": "¿Cuál es un diseño prudente para cambiar un esquema sin impedir la vuelta al código anterior?",
+      "opciones": [
+        "Eliminar la columna antigua antes de desplegar código compatible",
+        "Confiar en que volver a la imagen anterior también revierte la base de datos",
+        "Añadir primero cambios compatibles, migrar y verificar, retirar lo antiguo más adelante",
+        "Borrar la tabla si una prueba de humo falla"
+      ],
+      "correcta": 2,
+      "justificacion": "El patrón expandir-migrar-contraer limita el acoplamiento entre código y esquema.",
+      "trampa": "El rollback del código no restaura automáticamente los datos.",
+      "referencia": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+      "explicacionesOpciones": [
+        "Rompe la versión anterior antes de verificar la nueva.",
+        "Imagen y persistencia tienen ciclos independientes.",
+        null,
+        "Una comprobación fallida no justifica destruir información."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T29-012",
+      "enunciado": "¿Qué evidencia permite vincular una versión entregada a su revisión y controles?",
+      "opciones": [
+        "Asociar commit, ejecución, artefacto inmutable, resultados y autorización de promoción",
+        "Guardar solo el mensaje de que el despliegue terminó",
+        "Conservar únicamente el directorio de caché",
+        "Deshabilitar registros para evitar que aparezcan secretos"
+      ],
+      "correcta": 0,
+      "justificacion": "Identifica origen, resultado verificable y decisión sin guardar secretos.",
+      "trampa": "Hay que filtrar secretos, no renunciar a la evidencia.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "explicacionesOpciones": [
+        null,
+        "No vincula la entrega a código, pruebas ni aprobación.",
+        "Una caché es descartable y no sustituye la trazabilidad.",
+        "Eliminar los registros dificulta investigar y no sustituye controles de secretos."
+      ]
+    }
+  ]
+}

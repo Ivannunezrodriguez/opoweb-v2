@@ -1,0 +1,245 @@
+{
+  "tema": 32,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T32-001",
+      "enunciado": "Una prueba llama a una función pura de cálculo de tasas y sustituye las dependencias externas. ¿Cuál es su nivel principal?",
+      "opciones": [
+        "Unitario",
+        "Integración",
+        "Sistema",
+        "Aceptación"
+      ],
+      "correcta": 0,
+      "justificacion": "Comprueba el comportamiento de una pieza aislada.",
+      "trampa": "El nivel depende del alcance, no del lenguaje de pruebas.",
+      "referencia": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "explicacionesOpciones": [
+        null,
+        "No ejercita dos componentes reales conectados.",
+        "No prueba el producto completo.",
+        "No demuestra conformidad desde el negocio."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T32-002",
+      "enunciado": "Se prueba un servicio real con una base de datos de pruebas para verificar una transacción. ¿Qué nivel predomina?",
+      "opciones": [
+        "Unitario",
+        "Aceptación",
+        "Integración",
+        "Rendimiento"
+      ],
+      "correcta": 2,
+      "justificacion": "Comprueba que dos componentes intercambien datos correctamente y respeten el contrato.",
+      "trampa": "La transacción puede verificarse sin incluir toda la interfaz de usuario.",
+      "referencia": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "explicacionesOpciones": [
+        "Incluye dos componentes reales, no una unidad aislada.",
+        "No valida por sí sola el flujo desde el punto de vista de negocio.",
+        null,
+        "No se especifican volumen, tiempos ni capacidad."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T32-003",
+      "enunciado": "Se comprueba el portal completamente integrado contra las especificaciones del sistema, sin emitir una decisión de aceptación de negocio. ¿Qué nivel corresponde?",
+      "opciones": [
+        "Unitario",
+        "Sistema",
+        "Integración aislada",
+        "Aceptación"
+      ],
+      "correcta": 1,
+      "justificacion": "Ejercita el sistema completo respecto de sus especificaciones.",
+      "trampa": "Recorrer la interfaz completa no convierte la prueba en aceptación.",
+      "referencia": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "explicacionesOpciones": [
+        "El alcance abarca el sistema, no una unidad.",
+        null,
+        "No se limita al contrato entre dos piezas.",
+        "El caso excluye la decisión de conformidad del negocio."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T32-004",
+      "enunciado": "El área de atención ciudadana comprueba criterios acordados antes de autorizar que el portal entre en servicio. ¿Qué prueba es?",
+      "opciones": [
+        "Unitarias",
+        "Análisis estático",
+        "Integración aislada",
+        "Aceptación"
+      ],
+      "correcta": 3,
+      "justificacion": "Verifica que se satisfacen condiciones de negocio antes de aceptar.",
+      "trampa": "La autoridad que acepta no sustituye la evidencia medible.",
+      "referencia": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "explicacionesOpciones": [
+        "No inspecciona piezas aisladas.",
+        "Se ejecutan flujos, no se limita a revisar sin ejecución.",
+        "El objeto es la idoneidad operativa, no solo el intercambio entre módulos.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T32-005",
+      "enunciado": "¿Cuál es un ejemplo de análisis estático?",
+      "opciones": [
+        "Medir latencia bajo carga",
+        "Inspeccionar código sin ejecutar la aplicación con reglas de calidad",
+        "Observar memoria durante una prueba",
+        "Ejecutar casos de usuario con Firefox"
+      ],
+      "correcta": 1,
+      "justificacion": "Las reglas examinan el código sin ejecutar el programa analizado.",
+      "trampa": "Ejecutar el analizador no significa ejecutar la aplicación que analiza.",
+      "referencia": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "explicacionesOpciones": [
+        "Mide un comportamiento en ejecución.",
+        null,
+        "La memoria se observa durante la ejecución.",
+        "El navegador ejecuta la aplicación."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T32-006",
+      "enunciado": "Un módulo tiene 100 % de cobertura de sentencias. ¿Qué se puede afirmar?",
+      "opciones": [
+        "No contiene fallos",
+        "Se ejercitó cualquier condición de entrada",
+        "Tiene necesariamente 100 % de cobertura de ramas",
+        "Se ejecutaron todas las sentencias instrumentadas, no necesariamente todas las decisiones"
+      ],
+      "correcta": 3,
+      "justificacion": "Cada cobertura corresponde a un objeto medido y no demuestra ausencia de errores.",
+      "trampa": "Una sentencia puede ejecutarse aunque una rama nunca se tome.",
+      "referencia": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "explicacionesOpciones": [
+        "Un test puede ejecutar código sin comprobar bien su resultado.",
+        "El espacio de entradas va mucho más allá de las sentencias.",
+        "Por ejemplo, puede no haberse recorrido el resultado falso de un condicional sin else.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T32-007",
+      "enunciado": "¿Qué criterio sirve para una prueba de rendimiento verificable?",
+      "opciones": [
+        "p95 ≤ 1,5 s con 150 sesiones concurrentes, datos y ventana definidos",
+        "La web debe responder rápido",
+        "El tiempo mínimo observado será menos de un segundo",
+        "Se ejecutarán tantos hilos como permita el portátil"
+      ],
+      "correcta": 0,
+      "justificacion": "Define carga y métrica y permite repetir una verificación comparable.",
+      "trampa": "Una prueba representativa incluye carga, datos y condiciones declaradas.",
+      "referencia": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "explicacionesOpciones": [
+        null,
+        "No fija umbral ni escenario.",
+        "El mínimo oculta la cola de latencia y la carga no está definida.",
+        "No establece carga objetivo ni criterio de éxito."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T32-008",
+      "enunciado": "¿Cómo se verifica mejor el uso con teclado de un formulario?",
+      "opciones": [
+        "Automatizar capturas de escritorio",
+        "Comprobar el color del foco sin navegar",
+        "Recorrer y activar controles con teclado, comprobar foco y que se puede salir de componentes",
+        "Verificar solo que se dibuja un icono de ayuda"
+      ],
+      "correcta": 2,
+      "justificacion": "Valida operabilidad, foco y ausencia de trampas desde el punto de vista del usuario.",
+      "trampa": "Una comprobación automática ayuda, pero no sustituye el recorrido manual.",
+      "referencia": "https://www.w3.org/TR/2023/REC-WCAG22-20231005/",
+      "explicacionesOpciones": [
+        "Una captura no demuestra que los controles sean operables.",
+        "Foco visible no basta si no puede seguir avanzando.",
+        null,
+        "El icono no confirma que se pueda operar ni abandonar el formulario."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T32-009",
+      "enunciado": "En un formulario ordinario vertical, ¿qué afirmación describe mejor la comprobación de reflujo de WCAG 2.2?",
+      "opciones": [
+        "Basta comprobar el ancho a 1920 píxeles",
+        "Ocultar controles en pantallas pequeñas acredita conformidad",
+        "Siempre hace falta desplazamiento en ambos ejes",
+        "A un ancho equivalente a 320 píxeles CSS, verificar que no se pierde información ni funcionalidad ni se exige desplazamiento en dos dimensiones, salvo excepciones"
+      ],
+      "correcta": 3,
+      "justificacion": "El criterio 1.4.10 se refiere a reflujo sin pérdida y contempla excepciones para contenido que necesita diseño bidimensional.",
+      "trampa": "320 píxeles CSS no significa 320 píxeles físicos invariablemente.",
+      "referencia": "https://www.w3.org/TR/2023/REC-WCAG22-20231005/",
+      "explicacionesOpciones": [
+        "Una vista ancha no prueba reflujo.",
+        "Ocultar funcionalidad incumple la condición del criterio.",
+        "El caso normal exige evitarlo; las excepciones no se aplican indiscriminadamente.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T32-010",
+      "enunciado": "¿Qué diseño defensivo verifica que una cuenta ordinaria no pueda consultar trámites ajenos?",
+      "opciones": [
+        "Comprobar solo que el enlace no aparece en pantalla",
+        "Usar cuentas de prueba y datos sintéticos, verificar autorización del servidor y una denegación sin datos",
+        "Considerar que HTTPS demuestra autorización correcta",
+        "Usar datos reales de producción sin aprobación"
+      ],
+      "correcta": 1,
+      "justificacion": "Un control útil observa la decisión en servidor y el resultado que recibe la cuenta sin permiso.",
+      "trampa": "Autenticación y autorización son controles distintos.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "explicacionesOpciones": [
+        "Ocultar un elemento visual no prueba la autorización.",
+        null,
+        "Cifrar el canal no decide quién tiene acceso al registro.",
+        "Datos sintéticos permiten probar el control sin exponer expedientes reales."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T32-011",
+      "enunciado": "¿Cómo reduce falsos positivos una suite automática de integración?",
+      "opciones": [
+        "Repetir todo hasta que aparezca verde",
+        "Depender de un orden implícito de casos",
+        "Aislar estado, fijar datos y reloj cuando importe y registrar fallos no deterministas",
+        "Eliminar aserciones cuyo resultado no sea estable"
+      ],
+      "correcta": 2,
+      "justificacion": "La reproducibilidad facilita distinguir regresiones del ruido de la prueba.",
+      "trampa": "Un reintento no corrige por sí mismo la causa de la inestabilidad.",
+      "referencia": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "explicacionesOpciones": [
+        "Enmascara casos que fallan de forma intermitente.",
+        "Introduce acoplamiento oculto.",
+        null,
+        "La estabilidad no debe lograrse renunciando a comprobar condiciones relevantes."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T32-012",
+      "enunciado": "¿Cuál es un criterio de aceptación verificable para la solicitud de cita?",
+      "opciones": [
+        "Dada una franja libre, al confirmar una solicitud válida se crea una sola reserva y se muestra su identificador",
+        "La sede será fácil de usar",
+        "La aplicación se hará en JavaScript",
+        "El equipo hará todas las pruebas posibles"
+      ],
+      "correcta": 0,
+      "justificacion": "Define condiciones iniciales, acción y resultados observables.",
+      "trampa": "Una decisión de implementación no describe por sí sola el resultado del usuario.",
+      "referencia": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "explicacionesOpciones": [
+        null,
+        "La expresión no fija un comportamiento verificable.",
+        "El lenguaje no determina el comportamiento aceptado.",
+        "Prometer pruebas no define los resultados exigidos."
+      ]
+    }
+  ]
+}

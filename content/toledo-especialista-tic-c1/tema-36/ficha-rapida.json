@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "label": "IETF · Arquitectura SNMP (RFC 3411)",
+    "url": "https://www.rfc-editor.org/rfc/rfc3411"
+  },
+  "additionalSources": [
+    {
+      "label": "IETF · Modelo de seguridad USM (RFC 3414)",
+      "url": "https://www.rfc-editor.org/rfc/rfc3414"
+    },
+    {
+      "label": "IETF · Syslog (RFC 5424)",
+      "url": "https://www.rfc-editor.org/rfc/rfc5424"
+    },
+    {
+      "label": "IETF · IPFIX (RFC 7011)",
+      "url": "https://www.rfc-editor.org/rfc/rfc7011"
+    },
+    {
+      "label": "IETF · Interfaces Group MIB (RFC 2863)",
+      "url": "https://www.rfc-editor.org/rfc/rfc2863"
+    },
+    {
+      "label": "Google SRE · Monitorización",
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+    },
+    {
+      "label": "IETF · Marco de telemetría de redes (RFC 9232)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9232"
+    }
+  ],
+  "cards": [
+    {
+      "title": "SNMP",
+      "fact": "Gestor, agente, objetos MIB y sus identificadores; sondeo y notificaciones.",
+      "trap": "Leer no implica modificar el equipo.",
+      "articles": "Tema 36 · preparación técnica"
+    },
+    {
+      "title": "Seguridad SNMPv3",
+      "fact": "authPriv combina autenticación y privacidad; acceso mínimo y credenciales gestionadas.",
+      "trap": "SNMPv3 por sí solo no garantiza cifrado.",
+      "articles": "Tema 36 · preparación técnica"
+    },
+    {
+      "title": "Syslog",
+      "fact": "Registros de eventos; severidad y categoría de origen. Sincronizar y correlacionar.",
+      "trap": "Una alerta no demuestra por sí sola la causa.",
+      "articles": "Tema 36 · preparación técnica"
+    },
+    {
+      "title": "NetFlow/IPFIX",
+      "fact": "Información de flujos y plantillas; puede estar agregada o muestreada.",
+      "trap": "No equivale a conservar todas las cargas útiles.",
+      "articles": "Tema 36 · preparación técnica"
+    },
+    {
+      "title": "Telemetría",
+      "fact": "Envío de medidas con granularidad y frecuencia definidas.",
+      "trap": "Más frecuencia no es garantía de mejor observabilidad ni ausencia de pérdidas.",
+      "articles": "Tema 36 · preparación técnica"
+    },
+    {
+      "title": "Utilización",
+      "fact": "Delta de octetos × 8 / segundos / capacidad en bit/s.",
+      "trap": "Considera reinicios, discontinuidad y dirección del enlace.",
+      "articles": "Tema 36 · preparación técnica"
+    },
+    {
+      "title": "Disponibilidad y capacidad",
+      "fact": "Mide servicio, rendimiento, latencia, pérdidas y saturación por ventana.",
+      "trap": "Un promedio bajo puede ocultar picos frecuentes.",
+      "articles": "Tema 36 · preparación técnica"
+    },
+    {
+      "title": "Alertas e inventario",
+      "fact": "Agrupar síntomas por impacto y dependencia, registrar responsable y verificar recuperación.",
+      "trap": "Reiniciar o silenciar avisos no prueba servicio restaurado.",
+      "articles": "Tema 36 · preparación técnica"
+    }
+  ]
+}

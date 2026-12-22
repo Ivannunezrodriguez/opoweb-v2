@@ -1,3 +1,4 @@
+import {enableFeedback, endFeedback} from './study-feedback.js?v=1';
 import {madridDay,dailySnapshot,readDailyStorage,saveDailyStorage} from './study-daily.js?v=2026.11.24.daily2';
 import {extractQuickConcepts} from './study-quick-recap.js?v=2026.11.21.1';
 const app = document.querySelector('#app');
@@ -470,19 +471,22 @@ function normaliseQuestions(payload) {
     text: item.pregunta || item.enunciado,
     options: item.opciones || [],
     correct: Number(item.correcta ?? item.respuestaCorrecta),
-    explanation: item.justificacion || '',
+    explanation: item.justificacion || item.explicacion || '',
+    explicacionesOpciones: item.explicacionesOpciones,
     trap: item.trampa ?? item.trampaExamen ?? '',
     reference: item.referencia || ''
   }));
 }
 
 function renderTest(theme, questions) {
-  return `<section id="theme-test" class="panel"><h2>Test del Tema ${theme.numero}</h2><p class="search-count">${questions.length} preguntas. Responde y corrige al final.</p><form id="test-form">${questions.map((question, qIndex) => `<fieldset class="question-card"><legend><strong>${qIndex + 1}. ${escapeHtml(question.text)}</strong></legend>${question.options.map((option, oIndex) => `<label class="answer-option"><input type="radio" name="q-${qIndex}" value="${oIndex}"><span>${escapeHtml(option)}</span></label>`).join('')}<div class="answer-feedback" id="feedback-${qIndex}" hidden></div></fieldset>`).join('')}<button class="btn" type="submit">Corregir test</button></form></section>`;
+  return `<section id="theme-test" class="panel"><h2>Test del Tema ${theme.numero}</h2><p class="search-count">${questions.length} preguntas. Comprueba cada respuesta para ver la explicación y fijar tu elección, o corrige todo al final.</p><form id="test-form">${questions.map((question, qIndex) => `<fieldset class="question-card"><legend><strong>${qIndex + 1}. ${escapeHtml(question.text)}</strong></legend>${question.options.map((option, oIndex) => `<label class="answer-option"><input type="radio" name="q-${qIndex}" value="${oIndex}"><span>${escapeHtml(option)}</span></label>`).join('')}<div class="answer-feedback" id="feedback-${qIndex}" hidden></div></fieldset>`).join('')}<button class="btn" type="submit">Corregir test</button></form></section>`;
 }
 
 function activateTest(questions) {
+  enableFeedback(document.querySelector('#test-form'), questions);
   document.querySelector('#test-form')?.addEventListener('submit', event => {
     event.preventDefault();
+    endFeedback(event.currentTarget);
     const answers = new FormData(event.currentTarget);
     let correctCount = 0;
     let wrongCount = 0;
@@ -544,10 +548,10 @@ async function loadManualDocument(theme, rawFile) {
 const QUICK_FICHA_HOSTS = new Set([
   'www.boe.es', 'boe.es', 'eur-lex.europa.eu',
   'bop.diputoledo.es', 'www.diputoledo.es', 'diputoledo.es',
-  'support.microsoft.com', 'www.rfc-editor.org', 'spec.openapis.org', 'openid.net', 'cpre.ireb.org', 'scrumguides.org', 'kanbanguides.org', 'learn.microsoft.com', 'www.w3.org', 'www.typescriptlang.org', 'web.dev', 'react.dev',
+  'support.microsoft.com', 'www.rfc-editor.org', 'spec.openapis.org', 'openid.net', 'cpre.ireb.org', 'scrumguides.org', 'kanbanguides.org', 'docs.github.com', 'developer.hashicorp.com', 'ieeecs-media.computer.org', 'opentelemetry.io', 'sre.google', 'git-scm.com', 'semver.org', 'www.istqb.org', 'docs.kernel.org', 'www.juniper.net', 'www.ieee802.org', 'administracionelectronica.gob.es', 'www.itu.int', 'www.iana.org', 'www.nist.gov', 'data.europa.eu', 'docs.npmjs.com', 'learn.microsoft.com', 'www.w3.org', 'www.typescriptlang.org', 'web.dev', 'react.dev',
   'help.libreoffice.org', 'books.libreoffice.org',
   'www.novell.com', 'novell.com', 'www.usb.org', 'usb.org',
-  'www.intel.com', 'intel.com', 'nvmexpress.org', 'www.nvmexpress.org', 'www.postgresql.org', 'www.sqlite.org', 'openstax.org', 'www.omg.org', 'swehb.nasa.gov', 'www.mongodb.com', 'csrc.nist.gov', 'docs.python.org'
+  'www.intel.com', 'intel.com', 'nvmexpress.org', 'www.nvmexpress.org', 'www.postgresql.org', 'www.sqlite.org', 'openstax.org', 'www.omg.org', 'swehb.nasa.gov', 'www.mongodb.com', 'csrc.nist.gov', 'top10.owasp.org', 'api-security.owasp.org', 'cheatsheetseries.owasp.org', 'www.cisa.gov', 'cisagov.github.io', 'docs.python.org'
 ]);
 function validQuickFichaSource(source) {
   if (!source || typeof source.label !== 'string' || !source.label.trim()) return false;
@@ -662,7 +666,7 @@ async function loadQuestions(theme) {
 function openTheme(theme, { push = true } = {}) {
   const url = `#${activeCall.id}/tema-${theme.numero}`;
   if (push) history.pushState({ view: 'theme', callId: activeCall.id, theme: theme.numero }, '', url);
-  const ticExercises = {21:'continuidad y recuperación', 22:'SQL', 23:'modelado y trazabilidad', 24:'programación y diseño', 25:'arquitectura y resiliencia', 26:'reserva web accesible', 27:'integración de inscripciones', 28:'requisitos y flujo'};
+  const ticExercises = {21:'continuidad y recuperación', 22:'SQL', 23:'modelado y trazabilidad', 24:'programación y diseño', 25:'arquitectura y resiliencia', 26:'reserva web accesible', 27:'integración de inscripciones', 28:'requisitos y flujo', 29:'entrega segura de reservas', 30:'continuidad de cita previa', 31:'release de sede municipal', 32:'calidad del portal de citas', 33:'panel municipal de citas', 34:'conectividad entre sedes', 35:'LAN de biblioteca municipal', 36:'monitorización de red municipal', 37:'diagnóstico por capas', 38:'interconexión administrativa municipal', 39:'seguridad defensiva municipal', 40:'desarrollo seguro de citas municipales'};
   const exerciseLabel = activeCall.id === 'toledo-especialista-tic-c1-2026' ? ticExercises[theme.numero] : null;
   const exerciseLink = exerciseLabel
     ? '<a class="btn secondary" href="content/toledo-especialista-tic-c1/tema-'+theme.numero+'/supuesto.html">Resolver supuesto de '+exerciseLabel+'</a>' : '';

@@ -1,0 +1,13 @@
+#cloud-study{box-sizing:border-box;width:min(94%,70rem);margin:.85rem auto;padding:.85rem 1rem;overflow-wrap:anywhere}
+#cloud-study summary{cursor:pointer;line-height:1.55}
+#cloud-study output{pointer-events:none;display:inline-block;margin-inline-start:.55rem;font-size:.9rem;font-weight:500}
+#cloud-study [hidden],#cloud-study [data-message]:empty{display:none}
+#cloud-study [data-message]{font-weight:600}
+#cloud-study fieldset{display:flex;align-items:end;gap:.8rem;flex-wrap:wrap;border:0;padding:0;margin:0;min-width:0}
+#cloud-study legend{padding:0 0 .6rem;font-weight:bold}
+#cloud-study fieldset label{display:grid;gap:.3rem;flex:1 1 13rem;min-width:0}
+#cloud-study fieldset input{box-sizing:border-box;width:100%;padding:.7rem;border:1px solid currentColor;background:transparent;color:inherit;font:inherit;border-radius:.5rem}
+#cloud-study .btn{margin:.25rem .25rem .25rem 0}
+#cloud-study li{margin:.5rem 0}
+#cloud-study [data-mail]{width:1.1rem;height:1.1rem;vertical-align:middle}
+@media print{#cloud-study{display:none}}

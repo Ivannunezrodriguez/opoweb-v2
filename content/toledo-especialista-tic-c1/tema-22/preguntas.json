@@ -13,7 +13,13 @@
       "correcta": 2,
       "justificacion": "La tabla intermedia representa las dos relaciones 1:N y la PK evita repetir un par.",
       "trampa": "Una FK no exige unicidad de la relación de origen.",
-      "referencia": "https://www.postgresql.org/docs/19/ddl-constraints.html"
+      "referencia": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+      "explicacionesOpciones": [
+        "El texto no impone integridad entre tablas.",
+        "Una FK única impide compartir la etiqueta entre unidades.",
+        null,
+        "Sin una clave o restricción única se puede repetir el par."
+      ]
     },
     {
       "id": "TOL-TIC-T22-002",
@@ -27,7 +33,13 @@
       "correcta": 1,
       "justificacion": "El atributo no primo depende de una parte propia de la única clave candidata.",
       "trampa": "Una PK válida no prueba que la relación esté normalizada.",
-      "referencia": "https://openstax.org/books/introduction-computer-science/pages/8-3-relational-database-management-systems"
+      "referencia": "https://openstax.org/books/introduction-computer-science/pages/8-3-relational-database-management-systems",
+      "explicacionesOpciones": [
+        "Ya hay una dependencia parcial que incumple una forma anterior.",
+        null,
+        "La dependencia indicada no implica una referencia huérfana.",
+        "Declarar la clave no elimina dependencias parciales."
+      ]
     },
     {
       "id": "TOL-TIC-T22-003",
@@ -41,7 +53,13 @@
       "correcta": 0,
       "justificacion": "La condición en ON no elimina las unidades de la izquierda que no tienen coincidencias.",
       "trampa": "WHERE sobre el lado derecho elimina filas cuyo predicado evalúa a desconocido.",
-      "referencia": "https://www.postgresql.org/docs/19/queries-table-expressions.html"
+      "referencia": "https://www.postgresql.org/docs/19/queries-table-expressions.html",
+      "explicacionesOpciones": [
+        null,
+        "El filtro descarta las filas sin coincidencia porque el estado es nulo.",
+        "Ordenar no filtra por estado.",
+        "Sin relacionar expedientes no puedes determinar cuáles están abiertos."
+      ]
     },
     {
       "id": "TOL-TIC-T22-004",
@@ -55,7 +73,13 @@
       "correcta": 3,
       "justificacion": "Para unidades sin coincidencia, e.id es NULL en la fila externa y COUNT(e.id) la ignora.",
       "trampa": "COUNT(*) cuenta la fila extendida.",
-      "referencia": "https://www.postgresql.org/docs/19/queries-table-expressions.html"
+      "referencia": "https://www.postgresql.org/docs/19/queries-table-expressions.html",
+      "explicacionesOpciones": [
+        "Cuenta también la fila generada por la unión externa.",
+        "El literal 1 nunca es nulo y se cuenta.",
+        "La fila sin coincidencia aporta 1 a la suma.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T22-005",
@@ -69,7 +93,13 @@
       "correcta": 1,
       "justificacion": "CALL ejecuta un procedimiento; SELECT puede usar funciones, no sustituye a CALL.",
       "trampa": "No todos los gestores usan la misma sintaxis para rutinas.",
-      "referencia": "https://www.postgresql.org/docs/19/sql-createprocedure.html"
+      "referencia": "https://www.postgresql.org/docs/19/sql-createprocedure.html",
+      "explicacionesOpciones": [
+        "Marca un punto de recuperación dentro de la transacción.",
+        null,
+        "Sirve para medir la ejecución de sentencias compatibles.",
+        "DISTINCT elimina duplicados del resultado de una consulta."
+      ]
     },
     {
       "id": "TOL-TIC-T22-006",
@@ -83,7 +113,13 @@
       "correcta": 2,
       "justificacion": "El retroceso parcial revierte B; el COMMIT posterior confirma A.",
       "trampa": "SAVEPOINT no realiza un COMMIT intermedio.",
-      "referencia": "https://www.postgresql.org/docs/19/sql-savepoint.html"
+      "referencia": "https://www.postgresql.org/docs/19/sql-savepoint.html",
+      "explicacionesOpciones": [
+        "El cambio B se deshace al volver al punto s.",
+        "El retroceso parcial conserva los cambios anteriores a s.",
+        null,
+        "B es precisamente el cambio posterior a s que se revierte."
+      ]
     },
     {
       "id": "TOL-TIC-T22-007",
@@ -97,7 +133,13 @@
       "correcta": 0,
       "justificacion": "Una FK mantiene la integridad referencial entre filas.",
       "trampa": "Un valor por defecto puede infringir la FK.",
-      "referencia": "https://www.postgresql.org/docs/19/sql-savepoint.html"
+      "referencia": "https://www.postgresql.org/docs/19/sql-savepoint.html",
+      "explicacionesOpciones": [
+        null,
+        "Solo establece el orden del resultado.",
+        "Validar el estado no acredita que exista la unidad.",
+        "Un valor predeterminado no garantiza una referencia válida."
+      ]
     },
     {
       "id": "TOL-TIC-T22-008",
@@ -111,7 +153,13 @@
       "correcta": 3,
       "justificacion": "Las cifras reales proceden de una ejecución; en escrituras puede haber efectos.",
       "trampa": "Para empezar sin ejecutar la consulta usa EXPLAIN sin ANALYZE.",
-      "referencia": "https://www.postgresql.org/docs/19/using-explain.html"
+      "referencia": "https://www.postgresql.org/docs/19/using-explain.html",
+      "explicacionesOpciones": [
+        "ANALYZE hace que se ejecute la sentencia.",
+        "Puede medir también un recorrido secuencial.",
+        "Además del análisis sintáctico se planifica y ejecuta la sentencia.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T22-009",
@@ -125,7 +173,13 @@
       "correcta": 0,
       "justificacion": "Estadísticas, selectividad y coste esperado de acceso y alternativas guían el plan.",
       "trampa": "No todos los filtros ni volúmenes se benefician del mismo índice.",
-      "referencia": "https://www.postgresql.org/docs/19/using-explain.html"
+      "referencia": "https://www.postgresql.org/docs/19/using-explain.html",
+      "explicacionesOpciones": [
+        null,
+        "El optimizador puede preferir un recorrido secuencial.",
+        "El tamaño influye en el coste, pero una tabla vacía no obliga al uso del índice.",
+        "La elección del plan no depende de que el nombre sea una palabra reservada."
+      ]
     },
     {
       "id": "TOL-TIC-T22-010",
@@ -139,7 +193,13 @@
       "correcta": 2,
       "justificacion": "La cuenta limitada no hereda permisos que la aplicación no usa. Los parámetros separan valores de la consulta.",
       "trampa": "TLS protege transporte, no sustituye privilegios ni parámetros.",
-      "referencia": "https://www.postgresql.org/docs/19/sql-grant.html"
+      "referencia": "https://www.postgresql.org/docs/19/sql-grant.html",
+      "explicacionesOpciones": [
+        "Sobran permisos para modificar y eliminar datos.",
+        "Ocultar botones no limita los permisos de la conexión.",
+        null,
+        "TLS protege el transporte y no justifica permisos de escritura."
+      ]
     },
     {
       "id": "TOL-TIC-T22-011",
@@ -153,7 +213,13 @@
       "correcta": 3,
       "justificacion": "SQLite documenta cómo activar las restricciones por conexión; además conviene comprobar su efecto.",
       "trampa": "Que CREATE TABLE acepte la definición no demuestra que la restricción esté aplicándose.",
-      "referencia": "https://www.sqlite.org/foreignkeys.html"
+      "referencia": "https://www.sqlite.org/foreignkeys.html",
+      "explicacionesOpciones": [
+        "SELECT 1 solo demuestra que se puede ejecutar una consulta básica.",
+        "El nombre del archivo no determina si se aplican las restricciones.",
+        "Ver columnas no prueba que se rechacen referencias inexistentes.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T22-012",
@@ -167,7 +233,13 @@
       "correcta": 1,
       "justificacion": "IS NULL prueba explícitamente la ausencia; la comparación ordinaria con NULL da desconocido.",
       "trampa": "NULL no es una cadena vacía ni un cero.",
-      "referencia": "https://www.postgresql.org/docs/19/queries-table-expressions.html"
+      "referencia": "https://www.postgresql.org/docs/19/queries-table-expressions.html",
+      "explicacionesOpciones": [
+        "La igualdad con NULL produce un resultado desconocido.",
+        null,
+        "La desigualdad con NULL también produce un resultado desconocido.",
+        "IN compara por igualdad y no identifica los nulos de esta manera."
+      ]
     }
   ]
 }

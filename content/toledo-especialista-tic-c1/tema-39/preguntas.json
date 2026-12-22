@@ -1,0 +1,245 @@
+{
+  "tema": 39,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T39-001",
+      "enunciado": "¿Qué medida complementa la separación de VLAN de invitados y gestión técnica?",
+      "opciones": [
+        "Política explícita intersegmentos de mínimo privilegio",
+        "Permitir todos los flujos entre las VLAN",
+        "Asignar el mismo DNS sin revisar permisos",
+        "Aumentar exclusivamente el ancho de banda"
+      ],
+      "correcta": 0,
+      "justificacion": "Controlar el tránsito entre zonas limita alcance y exposición.",
+      "trampa": "Separar dominios de capa 2 no define el acceso de capa 3.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+      "explicacionesOpciones": [
+        null,
+        "Permitir todo elimina el control efectivo entre zonas.",
+        "Un DNS común no restringe flujos autorizados.",
+        "Más capacidad no impone una política de seguridad."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T39-002",
+      "enunciado": "¿Qué caracteriza a un cortafuegos con estado?",
+      "opciones": [
+        "Cifra automáticamente todos los archivos del servidor",
+        "Solo registra la dirección física del equipo",
+        "Considera el contexto de las conexiones al decidir el tránsito",
+        "Sustituye el control de permisos de cada aplicación"
+      ],
+      "correcta": 2,
+      "justificacion": "El filtrado con estado usa el seguimiento de conexiones además de la política.",
+      "trampa": "Filtrar no equivale a cifrar ni autorizar dentro de la aplicación.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+      "explicacionesOpciones": [
+        "El cifrado de archivos es un control diferente.",
+        "La inspección de estado no se reduce a direcciones MAC.",
+        null,
+        "Los permisos de aplicación siguen siendo necesarios."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T39-003",
+      "enunciado": "¿Qué diferencia operativa distingue IDS e IPS?",
+      "opciones": [
+        "IDS restaura copias e IPS administra usuarios",
+        "IDS avisa; IPS puede intervenir y bloquear según política",
+        "IDS impide todo tráfico e IPS solo lo almacena",
+        "Ambos garantizan ausencia de incidentes"
+      ],
+      "correcta": 1,
+      "justificacion": "Un IPS incorpora capacidad de intervención; IDS detecta y alerta.",
+      "trampa": "No confundir detección con actuación.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/94/final",
+      "explicacionesOpciones": [
+        "La restauración y las identidades pertenecen a otros controles.",
+        null,
+        "La descripción invierte el papel de detección e intervención.",
+        "Ningún sistema de detección garantiza ausencia de incidentes."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T39-004",
+      "enunciado": "Un sensor genera una alerta por actividad legítima previamente aprobada. ¿Cómo se clasifica al confirmarlo?",
+      "opciones": [
+        "Incidente probado por definición",
+        "Falso negativo",
+        "Prueba de que todo el sistema está protegido",
+        "Falso positivo"
+      ],
+      "correcta": 3,
+      "justificacion": "Una señal de amenaza que no corresponde a un incidente real es falso positivo.",
+      "trampa": "Hay que validar contexto y evidencia antes de clasificar.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/94/final",
+      "explicacionesOpciones": [
+        "La alerta requiere validación, no prueba concluyente.",
+        "Un falso negativo es actividad relevante no detectada.",
+        "Una alerta errónea no acredita protección integral.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T39-005",
+      "enunciado": "¿Qué protege una VPN IPsec?",
+      "opciones": [
+        "Comunicaciones IP según los servicios criptográficos acordados",
+        "Todos los datos almacenados aunque queden fuera del túnel",
+        "La autorización administrativa de cualquier documento",
+        "La disponibilidad ilimitada del operador"
+      ],
+      "correcta": 0,
+      "justificacion": "IPsec ofrece servicios de seguridad en capa de red; alcance según configuración.",
+      "trampa": "Canal protegido no implica seguridad total.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/77/r1/final",
+      "explicacionesOpciones": [
+        null,
+        "El almacenamiento fuera del canal requiere controles independientes.",
+        "La autorización de documentos se decide en el servicio.",
+        "La VPN no elimina fallos físicos o saturación del operador."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T39-006",
+      "enunciado": "Un trabajador remoto se conecta por VPN. ¿Cuál es la política adecuada?",
+      "opciones": [
+        "Conceder acceso a todos los recursos internos permanentemente",
+        "Prescindir de la revisión del equipo conectado",
+        "Verificar identidad y equipo y autorizar únicamente recursos necesarios",
+        "Autorizar a cualquier dispositivo que conozca el nombre de la red"
+      ],
+      "correcta": 2,
+      "justificacion": "El túnel no sustituye la política de acceso por identidad y recurso.",
+      "trampa": "No confundir conectividad con permisos.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "explicacionesOpciones": [
+        "Acceso general permanente contradice el mínimo privilegio.",
+        "La seguridad del dispositivo forma parte del contexto de decisión.",
+        null,
+        "Conocer un nombre de red no prueba identidad ni autorización."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T39-007",
+      "enunciado": "Según Zero Trust, ¿qué factor basta por sí solo para otorgar confianza?",
+      "opciones": [
+        "Estar dentro del edificio",
+        "Ninguno de esos factores de ubicación o propiedad",
+        "Que el equipo sea propiedad del ayuntamiento",
+        "Que la dirección sea de la LAN interna"
+      ],
+      "correcta": 1,
+      "justificacion": "La ubicación o propiedad no proporcionan confianza implícita; se evalúa acceso al recurso.",
+      "trampa": "Zero Trust no equivale a perímetro de confianza.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "explicacionesOpciones": [
+        "La ubicación física no demuestra identidad ni riesgo aceptable.",
+        null,
+        "La propiedad del dispositivo no prueba su estado actual.",
+        "Una dirección interna no autentica ni autoriza al solicitante."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T39-008",
+      "enunciado": "¿Cuál distingue autenticación de autorización?",
+      "opciones": [
+        "Autenticar significa cifrar el disco",
+        "Autorizar significa medir latencia",
+        "Ambas son sinónimos de conectividad",
+        "Autenticar comprueba identidad; autorizar decide acceso y operación"
+      ],
+      "correcta": 3,
+      "justificacion": "Identificar al solicitante y delimitar sus permisos son decisiones diferentes.",
+      "trampa": "Una identidad válida puede carecer de permiso.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "explicacionesOpciones": [
+        "El cifrado de disco protege almacenamiento, no verifica identidad.",
+        "La latencia es una medida de rendimiento de comunicaciones.",
+        "La comunicación posible no implica identidad ni derechos de acceso.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T39-009",
+      "enunciado": "¿Qué debe guiar la prioridad de corregir vulnerabilidades?",
+      "opciones": [
+        "Aplicabilidad, exposición, impacto y evidencia de explotación conocida",
+        "Solo el orden de llegada de cada aviso",
+        "Solo el mayor número de versión del producto",
+        "Únicamente la comodidad de la ventana de mantenimiento"
+      ],
+      "correcta": 0,
+      "justificacion": "El riesgo real depende del activo y contexto, además de la información de amenaza.",
+      "trampa": "La severidad aislada no determina todas las prioridades.",
+      "referencia": "https://cisagov.github.io/kev-data/",
+      "explicacionesOpciones": [
+        null,
+        "El orden temporal no refleja criticidad ni exposición.",
+        "Una versión numérica no mide el riesgo operativo.",
+        "La ventana afecta al despliegue, no sustituye el análisis de riesgo."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T39-010",
+      "enunciado": "Un producto figura en el catálogo KEV y se usa en un municipio. ¿Qué se concluye?",
+      "opciones": [
+        "Que todos los equipos están comprometidos",
+        "Que el catálogo sustituye el inventario",
+        "Que hay que evaluar aplicabilidad y riesgo y priorizar su tratamiento",
+        "Que debe desactivarse cualquier registro"
+      ],
+      "correcta": 2,
+      "justificacion": "KEV señala vulnerabilidades explotadas conocidas; el estado local requiere comprobación.",
+      "trampa": "Evidencia general de explotación no es evidencia local de compromiso.",
+      "referencia": "https://cisagov.github.io/kev-data/",
+      "explicacionesOpciones": [
+        "No se puede inferir compromiso de todas las instalaciones.",
+        "El inventario permite identificar versiones aplicables.",
+        null,
+        "Los registros son necesarios para detección y verificación."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T39-011",
+      "enunciado": "¿Qué referencia NIST final de abril de 2025 integra respuesta a incidentes en CSF 2.0?",
+      "opciones": [
+        "SP 800-61 rev. 2 como última revisión",
+        "SP 800-61 rev. 3",
+        "SP 800-77 rev. 1",
+        "SP 800-207A"
+      ],
+      "correcta": 1,
+      "justificacion": "La revisión 3 publicada en abril de 2025 sustituye a la 2.",
+      "trampa": "Distingue referencias y revisión final.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+      "explicacionesOpciones": [
+        "La rev. 2 quedó sustituida por la revisión de 2025.",
+        null,
+        "SP 800-77 trata VPN IPsec, no esta guía de respuesta.",
+        "SP 800-207A aborda Zero Trust en aplicaciones de nube."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T39-012",
+      "enunciado": "Una alerta grave cesa después de contener un segmento. ¿Qué permite cerrar responsablemente?",
+      "opciones": [
+        "Eliminar la evidencia para liberar espacio",
+        "Declarar recuperación solo porque el sensor no alerta",
+        "Restablecer todo sin comprobar integridad",
+        "Validar recuperación del servicio, documentar evidencia y medidas, y revisar causa y mejoras"
+      ],
+      "correcta": 3,
+      "justificacion": "La recuperación se acredita con comprobaciones del servicio y documentación, no con silencio del sensor.",
+      "trampa": "Contener y recuperar son acciones diferentes.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+      "explicacionesOpciones": [
+        "Eliminar evidencia impide reconstruir y aprender del incidente.",
+        "El sensor sin alerta no demuestra servicio recuperado.",
+        "Restaurar sin validar el estado puede reintroducir el riesgo.",
+        null
+      ]
+    }
+  ]
+}

@@ -31,6 +31,7 @@ function saveThemeStatus(themeNumber, status, callId = currentCallId()) {
   if (status === 'not-started') delete progress[themeNumber];
   else progress[themeNumber] = status;
   localStorage.setItem(progressKey(callId), JSON.stringify(progress));
+  if (typeof window !== 'undefined' && window.dispatchEvent) window.dispatchEvent(new Event('opoweb-progress'));
 }
 
 function statusOptions(selected) {
@@ -134,3 +135,7 @@ const observer = new MutationObserver(() => {
 observer.observe(document.querySelector('#app'), { childList: true, subtree: true });
 window.addEventListener('hashchange', enhance);
 enhance();
+window.addEventListener('opoweb-pulled',()=>{
+  if(document.querySelector('.theme-grid')) refreshProgressUi();
+  else {document.querySelector('.study-status-control')?.remove();renderThemeControl();}
+});

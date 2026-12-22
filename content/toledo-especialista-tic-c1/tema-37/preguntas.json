@@ -1,0 +1,245 @@
+{
+  "tema": 37,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T37-001",
+      "enunciado": "¿Qué orden de capas corresponde al modelo OSI desde el medio hasta la aplicación?",
+      "opciones": [
+        "Física, enlace, red, transporte, sesión, presentación y aplicación",
+        "Enlace, física, transporte, red, sesión, aplicación y presentación",
+        "Física, transporte, enlace, red, presentación, sesión y aplicación",
+        "Aplicación, presentación, sesión, transporte, red, enlace y física"
+      ],
+      "correcta": 0,
+      "justificacion": "El orden comienza por la transmisión de señales y termina por la interfaz de comunicación de aplicación.",
+      "trampa": "La pregunta exige el sentido de abajo arriba.",
+      "referencia": "https://www.itu.int/itu-t/recommendations/rec.aspx?lang=en&rec=2820",
+      "explicacionesOpciones": [
+        null,
+        "Se han invertido física y enlace y también otros niveles.",
+        "Transporte no se sitúa debajo de enlace.",
+        "Es el orden correcto en sentido contrario."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T37-002",
+      "enunciado": "¿Cuál es una descripción adecuada del modelo TCP/IP frente a OSI?",
+      "opciones": [
+        "Cada protocolo de Internet pertenece a siete capas idénticas a OSI",
+        "TCP/IP tiene una capa de presentación obligatoria diferenciada con ese nombre",
+        "Habitualmente se agrupan enlace, internet, transporte y aplicación; OSI sirve como referencia conceptual de siete capas",
+        "TCP/IP prescinde del nivel de transporte"
+      ],
+      "correcta": 2,
+      "justificacion": "Son modelos de organización distintos; una aplicación puede implementar funciones que OSI ubica en sesión o presentación.",
+      "trampa": "No fuerces una correspondencia uno a uno entre modelos.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc1122",
+      "explicacionesOpciones": [
+        "TCP/IP no impone esa división de siete niveles.",
+        "No exige un nivel separado de presentación del modelo OSI.",
+        null,
+        "TCP y UDP son ejemplos de protocolos de transporte."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T37-003",
+      "enunciado": "Al transmitir una petición de aplicación en una conexión TCP sobre IPv4 y Ethernet, ¿qué orden de encapsulación es correcto?",
+      "opciones": [
+        "Datos, trama Ethernet, segmento TCP, paquete IP",
+        "Datos, segmento TCP, paquete IP, trama Ethernet",
+        "Paquete IP, datos, trama Ethernet, segmento TCP",
+        "Segmento TCP, trama Ethernet, datos, paquete IP"
+      ],
+      "correcta": 1,
+      "justificacion": "Cada nivel inferior incorpora la unidad de datos recibida a la suya y añade información de control.",
+      "trampa": "La unidad de datos de una capa puede convertirse en carga útil de la inferior.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc9293",
+      "explicacionesOpciones": [
+        "Ethernet encapsula el paquete IP, no al revés.",
+        null,
+        "El paquete IP contiene la información de transporte.",
+        "La aplicación genera los datos antes de encapsularlos en transporte."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T37-004",
+      "enunciado": "En OSI, ¿qué diferencia una interfaz entre niveles adyacentes y un protocolo entre entidades del mismo nivel?",
+      "opciones": [
+        "Ambos son exclusivamente conectores físicos",
+        "Una interfaz describe exclusivamente comunicación entre dos redes IP",
+        "Un protocolo solo existe entre dispositivos situados en el mismo edificio",
+        "La interfaz define cómo se utilizan servicios de un nivel; el protocolo establece reglas de comunicación entre pares"
+      ],
+      "correcta": 3,
+      "justificacion": "Una entidad usa el servicio inferior y aplica las reglas de su nivel para comunicarse con la entidad par.",
+      "trampa": "La interfaz puede ser lógica sin ser un puerto físico.",
+      "referencia": "https://www.itu.int/itu-t/recommendations/rec.aspx?lang=en&rec=2820",
+      "explicacionesOpciones": [
+        "Se pueden definir interfaces de servicio en niveles distintos.",
+        "No se limita a comunicar redes IP.",
+        "Los pares pueden estar físicamente separados.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T37-005",
+      "enunciado": "Un equipo envía un paquete IP a una red remota a través de su router. ¿Qué dirección de destino tiene normalmente la primera trama Ethernet?",
+      "opciones": [
+        "La MAC del servidor remoto en todos los enlaces",
+        "La MAC de la interfaz del siguiente salto en la LAN",
+        "La IP del resolvedor escrita en el campo MAC",
+        "La MAC de origen replicada como destino"
+      ],
+      "correcta": 1,
+      "justificacion": "El encaminamiento selecciona el siguiente salto y el enlace debe entregar ahí la trama; el destino IP identifica al remoto en ausencia de traducción.",
+      "trampa": "Las direcciones de enlace cambian por salto y no sustituyen a las de red.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc1122",
+      "explicacionesOpciones": [
+        "La MAC remota no es normalmente visible en la LAN local.",
+        null,
+        "La dirección IP de un DNS no es una MAC.",
+        "Origen y destino cumplen funciones distintas."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T37-006",
+      "enunciado": "¿Qué función corresponde a ARP en una red IPv4 Ethernet?",
+      "opciones": [
+        "Traducir nombres de dominio en direcciones IP",
+        "Elegir una ruta entre varios prefijos",
+        "Negociar el cifrado TLS",
+        "Obtener la dirección de enlace correspondiente a una IPv4 en el segmento local"
+      ],
+      "correcta": 3,
+      "justificacion": "ARP permite localizar el vecino de enlace requerido para entregar una trama al destino local o siguiente salto.",
+      "trampa": "En IPv6 se utiliza descubrimiento de vecinos, no ARP para IPv6.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc826",
+      "explicacionesOpciones": [
+        "DNS se ocupa de nombres y registros.",
+        "El routing decide el siguiente salto; ARP resuelve su dirección de enlace.",
+        "ARP no negocia protección de sesión de aplicación.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T37-007",
+      "enunciado": "¿Qué mecanismo realiza la resolución de direcciones de vecinos y el descubrimiento de routers en IPv6?",
+      "opciones": [
+        "Neighbor Discovery mediante ICMPv6",
+        "ARP sobre cada enlace IPv6",
+        "SMTP en el puerto de correo",
+        "NAT como mecanismo obligatorio"
+      ],
+      "correcta": 0,
+      "justificacion": "El protocolo de descubrimiento de vecinos emplea mensajes ICMPv6 y permite esas funciones.",
+      "trampa": "La configuración de IP y la resolución de vecino son cuestiones relacionadas pero diferentes.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc4861",
+      "explicacionesOpciones": [
+        null,
+        "ARP se emplea para resolver direcciones de enlace en IPv4, no en IPv6.",
+        "SMTP es un protocolo de correo de aplicación.",
+        "IPv6 no requiere traducción obligatoria para descubrir vecinos."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T37-008",
+      "enunciado": "¿Qué significa encontrar un puerto TCP de destino 443 en una comunicación?",
+      "opciones": [
+        "Demuestra que la aplicación ha validado el certificado",
+        "Es una identificación del puerto físico del switch",
+        "Es un identificador de transporte convencionalmente asociado a HTTPS, pero por sí solo no prueba el contenido o autenticación",
+        "Garantiza que los datos de la comunicación son públicos"
+      ],
+      "correcta": 2,
+      "justificacion": "Los puertos ayudan a demultiplexar servicios; el uso real se debe comprobar en su contexto.",
+      "trampa": "El número registrado no es garantía de la aplicación que escucha.",
+      "referencia": "https://www.iana.org/assignments/service-names-port-numbers/",
+      "explicacionesOpciones": [
+        "La validación del certificado es parte de otra negociación.",
+        "El puerto TCP es lógico, no el conector Ethernet.",
+        null,
+        "Ni el puerto ni el cifrado determinan el carácter público de la información."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T37-009",
+      "enunciado": "Una resolución DNS devuelve un registro A y otro AAAA para el mismo nombre. ¿Qué describen?",
+      "opciones": [
+        "Dos contraseñas de la aplicación",
+        "El nombre de dos VLAN",
+        "El puerto TCP y el UDP",
+        "Una dirección IPv4 y una dirección IPv6, respectivamente"
+      ],
+      "correcta": 3,
+      "justificacion": "Las familias de direcciones tienen registros distintos.",
+      "trampa": "No debes confundir el nombre consultado con la dirección que se devuelve.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc3596",
+      "explicacionesOpciones": [
+        "DNS no devuelve contraseñas en esos registros.",
+        "A y AAAA no identifican VLAN.",
+        "Los números de puerto no son el valor de esos tipos de registro.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T37-010",
+      "enunciado": "Una aplicación escribe dos bloques consecutivos en TCP. ¿Qué debe asumir el receptor respecto a esos límites?",
+      "opciones": [
+        "Cada lectura coincide siempre exactamente con una escritura",
+        "Recibe un flujo ordenado de bytes y debe delimitar sus propios mensajes",
+        "Cada segmento lleva obligatoriamente un mensaje completo de aplicación",
+        "TCP descarta todos los bloques que exceden una trama"
+      ],
+      "correcta": 1,
+      "justificacion": "La segmentación o agrupación de bytes es independiente de las fronteras de las escrituras de aplicación.",
+      "trampa": "Un protocolo sobre TCP debe definir cómo se reconocen mensajes completos.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc9293",
+      "explicacionesOpciones": [
+        "La lectura puede reunir o dividir los bloques enviados.",
+        null,
+        "Los segmentos no representan automáticamente registros de la aplicación.",
+        "TCP puede repartir el flujo entre varios segmentos."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T37-011",
+      "enunciado": "El equipo alcanza la puerta de enlace de su LAN, resuelve el nombre correcto, pero no llega al servicio remoto. ¿Cuál es la conclusión prudente?",
+      "opciones": [
+        "El servicio remoto funciona porque responde la puerta de enlace",
+        "DNS está necesariamente caído",
+        "Quedan por verificar el camino de red, el transporte y la aplicación con pruebas autorizadas y acotadas",
+        "El enlace físico del puesto está necesariamente desconectado"
+      ],
+      "correcta": 2,
+      "justificacion": "Las señales positivas acreditan solo pasos concretos; la conectividad extremo a extremo y el servicio son distintos.",
+      "trampa": "No uses ICMP como única prueba de disponibilidad de una aplicación.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc1122",
+      "explicacionesOpciones": [
+        "La puerta de enlace no prueba toda la ruta.",
+        "La resolución produjo un resultado correcto.",
+        null,
+        "El acceso a la puerta de enlace contradice un enlace necesariamente desconectado."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T37-012",
+      "enunciado": "Al analizar tráfico para investigar un problema de latencia, ¿qué práctica es adecuada?",
+      "opciones": [
+        "Acotar la captura a interfaz, ventana y flujos autorizados, revisar tiempos, pérdidas y retransmisiones, y proteger la evidencia",
+        "Conservar indefinidamente toda la carga útil de las comunicaciones municipales",
+        "Atribuir la causa a la primera retransmisión que aparezca",
+        "Asumir que un puerto conocido confirma por sí solo el protocolo y su contenido"
+      ],
+      "correcta": 0,
+      "justificacion": "El análisis con alcance medido permite formular y comprobar hipótesis sin recopilar información innecesaria.",
+      "trampa": "Una captura parcial tiene límites y requiere documentar dónde y cuándo se obtuvo.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc9232",
+      "explicacionesOpciones": [
+        null,
+        "No respeta minimización ni justifica retener contenido.",
+        "Una retransmisión es una señal, no prueba aislada de causa.",
+        "Los puertos son convenciones que no sustituyen verificar comportamiento."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "tema": 33,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T33-001",
+      "enunciado": "Dos áreas discrepan en la definición de trámite resuelto. ¿Qué decisión corresponde principalmente al gobierno del dato?",
+      "opciones": [
+        "Acordar definición, ámbito, responsable y cómo se aprueban cambios",
+        "Almacenar otra copia de la tabla",
+        "Aumentar memoria del servidor",
+        "Crear un gráfico circular"
+      ],
+      "correcta": 0,
+      "justificacion": "El gobierno fija derechos de decisión y responsabilidad sobre el indicador.",
+      "trampa": "El gobierno no se reduce a una herramienta de almacenamiento.",
+      "referencia": "https://www.w3.org/TR/vocab-dcat-3/",
+      "explicacionesOpciones": [
+        null,
+        "Duplicar datos no elimina discrepancias semánticas.",
+        "Es una decisión de infraestructura, no de significado.",
+        "Visualizar no resuelve qué se debe contar."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T33-002",
+      "enunciado": "En un conjunto de 1.000 solicitudes, 80 no tienen fecha de entrada aunque es obligatoria. ¿Qué dimensión se puede medir directamente con esa información?",
+      "opciones": [
+        "Exactitud de las fechas presentes",
+        "Unicidad de todas las solicitudes",
+        "Completitud de la fecha obligatoria",
+        "Actualidad del cuadro de mando"
+      ],
+      "correcta": 2,
+      "justificacion": "920/1.000 = 92 % de completitud para ese campo.",
+      "trampa": "Una fecha presente puede seguir siendo incorrecta.",
+      "referencia": "https://data.europa.eu/mqa/",
+      "explicacionesOpciones": [
+        "Haría falta contrastarlas con una referencia fiable.",
+        "No se informa de duplicados.",
+        null,
+        "No se indica cuándo se actualiza."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T33-003",
+      "enunciado": "¿Qué ayuda a encontrar un conjunto de datos y conocer quién lo mantiene, con qué definiciones y bajo qué restricciones?",
+      "opciones": [
+        "Un registro de las horas de CPU",
+        "Un catálogo de datos con metadatos técnicos y de negocio",
+        "La clave técnica de la tabla de hechos",
+        "Una copia sin descripción en un directorio"
+      ],
+      "correcta": 1,
+      "justificacion": "El catálogo permite descubrir y entender activos sin dar automáticamente acceso a los datos.",
+      "trampa": "Poder localizar información no implica poder leer los datos.",
+      "referencia": "https://www.w3.org/TR/vocab-dcat-3/",
+      "explicacionesOpciones": [
+        "Mide consumo de recursos, no describe activos de datos.",
+        null,
+        "Identifica una fila, no la descripción de un conjunto.",
+        "No explica significado, propiedad ni acceso."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T33-004",
+      "enunciado": "Una cifra baja tras cambiar un filtro de estado en la carga. ¿Qué evidencia relaciona el valor publicado con la transformación y el origen?",
+      "opciones": [
+        "Una etiqueta de color del gráfico",
+        "El tamaño total del almacén",
+        "El glosario sin dependencias",
+        "El linaje de datos con origen, transformación y destino"
+      ],
+      "correcta": 3,
+      "justificacion": "Permite seguir la procedencia e investigar el efecto del cambio.",
+      "trampa": "Conocer la definición no demuestra cómo se produjo la cifra.",
+      "referencia": "https://learn.microsoft.com/en-us/purview/data-gov-classic-lineage-user-guide",
+      "explicacionesOpciones": [
+        "El color no registra transformaciones.",
+        "El tamaño no explica la procedencia del dato.",
+        "Describe el término pero no conecta etapas de procesamiento.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T33-005",
+      "enunciado": "¿Cuál es un ejemplo de dato maestro municipal en un sistema de citas?",
+      "opciones": [
+        "Cada intento de confirmar una cita",
+        "La ficha consensuada de la unidad municipal con identificador estable",
+        "El panel que cuenta las citas de la semana",
+        "El error registrado por un servidor"
+      ],
+      "correcta": 1,
+      "justificacion": "Es una entidad reutilizada por varios procesos y gestionada con una identidad común.",
+      "trampa": "Distingue entidades de eventos que las referencian.",
+      "referencia": "https://www.w3.org/TR/vocab-dcat-3/",
+      "explicacionesOpciones": [
+        "Es un evento transaccional.",
+        null,
+        "Es un producto analítico derivado.",
+        "Es un evento de operación técnica."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T33-006",
+      "enunciado": "El ayuntamiento conserva ficheros crudos y transformados y requiere tablas analíticas con transacciones y control de esquema sobre su almacenamiento. ¿Qué enfoque se ajusta mejor?",
+      "opciones": [
+        "Una hoja de cálculo independiente por unidad",
+        "Un data lake sin controles ni capa de tablas",
+        "Solo una base de datos de transacciones para el portal",
+        "Un lakehouse con capa transaccional y gobierno"
+      ],
+      "correcta": 3,
+      "justificacion": "Combina almacenamiento flexible con capacidades de tablas para análisis.",
+      "trampa": "Tener ficheros en un lago no aporta automáticamente transacciones.",
+      "referencia": "https://learn.microsoft.com/en-us/fabric/data-engineering/lakehouse-overview",
+      "explicacionesOpciones": [
+        "Dificulta integrar y gobernar los conjuntos.",
+        "Falta la capa exigida para controlar tablas y esquema.",
+        "Está orientada a operación; no cubre por sí sola el escenario planteado.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T33-007",
+      "enunciado": "La organización extrae ficheros, los carga sin integrar en un almacén y luego transforma allí con SQL. ¿Qué orden describe esto?",
+      "opciones": [
+        "ELT",
+        "ETL",
+        "Solo OLAP",
+        "Procesamiento transaccional en línea"
+      ],
+      "correcta": 0,
+      "justificacion": "Extraer, cargar y después transformar caracteriza ELT.",
+      "trampa": "En ambos procesos se transforma; cambia el orden respecto de la carga objetivo.",
+      "referencia": "https://learn.microsoft.com/en-us/fabric/data-factory/data-factory-overview",
+      "explicacionesOpciones": [
+        null,
+        "En ETL la transformación se sitúa antes de la carga al destino analítico.",
+        "OLAP describe análisis, no este proceso de ingesta.",
+        "Se describe una canalización analítica, no el alta operativa de transacciones."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T33-008",
+      "enunciado": "En un modelo dimensional, una tabla contiene una fila por cita. ¿Cuál es la medida más segura para contar citas al unir con un histórico de estados que tiene varias filas por cita?",
+      "opciones": [
+        "Contar todas las filas resultantes de la unión",
+        "Sumar la clave numérica de cita",
+        "Fijar primero el grano de una fila por cita y no duplicarlo con el histórico",
+        "Multiplicar el total por el número medio de estados"
+      ],
+      "correcta": 2,
+      "justificacion": "Define la granularidad y evita multiplicar hechos al unir eventos de un nivel diferente.",
+      "trampa": "Una unión correcta sintácticamente puede producir un indicador incorrecto.",
+      "referencia": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-fact-tables",
+      "explicacionesOpciones": [
+        "El histórico puede repetir cada cita varias veces.",
+        "Una clave identifica; su suma no cuenta citas.",
+        null,
+        "Aumentaría o sesgaría un recuento ya sensible a duplicados."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T33-009",
+      "enunciado": "Un cuadro de mando permite pasar de volumen mensual por oficina a detalle diario de una oficina. ¿Qué operación analítica ejemplifica?",
+      "opciones": [
+        "Actualizar una reserva OLTP",
+        "Cifrar la base de datos",
+        "Destruir los datos originales",
+        "Descender a un nivel de detalle más fino, drill-down"
+      ],
+      "correcta": 3,
+      "justificacion": "El análisis cambia de nivel en las dimensiones temporal y organizativa.",
+      "trampa": "El panel consulta agregaciones; no necesita escribir en el sistema de citas.",
+      "referencia": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-fact-tables",
+      "explicacionesOpciones": [
+        "No se modifica el estado de ninguna cita.",
+        "El cambio de granularidad no es un control de confidencialidad.",
+        "Una consulta de detalle no elimina datos.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T33-010",
+      "enunciado": "Para pronosticar demanda futura de citas, ¿cómo se obtiene una evaluación más realista?",
+      "opciones": [
+        "Mezclar fechas aleatoriamente incluyendo información del futuro en el entrenamiento",
+        "Entrenar con periodos anteriores y validar en periodos posteriores sin usar variables no disponibles al predecir",
+        "Medir solo sobre los ejemplos que el modelo ya aprendió",
+        "Considerar que una precisión pasada garantiza el futuro"
+      ],
+      "correcta": 1,
+      "justificacion": "Reproduce el orden temporal real y reduce la fuga de información.",
+      "trampa": "Datos del futuro pueden inflar el rendimiento medido.",
+      "referencia": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "explicacionesOpciones": [
+        "Permite que el entrenamiento vea circunstancias futuras.",
+        null,
+        "No comprueba generalización fuera del entrenamiento.",
+        "Cambios en demanda o procedimientos pueden volver obsoleto el modelo."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T33-011",
+      "enunciado": "Un modelo recomienda refuerzos de personal. ¿Qué control permite detectar problemas tras ponerlo en uso?",
+      "opciones": [
+        "Conservar solo la precisión del día de lanzamiento",
+        "Eliminar la intervención humana para evitar discrepancias",
+        "Medir errores y cambios por periodos y centros, habilitar revisión humana y registrar decisiones",
+        "Dar acceso de lectura a todas las citas nominales"
+      ],
+      "correcta": 2,
+      "justificacion": "La monitorización y supervisión permiten detectar deriva e impactos y responder.",
+      "trampa": "Un resultado medio aceptable puede ocultar un mal desempeño en un centro.",
+      "referencia": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "explicacionesOpciones": [
+        "No capta cambios posteriores.",
+        "Impide revisar resultados que no se ajustan al contexto.",
+        null,
+        "Expone datos sin que ello sea necesario para monitorizar el modelo."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T33-012",
+      "enunciado": "¿Qué diferencia un informe descriptivo de un uso predictivo en el portal municipal?",
+      "opciones": [
+        "Un informe describe citas ya observadas; una predicción estima demanda futura y debe indicar cómo se validó",
+        "La predicción siempre sustituye a la decisión administrativa",
+        "Todo cuadro de mando necesita IA generativa",
+        "La analítica predictiva demuestra por sí sola relaciones causales"
+      ],
+      "correcta": 0,
+      "justificacion": "Son preguntas distintas y la predicción introduce incertidumbre y validación.",
+      "trampa": "Predecir valores no demuestra causalidad.",
+      "referencia": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "explicacionesOpciones": [
+        null,
+        "Una estimación apoya una decisión, no la sustituye automáticamente.",
+        "Hay cuadros basados solo en datos y reglas de cálculo.",
+        "Puede anticipar patrones sin identificar causa y efecto."
+      ]
+    }
+  ]
+}
