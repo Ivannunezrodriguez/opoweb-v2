@@ -1,0 +1,245 @@
+{
+  "tema": 20,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T20-001",
+      "enunciado": "Un disco externo se conecta por USB a un único servidor, sin red de almacenamiento. ¿Qué arquitectura describe esa conexión?",
+      "opciones": [
+        "DAS",
+        "NAS",
+        "SAN",
+        "Almacenamiento de objetos por API"
+      ],
+      "correcta": 0,
+      "justificacion": "DAS conecta el almacenamiento directamente al equipo que lo utiliza.",
+      "trampa": "Que el servidor luego comparta archivos no cambia cómo se conecta ese disco.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/209/final",
+      "explicacionesOpciones": [
+        null,
+        "Presenta archivos mediante red.",
+        "Proporciona una red especializada de almacenamiento.",
+        "El supuesto describe un dispositivo conectado localmente."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T20-002",
+      "enunciado": "Los usuarios necesitan carpetas comunes por SMB con permisos de archivo. ¿Qué servicio se les presenta?",
+      "opciones": [
+        "Una LUN sin formatear",
+        "Un disco DAS de cada usuario",
+        "NAS",
+        "Una API de objetos sin pasarela"
+      ],
+      "correcta": 2,
+      "justificacion": "Un NAS ofrece acceso a archivos y directorios mediante protocolos como SMB o NFS.",
+      "trampa": "Identifica la interfaz que recibe el consumidor.",
+      "referencia": "https://www.ibm.com/think/topics/network-attached-storage",
+      "explicacionesOpciones": [
+        "Expone bloques que requieren gestión adicional.",
+        "No proporciona por sí solo el espacio compartido.",
+        null,
+        "No ofrece directamente el recurso SMB solicitado."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T20-003",
+      "enunciado": "Una cabina expone al servidor una LUN por iSCSI. ¿Quién gestiona habitualmente el sistema de archivos de ese volumen una vez presentado?",
+      "opciones": [
+        "El cliente web de objetos",
+        "El host o su capa de clúster",
+        "El usuario del recurso SMB",
+        "El conmutador de red"
+      ],
+      "correcta": 1,
+      "justificacion": "Una SAN de bloques presenta almacenamiento al host, que puede crear y gestionar el sistema de archivos.",
+      "trampa": "Que se use Ethernet no implica NAS.",
+      "referencia": "https://www.ibm.com/think/topics/storage-area-network",
+      "explicacionesOpciones": [
+        "No participa en el acceso iSCSI.",
+        null,
+        "Consume archivos ya organizados.",
+        "Transporta tráfico, sin organizar los archivos del volumen."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T20-004",
+      "enunciado": "Se archivan millones de documentos mediante una API que recupera cada elemento por clave con sus metadatos. ¿Qué modelo encaja directamente?",
+      "opciones": [
+        "Bloques sin capa adicional",
+        "Memoria virtual del proceso",
+        "Cinta local sin catálogo",
+        "Objetos"
+      ],
+      "correcta": 3,
+      "justificacion": "El almacenamiento de objetos reúne contenido, identificador y metadatos y admite acceso mediante API.",
+      "trampa": "Una clave con barras puede simular carpetas.",
+      "referencia": "https://learn.microsoft.com/es-es/azure/storage/blobs/storage-blobs-introduction",
+      "explicacionesOpciones": [
+        "Se direccionan bloques del volumen.",
+        "No es un archivo documental persistente.",
+        "No proporciona esa API por sí sola.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T20-005",
+      "enunciado": "¿Qué caracteriza a una solución como Storage Spaces Direct con discos locales de varios servidores?",
+      "opciones": [
+        "Obliga a usar una cabina SAN externa",
+        "Elimina la necesidad de discos físicos",
+        "Impide la redundancia entre nodos",
+        "Agrupa recursos y crea volúmenes gestionados por software"
+      ],
+      "correcta": 3,
+      "justificacion": "El almacenamiento definido por software abstrae dispositivos físicos y permite aplicar políticas sobre recursos agrupados.",
+      "trampa": "Agrupar discos no crea una copia independiente del conjunto.",
+      "referencia": "https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/storage-spaces-direct-overview",
+      "explicacionesOpciones": [
+        "Puede utilizar discos conectados directamente.",
+        "La abstracción sigue consumiendo capacidad real.",
+        "Puede distribuir copias entre servidores.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T20-006",
+      "enunciado": "Una carga sostenida realiza 1 024 operaciones por segundo de 8 KiB cada una. Sin sobrecargas, ¿qué caudal resulta?",
+      "opciones": [
+        "1 MiB/s",
+        "8 MiB/s",
+        "8 192 MiB/s",
+        "128 MiB/s"
+      ],
+      "correcta": 1,
+      "justificacion": "Multiplicar 1 024 IOPS por 8 KiB da 8 192 KiB/s, equivalentes a 8 MiB/s.",
+      "trampa": "IOPS expresa operaciones por segundo y no bytes por segundo.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/storage-options",
+      "explicacionesOpciones": [
+        "Supone operaciones de 1 KiB.",
+        null,
+        "Confunde KiB con MiB.",
+        "Divide las operaciones entre el tamaño."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T20-007",
+      "enunciado": "Completa el domingo e incrementales diarios desde la copia anterior. ¿Qué se necesita para reconstruir el miércoles al cierre sin copias sintéticas?",
+      "opciones": [
+        "Domingo y miércoles",
+        "Solo miércoles",
+        "Domingo, lunes, martes y miércoles",
+        "Lunes, martes y miércoles"
+      ],
+      "correcta": 2,
+      "justificacion": "La cadena incremental clásica requiere la base completa y cada incremento posterior hasta el punto elegido.",
+      "trampa": "Comprueba respecto a qué copia se miden los cambios.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/209/final",
+      "explicacionesOpciones": [
+        "Omitiría cambios de lunes y martes.",
+        "Ese incremento solo registra el último intervalo.",
+        null,
+        "Falta la base completa."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T20-008",
+      "enunciado": "Se hace una completa el domingo y diferenciales diarios respecto de esa completa. ¿Cuál es el conjunto mínimo para volver al jueves al cierre?",
+      "opciones": [
+        "Completa del domingo y diferencial del jueves",
+        "Solo jueves",
+        "Todas las diferenciales y la completa",
+        "Completa y diferencial del miércoles"
+      ],
+      "correcta": 0,
+      "justificacion": "La diferencial acumula cambios desde la última completa, por lo que basta la base y la diferencial elegida.",
+      "trampa": "La última diferencial sustituye a las anteriores para ese punto de restauración.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/209/final",
+      "explicacionesOpciones": [
+        null,
+        "Faltan los datos sin cambios desde el domingo.",
+        "Incluye copias redundantes para ese punto.",
+        "Faltan los cambios del jueves."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T20-009",
+      "enunciado": "Se pierde una cabina junto con todas las instantáneas locales dependientes de sus discos. ¿Qué habría permitido recuperar datos pese a esa pérdida?",
+      "opciones": [
+        "Más instantáneas en la misma cabina",
+        "Una copia restaurable en otro dominio de fallo",
+        "Un volumen mayor en la cabina",
+        "Un segundo nombre para el volumen"
+      ],
+      "correcta": 1,
+      "justificacion": "Una instantánea dependiente del origen comparte su riesgo físico. Una copia independiente debe poder restaurarse sin él.",
+      "trampa": "Comprueba qué bloques necesita la instantánea para poder leerse.",
+      "referencia": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/checkpoints",
+      "explicacionesOpciones": [
+        "Desaparecerían con ella.",
+        null,
+        "Aumenta la capacidad en el mismo dominio.",
+        "Solo cambia la referencia."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T20-010",
+      "enunciado": "Cien expedientes contienen fragmentos idénticos. ¿Qué técnica permite almacenar una instancia de los fragmentos repetidos y referenciarlos?",
+      "opciones": [
+        "Deduplicación",
+        "Compresión individual de cada fichero",
+        "Replicación",
+        "Aprovisionamiento fino"
+      ],
+      "correcta": 0,
+      "justificacion": "La deduplicación identifica fragmentos redundantes y mantiene referencias a contenido común.",
+      "trampa": "Reducir el tamaño de un archivo y eliminar repetición entre archivos son operaciones distintas.",
+      "referencia": "https://learn.microsoft.com/en-us/windows-server/storage/data-deduplication/overview",
+      "explicacionesOpciones": [
+        null,
+        "No comparte necesariamente fragmentos entre ficheros.",
+        "Crea otra representación de los datos para disponibilidad o recuperación.",
+        "Asigna espacio conforme se utiliza."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T20-011",
+      "enunciado": "Fallo a las 12:00. El punto consistente más reciente es de las 11:42. Con RPO de 15 minutos, ¿cuál es el resultado?",
+      "opciones": [
+        "Se cumple con 3 minutos de margen",
+        "Se excede en 18 minutos",
+        "Depende del tiempo de arranque",
+        "Se excede el objetivo en 3 minutos"
+      ],
+      "correcta": 3,
+      "justificacion": "El desfase recuperable es de 18 minutos frente a los 15 admitidos por el RPO.",
+      "trampa": "Usa la hora del dato recuperable, no la del aviso de copia completada.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery",
+      "explicacionesOpciones": [
+        "El desfase es superior al admitido.",
+        "Es el desfase total, sin descontar el límite.",
+        "El tiempo de recuperación se compara con el RTO.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T20-012",
+      "enunciado": "Interrupción a las 09:00, servidor arrancado a las 09:35 y trámite operativo a las 09:52. El RTO del trámite es de 45 minutos. ¿Qué ocurre?",
+      "opciones": [
+        "Se cumple con 10 minutos de margen",
+        "Se incumple por 17 minutos",
+        "Se incumple por 7 minutos",
+        "Se cumple porque no se perdieron datos"
+      ],
+      "correcta": 2,
+      "justificacion": "El servicio tarda 52 minutos en recuperarse y supera en 7 el RTO fijado en 45.",
+      "trampa": "El hito final es el servicio acordado.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery",
+      "explicacionesOpciones": [
+        "Solo considera el arranque.",
+        "Cuenta la fase entre arranque y disponibilidad.",
+        null,
+        "El RTO mide tiempo de interrupción."
+      ]
+    }
+  ]
+}

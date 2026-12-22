@@ -1,0 +1,245 @@
+{
+  "tema": 18,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T18-001",
+      "enunciado": "La carga baja al finalizar el plazo. ¿Qué rasgo permite devolver capacidad rápidamente?",
+      "opciones": [
+        "Servicio medido",
+        "Acceso amplio a red",
+        "Elasticidad rápida",
+        "Agrupación de recursos"
+      ],
+      "correcta": 2,
+      "justificacion": "La elasticidad ajusta recursos al alza y a la baja según la demanda.",
+      "trampa": "Medir el consumo no reduce por sí solo las instancias.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/145/final",
+      "explicacionesOpciones": [
+        "Cuantifica el consumo.",
+        "Describe cómo se accede.",
+        null,
+        "Comparte capacidad entre consumidores."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T18-002",
+      "enunciado": "El ayuntamiento alquila una VM sin administración adicional. ¿Quién aplica parches al sistema invitado?",
+      "opciones": [
+        "El equipo municipal que administra la VM",
+        "El proveedor por ser dueño del host",
+        "El proveedor de conectividad",
+        "El fabricante por publicar el parche"
+      ],
+      "correcta": 0,
+      "justificacion": "En IaaS estándar el cliente gestiona el sistema operativo invitado y sus aplicaciones.",
+      "trampa": "Distingue el sistema invitado del anfitrión.",
+      "referencia": "https://learn.microsoft.com/es-es/azure/security/fundamentals/shared-responsibility",
+      "explicacionesOpciones": [
+        null,
+        "Gestiona la infraestructura física y el hipervisor.",
+        "Transporta tráfico, sin administrar la VM.",
+        "Publicar una actualización y aplicarla son tareas distintas."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T18-003",
+      "enunciado": "Se despliega código propio en un entorno de ejecución administrado sin gestionar el sistema operativo. ¿Qué se contrata?",
+      "opciones": [
+        "SaaS",
+        "IaaS con VM autogestionada",
+        "Alojamiento de hardware propio",
+        "PaaS"
+      ],
+      "correcta": 3,
+      "justificacion": "En PaaS se despliegan aplicaciones sobre una plataforma mantenida por el proveedor.",
+      "trampa": "Busca quién administra el entorno de ejecución.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/145/final",
+      "explicacionesOpciones": [
+        "Se consume la aplicación del proveedor.",
+        "El cliente administraría el sistema operativo.",
+        "El alojamiento físico no aporta por sí mismo el entorno gestionado.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T18-004",
+      "enunciado": "En un gestor de expedientes SaaS, ¿qué decisión sigue correspondiendo al cliente?",
+      "opciones": [
+        "Sustituir discos averiados del proveedor",
+        "Determinar qué empleados acceden a los expedientes",
+        "Actualizar el hipervisor del proveedor",
+        "Parchear el servidor del servicio contratado"
+      ],
+      "correcta": 1,
+      "justificacion": "En SaaS el cliente mantiene responsabilidades sobre sus datos, identidades y permisos.",
+      "trampa": "Externalizar la aplicación no delega la decisión sobre los accesos.",
+      "referencia": "https://learn.microsoft.com/es-es/azure/security/fundamentals/shared-responsibility",
+      "explicacionesOpciones": [
+        "Es mantenimiento físico.",
+        null,
+        "Pertenece a la infraestructura.",
+        "El proveedor mantiene la plataforma SaaS."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T18-005",
+      "enunciado": "Una nube de uso exclusivo del ayuntamiento está alojada y operada por un tercero. ¿Cómo se clasifica por su uso?",
+      "opciones": [
+        "Pública",
+        "Privada",
+        "Comunitaria",
+        "Híbrida"
+      ],
+      "correcta": 1,
+      "justificacion": "Una nube privada se destina al uso exclusivo de una organización y puede alojarse fuera de ella.",
+      "trampa": "La ubicación física no decide la exclusividad.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/145/final",
+      "explicacionesOpciones": [
+        "El tercero no implica apertura al público general.",
+        null,
+        "Requiere varias organizaciones con intereses comunes.",
+        "Falta una segunda nube diferenciada e integrada."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T18-006",
+      "enunciado": "Dos nubes públicas de proveedores distintos alojan servicios independientes. ¿Qué término describe el dato comprobado?",
+      "opciones": [
+        "Nube privada única",
+        "Híbrida necesariamente",
+        "Dos zonas de un único proveedor",
+        "Multinube"
+      ],
+      "correcta": 3,
+      "justificacion": "Multinube indica el uso de varios proveedores de nube y no presupone integración entre ellos.",
+      "trampa": "Dos proveedores no acreditan portabilidad.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/hybrid/",
+      "explicacionesOpciones": [
+        "Se han contratado dos nubes públicas.",
+        "No consta integración entre entornos.",
+        "El supuesto identifica proveedores diferentes.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T18-007",
+      "enunciado": "Dos contenedores deben compartir red local y ciclo de despliegue en Kubernetes. ¿Cuál es la unidad mínima adecuada?",
+      "opciones": [
+        "Pod",
+        "Nodo",
+        "Service",
+        "Namespace"
+      ],
+      "correcta": 0,
+      "justificacion": "Un Pod agrupa uno o más contenedores que comparten contexto de red y pueden compartir volúmenes.",
+      "trampa": "Un Pod puede contener varios contenedores.",
+      "referencia": "https://kubernetes.io/docs/concepts/workloads/pods/",
+      "explicacionesOpciones": [
+        null,
+        "Es la máquina que aloja los Pods.",
+        "Proporciona acceso de red a un conjunto de destinos.",
+        "Organiza recursos dentro del clúster."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T18-008",
+      "enunciado": "Una aplicación sigue viva pero todavía carga su catálogo. ¿Qué sonda evita enviarle tráfico ordinario del Service mientras tanto?",
+      "opciones": [
+        "Liveness",
+        "Medidor de CPU",
+        "Readiness",
+        "Comprobación de espacio del nodo"
+      ],
+      "correcta": 2,
+      "justificacion": "Una comprobación de preparación fallida deja el Pod fuera de los destinos listos del servicio estándar.",
+      "trampa": "Dejar de recibir tráfico y reiniciar son decisiones diferentes.",
+      "referencia": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+      "explicacionesOpciones": [
+        "Su fallo persistente puede provocar reinicios.",
+        "Mide carga y no disponibilidad funcional.",
+        null,
+        "No evalúa la preparación de la aplicación."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T18-009",
+      "enunciado": "Con un objetivo temporal del 99,9 % en 30 días completos sin exclusiones, ¿cuánto tiempo de caída se admite como máximo?",
+      "opciones": [
+        "43 min 2 s",
+        "4 min 19,2 s",
+        "7 h 12 min",
+        "43 min 12 s"
+      ],
+      "correcta": 3,
+      "justificacion": "El 0,1 % de 43 200 minutos son 43,2 minutos, es decir, 43 min 12 s.",
+      "trampa": "Convierte la fracción de minuto multiplicando por 60.",
+      "referencia": "https://learn.microsoft.com/es-es/azure/well-architected/reliability/metrics",
+      "explicacionesOpciones": [
+        "Dos décimas de minuto equivalen a doce segundos.",
+        "Corresponde al 0,01 %.",
+        "Es el 1 % del periodo.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T18-010",
+      "enunciado": "Dos instancias durante 100 h cada una a 0,10 €/h, 50 GB de salida a 0,08 €/GB y 6 € fijos. ¿Qué coste resulta sin impuestos?",
+      "opciones": [
+        "20 €",
+        "24 €",
+        "30 €",
+        "26 €"
+      ],
+      "correcta": 2,
+      "justificacion": "El coste suma 2 × 100 × 0,10 de cómputo, 50 × 0,08 de tráfico y 6 fijos.",
+      "trampa": "Multiplica las horas por el número de instancias.",
+      "referencia": "https://learn.microsoft.com/es-es/azure/well-architected/cost-optimization/principles",
+      "explicacionesOpciones": [
+        "Solo cuenta el coste de cómputo.",
+        "Falta el importe fijo.",
+        null,
+        "Omite la salida de datos."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T18-011",
+      "enunciado": "El proveedor trata datos por cuenta del ayuntamiento. ¿Qué recoge expresamente el artículo 28.3.g del RGPD al finalizar el servicio?",
+      "opciones": [
+        "Conservar indefinidamente por defecto",
+        "Suprimir o devolver a elección del responsable y eliminar copias salvo conservación legal exigida",
+        "Dejar la elección al encargado",
+        "Publicar una copia anonimizada obligatoriamente"
+      ],
+      "correcta": 1,
+      "justificacion": "El responsable elige entre supresión y devolución. La conservación exigida por el Derecho de la Unión o de los Estados miembros constituye una excepción.",
+      "trampa": "Devolver los datos no autoriza a guardar una copia libremente.",
+      "referencia": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "explicacionesOpciones": [
+        "El contrato no crea esa obligación general.",
+        null,
+        "Decide el responsable.",
+        "El artículo no exige publicarla."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T18-012",
+      "enunciado": "¿Qué medida del anexo II del ENS se consulta específicamente para proteger servicios en la nube?",
+      "opciones": [
+        "op.nub.1",
+        "op.cont.1",
+        "op.acc.1",
+        "op.cont.3"
+      ],
+      "correcta": 0,
+      "justificacion": "La medida op.nub.1 del anexo II del Real Decreto 311/2022 se refiere a la protección de servicios en la nube.",
+      "trampa": "Localiza la familia de medidas antes de elegir el número.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        null,
+        "Se ocupa del análisis de impacto.",
+        "Se refiere a identificación.",
+        "Se ocupa de las pruebas periódicas de continuidad."
+      ]
+    }
+  ]
+}

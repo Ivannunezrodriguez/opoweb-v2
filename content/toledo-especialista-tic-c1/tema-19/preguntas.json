@@ -1,0 +1,245 @@
+{
+  "tema": 19,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T19-001",
+      "enunciado": "Hyper-V presenta una partición raíz con Windows. ¿Qué clasificación corresponde al hipervisor de Hyper-V?",
+      "opciones": [
+        "Tipo 2 por tener interfaz gráfica",
+        "Contenedor de procesos",
+        "Emulador de aplicaciones",
+        "Tipo 1"
+      ],
+      "correcta": 3,
+      "justificacion": "En Hyper-V el hipervisor actúa directamente sobre el hardware. La partición raíz presta funciones de gestión.",
+      "trampa": "La presencia de Windows en la gestión puede despistar.",
+      "referencia": "https://learn.microsoft.com/es-es/windows-server/virtualization/hyper-v/overview",
+      "explicacionesOpciones": [
+        "La interfaz de gestión no define la arquitectura.",
+        "Una VM puede ejecutar su propio núcleo.",
+        "Virtualiza recursos de máquina completa.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T19-002",
+      "enunciado": "¿Qué componente permite que varias máquinas virtuales invitadas compartan el hardware de un servidor?",
+      "opciones": [
+        "Cargador de arranque del invitado",
+        "Hipervisor",
+        "Cliente de escritorio remoto",
+        "Conmutador virtual"
+      ],
+      "correcta": 1,
+      "justificacion": "El hipervisor arbitra el acceso de las máquinas virtuales a los recursos físicos.",
+      "trampa": "Una pieza de la red virtual no gestiona por sí sola CPU y memoria.",
+      "referencia": "https://csrc.nist.gov/pubs/sp/800/125/final",
+      "explicacionesOpciones": [
+        "Arranca un sistema concreto.",
+        null,
+        "Presenta una sesión al usuario.",
+        "Conecta interfaces de red."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T19-003",
+      "enunciado": "Cuatro VM de 4 vCPU comparten 8 núcleos físicos. ¿Qué resulta de dividir vCPU asignadas entre núcleos físicos?",
+      "opciones": [
+        "2 a 1",
+        "1 a 2",
+        "4 a 1",
+        "1 a 1"
+      ],
+      "correcta": 0,
+      "justificacion": "Se asignan 16 vCPU sobre 8 núcleos. La relación 2 a 1 no garantiza rendimiento dedicado.",
+      "trampa": "Una vCPU asignada no equivale a un núcleo físico reservado.",
+      "referencia": "https://learn.microsoft.com/es-es/windows-server/virtualization/hyper-v/overview",
+      "explicacionesOpciones": [
+        null,
+        "Invierte el cociente.",
+        "Confunde las vCPU por máquina con la relación global.",
+        "Solo correspondería a ocho vCPU en total."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T19-004",
+      "enunciado": "Se quiere presentar solo la ventana del programa de padrón ejecutado en el servidor. ¿Qué opción encaja?",
+      "opciones": [
+        "Escritorio remoto completo",
+        "Instalación local en cada equipo",
+        "RemoteApp",
+        "Redirección de impresoras"
+      ],
+      "correcta": 2,
+      "justificacion": "RemoteApp publica aplicaciones individuales ejecutadas en el entorno remoto.",
+      "trampa": "La ventana local puede pertenecer a un proceso remoto.",
+      "referencia": "https://learn.microsoft.com/es-es/azure/virtual-desktop/overview",
+      "explicacionesOpciones": [
+        "Incluye el entorno de escritorio que se quiere evitar.",
+        "Ejecutaría el programa en los puestos.",
+        null,
+        "Comparte un periférico, sin publicar la aplicación."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T19-005",
+      "enunciado": "Varios empleados trabajan simultáneamente en sesiones distintas del mismo sistema operativo de escritorio remoto. ¿Qué modelo es?",
+      "opciones": [
+        "Una VM personal exclusiva por empleado",
+        "Réplica de contingencia",
+        "Host multisesión",
+        "Migración de almacenamiento"
+      ],
+      "correcta": 2,
+      "justificacion": "Un host multisesión atiende a varios usuarios con sesiones separadas en una misma instancia del sistema.",
+      "trampa": "Varias sesiones no implican varios sistemas invitados.",
+      "referencia": "https://learn.microsoft.com/es-es/azure/virtual-desktop/overview",
+      "explicacionesOpciones": [
+        "Exigiría instancias diferentes.",
+        "Proporciona recuperación ante fallos.",
+        null,
+        "Mueve discos, no define las sesiones."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T19-006",
+      "enunciado": "¿Qué comparten normalmente dos contenedores con aislamiento de procesos en el mismo host Linux?",
+      "opciones": [
+        "El núcleo del host",
+        "Un sistema invitado completo por contenedor",
+        "Todos los archivos de aplicación",
+        "El mismo espacio de procesos sin aislamiento"
+      ],
+      "correcta": 0,
+      "justificacion": "El aislamiento de procesos permite separar los espacios de usuario mientras se comparte el núcleo del anfitrión.",
+      "trampa": "No generalices al aislamiento mediante máquinas virtuales ligeras.",
+      "referencia": "https://learn.microsoft.com/es-es/virtualization/windowscontainers/about/containers-vs-vm",
+      "explicacionesOpciones": [
+        null,
+        "Eso caracteriza a la virtualización de máquinas.",
+        "Cada imagen puede aportar archivos diferentes.",
+        "El aislamiento permite vistas separadas."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T19-007",
+      "enunciado": "Se declaran cuatro réplicas en un Deployment y desaparece un Pod. ¿Qué comportamiento se espera si hay capacidad?",
+      "opciones": [
+        "El Service genera un disco de copia",
+        "El controlador del ReplicaSet intenta recuperar el número deseado",
+        "La imagen se modifica para contener una réplica",
+        "Se restaura la memoria del proceso perdido"
+      ],
+      "correcta": 1,
+      "justificacion": "La reconciliación compara el estado observado y el deseado y crea reemplazos cuando procede.",
+      "trampa": "Recuperar el número de réplicas no restaura el estado en memoria.",
+      "referencia": "https://kubernetes.io/es/docs/concepts/overview/",
+      "explicacionesOpciones": [
+        "El Service da acceso de red.",
+        null,
+        "La cantidad se declara en los recursos de orquestación.",
+        "El reemplazo inicia otro proceso."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T19-008",
+      "enunciado": "Se va a apagar un host sano para cambiar memoria. Ambos hosts son compatibles y se desea mantener la VM ejecutándose durante el traslado. ¿Qué procede?",
+      "opciones": [
+        "Migración en frío",
+        "Restauración de una copia antigua",
+        "Reinicio forzado del host",
+        "Migración en vivo"
+      ],
+      "correcta": 3,
+      "justificacion": "Una migración en vivo transfiere una máquina en ejecución entre hosts compatibles sin exigir un apagado planificado del invitado.",
+      "trampa": "El origen debe poder participar en la operación.",
+      "referencia": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/manage/live-migration-overview",
+      "explicacionesOpciones": [
+        "Requiere detener la carga.",
+        "Puede perder trabajo reciente.",
+        "Interrumpe las VM antes del traslado.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T19-009",
+      "enunciado": "Un host ya ha perdido la alimentación. Sus discos compartidos siguen operativos y el clúster conserva quórum. ¿Qué mecanismo permite recuperar allí una VM protegida en otro nodo?",
+      "opciones": [
+        "Conmutación por error con reinicio de la VM",
+        "Migración en vivo desde el host apagado",
+        "Balanceo DNS por sí solo",
+        "Ampliación de CPU del host caído"
+      ],
+      "correcta": 0,
+      "justificacion": "Ante el fallo del host, el clúster puede reiniciar la carga en un nodo apto y producirse una interrupción.",
+      "trampa": "Alta disponibilidad admite un intervalo de recuperación.",
+      "referencia": "https://learn.microsoft.com/en-us/windows-server/failover-clustering/failover-clustering-overview",
+      "explicacionesOpciones": [
+        null,
+        "El origen ya no puede transferir su estado.",
+        "Redirige solicitudes, sin arrancar la VM.",
+        "No recupera el suministro."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T19-010",
+      "enunciado": "Tres nodos aportan 48 GiB útiles cada uno. Tras perder uno, ¿qué margen agregado queda para una carga total de 88 GiB?",
+      "opciones": [
+        "56 GiB",
+        "40 GiB",
+        "96 GiB",
+        "8 GiB"
+      ],
+      "correcta": 3,
+      "justificacion": "Tras un fallo quedan 96 GiB y la carga ocupa 88. Debe comprobarse además el encaje de cada VM.",
+      "trampa": "El margen agregado puede ocultar un problema de distribución.",
+      "referencia": "https://learn.microsoft.com/en-us/windows-server/failover-clustering/failover-clustering-overview",
+      "explicacionesOpciones": [
+        "Es el margen con todos los nodos.",
+        "Resta solo un nodo a la carga.",
+        "Es la capacidad restante antes de alojar la carga.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T19-011",
+      "enunciado": "Se pierde la sede antes de enviar el último lote de cambios de Hyper-V Replica. ¿Qué riesgo existe?",
+      "opciones": [
+        "Que todas las escrituras estén confirmadas en ambas sedes por definición",
+        "Que la VM original siga ejecutándose sin energía",
+        "Que falten escrituras recientes en destino",
+        "Que exista automáticamente una copia histórica de cada escritura"
+      ],
+      "correcta": 2,
+      "justificacion": "La réplica asíncrona admite un desfase entre las escrituras locales y su llegada al destino.",
+      "trampa": "Mide el último punto recuperable.",
+      "referencia": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/replication-overview",
+      "explicacionesOpciones": [
+        "Eso presupone sincronía.",
+        "La réplica no alimenta el origen.",
+        null,
+        "No se garantiza una versión por operación."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T19-012",
+      "enunciado": "Tras perder el centro principal, ¿qué evidencia permite acreditar la recuperación funcional del registro municipal?",
+      "opciones": [
+        "Comprobar que la VM responde a la red",
+        "Completar una inscripción de prueba y verificar su justificante y persistencia en contingencia",
+        "Leer el inventario de copias",
+        "Confirmar que abre la portada"
+      ],
+      "correcta": 1,
+      "justificacion": "La prueba de recuperación debe validar el proceso de negocio y sus dependencias en el entorno alternativo.",
+      "trampa": "Arrancar infraestructura es solo una fase de la recuperación.",
+      "referencia": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery",
+      "explicacionesOpciones": [
+        "No comprueba la aplicación.",
+        null,
+        "No acredita su restauración.",
+        "No prueba las escrituras ni la emisión de justificantes."
+      ]
+    }
+  ]
+}

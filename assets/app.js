@@ -561,7 +561,7 @@ async function loadManualDocument(theme, rawFile) {
 // Comprobar el hostname exacto evita aceptar sitios que imiten una fuente.
 const QUICK_FICHA_HOSTS = new Set([
   'www.boe.es', 'boe.es', 'eur-lex.europa.eu',
-  'www.toledo.es', 'www.aepd.es', 'www.ccn-cert.cni.es',
+  'www.toledo.es', 'www.aepd.es', 'kubernetes.io', 'www.ibm.com', 'www.ccn-cert.cni.es',
   'bop.diputoledo.es', 'www.diputoledo.es', 'diputoledo.es',
   'support.microsoft.com', 'www.rfc-editor.org', 'spec.openapis.org', 'openid.net', 'cpre.ireb.org', 'scrumguides.org', 'kanbanguides.org', 'docs.github.com', 'developer.hashicorp.com', 'ieeecs-media.computer.org', 'opentelemetry.io', 'sre.google', 'git-scm.com', 'semver.org', 'www.istqb.org', 'docs.kernel.org', 'www.juniper.net', 'www.ieee802.org', 'administracionelectronica.gob.es', 'www.itu.int', 'www.iana.org', 'www.nist.gov', 'data.europa.eu', 'docs.npmjs.com', 'learn.microsoft.com', 'www.w3.org', 'www.typescriptlang.org', 'web.dev', 'react.dev',
   'help.libreoffice.org', 'books.libreoffice.org',
@@ -681,7 +681,7 @@ async function loadQuestions(theme) {
 function openTheme(theme, { push = true } = {}) {
   const url = `#${activeCall.id}/tema-${theme.numero}`;
   if (push) history.pushState({ view: 'theme', callId: activeCall.id, theme: theme.numero }, '', url);
-  const ticExercises = {9:'protección de datos', 10:'administración electrónica', 11:'seguridad e implantación del ENS', 12:'interoperabilidad', 21:'continuidad y recuperación', 22:'SQL', 23:'modelado y trazabilidad', 24:'programación y diseño', 25:'arquitectura y resiliencia', 26:'reserva web accesible', 27:'integración de inscripciones', 28:'requisitos y flujo', 29:'entrega segura de reservas', 30:'continuidad de cita previa', 31:'release de sede municipal', 32:'calidad del portal de citas', 33:'panel municipal de citas', 34:'conectividad entre sedes', 35:'LAN de biblioteca municipal', 36:'monitorización de red municipal', 37:'diagnóstico por capas', 38:'interconexión administrativa municipal', 39:'seguridad defensiva municipal', 40:'desarrollo seguro de citas municipales'};
+  const ticExercises = {9:'protección de datos', 10:'administración electrónica', 11:'seguridad e implantación del ENS', 12:'interoperabilidad', 18:'sede en la nube', 19:'mantenimiento del centro municipal', 20:'recuperación del archivo', 21:'continuidad y recuperación', 22:'SQL', 23:'modelado y trazabilidad', 24:'programación y diseño', 25:'arquitectura y resiliencia', 26:'reserva web accesible', 27:'integración de inscripciones', 28:'requisitos y flujo', 29:'entrega segura de reservas', 30:'continuidad de cita previa', 31:'release de sede municipal', 32:'calidad del portal de citas', 33:'panel municipal de citas', 34:'conectividad entre sedes', 35:'LAN de biblioteca municipal', 36:'monitorización de red municipal', 37:'diagnóstico por capas', 38:'interconexión administrativa municipal', 39:'seguridad defensiva municipal', 40:'desarrollo seguro de citas municipales'};
   const exerciseLabel = activeCall.id === 'toledo-especialista-tic-c1-2026' ? ticExercises[theme.numero] : null;
   const exerciseLink = exerciseLabel
     ? '<a class="btn secondary" href="content/toledo-especialista-tic-c1/tema-'+String(theme.numero).padStart(2,'0')+'/supuesto.html">Resolver supuesto de '+exerciseLabel+'</a>' : '';

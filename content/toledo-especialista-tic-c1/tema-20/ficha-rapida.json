@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://csrc.nist.gov/pubs/sp/800/209/final",
+    "label": "NIST SP 800-209 · Almacenamiento"
+  },
+  "additionalSources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-concept",
+      "label": "Microsoft · Inmutabilidad"
+    },
+    {
+      "url": "https://www.ibm.com/think/topics/network-attached-storage",
+      "label": "IBM · NAS"
+    },
+    {
+      "url": "https://www.ibm.com/think/topics/storage-area-network",
+      "label": "IBM · SAN"
+    },
+    {
+      "url": "https://learn.microsoft.com/es-es/azure/storage/blobs/storage-blobs-introduction",
+      "label": "Microsoft · Blob Storage"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/storage-spaces-direct-overview",
+      "label": "Microsoft · Storage Spaces Direct"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/storage-options",
+      "label": "Microsoft · Opciones de almacenamiento"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/checkpoints",
+      "label": "Microsoft · Puntos de control"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/storage/data-deduplication/overview",
+      "label": "Microsoft · Deduplicación"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery",
+      "label": "Microsoft · Recuperación ante desastres"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Conexión directa",
+      "articles": "NIST SP 800-209 · Almacenamiento",
+      "fact": "DAS conecta el almacenamiento directamente al equipo que lo utiliza.",
+      "trap": "Que el servidor luego comparta archivos no cambia cómo se conecta ese disco."
+    },
+    {
+      "title": "Acceso por archivos",
+      "articles": "IBM · NAS",
+      "fact": "Un NAS ofrece acceso a archivos y directorios mediante protocolos como SMB o NFS.",
+      "trap": "Identifica la interfaz que recibe el consumidor."
+    },
+    {
+      "title": "Acceso por bloques",
+      "articles": "IBM · SAN",
+      "fact": "Una SAN de bloques presenta almacenamiento al host, que puede crear y gestionar el sistema de archivos.",
+      "trap": "Que se use Ethernet no implica NAS."
+    },
+    {
+      "title": "Objetos",
+      "articles": "Microsoft · Blob Storage",
+      "fact": "El almacenamiento de objetos reúne contenido, identificador y metadatos y admite acceso mediante API.",
+      "trap": "Una clave con barras puede simular carpetas."
+    },
+    {
+      "title": "Copia incremental",
+      "articles": "NIST SP 800-209 · Almacenamiento",
+      "fact": "La cadena incremental clásica requiere la base completa y cada incremento posterior hasta el punto elegido.",
+      "trap": "Comprueba respecto a qué copia se miden los cambios."
+    },
+    {
+      "title": "Copia diferencial",
+      "articles": "NIST SP 800-209 · Almacenamiento",
+      "fact": "La diferencial acumula cambios desde la última completa, por lo que basta la base y la diferencial elegida.",
+      "trap": "La última diferencial sustituye a las anteriores para ese punto de restauración."
+    },
+    {
+      "title": "Instantáneas",
+      "articles": "Microsoft · Puntos de control",
+      "fact": "Una instantánea dependiente del origen comparte su riesgo físico. Una copia independiente debe poder restaurarse sin él.",
+      "trap": "Comprueba qué bloques necesita la instantánea para poder leerse."
+    },
+    {
+      "title": "Deduplicación",
+      "articles": "Microsoft · Deduplicación",
+      "fact": "La deduplicación identifica fragmentos redundantes y mantiene referencias a contenido común.",
+      "trap": "Reducir el tamaño de un archivo y eliminar repetición entre archivos son operaciones distintas."
+    }
+  ],
+  "editorialNote": "Ejemplos didácticos. Los parámetros de capacidad y tiempo se fijan en cada ejercicio."
+}
