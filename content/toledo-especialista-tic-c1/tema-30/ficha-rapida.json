@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "21/12/2026",
+  "source": {
+    "label": "IEEE Computer Society · SWEBOK (mantenimiento)",
+    "url": "https://ieeecs-media.computer.org/media/education/swebok/swebok-v3.pdf#page=107"
+  },
+  "additionalSources": [
+    {
+      "label": "OpenTelemetry · Señales",
+      "url": "https://opentelemetry.io/docs/concepts/signals/"
+    },
+    {
+      "label": "Google SRE · Monitorización",
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+    },
+    {
+      "label": "NIST · Planificación de contingencia",
+      "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Correctivo",
+      "fact": "Repara fallos observados tras la entrega.",
+      "trap": "Si el defecto ya se manifiesta, no se clasifica por el momento de la próxima publicación.",
+      "articles": "Tema 30 · preparación técnica"
+    },
+    {
+      "title": "Adaptativo",
+      "fact": "Conserva utilidad cuando cambia el entorno externo.",
+      "trap": "Compatibilidad con una nueva API no es necesariamente una prestación nueva.",
+      "articles": "Tema 30 · preparación técnica"
+    },
+    {
+      "title": "Perfectivo",
+      "fact": "Mejora atributos como rendimiento, mantenibilidad o experiencia.",
+      "trap": "Si corrige un requisito ya incumplido, puede predominar corrección.",
+      "articles": "Tema 30 · preparación técnica"
+    },
+    {
+      "title": "Preventivo",
+      "fact": "Reduce fallos latentes antes de que se manifiesten.",
+      "trap": "Refactorizar no determina por sí solo el tipo: importa el objetivo.",
+      "articles": "Tema 30 · preparación técnica"
+    },
+    {
+      "title": "Incidencia",
+      "fact": "Detectar, evaluar, coordinar, mitigar, verificar y aprender.",
+      "trap": "Recuperar el servicio no prueba que se haya eliminado la causa.",
+      "articles": "Tema 30 · preparación técnica"
+    },
+    {
+      "title": "Métricas, logs y trazas",
+      "fact": "Agregados, eventos contextualizados y recorrido de una solicitud.",
+      "trap": "Un contador no localiza el paso lento; una traza muestreada no mide por sí sola el volumen.",
+      "articles": "Tema 30 · preparación técnica"
+    },
+    {
+      "title": "SLI, SLO y SLA",
+      "fact": "Indicador medido, objetivo y acuerdo formal.",
+      "trap": "No confundas latencia con disponibilidad; explicita población y ventana.",
+      "articles": "Tema 30 · preparación técnica"
+    },
+    {
+      "title": "RTO y RPO",
+      "fact": "Tiempo máximo objetivo y pérdida temporal de datos tolerada.",
+      "trap": "Un respaldo exitoso no acredita ni su restauración ni el cumplimiento de los objetivos.",
+      "articles": "Tema 30 · preparación técnica"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "tema": 36,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T36-001",
+      "enunciado": "¿Qué diferencia un sondeo periódico SNMP de una notificación enviada por el dispositivo?",
+      "opciones": [
+        "En el sondeo el gestor consulta objetos; una notificación comunica un evento iniciado por el agente",
+        "El sondeo siempre modifica la configuración",
+        "Una notificación es una consulta DNS periódica",
+        "Las dos operaciones requieren intervención manual"
+      ],
+      "correcta": 0,
+      "justificacion": "El gestor comprueba valores de forma periódica y el agente puede emitir notificaciones ante eventos.",
+      "trampa": "Un evento no sustituye un indicador periódico; se complementan.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc3411",
+      "explicacionesOpciones": [
+        null,
+        "Una lectura de objetos no implica escritura.",
+        "DNS resuelve nombres y no representa el mecanismo de notificación.",
+        "Se pueden automatizar ambos mecanismos."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T36-002",
+      "enunciado": "¿Qué nivel de seguridad SNMPv3 proporciona autenticación y confidencialidad del mensaje?",
+      "opciones": [
+        "noAuthNoPriv",
+        "authNoPriv",
+        "authPriv",
+        "Una community de SNMPv2c de gran longitud"
+      ],
+      "correcta": 2,
+      "justificacion": "authPriv combina comprobación de autenticidad y protección de privacidad de acuerdo con la configuración del modelo de seguridad.",
+      "trampa": "SNMPv3 no cifra automáticamente todos los intercambios.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc3414",
+      "explicacionesOpciones": [
+        "No habilita autenticación ni privacidad.",
+        "Autentica pero no ofrece privacidad del mensaje.",
+        null,
+        "Una cadena larga no introduce cifrado del protocolo."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T36-003",
+      "enunciado": "En un syslog, ¿qué diferencia una severidad de una facility?",
+      "opciones": [
+        "Ambos campos indican el tiempo de respuesta del dispositivo",
+        "La severidad clasifica la importancia; facility identifica una categoría de origen del mensaje",
+        "Facility siempre contiene la dirección IP del remitente",
+        "La severidad determina qué usuario podrá leer el evento"
+      ],
+      "correcta": 1,
+      "justificacion": "Son dos dimensiones del valor PRI en el formato syslog.",
+      "trampa": "El nivel numérico no mide tráfico ni latencia.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc5424",
+      "explicacionesOpciones": [
+        "Ninguno de los dos representa la duración.",
+        null,
+        "La categoría no identifica de manera unívoca el dispositivo.",
+        "El permiso de acceso se aplica por políticas del sistema de registros."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T36-004",
+      "enunciado": "¿Qué proporciona IPFIX de forma característica para analizar el tráfico?",
+      "opciones": [
+        "Una copia íntegra de cada documento intercambiado",
+        "El estado de cada contraseña de usuario",
+        "El historial de configuración de los equipos por sí solo",
+        "Registros de flujos definidos por claves y campos exportados mediante plantillas"
+      ],
+      "correcta": 3,
+      "justificacion": "El exportador describe los campos y sus valores agregados o asociados a cada flujo.",
+      "trampa": "Una exportación de flujos no debe confundirse con captura íntegra de paquetes.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc7011",
+      "explicacionesOpciones": [
+        "No precisa almacenar el contenido de cada documento.",
+        "No es un sistema de inventario de credenciales.",
+        "El protocolo describe información de flujos, no constituye por sí solo repositorio de configuración.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T36-005",
+      "enunciado": "En un enlace de 100 Mbit/s, el contador de octetos de entrada aumenta 375.000.000 en 60 segundos sin reinicios. ¿Cuál es la utilización media de entrada?",
+      "opciones": [
+        "5 %",
+        "50 %",
+        "62,5 %",
+        "100 %"
+      ],
+      "correcta": 1,
+      "justificacion": "375.000.000 × 8 / 60 = 50.000.000 bit/s; dividido por 100.000.000 equivale a 50 %.",
+      "trampa": "Convierte octetos a bits y no mezcles unidades.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc2863",
+      "explicacionesOpciones": [
+        "Omitir la conversión por ocho no produce la tasa declarada.",
+        null,
+        "No corresponde a dividir 50 Mbit/s entre 100 Mbit/s.",
+        "El incremento no alcanza la capacidad nominal durante la ventana."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T36-006",
+      "enunciado": "Un contador de octetos pasa de un valor alto a uno mucho menor tras reiniciar una interfaz. ¿Cómo evitar una tasa falsa?",
+      "opciones": [
+        "Tomar siempre el valor absoluto de la diferencia",
+        "Dividir el último valor entre el anterior",
+        "Usar la diferencia negativa como caída de demanda",
+        "Detectar reinicio o discontinuidad, descartar o tratar el intervalo y recalcular desde una muestra válida"
+      ],
+      "correcta": 3,
+      "justificacion": "Una discontinuidad rompe la hipótesis de que ambos valores pertenecen a la misma secuencia del contador.",
+      "trampa": "Los contadores de anchura finita también pueden desbordarse; la regla debe conocer la fuente.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc2863",
+      "explicacionesOpciones": [
+        "El valor absoluto puede inventar un gran volumen.",
+        "El cociente no expresa octetos por unidad de tiempo.",
+        "El tráfico transmitido no se vuelve negativo por reiniciar.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T36-007",
+      "enunciado": "¿Qué se obtiene al agrupar alertas de cuarenta equipos inaccesibles cuando todos dependen de un mismo enlace caído?",
+      "opciones": [
+        "Se reduce ruido y se presenta una incidencia correlacionada, sin perder eventos y alcance",
+        "Se demuestra sin más la causa de la avería",
+        "Cada dispositivo recupera automáticamente conexión",
+        "Se hace innecesaria la confirmación desde el servicio"
+      ],
+      "correcta": 0,
+      "justificacion": "Agrupar por dependencia y tiempo facilita priorizar sin borrar evidencia.",
+      "trampa": "La correlación orienta el diagnóstico, no garantiza causalidad.",
+      "referencia": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "explicacionesOpciones": [
+        null,
+        "Puede haber varias causas y se deben verificar.",
+        "Agrupar es una operación sobre avisos, no reparación física.",
+        "La recuperación debe acreditarse desde el servicio afectado."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T36-008",
+      "enunciado": "Una sonda envía solicitudes a un portal; el switch informa de estado y errores de su interfaz. ¿Qué aporta combinarlos?",
+      "opciones": [
+        "Información duplicada que siempre hay que eliminar",
+        "Prueba completa de que no existe ninguna incidencia",
+        "Perspectiva del servicio y del componente para acotar fallos",
+        "Solo un inventario de direcciones MAC"
+      ],
+      "correcta": 2,
+      "justificacion": "Se contrastan señales de usuario y de infraestructura, que no siempre coinciden.",
+      "trampa": "Un estado físico activo no demuestra que la aplicación responda.",
+      "referencia": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "explicacionesOpciones": [
+        "Miden objetos diferentes y aportan contexto.",
+        "Las dos señales no cubren todos los fallos posibles.",
+        null,
+        "Las sondas y errores describen funcionamiento, no solo identidad."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T36-009",
+      "enunciado": "En 30 días de 24 horas, un servicio estuvo indisponible durante 90 minutos de acuerdo con su indicador temporal. ¿Qué disponibilidad tiene?",
+      "opciones": [
+        "99,99 %",
+        "98,50 %",
+        "90 %",
+        "Aproximadamente 99,79 %"
+      ],
+      "correcta": 3,
+      "justificacion": "(43.200 − 90) / 43.200 × 100 = 99,7917 %.",
+      "trampa": "El resultado depende de la ventana y de cómo se define indisponibilidad.",
+      "referencia": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "explicacionesOpciones": [
+        "Esa cifra permitiría solo unos 4,32 minutos de caída.",
+        "El porcentaje de pérdida no es 1,5 % para 90 minutos mensuales.",
+        "El valor 90 representa minutos, no un porcentaje.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T36-010",
+      "enunciado": "Un enlace tiene picos breves de saturación, pero su media diaria es baja. ¿Qué medida ayuda a planificar capacidad?",
+      "opciones": [
+        "Solo la media diaria",
+        "Distribución de utilización en ventanas cortas, colas, descartes y tendencia por periodo de demanda",
+        "Cambiar el rango del eje del gráfico",
+        "Medir exclusivamente el inventario de equipos"
+      ],
+      "correcta": 1,
+      "justificacion": "Combina evolución y picos con indicadores de congestión, sin asumir que una media baja basta.",
+      "trampa": "Una media puede ocultar la demanda en momentos críticos.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc2863",
+      "explicacionesOpciones": [
+        "Oculta episodios cortos que afectan a usuarios.",
+        null,
+        "Una escala distinta no aporta nueva información sobre capacidad.",
+        "El inventario explica recursos disponibles, no su uso temporal."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T36-011",
+      "enunciado": "¿Qué ventaja aporta telemetría de suscripción frente a sondeos muy espaciados, cuando el dispositivo y colector la soportan?",
+      "opciones": [
+        "Garantiza que nunca se pierdan muestras ni se desborde el colector",
+        "Sustituye todo inventario y los registros de eventos",
+        "Puede entregar medidas más frecuentes o al cambiar, reduciendo puntos ciegos entre sondeos",
+        "Obliga a recopilar la carga útil de las comunicaciones"
+      ],
+      "correcta": 2,
+      "justificacion": "Puede mejorar resolución temporal; hay que dimensionar, supervisar pérdida y controlar volumen.",
+      "trampa": "Enviar más datos sin control puede perjudicar al colector.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc9232",
+      "explicacionesOpciones": [
+        "Fallos y límites de capacidad también afectan a la telemetría.",
+        "Las señales no sustituyen la identificación de equipos y cambios.",
+        null,
+        "La monitorización no exige capturar contenidos privados."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T36-012",
+      "enunciado": "¿Qué inventario facilita priorizar una incidencia de red municipal?",
+      "opciones": [
+        "Equipo, ubicación, función, dependencias, responsable, versión, enlaces y criticidad actualizados",
+        "Una lista de IP sin información de servicio",
+        "El nombre del proveedor sin los circuitos asociados",
+        "Un listado con contraseñas de dispositivos"
+      ],
+      "correcta": 0,
+      "justificacion": "Relacionar activos y dependencias con servicios permite estimar impacto y coordinar recuperación.",
+      "trampa": "El inventario operativo no debe almacenar secretos en claro ni dar acceso general a ellos.",
+      "referencia": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "explicacionesOpciones": [
+        null,
+        "No permite localizar el servicio o responsable con fiabilidad.",
+        "El proveedor sin identificación del circuito no delimita impacto.",
+        "Las credenciales deben gestionarse mediante controles separados."
+      ]
+    }
+  ]
+}

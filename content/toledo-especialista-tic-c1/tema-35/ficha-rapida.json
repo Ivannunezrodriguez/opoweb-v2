@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "label": "Linux Kernel · Puentes Ethernet, VLAN y STP",
+    "url": "https://docs.kernel.org/networking/bridge.html"
+  },
+  "additionalSources": [
+    {
+      "label": "Linux Kernel · Bonding y 802.3ad",
+      "url": "https://docs.kernel.org/networking/bonding.html"
+    },
+    {
+      "label": "IETF · EAP-TLS (RFC 9190)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9190"
+    },
+    {
+      "label": "NIST · Seguridad de redes inalámbricas (SP 800-153)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/153/final"
+    },
+    {
+      "label": "IETF · EAP (RFC 3748)",
+      "url": "https://www.rfc-editor.org/rfc/rfc3748"
+    },
+    {
+      "label": "IEEE · Rapid Spanning Tree",
+      "url": "https://www.ieee802.org/1/pages/802.1w.html"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Ethernet y Wi-Fi",
+      "fact": "Dúplex completo en enlaces conmutados; uso compartido del tiempo de radio en WLAN.",
+      "trap": "La tasa nominal de radio no es el caudal de cada cliente.",
+      "articles": "Tema 35 · preparación técnica"
+    },
+    {
+      "title": "VLAN y troncal",
+      "fact": "Clasifica tráfico de acceso y transporta varias VLAN con separación lógica.",
+      "trap": "Una VLAN por sí sola no filtra el tráfico enrutado.",
+      "articles": "Tema 35 · preparación técnica"
+    },
+    {
+      "title": "STP y RSTP",
+      "fact": "Evitan bucles al elegir una topología activa; RSTP busca convergencia más rápida.",
+      "trap": "No presupongas que todos los caminos físicos reenvían.",
+      "articles": "Tema 35 · preparación técnica"
+    },
+    {
+      "title": "Agregación y LACP",
+      "fact": "Agrupa enlaces compatibles y distribuye flujos según políticas.",
+      "trap": "Dos miembros no garantizan el doble para un flujo.",
+      "articles": "Tema 35 · preparación técnica"
+    },
+    {
+      "title": "Segmentación",
+      "fact": "Separa perfiles y permite únicamente los flujos que necesitan.",
+      "trap": "Filtrar entre segmentos es distinto de crear VLAN.",
+      "articles": "Tema 35 · preparación técnica"
+    },
+    {
+      "title": "802.1X y EAP",
+      "fact": "Suplicante, autenticador y servidor; EAP transporta el método de autenticación.",
+      "trap": "El switch controla acceso y no tiene por qué emitir certificados.",
+      "articles": "Tema 35 · preparación técnica"
+    },
+    {
+      "title": "Identidades e inventario",
+      "fact": "Gestiona altas, cambios, bajas, certificados, firmware y excepciones.",
+      "trap": "No conviertas una excepción temporal en acceso general.",
+      "articles": "Tema 35 · preparación técnica"
+    },
+    {
+      "title": "Seguridad inalámbrica",
+      "fact": "Configuración empresarial verificada, invitados separados y vigilancia autorizada.",
+      "trap": "Ocultar el SSID no reemplaza la autenticación.",
+      "articles": "Tema 35 · preparación técnica"
+    }
+  ]
+}

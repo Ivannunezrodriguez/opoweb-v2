@@ -1,0 +1,245 @@
+{
+  "tema": 34,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T34-001",
+      "enunciado": "Dos edificios requieren conexión entre armarios, con distancia superior a la admisible para el cobre instalado y entorno de alta interferencia electromagnética. ¿Qué medio valorar primero?",
+      "opciones": [
+        "Fibra óptica con módulos adecuados al alcance",
+        "Un cable de cobre del mismo tipo y mayor longitud",
+        "Un tramo Wi-Fi sin estudio de cobertura",
+        "Una VLAN como sustituto del medio físico"
+      ],
+      "correcta": 0,
+      "justificacion": "La fibra evita interferencia electromagnética en la transmisión y puede cubrir el alcance con ópticas adecuadas.",
+      "trampa": "Fibra y módulos deben ser compatibles.",
+      "referencia": "https://www.juniper.net/documentation/us/en/hardware/lwc-hardware-guide/lwc/topics/topic-map/lwc-cable-transceiver-planning.html",
+      "explicacionesOpciones": [
+        null,
+        "Superar la especificación del enlace no resuelve distancia ni interferencia.",
+        "Una red inalámbrica necesita validar condiciones de cobertura y capacidad.",
+        "Una VLAN organiza tráfico, pero necesita un medio."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T34-002",
+      "enunciado": "Dos equipos pertenecen a la misma VLAN y un switch conoce la ubicación de ambos. ¿Qué usa para reenviar la trama unicast dentro de esa VLAN?",
+      "opciones": [
+        "La consulta al DNS",
+        "La tabla de rutas IP del proveedor",
+        "La tabla de direcciones MAC asociada a la VLAN",
+        "Las concesiones DHCP"
+      ],
+      "correcta": 2,
+      "justificacion": "Un puente Ethernet selecciona el puerto por MAC de destino en ese dominio.",
+      "trampa": "Un switch multicapa puede hacer routing, pero aquí se pregunta por conmutación de tramas.",
+      "referencia": "https://docs.kernel.org/networking/bridge.html",
+      "explicacionesOpciones": [
+        "DNS traduce nombres y no decide el puerto Ethernet.",
+        "El routing no es necesario dentro de la misma VLAN para el caso descrito.",
+        null,
+        "Una concesión asigna parámetros IP y no sustituye la tabla MAC."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T34-003",
+      "enunciado": "¿Cuál es la dirección de red de 192.0.2.77/26?",
+      "opciones": [
+        "192.0.2.0",
+        "192.0.2.64",
+        "192.0.2.77",
+        "192.0.2.127"
+      ],
+      "correcta": 1,
+      "justificacion": "Un /26 deja seis bits de host. El bloque que contiene 77 comienza en 64 y termina en 127.",
+      "trampa": "Calcula los límites del prefijo, no el inicio del /24.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc4632",
+      "explicacionesOpciones": [
+        "Corresponde al primer bloque de 64 direcciones, que no contiene 77.",
+        null,
+        "Es la dirección del equipo, no la red.",
+        "Es el último valor del bloque, broadcast del /26 indicado."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T34-004",
+      "enunciado": "Un router conoce 0.0.0.0/0, 192.0.2.0/24 y 192.0.2.64/26. ¿Qué prefijo elige para 192.0.2.77 si todas las rutas son utilizables?",
+      "opciones": [
+        "0.0.0.0/0",
+        "192.0.2.0/24",
+        "El que se insertó primero",
+        "192.0.2.64/26"
+      ],
+      "correcta": 3,
+      "justificacion": "Entre prefijos coincidentes se usa el más largo.",
+      "trampa": "Precio, métrica y protocolo no sustituyen la comparación de longitud entre prefijos distintos.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc4632",
+      "explicacionesOpciones": [
+        "La ruta por defecto es la menos específica.",
+        "El /24 coincide, pero abarca más direcciones que el /26.",
+        "No se decide por orden de inserción frente a prefijos distintos.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T34-005",
+      "enunciado": "¿Qué diferencia caracteriza a IPv6 en el caso general?",
+      "opciones": [
+        "Tiene direcciones de 64 bits",
+        "Usa direcciones de 128 bits y no dispone de broadcast IPv4",
+        "Los routers de tránsito pueden fragmentar como en IPv4",
+        "Siempre obliga a traducir direcciones para comunicar subredes"
+      ],
+      "correcta": 1,
+      "justificacion": "El protocolo usa direcciones de 128 bits y emplea multicast para funciones que no requieren broadcast.",
+      "trampa": "No confundas el tamaño de un prefijo o parte de interfaz con la dirección completa.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc4291",
+      "explicacionesOpciones": [
+        "Una dirección IPv6 completa ocupa 128 bits.",
+        null,
+        "La fragmentación IPv6 corresponde al origen, no al router intermedio.",
+        "El enrutamiento entre prefijos no exige traducción."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T34-006",
+      "enunciado": "¿Qué servicio proporciona a un equipo IPv4 una concesión temporal con dirección y parámetros como router y DNS?",
+      "opciones": [
+        "DNS",
+        "NAT",
+        "TCP",
+        "DHCP"
+      ],
+      "correcta": 3,
+      "justificacion": "DHCP asigna la dirección y opciones de configuración, normalmente mediante una concesión.",
+      "trampa": "Un cliente puede obtener la dirección del servidor DNS por DHCP, pero son servicios distintos.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc2131",
+      "explicacionesOpciones": [
+        "Resuelve nombres, no asigna la configuración del cliente.",
+        "Traduce direcciones o puertos, no concede configuraciones.",
+        "Es un protocolo de transporte, no de configuración IP.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T34-007",
+      "enunciado": "Un resolvedor tiene en caché un registro positivo cuyo TTL no ha vencido. ¿Qué explica que algunos clientes aún vean la dirección anterior tras el cambio autorizado?",
+      "opciones": [
+        "La respuesta anterior puede reutilizarse hasta agotar el TTL",
+        "DHCP prohíbe actualizaciones de nombres durante la concesión",
+        "La traducción NAT bloquea nuevos registros",
+        "Los switches replican las respuestas antiguas indefinidamente"
+      ],
+      "correcta": 0,
+      "justificacion": "La caché DNS evita consultar por cada petición y conserva el registro durante el tiempo permitido.",
+      "trampa": "Actualizar el servidor autoritativo no vacía de inmediato todas las cachés.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc1034",
+      "explicacionesOpciones": [
+        null,
+        "La concesión no gobierna la vigencia de un registro en un resolvedor.",
+        "NAT no determina el TTL de la caché DNS.",
+        "La conmutación Ethernet no mantiene por sí misma esa caché."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T34-008",
+      "enunciado": "¿Qué propiedad ofrece TCP a la aplicación?",
+      "opciones": [
+        "Entrega orientada a mensajes como UDP",
+        "Una latencia máxima garantizada",
+        "Un flujo de bytes ordenado y fiable mientras funciona la conexión",
+        "Cifrado incorporado de los datos de aplicación"
+      ],
+      "correcta": 2,
+      "justificacion": "TCP organiza el flujo y retransmite pérdidas dentro de su funcionamiento; la aplicación define sus mensajes.",
+      "trampa": "El flujo no conserva las fronteras de cada escritura.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc9293",
+      "explicacionesOpciones": [
+        "Los límites de escritura no son fronteras de mensajes TCP.",
+        "La retransmisión puede aumentar latencia y no fija un máximo.",
+        null,
+        "La protección del contenido corresponde a otras capas o protocolos, no a TCP por sí solo."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T34-009",
+      "enunciado": "Varios equipos internos salen usando una misma IPv4 pública. ¿Qué mecanismo permite distinguir flujos al compartirla?",
+      "opciones": [
+        "Enrutamiento por prefijo sin traducción",
+        "Cambio de VLAN en cada conexión",
+        "DNS con un registro por equipo",
+        "Traducción de dirección y puertos con estado de correspondencias"
+      ],
+      "correcta": 3,
+      "justificacion": "NAPT/PAT distingue flujos mediante correspondencias de dirección y puerto.",
+      "trampa": "Traducir direcciones no equivale por sí solo a una política de seguridad.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc3022",
+      "explicacionesOpciones": [
+        "El routing dirige paquetes, no cambia su identidad de origen por flujo.",
+        "Las VLAN no crean por sí mismas traducciones.",
+        "El registro de nombre no conserva las correspondencias de flujo.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T34-010",
+      "enunciado": "¿Qué puede hacer QoS en un enlace municipal congestionado?",
+      "opciones": [
+        "Ampliar físicamente su capacidad sin cambiar el enlace",
+        "Clasificar tráfico y asignar políticas de cola y prioridad para proteger clases sensibles",
+        "Garantizar por sí sola el mismo comportamiento a través de cualquier red externa",
+        "Eliminar la necesidad de medir pérdida y latencia"
+      ],
+      "correcta": 1,
+      "justificacion": "La política gestiona cómo se usa la capacidad disponible bajo contención.",
+      "trampa": "Priorizar una clase no crea ancho de banda.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc2475",
+      "explicacionesOpciones": [
+        "La capacidad física no aumenta por aplicar colas.",
+        null,
+        "Los dominios externos pueden no respetar la misma política.",
+        "Las métricas permiten verificar el efecto y detectar saturación."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T34-011",
+      "enunciado": "Dos enlaces de respaldo pasan por el mismo conducto y dependen de la misma alimentación. ¿Qué riesgo permanece?",
+      "opciones": [
+        "No pueden transportar tráfico Ethernet",
+        "Solo pueden utilizarse con IPv6",
+        "Un fallo común puede dejar ambos enlaces fuera de servicio",
+        "El segundo enlace hace imposible diagnosticar pérdidas"
+      ],
+      "correcta": 2,
+      "justificacion": "Los dos caminos comparten dominios de fallo; hay que verificar independencia y conmutación.",
+      "trampa": "Duplicar componentes no elimina dependencias compartidas.",
+      "referencia": "https://docs.kernel.org/networking/bridge.html",
+      "explicacionesOpciones": [
+        "Ethernet no exige diversidad física, aunque esta mejora resiliencia.",
+        "El problema no depende de la versión IP.",
+        null,
+        "Añadir redundancia no impide medir ni diagnosticar."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T34-012",
+      "enunciado": "En una prueba autorizada, el portal responde desde la dirección conocida con el nombre de servicio correcto, pero la resolución habitual devuelve un destino antiguo. ¿Qué comprobar primero?",
+      "opciones": [
+        "Registro autoritativo, respuesta del resolvedor y TTL de caché",
+        "Sustituir todos los switches",
+        "Desactivar la redundancia de enlaces",
+        "Cambiar el protocolo del transporte a UDP"
+      ],
+      "correcta": 0,
+      "justificacion": "La diferencia entre destino esperado y respuesta del resolvedor apunta a la capa de nombres.",
+      "trampa": "Verifica el mismo servicio; acceder solo por IP puede cambiar nombre o certificado.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc1034",
+      "explicacionesOpciones": [
+        null,
+        "La evidencia apunta a nombres, no a todos los segmentos LAN.",
+        "No se ha detectado una avería común de conectividad.",
+        "El cambio de transporte no actualiza la resolución."
+      ]
+    }
+  ]
+}

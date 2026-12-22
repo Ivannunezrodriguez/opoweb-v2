@@ -993,7 +993,12 @@
             "content/toledo-especialista-tic-c1/tema-24/ficha-rapida.json",
             "content/toledo-especialista-tic-c1/tema-24/preguntas.json",
             "content/toledo-especialista-tic-c1/tema-24/manual.md",
-            "content/toledo-especialista-tic-c1/tema-24/supuesto.html"
+            "content/toledo-especialista-tic-c1/tema-24/supuesto.html",
+            "content/toledo-especialista-tic-c1/tema-25/manual.md",
+            "content/toledo-especialista-tic-c1/tema-26/manual.md",
+            "content/toledo-especialista-tic-c1/tema-27/manual.md",
+            "content/toledo-especialista-tic-c1/tema-28/manual.md",
+            "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/50871435682"
           ],
           "completedSubsteps": [
             "21/12/2026: extracción del PDF oficial BOP 235, anuncio 5689, CSV 2026.00005689: 40 temas (8 generales/32 específicos). Apertura BOE 19/12, plazo de 20 hábiles; fecha final calculada no oficial.",
@@ -1001,9 +1006,10 @@
             "21/12: T22 integrado en selector junto al Anexo I de 40 epígrafes (solo T22 con contenido), manual ampliado, ficha de 8 tarjetas, banco de 12 preguntas explicado y supuesto editorial con rúbrica. Chromium local 390/1280: carga, navegación, corrección 8C/3E/1B = 5,83 con −1/3 y soluciones con teclado. SQLite: 3 grupos incluyendo dos ceros, FK y SAVEPOINT. Pendiente exportación ordinaria y comprobación en Pages.",
             "21/12: T23 integrado con manual por los siete incisos, ficha de 8 tarjetas, 12 preguntas explicadas y supuesto de tramitación con cuatro apartados y rúbrica. Node y Chromium 390/1280 PASS en selector, corrección −1/3, teclado, enlaces y regresión T22. Pendiente exportación ordinaria y Pages.",
             "21/12: T21 integrado y cotejado: arquitectura relacional/NoSQL, concurrencia, disponibilidad, protección, copias, recuperación y administración. Manual, 8 tarjetas, 12 preguntas explicadas y supuesto con RPO/RTO y rúbrica. Node y Chromium 390/1280 PASS en navegación, ficha, corrección −1/3, teclado y regresión T22/T23. Pendiente exportación ordinaria y Pages.",
-            "21/12: T24 integrado con manual, 8 tarjetas, 12 preguntas explicadas y supuesto de priorización de solicitudes con rúbrica. Fuentes técnicas Python/Microsoft cotejadas; T21 y T23 JCCM Informática tienen solape parcial sin material equivalente terminado, sin copiar ni ampliar alcance JCCM. Node, Python para fórmula/desempate/validación y Chromium 390/1280 PASS. Pendiente publicación."
+            "21/12: T24 integrado con manual, 8 tarjetas, 12 preguntas explicadas y supuesto de priorización de solicitudes con rúbrica. Fuentes técnicas Python/Microsoft cotejadas; T21 y T23 JCCM Informática tienen solape parcial sin material equivalente terminado, sin copiar ni ampliar alcance JCCM. Node, Python para fórmula/desempate/validación y Chromium 390/1280 PASS. Pendiente publicación.",
+            "21/12: T21–T28 desplegados en Pages 50871435682, versión 9136b170. Comprobados 8 manuales, 8 fichas (64 tarjetas), 8 bancos (96 preguntas) y 8 supuestos en la versión publicada. Pendiente comprobar uso en navegador público y cierre por tema."
           ],
-          "nextAction": "Verificar T21–T24, ficha y tarjeta OpoRadar en publicación ordinaria antes de acreditar cierres; contrastar estados personales filtrados. Siguiente T25: arquitectura y resiliencia, enlazando principios ya cubiertos en T24 sin duplicar, cotejar JCCM por inciso. La tarea de los 40 temas sigue EN_CURSO."
+          "nextAction": "Continuar T29 (CI/CD) y T30–32 por orden, sin rehacer T21–28. Control de publicación: comprobar ficha TIC, navegación y corrección en Pages, tarjeta Radar y privacidad. Registrar solo cierres acreditados."
         }
       ]
     },
@@ -1967,14 +1973,15 @@
             "14/12: corregido en local el falso bloqueo de publicación 49232982418; se conserva T01 y ahora se valida la cobertura de 22 fichas. Salud 49233165926 marca desfase site, no se silencia. Sin Actions nuevas.",
             "14/12: E2E ordinario 49245498051 SUCCESS en un intento (job 151502254840), 578 s total. Procedencia, privacidad, 20 supuestos y 10 modelos C1 y seis test y seis prácticos C2 superados a 390/1280 local y en el Pages anterior. C1: 40,432 s local y 41,628 s Pages de marcas del bloque, no de todo el job.",
             "15/12: 68 runs privados y 86/86 jobs medidos, 303 minutos en estimación por job (120 añadidos al corte del 10/12). Dos ciclos Radar pasaron de 7 a 19–20 minutos; su paso de rastreo subió de 254 a 824–830 s, navegador de 69 a 185–194 s. Sin afirmar causa, facturación o saldo.",
-            "15/12: publisher ordinario 49551242718, Pages 49551329098 y salud Radar 49551418468 SUCCESS, paridad site/main y feed por hash."
+            "15/12: publisher ordinario 49551242718, Pages 49551329098 y salud Radar 49551418468 SUCCESS, paridad site/main y feed por hash.",
+            "21/12: bf202a7e, publicación a las 07:37 y 17:37 UTC. Publicador 50871321067 y Pages 50871435682 correctos tras el cambio. Pendiente observar ambas ejecuciones programadas y consumo."
           ],
           "remainingSubsteps": [
             "Revisar si dos rastreos diarios caben en el objetivo; reducir costes de preflight/rastreo sin sacrificar cobertura o ajustar frecuencia expresamente.",
             "Separar pruebas públicas compatibles de pruebas privadas; no publicar código de radar privado, datos, secretos ni evidencias personales.",
             "Tras 01/12, validar ejecución de cron, gates, privacidad, publicación y E2E; revisar consumo semanal y ajustar. No relanzar trabajos mientras cuota agotada."
           ],
-          "nextAction": "Medir ahorro real de la optimización de Chromium en el siguiente ciclo ordinario; revisar telemetría existente semanalmente. Actuar solo ante evidencia de riesgo de superar cuota o pérdida de cobertura; sin nuevas optimizaciones especulativas ni Actions adicionales."
+          "nextAction": "Medir consumo por trabajo en el ciclo ordinario con dos publicaciones, sin ejecuciones de prueba adicionales ni ampliar presupuesto."
         }
       ]
     }
@@ -2421,7 +2428,8 @@
           "Toledo Técnico/a Especialista TIC C1 (40 temas, preparación activa)"
         ]
       },
-      "examSpecificView": "Separar en la interfaz los simulacros ajustados al segundo ejercicio vigente de los diez prácticos históricos/complementarios. No contabilizar estos últimos como preparación específica ni como modelos nuevos. Aplicar el mismo criterio al temario: núcleo reutilizable y vista por convocatoria/ejercicio basada en programa oficial literal; distinguir exigible, complementario y fuera de programa. No eliminar material reutilizable ni excluir epígrafes del segundo ejercicio sin fuente oficial. Priorizar ejercicios prácticos contextualizados, no tests teóricos rebautizados."
+      "examSpecificView": "Separar en la interfaz los simulacros ajustados al segundo ejercicio vigente de los diez prácticos históricos/complementarios. No contabilizar estos últimos como preparación específica ni como modelos nuevos. Aplicar el mismo criterio al temario: núcleo reutilizable y vista por convocatoria/ejercicio basada en programa oficial literal; distinguir exigible, complementario y fuera de programa. No eliminar material reutilizable ni excluir epígrafes del segundo ejercicio sin fuente oficial. Priorizar ejercicios prácticos contextualizados, no tests teóricos rebautizados.",
+      "practicePreference": "Priorizar práctica en tandas cortas con explicación posterior, trampa y repaso de errores y aciertos dudosos. Manual completo de consulta, mantener supuestos escritos y simulacros con corrección final. Comprobar la corrección por pregunta en entrenamiento antes de anunciarla."
     },
     "radar": {
       "geography": "Toda la provincia de Toledo y sur de Madrid; incluir ofertas de instituciones estatales, autonómicas, provinciales, municipales y entidades públicas con destino relevante.",
@@ -2445,7 +2453,7 @@
       ],
       "reviewScope": "Un árbol por SHA y un informe histórico leído no equivalen a auditoría completa del contenido de cada archivo. No inflar cobertura.",
       "bitacora": "Antes de cada tanda: consultar IDs, bitácora, decisiones y último CI; actualizar la misma tarea y añadir solo un evento verificable; no duplicar tareas ni informes. Una fase HECHO requiere todas sus tareas HECHO.",
-      "actionsBudget": "Gasto adicional 0 USD, 2000 minutos incluidos/mes según aviso 26/11, objetivo operativo 1200 con margen 800. Medir consumo real y no considerar objetivo garantizado. Publicación diaria, E2E agrupado, dos rastreos provisionales según consumo; no trasladar datos privados a público."
+      "actionsBudget": "Gasto adicional 0 USD, 2000 minutos incluidos/mes según aviso 26/11, objetivo operativo 1200 con margen 800. Medir consumo real y no considerar objetivo garantizado. Dos publicaciones diarias (07:37 y 17:37 UTC), E2E agrupado, dos rastreos provisionales según consumo; no trasladar datos privados a público."
     },
     "sourcesOfData": {
       "canonicalTaskState": "Este mismo JSON",
@@ -11098,6 +11106,54 @@
         "content/toledo-especialista-tic-c1/tema-24/supuesto.html"
       ],
       "limit": "Supuesto original; prueba focal local, no exportación ni Pages. Reutilización JCCM cotejada por epígrafe; no se le imputa cobertura. Sin Actions adicionales; 38/59 sin nuevo cierre general."
+    },
+    {
+      "id": "LOG-20261221-TIC-T21-T28-PAGES-DOS-PUBLICACIONES",
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01",
+        "OPS-ACTIONS-QUOTA-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "21/12: T21–T28 desplegados en Pages 50871435682, versión 9136b170. Comprobados 8 manuales, 8 fichas (64 tarjetas), 8 bancos (96 preguntas) y 8 supuestos en la versión publicada. Pendiente comprobar uso en navegador público y cierre por tema. Dos publicaciones programadas a las 07:37 y 17:37 UTC.",
+      "evidence": [
+        "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/50871435682",
+        "content/toledo-especialista-tic-c1/tema-25/manual.md",
+        "content/toledo-especialista-tic-c1/tema-26/manual.md",
+        "content/toledo-especialista-tic-c1/tema-27/manual.md",
+        "content/toledo-especialista-tic-c1/tema-28/manual.md"
+      ],
+      "limit": "No acredita E2E público, saldo de facturación ni ejecución de los dos horarios por cron. Sin cambios de estado."
+    },
+    {
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01",
+        "LP-PRACT-02",
+        "STUDY-RECAP-01"
+      ],
+      "summary": "Priorizar práctica en tandas cortas con explicación posterior, trampa y repaso de errores y aciertos dudosos. Manual completo de consulta, mantener supuestos escritos y simulacros con corrección final. Comprobar la corrección por pregunta en entrenamiento antes de anunciarla.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-22/preguntas.json"
+      ],
+      "id": "LOG-20261221-TEST-EXPLICADO",
+      "kind": "PARCIAL",
+      "limit": "T22 publicado con 12 justificaciones y trampas. No se acredita corrección inmediata ni se cambia el estado de tareas."
+    },
+    {
+      "id": "LOG-20261221-TEST-COMPROBAR-T22",
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-RECAP-01",
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Comprobar respuesta en test de tema y práctica sin tiempo. El simulacro mantiene corrección final. T22 añade explicación de 36 distractores. Comprobación de 48 selecciones con DOM simulado.",
+      "evidence": [
+        "assets/study-feedback.js",
+        "content/toledo-especialista-tic-c1/tema-22/preguntas.json"
+      ],
+      "limit": "Pendiente navegador, publicación y explicaciones específicas de los demás bancos."
     }
   ],
   "decisions": [
@@ -11354,6 +11410,19 @@
         "https://github.com/ivannunezrodriguez/opoweb-dev/issues/53#issuecomment-7912160842"
       ],
       "limit": "No fecha oficial de TIC, no nuevos cierres, no publicación acreditada; no Actions manuales."
+    },
+    {
+      "at": "2026-12-21",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01",
+        "LP-PRACT-02",
+        "STUDY-RECAP-01"
+      ],
+      "summary": "Priorizar práctica en tandas cortas con explicación posterior, trampa y repaso de errores y aciertos dudosos. Manual completo de consulta, mantener supuestos escritos y simulacros con corrección final. Comprobar la corrección por pregunta en entrenamiento antes de anunciarla.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-22/preguntas.json"
+      ],
+      "id": "DEC-20261221-TEST-EXPLICADO"
     }
   ],
   "executionBoard": {
@@ -11523,5 +11592,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-21T14:07:17.000Z"
+  "updatedAtUtc": "2026-12-21T18:50:22.000Z"
 }

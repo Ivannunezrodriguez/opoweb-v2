@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "label": "ISTQB · Foundation Level Syllabus v4.0.1",
+    "url": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf"
+  },
+  "additionalSources": [
+    {
+      "label": "W3C · WCAG 2.2",
+      "url": "https://www.w3.org/TR/2023/REC-WCAG22-20231005/"
+    },
+    {
+      "label": "NIST · Secure Software Development Framework",
+      "url": "https://csrc.nist.gov/pubs/sp/800/218/final"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Estrategia por riesgo",
+      "fact": "Prioriza los flujos críticos y define criterios de salida y responsables.",
+      "trap": "Más casos no equivalen a cubrir los riesgos principales.",
+      "articles": "Tema 32 · preparación técnica"
+    },
+    {
+      "title": "Unitarias e integración",
+      "fact": "Aislar una pieza frente a comprobar el contrato entre varias.",
+      "trap": "Una prueba automatizada no es necesariamente unitaria.",
+      "articles": "Tema 32 · preparación técnica"
+    },
+    {
+      "title": "Sistema y aceptación",
+      "fact": "Producto completo frente a conformidad con necesidades y criterios acordados.",
+      "trap": "Un recorrido de extremo a extremo no implica una decisión de aceptación.",
+      "articles": "Tema 32 · preparación técnica"
+    },
+    {
+      "title": "Estático y dinámico",
+      "fact": "Revisar sin ejecutar el objeto frente a medir lo que hace al ejecutarse.",
+      "trap": "Ejecutar el analizador no equivale a ejecutar el objeto analizado.",
+      "articles": "Tema 32 · preparación técnica"
+    },
+    {
+      "title": "Cobertura",
+      "fact": "Especifica si mides sentencias, ramas, riesgos o requisitos.",
+      "trap": "El 100 % de cobertura no certifica que no existan fallos.",
+      "articles": "Tema 32 · preparación técnica"
+    },
+    {
+      "title": "Rendimiento",
+      "fact": "Prueba bajo carga especificada y mide latencia, volumen y errores.",
+      "trap": "El tiempo mínimo observado no describe la cola.",
+      "articles": "Tema 32 · preparación técnica"
+    },
+    {
+      "title": "Seguridad defensiva",
+      "fact": "Usa datos sintéticos y valida en servidor controles positivos y negativos.",
+      "trap": "Tener sesión iniciada no significa tener permiso para todos los recursos.",
+      "articles": "Tema 32 · preparación técnica"
+    },
+    {
+      "title": "Accesibilidad y aceptación",
+      "fact": "Teclado, foco, reflujo y resultados de negocio comprobables.",
+      "trap": "Una captura o una puntuación automática no prueba conformidad completa.",
+      "articles": "Tema 32 · preparación técnica"
+    }
+  ]
+}

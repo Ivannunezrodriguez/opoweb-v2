@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "label": "Linux Kernel · Puentes Ethernet",
+    "url": "https://docs.kernel.org/networking/bridge.html"
+  },
+  "additionalSources": [
+    {
+      "label": "IETF · CIDR (RFC 4632)",
+      "url": "https://www.rfc-editor.org/rfc/rfc4632"
+    },
+    {
+      "label": "IETF · IPv6 (RFC 8200)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8200"
+    },
+    {
+      "label": "IETF · DHCP para IPv4 (RFC 2131)",
+      "url": "https://www.rfc-editor.org/rfc/rfc2131"
+    },
+    {
+      "label": "IETF · DNS (RFC 1034)",
+      "url": "https://www.rfc-editor.org/rfc/rfc1034"
+    },
+    {
+      "label": "IETF · TCP (RFC 9293)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9293"
+    },
+    {
+      "label": "IETF · NAT tradicional (RFC 3022)",
+      "url": "https://www.rfc-editor.org/rfc/rfc3022"
+    },
+    {
+      "label": "IETF · DiffServ (RFC 2475)",
+      "url": "https://www.rfc-editor.org/rfc/rfc2475"
+    },
+    {
+      "label": "Juniper · Transceptores ópticos y alcance",
+      "url": "https://www.juniper.net/documentation/us/en/hardware/lwc-hardware-guide/lwc/topics/topic-map/lwc-cable-transceiver-planning.html"
+    },
+    {
+      "label": "IETF · Arquitectura de direccionamiento IPv6 (RFC 4291)",
+      "url": "https://www.rfc-editor.org/rfc/rfc4291"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Medios y topología",
+      "fact": "Cobre, fibra o radio según alcance, interferencia y capacidad; distingue topología física y lógica.",
+      "trap": "Una VLAN no sustituye un enlace.",
+      "articles": "Tema 34 · preparación técnica"
+    },
+    {
+      "title": "Switching y routing",
+      "fact": "Conmuta por MAC en una VLAN; enruta entre prefijos IP.",
+      "trap": "Un equipo multicapa puede hacer ambas funciones.",
+      "articles": "Tema 34 · preparación técnica"
+    },
+    {
+      "title": "CIDR",
+      "fact": "Identifica el prefijo y selecciona la ruta coincidente más específica.",
+      "trap": "192.0.2.77/26 está en la red 192.0.2.64, no en la .0.",
+      "articles": "Tema 34 · preparación técnica"
+    },
+    {
+      "title": "IPv4, IPv6 y transporte",
+      "fact": "IPv4 32 bits; IPv6 128, sin broadcast. TCP flujo fiable; UDP datagramas.",
+      "trap": "TCP no cifra ni garantiza latencia.",
+      "articles": "Tema 34 · preparación técnica"
+    },
+    {
+      "title": "DHCP y DNS",
+      "fact": "DHCP asigna configuración; DNS resuelve nombres y usa caché con TTL.",
+      "trap": "La concesión no controla la caché DNS.",
+      "articles": "Tema 34 · preparación técnica"
+    },
+    {
+      "title": "NAT y NAPT",
+      "fact": "Traducción de direcciones; NAPT añade puertos para multiplexar flujos.",
+      "trap": "No sustituye filtrado o autorización.",
+      "articles": "Tema 34 · preparación técnica"
+    },
+    {
+      "title": "QoS",
+      "fact": "Clasifica y prioriza clases de tráfico durante la congestión.",
+      "trap": "No aumenta capacidad ni obliga a terceros a respetar la política.",
+      "articles": "Tema 34 · preparación técnica"
+    },
+    {
+      "title": "Redundancia e incidencias",
+      "fact": "Comprueba dependencias comunes y conmutación. Acota por capas y valida el servicio.",
+      "trap": "Llegar a una IP no prueba que nombre, certificado y aplicación funcionen.",
+      "articles": "Tema 34 · preparación técnica"
+    }
+  ]
+}

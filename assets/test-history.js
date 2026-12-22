@@ -23,6 +23,7 @@ function writeAttempt(callId, themeNumber, attempt) {
   const attempts = readAttempts(callId, themeNumber);
   attempts.unshift(attempt);
   localStorage.setItem(storageKey(callId, themeNumber), JSON.stringify(attempts.slice(0, MAX_ATTEMPTS_PER_THEME)));
+  if (typeof window !== 'undefined' && window.dispatchEvent) window.dispatchEvent(new Event('opoweb-progress'));
 }
 
 function formatDate(iso) {
@@ -120,3 +121,4 @@ const observer = new MutationObserver(mutations => {
 observer.observe(document.querySelector('#app') || document.body, { childList: true, subtree: true });
 window.addEventListener('hashchange', () => requestAnimationFrame(() => renderHistory()));
 renderHistory();
+window.addEventListener('opoweb-pulled',()=>renderHistory({force:true}));

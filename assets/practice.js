@@ -1,3 +1,4 @@
+import {enableFeedback, endFeedback} from './study-feedback.js?v=1';
 import {nextReview,adaptiveQuestions,cleanSchedule} from './practice-adaptive.js?v=2026.11.24.2';
 import {smartPool,smartSizeOptions,chooseSmartQuestions,smartScore} from './practice-smart.js';
 
@@ -133,6 +134,7 @@ function readProgress() {
 
 function writeProgress(progress) {
   localStorage.setItem(activeCall.progressKey, JSON.stringify(progress));
+  if (typeof window !== 'undefined' && window.dispatchEvent) window.dispatchEvent(new Event('opoweb-progress'));
 }
 
 function markThemeOpened(theme) {
@@ -160,6 +162,7 @@ function normaliseQuestion(item, fallbackTheme = null) {
     opciones: item.opciones || [],
     correcta: Number(item.correcta ?? item.respuestaCorrecta),
     justificacion: item.justificacion || item.explicacion || '',
+    explicacionesOpciones: item.explicacionesOpciones,
     trampa: item.trampa ?? item.trampaExamen ?? '',
     referencia: item.referencia || (Array.isArray(item.referencias) ? item.referencias.join(' · ') : ''),
     fuenteNormativa: item.fuenteNormativa && typeof item.fuenteNormativa==='object' ? item.fuenteNormativa : null
@@ -363,7 +366,7 @@ function smartTrainingPanel(progress) {
   const available=questionMap.size;
   const failures=smartPool([...questionMap.values()],{mode:'errors',errors:progress.errors}).length;
   return `<section class="panel" id="smart-training"><h2>Entrenamiento inteligente</h2>
-    <p>Selecciona un tema o mezcla varios. Práctica con preguntas reales y sin repetir. Repite los errores guardados hasta acertarlos; todo queda en este navegador y solo en esta convocatoria.</p>
+    <p>Selecciona un tema o mezcla varios. Práctica con preguntas reales y sin repetir. Repite los errores guardados hasta acertarlos; el historial local se organiza por convocatoria.</p>
     <div class="smart-controls">
       <label>Tema <select id="smart-theme"><option value="all">Todos los temas disponibles</option>${programme.temas.filter(t=>[...questionMap.values()].some(q=>q.tema===t.numero)).map(t=>`<option value="${t.numero}">Tema ${t.numero} · ${escapeHtml(t.titulo)}</option>`).join('')}</select></label>
       <label>Tipo <select id="smart-mode"><option value="mix">Test aleatorio sin duplicados</option><option value="adaptive">Test adaptado a mi rendimiento</option><option value="spaced">Repaso espaciado vencido</option><option value="errors">Repetir errores pendientes (${failures})</option>${activeCall.id === 'diputacion-toledo-administrativo-c1-2026' ? '<option value="traps">Repaso final C1 · trampas de examen</option>' : ''}</select></label>
@@ -613,7 +616,7 @@ function renderHub(smartQuery = '') {
         <p class="small">Los modelos largos cubren conjuntamente 39 de 40 temas, sin el T22. La presencia de preguntas no acredita una auditoría jurídica integral ni predice el examen.</p>
       </section>` : ''}
 
-    <section class="panel"><div class="section-heading"><div><h2>Mi progreso</h2><p class="search-count">Se guarda únicamente en este navegador y por convocatoria.</p></div><div class="progress-actions"><button id="backup-progress" class="btn secondary" type="button">Guardar copia JSON</button><button id="restore-progress" class="btn secondary" type="button">Restaurar copia JSON</button><input id="restore-progress-file" type="file" accept=".json,application/json" hidden>${progress.attempts.length || progress.openedThemes.length ? '<button id="reset-progress" class="btn secondary" type="button">Borrar historial</button>' : ''}</div></div>${renderProgressDetails(progress)}${renderHistory(progress)}</section>
+    <section class="panel"><div class="section-heading"><div><h2>Mi progreso</h2><p class="search-count">Se guarda en este navegador y por convocatoria. Activa la sincronización en Mi progreso, al principio de la página.</p></div><div class="progress-actions"><button id="backup-progress" class="btn secondary" type="button">Guardar copia JSON</button><button id="restore-progress" class="btn secondary" type="button">Restaurar copia JSON</button><input id="restore-progress-file" type="file" accept=".json,application/json" hidden>${progress.attempts.length || progress.openedThemes.length ? '<button id="reset-progress" class="btn secondary" type="button">Borrar historial</button>' : ''}</div></div>${renderProgressDetails(progress)}${renderHistory(progress)}</section>
     ${smartTrainingPanel(progress)}
     <section class="panel"><h2>Test por tema</h2><p class="search-count">Preguntas disponibles por tema de los ${activeCall.themeCount} temas.</p><div class="practice-grid">${programme.temas.map(theme => { const stat = progress.themeStats[String(theme.numero)]; const score = stat?.answered ? `${Math.round((stat.correct / stat.answered) * 100)}% acumulado` : 'Sin intentos'; const count = [...questionMap.values()].filter(q => q.tema === theme.numero).length; return `<button class="practice-card" type="button" data-theme-test="${theme.numero}" ${count ? '' : 'disabled aria-disabled="true"'}><span class="badge">${count ? `${count} preguntas · ${escapeHtml(score)}${activeCall.id === 'uc3m-auxiliar-administrativa-c2-2026' ? (theme.estado === 'AUDITADO' ? ' · AUDITADO documental' : ' · EN REVISIÓN jurídica') : ''}` : 'Preguntas en revisión jurídica'}</span><h3>Tema ${theme.numero}. ${escapeHtml(theme.titulo)}</h3></button>`; }).join('')}</div></section>
     ${activeCall.id === 'uc3m-auxiliar-administrativa-c2-2026' ? '<section class="panel"><h2>Itinerario específico · 24 apartados de repaso</h2><p>Mapa de los apartados que no tenían preguntas históricas en sus matrices. Reutiliza bancos complementarios sin duplicar los ítems ni contarlos como oficiales.</p><a class="btn secondary" href="uc3m-24-bloques.html">Abrir los 24 apartados y sus repasos</a></section>' : ''}
@@ -645,9 +648,13 @@ function renderHub(smartQuery = '') {
   document.querySelector('#restore-progress-file')?.addEventListener('change',event=>restoreProgressBackup(event.target.files?.[0]));
   document.querySelectorAll('[data-weak-theme]').forEach(button=>button.addEventListener('click',()=>startThemeTest(Number(button.dataset.weakTheme))));
   document.querySelector('#reset-progress')?.addEventListener('click', () => {
-    if (confirm('¿Borrar el historial de esta convocatoria?')) {
+    if (confirm('¿Borrar el historial de esta convocatoria? Si activas la sincronización, también se borrará en tus dispositivos conectados.')) {
+      for (const key of [activeCall.progressKey,activeCall.legacyProgressKey].filter(Boolean)) {
+        if (localStorage.getItem('opoweb-sync-owner')) localStorage.setItem('opoweb-sync-reset:'+key,String(Date.now()));
+      }
       localStorage.removeItem(activeCall.progressKey);
       if (activeCall.legacyProgressKey) localStorage.removeItem(activeCall.legacyProgressKey);
+      window.dispatchEvent(new Event('opoweb-progress'));
       renderHub();
     }
   });
@@ -817,11 +824,13 @@ function renderLpSecond(model) {
 }
 
 function renderExercise(items, title, exerciseId, type, durationMinutes = null, primaryCount = items.length) {
+  const learn = !durationMinutes && ['tema','inteligente','repaso','lp-second-review','supuesto','practico-test'].includes(type);
   const oliaModel = String(exerciseId).startsWith('OLIAS-SIM-');
   const deadline = durationMinutes ? Date.now() + durationMinutes * 60000 : null;
   let timerId = null;
-  app.innerHTML = `<div class="toolbar sticky-toolbar practice-toolbar"><button id="practice-back" class="btn secondary" type="button">← Entrenamiento</button>${durationMinutes ? '<strong id="timer" class="timer" role="timer" aria-label="Tiempo restante" aria-live="off"></strong>' : ''}<button id="finish" class="btn" type="button">Corregir</button></div><section class="panel"><h2>${escapeHtml(title)}</h2><p class="notice">Responde las que consideres oportunas y pulsa <strong>Corregir</strong>. Si hay penalización por errores, dejar una pregunta en blanco no penaliza.</p></section><form id="exercise-form" class="exercise-list">${items.map((item, index) => `${oliaModel && index === 50 ? '<section class="panel"><h3>Segunda prueba · Psicotécnicos (20 preguntas)</h3><p>Corregidos con mínimo independiente 25/50.</p></section>' : ''}${index === primaryCount ? '<section class="panel"><h3>Preguntas de reserva (R1–R5)</h3><p>Respóndelas dentro de los mismos 60 minutos. No computan en la nota salvo que el tribunal anule preguntas titulares; el simulador muestra su corrección por separado.</p></section>' : ''}${renderQuestion(item, index, index >= primaryCount, primaryCount)}`).join('')}</form>`;
+  app.innerHTML = `<div class="toolbar sticky-toolbar practice-toolbar"><button id="practice-back" class="btn secondary" type="button">← Entrenamiento</button>${durationMinutes ? '<strong id="timer" class="timer" role="timer" aria-label="Tiempo restante" aria-live="off"></strong>' : ''}<button id="finish" class="btn" type="button">Corregir</button></div><section class="panel"><h2>${escapeHtml(title)}</h2><p class="notice">${learn ? 'Comprobar una respuesta muestra la explicación y fija tu elección. ' : ''}Responde las que consideres oportunas y pulsa <strong>Corregir</strong>. Si hay penalización por errores, dejar una pregunta en blanco no penaliza.</p></section><form id="exercise-form" class="exercise-list">${items.map((item, index) => `${oliaModel && index === 50 ? '<section class="panel"><h3>Segunda prueba · Psicotécnicos (20 preguntas)</h3><p>Corregidos con mínimo independiente 25/50.</p></section>' : ''}${index === primaryCount ? '<section class="panel"><h3>Preguntas de reserva (R1–R5)</h3><p>Respóndelas dentro de los mismos 60 minutos. No computan en la nota salvo que el tribunal anule preguntas titulares; el simulador muestra su corrección por separado.</p></section>' : ''}${renderQuestion(item, index, index >= primaryCount, primaryCount)}`).join('')}</form>`;
   document.querySelector('#practice-back').addEventListener('click', () => { if (timerId) clearInterval(timerId); renderHub(); });
+  if (learn) enableFeedback(document.querySelector('#exercise-form'), items);
   document.querySelector('#finish').addEventListener('click', () => finishExercise(items, timerId, { exerciseId, title, type, primaryCount }));
   if (durationMinutes) {
     const timer = document.querySelector('#timer');
@@ -848,6 +857,7 @@ function renderQuestion(item, index, isReserve = false, primaryCount = 0, labelO
 
 function finishExercise(items, timerId, metadata) {
   if (document.querySelector('#finish')?.disabled) return;
+  endFeedback(document.querySelector('#exercise-form'));
   if (timerId) clearInterval(timerId);
   const primaryCount = metadata.primaryCount ?? items.length;
   let correct = 0;
@@ -1060,3 +1070,7 @@ async function boot() {
 }
 
 boot();
+
+if (typeof window !== 'undefined' && window.addEventListener) window.addEventListener('opoweb-pulled', () => {
+  if (activeCall && programme && document.querySelector('#practice-call-selector') && !document.querySelector('#finish')) renderHub();
+});

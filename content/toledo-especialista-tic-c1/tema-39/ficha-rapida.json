@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+    "label": "NIST SP 800-41 rev. 1 · políticas de cortafuegos"
+  },
+  "additionalSources": [
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/94/final",
+      "label": "NIST SP 800-94 · fundamentos IDS/IPS"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/77/r1/final",
+      "label": "NIST SP 800-77 rev. 1 · VPN IPsec"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "label": "NIST SP 800-207 · Zero Trust"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+      "label": "NIST SP 800-61 rev. 3 · respuesta a incidentes"
+    },
+    {
+      "url": "https://cisagov.github.io/kev-data/",
+      "label": "CISA · espejo oficial del catálogo KEV"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "label": "BOE · RD 311/2022, ENS"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Segmentación",
+      "fact": "Separa zonas y controla flujos entre ellas.",
+      "trap": "VLAN aislada lógicamente no equivale a autorización de tránsito.",
+      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "Cortafuegos",
+      "fact": "Aplica una política de tráfico; el de estado considera conexiones.",
+      "trap": "Una regla permitida no autentica por sí sola a la persona.",
+      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "IDS / IPS",
+      "fact": "IDS alerta; IPS puede bloquear según política.",
+      "trap": "Una alerta no demuestra por sí sola un incidente.",
+      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "VPN",
+      "fact": "Canal protegido; control de identidad y privilegios adicional.",
+      "trap": "Una VPN no concede acceso universal.",
+      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "Zero Trust",
+      "fact": "Decisión explícita por recurso, identidad, dispositivo y contexto.",
+      "trap": "La LAN no da confianza implícita.",
+      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "Vulnerabilidades",
+      "fact": "Inventario, aplicabilidad, exposición, impacto, explotación conocida y verificación.",
+      "trap": "KEV no prueba compromiso local.",
+      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "Detección",
+      "fact": "Correlación y validación de señales, falsos positivos y negativos.",
+      "trap": "La ausencia de alertas no garantiza seguridad.",
+      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "Respuesta y ENS",
+      "fact": "Contención proporcional, evidencias, recuperación validada, mejora continua.",
+      "trap": "El cierre no es apagar la alarma.",
+      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+    }
+  ]
+}

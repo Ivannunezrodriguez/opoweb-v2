@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "21/12/2026",
+  "source": {
+    "label": "Git · Ramas y referencias",
+    "url": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell"
+  },
+  "additionalSources": [
+    {
+      "label": "Semantic Versioning 2.0.0 · Especificación",
+      "url": "https://semver.org/spec/v2.0.0.html"
+    },
+    {
+      "label": "npm · package-lock.json",
+      "url": "https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json"
+    },
+    {
+      "label": "Git · git revert",
+      "url": "https://git-scm.com/docs/git-revert"
+    },
+    {
+      "label": "npm · npm ci",
+      "url": "https://docs.npmjs.com/cli/v11/commands/npm-ci"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Configuración y línea base",
+      "fact": "Versiona código, manifiestos, migraciones y configuración declarativa con una referencia identificable.",
+      "trap": "Inventariar solo el código no basta para reconstruir la entrega.",
+      "articles": "Tema 31 · preparación técnica"
+    },
+    {
+      "title": "Commit, rama y etiqueta",
+      "fact": "Commit: revisión; rama: referencia móvil; etiqueta: referencia que identifica una revisión de interés.",
+      "trap": "Una etiqueta no es una instalación en producción.",
+      "articles": "Tema 31 · preparación técnica"
+    },
+    {
+      "title": "Integrar sin reescribir",
+      "fact": "Merge integra historias; rebase reaplica commits, creando otros identificadores; revert añade una compensación.",
+      "trap": "Evita reescribir una línea pública sin un procedimiento coordinado.",
+      "articles": "Tema 31 · preparación técnica"
+    },
+    {
+      "title": "Ramas y mantenimiento",
+      "fact": "Ramas cortas para integración habitual, ramas de mantenimiento para series soportadas si hacen falta.",
+      "trap": "Una estrategia no se elige por número de ramas sino por alcance y compatibilidad.",
+      "articles": "Tema 31 · preparación técnica"
+    },
+    {
+      "title": "Dependencias",
+      "fact": "El manifiesto expresa requisitos; el lockfile registra el árbol resuelto.",
+      "trap": "Un árbol fijado no certifica que sus componentes carezcan de fallos.",
+      "articles": "Tema 31 · preparación técnica"
+    },
+    {
+      "title": "Versionado semántico",
+      "fact": "MAJOR incompatible; MINOR compatible con funcionalidad; PATCH arreglo compatible, para una API estable.",
+      "trap": "Cambiar documentación no vuelve compatible una eliminación de API.",
+      "articles": "Tema 31 · preparación técnica"
+    },
+    {
+      "title": "Artefactos y releases",
+      "fact": "Identifica el producto por versión y huella; una release puede incluir notas y artefactos.",
+      "trap": "No sobrescribas una versión ya distribuida.",
+      "articles": "Tema 31 · preparación técnica"
+    },
+    {
+      "title": "Trazabilidad del despliegue",
+      "fact": "Asocia revisión, artefacto, autorización, entorno y resultado comprobado.",
+      "trap": "Una release publicada no demuestra instalación ni servicio.",
+      "articles": "Tema 31 · preparación técnica"
+    }
+  ]
+}

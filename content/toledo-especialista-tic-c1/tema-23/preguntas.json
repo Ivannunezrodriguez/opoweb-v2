@@ -13,7 +13,13 @@
       "correcta": 2,
       "justificacion": "Fija una medida, umbral y condición de prueba.",
       "trampa": "La intención de rapidez no permite aceptación objetiva.",
-      "referencia": "https://swehb.nasa.gov/pages/viewpage.action?pageId=207291050"
+      "referencia": "https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/",
+      "explicacionesOpciones": [
+        "Para evaluar la facilidad de uso habría que concretar tareas, perfil de usuarios y un criterio de éxito.",
+        "Dos evaluadores pueden discrepar sobre qué interfaz es moderna. Falta un criterio observable de aceptación.",
+        null,
+        "Sin un límite temporal y una carga de prueba, el mismo tiempo de respuesta podría aceptarse o rechazarse."
+      ]
     },
     {
       "id": "TOL-TIC-T23-002",
@@ -27,7 +33,13 @@
       "correcta": 0,
       "justificacion": "Las líneas de vida y mensajes muestran la interacción ordenada.",
       "trampa": "Un caso de uso expresa el objetivo y no este orden.",
-      "referencia": "https://www.omg.org/spec/UML/2.5.1/About-UML"
+      "referencia": "https://www.omg.org/spec/UML/2.5.1/About-UML",
+      "explicacionesOpciones": [
+        null,
+        "El diagrama de clases describe tipos y relaciones estructurales. Una asociación entre clases no indica qué mensaje se envía primero.",
+        "El caso de uso identifica el objetivo del actor. Su diagrama no ordena las llamadas internas entre Portal y Registro.",
+        "El modelo entidad-relación describe datos y cardinalidades. No representa el intercambio temporal de solicitudes y respuestas."
+      ]
     },
     {
       "id": "TOL-TIC-T23-003",
@@ -41,7 +53,13 @@
       "correcta": 3,
       "justificacion": "Desde cada expediente se cuenta exactamente una instancia del extremo Unidad.",
       "trampa": "El 0..* va junto a Expediente.",
-      "referencia": "https://www.omg.org/spec/UML/2.5.1/About-UML"
+      "referencia": "https://www.omg.org/spec/UML/2.5.1/About-UML",
+      "explicacionesOpciones": [
+        "Esa multiplicidad junto a Unidad permitiría que un expediente careciera de unidad o tuviera varias.",
+        "El límite inferior cero dejaría registrar un expediente sin unidad asignada.",
+        "El mínimo uno exige asignación, pero el asterisco permitiría varias unidades para el mismo expediente.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T23-004",
@@ -54,12 +72,18 @@
       ],
       "correcta": 1,
       "justificacion": "Include apunta desde el caso que incorpora hacia el incluido.",
-      "trampa": "Extend añade comportamiento condicionado desde el caso extensor.",
-      "referencia": "https://www.omg.org/spec/UML/2.5.1/About-UML"
+      "trampa": "En «extend» la flecha va del caso extensor al caso base. En «include» apunta al comportamiento reutilizado.",
+      "referencia": "https://www.omg.org/spec/UML/2.5.1/About-UML",
+      "explicacionesOpciones": [
+        "Esa dirección haría de Registrar una extensión de Verificar. Aquí Registrar necesita ejecutar la verificación como parte de su propio comportamiento.",
+        null,
+        "La flecha invertida indicaría que al verificar la identidad se incorpora el registro, invirtiendo la dependencia requerida.",
+        "La agregación representa una relación entre el todo y sus partes. No expresa reutilización de comportamiento entre casos de uso."
+      ]
     },
     {
       "id": "TOL-TIC-T23-005",
-      "enunciado": "Queremos etiquetar expedientes y registrar la fecha de asignación para cada pareja sin duplicarla. ¿Qué diseño conviene?",
+      "enunciado": "Cada expediente admite varias etiquetas y cada etiqueta puede usarse en varios expedientes. ¿Cómo registrar la fecha de cada asignación sin repetir parejas?",
       "opciones": [
         "Un texto con todas las etiquetas",
         "Poner fecha única en Etiqueta",
@@ -69,21 +93,33 @@
       "correcta": 3,
       "justificacion": "La fecha pertenece a la relación, no a cada etiqueta o expediente aisladamente.",
       "trampa": "Una lista de texto no garantiza integridad ni unicidad de parejas.",
-      "referencia": "https://openstax.org/books/introduction-computer-science/pages/8-3-relational-database-management-systems"
+      "referencia": "https://www.postgresql.org/docs/18/ddl-constraints.html",
+      "explicacionesOpciones": [
+        "Una cadena de texto dificulta validar cada etiqueta contra su catálogo y evitar que se repita en un expediente.",
+        "Una etiqueta puede asignarse a dos expedientes en fechas distintas. Una única fecha en su ficha perdería esa diferencia.",
+        "Una sola referencia en Etiqueta la vincularía a un único expediente y la unicidad impediría asociar varias etiquetas al mismo expediente.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T23-006",
-      "enunciado": "¿Qué conector o nodo representa una selección exclusiva entre válido e inválido en el diagrama de flujo?",
+      "enunciado": "En un flujo BPMN, ¿qué elemento permite elegir exactamente una salida según sea válido o inválido el expediente?",
       "opciones": [
-        "Decisión con ramas rotuladas y excluyentes",
+        "Compuerta exclusiva con condiciones complementarias",
         "Operación de inicio sin condiciones",
         "Fin duplicado sin flechas",
         "Sincronización paralela"
       ],
       "correcta": 0,
-      "justificacion": "Un nodo de decisión expresa la condición y el destino para cada resultado.",
-      "trampa": "Una barra de sincronización no toma decisiones.",
-      "referencia": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN"
+      "justificacion": "La compuerta exclusiva dirige cada llegada por una única salida. Las condiciones válido e inválido cubren ambos resultados sin solaparse.",
+      "trampa": "Una compuerta paralela de apertura activa todas las salidas.",
+      "referencia": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN",
+      "explicacionesOpciones": [
+        null,
+        "El inicio indica dónde arranca el proceso. Por sí solo no evalúa la validez de la solicitud.",
+        "Los finales marcan la terminación de cada recorrido. Faltaría dirigir la solicitud hacia el recorrido que corresponda.",
+        "La sincronización espera llegadas por las ramas de entrada. Al abrir caminos en paralelo se activarían ambas salidas."
+      ]
     },
     {
       "id": "TOL-TIC-T23-007",
@@ -97,7 +133,13 @@
       "correcta": 1,
       "justificacion": "El flujo de secuencia cruza carriles dentro de un mismo pool.",
       "trampa": "El flujo de mensaje se reserva para participantes separados.",
-      "referencia": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN"
+      "referencia": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN",
+      "explicacionesOpciones": [
+        "Los dos carriles pertenecen al Ayuntamiento. El flujo de mensaje requiere participantes distintos.",
+        null,
+        "La asociación de datos indica qué información consume o produce una tarea. No determina qué tarea se ejecuta después.",
+        "El límite de un carril separa responsabilidades dentro del proceso. La restricción del flujo de secuencia afecta al límite del participante."
+      ]
     },
     {
       "id": "TOL-TIC-T23-008",
@@ -111,7 +153,13 @@
       "correcta": 2,
       "justificacion": "Una fusión exclusiva no sincroniza las ramas mutuamente excluyentes.",
       "trampa": "AND esperaría también la otra entrada.",
-      "referencia": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN"
+      "referencia": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN",
+      "explicacionesOpciones": [
+        "Una unión paralela necesita una llegada por cada entrada. La elección exclusiva deja una de ellas sin activar.",
+        "Los eventos de inicio generan recorridos nuevos en vez de continuar la instancia que llegó por una rama.",
+        null,
+        "Un mensaje entre participantes no reúne los caminos alternativos internos de un mismo proceso."
+      ]
     },
     {
       "id": "TOL-TIC-T23-009",
@@ -125,7 +173,13 @@
       "correcta": 2,
       "justificacion": "La máquina de estados modela el ciclo de vida y sus transiciones.",
       "trampa": "Una secuencia puede mostrar mensajes sin representar todo el ciclo de vida.",
-      "referencia": "https://www.omg.org/spec/UML/2.5.1/About-UML"
+      "referencia": "https://www.omg.org/spec/UML/2.5.1/About-UML",
+      "explicacionesOpciones": [
+        "Una clase puede tener un atributo de estado sin describir los eventos que permiten pasar de un valor a otro.",
+        "Un modelo de datos puede registrar el estado actual del expediente sin definir las transiciones autorizadas.",
+        null,
+        "Los casos de uso recogen objetivos de los actores. El ciclo de vida de un expediente puede abarcar varios de esos objetivos."
+      ]
     },
     {
       "id": "TOL-TIC-T23-010",
@@ -139,7 +193,13 @@
       "correcta": 1,
       "justificacion": "El requisito de referencia y la gestión de cambios permiten resolver el conflicto y mantener consistencia.",
       "trampa": "Cambiar el dibujo no cambia automáticamente el comportamiento implementado.",
-      "referencia": "https://swehb.nasa.gov/pages/viewpage.action?pageId=207291050"
+      "referencia": "https://www.nasa.gov/reference/6-2-requirements-management/",
+      "explicacionesOpciones": [
+        "El documento más reciente podría ser un borrador pendiente de aprobación. Hay que comprobar qué versión rige.",
+        null,
+        "Relajar la obligatoriedad altera la regla de negocio y podría permitir expedientes incompletos sin autorización.",
+        "La interfaz podría seguir exigiendo el campo y las pruebas aceptar el criterio contrario aunque los diagramas coincidan."
+      ]
     },
     {
       "id": "TOL-TIC-T23-011",
@@ -153,7 +213,13 @@
       "correcta": 0,
       "justificacion": "La trazabilidad hacia delante identifica artefactos y pruebas afectados.",
       "trampa": "Una búsqueda por texto puede confundir plazos de otros requisitos.",
-      "referencia": "https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695427/SWE-052%2B-%2BBidirectional%2BTraceability"
+      "referencia": "https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695427/SWE-052%2B-%2BBidirectional%2BTraceability",
+      "explicacionesOpciones": [
+        null,
+        "Un temporizador puede usar una constante o expresar el plazo en otra unidad, por lo que la búsqueda literal puede omitirlo.",
+        "El diagrama de clases puede omitir tanto la configuración temporal del proceso como los casos de prueba asociados.",
+        "Sin identificar el requisito de origen se pueden modificar pruebas de otros plazos y dejar intacto el temporizador afectado."
+      ]
     },
     {
       "id": "TOL-TIC-T23-012",
@@ -167,7 +233,13 @@
       "correcta": 3,
       "justificacion": "La matriz identifica la cobertura prevista. Fecha, versión y salida de la prueba documentan la ejecución.",
       "trampa": "Un enlace no es un resultado de verificación.",
-      "referencia": "https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695427/SWE-052%2B-%2BBidirectional%2BTraceability"
+      "referencia": "https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695427/SWE-052%2B-%2BBidirectional%2BTraceability",
+      "explicacionesOpciones": [
+        "La misma relación puede mantenerse entre versiones aunque la prueba no se haya vuelto a ejecutar.",
+        "Un único caso enlazado podría comprobar solo el valor nominal. Hay que revisar sus entradas y los límites exigidos.",
+        "La aprobación requiere una decisión registrada por quien corresponda. Se pueden diseñar pruebas para requisitos aún en revisión.",
+        null
+      ]
     }
   ]
 }

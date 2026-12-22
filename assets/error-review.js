@@ -26,6 +26,7 @@ function readBank(route) {
 
 function writeBank(route, bank) {
   localStorage.setItem(bankKey(route), JSON.stringify(bank));
+  if (typeof window !== 'undefined' && window.dispatchEvent) window.dispatchEvent(new Event('opoweb-progress'));
 }
 
 function seedFromHistory(route) {
@@ -194,3 +195,4 @@ const observer = new MutationObserver(mutations => {
 observer.observe(document.querySelector('#app') || document.body, { childList: true, subtree: true });
 window.addEventListener('hashchange', () => requestAnimationFrame(() => renderPanel()));
 renderPanel();
+window.addEventListener('opoweb-pulled',()=>{if(!document.querySelector('#error-review-form'))renderPanel({force:true});});

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "label": "BOE · RD 4/2010, Esquema Nacional de Interoperabilidad, arts. 13–14",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a13"
+  },
+  "additionalSources": [
+    {
+      "label": "BOE · NTI Requisitos de conexión a la red de comunicaciones, 19/07/2011",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-13173"
+    },
+    {
+      "label": "BOE · Ley 40/2015, art. 155",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a155"
+    },
+    {
+      "label": "PAe · Red SARA, descripción funcional y servicios comunes",
+      "url": "https://administracionelectronica.gob.es/ctt/redsara/infoadicional"
+    },
+    {
+      "label": "BOE · RD 311/2022, ENS, principios y medidas",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
+    },
+    {
+      "label": "PAe · Red SARA",
+      "url": "https://administracionelectronica.gob.es/ctt/redsara"
+    },
+    {
+      "label": "PAe · Sistema de Información Administrativa",
+      "url": "https://administracionelectronica.gob.es/ctt/sia"
+    }
+  ],
+  "cards": [
+    {
+      "title": "ENI: art. 13",
+      "fact": "SARA presta la red interadministrativa; uso preferente entre Administraciones.",
+      "trap": "Preferente no significa exclusivo en todos los casos.",
+      "articles": "Tema 38 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "ENI: art. 14",
+      "fact": "Plan de direccionamiento e interconexión de la Administración.",
+      "trap": "No elegir prefijos sin coordinación al interconectar.",
+      "articles": "Tema 38 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "NTI de conexión: II",
+      "fact": "Distingue punto de presencia, proveedor de acceso (PAS) y usuario final.",
+      "trap": "Entidad local normalmente asignada a PAS de su Comunidad Autónoma según la NTI.",
+      "articles": "Tema 38 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "Área de Conexión: III",
+      "fact": "La NTI define zona intermedia y controles perimetrales, además de servicios telemáticos básicos.",
+      "trap": "No memorizar los nombres ministeriales históricos como estructura actual.",
+      "articles": "Tema 38 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "Servicios comunes",
+      "fact": "Identidad/residencia, validación de firma, catálogos y otros servicios compartidos.",
+      "trap": "SARA es infraestructura, no una plataforma universal de acceso a datos.",
+      "articles": "Tema 38 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "Ley 40/2015: art. 155",
+      "fact": "Intercambio con condiciones de acceso y garantías de protección de datos.",
+      "trap": "Conectividad no concede autorización de tratamiento.",
+      "articles": "Tema 38 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "Planificación y continuidad",
+      "fact": "Inventario, segmentación, control de cambios, dependencias, capacidad y conmutación probada.",
+      "trap": "Dos enlaces aún pueden compartir un fallo físico.",
+      "articles": "Tema 38 · preparación técnica y cotejo oficial 22/12/2026"
+    },
+    {
+      "title": "ENS: vigilancia",
+      "fact": "Seguimiento continuo y reevaluación; monitorización, detección y recuperación verificable.",
+      "trap": "Un monitor de red verde no acredita un trámite completado.",
+      "articles": "Tema 38 · preparación técnica y cotejo oficial 22/12/2026"
+    }
+  ]
+}
