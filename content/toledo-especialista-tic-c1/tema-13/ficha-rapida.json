@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-4400",
+    "label": "BOE · Convenio Estado y Castilla-La Mancha, servicios comunes"
+  },
+  "additionalSources": [
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "label": "Ley 39/2015 · Procedimiento común"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032",
+      "label": "RD 203/2021 · Administración electrónica"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Directorio",
+      "articles": "BOE · Convenio Estado y Castilla-La Mancha, servicios comunes",
+      "fact": "DIR3 identifica unidades orgánicas y oficinas mediante códigos comunes.",
+      "trap": "El código de unidad y el de procedimiento son distintos."
+    },
+    {
+      "title": "Registros",
+      "articles": "BOE · Convenio Estado y Castilla-La Mancha, servicios comunes",
+      "fact": "SIR permite el intercambio de asientos registrales entre administraciones conectadas.",
+      "trap": "Distingue localizar el destino de efectuar la remisión."
+    },
+    {
+      "title": "Intermediación",
+      "articles": "BOE · Convenio Estado y Castilla-La Mancha, servicios comunes",
+      "fact": "La Plataforma de Intermediación permite consultar o verificar datos en la fuente autorizada.",
+      "trap": "El dato sigue bajo la responsabilidad de su fuente."
+    },
+    {
+      "title": "Circuito interno",
+      "articles": "BOE · Convenio Estado y Castilla-La Mancha, servicios comunes",
+      "fact": "Port@firmas organiza peticiones y flujos de firma.",
+      "trap": "Un circuito interno es distinto de una notificación al ciudadano."
+    },
+    {
+      "title": "Solicitud",
+      "articles": "Ley 39/2015 · Procedimiento común",
+      "fact": "Formular una solicitud figura entre los actos que requieren firma del interesado.",
+      "trap": "Identificación y firma pueden integrarse, pero cumplen funciones distintas."
+    },
+    {
+      "title": "Justificante",
+      "articles": "Ley 39/2015 · Procedimiento común",
+      "fact": "El registro emite un recibo que permite acreditar el asiento y los documentos que acompañan al escrito.",
+      "trap": "El recibo tampoco acredita que la solicitud haya sido estimada."
+    },
+    {
+      "title": "Oposición",
+      "articles": "Ley 39/2015 · Procedimiento común",
+      "fact": "El artículo 28.2 excluye la oposición cuando se exige el documento para ejercer potestades sancionadoras o de inspección.",
+      "trap": "La excepción depende de la potestad ejercida."
+    },
+    {
+      "title": "Rechazo",
+      "articles": "Ley 39/2015 · Procedimiento común",
+      "fact": "Transcurridos diez días naturales desde la puesta a disposición sin acceso, opera el rechazo en el supuesto obligatorio o elegido expresamente.",
+      "trap": "No cuentes desde la recepción del correo."
+    }
+  ],
+  "editorialNote": "Cotejo por epígrafes. Distingue los requisitos normativos de los ejemplos prácticos."
+}

@@ -1,0 +1,245 @@
+{
+  "tema": 14,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T14-001",
+      "enunciado": "Una empleada entra con identidad válida pero su rol no permite aprobar facturas. ¿Qué control deniega la operación?",
+      "opciones": [
+        "Identificación",
+        "Autenticación",
+        "Sellado de tiempo",
+        "Autorización"
+      ],
+      "correcta": 3,
+      "justificacion": "La autorización decide qué acciones se permiten tras comprobar la identidad.",
+      "trampa": "Identidad válida no implica permiso universal.",
+      "referencia": "https://pages.nist.gov/800-63-4/sp800-63c/introduction/",
+      "explicacionesOpciones": [
+        "Indica quién se presenta.",
+        "Ya se ha completado con éxito.",
+        "Acredita la dimensión temporal de unos datos.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T14-002",
+      "enunciado": "¿Qué escala usa el artículo 8 de eIDAS para los niveles de seguridad de identificación electrónica?",
+      "opciones": [
+        "Simple, avanzada y cualificada",
+        "Bajo, sustancial y alto",
+        "Básico, medio y alto",
+        "A, AA y AAA"
+      ],
+      "correcta": 1,
+      "justificacion": "Los niveles de seguridad de identificación eIDAS son bajo, sustancial y alto.",
+      "trampa": "Lee si se pregunta por identificación o firma.",
+      "referencia": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822",
+      "explicacionesOpciones": [
+        "Remite a la terminología de firma.",
+        null,
+        "No emplea la denominación sustancial.",
+        "Son niveles de conformidad WCAG."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T14-003",
+      "enunciado": "Se dispone de firma avanzada basada en certificado cualificado. ¿Qué requisito adicional exige eIDAS para calificarla de cualificada?",
+      "opciones": [
+        "Dispositivo cualificado de creación de firma",
+        "Una imagen de la rúbrica",
+        "Una segunda dirección de correo",
+        "Un asiento registral"
+      ],
+      "correcta": 0,
+      "justificacion": "La firma cualificada requiere firma avanzada, certificado cualificado y dispositivo cualificado de creación.",
+      "trampa": "El certificado cualificado por sí solo resulta insuficiente.",
+      "referencia": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822",
+      "explicacionesOpciones": [
+        null,
+        "La representación visual no acredita el dispositivo.",
+        "El correo no determina la categoría.",
+        "Registra una presentación, sin modificar la firma."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T14-004",
+      "enunciado": "¿Qué efecto atribuye expresamente el artículo 25.2 a la firma cualificada?",
+      "opciones": [
+        "Inadmisión de cualquier otra firma",
+        "Prueba irrebatible de competencia",
+        "Equivalencia jurídica con la firma manuscrita",
+        "Renovación automática del certificado"
+      ],
+      "correcta": 2,
+      "justificacion": "La firma electrónica cualificada equivale jurídicamente a la manuscrita.",
+      "trampa": "No confundas equivalencia con exclusividad probatoria.",
+      "referencia": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822",
+      "explicacionesOpciones": [
+        "El artículo 25.1 evita ese rechazo automático.",
+        "El firmante puede carecer de atribuciones.",
+        null,
+        "La vigencia se rige por otras reglas."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T14-005",
+      "enunciado": "¿Qué se presume respecto de un sello electrónico cualificado según el artículo 35.2?",
+      "opciones": [
+        "Veracidad material de todo el contenido",
+        "Aprobación presupuestaria",
+        "Integridad de los datos y corrección de su origen",
+        "Confidencialidad frente a terceros"
+      ],
+      "correcta": 2,
+      "justificacion": "El sello cualificado beneficia a los datos vinculados de una presunción de integridad y corrección del origen.",
+      "trampa": "Origen e integridad no garantizan la verdad material.",
+      "referencia": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822",
+      "explicacionesOpciones": [
+        "El dato original puede contener errores.",
+        "Requiere el procedimiento correspondiente.",
+        null,
+        "El sello no restringe por sí solo la lectura."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T14-006",
+      "enunciado": "¿Qué duración máxima establece la Ley 6/2020 para los certificados cualificados?",
+      "opciones": [
+        "5 años",
+        "2 años necesariamente",
+        "10 años",
+        "Indefinida salvo renuncia"
+      ],
+      "correcta": 0,
+      "justificacion": "La vigencia de los certificados cualificados no puede superar cinco años según la Ley 6/2020.",
+      "trampa": "Máximo legal no equivale a duración mínima.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046",
+      "explicacionesOpciones": [
+        null,
+        "Un prestador puede fijar menos sin convertirlo en máximo legal.",
+        "Duplica el máximo previsto.",
+        "Existe un límite legal temporal."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T14-007",
+      "enunciado": "¿Qué pareja admite el artículo 42 de la Ley 40/2015 para firmar actuaciones administrativas automatizadas?",
+      "opciones": [
+        "PIN y contraseña",
+        "Sello electrónico y código seguro de verificación",
+        "Número de expediente y fecha",
+        "DIR3 y SIA"
+      ],
+      "correcta": 1,
+      "justificacion": "El artículo 42 contempla sello electrónico o CSV vinculado al órgano o entidad con comprobación en sede en los términos legales.",
+      "trampa": "El CSV debe permitir contrastar la integridad del documento.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "explicacionesOpciones": [
+        "Son conocimientos del usuario.",
+        null,
+        "Son metadatos de tramitación.",
+        "Identifican unidades y procedimientos."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T14-008",
+      "enunciado": "¿Qué permite comprobar Authenticode en un instalador con firma válida y cadena de confianza aceptada?",
+      "opciones": [
+        "Ausencia de errores funcionales",
+        "Compatibilidad con todos los equipos",
+        "Aprobación municipal del despliegue",
+        "Identidad del editor e integridad del código firmado"
+      ],
+      "correcta": 3,
+      "justificacion": "La firma de código permite comprobar quién publicó el software y si cambió el contenido firmado.",
+      "trampa": "Un paquete firmado aún necesita validación funcional.",
+      "referencia": "https://learn.microsoft.com/es-es/windows-hardware/drivers/install/authenticode",
+      "explicacionesOpciones": [
+        "Requiere pruebas de funcionamiento.",
+        "Depende del entorno de ejecución.",
+        "Exige una decisión organizativa.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T14-009",
+      "enunciado": "¿Qué operación LDAP permite buscar entradas a partir de una base, alcance y filtro?",
+      "opciones": [
+        "Search",
+        "Bind",
+        "Modify",
+        "Unbind"
+      ],
+      "correcta": 0,
+      "justificacion": "Search recupera entradas del directorio que cumplen los criterios de búsqueda.",
+      "trampa": "El DN designa una entrada y el filtro selecciona coincidencias.",
+      "referencia": "https://www.rfc-editor.org/rfc/rfc4511.html",
+      "explicacionesOpciones": [
+        null,
+        "Establece el contexto de autenticación.",
+        "Cambia atributos de una entrada.",
+        "Finaliza la sesión LDAP."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T14-010",
+      "enunciado": "En un acceso federado, ¿qué papel emite una declaración sobre la autenticación para el servicio que confía en ella?",
+      "opciones": [
+        "Aplicación destinataria en su papel de consumidora",
+        "Servidor de impresión",
+        "Registro administrativo",
+        "Proveedor de identidad"
+      ],
+      "correcta": 3,
+      "justificacion": "El IdP autentica al usuario y comunica el resultado a la parte que confía en él.",
+      "trampa": "El servicio receptor conserva el control de sus permisos.",
+      "referencia": "https://pages.nist.gov/800-63-4/sp800-63c/introduction/",
+      "explicacionesOpciones": [
+        "Recibe y valida la declaración.",
+        "No participa por ese mero papel.",
+        "Acredita presentaciones de escritos.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T14-011",
+      "enunciado": "¿Qué combinación acredita dos categorías de factores si se verifican de forma independiente?",
+      "opciones": [
+        "PIN y contraseña",
+        "Dos contraseñas distintas",
+        "Contraseña y control de un dispositivo registrado",
+        "Usuario y contraseña"
+      ],
+      "correcta": 2,
+      "justificacion": "Conocimiento y posesión pertenecen a categorías diferentes de autenticación.",
+      "trampa": "Contar pantallas no permite contar factores.",
+      "referencia": "https://pages.nist.gov/800-63-4/sp800-63b/aal/",
+      "explicacionesOpciones": [
+        "Ambos son conocimientos.",
+        "Se repite la categoría de conocimiento.",
+        null,
+        "El nombre de usuario es un identificador."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T14-012",
+      "enunciado": "Una sede propone obligar a todos los usuarios a utilizar la cartera europea por el mero hecho de estar disponible. ¿Qué establece el artículo 5 bis.15 reformado?",
+      "opciones": [
+        "Es obligatoria para cualquier trámite",
+        "La utilización de la cartera es voluntaria",
+        "Elimina todos los medios de identificación alternativos",
+        "Solo permite acreditar domicilios"
+      ],
+      "correcta": 1,
+      "justificacion": "La reforma de eIDAS preserva la voluntariedad del uso de la cartera europea de identidad digital.",
+      "trampa": "Distingue provisión estatal y uso ciudadano.",
+      "referencia": "https://www.boe.es/doue/2024/1183/L00001-00056.pdf",
+      "explicacionesOpciones": [
+        "La disponibilidad no impone su uso universal.",
+        null,
+        "El marco protege el acceso por otros medios existentes.",
+        "Admite distintos datos y atributos."
+      ]
+    }
+  ]
+}

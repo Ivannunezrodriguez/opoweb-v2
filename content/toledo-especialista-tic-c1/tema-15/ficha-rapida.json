@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699",
+    "label": "RD 1112/2018 · Accesibilidad web y móvil"
+  },
+  "additionalSources": [
+    {
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-82305",
+      "label": "Directiva 2016/2102 · Accesibilidad"
+    },
+    {
+      "url": "https://www.boe.es/doue/2021/289/L00053-00055.pdf",
+      "label": "Decisión 2021/1339 · Referencia armonizada"
+    },
+    {
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "label": "W3C · WCAG 2.2"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Principios",
+      "articles": "Directiva 2016/2102 · Accesibilidad",
+      "fact": "La Directiva organiza la accesibilidad en percepción, operación, comprensión y robustez.",
+      "trap": "Robustez incluye compatibilidad con tecnologías de apoyo."
+    },
+    {
+      "title": "Armonización",
+      "articles": "Decisión 2021/1339 · Referencia armonizada",
+      "fact": "La Decisión 2021/1339 introdujo la referencia a EN 301 549 V3.2.1.",
+      "trap": "La fecha del examen y la cita oficial importan."
+    },
+    {
+      "title": "Contraste",
+      "articles": "W3C · WCAG 2.2",
+      "fact": "El texto ordinario necesita 4,5:1 en AA cuando no concurre una excepción.",
+      "trap": "Comprueba nivel y tamaño antes de aplicar la cifra."
+    },
+    {
+      "title": "Texto grande",
+      "articles": "W3C · WCAG 2.2",
+      "fact": "El texto de 18 puntos ya se considera grande y admite 3:1 en el criterio 1.4.3.",
+      "trap": "Los puntos tipográficos no son píxeles CSS."
+    },
+    {
+      "title": "Foco",
+      "articles": "W3C · WCAG 2.2",
+      "fact": "El criterio 2.4.11 evita que contenido del autor oculte por completo el componente enfocado.",
+      "trap": "El requisito mínimo y el mejorado tienen alcances diferentes."
+    },
+    {
+      "title": "Puntero",
+      "articles": "W3C · WCAG 2.2",
+      "fact": "El criterio 2.5.8 usa 24 por 24 píxeles CSS y contempla excepciones como la separación suficiente.",
+      "trap": "La separación puede cambiar el resultado si se admite la excepción."
+    },
+    {
+      "title": "Proceso",
+      "articles": "W3C · WCAG 2.2",
+      "fact": "La conformidad exige evaluar todos los pasos necesarios para completar una actividad.",
+      "trap": "Prueba hasta obtener el justificante."
+    },
+    {
+      "title": "Declaración",
+      "articles": "RD 1112/2018 · Accesibilidad web y móvil",
+      "fact": "La declaración debe mantenerse actualizada al menos anualmente y al efectuar una revisión de accesibilidad.",
+      "trap": "La declaración tiene su propia periodicidad."
+    }
+  ],
+  "editorialNote": "Cotejo por epígrafes. Distingue los requisitos normativos de los ejemplos prácticos."
+}

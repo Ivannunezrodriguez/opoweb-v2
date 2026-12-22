@@ -8,10 +8,11 @@ function shuffle(values){
   return a;
 }
 export function generate(banks){
-  if(banks.length!==20)throw Error('Faltan temas');
+  const full=banks.length===40;
+  if(!full&&banks.length!==20)throw Error('Faltan temas');
   const main=[],extra=[],ids=new Set();
   banks.forEach(({tema,preguntas},i)=>{
-    if(tema!==21+i||preguntas.length<3)throw Error('Banco incompleto');
+    if(tema!==(full?1:21)+i||preguntas.length<3)throw Error('Banco incompleto');
     const chosen=shuffle(preguntas).slice(0,3).map(q=>{
       if(!q.id||ids.has(q.id)||!q.enunciado||!q.justificacion||q.opciones.length!==4||
         !Number.isInteger(q.correcta)||!q.opciones[q.correcta]||q.explicacionesOpciones?.length!==4)throw Error('Pregunta incompleta');
@@ -20,7 +21,8 @@ export function generate(banks){
       return {...q,tema,correcta:order.indexOf(q.correcta),opciones:order.map(j=>q.opciones[j]),
         explicacionesOpciones:order.map(j=>q.explicacionesOpciones[j])};
     });
-    main.push(chosen[0],chosen[1]);
+    main.push(chosen[0]);
+    if(!full)main.push(chosen[1]);
     extra.push(chosen[2]);
   });
   return [...shuffle(main),...shuffle(extra).slice(0,5)];
@@ -38,6 +40,7 @@ function init(){
   const root=document.querySelector('#tic-trial');
   const get=id=>root.querySelector('[data-'+id+']');
   const dialog=get('dialog'),start=get('start'),form=get('form'),summary=get('summary');
+  const scope=get('scope');
   const draft=key+'-draft', duration=3600000;
   let state=null,interval,finished=false;
   const format=n=>n.toFixed(2).replace('.',',');
@@ -53,14 +56,25 @@ function init(){
   function history(){
     try{
       const latest=stored(key)?.attempts?.[0];
-      get('last').textContent=Number.isFinite(latest?.notaExamen)?'Última nota · '+format(latest.notaExamen)+'/10 · '+new Date(latest.completedAt).toLocaleDateString('es-ES'):'';
+      get('last').textContent=Number.isFinite(latest?.notaExamen)?'Última nota · '+(latest.title||'TIC Toledo')+' · '+format(latest.notaExamen)+'/10 · '+new Date(latest.completedAt).toLocaleDateString('es-ES'):'';
     }catch{get('last').textContent='No se pudo leer el historial local.';}
   }
   function resume(){
     try{return stored(draft);}catch{return null;}
   }
+  function distribution(){
+    get('distribution').textContent=(scope.value==='full'
+      ?'Una pregunta titular por cada uno de los 40 temas.'
+      :'Dos preguntas titulares por cada tema del 21 al 40.')+
+      ' Reparto didáctico. Las bases no fijan cuotas por tema.';
+  }
+  scope.onchange=distribution;
   function label(){
     const d=resume();
+    // Los borradores anteriores al selector pertenecen al simulacro parcial.
+    if(d)scope.value=d.scope||'partial';
+    scope.disabled=!!d;
+    distribution();
     start.textContent=d?(d.end<=Date.now()?'Corregir intento vencido':'Continuar simulacro'):'Empezar simulacro';
   }
   function persist(){
@@ -118,7 +132,7 @@ function init(){
       const data=stored(key)||{attempts:[],themeStats:{},errors:{},openedThemes:[],schedule:{}};
       if(!data.attempts.some(a=>a.id===state.id)){
         const completedAt=new Date(Math.min(Date.now(),state.end)).toISOString();
-        data.attempts.unshift({id:state.id,title:'TIC Toledo · T21–40',total:40,correct:r.correct,answered:40-r.blank,
+        data.attempts.unshift({id:state.id,title:state.scope==='full'?'TIC Toledo · T1–40':'TIC Toledo · T21–40',total:40,correct:r.correct,answered:40-r.blank,
           percentage:r.correct*2.5,notaExamen:r.grade,completedAt});
         data.attempts=data.attempts.slice(0,100);
         localStorage.setItem(key,JSON.stringify(data));
@@ -171,17 +185,20 @@ function init(){
     try{
       state=resume();
       if(!state){
-        const banks=await Promise.all(Array.from({length:20},async(_,i)=>{
-          const response=await fetch('content/toledo-especialista-tic-c1/tema-'+(21+i)+'/preguntas.json?v=tic28.1');
+        const full=scope.value==='full';
+        scope.disabled=true;
+        const banks=await Promise.all(Array.from({length:full?40:20},async(_,i)=>{
+          const number=String((full?1:21)+i).padStart(2,'0');
+          const response=await fetch('content/toledo-especialista-tic-c1/tema-'+number+'/preguntas.json?v=tic40.1');
           if(!response.ok)throw Error();
           return response.json();
         }));
-        state={id:'tic-'+crypto.randomUUID(),items:generate(banks),answers:Array(45).fill(null),end:Date.now()+duration};
+        state={scope:scope.value,id:'tic-'+crypto.randomUUID(),items:generate(banks),answers:Array(45).fill(null),end:Date.now()+duration};
         persist();
       }
       render();get('info').textContent='';
     }catch{get('info').textContent='No se pudo abrir la prueba. Comprueba la conexión y vuelve a intentarlo.';}
-    finally{start.disabled=false;}
+    finally{start.disabled=false;if(!dialog.open)label();}
   };
   get('finish').onclick=()=>{if(confirm('¿Entregar y corregir? Ya no podrás cambiar las respuestas.'))finish();};
   get('exit').onclick=()=>dialog.close();
