@@ -73,8 +73,15 @@
   </style>
   <section class="panel" id="tic-trial">
     <p class="eyebrow">Ayuntamiento de Toledo · TIC C1</p>
-    <h2>Simulacro parcial · Temas 21–40</h2>
-    <p><strong>60 minutos · 40 preguntas + 5 reservas.</strong> Dos titulares por tema. Cada error resta un tercio de acierto y los blancos no penalizan. Las reservas se corrigen aparte.</p>
+    <h2>Simulacro TIC Toledo</h2>
+    <label>Temario del intento
+      <select data-scope>
+        <option value="full">Integral · Temas 1–40</option>
+        <option value="partial">Parcial · Temas 21–40</option>
+      </select>
+    </label>
+    <p data-distribution></p>
+    <p><strong>60 minutos · 40 preguntas + 5 reservas.</strong> Cada error resta un tercio de acierto y los blancos no penalizan. Las reservas se corrigen aparte.</p>
     <details><summary>Cómo se calcula la nota</summary>
       <p>Nota orientativa de 0 a 10. Se restan los errores divididos entre tres a los aciertos y se divide el resultado entre cuatro. El mínimo ordinario es <strong>5 puntos</strong>.</p>
       <p>Para estas dos plazas, si aprueban menos de cuatro personas, podrán pasar las mejores notas desde <strong>4 puntos</strong> hasta completar cuatro aspirantes. La excepción depende del grupo y no se aplica en este ejercicio. <a href="https://www.toledo.es/wp-content/uploads/2026/12/anuncio_2026-5689.pdf">Bases oficiales del Ayuntamiento</a></p>
@@ -82,7 +89,7 @@
     <p>El reloj sigue si sales. Retoma el intento en este navegador. Al corregir, la nota se guarda en Mi progreso y se sincroniza si has iniciado sesión.</p>
     <button class="btn" type="button" disabled data-start>Empezar simulacro</button>
     <span data-last></span><span data-info role="status"></span>
-    <dialog data-dialog aria-label="Simulacro parcial de TIC Toledo">
+    <dialog data-dialog aria-label="Simulacro de TIC Toledo">
       <header><strong data-time></strong><span data-count></span>
         <button class="btn" type="button" data-finish>Entregar</button>
         <button class="btn secondary" type="button" data-exit>Salir</button></header>
@@ -90,7 +97,7 @@
       <div data-form></div>
     </dialog>
   </section>
-  <script type="module" src="assets/tic-trial.mjs?v=1"></script>
+  <script type="module" src="assets/tic-trial.mjs?v=2"></script>
 
   <aside class="panel" style="max-width:1100px;margin:1rem auto;padding:1rem" aria-label="Examen real de La Puebla"><strong>Examen real de La Puebla de Montalbán 2026</strong><p>Simulacro histórico completo: 50 preguntas y 5 reservas, 60 minutos y corrección con plantilla definitiva de 24/11/2026. Anulaciones oficiales 18 y 34 sustituidas por reservas 1 y 2.</p><a href="content/la-puebla/examen-real-2026.html">Abrir examen real y comprobación de respuestas</a></aside>
   <section id="official-exam-archive" class="panel" style="max-width:1100px;margin:1rem auto;padding:1rem" aria-labelledby="official-exam-archive-title">

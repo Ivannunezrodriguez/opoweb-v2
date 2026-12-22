@@ -1,0 +1,245 @@
+{
+  "tema": 13,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T13-001",
+      "enunciado": "Una oficina cambia de dependencia y se necesita el código vigente de su unidad para remitir escritos. ¿Qué se consulta?",
+      "opciones": [
+        "SIA",
+        "PID",
+        "DIR3",
+        "Notific@"
+      ],
+      "correcta": 2,
+      "justificacion": "DIR3 identifica unidades orgánicas y oficinas mediante códigos comunes.",
+      "trampa": "El código de unidad y el de procedimiento son distintos.",
+      "referencia": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-4400",
+      "explicacionesOpciones": [
+        "Describe procedimientos y servicios.",
+        "Intermedia consultas de datos.",
+        null,
+        "Gestiona envíos de notificaciones."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T13-002",
+      "enunciado": "Un registro municipal debe intercambiar un asiento con otro registro conectado de la Junta. ¿Qué sistema corresponde?",
+      "opciones": [
+        "SIR",
+        "Cl@ve",
+        "DIR3",
+        "@firma"
+      ],
+      "correcta": 0,
+      "justificacion": "SIR permite el intercambio de asientos registrales entre administraciones conectadas.",
+      "trampa": "Distingue localizar el destino de efectuar la remisión.",
+      "referencia": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-4400",
+      "explicacionesOpciones": [
+        null,
+        "Identifica a los usuarios.",
+        "Localiza el destino sin cursar el envío.",
+        "Valida firmas y certificados."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T13-003",
+      "enunciado": "Para una ayuda basta verificar un dato que mantiene otra Administración. Existe habilitación y el servicio está disponible. ¿Qué plataforma se utiliza?",
+      "opciones": [
+        "Port@firmas",
+        "SIR",
+        "SIA",
+        "PID"
+      ],
+      "correcta": 3,
+      "justificacion": "La Plataforma de Intermediación permite consultar o verificar datos en la fuente autorizada.",
+      "trampa": "El dato sigue bajo la responsabilidad de su fuente.",
+      "referencia": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-4400",
+      "explicacionesOpciones": [
+        "Organiza circuitos de firma.",
+        "Intercambia asientos registrales.",
+        "Inventaría trámites y servicios.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T13-004",
+      "enunciado": "Una aplicación recibe un documento firmado y necesita validar el certificado y la firma. ¿Qué servicio común está orientado a ello?",
+      "opciones": [
+        "Carpeta Ciudadana",
+        "@firma",
+        "Notific@",
+        "DIR3"
+      ],
+      "correcta": 1,
+      "justificacion": "La plataforma @firma valida certificados y firmas electrónicas.",
+      "trampa": "Validar una firma no atribuye competencias.",
+      "referencia": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-4400",
+      "explicacionesOpciones": [
+        "Agrupa información personalizada.",
+        null,
+        "Gestiona comunicaciones y notificaciones.",
+        "Codifica unidades y oficinas."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T13-005",
+      "enunciado": "Dos responsables deben recibir sucesivamente una propuesta para visto bueno y firma. ¿Qué aplicación organiza el circuito?",
+      "opciones": [
+        "PID",
+        "Port@firmas",
+        "DEHú",
+        "SIR"
+      ],
+      "correcta": 1,
+      "justificacion": "Port@firmas organiza peticiones y flujos de firma.",
+      "trampa": "Un circuito interno es distinto de una notificación al ciudadano.",
+      "referencia": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-4400",
+      "explicacionesOpciones": [
+        "Facilita verificaciones de datos.",
+        null,
+        "Permite acceder a notificaciones.",
+        "Interconecta registros."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T13-006",
+      "enunciado": "Tras identificarse, una persona formula una solicitud administrativa. ¿Qué exige el artículo 11 de la Ley 39/2015 para este acto?",
+      "opciones": [
+        "Solo indicar correo",
+        "Solo consultar la sede",
+        "Siempre firma manuscrita presencial",
+        "Firma mediante un sistema admitido"
+      ],
+      "correcta": 3,
+      "justificacion": "Formular una solicitud figura entre los actos que requieren firma del interesado.",
+      "trampa": "Identificación y firma pueden integrarse, pero cumplen funciones distintas.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "explicacionesOpciones": [
+        "Es un posible medio de aviso.",
+        "La consulta no expresa la voluntad de solicitar.",
+        "Existen sistemas electrónicos admitidos.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T13-007",
+      "enunciado": "Tras presentar telemáticamente una solicitud con anexos, ¿qué acredita mejor su entrada?",
+      "opciones": [
+        "Recibo registral con número, fecha, hora y constancia de adjuntos",
+        "Captura de la portada",
+        "Código DIR3 aislado",
+        "Correo de bienvenida"
+      ],
+      "correcta": 0,
+      "justificacion": "El registro emite un recibo que permite acreditar el asiento y los documentos que acompañan al escrito.",
+      "trampa": "El recibo tampoco acredita que la solicitud haya sido estimada.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "explicacionesOpciones": [
+        null,
+        "No acredita el asiento.",
+        "Identifica la unidad destinataria.",
+        "No prueba la presentación."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T13-008",
+      "enunciado": "¿En qué caso excluye expresamente el artículo 28.2 la oposición a recabar el documento exigido?",
+      "opciones": [
+        "Toda ayuda deportiva",
+        "Todo trámite local",
+        "Ejercicio de potestades sancionadoras o de inspección",
+        "Toda consulta hecha por internet"
+      ],
+      "correcta": 2,
+      "justificacion": "El artículo 28.2 excluye la oposición cuando se exige el documento para ejercer potestades sancionadoras o de inspección.",
+      "trampa": "La excepción depende de la potestad ejercida.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "explicacionesOpciones": [
+        "La materia deportiva no crea esa excepción general.",
+        "El nivel territorial no es el criterio.",
+        null,
+        "El canal no determina la excepción."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T13-009",
+      "enunciado": "Un expediente municipal no aparece en Mi Carpeta Ciudadana. ¿Qué debe comprobarse primero?",
+      "opciones": [
+        "Que el expediente esté caducado",
+        "Que se haya denegado la petición",
+        "Que el ciudadano renunciara",
+        "La integración y la sede del órgano gestor"
+      ],
+      "correcta": 3,
+      "justificacion": "La Carpeta estatal permite integrar áreas o funcionalidades de otras administraciones. Su cobertura depende de esa integración.",
+      "trampa": "Una vista agregada puede ser incompleta.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032",
+      "explicacionesOpciones": [
+        "La ausencia en pantalla no declara caducidad.",
+        "Falta una resolución que lo sustente.",
+        "No consta manifestación de renuncia.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T13-010",
+      "enunciado": "El aviso por correo no se recibió, pero la notificación cumple todos los demás requisitos. ¿Qué determina el artículo 41.6?",
+      "opciones": [
+        "El acto queda anulado automáticamente",
+        "El plazo se duplica",
+        "La omisión del aviso no invalida por sí sola la notificación",
+        "Debe volver a dictarse la resolución"
+      ],
+      "correcta": 2,
+      "justificacion": "El aviso informa de la puesta a disposición y su falta no impide la validez de la notificación.",
+      "trampa": "Un aviso no sustituye al acceso al contenido.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "explicacionesOpciones": [
+        "El precepto descarta ese efecto.",
+        "No existe esa ampliación automática.",
+        null,
+        "Se confunde el acto con su comunicación."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T13-011",
+      "enunciado": "Una sociedad obligada a relacionarse electrónicamente no accede al contenido puesto a su disposición. ¿Qué plazo fija el artículo 43.2 para entender rechazada la notificación?",
+      "opciones": [
+        "10 días hábiles",
+        "10 días naturales",
+        "15 días naturales",
+        "Un mes desde el aviso"
+      ],
+      "correcta": 1,
+      "justificacion": "Transcurridos diez días naturales desde la puesta a disposición sin acceso, opera el rechazo en el supuesto obligatorio o elegido expresamente.",
+      "trampa": "No cuentes desde la recepción del correo.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "explicacionesOpciones": [
+        "La norma especifica naturales.",
+        null,
+        "No es el plazo del artículo 43.2.",
+        "Falla tanto la duración como el hecho inicial."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T13-012",
+      "enunciado": "Se practica válidamente la misma notificación por dos cauces en días distintos. ¿Qué fecha se toma?",
+      "opciones": [
+        "La primera notificación producida",
+        "La segunda por ser posterior",
+        "La del último aviso",
+        "La de firma de la resolución"
+      ],
+      "correcta": 0,
+      "justificacion": "El artículo 41.7 toma la fecha de la primera notificación cuando se notifica por diferentes cauces.",
+      "trampa": "Diferencia la resolución, su aviso y la práctica de la notificación.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "explicacionesOpciones": [
+        null,
+        "No desplaza a la primera válida.",
+        "El aviso es una comunicación auxiliar.",
+        "Es un hecho anterior distinto."
+      ]
+    }
+  ]
+}

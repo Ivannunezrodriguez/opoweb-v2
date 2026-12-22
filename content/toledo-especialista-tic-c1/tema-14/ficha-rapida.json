@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822",
+    "label": "Reglamento 910/2014 · eIDAS, texto original"
+  },
+  "additionalSources": [
+    {
+      "url": "https://www.boe.es/doue/2024/1183/L00001-00056.pdf",
+      "label": "Reglamento 2024/1183 · Reforma de eIDAS"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "label": "Ley 39/2015 · Procedimiento común"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "label": "Ley 40/2015 · Régimen jurídico del sector público"
+    },
+    {
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b/aal/",
+      "label": "NIST SP 800-63B · Autenticación"
+    },
+    {
+      "url": "https://pages.nist.gov/800-63-4/sp800-63c/introduction/",
+      "label": "NIST SP 800-63C · Federación"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046",
+      "label": "Ley 6/2020 · Servicios de confianza"
+    },
+    {
+      "url": "https://learn.microsoft.com/es-es/windows-hardware/drivers/install/authenticode",
+      "label": "Microsoft · Authenticode"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc4511.html",
+      "label": "RFC 4511 · LDAP"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Autorización",
+      "articles": "NIST SP 800-63C · Federación",
+      "fact": "La autorización decide qué acciones se permiten tras comprobar la identidad.",
+      "trap": "Identidad válida no implica permiso universal."
+    },
+    {
+      "title": "Prueba",
+      "articles": "Reglamento 910/2014 · eIDAS, texto original",
+      "fact": "La firma electrónica cualificada equivale jurídicamente a la manuscrita.",
+      "trap": "No confundas equivalencia con exclusividad probatoria."
+    },
+    {
+      "title": "Sello",
+      "articles": "Reglamento 910/2014 · eIDAS, texto original",
+      "fact": "El sello cualificado beneficia a los datos vinculados de una presunción de integridad y corrección del origen.",
+      "trap": "Origen e integridad no garantizan la verdad material."
+    },
+    {
+      "title": "Vigencia",
+      "articles": "Ley 6/2020 · Servicios de confianza",
+      "fact": "La vigencia de los certificados cualificados no puede superar cinco años según la Ley 6/2020.",
+      "trap": "Máximo legal no equivale a duración mínima."
+    },
+    {
+      "title": "Firma de código",
+      "articles": "Microsoft · Authenticode",
+      "fact": "La firma de código permite comprobar quién publicó el software y si cambió el contenido firmado.",
+      "trap": "Un paquete firmado aún necesita validación funcional."
+    },
+    {
+      "title": "LDAP",
+      "articles": "RFC 4511 · LDAP",
+      "fact": "Search recupera entradas del directorio que cumplen los criterios de búsqueda.",
+      "trap": "El DN designa una entrada y el filtro selecciona coincidencias."
+    },
+    {
+      "title": "Multifactor",
+      "articles": "NIST SP 800-63B · Autenticación",
+      "fact": "Conocimiento y posesión pertenecen a categorías diferentes de autenticación.",
+      "trap": "Contar pantallas no permite contar factores."
+    },
+    {
+      "title": "Cartera europea",
+      "articles": "Reglamento 2024/1183 · Reforma de eIDAS",
+      "fact": "La reforma de eIDAS preserva la voluntariedad del uso de la cartera europea de identidad digital.",
+      "trap": "Distingue provisión estatal y uso ciudadano."
+    }
+  ],
+  "editorialNote": "Cotejo por epígrafes. Distingue los requisitos normativos de los ejemplos prácticos."
+}

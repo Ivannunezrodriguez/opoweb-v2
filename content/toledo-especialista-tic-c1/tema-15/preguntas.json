@@ -1,0 +1,245 @@
+{
+  "tema": 15,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T15-001",
+      "enunciado": "¿Qué conjunto recoge los cuatro principios de accesibilidad de la Directiva 2016/2102?",
+      "opciones": [
+        "Perceptible, operable, comprensible y robusto",
+        "Disponible, rápido, escalable y gratuito",
+        "A, AA, AAA y AAAA",
+        "Móvil, táctil, gráfico y sonoro"
+      ],
+      "correcta": 0,
+      "justificacion": "La Directiva organiza la accesibilidad en percepción, operación, comprensión y robustez.",
+      "trampa": "Robustez incluye compatibilidad con tecnologías de apoyo.",
+      "referencia": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-82305",
+      "explicacionesOpciones": [
+        null,
+        "Describe prestaciones de naturaleza diferente.",
+        "Confunde principios con niveles y añade uno inexistente.",
+        "Enumera modalidades de interacción."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T15-002",
+      "enunciado": "Para la Directiva 2016/2102, ¿qué versión de EN 301 549 se citaba como armonizada en julio de 2026?",
+      "opciones": [
+        "V4.1.1",
+        "V2.1.2",
+        "V3.2.1",
+        "WCAG 2.2"
+      ],
+      "correcta": 2,
+      "justificacion": "La Decisión 2021/1339 introdujo la referencia a EN 301 549 V3.2.1.",
+      "trampa": "La fecha del examen y la cita oficial importan.",
+      "referencia": "https://www.boe.es/doue/2021/289/L00053-00055.pdf",
+      "explicacionesOpciones": [
+        "Se publicó después de la fecha preguntada.",
+        "Es la referencia anterior sustituida.",
+        null,
+        "Es otra especificación técnica."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T15-003",
+      "enunciado": "Un texto ordinario activo, sin excepciones, presenta contraste 4,4:1. ¿Cumple WCAG 1.4.3 AA?",
+      "opciones": [
+        "Sí, porque supera 3:1",
+        "No, requiere al menos 4,5:1",
+        "Sí, porque se redondea al alza",
+        "No, porque AA exige siempre 7:1"
+      ],
+      "correcta": 1,
+      "justificacion": "El texto ordinario necesita 4,5:1 en AA cuando no concurre una excepción.",
+      "trampa": "Comprueba nivel y tamaño antes de aplicar la cifra.",
+      "referencia": "https://www.w3.org/TR/WCAG22/",
+      "explicacionesOpciones": [
+        "Ese umbral corresponde al texto grande.",
+        null,
+        "No se redondea para alcanzar el mínimo.",
+        "Ese valor corresponde al contraste mejorado para texto ordinario."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T15-004",
+      "enunciado": "¿Qué umbral AA corresponde a texto de 18 puntos sin negrita, sin excepciones?",
+      "opciones": [
+        "2:1",
+        "4,5:1 como mínimo indispensable",
+        "Sin exigencia por el tamaño",
+        "3:1"
+      ],
+      "correcta": 3,
+      "justificacion": "El texto de 18 puntos ya se considera grande y admite 3:1 en el criterio 1.4.3.",
+      "trampa": "Los puntos tipográficos no son píxeles CSS.",
+      "referencia": "https://www.w3.org/TR/WCAG22/",
+      "explicacionesOpciones": [
+        "Es inferior al mínimo exigido.",
+        "Es el mínimo ordinario y aquí basta menos.",
+        "El tamaño reduce el mínimo sin suprimirlo.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T15-005",
+      "enunciado": "Un cuadro modal permite entrar por teclado pero no ofrece forma de salir con él. ¿Qué barrera aparece?",
+      "opciones": [
+        "Falta de subtítulos",
+        "Contraste insuficiente",
+        "Falta de idioma de página",
+        "Trampa de teclado"
+      ],
+      "correcta": 3,
+      "justificacion": "El criterio 2.1.2 exige poder retirar el foco mediante teclado cuando se ha accedido por teclado.",
+      "trampa": "Mantener el foco dentro de un modal abierto es compatible con poder cerrarlo.",
+      "referencia": "https://www.w3.org/TR/WCAG22/",
+      "explicacionesOpciones": [
+        "Afecta a contenido audiovisual.",
+        "No se aportan datos de color.",
+        "Afecta a la interpretación lingüística.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T15-006",
+      "enunciado": "En un artículo de lectura vertical sin excepciones, ¿qué ancho equivalente usa el criterio de reflujo 1.4.10?",
+      "opciones": [
+        "200 píxeles físicos",
+        "320 píxeles CSS",
+        "768 píxeles CSS",
+        "320 puntos tipográficos"
+      ],
+      "correcta": 1,
+      "justificacion": "El reflujo en contenido vertical se comprueba al equivalente de 320 píxeles CSS de ancho.",
+      "trampa": "El contenido bidimensional esencial puede tener excepción.",
+      "referencia": "https://www.w3.org/TR/WCAG22/",
+      "explicacionesOpciones": [
+        "Confunde unidades y magnitudes.",
+        null,
+        "Es un posible punto de diseño sin ese valor normativo.",
+        "La unidad del criterio es el píxel CSS."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T15-007",
+      "enunciado": "Una barra fija tapa por completo el botón que acaba de recibir el foco. ¿Qué criterio AA añadido en WCAG 2.2 se aplica directamente?",
+      "opciones": [
+        "1.4.3 Contraste",
+        "3.1.1 Idioma de la página",
+        "2.4.11 Foco no oculto, mínimo",
+        "1.2.2 Subtítulos"
+      ],
+      "correcta": 2,
+      "justificacion": "El criterio 2.4.11 evita que contenido del autor oculte por completo el componente enfocado.",
+      "trampa": "El requisito mínimo y el mejorado tienen alcances diferentes.",
+      "referencia": "https://www.w3.org/TR/WCAG22/",
+      "explicacionesOpciones": [
+        "Compara luminosidades, no solapamientos.",
+        "Identifica el idioma principal.",
+        null,
+        "Se refiere a audio pregrabado sincronizado."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T15-008",
+      "enunciado": "Sin ninguna excepción aplicable, ¿qué tamaño mínimo fija WCAG 2.2 AA en 2.5.8?",
+      "opciones": [
+        "24 × 24 píxeles CSS",
+        "44 × 44 píxeles CSS",
+        "16 × 16 píxeles CSS",
+        "24 × 12 píxeles CSS"
+      ],
+      "correcta": 0,
+      "justificacion": "El criterio 2.5.8 usa 24 por 24 píxeles CSS y contempla excepciones como la separación suficiente.",
+      "trampa": "La separación puede cambiar el resultado si se admite la excepción.",
+      "referencia": "https://www.w3.org/TR/WCAG22/",
+      "explicacionesOpciones": [
+        null,
+        "Corresponde al criterio mejorado de nivel AAA.",
+        "Es inferior al mínimo general.",
+        "La altura es insuficiente en el supuesto."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T15-009",
+      "enunciado": "Todas las páginas de una inscripción cumplen AA salvo el paso obligatorio de firma, sin otra ruta. ¿Puede declararse conforme el proceso completo?",
+      "opciones": [
+        "Sí, por mayoría de páginas",
+        "No, debe cumplir también el paso de firma",
+        "Sí, si la portada cumple AAA",
+        "Sí, si la firma es el último paso"
+      ],
+      "correcta": 1,
+      "justificacion": "La conformidad exige evaluar todos los pasos necesarios para completar una actividad.",
+      "trampa": "Prueba hasta obtener el justificante.",
+      "referencia": "https://www.w3.org/TR/WCAG22/",
+      "explicacionesOpciones": [
+        "No se calcula por promedio.",
+        null,
+        "Una página superior no compensa la barrera.",
+        "La posición final no elimina el requisito."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T15-010",
+      "enunciado": "¿Cuándo se actualiza la declaración de accesibilidad conforme al artículo 15 del RD 1112/2018?",
+      "opciones": [
+        "Como mínimo una vez al año y con cada revisión del artículo 17",
+        "Solo al crear el sitio",
+        "Únicamente cada cinco años",
+        "Solo tras una reclamación estimada"
+      ],
+      "correcta": 0,
+      "justificacion": "La declaración debe mantenerse actualizada al menos anualmente y al efectuar una revisión de accesibilidad.",
+      "trampa": "La declaración tiene su propia periodicidad.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699",
+      "explicacionesOpciones": [
+        null,
+        "Existe obligación periódica.",
+        "Excede el intervalo mínimo exigido.",
+        "La actualización no depende de una queja."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T15-011",
+      "enunciado": "Sin suspensión, ¿cuánto tiempo tiene la entidad para responder a una queja registrada del artículo 12?",
+      "opciones": [
+        "20 días naturales",
+        "10 días hábiles",
+        "2 meses",
+        "20 días hábiles"
+      ],
+      "correcta": 3,
+      "justificacion": "El artículo 12 establece veinte días hábiles para responder a solicitudes de información accesible y quejas.",
+      "trampa": "Distingue queja inicial y reclamación.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699",
+      "explicacionesOpciones": [
+        "El precepto especifica hábiles.",
+        "Es el plazo para aclaraciones requeridas.",
+        "Es el máximo de respuesta a la reclamación posterior.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T15-012",
+      "enunciado": "La propia Unidad responsable de accesibilidad respondió a la queja. ¿A quién se dirige ahora la reclamación del artículo 13?",
+      "opciones": [
+        "Siempre a la misma unidad",
+        "Al proveedor de alojamiento",
+        "Al superior jerárquico de esa unidad",
+        "A la Comisión Europea directamente"
+      ],
+      "correcta": 2,
+      "justificacion": "Si respondió la propia unidad responsable, la reclamación se dirige a su superior jerárquico.",
+      "trampa": "Identifica quién emitió la primera respuesta.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699",
+      "explicacionesOpciones": [
+        "Ignora la excepción del supuesto.",
+        "No es el destinatario legal por prestar alojamiento.",
+        null,
+        "La norma establece un cauce interno específico."
+      ]
+    }
+  ]
+}

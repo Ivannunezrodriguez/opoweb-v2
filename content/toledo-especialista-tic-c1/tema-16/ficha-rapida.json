@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+    "label": "Ley 19/2013 · Transparencia"
+  },
+  "additionalSources": [
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373",
+      "label": "Ley 4/2016 · Transparencia de Castilla-La Mancha"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32019L1024",
+      "label": "Directiva 2019/1024 · Datos abiertos"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-19814",
+      "label": "Ley 37/2007 · Reutilización"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32023R0138",
+      "label": "Reglamento de Ejecución 2023/138 · Alto valor"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Publicidad activa",
+      "articles": "Ley 19/2013 · Transparencia",
+      "fact": "La publicidad activa obliga a difundir información sin esperar una solicitud individual.",
+      "trap": "Publicar de oficio es distinto de contestar una petición."
+    },
+    {
+      "title": "Plazo de acceso",
+      "articles": "Ley 19/2013 · Transparencia",
+      "fact": "La Ley 19/2013 fija un mes desde la recepción de la solicitud por el órgano competente para resolver.",
+      "trap": "Un mes no es automáticamente treinta días."
+    },
+    {
+      "title": "Terceros",
+      "articles": "Ley 19/2013 · Transparencia",
+      "fact": "Los terceros afectados disponen de quince días para alegar con suspensión del plazo de resolución en los términos legales.",
+      "trap": "El destinatario del trámite es el tercero afectado."
+    },
+    {
+      "title": "Acceso parcial",
+      "articles": "Ley 19/2013 · Transparencia",
+      "fact": "El acceso parcial permite separar información protegida y comunicar que se ha omitido esa parte.",
+      "trap": "La información restante debe conservar su sentido."
+    },
+    {
+      "title": "Ámbito local",
+      "articles": "Ley 4/2016 · Transparencia de Castilla-La Mancha",
+      "fact": "Las entidades locales se sujetan a la legislación básica y a los principios y previsiones autonómicos declarados expresamente aplicables.",
+      "trap": "Comprueba el ámbito antes de aplicar una regla de la Junta."
+    },
+    {
+      "title": "Reclamación regional",
+      "articles": "Ley 4/2016 · Transparencia de Castilla-La Mancha",
+      "fact": "El Consejo Regional dispone de tres meses para resolver y notificar. Transcurridos sin resolución notificada, la reclamación se entiende desestimada.",
+      "trap": "Distingue petición inicial y reclamación."
+    },
+    {
+      "title": "Plazo de reutilización",
+      "articles": "Ley 37/2007 · Reutilización",
+      "fact": "La solicitud de reutilización se resuelve en veinte días con posible ampliación de otros veinte por volumen y complejidad en los términos legales.",
+      "trap": "Identifica la ley antes de calcular el vencimiento."
+    },
+    {
+      "title": "Distribución",
+      "articles": "Ley 37/2007 · Reutilización",
+      "fact": "El régimen de alto valor exige legibilidad por máquina y API, además de descarga masiva cuando proceda.",
+      "trap": "Abrir un documento en pantalla no garantiza que sus datos sean procesables."
+    }
+  ],
+  "editorialNote": "Cotejo por epígrafes. Distingue los requisitos normativos de los ejemplos prácticos."
+}
