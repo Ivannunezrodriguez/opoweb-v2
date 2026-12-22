@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+    "label": "BOE ENS"
+  },
+  "additionalSources": [
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "label": "BOE RD 311/2022 vigente"
+    },
+    {
+      "url": "https://www.ccn-cert.cni.es/es/seguridad-al-dia/novedades-ccn-cert/13155-el-ccn-actualiza-cuatro-guias-ccn-stic-de-su-serie-800-sobre-el-esquema-nacional-de-seguridad.html",
+      "label": "CCN: guías 802, 808, 809 y 825 actualizadas"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-4573",
+      "label": "ITS auditoría de seguridad (aplicar junto al RD 311/2022)"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Ámbito",
+      "fact": "RD 311/2022, sector público y proveedores que prestan servicios en ámbito definido; ENS sustituye RD 3/2010.",
+      "trap": "ENI se regula por RD 4/2010.",
+      "articles": "Arts. 1–3"
+    },
+    {
+      "title": "Principios",
+      "fact": "Integral, riesgo, prevención/detección/respuesta/conservación, defensa en capas, vigilancia, reevaluación, roles separados.",
+      "trap": "No es protección puntual.",
+      "articles": "Arts. 5–11"
+    },
+    {
+      "title": "Roles",
+      "fact": "Responsables información, servicio, seguridad, sistema; diferenciar funciones y resolver conflictos.",
+      "trap": "No identificar seguridad con administración técnica.",
+      "articles": "Art. 11"
+    },
+    {
+      "title": "Categorización",
+      "fact": "D/A/I/C/T; alta si alguna alta, media si alguna media y ninguna alta, básica si alguna baja y ninguna superior.",
+      "trap": "No promediar dimensiones.",
+      "articles": "Anexo I"
+    },
+    {
+      "title": "Riesgos",
+      "fact": "Identificar activos, amenazas y vulnerabilidades, estimar, tratar y aceptar residual; reevaluar.",
+      "trap": "Categoría no sustituye análisis de riesgos.",
+      "articles": "Art. 13–14"
+    },
+    {
+      "title": "Medidas y DoA",
+      "fact": "Anexo II org/op/mp; medidas mínimas, DoA firmada responsable seguridad, compensación equivalente documentada.",
+      "trap": "No omitir sin justificación.",
+      "articles": "Art. 28"
+    },
+    {
+      "title": "Auditoría",
+      "fact": "Bienal y sustancial; básica autoevaluación/declaración; media/alta auditoría/certificación.",
+      "trap": "No equivale a ISO 27001 ni a certificación de proveedor.",
+      "articles": "31,38 y Anexo III"
+    },
+    {
+      "title": "Incidentes y guías",
+      "fact": "Clasificar, contener, registrar evidencia, coordinar, recuperar y prevenir repetición; CCN 802/808/809.",
+      "trap": "RGPD simultáneo cuando brecha de datos.",
+      "articles": "Arts. 25,33–34 y Anexo II"
+    }
+  ]
+}

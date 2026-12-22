@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032",
+    "label": "BOE RD 203/2021"
+  },
+  "additionalSources": [
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032",
+      "label": "RD 203/2021 actuación y funcionamiento por medios electrónicos"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331",
+      "label": "RD 4/2010 ENI"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16",
+      "label": "LPAC 16"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a17",
+      "label": "LPAC 17"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a26",
+      "label": "LPAC 26"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a27",
+      "label": "LPAC 27"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a28",
+      "label": "LPAC 28"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a31",
+      "label": "LPAC 31"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43",
+      "label": "LPAC 43"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a70",
+      "label": "LPAC 70"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a38",
+      "label": "LRJSP 38"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a39",
+      "label": "LRJSP 39"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a41",
+      "label": "LRJSP 41"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a42",
+      "label": "LRJSP 42"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a46",
+      "label": "LRJSP 46"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a155",
+      "label": "LRJSP 155"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Sede/portal",
+      "fact": "Sede: titular público, responsabilidad información/servicios, seguridad y accesibilidad; portal informa y puede acceder a sede.",
+      "trap": "No confundir portal informativo con sede.",
+      "articles": "LRJSP 38–39"
+    },
+    {
+      "title": "Registro",
+      "fact": "24/7, fecha/hora oficial, número y recibo íntegro; regla de inhábiles.",
+      "trap": "Registro no resuelve el fondo.",
+      "articles": "LPAC 16,31"
+    },
+    {
+      "title": "Notificación",
+      "fact": "Puesta a disposición, aviso y acceso separados; rechazo diez naturales si obligatoria/elegida.",
+      "trap": "No contar desde aviso.",
+      "articles": "LPAC 40–45"
+    },
+    {
+      "title": "Documento/copia",
+      "fact": "Identificación, referencia temporal, metadatos y firma aplicable; copia auténtica órgano/contenido.",
+      "trap": "Digitalización por sí sola no acredita autenticidad.",
+      "articles": "LPAC 26–28"
+    },
+    {
+      "title": "Expediente/archivo",
+      "fact": "Agregación ordenada, índice autenticado, resolución; archivo de terminados preservando integridad, autenticidad y acceso.",
+      "trap": "No confundir cerrar expediente con expurgo.",
+      "articles": "LPAC 17,70; LRJSP 46"
+    },
+    {
+      "title": "Automatización",
+      "fact": "Acto íntegramente electrónico sin intervención directa individual; órganos técnicos y responsable de impugnación.",
+      "trap": "Usar aplicación no equivale a actuación automatizada.",
+      "articles": "LRJSP 41"
+    },
+    {
+      "title": "Firma",
+      "fact": "Sello o CSV para automatizada; firma titular/empleado en actuación ordinaria.",
+      "trap": "CSV verificable en sede, no un código arbitrario.",
+      "articles": "LRJSP 42–45"
+    },
+    {
+      "title": "Interoperabilidad",
+      "fact": "Intercambio con garantías, consulta de documentos ya obrantes, ENI/ENS y RD 203/2021.",
+      "trap": "No autoriza acceso indiscriminado.",
+      "articles": "LPAC 28, LRJSP 155–158"
+    }
+  ]
+}

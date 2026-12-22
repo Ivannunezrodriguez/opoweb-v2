@@ -1,0 +1,245 @@
+{
+  "tema": 17,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T17-001",
+      "enunciado": "Un visor necesita leer datos de un dispositivo. ¿Qué permite solicitar una operación privilegiada sin ejecutar todo el visor en modo núcleo?",
+      "opciones": [
+        "Elevar la prioridad del hilo",
+        "Ampliar la memoria virtual",
+        "Usar una llamada al sistema a través de la API",
+        "Iniciar una segunda instancia del visor"
+      ],
+      "correcta": 2,
+      "justificacion": "La llamada transfiere el control al código del núcleo que presta el servicio y comprueba el acceso.",
+      "trampa": "La prioridad de planificación no es un nivel de privilegio.",
+      "referencia": "https://learn.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/user-mode-and-kernel-mode",
+      "explicacionesOpciones": [
+        "La prioridad afecta al reparto de CPU, sin habilitar instrucciones privilegiadas.",
+        "Disponer de más direcciones virtuales no cambia el modo de ejecución.",
+        null,
+        "La nueva instancia conserva las restricciones propias del modo usuario."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T17-002",
+      "enunciado": "Dos hilos del mismo proceso Windows ejecutan funciones distintas. ¿Qué mantiene cada hilo por separado?",
+      "opciones": [
+        "Su pila y su contexto de registros",
+        "El espacio virtual completo del proceso",
+        "La tabla de identificadores de objetos del proceso",
+        "El archivo ejecutable instalado"
+      ],
+      "correcta": 0,
+      "justificacion": "La pila guarda datos de llamadas y el contexto permite reanudar cada hilo donde se detuvo.",
+      "trampa": "Compartir memoria no implica compartir la pila de ejecución.",
+      "referencia": "https://learn.microsoft.com/en-us/windows/win32/procthread/about-processes-and-threads",
+      "explicacionesOpciones": [
+        null,
+        "Los hilos acceden al espacio virtual común del proceso.",
+        "Los identificadores abiertos por el proceso pueden usarse desde sus hilos.",
+        "El binario instalado sirve de origen al programa y no guarda el estado individual de cada ejecución."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T17-003",
+      "enunciado": "Un hilo espera una lectura síncrona de disco que todavía no ha terminado. ¿Qué explica que el planificador no lo seleccione aunque haya CPU libre?",
+      "opciones": [
+        "Está listo con prioridad baja",
+        "Ha finalizado el proceso completo",
+        "Ha perdido su espacio virtual",
+        "Está bloqueado a la espera de la operación"
+      ],
+      "correcta": 3,
+      "justificacion": "Mientras dure la espera el hilo no está disponible para ejecutar. Al completarse la lectura puede volver al conjunto de listos.",
+      "trampa": "Listo y bloqueado describen situaciones diferentes.",
+      "referencia": "https://learn.microsoft.com/en-us/windows/win32/procthread/scheduling-priorities",
+      "explicacionesOpciones": [
+        "Un hilo listo sí puede aprovechar un procesador disponible compatible.",
+        "La espera de un hilo permite que otros hilos del proceso sigan ejecutándose.",
+        "Esperar una lectura conserva el contexto necesario para continuar.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T17-004",
+      "enunciado": "Una región de 10 000 bytes comienza en el límite de una página de 4096 bytes. ¿Cuántas páginas virtuales ocupa como mínimo?",
+      "opciones": [
+        "Dos",
+        "Tres",
+        "Cuatro",
+        "Diez mil"
+      ],
+      "correcta": 1,
+      "justificacion": "Dos páginas cubren 8192 bytes. Los 1808 restantes ocupan parte de una tercera página.",
+      "trampa": "El redondeo se hace hacia arriba aunque la última página no se llene.",
+      "referencia": "https://docs.kernel.org/admin-guide/mm/concepts.html",
+      "explicacionesOpciones": [
+        "Dos páginas dejarían sin cubrir 1808 bytes.",
+        null,
+        "Tres páginas ya ofrecen 12 288 bytes de capacidad.",
+        "Cada página contiene 4096 bytes, no un solo byte."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T17-005",
+      "enunciado": "En un servidor Linux queda poca RAM libre y existe mucha caché de archivos recuperable. ¿Qué conclusión está justificada?",
+      "opciones": [
+        "Hay que ampliar la RAM de inmediato",
+        "El intercambio está necesariamente lleno",
+        "Conviene comprobar memoria disponible y presión antes de diagnosticar escasez",
+        "Cada página de caché pertenece en exclusiva a un proceso"
+      ],
+      "correcta": 2,
+      "justificacion": "El núcleo puede recuperar parte de la caché. La carga, la memoria disponible y la actividad de intercambio ayudan a valorar la presión real.",
+      "trampa": "Memoria libre y disponible son indicadores distintos.",
+      "referencia": "https://docs.kernel.org/filesystems/proc.html",
+      "explicacionesOpciones": [
+        "La cifra de memoria libre aislada no demuestra degradación de servicio.",
+        "La ocupación del intercambio requiere una medición independiente.",
+        null,
+        "Varios procesos pueden aprovechar los mismos datos de archivo almacenados en caché."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T17-006",
+      "enunciado": "En GNU/Linux se accede mediante las mismas llamadas básicas a archivos de distintos sistemas de archivos. ¿Qué capa proporciona esa interfaz común?",
+      "opciones": [
+        "VFS",
+        "Planificador de CPU",
+        "Área de intercambio",
+        "Gestor de arranque"
+      ],
+      "correcta": 0,
+      "justificacion": "VFS abstrae las operaciones de archivos y las dirige a la implementación correspondiente.",
+      "trampa": "Una interfaz común admite distintas organizaciones internas de los datos.",
+      "referencia": "https://docs.kernel.org/filesystems/vfs.html",
+      "explicacionesOpciones": [
+        null,
+        "El planificador selecciona tareas ejecutables, sin resolver nombres de archivos.",
+        "El intercambio da respaldo a páginas de memoria y no abstrae operaciones de directorio.",
+        "El gestor de arranque inicia la carga del sistema antes de la actividad normal de las aplicaciones."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T17-007",
+      "enunciado": "Un usuario de Windows inicia sesión pero no consigue modificar un archivo NTFS local. ¿Dónde se debe comprobar si tiene concedida la escritura?",
+      "opciones": [
+        "En la fecha de caducidad de la contraseña",
+        "En la programación de actualizaciones",
+        "En el registro de arranque",
+        "En la DACL del archivo y los grupos efectivos del token"
+      ],
+      "correcta": 3,
+      "justificacion": "Windows contrasta los derechos solicitados con la información de seguridad del objeto y la identidad efectiva del solicitante.",
+      "trampa": "Iniciar sesión acredita una identidad y no concede acceso universal.",
+      "referencia": "https://learn.microsoft.com/en-us/windows/win32/secauthz/dacls-and-aces",
+      "explicacionesOpciones": [
+        "La caducidad afecta a la credencial y no enumera derechos sobre ese archivo.",
+        "El calendario de parches no describe qué usuarios pueden escribir en el objeto.",
+        "El registro de arranque recoge sucesos del inicio, sin definir autorizaciones de escritura.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T17-008",
+      "enunciado": "Al dar de baja a un usuario de Ubuntu se bloquea su contraseña. Existían claves SSH autorizadas. ¿Qué falta comprobar para impedir nuevos accesos?",
+      "opciones": [
+        "Si se ha cambiado el nombre visible del usuario",
+        "Si siguen habilitadas las claves u otras vías de autenticación",
+        "Si ha cambiado la fecha del directorio personal",
+        "Si la consola conserva el historial de órdenes"
+      ],
+      "correcta": 1,
+      "justificacion": "El bloqueo de la contraseña no revoca por sí mismo las claves admitidas por otros métodos de autenticación.",
+      "trampa": "Una credencial bloqueada no equivale a todas las vías de acceso cerradas.",
+      "referencia": "https://documentation.ubuntu.com/server/how-to/security/user-management/",
+      "explicacionesOpciones": [
+        "El nombre descriptivo no decide qué claves acepta el servicio.",
+        null,
+        "La marca temporal del directorio no acredita la retirada de autorizaciones.",
+        "El historial conserva órdenes previas y no controla la admisión de nuevas sesiones."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T17-009",
+      "enunciado": "Dos aplicaciones Android ordinarias sin identidad compartida se instalan en el mismo perfil. ¿Qué mecanismo básico separa sus archivos privados?",
+      "opciones": [
+        "Un UID distinto por aplicación y controles del núcleo",
+        "Una contraseña de pantalla diferente por aplicación",
+        "El orden de instalación",
+        "La conexión a redes inalámbricas distintas"
+      ],
+      "correcta": 0,
+      "justificacion": "Android utiliza la identidad de cada aplicación y mecanismos del núcleo Linux para aislar sus recursos.",
+      "trampa": "El usuario humano y la identidad de la aplicación son niveles diferentes.",
+      "referencia": "https://source.android.com/docs/security/app-sandbox",
+      "explicacionesOpciones": [
+        null,
+        "El bloqueo de pantalla controla el acceso al dispositivo y no asigna la propiedad de cada archivo.",
+        "La aplicación instalada primero tampoco adquiere acceso general a los datos de las posteriores.",
+        "El aislamiento local sigue actuando aunque ambas aplicaciones se conecten a la misma red."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T17-010",
+      "enunciado": "Un inventario debe ejecutarse cada lunes a una hora civil mediante systemd. ¿Dónde se expresa ese calendario?",
+      "opciones": [
+        "En la prioridad del proceso",
+        "En la identidad del servicio",
+        "En OnCalendar de la unidad .timer",
+        "En los permisos del ejecutable"
+      ],
+      "correcta": 2,
+      "justificacion": "OnCalendar define eventos de calendario para activar la unidad asociada al temporizador.",
+      "trampa": "La precisión configurada puede desplazar el momento efectivo de activación.",
+      "referencia": "https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html",
+      "explicacionesOpciones": [
+        "La prioridad influye en la planificación una vez que existe trabajo ejecutable.",
+        "La identidad determina con qué permisos se ejecuta la tarea.",
+        null,
+        "El permiso de ejecución permite iniciar el binario, pero no programa su inicio."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T17-011",
+      "enunciado": "El ayuntamiento quiere endurecer puestos Windows de distintos departamentos. ¿Qué permite detectar y justificar desviaciones de seguridad?",
+      "opciones": [
+        "Usar una imagen sin inventario de ajustes",
+        "Comparar la configuración efectiva con una referencia probada y registrar excepciones",
+        "Dar permisos locales de administración a toda la plantilla",
+        "Aplazar la revisión hasta que se produzca un incidente"
+      ],
+      "correcta": 1,
+      "justificacion": "Una referencia define ajustes esperados. La comparación permite identificar diferencias y justificar las necesarias por compatibilidad.",
+      "trampa": "Una configuración de referencia también necesita pruebas en el entorno de destino.",
+      "referencia": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/windows-security-configuration-framework/windows-security-baselines",
+      "explicacionesOpciones": [
+        "Sin ajustes documentados resulta difícil distinguir una excepción autorizada de una alteración.",
+        null,
+        "Ampliar privilegios incrementa las acciones posibles y no mide la conformidad de los puestos.",
+        "La revisión reactiva deja sin detectar desviaciones mientras no se observe un incidente."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T17-012",
+      "enunciado": "Después de actualizar diez equipos piloto, dos no emiten justificantes. ¿Qué decisión protege mejor la continuidad del registro?",
+      "opciones": [
+        "Extender la versión a todos porque terminó el instalador",
+        "Repetir la instalación en todos sin comprobar modelos",
+        "Calcular que fallarán exactamente veinte de cada cien equipos",
+        "Pausar el despliegue, aislar la causa y validar la emisión antes de continuar"
+      ],
+      "correcta": 3,
+      "justificacion": "El piloto ha revelado una pérdida funcional crítica. Hay que comprobar la corrección con equipos representativos antes de ampliar el alcance.",
+      "trampa": "Instalación completada y servicio validado son hitos distintos.",
+      "referencia": "https://learn.microsoft.com/en-us/windows/deployment/update/create-deployment-plan",
+      "explicacionesOpciones": [
+        "El instalador solo acredita su propia finalización y ya hay dos fallos operativos.",
+        "Repetir el despliegue sin comparar controladores puede propagar la incompatibilidad.",
+        "El 20 % observado describe la muestra. La composición del parque puede ser diferente.",
+        null
+      ]
+    }
+  ]
+}

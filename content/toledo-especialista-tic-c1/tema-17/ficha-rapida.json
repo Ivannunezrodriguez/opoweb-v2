@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://learn.microsoft.com/en-us/windows/win32/procthread/about-processes-and-threads",
+    "label": "Microsoft · Processes and threads"
+  },
+  "additionalSources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/user-mode-and-kernel-mode",
+      "label": "Microsoft · User mode and kernel mode"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/win32/procthread/scheduling-priorities",
+      "label": "Microsoft · Scheduling priorities"
+    },
+    {
+      "url": "https://docs.kernel.org/admin-guide/mm/concepts.html",
+      "label": "Linux · Memory management"
+    },
+    {
+      "url": "https://docs.kernel.org/filesystems/vfs.html",
+      "label": "Linux · VFS"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/win32/secauthz/dacls-and-aces",
+      "label": "Microsoft · DACLs and ACEs"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/deployment/update/create-deployment-plan",
+      "label": "Microsoft · Deployment plan"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Modo de ejecución",
+      "fact": "La aplicación solicita operaciones privilegiadas por la interfaz del sistema.",
+      "trap": "Una cuenta administrativa no convierte el visor en código de núcleo.",
+      "articles": "Microsoft · User mode and kernel mode"
+    },
+    {
+      "title": "Proceso e hilo",
+      "fact": "El proceso reúne recursos y cada hilo conserva pila y registros.",
+      "trap": "Dos hilos del proceso comparten su espacio virtual.",
+      "articles": "Microsoft · Processes and threads"
+    },
+    {
+      "title": "Planificación",
+      "fact": "Un hilo listo espera turno de CPU. Uno bloqueado espera un suceso.",
+      "trap": "Subir la prioridad no completa una lectura pendiente.",
+      "articles": "Microsoft · Scheduling priorities"
+    },
+    {
+      "title": "Paginación",
+      "fact": "Dividir el tamaño de una región alineada por el tamaño de página y redondear hacia arriba.",
+      "trap": "Contar páginas virtuales no mide la RAM residente.",
+      "articles": "Linux · Memory management"
+    },
+    {
+      "title": "Almacenamiento",
+      "fact": "VFS uniforma las operaciones sobre distintos sistemas de archivos.",
+      "trap": "El espacio en bloques y los inodos disponibles se comprueban por separado.",
+      "articles": "Linux · VFS"
+    },
+    {
+      "title": "Acceso en Windows",
+      "fact": "La DACL define autorizaciones sobre el objeto y se contrasta con el token.",
+      "trap": "La auditoría de intentos no concede acceso.",
+      "articles": "Microsoft · DACLs and ACEs"
+    },
+    {
+      "title": "Aislamiento móvil",
+      "fact": "Android asigna normalmente un UID propio a cada aplicación.",
+      "trap": "Un mismo perfil humano puede contener numerosas identidades de aplicación.",
+      "articles": "Android · Application Sandbox, enlace en el manual"
+    },
+    {
+      "title": "Actualizaciones",
+      "fact": "Probar funciones críticas en un grupo representativo antes de ampliar el despliegue.",
+      "trap": "El instalador puede finalizar aunque falle la impresión de justificantes.",
+      "articles": "Microsoft · Deployment plan"
+    }
+  ]
+}

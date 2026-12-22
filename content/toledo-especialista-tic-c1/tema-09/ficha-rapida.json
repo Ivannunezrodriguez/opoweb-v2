@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
+    "label": "EUR-Lex · RGPD"
+  },
+  "additionalSources": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
+      "label": "EUR-Lex RGPD (UE) 2016/679"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+      "label": "BOE LO 3/2018"
+    },
+    {
+      "url": "https://www.aepd.es/derechos-y-deberes/cumple-tus-deberes/medidas-de-cumplimiento/brechas-de-datos-personales-notificacion",
+      "label": "AEPD · Notificación de brechas de datos"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Principios",
+      "fact": "Licitud/lealtad/transparencia, finalidad, minimización, exactitud, conservación, integridad/confidencialidad y demostrar cumplimiento.",
+      "trap": "Dato exacto no es siempre necesario.",
+      "articles": "RGPD 5"
+    },
+    {
+      "title": "Licitud",
+      "fact": "Consentimiento, contrato, obligación legal, interés vital, misión pública/poderes públicos, interés legítimo; este último no para autoridades en sus funciones.",
+      "trap": "Categorías especiales requieren excepción art. 9.2.",
+      "articles": "RGPD 6/9; LO 3/2018 8"
+    },
+    {
+      "title": "Derechos",
+      "fact": "Información, acceso, rectificación, supresión, limitación, oposición, portabilidad, decisiones automatizadas; un mes y prórroga motivada dos.",
+      "trap": "No absolutizar supresión ni portabilidad en expediente público.",
+      "articles": "RGPD 12–22"
+    },
+    {
+      "title": "Responsable/encargado",
+      "fact": "Responsable fines/medios; encargado por cuenta con contrato; DPD obligatorio autoridad pública salvo tribunales en función judicial.",
+      "trap": "Proveedor TIC no es responsable siempre.",
+      "articles": "RGPD 24,28,37–39"
+    },
+    {
+      "title": "Privacidad diseño/defecto",
+      "fact": "Medidas desde diseño, configuración que minimice por defecto cantidad, acceso y conservación.",
+      "trap": "Pseudonimización no es anonimización.",
+      "articles": "RGPD 25"
+    },
+    {
+      "title": "Seguridad",
+      "fact": "Medidas proporcionadas a riesgo, confidencialidad, integridad, disponibilidad/resiliencia, recuperación y evaluación periódica.",
+      "trap": "Cifrado no es única medida ni base jurídica.",
+      "articles": "RGPD 32"
+    },
+    {
+      "title": "EIPD",
+      "fact": "Antes del tratamiento de alto riesgo; evaluar necesidad/proporcionalidad/riesgos y medidas. Consulta previa si persiste alto riesgo sin mitigación.",
+      "trap": "No confundir con evaluación genérica ENS.",
+      "articles": "RGPD 35–36"
+    },
+    {
+      "title": "Brechas",
+      "fact": "Documentar todas; autoridad cuando riesgo (72h desde constancia, si posible); afectados alto riesgo sin dilación, excepciones tasadas.",
+      "trap": "Encargado comunica al responsable sin dilación, no esperar cierre.",
+      "articles": "RGPD 33–34"
+    }
+  ]
+}

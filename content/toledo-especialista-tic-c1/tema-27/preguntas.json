@@ -13,7 +13,13 @@
       "correcta": 0,
       "justificacion": "La idempotencia se refiere al efecto previsto, no a códigos iguales.",
       "trampa": "No confundas seguro con idempotente.",
-      "referencia": "https://www.rfc-editor.org/rfc/rfc9110"
+      "referencia": "https://www.rfc-editor.org/rfc/rfc9110",
+      "explicacionesOpciones": [
+        null,
+        "DELETE solicita eliminar el recurso y por tanto puede alterar el estado aunque repetirlo no añada efectos.",
+        "La idempotencia se refiere al efecto solicitado. El código puede cambiar cuando el recurso ya está ausente.",
+        "El cliente vuelve a utilizar DELETE y el servidor puede responder que el recurso ya no existe."
+      ]
     },
     {
       "id": "TOL-TIC-T27-002",
@@ -27,7 +33,13 @@
       "correcta": 2,
       "justificacion": "202 señala aceptación pendiente, no el resultado definitivo.",
       "trampa": "Un código 2xx no siempre implica ejecución terminada.",
-      "referencia": "https://www.rfc-editor.org/rfc/rfc9110"
+      "referencia": "https://www.rfc-editor.org/rfc/rfc9110",
+      "explicacionesOpciones": [
+        "201 comunica que se ha creado un recurso. Aquí solo se ha aceptado el trabajo, sin crear el resultado prometido.",
+        "204 indica que la petición se ha satisfecho sin contenido de respuesta. El trabajo descrito sigue pendiente.",
+        null,
+        "403 comunica una negativa a atender la petición, mientras que el servidor ya la ha aceptado."
+      ]
     },
     {
       "id": "TOL-TIC-T27-003",
@@ -41,7 +53,13 @@
       "correcta": 1,
       "justificacion": "Accept expresa preferencias del formato de respuesta; Content-Type identifica el cuerpo enviado.",
       "trampa": "Enviar y negociar son cosas distintas.",
-      "referencia": "https://www.rfc-editor.org/rfc/rfc9110"
+      "referencia": "https://www.rfc-editor.org/rfc/rfc9110",
+      "explicacionesOpciones": [
+        "Location indica una URI asociada a la respuesta, por ejemplo la de un recurso recién creado.",
+        null,
+        "Content-Type identifica el formato del contenido enviado en ese mensaje, no la preferencia del cliente.",
+        "Retry-After orienta sobre cuándo realizar otra petición."
+      ]
     },
     {
       "id": "TOL-TIC-T27-004",
@@ -55,7 +73,13 @@
       "correcta": 3,
       "justificacion": "Ausencia y null no representan por sí solos el mismo estado.",
       "trampa": "El significado no viene del nombre de la tecnología.",
-      "referencia": "https://www.rfc-editor.org/rfc/rfc8259"
+      "referencia": "https://json-schema.org/understanding-json-schema/reference/null",
+      "explicacionesOpciones": [
+        "HTTP transporta la representación. El contrato de datos decide qué significa la ausencia del campo.",
+        "Dos documentos con extensión JSON pueden aplicar reglas distintas al mismo campo.",
+        "El estilo REST deja al contrato de cada recurso definir cómo se interpreta un valor nulo.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T27-005",
@@ -69,7 +93,13 @@
       "correcta": 2,
       "justificacion": "La estructura sintáctica y la conformidad con un esquema son comprobaciones distintas.",
       "trampa": "Bien formado no implica válido.",
-      "referencia": "https://www.w3.org/TR/xml/"
+      "referencia": "https://www.w3.org/TR/xml/",
+      "explicacionesOpciones": [
+        "Un lector puede analizar correctamente un documento que incumple una restricción del esquema.",
+        "La omisión de un elemento obligatorio del esquema puede dejar intacta la sintaxis de etiquetas y atributos.",
+        null,
+        "Un esquema puede exigir que un elemento aparezca al menos una vez y detectar su ausencia."
+      ]
     },
     {
       "id": "TOL-TIC-T27-006",
@@ -83,7 +113,13 @@
       "correcta": 0,
       "justificacion": "Un contrato describe; una prueba coteja la implementación.",
       "trampa": "Publicar el esquema no ejecuta la validación.",
-      "referencia": "https://spec.openapis.org/oas/v3.2.1.html"
+      "referencia": "https://spec.openapis.org/oas/v3.2.1.html",
+      "explicacionesOpciones": [
+        null,
+        "Abrir la especificación solo prueba que el editor puede leerla. Falta observar una respuesta real.",
+        "El servidor puede desviarse de lo documentado aunque la descripción OpenAPI sea válida.",
+        "La captura refleja una ejecución puntual y no comprueba automáticamente los cambios posteriores."
+      ]
     },
     {
       "id": "TOL-TIC-T27-007",
@@ -97,7 +133,13 @@
       "correcta": 3,
       "justificacion": "El productor hace única esa pareja para eventos distintos y puede reutilizarla al retransmitir el mismo.",
       "trampa": "El identificador de correlación no reemplaza la identidad del evento.",
-      "referencia": "https://github.com/cloudevents/spec/blob/main/cloudevents/spec.md"
+      "referencia": "https://github.com/cloudevents/spec/blob/main/cloudevents/spec.md",
+      "explicacionesOpciones": [
+        "Dos eventos distintos pueden producirse en el mismo milisegundo.",
+        "El código HTTP describe una interacción de transporte y se repite en multitud de entregas.",
+        "La pantalla puede cambiar entre entregas del mismo evento y no forma parte de su identidad.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T27-008",
@@ -111,7 +153,13 @@
       "correcta": 1,
       "justificacion": "Un contrato de idempotencia permite reconocer la misma operación.",
       "trampa": "No es una garantía inherente a POST.",
-      "referencia": "https://www.rfc-editor.org/rfc/rfc9110"
+      "referencia": "https://www.rfc-editor.org/rfc/rfc9110",
+      "explicacionesOpciones": [
+        "Una clave nueva identifica otra operación y puede dar lugar a una segunda alta.",
+        null,
+        "GET se emplea para recuperar información. Cambiar el verbo no implementa deduplicación en el servidor.",
+        "POST no garantiza idempotencia por sí mismo. Hay que comprobar qué mecanismo admite el proveedor."
+      ]
     },
     {
       "id": "TOL-TIC-T27-009",
@@ -125,7 +173,13 @@
       "correcta": 0,
       "justificacion": "OIDC añade identidad para el cliente; el access token es para el recurso protegido.",
       "trampa": "No sustituyas uno por otro.",
-      "referencia": "https://openid.net/specs/openid-connect-core-1_0.html"
+      "referencia": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "explicacionesOpciones": [
+        null,
+        "401 indica que faltan credenciales válidas para esa petición y no aporta la identidad autenticada.",
+        "El cliente utiliza el refresh token para solicitar nuevos tokens al servidor de autorización.",
+        "Content-Type indica el formato del mensaje, sin acreditar quién inició sesión."
+      ]
     },
     {
       "id": "TOL-TIC-T27-010",
@@ -139,7 +193,13 @@
       "correcta": 3,
       "justificacion": "El cliente obtiene acceso acotado en su propio nombre.",
       "trampa": "No identifica a un ciudadano.",
-      "referencia": "https://www.rfc-editor.org/rfc/rfc6749"
+      "referencia": "https://www.rfc-editor.org/rfc/rfc6749",
+      "explicacionesOpciones": [
+        "Reutilizar la identidad de una persona atribuiría a esa persona una operación propia del servicio.",
+        "La ausencia de un ámbito no concede automáticamente todos los permisos. Se aplica la política del servidor.",
+        "El refresh token se presenta al servidor de autorización. El recurso recibe el token de acceso.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T27-011",
@@ -153,7 +213,13 @@
       "correcta": 2,
       "justificacion": "El flujo y la redirección se configuran con un proveedor y librería mantenidos.",
       "trampa": "PKCE no sustituye revisar destinos ni permisos.",
-      "referencia": "https://www.rfc-editor.org/rfc/rfc9700"
+      "referencia": "https://www.rfc-editor.org/rfc/rfc9700",
+      "explicacionesOpciones": [
+        "Una dirección de retorno no registrada impide contrastar el destino con los permitidos para ese cliente.",
+        "Los registros de diagnóstico pueden quedar al alcance de personas ajenas a la sesión. Deben excluir las credenciales.",
+        null,
+        "El ID token acredita la autenticación ante el cliente. Cada API debe validar el token de acceso destinado a ella."
+      ]
     },
     {
       "id": "TOL-TIC-T27-012",
@@ -167,7 +233,13 @@
       "correcta": 1,
       "justificacion": "La autorización exige política sobre el recurso además del scope y la validez del token.",
       "trampa": "Estar autenticado no da acceso a todo.",
-      "referencia": "https://www.rfc-editor.org/rfc/rfc6749"
+      "referencia": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+      "explicacionesOpciones": [
+        "La vigencia temporal no demuestra que esa persona pueda consultar ese expediente.",
+        null,
+        "HTTPS protege la comunicación, pero el servicio debe decidir qué registros puede leer cada identidad.",
+        "La presencia de un botón en el navegador no acredita permiso sobre el registro solicitado."
+      ]
     }
   ]
 }

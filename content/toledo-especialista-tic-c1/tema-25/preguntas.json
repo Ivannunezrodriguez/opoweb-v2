@@ -13,7 +13,13 @@
       "correcta": 0,
       "justificacion": "La separación de responsabilidades no implica despliegue separado.",
       "trampa": "No equipares capa con proceso.",
-      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier"
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier",
+      "explicacionesOpciones": [
+        null,
+        "Un nivel físico adicional exige separar el despliegue. Aquí las tres responsabilidades comparten proceso.",
+        "Un microservicio puede desplegarse por separado. Estas capas se publican juntas.",
+        "El proceso es único, pero presentar datos, aplicar reglas y persistirlos son responsabilidades distintas."
+      ]
     },
     {
       "id": "TOL-TIC-T25-002",
@@ -27,7 +33,13 @@
       "correcta": 2,
       "justificacion": "El núcleo trabaja con su propio contrato y no con el controlador.",
       "trampa": "Mover ficheros no invierte dependencias.",
-      "referencia": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/hexagonal-architecture.html"
+      "referencia": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/hexagonal-architecture.html",
+      "explicacionesOpciones": [
+        "Importar el controlador obliga al caso de uso a conocer la tecnología concreta de almacenamiento.",
+        "Incluir HTTP en las entidades introduce detalles del transporte en las reglas de negocio.",
+        null,
+        "El acoplamiento depende de quién conoce el SQL, aunque las consultas estén en otro fichero."
+      ]
     },
     {
       "id": "TOL-TIC-T25-003",
@@ -41,7 +53,13 @@
       "correcta": 1,
       "justificacion": "Una capacidad queda disponible a través de un contrato, sin acoplarse al almacenamiento.",
       "trampa": "Compartir lenguaje o sintaxis no soluciona la semántica.",
-      "referencia": "https://spec.openapis.org/oas/latest.html"
+      "referencia": "https://spec.openapis.org/oas/latest.html",
+      "explicacionesOpciones": [
+        "Escribir en tablas ajenas obliga a conocer su estructura interna y permite saltarse las reglas del servicio.",
+        null,
+        "Dos servicios escritos en lenguajes distintos pueden intercambiar mensajes si respetan el contrato.",
+        "Sin reglas de evolución, renombrar una columna puede romper la lectura del fichero."
+      ]
     },
     {
       "id": "TOL-TIC-T25-004",
@@ -55,7 +73,13 @@
       "correcta": 3,
       "justificacion": "Cambios de esquema de uno pueden romper al otro y obligar a coordinar despliegues.",
       "trampa": "La correlación de trazas no es acoplamiento de almacenamiento.",
-      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices"
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices",
+      "explicacionesOpciones": [
+        "Un contrato HTTP estable permite actualizar la implementación sin coordinar cada despliegue.",
+        "El identificador sirve para seguir una petición entre servicios y no obliga a desplegarlos juntos.",
+        "Escalar Avisos por separado es un indicio de autonomía operativa.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T25-005",
@@ -69,7 +93,13 @@
       "correcta": 1,
       "justificacion": "Cada suscripción recibe una copia lógica; los trabajadores de una sola cola se reparten mensajes.",
       "trampa": "Dos consumidores no significan dos entregas del mismo mensaje.",
-      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven"
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven",
+      "explicacionesOpciones": [
+        "Con consumidores que compiten, cada entrega se asigna a un trabajador. El otro puede quedarse sin el aviso.",
+        null,
+        "El contador indica cuántos hechos ocurrieron, pero pierde el contenido que necesita cada destinatario.",
+        "Con un único receptor y sin difusión falta una vía de entrega al segundo interesado."
+      ]
     },
     {
       "id": "TOL-TIC-T25-006",
@@ -83,7 +113,13 @@
       "correcta": 3,
       "justificacion": "La reentrega puede ser normal. Identifica el efecto y protégelo en la frontera donde se aplica.",
       "trampa": "El registro separado puede dejar una ventana de duplicidad.",
-      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven"
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven",
+      "explicacionesOpciones": [
+        "La misma notificación puede llegar a dos horas distintas y superar ese filtro.",
+        "Si el proceso se interrumpe tras enviar y antes de registrar la entrega, al reanudar puede repetir el envío.",
+        "La confirmación controla la entrega. Suprimirla no impide que el mismo hecho produzca dos efectos.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T25-007",
@@ -97,7 +133,13 @@
       "correcta": 0,
       "justificacion": "Más consumidores no crean capacidad externa; mide y actúa sobre el cuello de botella.",
       "trampa": "Cola mayor no implica mayor rendimiento.",
-      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers"
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers",
+      "explicacionesOpciones": [
+        null,
+        "Más trabajadores seguirán sometidos al límite común de 20 envíos por minuto.",
+        "Una cola mayor permite acumular más mensajes, pero el proveedor seguirá vaciándola al mismo ritmo.",
+        "La memoria de la interfaz no aumenta la cuota del proveedor de envíos."
+      ]
     },
     {
       "id": "TOL-TIC-T25-008",
@@ -111,7 +153,13 @@
       "correcta": 2,
       "justificacion": "Limita nuevas llamadas ante fallo persistente y permite sondas controladas.",
       "trampa": "No equivale a repetir llamadas ni sustituye un timeout.",
-      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker"
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+      "explicacionesOpciones": [
+        "Insistir sin límite puede agravar la saturación del servicio que se intenta recuperar.",
+        "Ampliar memoria cambia la capacidad local. El cortacircuitos decide cuándo dejar de llamar al servicio remoto.",
+        null,
+        "Las llamadas permitidas, incluidas las de prueba, siguen necesitando un tiempo máximo de espera."
+      ]
     },
     {
       "id": "TOL-TIC-T25-009",
@@ -125,7 +173,13 @@
       "correcta": 3,
       "justificacion": "El aislamiento reserva recursos para el flujo que debe seguir funcionando.",
       "trampa": "Reutilizar un pool no crea compartimentos.",
-      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead"
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead",
+      "explicacionesOpciones": [
+        "Una cola sin límite puede consumir la memoria compartida si Avisos deja de atender mensajes.",
+        "Si Avisos ocupa todas las conexiones disponibles, Registro también se queda sin ellas.",
+        "Un plazo largo puede mantener ocupados los trabajadores de ambos servicios durante la incidencia.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T25-010",
@@ -139,7 +193,13 @@
       "correcta": 0,
       "justificacion": "El formato común no fija el significado de datos propios del negocio.",
       "trampa": "La interoperabilidad no es solo sintaxis.",
-      "referencia": "https://github.com/cloudevents/spec/blob/main/cloudevents/spec.md"
+      "referencia": "https://github.com/cloudevents/spec/blob/main/cloudevents/spec.md",
+      "explicacionesOpciones": [
+        null,
+        "El intermediario puede entregar el evento y aun así dejar que cada receptor interprete una fecha distinta.",
+        "Quitar metadatos resta contexto y no aclara qué instante representa el campo.",
+        "Cambiar la sintaxis conserva la duda sobre si la fecha corresponde a la entrada o a la recepción."
+      ]
     },
     {
       "id": "TOL-TIC-T25-011",
@@ -153,7 +213,13 @@
       "correcta": 2,
       "justificacion": "Acopla de modo atómico el cambio al evento pendiente, no al procesamiento final.",
       "trampa": "El publicador todavía puede repetir la entrega.",
-      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven"
+      "referencia": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
+      "explicacionesOpciones": [
+        "La publicación podría completarse y el registro en base de datos fallar después.",
+        "El publicador puede reenviar un evento tras una interrupción. El consumidor aún debe tolerar duplicados.",
+        null,
+        "Los eventos pendientes deben recuperarse si el publicador se detiene después de confirmar la transacción."
+      ]
     },
     {
       "id": "TOL-TIC-T25-012",
@@ -167,7 +233,13 @@
       "correcta": 1,
       "justificacion": "Con autonomía operativa aún innecesaria, mantener una unidad de despliegue conserva simplicidad sin renunciar a fronteras.",
       "trampa": "Microservicios no es un objetivo por sí mismo.",
-      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices"
+      "referencia": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices",
+      "explicacionesOpciones": [
+        "Una tabla puede formar parte de la misma operación de negocio que otras. Separarlas añade llamadas y coordinación.",
+        null,
+        "Sin medir la demanda, cinco réplicas añaden costes de operación sin una necesidad demostrada.",
+        "El estado mutable compartido dificulta aislar cambios y separar los módulos más adelante."
+      ]
     }
   ]
 }

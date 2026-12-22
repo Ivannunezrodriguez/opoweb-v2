@@ -1,0 +1,245 @@
+{
+  "tema": 11,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T11-001",
+      "enunciado": "¿Qué norma regula actualmente el ENS?",
+      "opciones": [
+        "Real Decreto 311/2022",
+        "Real Decreto 4/2010 exclusivamente",
+        "Real Decreto 3/2010 como norma vigente sin sustitución",
+        "Reglamento 2016/679 exclusivamente"
+      ],
+      "correcta": 0,
+      "justificacion": "El RD 311/2022 regula ENS y sustituyó RD 3/2010.",
+      "trampa": "No confundir seguridad e interoperabilidad.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        null,
+        "RD 4/2010 regula ENI.",
+        "RD 3/2010 fue sustituido por RD 311/2022.",
+        "RGPD regula protección de datos, no todo ENS."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T11-002",
+      "enunciado": "¿A qué sistema de un proveedor privado puede aplicarse el ENS?",
+      "opciones": [
+        "A todos sus sistemas personales sin importar servicio",
+        "Al que presta servicios al sector público para ejercer competencias o potestades en los términos del art. 2",
+        "Solo al correo personal del proveedor",
+        "A ninguno, porque es privado"
+      ],
+      "correcta": 1,
+      "justificacion": "Art. 2 contempla sistemas privados implicados en prestación contractual al sector público.",
+      "trampa": "El ámbito depende del servicio, no de toda actividad privada.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        "No abarca cualquier sistema ajeno al contrato.",
+        null,
+        "El correo personal no queda incluido por esa mera condición.",
+        "Sí puede alcanzar al proveedor conforme al ámbito legal."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T11-003",
+      "enunciado": "¿Cuál es un principio básico del ENS?",
+      "opciones": [
+        "Seguridad como actuación puntual después de un incidente",
+        "Ausencia de análisis de riesgo si hay copias",
+        "Vigilancia continua y reevaluación periódica",
+        "Una única capa de protección"
+      ],
+      "correcta": 2,
+      "justificacion": "Art. 5 lista siete principios, entre ellos vigilancia y reevaluación.",
+      "trampa": "No se trata de una certificación estática.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        "La seguridad es un proceso integral continuo.",
+        "El análisis de riesgos es esencial.",
+        null,
+        "El art. 9 prescribe múltiples líneas de defensa."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T11-004",
+      "enunciado": "¿Qué dimensiones de seguridad usa el anexo I para categorizar?",
+      "opciones": [
+        "Solo velocidad, coste y capacidad",
+        "Solo confidencialidad, integridad y disponibilidad",
+        "Autenticidad y coste exclusivamente",
+        "Disponibilidad, autenticidad, integridad, confidencialidad y trazabilidad"
+      ],
+      "correcta": 3,
+      "justificacion": "Anexo I determina las cinco dimensiones relevantes.",
+      "trampa": "No confundir con indicadores de rendimiento.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        "Coste no es dimensión de categorización.",
+        "CIA es insuficiente: faltan autenticidad y trazabilidad.",
+        "Faltan dimensiones y coste no es una de ellas.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T11-005",
+      "enunciado": "Un sistema presenta disponibilidad MEDIA, confidencialidad BAJA y trazabilidad ALTA. ¿Qué categoría corresponde si esas valoraciones son válidas?",
+      "opciones": [
+        "ALTA",
+        "MEDIA por mayoría",
+        "BÁSICA por confidencialidad baja",
+        "Se obtiene calculando media aritmética"
+      ],
+      "correcta": 0,
+      "justificacion": "Anexo I: basta una dimensión en nivel alto para categoría alta.",
+      "trampa": "No promediar dimensiones.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        null,
+        "La dimensión alta determina categoría.",
+        "Una dimensión baja no neutraliza alta.",
+        "El anexo no prescribe media aritmética."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T11-006",
+      "enunciado": "Si todas las dimensiones pertinentes se valoran BAJAS, ¿cuál es categoría ordinaria?",
+      "opciones": [
+        "ALTA siempre por tratarse de Ayuntamiento",
+        "BÁSICA",
+        "MEDIA siempre que exista Internet",
+        "Sin categoría"
+      ],
+      "correcta": 1,
+      "justificacion": "Anexo I: básica si alguna dimensión baja y ninguna superior.",
+      "trampa": "La categoría no deriva automáticamente del tipo de entidad.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        "Ser Ayuntamiento no impone por sí solo nivel alto.",
+        null,
+        "Acceso a Internet no fija categoría automáticamente.",
+        "El sistema sigue categorizado."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T11-007",
+      "enunciado": "¿Quién firma la Declaración de Aplicabilidad del art. 28?",
+      "opciones": [
+        "Cualquier usuario delegado de la aplicación",
+        "El proveedor sin intervención de responsable",
+        "El responsable de seguridad",
+        "El responsable de nóminas en todo caso"
+      ],
+      "correcta": 2,
+      "justificacion": "Art. 28.2 formaliza medidas seleccionadas en documento firmado por responsable de seguridad.",
+      "trampa": "No confundir declaración de aplicabilidad con declaración de conformidad.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        "El usuario ordinario no es responsable de seguridad.",
+        "El proveedor no sustituye la responsabilidad designada.",
+        null,
+        "La función no corresponde automáticamente a nóminas."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T11-008",
+      "enunciado": "¿Cuándo puede sustituirse una medida del anexo II por compensatoria?",
+      "opciones": [
+        "Por comodidad, sin justificación",
+        "Si el proveedor promete que funciona",
+        "Nunca, aunque proporcione superior protección",
+        "Con justificación documental de protección igual o mejor, cumplimiento de principios/requisitos y aprobación formal"
+      ],
+      "correcta": 3,
+      "justificacion": "Art. 28.3 permite compensatorias documentadas y aprobadas.",
+      "trampa": "No equivale a omitir medidas sin motivación.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        "La comodidad no es criterio de equivalencia.",
+        "La promesa debe traducirse en evidencia y aprobación.",
+        "La norma sí contempla compensación equivalente o superior.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T11-009",
+      "enunciado": "¿Cuál es el conjunto de grupos de medidas del anexo II?",
+      "opciones": [
+        "Marco organizativo, marco operacional y medidas de protección",
+        "Exclusivamente seguridad física",
+        "Prevención, compra y facturación",
+        "Básica, intermedia y crítica como grupos de controles"
+      ],
+      "correcta": 0,
+      "justificacion": "Anexo II divide medidas en tres grandes grupos org, op, mp.",
+      "trampa": "No confundir grupos de medidas con categorías de seguridad.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        null,
+        "Seguridad física es una parte, no el conjunto.",
+        "Estos no son los tres marcos establecidos.",
+        "Las categorías son básica, media y alta, no grupos de medidas."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T11-010",
+      "enunciado": "¿Qué exige la conformidad de un sistema de categoría MEDIA?",
+      "opciones": [
+        "Solo autoevaluación para declaración sin auditoría",
+        "Auditoría para certificación de conformidad",
+        "Ninguna evidencia si usa nube certificada",
+        "Certificación solo cuando se produce un ciberincidente"
+      ],
+      "correcta": 1,
+      "justificacion": "Art. 38 y anexo III prevén auditoría de certificación en media/alta; básica autoevaluación.",
+      "trampa": "Certificar proveedor no acredita automáticamente todo el sistema.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        "Autoevaluación es regla básica, no media.",
+        null,
+        "El propio sistema debe acreditar conformidad.",
+        "La conformidad no depende de incidentes previos."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T11-011",
+      "enunciado": "¿Cada cuánto se verifica ordinariamente la seguridad según art. 31 y anexo III?",
+      "opciones": [
+        "Cada diez años sin excepciones",
+        "Solo al adquirir equipo",
+        "Al menos cada dos años; auditoría extraordinaria si modificación sustancial, según categoría",
+        "Cada mes mediante certificado de fabricante"
+      ],
+      "correcta": 2,
+      "justificacion": "El régimen ordinario es bienal y extraordinario tras modificaciones sustanciales; básica autoevaluación.",
+      "trampa": "Contar fecha de última verificación y cambios.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        "Diez años supera la periodicidad.",
+        "Adquisición no sustituye reevaluación.",
+        null,
+        "La certificación del fabricante no es la auditoría del sistema."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T11-012",
+      "enunciado": "En un ciberincidente que afecta a datos personales, ¿qué marco debe contemplar el procedimiento?",
+      "opciones": [
+        "Solo ENS, sin RGPD",
+        "Solo RGPD, sin gestionar disponibilidad ni registros",
+        "Ningún registro hasta identificar atacante",
+        "ENS y RGPD/LO 3/2018 según naturaleza, con clasificación, contención, evidencia y notificación aplicable"
+      ],
+      "correcta": 3,
+      "justificacion": "El anexo II op.exp.7 integra obligaciones sobre datos personales sin perjuicio ENS.",
+      "trampa": "No confundir incidente de seguridad con brecha de datos, pueden coincidir.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "explicacionesOpciones": [
+        "ENS no excluye obligaciones RGPD.",
+        "RGPD no sustituye gestión técnica y ENS.",
+        "Registrar actuaciones es parte de gestión.",
+        null
+      ]
+    }
+  ]
+}

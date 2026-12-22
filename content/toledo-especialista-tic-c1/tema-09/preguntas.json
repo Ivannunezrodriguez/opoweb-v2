@@ -1,0 +1,245 @@
+{
+  "tema": 9,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T09-001",
+      "enunciado": "Una sede municipal pide un dato que no resulta necesario para tramitar la solicitud. ¿Qué principio afecta directamente?",
+      "opciones": [
+        "Minimización de datos",
+        "Portabilidad de datos",
+        "Exactitud exclusivamente",
+        "Presunción de consentimiento"
+      ],
+      "correcta": 0,
+      "justificacion": "RGPD 5.1.c limita la recopilación a lo necesario para la finalidad.",
+      "trampa": "No confundir necesidad del campo con calidad o transferencia.",
+      "referencia": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
+      "explicacionesOpciones": [
+        null,
+        "Portabilidad se refiere a recibir y transmitir ciertos datos.",
+        "Un dato puede ser exacto pero innecesario.",
+        "El consentimiento no se presume ni corrige recogida excesiva."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T09-002",
+      "enunciado": "El ayuntamiento trata datos necesarios para ejercer una competencia atribuida por ley. ¿Cuál es la base jurídica ordinaria en ese supuesto?",
+      "opciones": [
+        "Consentimiento obligatorio en cualquier trámite",
+        "Misión de interés público o ejercicio de poderes públicos según RGPD 6.1.e y LO 3/2018 art. 8",
+        "Interés legítimo de la Administración en ejercicio de sus funciones",
+        "Aceptación implícita de todas las cookies"
+      ],
+      "correcta": 1,
+      "justificacion": "El ejercicio de poderes públicos se fundamenta en competencia atribuida por norma con rango de ley.",
+      "trampa": "No usar consentimiento para legitimar automáticamente funciones públicas.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+      "explicacionesOpciones": [
+        "El consentimiento no es requisito universal de los tratamientos públicos.",
+        null,
+        "RGPD 6.1.f no se aplica a autoridades públicas cuando desempeñan sus funciones.",
+        "Las cookies no legitiman un expediente administrativo."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T09-003",
+      "enunciado": "¿Qué diferencia existe entre pseudonimización y anonimización efectiva?",
+      "opciones": [
+        "Ambas excluyen siempre el RGPD",
+        "La pseudonimización consiste en eliminar la información adicional de todos los sistemas obligatoriamente",
+        "Los datos pseudonimizados siguen siendo personales si pueden atribuirse usando información adicional; los verdaderamente anonimizados no",
+        "La anonimización exige publicar el identificador original"
+      ],
+      "correcta": 2,
+      "justificacion": "RGPD art. 4.5: separar y proteger información adicional; no deja automáticamente de tratarse de datos personales.",
+      "trampa": "Un identificador sustituido no garantiza irreversibilidad.",
+      "referencia": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
+      "explicacionesOpciones": [
+        "La pseudonimización no excluye automáticamente la norma.",
+        "La información adicional puede conservarse separada y protegida.",
+        null,
+        "Publicar el identificador original contradice el propósito."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T09-004",
+      "enunciado": "¿Qué tratamiento de datos de salud es correcto con carácter general conforme al art. 9?",
+      "opciones": [
+        "Siempre libre si se almacenan cifrados",
+        "Siempre prohibido aunque concurran excepciones legales",
+        "Libre si se trata de una administración",
+        "Prohibición general de categorías especiales, salvo excepción aplicable del art. 9.2 y base de licitud correspondiente"
+      ],
+      "correcta": 3,
+      "justificacion": "La seguridad técnica no sustituye el fundamento de tratamiento ni la excepción de categoría especial.",
+      "trampa": "Distingue base art. 6 de excepción art. 9.",
+      "referencia": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
+      "explicacionesOpciones": [
+        "El cifrado no legitima por sí mismo el tratamiento.",
+        "La prohibición admite excepciones tasadas.",
+        "El carácter público del responsable no es excepción general.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T09-005",
+      "enunciado": "¿Cuál es el plazo general del responsable para responder a una solicitud de ejercicio de derechos?",
+      "opciones": [
+        "Un mes desde recepción, ampliable dos meses por necesidad motivada según complejidad/número e información en el primer mes",
+        "Siempre 72 horas",
+        "Tres meses automáticamente sin informar",
+        "Quince días naturales sin excepción"
+      ],
+      "correcta": 0,
+      "justificacion": "RGPD 12.3 fija un mes y permite prórroga de otros dos con información motivada.",
+      "trampa": "No confundir respuesta a derechos con notificación de brechas.",
+      "referencia": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
+      "explicacionesOpciones": [
+        null,
+        "72 horas se relaciona con notificación de brechas a autoridad.",
+        "La ampliación no es automática y debe informarse.",
+        "Quince días no es el plazo general."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T09-006",
+      "enunciado": "¿Cuándo procede el derecho a portabilidad del art. 20 RGPD?",
+      "opciones": [
+        "En cualquier expediente municipal tramitado en ejercicio de potestad pública",
+        "En tratamiento automatizado basado en consentimiento o contrato, respecto de datos facilitados por el interesado",
+        "Solo si los datos son anónimos",
+        "En todo tratamiento en papel"
+      ],
+      "correcta": 1,
+      "justificacion": "Portabilidad exige base consentimiento/contrato y tratamiento automatizado; no se aplica a misión pública o poderes públicos.",
+      "trampa": "Portabilidad no equivale a acceso.",
+      "referencia": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
+      "explicacionesOpciones": [
+        "El art. 20.3 excluye misión pública/poderes públicos.",
+        null,
+        "Los datos anónimos no son datos personales.",
+        "El tratamiento debe realizarse por medios automatizados."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T09-007",
+      "enunciado": "El ayuntamiento contrata un proveedor que opera sus datos bajo instrucciones. ¿Qué papel cumple?",
+      "opciones": [
+        "Interesado del tratamiento",
+        "Autoridad de control",
+        "Encargado del tratamiento, con contrato u otro acto jurídico conforme al art. 28",
+        "Responsable en todos los casos por manejar servidores"
+      ],
+      "correcta": 2,
+      "justificacion": "El responsable determina fines y medios; el encargado trata por cuenta del responsable y siguiendo instrucciones.",
+      "trampa": "No confundir titular de infraestructura con quien decide finalidad.",
+      "referencia": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
+      "explicacionesOpciones": [
+        "El interesado es la persona cuyos datos se tratan.",
+        "La autoridad supervisa la aplicación del Reglamento.",
+        null,
+        "Manejar servidores no determina por sí solo fines y medios."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T09-008",
+      "enunciado": "¿Qué exige la protección de datos por defecto del art. 25.2?",
+      "opciones": [
+        "Publicar resultados completos para fomentar transparencia",
+        "Obtener consentimiento para todos los usos futuros",
+        "Aplicar solo medidas después de una brecha",
+        "Configurar por defecto el tratamiento limitado a datos necesarios en cantidad, alcance, conservación y acceso"
+      ],
+      "correcta": 3,
+      "justificacion": "El art. 25.2 exige medidas que aseguren limitación por defecto de datos tratados.",
+      "trampa": "No confundir privacidad desde diseño y reparación tras incidente.",
+      "referencia": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
+      "explicacionesOpciones": [
+        "Transparencia no exige exposición indiscriminada.",
+        "El consentimiento no es base universal ni habilita fines indeterminados.",
+        "Actuar después de una brecha no es configuración por defecto.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T09-009",
+      "enunciado": "¿Qué criterio utiliza art. 32 al seleccionar medidas de seguridad?",
+      "opciones": [
+        "Nivel adecuado al riesgo teniendo en cuenta técnica, costes, naturaleza, alcance, contexto y fines",
+        "Una única medida técnica para todos los sistemas",
+        "Cifrado obligatorio con el mismo algoritmo en todos los casos",
+        "Solo el nivel de presupuesto de informática"
+      ],
+      "correcta": 0,
+      "justificacion": "El artículo exige medidas técnicas y organizativas proporcionadas al riesgo.",
+      "trampa": "Cifrar no elimina la necesidad de otras medidas.",
+      "referencia": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
+      "explicacionesOpciones": [
+        null,
+        "Las medidas se adaptan a cada caso.",
+        "No prescribe un único algoritmo universal.",
+        "El coste es factor, no el único criterio."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T09-010",
+      "enunciado": "¿Cuándo debe realizarse una evaluación de impacto de protección de datos según art. 35?",
+      "opciones": [
+        "Solo después de recibir una sanción",
+        "Antes de un tratamiento susceptible de entrañar alto riesgo para derechos y libertades",
+        "Únicamente si el proveedor lo pide",
+        "Siempre después de la publicación de datos"
+      ],
+      "correcta": 1,
+      "justificacion": "RGPD 35 exige evaluación previa a tratamiento probable de alto riesgo; si riesgo residual alto, consulta previa 36.",
+      "trampa": "Evaluación de impacto no equivale a análisis técnico de seguridad solamente.",
+      "referencia": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
+      "explicacionesOpciones": [
+        "Una sanción no es el desencadenante necesario.",
+        null,
+        "La obligación corresponde al responsable.",
+        "Debe realizarse antes del tratamiento."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T09-011",
+      "enunciado": "Se detecta una brecha de datos con riesgo para las personas. ¿Qué plazo rige para notificar a la autoridad de control?",
+      "opciones": [
+        "Siete días desde cierre de investigación",
+        "72 horas desde el momento exacto del primer evento aunque se desconozca",
+        "Sin dilación indebida y, si es posible, dentro de 72 horas desde constancia por el responsable",
+        "Un mes desde la primera reclamación"
+      ],
+      "correcta": 2,
+      "justificacion": "RGPD 33 y AEPD: plazo desde constancia; si se supera, motivar retraso. El encargado avisa al responsable sin demora.",
+      "trampa": "No esperar a finalizar la investigación, se puede informar por fases.",
+      "referencia": "https://www.aepd.es/derechos-y-deberes/cumple-tus-deberes/medidas-de-cumplimiento/brechas-de-datos-personales-notificacion",
+      "explicacionesOpciones": [
+        "Siete días podría superar la obligación.",
+        "Se cuenta desde constancia, no necesariamente ocurrencia.",
+        null,
+        "No depende de reclamación individual."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T09-012",
+      "enunciado": "¿Cuándo debe comunicarse una brecha de datos a las personas afectadas?",
+      "opciones": [
+        "En todas las incidencias informáticas aunque no haya datos personales",
+        "Siempre exactamente al cabo de 72 horas",
+        "Nunca si se notifica a la AEPD",
+        "Sin dilación indebida cuando sea probable alto riesgo, salvo excepciones del art. 34.3"
+      ],
+      "correcta": 3,
+      "justificacion": "El art. 34 contempla comunicación por alto riesgo y excepciones como protección que vuelve datos ininteligibles.",
+      "trampa": "El umbral de comunicación a afectados es distinto al de notificación de autoridad.",
+      "referencia": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
+      "explicacionesOpciones": [
+        "No toda incidencia es brecha de datos.",
+        "El art. 34 no establece esperar 72 horas.",
+        "Notificar autoridad no sustituye comunicación cuando es exigible.",
+        null
+      ]
+    }
+  ]
+}

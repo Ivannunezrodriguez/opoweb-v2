@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331",
+    "label": "BOE ENI"
+  },
+  "additionalSources": [
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331",
+      "label": "RD 4/2010 ENI consolidado"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-13169",
+      "label": "NTI Documento Electrónico"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-13170",
+      "label": "NTI Expediente Electrónico"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-13501",
+      "label": "NTI Catálogo de estándares"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-10048",
+      "label": "NTI Política de gestión de documentos electrónicos"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-13168",
+      "label": "NTI Digitalización de documentos"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Marco",
+      "fact": "RD 4/2010 ENI, interacción de administraciones y neutralidad tecnológica.",
+      "trap": "ENS es RD 311/2022.",
+      "articles": "ENI arts. 1–7"
+    },
+    {
+      "title": "Organizativa",
+      "fact": "Servicios, roles, competencias, acuerdos, inventarios procedimientos/unidades.",
+      "trap": "No basta una conexión técnica.",
+      "articles": "ENI 8–9"
+    },
+    {
+      "title": "Semántica",
+      "fact": "Modelos de datos, definiciones, codificaciones compartidas.",
+      "trap": "Mismo nombre no garantiza mismo significado.",
+      "articles": "ENI 10"
+    },
+    {
+      "title": "Técnica",
+      "fact": "Interfaces, estándares abiertos y complementarios generalizados en condiciones legales.",
+      "trap": "Exclusividad no abierta excepcional y limitada.",
+      "articles": "ENI 11"
+    },
+    {
+      "title": "Temporal",
+      "fact": "Garantizar acceso/integridad/consulta y verificar a lo largo del tiempo.",
+      "trap": "No confundir copia con preservación.",
+      "articles": "ENI 21–24"
+    },
+    {
+      "title": "Catálogo",
+      "fact": "Estándares admitidos/en abandono, selección y ciclo de vida.",
+      "trap": "No memorizar catálogo desfasado sin comprobar versión.",
+      "articles": "NTI Catálogo"
+    },
+    {
+      "title": "Documento/expediente",
+      "fact": "Contenido, firma y metadatos; índice autenticado con identificadores, huellas y función resumen.",
+      "trap": "Un ZIP de PDFs sin índice no cumple por sí solo.",
+      "articles": "NTI documento/expediente"
+    },
+    {
+      "title": "Conservación",
+      "fact": "Política de gestión, captura, clasificación, acceso, valoración, transferencia, conservación/migración y disposición autorizada.",
+      "trap": "Cambio de formato mediante procedimientos normalizados y evidencia.",
+      "articles": "NTI política y ENI 23"
+    }
+  ]
+}

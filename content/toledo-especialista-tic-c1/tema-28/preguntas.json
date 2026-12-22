@@ -13,7 +13,13 @@
       "correcta": 0,
       "justificacion": "Fija un umbral, un estadístico y una carga verificable.",
       "trampa": "La intención de mejorar no es un criterio medible.",
-      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads",
+      "explicacionesOpciones": [
+        null,
+        "«Rápidamente» y «carga normal» dejan sin fijar el tiempo admisible y la intensidad de la prueba.",
+        "«Óptima» carece de un umbral medible y de una regla para evaluar las observaciones.",
+        "Dar prioridad a la agilidad expresa una intención, pero dos evaluadores podrían discrepar sobre su cumplimiento."
+      ]
     },
     {
       "id": "TOL-TIC-T28-002",
@@ -27,7 +33,13 @@
       "correcta": 2,
       "justificacion": "La colisión modifica el flujo y debe dejar claro que no crea otra reserva.",
       "trampa": "Que una franja aparezca libre al comenzar no garantiza el alta.",
-      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads",
+      "explicacionesOpciones": [
+        "El actor identifica quién solicita la reserva. El conflicto aparece durante la ejecución de la operación.",
+        "Al comenzar, ambas personas pueden ver la franja libre. El conflicto surge cuando una confirma antes que la otra.",
+        null,
+        "El inventario de pantallas no especifica si se rechaza la segunda solicitud ni qué reserva queda vigente."
+      ]
     },
     {
       "id": "TOL-TIC-T28-003",
@@ -41,7 +53,13 @@
       "correcta": 1,
       "justificacion": "La trazabilidad hacia atrás permite justificar la prueba por su origen.",
       "trampa": "Completar enlaces no sustituye demostrar que se ejecutó.",
-      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads",
+      "explicacionesOpciones": [
+        "Las fechas ayudan a reconstruir la planificación, pero no explican qué necesidad cubre la prueba.",
+        null,
+        "El historial de versiones muestra cuándo cambió el producto. Falta enlazar la prueba concreta con la necesidad.",
+        "El plan de comunicación identifica destinatarios y canales, sin justificar la finalidad de la comprobación."
+      ]
     },
     {
       "id": "TOL-TIC-T28-004",
@@ -55,7 +73,13 @@
       "correcta": 3,
       "justificacion": "Describe estado, desencadenante y resultado comprobable.",
       "trampa": "Una elección técnica no especifica ese comportamiento.",
-      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads",
+      "explicacionesOpciones": [
+        "Elegir Java limita la implementación y no permite comprobar si el aviso llegó al destinatario previsto.",
+        "«Flexible» deja abiertos el destinatario, la condición de envío y la cantidad de avisos.",
+        "Una promesa general sobre el rediseño no ofrece un resultado que se pueda contrastar al liberarse la plaza.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T28-005",
@@ -69,7 +93,13 @@
       "correcta": 1,
       "justificacion": "Refinar una solución es iterar; añadir capacidad utilizable es incrementar.",
       "trampa": "No toda iteración produce un Incremento.",
-      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+      "referencia": "https://cpre.ireb.org/en/downloads-and-resources/downloads",
+      "explicacionesOpciones": [
+        "Una revisión del prototipo puede mejorar el diseño sin aportar funcionalidad utilizable al producto.",
+        null,
+        "No consta que exista una parte utilizable del producto que satisfaga los criterios de terminado.",
+        "Revisar el prototipo no demuestra que se haya desplegado ni probado un cambio en el entorno real."
+      ]
     },
     {
       "id": "TOL-TIC-T28-006",
@@ -83,7 +113,13 @@
       "correcta": 0,
       "justificacion": "El Sprint Goal explica para qué se realiza el Sprint y centra su trabajo.",
       "trampa": "Product Goal corresponde al Product Backlog.",
-      "referencia": "https://scrumguides.org/scrum-guide.html"
+      "referencia": "https://scrumguides.org/scrum-guide.html",
+      "explicacionesOpciones": [
+        null,
+        "El Product Goal orienta el Product Backlog y da al producto un objetivo de mayor alcance.",
+        "La Definition of Done es el compromiso del Incremento y fija las medidas de calidad que debe cumplir.",
+        "La Sprint Review sirve para inspeccionar y adaptar. La aprobación de los asistentes no es el compromiso del Sprint Backlog."
+      ]
     },
     {
       "id": "TOL-TIC-T28-007",
@@ -97,7 +133,13 @@
       "correcta": 3,
       "justificacion": "Un elemento no forma parte del Incremento si no satisface la DoD.",
       "trampa": "Los criterios del elemento y la DoD no se intercambian.",
-      "referencia": "https://scrumguides.org/scrum-guide.html"
+      "referencia": "https://scrumguides.org/scrum-guide.html",
+      "explicacionesOpciones": [
+        "Un elemento que incumple la Definition of Done no se puede presentar en la Sprint Review como parte del Incremento.",
+        "Registrar el defecto permite seguirlo, pero no satisface la prueba de calidad obligatoria.",
+        "La conformidad del Product Owner no sustituye los criterios de calidad acordados para el Incremento.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T28-008",
@@ -111,7 +153,13 @@
       "correcta": 2,
       "justificacion": "La Review es una sesión de trabajo sobre el resultado y lo que cambió.",
       "trampa": "La Retrospective se centra en mejorar calidad y efectividad del equipo.",
-      "referencia": "https://scrumguides.org/scrum-guide.html"
+      "referencia": "https://scrumguides.org/scrum-guide.html",
+      "explicacionesOpciones": [
+        "En el Daily Scrum los Developers inspeccionan el avance hacia el objetivo del Sprint y adaptan su plan.",
+        "La planificación prepara el Sprint y acuerda su objetivo y el trabajo previsto.",
+        null,
+        "La retrospectiva examina cómo trabajó el equipo y acuerda mejoras de calidad y eficacia."
+      ]
     },
     {
       "id": "TOL-TIC-T28-009",
@@ -125,7 +173,13 @@
       "correcta": 0,
       "justificacion": "Se cuentan todos los elementos iniciados y no terminados.",
       "trampa": "Bloquear una tarea no la saca por sí solo del flujo.",
-      "referencia": "https://kanbanguides.org/the-kanban-guide/"
+      "referencia": "https://kanbanguides.org/the-kanban-guide/",
+      "explicacionesOpciones": [
+        null,
+        "Desde que empieza hasta que termina, una tarea bloqueada sigue formando parte del trabajo en curso.",
+        "El límite se expresa en número de tareas y no en horas de esfuerzo estimado.",
+        "Excluir lo que no avanza oculta la congestión y permite superar el límite real de trabajo iniciado."
+      ]
     },
     {
       "id": "TOL-TIC-T28-010",
@@ -139,7 +193,13 @@
       "correcta": 2,
       "justificacion": "La edad es el tiempo transcurrido mientras sigue sin acabar.",
       "trampa": "El tiempo de ciclo se mide al terminar.",
-      "referencia": "https://kanbanguides.org/the-kanban-guide/"
+      "referencia": "https://kanbanguides.org/the-kanban-guide/",
+      "explicacionesOpciones": [
+        "El throughput cuenta elementos acabados por unidad de tiempo. Aquí solo se observa una tarea sin terminar.",
+        "El tiempo de ciclo se conoce cuando el elemento termina. El jueves aún no se ha cerrado.",
+        null,
+        "WIP cuenta elementos iniciados y pendientes de terminar. Tres días miden duración y no cantidad de tareas."
+      ]
     },
     {
       "id": "TOL-TIC-T28-011",
@@ -153,7 +213,13 @@
       "correcta": 1,
       "justificacion": "Se cuentan los elementos que terminaron durante el intervalo.",
       "trampa": "Los siete abiertos describen WIP en el momento del corte.",
-      "referencia": "https://kanbanguides.org/the-kanban-guide/"
+      "referencia": "https://kanbanguides.org/the-kanban-guide/",
+      "explicacionesOpciones": [
+        "Sumar las terminadas y las abiertas mezcla salidas del sistema con trabajo que sigue en curso.",
+        null,
+        "Siete es la cantidad de elementos abiertos al cierre, aunque durante la semana hayan terminado cinco.",
+        "Restar las terminadas de las abiertas no mide cuántos elementos salieron durante la semana."
+      ]
     },
     {
       "id": "TOL-TIC-T28-012",
@@ -167,7 +233,13 @@
       "correcta": 3,
       "justificacion": "Expresa una previsión probabilística de duración, desde inicio a fin definidos.",
       "trampa": "No es una garantía individual ni un límite WIP.",
-      "referencia": "https://kanbanguides.org/the-kanban-guide/"
+      "referencia": "https://kanbanguides.org/the-kanban-guide/",
+      "explicacionesOpciones": [
+        "Una previsión del 85 % admite que algunos elementos superen los seis días.",
+        "Seis días es un plazo de referencia. El límite de trabajo en curso se expresaría en cantidad de elementos.",
+        "El porcentaje describe la probabilidad de terminar dentro del plazo. El throughput se mide en elementos por unidad de tiempo.",
+        null
+      ]
     }
   ]
 }
