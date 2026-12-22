@@ -1,0 +1,245 @@
+{
+  "tema": 4,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T04-001",
+      "enunciado": "Una resolución municipal deniega una petición limitando un interés legítimo. ¿Qué requisito procede?",
+      "opciones": [
+        "Motivación con hechos y fundamentos jurídicos",
+        "Solo indicar el nombre del procedimiento",
+        "Únicamente el sello de tiempo electrónico",
+        "No motivar si se dicta por medios electrónicos"
+      ],
+      "correcta": 0,
+      "justificacion": "El art. 35.1.a exige motivar los actos que limitan derechos o intereses legítimos.",
+      "trampa": "La firma o sello no sustituye motivación.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a35",
+      "explicacionesOpciones": [
+        null,
+        "El nombre del trámite no explica hechos ni fundamentos.",
+        "La marca temporal solo acredita un momento.",
+        "La forma electrónica no elimina la exigencia de motivar."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T04-002",
+      "enunciado": "¿Cuál es la forma ordinaria de producción del acto administrativo?",
+      "opciones": [
+        "Siempre verbal con confirmación por correo",
+        "Por escrito mediante medios electrónicos, salvo naturaleza que exija otra forma",
+        "Exclusivamente en papel certificado",
+        "Publicación previa en una red social"
+      ],
+      "correcta": 1,
+      "justificacion": "El art. 36.1 establece la forma electrónica escrita con excepción ligada a la naturaleza.",
+      "trampa": "No confundir forma ordinaria con formas excepcionales.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a36",
+      "explicacionesOpciones": [
+        "La regla no obliga a forma verbal.",
+        null,
+        "El papel no es la forma ordinaria universal.",
+        "Una publicación en redes no equivale a producción del acto."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T04-003",
+      "enunciado": "Una resolución válida precisa notificación para producir efectos. ¿Qué implica?",
+      "opciones": [
+        "Que se convierte en nula de pleno derecho",
+        "Que produce necesariamente todos sus efectos al firmarse",
+        "Que su eficacia queda demorada hasta que se cumpla la condición",
+        "Que solo existe si se publica en el BOE"
+      ],
+      "correcta": 2,
+      "justificacion": "La validez y la eficacia son distintas; el art. 39.2 contempla eficacia demorada.",
+      "trampa": "Validez no equivale a eficacia inmediata.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a39",
+      "explicacionesOpciones": [
+        "La notificación pendiente no causa automáticamente nulidad.",
+        "La eficacia puede depender de notificación.",
+        null,
+        "No todos los actos se publican en el BOE."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T04-004",
+      "enunciado": "Un órgano manifiestamente incompetente por razón de materia dicta una resolución. ¿Cuál es la calificación del art. 47.1.b?",
+      "opciones": [
+        "Simple irregularidad sin efecto",
+        "Caducidad de la notificación",
+        "Anulabilidad exclusivamente",
+        "Nulidad de pleno derecho"
+      ],
+      "correcta": 3,
+      "justificacion": "La incompetencia manifiesta por materia o territorio es causa tasada de nulidad.",
+      "trampa": "No confundir con incompetencia jerárquica ni defecto formal.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a47",
+      "explicacionesOpciones": [
+        "La incompetencia manifiesta no es mera irregularidad.",
+        "La caducidad responde a plazos o inactividad, no a esa causa.",
+        "No es la regla general de anulabilidad, sino causa expresa de nulidad.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T04-005",
+      "enunciado": "Una omisión formal no impide alcanzar la finalidad del acto ni causa indefensión. ¿Determina por sí sola anulabilidad?",
+      "opciones": [
+        "No; el defecto debe impedir su finalidad o provocar indefensión",
+        "Sí, cualquier defecto formal siempre anula el acto",
+        "Sí, pero solo si se notifica en papel",
+        "Sí, y siempre constituye nulidad absoluta"
+      ],
+      "correcta": 0,
+      "justificacion": "El art. 48.2 fija las dos circunstancias en que el defecto formal determina anulabilidad.",
+      "trampa": "El defecto formal no se equipara automáticamente a invalidez.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a48",
+      "explicacionesOpciones": [
+        null,
+        "El art. 48.2 no anula todos los defectos formales.",
+        "La forma de notificación no determina por sí sola esta consecuencia.",
+        "La nulidad tiene causas específicas del art. 47."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T04-006",
+      "enunciado": "¿En qué plazo debe cursarse una notificación a partir de la fecha en que se dictó el acto?",
+      "opciones": [
+        "Tres días naturales",
+        "Diez días, conforme a la regla general de días hábiles",
+        "Un mes natural",
+        "Quince días naturales"
+      ],
+      "correcta": 1,
+      "justificacion": "El art. 40.2 fija diez días; el art. 30.2 usa días hábiles cuando no dice naturales.",
+      "trampa": "No confundas cursar la notificación con el rechazo de la electrónica.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a40",
+      "explicacionesOpciones": [
+        "Tres días corresponde a otros trámites, no este plazo.",
+        null,
+        "Un mes es, por ejemplo, plazo de ciertos recursos contra actos expresos.",
+        "Quince días no es el plazo del art. 40.2."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T04-007",
+      "enunciado": "Se puso la notificación en sede y el aviso por correo no llegó. ¿La falta de aviso la invalida por sí sola?",
+      "opciones": [
+        "Sí; el correo es notificación legal constitutiva",
+        "Sí; debe iniciarse otro expediente",
+        "No; la falta de aviso no impide por sí sola la validez de la notificación",
+        "Sí, salvo que se haya publicado en el tablón de la provincia"
+      ],
+      "correcta": 2,
+      "justificacion": "El art. 41.6 distingue aviso complementario de la notificación válida.",
+      "trampa": "El correo de aviso no es la comparecencia en sede.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41",
+      "explicacionesOpciones": [
+        "El aviso no tiene por sí solo carácter constitutivo.",
+        "No obliga a abrir otro expediente.",
+        null,
+        "El tablón no es condición de validez de una notificación electrónica correctamente practicada."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T04-008",
+      "enunciado": "Una persona obligada a notificaciones electrónicas no accede al contenido. ¿Cuándo se considera rechazada por esa falta de acceso?",
+      "opciones": [
+        "A las diez horas de la publicación",
+        "Tras diez días hábiles desde el acto",
+        "Al terminar el plazo de recurso ordinario",
+        "Tras diez días naturales desde la puesta a disposición"
+      ],
+      "correcta": 3,
+      "justificacion": "El art. 43.2 fija diez días naturales desde la puesta a disposición, no la fecha de firma.",
+      "trampa": "Computar desde la puesta a disposición y no desde el aviso.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43",
+      "explicacionesOpciones": [
+        "El rechazo no se produce a las diez horas: el artículo 43.2 fija un plazo de días naturales.",
+        "No son días hábiles ni se inicia al dictarse el acto.",
+        "No depende de un plazo de recurso cuyo cómputo es diferente.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T04-009",
+      "enunciado": "En un procedimiento selectivo, ¿dónde surten efectos las publicaciones sucesivas?",
+      "opciones": [
+        "En el medio indicado en la convocatoria, conforme al art. 45",
+        "En cualquier red social de la Administración",
+        "Solo por aviso individual por correo electrónico",
+        "En cualquier tablón, aunque no sea el previsto"
+      ],
+      "correcta": 0,
+      "justificacion": "El art. 45.1.b exige que la convocatoria identifique el medio de publicación sucesiva.",
+      "trampa": "El lugar publicado en bases es decisivo.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a45",
+      "explicacionesOpciones": [
+        null,
+        "Una red social no sustituye al medio establecido.",
+        "La publicación puede surtir efectos de notificación.",
+        "Publicar en un lugar distinto carece de validez a estos efectos."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T04-010",
+      "enunciado": "Si una norma reguladora no fija plazo máximo para resolver, ¿cuál es el general supletorio?",
+      "opciones": [
+        "Seis meses siempre",
+        "Tres meses",
+        "Diez días naturales",
+        "Un año"
+      ],
+      "correcta": 1,
+      "justificacion": "El art. 21.3 fija tres meses cuando no existe plazo específico.",
+      "trampa": "Seis meses es límite general para fijar plazos, no supletorio.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21",
+      "explicacionesOpciones": [
+        "Seis meses no es el plazo supletorio.",
+        null,
+        "Diez días se aplica a trámites diferentes.",
+        "Un año requiere una regla específica."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T04-011",
+      "enunciado": "Ha existido silencio estimatorio en un procedimiento iniciado a solicitud. ¿Cómo puede ser la resolución expresa posterior?",
+      "opciones": [
+        "Siempre desestimatoria",
+        "Cualquiera, sin vinculación al silencio",
+        "Solo confirmatoria del acto estimatorio",
+        "No cabe resolución posterior en ningún caso"
+      ],
+      "correcta": 2,
+      "justificacion": "El art. 24.3.a permite solo una resolución confirmatoria tras silencio positivo.",
+      "trampa": "No confundir con resolución tras silencio negativo.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24",
+      "explicacionesOpciones": [
+        "La desestimación contradice el acto positivo ya producido.",
+        "La falta de vinculación corresponde al silencio desestimatorio.",
+        null,
+        "La obligación de dictar resolución expresa no desaparece."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T04-012",
+      "enunciado": "En procedimiento sancionador iniciado de oficio, vence el plazo máximo sin resolución notificada. ¿Qué efecto establece el art. 25.1.b?",
+      "opciones": [
+        "Silencio estimatorio con autorización nueva",
+        "Silencio positivo con sanción leve",
+        "Continuación indefinida del expediente",
+        "Caducidad y resolución de archivo"
+      ],
+      "correcta": 3,
+      "justificacion": "El vencimiento en procedimientos de gravamen produce caducidad; la resolución declara el archivo.",
+      "trampa": "No confundas silencio a solicitud y caducidad de oficio.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a25",
+      "explicacionesOpciones": [
+        "No se crea una autorización.",
+        "La sanción no convierte el vencimiento en silencio positivo.",
+        "La Administración no puede prolongar indefinidamente el expediente vencido.",
+        null
+      ]
+    }
+  ]
+}

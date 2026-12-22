@@ -1,0 +1,192 @@
+export const key='opoweb-toledo-tic-c1-practice-progress-v1';
+function shuffle(values){
+  const a=[...values];
+  for(let i=a.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [a[i],a[j]]=[a[j],a[i]];
+  }
+  return a;
+}
+export function generate(banks){
+  if(banks.length!==20)throw Error('Faltan temas');
+  const main=[],extra=[],ids=new Set();
+  banks.forEach(({tema,preguntas},i)=>{
+    if(tema!==21+i||preguntas.length<3)throw Error('Banco incompleto');
+    const chosen=shuffle(preguntas).slice(0,3).map(q=>{
+      if(!q.id||ids.has(q.id)||!q.enunciado||!q.justificacion||q.opciones.length!==4||
+        !Number.isInteger(q.correcta)||!q.opciones[q.correcta]||q.explicacionesOpciones?.length!==4)throw Error('Pregunta incompleta');
+      ids.add(q.id);
+      const order=shuffle([0,1,2,3]);
+      return {...q,tema,correcta:order.indexOf(q.correcta),opciones:order.map(j=>q.opciones[j]),
+        explicacionesOpciones:order.map(j=>q.explicacionesOpciones[j])};
+    });
+    main.push(chosen[0],chosen[1]);
+    extra.push(chosen[2]);
+  });
+  return [...shuffle(main),...shuffle(extra).slice(0,5)];
+}
+export function score(items,answers){
+  const result=items.map((q,i)=>answers[i]==null?'blank':answers[i]===q.correcta?'hit':'miss');
+  const count=(arr,v)=>arr.filter(x=>x===v).length;
+  const main=result.slice(0,40),reserve=result.slice(40);
+  const correct=count(main,'hit'),wrong=count(main,'miss'),blank=count(main,'blank');
+  return {correct,wrong,blank,result,grade:Math.max(0,3*correct-wrong)/12,
+    reserveCorrect:count(reserve,'hit'),reserveWrong:count(reserve,'miss')};
+}
+if(typeof document!=='undefined')init();
+function init(){
+  const root=document.querySelector('#tic-trial');
+  const get=id=>root.querySelector('[data-'+id+']');
+  const dialog=get('dialog'),start=get('start'),form=get('form'),summary=get('summary');
+  const draft=key+'-draft', duration=3600000;
+  let state=null,interval,finished=false;
+  const format=n=>n.toFixed(2).replace('.',',');
+  function add(parent,tag,text){
+    const node=document.createElement(tag);
+    node.textContent=text;
+    parent.append(node);
+    return node;
+  }
+  function stored(k){
+    return JSON.parse(localStorage.getItem(k)||'null');
+  }
+  function history(){
+    try{
+      const latest=stored(key)?.attempts?.[0];
+      get('last').textContent=Number.isFinite(latest?.notaExamen)?'Última nota · '+format(latest.notaExamen)+'/10 · '+new Date(latest.completedAt).toLocaleDateString('es-ES'):'';
+    }catch{get('last').textContent='No se pudo leer el historial local.';}
+  }
+  function resume(){
+    try{return stored(draft);}catch{return null;}
+  }
+  function label(){
+    const d=resume();
+    start.textContent=d?(d.end<=Date.now()?'Corregir intento vencido':'Continuar simulacro'):'Empezar simulacro';
+  }
+  function persist(){
+    try{localStorage.setItem(draft,JSON.stringify(state));}
+    catch{get('warning').textContent='Sin espacio local. Mantén esta página abierta hasta corregir.';}
+  }
+  function finish(){
+    if(finished||!state)return;
+    finished=true;
+    clearInterval(interval);
+    const {items,answers}=state;
+    const r=score(items,answers);
+    get('finish').hidden=true;
+    get('time').textContent='Corregido';
+    summary.hidden=false;
+    summary.replaceChildren();
+    add(summary,'h2',format(r.grade)+' / 10 · '+(r.grade>=5?'Alcanzas el mínimo ordinario':'Por debajo del mínimo ordinario'));
+    add(summary,'p',r.correct+' aciertos · '+r.wrong+' errores · '+r.blank+' en blanco. Netas: '+format(r.correct-r.wrong/3)+'.');
+    add(summary,'p','Reservas sin efecto en la nota · '+r.reserveCorrect+' aciertos · '+r.reserveWrong+' errores · '+(5-r.reserveCorrect-r.reserveWrong)+' en blanco.');
+    const missed=new Map();
+    [...form.querySelectorAll('fieldset')].forEach((card,i)=>{
+      const q=items[i],status=r.result[i];
+      card.disabled=true;
+      card.querySelector('button').hidden=true;
+      if(i<40&&status!=='hit')missed.set(q.tema,(missed.get(q.tema)||0)+1);
+      card.dataset.result=status;
+      const title=status==='hit'?'Acierto':status==='miss'?'Error':'En blanco';
+      add(card,'strong',title+' · Tema '+q.tema+' · Correcta '+String.fromCharCode(65+q.correcta)+'. '+q.opciones[q.correcta]);
+      add(card,'p',q.justificacion);
+      if(q.trampa)add(card,'p','Foco examen · '+q.trampa);
+      const details=add(card,'details','');
+      add(details,'summary','Revisar las demás opciones');
+      q.explicacionesOpciones.forEach((v,j)=>{if(j!==q.correcta)add(details,'p',String.fromCharCode(65+j)+' · '+v);});
+      if(q.referencia)add(card,'small',q.referencia);
+    });
+    if(missed.size){
+      const links=add(summary,'p','Repasa errores y blancos de las titulares · ');
+      for(const [theme,n] of [...missed].sort((a,b)=>b[1]-a[1])){
+        const link=add(links,'a','Tema '+theme+' ('+n+')');
+        link.href='index.html?convocatoria=toledo-especialista-tic-c1-2026#toledo-especialista-tic-c1-2026/tema-'+theme;
+        link.target='_blank';link.rel='noopener';
+        links.append(' ');
+      }
+    }
+    const filter=add(summary,'button','Ver solo errores y blancos');
+    filter.className='btn secondary';
+    filter.hidden=!r.result.some(x=>x!=='hit');
+    let hide=false;
+    filter.onclick=()=>{
+      hide=!hide;
+      form.querySelectorAll('[data-result=hit]').forEach(x=>x.hidden=hide);
+      filter.textContent=hide?'Ver todas las preguntas':'Ver solo errores y blancos';
+    };
+    try{
+      const data=stored(key)||{attempts:[],themeStats:{},errors:{},openedThemes:[],schedule:{}};
+      if(!data.attempts.some(a=>a.id===state.id)){
+        const completedAt=new Date(Math.min(Date.now(),state.end)).toISOString();
+        data.attempts.unshift({id:state.id,title:'TIC Toledo · T21–40',total:40,correct:r.correct,answered:40-r.blank,
+          percentage:r.correct*2.5,notaExamen:r.grade,completedAt});
+        data.attempts=data.attempts.slice(0,100);
+        localStorage.setItem(key,JSON.stringify(data));
+        window.dispatchEvent(new Event('opoweb-progress'));
+      }
+      if(resume()?.id===state.id)localStorage.removeItem(draft);
+      history();
+    }catch{add(summary,'p','No se ha podido guardar la nota. Conserva el resultado antes de salir.');}
+    dialog.scrollTop=0;summary.focus();
+  }
+  function tick(){
+    if(finished||!state)return;
+    const left=Math.ceil((state.end-Date.now())/1000);
+    if(left<=0){finish();return;}
+    get('time').textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');
+    get('count').textContent=state.answers.slice(0,40).filter(v=>v!=null).length+'/40 · R '+state.answers.slice(40).filter(v=>v!=null).length+'/5';
+  }
+  function render(){
+    finished=false;
+    summary.hidden=true;summary.replaceChildren();
+    get('finish').hidden=false;
+    form.replaceChildren();
+    state.items.forEach((q,i)=>{
+      const card=add(form,'fieldset','');
+      add(card,'legend',(i<40?(i+1):'Reserva '+(i-39))+'. '+q.enunciado);
+      q.opciones.forEach((opt,j)=>{
+        const row=add(card,'label','');
+        const input=document.createElement('input');
+        input.type='radio';input.name='tic-'+i;input.value=j;input.checked=state.answers[i]===j;
+        row.append(input,document.createTextNode(' '+String.fromCharCode(65+j)+'. '+opt));
+        input.onchange=()=>{
+          if(finished||Date.now()>=state.end){input.checked=false;const old=state.answers[i];if(old!=null)card.querySelectorAll('input')[old].checked=true;tick();return;}
+          state.answers[i]=j;persist();tick();
+        };
+      });
+      const blank=add(card,'button','Dejar en blanco');
+      blank.type='button';blank.className='btn secondary';
+      blank.onclick=()=>{
+        if(finished||Date.now()>=state.end){tick();return;}
+        card.querySelectorAll('input').forEach(el=>el.checked=false);
+        state.answers[i]=null;persist();tick();
+      };
+    });
+    dialog.showModal();dialog.scrollTop=0;
+    interval=setInterval(tick,500);tick();
+  }
+  start.onclick=async()=>{
+    start.disabled=true;
+    get('info').textContent='Preparando preguntas…';get('warning').textContent='';
+    try{
+      state=resume();
+      if(!state){
+        const banks=await Promise.all(Array.from({length:20},async(_,i)=>{
+          const response=await fetch('content/toledo-especialista-tic-c1/tema-'+(21+i)+'/preguntas.json?v=tic28.1');
+          if(!response.ok)throw Error();
+          return response.json();
+        }));
+        state={id:'tic-'+crypto.randomUUID(),items:generate(banks),answers:Array(45).fill(null),end:Date.now()+duration};
+        persist();
+      }
+      render();get('info').textContent='';
+    }catch{get('info').textContent='No se pudo abrir la prueba. Comprueba la conexión y vuelve a intentarlo.';}
+    finally{start.disabled=false;}
+  };
+  get('finish').onclick=()=>{if(confirm('¿Entregar y corregir? Ya no podrás cambiar las respuestas.'))finish();};
+  get('exit').onclick=()=>dialog.close();
+  dialog.onclose=()=>{clearInterval(interval);state=null;form.replaceChildren();label();get('info').textContent=resume()?'El reloj sigue en marcha. Continúa en este navegador.':'';};
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&dialog.open)tick();});
+  window.addEventListener('opoweb-pulled',history);
+  label();history();start.disabled=false;
+}

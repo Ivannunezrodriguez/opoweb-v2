@@ -1,4 +1,4 @@
-import {allowed, consent, valid, same, merge} from './study-merge.mjs?v=1';
+import {allowed, consent, valid, same, merge} from './study-merge.mjs?v=2';
 const base = 'https://kwvyqkruhoguygddbuwb.supabase.co';
 const apikey = 'sb_publishable_TV0o0FOC5CwM9A2Zp1j1bg_hITy_cB5';
 const panel = document.querySelector('#cloud-study');
@@ -39,6 +39,7 @@ const callNames = new Map([
 function describeCopy(row){
   const k=row.study_key, data=row.progress?.data;
   if(!data || k===consent)return null;
+  if(k==='opoweb-toledo-tic-c1-practice-progress-v1')return {name:'Ayuntamiento de Toledo · TIC C1',title:'Simulacros T21–40 · Intentos guardados '+(data.attempts?.length||0)};
   const [,id,theme]=k.split(':');
   const call=practiceCalls.get(k)||id;
   const name=callNames.get(call)||call?.replaceAll('-',' ')||'Otros archivos';

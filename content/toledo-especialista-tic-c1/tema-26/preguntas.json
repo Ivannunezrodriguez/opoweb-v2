@@ -13,7 +13,13 @@
       "correcta": 0,
       "justificacion": "El botón de envío participa en el formulario y funciona con teclado.",
       "referencia": "https://html.spec.whatwg.org/multipage/forms.html",
-      "trampa": "Parecer un botón no lo convierte en un control."
+      "trampa": "Parecer un botón no lo convierte en un control.",
+      "explicacionesOpciones": [
+        null,
+        "Un div con texto carece del comportamiento de envío y de la activación por teclado propios de un botón.",
+        "Un enlace sirve para navegar. Apuntar a la misma página no envía los campos del formulario.",
+        "Un icono sin nombre accesible deja a quien usa un lector de pantalla sin saber qué acción realiza."
+      ]
     },
     {
       "id": "TOL-TIC-T26-002",
@@ -27,7 +33,13 @@
       "correcta": 2,
       "justificacion": "La etiqueta se conserva y relaciona nombre e instrucción con el control.",
       "referencia": "https://www.w3.org/TR/WCAG22/",
-      "trampa": "El texto de ejemplo se pierde al escribir."
+      "trampa": "El texto de ejemplo se pierde al escribir.",
+      "explicacionesOpciones": [
+        "Un color puede destacar el campo, pero no identifica el dato que se solicita.",
+        "El texto de ejemplo desaparece al introducir el primer carácter y se pierde la referencia visual.",
+        null,
+        "Un dibujo sin alternativa textual deja la identificación fuera del alcance del lector de pantalla."
+      ]
     },
     {
       "id": "TOL-TIC-T26-003",
@@ -41,7 +53,13 @@
       "correcta": 1,
       "justificacion": "Las anotaciones se borran al compilar; comprobar el contrato es otra operación.",
       "referencia": "https://www.typescriptlang.org/docs/handbook/2/basic-types.html",
-      "trampa": "Tipo declarado no es validación recibida."
+      "trampa": "Tipo declarado no es validación recibida.",
+      "explicacionesOpciones": [
+        "La declaración de tipos desaparece al compilar. Un número recibido como texto seguirá siendo texto.",
+        null,
+        "La identidad del servidor se comprueba mediante mecanismos de comunicación segura, al margen de los tipos declarados.",
+        "Para quitar propiedades inesperadas hace falta filtrar o transformar el objeto recibido."
+      ]
     },
     {
       "id": "TOL-TIC-T26-004",
@@ -55,7 +73,13 @@
       "correcta": 3,
       "justificacion": "El componente organiza la interfaz; no es una autoridad sobre datos ni permisos.",
       "referencia": "https://react.dev/learn",
-      "trampa": "Un estado cliente no concede permisos."
+      "trampa": "Un estado cliente no concede permisos.",
+      "explicacionesOpciones": [
+        "El usuario controla el navegador. El servidor debe comprobar el permiso al tramitar cada operación.",
+        "El estado de la vista puede perderse al recargar y no acredita que el Ayuntamiento haya guardado la cita.",
+        "React permite componer elementos HTML con semántica y controles nativos, que siguen siendo necesarios.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T26-005",
@@ -68,8 +92,14 @@
       ],
       "correcta": 2,
       "justificacion": "El servidor aplica la política al procesar cada petición.",
-      "referencia": "https://expressjs.com/en/guide/routing.html",
-      "trampa": "No confundas visibilidad con autorización."
+      "referencia": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+      "trampa": "No confundas visibilidad con autorización.",
+      "explicacionesOpciones": [
+        "Ocultar el botón deja abierta la posibilidad de enviar una petición directa a la API.",
+        "CSS modifica la presentación y carece de autoridad para conceder permisos sobre una cita.",
+        null,
+        "El servicio que aplica el cambio debe comprobar el permiso aunque se omita la pantalla de confirmación."
+      ]
     },
     {
       "id": "TOL-TIC-T26-006",
@@ -83,7 +113,13 @@
       "correcta": 0,
       "justificacion": "La comprobación cliente es auxiliar; tipo y reglas de negocio deben imponerse en servidor.",
       "referencia": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
-      "trampa": "La sesión no valida los datos."
+      "trampa": "La sesión no valida los datos.",
+      "explicacionesOpciones": [
+        null,
+        "Es posible enviar una petición fuera del formulario con un decimal o un día fuera de plazo.",
+        "Una persona identificada también puede remitir fechas incorrectas.",
+        "Los valores 15 y 99 tienen dos cifras. La longitud por sí sola no distingue un día válido."
+      ]
     },
     {
       "id": "TOL-TIC-T26-007",
@@ -97,7 +133,13 @@
       "correcta": 3,
       "justificacion": "El contenido ordinario debe seguir disponible sin desplazamiento bidimensional.",
       "referencia": "https://www.w3.org/TR/WCAG22/",
-      "trampa": "Ocultar contenido no resuelve el reflujo."
+      "trampa": "Ocultar contenido no resuelve el reflujo.",
+      "explicacionesOpciones": [
+        "Impedir la ampliación perjudica a quien necesita aumentar el tamaño del contenido y deja intacta la distribución.",
+        "Recortar el formulario puede hacer inaccesibles campos obligatorios o el botón de envío.",
+        "Reducir indefinidamente el texto sacrifica legibilidad en lugar de reorganizar el contenido.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T26-008",
@@ -111,7 +153,13 @@
       "correcta": 1,
       "justificacion": "La prueba recorre el uso efectivo y la recuperación de errores.",
       "referencia": "https://www.w3.org/TR/WCAG22/",
-      "trampa": "Una comprobación automática no recorre el uso real."
+      "trampa": "Una comprobación automática no recorre el uso real.",
+      "explicacionesOpciones": [
+        "Un estado HTTP satisfactorio no revela si el foco queda atrapado al abrir un diálogo.",
+        null,
+        "Los adornos visuales no prueban que se pueda llegar a cada control y activarlo.",
+        "El número de peticiones describe actividad de red y no permite comprobar el orden de tabulación."
+      ]
     },
     {
       "id": "TOL-TIC-T26-009",
@@ -125,7 +173,13 @@
       "correcta": 0,
       "justificacion": "CLS trata de la inestabilidad visual; reservar espacio ataca este origen.",
       "referencia": "https://web.dev/articles/vitals",
-      "trampa": "CLS mide cambios visuales, no la demora del clic."
+      "trampa": "CLS mide cambios visuales, no la demora del clic.",
+      "explicacionesOpciones": [
+        null,
+        "INP mide la respuesta de la página a las interacciones. Aquí los botones se desplazan durante la carga.",
+        "LCP mide cuándo se muestra el contenido principal de mayor tamaño, aunque después se mueva.",
+        "La respuesta de red puede ser satisfactoria incluso cuando el diseño salta al aparecer las imágenes."
+      ]
     },
     {
       "id": "TOL-TIC-T26-010",
@@ -139,7 +193,13 @@
       "correcta": 3,
       "justificacion": "INP mide la latencia observada de las interacciones; el bloqueo puede retrasar la actualización de la interfaz.",
       "referencia": "https://web.dev/articles/vitals",
-      "trampa": "INP no mide la posición de los elementos."
+      "trampa": "INP no mide la posición de los elementos.",
+      "explicacionesOpciones": [
+        "CLS refleja desplazamientos visuales inesperados. Un clic puede tardar en responder sin mover ningún elemento.",
+        "Un documento pequeño puede ejecutar una tarea larga que retrase el siguiente repintado.",
+        "La anchura afecta al área disponible para pulsar, pero no indica cuánto tarda en verse la respuesta.",
+        null
+      ]
     },
     {
       "id": "TOL-TIC-T26-011",
@@ -153,7 +213,13 @@
       "correcta": 2,
       "justificacion": "La consulta de soporte añade mejoras; no reemplaza el funcionamiento básico.",
       "referencia": "https://www.w3.org/TR/css-conditional-3/",
-      "trampa": "Una mejora opcional no debe ser requisito para reservar."
+      "trampa": "Una mejora opcional no debe ser requisito para reservar.",
+      "explicacionesOpciones": [
+        "La marca no permite saber qué funciones admite una versión concreta del navegador.",
+        "Un aviso no permite completar el trámite a quien carece de la mejora visual.",
+        null,
+        "Se puede mantener un diseño básico para todos y condicionar únicamente las reglas nuevas."
+      ]
     },
     {
       "id": "TOL-TIC-T26-012",
@@ -167,7 +233,13 @@
       "correcta": 1,
       "justificacion": "Baseline informa de disponibilidad; el funcionamiento del flujo en el entorno objetivo se comprueba.",
       "referencia": "https://web.dev/baseline",
-      "trampa": "Disponibilidad no es certificación del flujo."
+      "trampa": "Disponibilidad no es certificación del flujo.",
+      "explicacionesOpciones": [
+        "Baseline resume la disponibilidad en un conjunto de navegadores. Puede haber versiones antiguas fuera de esa cobertura.",
+        null,
+        "El entorno del autor puede diferir en motor, versión o dispositivo de los que usa la ciudadanía.",
+        "Si el diseño básico ya funciona, añadir un reemplazo en JavaScript puede introducir una dependencia innecesaria."
+      ]
     }
   ]
 }

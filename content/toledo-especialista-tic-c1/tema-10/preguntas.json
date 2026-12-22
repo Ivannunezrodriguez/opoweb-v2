@@ -1,0 +1,245 @@
+{
+  "tema": 10,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T10-001",
+      "enunciado": "¿Qué diferencia caracteriza una sede electrónica frente a un portal informativo?",
+      "opciones": [
+        "Titularidad pública y responsabilidad sobre integridad, veracidad y actualización de información y servicios",
+        "Solo un diseño con imagen institucional",
+        "Cualquier web con noticias sobre el municipio",
+        "Es exclusivamente un registro de entrada"
+      ],
+      "correcta": 0,
+      "justificacion": "Art. 38 LRJSP define titularidad y responsabilidad de sede.",
+      "trampa": "Una sede no es cualquier portal.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a38",
+      "explicacionesOpciones": [
+        null,
+        "El diseño no acredita titularidad ni responsabilidad.",
+        "La información de terceros no constituye sede.",
+        "Registro es un servicio posible, no toda la sede."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T10-002",
+      "enunciado": "¿Qué debe acreditar el recibo automático de registro electrónico?",
+      "opciones": [
+        "La resolución de fondo de la solicitud",
+        "Copia autenticada, fecha y hora, número de entrada y recepción de documentos acompañantes con integridad/no repudio",
+        "Aceptación de todas las pretensiones",
+        "Únicamente la IP del interesado"
+      ],
+      "correcta": 1,
+      "justificacion": "Art. 16.3 establece estos elementos; acredita presentación, no autorización.",
+      "trampa": "No confundir justificante con resolución.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16",
+      "explicacionesOpciones": [
+        "Registrar no implica resolver.",
+        null,
+        "La presentación no supone estimación.",
+        "La IP no sustituye los datos y documentos acreditativos."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T10-003",
+      "enunciado": "Con carácter general, ¿qué ocurre con un documento presentado en día inhábil por registro electrónico a efectos de plazo en días hábiles del interesado?",
+      "opciones": [
+        "Se rechaza siempre por el sistema",
+        "Se considera presentado al cierre del último hábil anterior",
+        "Se entiende presentado en la primera hora del primer hábil siguiente, salvo norma que permita recepción en inhábil",
+        "Se asigna fecha aleatoria al tramitarlo"
+      ],
+      "correcta": 2,
+      "justificacion": "Art. 31.2.b regula ese cómputo, aunque el registro admita 24/7.",
+      "trampa": "Disponibilidad 24/7 no convierte todos los días en hábiles.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a31",
+      "explicacionesOpciones": [
+        "El registro permite presentación todos los días.",
+        "No retrotrae al anterior día hábil.",
+        null,
+        "La fecha no se determina arbitrariamente al gestionar."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T10-004",
+      "enunciado": "¿Cuándo se considera practicada una notificación mediante comparecencia electrónica?",
+      "opciones": [
+        "Cuando se envía el aviso por correo",
+        "Cuando se redacta el borrador",
+        "Cuando el funcionario imprime el documento",
+        "Al acceder el interesado o representante identificado al contenido"
+      ],
+      "correcta": 3,
+      "justificacion": "Art. 43.1–2 diferencia puesta a disposición, aviso y acceso.",
+      "trampa": "Aviso no constituye notificación por sí solo.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43",
+      "explicacionesOpciones": [
+        "El aviso informa de puesta a disposición.",
+        "Redactar no equivale a notificar.",
+        "Imprimir no acredita acceso del interesado.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T10-005",
+      "enunciado": "¿Qué elemento requiere ordinariamente el documento administrativo electrónico válido, además de información identificable?",
+      "opciones": [
+        "Referencia temporal, metadatos mínimos y firma aplicable",
+        "Una captura de pantalla del registro",
+        "Siempre firma manuscrita escaneada",
+        "Eliminar el identificador de documento"
+      ],
+      "correcta": 0,
+      "justificacion": "Art. 26.2 exige datos identificativos, referencia temporal, metadatos y firmas aplicables; art. 26.3 excepciones.",
+      "trampa": "No toda imagen electrónica es documento administrativo válido.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a26",
+      "explicacionesOpciones": [
+        null,
+        "Una captura no acredita por sí sola el conjunto legal.",
+        "La firma manuscrita escaneada no es requisito universal.",
+        "Precisamente debe identificarse individualmente."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T10-006",
+      "enunciado": "¿Qué caracteriza una copia auténtica administrativa?",
+      "opciones": [
+        "Cualquier fotocopia que se suba a la sede",
+        "Copia realizada por órgano competente con identidad del órgano y contenido garantizados",
+        "Una foto sin comprobación del original",
+        "Solo una copia compulsada en papel sin metadatos"
+      ],
+      "correcta": 1,
+      "justificacion": "Art. 27 reconoce copia auténtica con identidad y contenido garantizados.",
+      "trampa": "No confundir digitalización y autenticidad.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a27",
+      "explicacionesOpciones": [
+        "Una imagen por sí sola no acredita esos requisitos.",
+        null,
+        "No comprobar original y competencia compromete autenticidad.",
+        "La copia auténtica puede ser electrónica."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T10-007",
+      "enunciado": "¿Para qué sirve autenticar el índice del expediente electrónico remitido?",
+      "opciones": [
+        "Para convertir los documentos en uno sin identificadores",
+        "Para permitir sustituir documentos sin trazabilidad",
+        "Para garantizar integridad e inmutabilidad desde firma, y recuperación",
+        "Para excluir la resolución adoptada"
+      ],
+      "correcta": 2,
+      "justificacion": "Art. 70.3 vincula autenticación del índice a integridad e inmutabilidad.",
+      "trampa": "Un índice no es un simple listado editable tras firma.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a70",
+      "explicacionesOpciones": [
+        "No elimina identificadores de los documentos.",
+        "La sustitución no trazada rompe integridad.",
+        null,
+        "El expediente incluye copia electrónica certificada de resolución."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T10-008",
+      "enunciado": "¿Qué obligación establece art. 17 sobre procedimientos finalizados?",
+      "opciones": [
+        "Eliminar automáticamente expediente al concluir",
+        "Mantener únicamente las copias impresas",
+        "Conservar solo metadatos sin documento",
+        "Mantener archivo electrónico único, garantizando autenticidad, integridad, conservación y consulta"
+      ],
+      "correcta": 3,
+      "justificacion": "El archivo electrónico preserva documentos según normativa y acceso autorizado.",
+      "trampa": "Cerrar expediente no equivale a eliminarlo.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a17",
+      "explicacionesOpciones": [
+        "La eliminación necesita reglas archivísticas aplicables.",
+        "Papel no es la solución ordinaria de archivo electrónico.",
+        "El archivo debe permitir consulta del documento.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T10-009",
+      "enunciado": "¿Qué distingue la actuación administrativa automatizada?",
+      "opciones": [
+        "Acto realizado íntegramente por medios electrónicos sin intervención directa de empleado público en cada acto",
+        "Tramitar un expediente en ordenador con firma manual de empleado",
+        "Usar hoja de cálculo para preparar una resolución que firma un empleado",
+        "Enviar un aviso de correo electrónico redactado por un funcionario"
+      ],
+      "correcta": 0,
+      "justificacion": "Art. 41: actuación íntegramente electrónica sin intervención directa de empleado público.",
+      "trampa": "Digitalización o ayuda informática no equivalen a automatización jurídica.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a41",
+      "explicacionesOpciones": [
+        null,
+        "La firma individual por empleado supone intervención directa.",
+        "Calcular una propuesta no convierte la resolución en automatizada.",
+        "Un correo manual no es el supuesto legal de actuación automatizada."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T10-010",
+      "enunciado": "Antes de implantar actuación automatizada, ¿qué debe establecer la Administración?",
+      "opciones": [
+        "Solo el nombre comercial de software",
+        "Órgano u órganos competentes en especificación, programación, mantenimiento, supervisión y control de calidad, y el responsable a efectos de impugnación",
+        "Solo el proveedor de alojamiento",
+        "La supresión de vías de recurso"
+      ],
+      "correcta": 1,
+      "justificacion": "Art. 41.2 exige competencia previa y órgano responsable de impugnación.",
+      "trampa": "La decisión automatizada debe mantener responsabilidades públicas.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a41",
+      "explicacionesOpciones": [
+        "La marca no establece competencia ni responsabilidad.",
+        null,
+        "El proveedor no sustituye al órgano competente.",
+        "Automatizar no elimina recursos."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T10-011",
+      "enunciado": "¿Qué sistemas de firma permite art. 42 para actuación administrativa automatizada cuando se determinen los supuestos?",
+      "opciones": [
+        "Contraseña de cualquier empleado como única firma",
+        "Captura de pantalla de la aplicación",
+        "Sello electrónico de Administración/órgano o código seguro de verificación con comprobación en sede",
+        "Únicamente rúbrica manuscrita de cada resolución"
+      ],
+      "correcta": 2,
+      "justificacion": "Art. 42 prevé sello electrónico basado en certificado reconocido/cualificado o CSV verificable en sede.",
+      "trampa": "No confundir sello/CSV con contraseña de acceso.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a42",
+      "explicacionesOpciones": [
+        "Una contraseña no es el sistema de firma del art. 42.",
+        "Captura no permite comprobar firma e integridad.",
+        null,
+        "La firma manuscrita individual no corresponde a automatización descrita."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T10-012",
+      "enunciado": "¿Qué principio debe respetar el intercambio de datos entre administraciones por medios electrónicos?",
+      "opciones": [
+        "Intercambio irrestricto de todas las bases de datos",
+        "Obligar al ciudadano a presentar siempre documentos ya obrantes",
+        "Publicar los datos individuales intercambiados",
+        "Condiciones y garantías de acceso, seguridad, protección de datos e interoperabilidad, limitando a información necesaria"
+      ],
+      "correcta": 3,
+      "justificacion": "Art. 155 y LPAC 28 regulan acceso/intercambio con garantías, no libre cesión universal.",
+      "trampa": "La interoperabilidad no elimina licitud, finalidad o minimización.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a155",
+      "explicacionesOpciones": [
+        "El intercambio no autoriza acceso irrestricto.",
+        "La ley limita solicitudes de documentos ya en poder de Administraciones.",
+        "Publicar datos individuales no es requisito del intercambio.",
+        null
+      ]
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "tema": 12,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T12-001",
+      "enunciado": "¿Qué norma regula el ENI?",
+      "opciones": [
+        "Real Decreto 4/2010",
+        "Real Decreto 311/2022",
+        "Ley 53/1984",
+        "Real Decreto 488/1997"
+      ],
+      "correcta": 0,
+      "justificacion": "El RD 4/2010 contiene el marco ENI y sus modificaciones.",
+      "trampa": "No confundir ENI y ENS.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331",
+      "explicacionesOpciones": [
+        null,
+        "RD 311/2022 regula ENS.",
+        "Ley 53/1984 es incompatibilidades.",
+        "RD 488/1997 regula puestos con pantallas."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T12-002",
+      "enunciado": "¿Cuál es un principio específico ENI recogido en sus artículos 4–7?",
+      "opciones": [
+        "Interoperabilidad solo después de finalizar expediente",
+        "Interoperabilidad como cualidad integral a lo largo del ciclo de vida",
+        "Intercambio exclusivamente mediante un proveedor determinado",
+        "Formatos propietarios exclusivos en todo caso"
+      ],
+      "correcta": 1,
+      "justificacion": "ENI exige integrar interoperabilidad desde concepción hasta conservación y acceso.",
+      "trampa": "No dejar interoperabilidad para el final del proyecto.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331",
+      "explicacionesOpciones": [
+        "La interoperabilidad empieza en planificación y diseño.",
+        null,
+        "No depende de un proveedor único.",
+        "La norma favorece estándares abiertos."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T12-003",
+      "enunciado": "Dos administraciones definen roles, competencias y acuerdos de prestación de servicios compartidos. ¿Qué dimensión predomina?",
+      "opciones": [
+        "Temporal",
+        "Semántica únicamente",
+        "Organizativa",
+        "Solo confidencialidad"
+      ],
+      "correcta": 2,
+      "justificacion": "Interoperabilidad organizativa articula servicios, responsabilidades, acuerdos y coordinación.",
+      "trampa": "Distingue quién hace qué del significado del dato.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331",
+      "explicacionesOpciones": [
+        "Temporal trata conservación/acceso a lo largo del tiempo.",
+        "Semántica aborda significado/modelos de datos.",
+        null,
+        "Confidencialidad es dimensión de seguridad ENS."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T12-004",
+      "enunciado": "Dos plataformas deben interpretar de igual forma el campo estadoExpediente. ¿Qué dimensión se aborda principalmente?",
+      "opciones": [
+        "Organizativa exclusivamente",
+        "Temporal exclusivamente",
+        "Disponibilidad como dimensión ENS",
+        "Semántica"
+      ],
+      "correcta": 3,
+      "justificacion": "Interoperabilidad semántica permite comprender significado y estructura de datos compartidos.",
+      "trampa": "Conectividad no garantiza comprensión común.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331",
+      "explicacionesOpciones": [
+        "Los acuerdos organizativos no definen por sí solos significado.",
+        "Temporal preserva comprensión y acceso en el tiempo.",
+        "Disponibilidad no resuelve divergencia semántica.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T12-005",
+      "enunciado": "¿Qué aborda la interoperabilidad técnica?",
+      "opciones": [
+        "Estándares, formatos, servicios y protocolos que permiten interconexión",
+        "Solo aprobación de reglamentos",
+        "Solo el significado de un dato sin mecanismos de intercambio",
+        "Sustituir el ENS por una conexión segura"
+      ],
+      "correcta": 0,
+      "justificacion": "La dimensión técnica permite intercambio mediante interfaces y estándares.",
+      "trampa": "Técnica, semántica, organizativa y temporal son complementarias.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331",
+      "explicacionesOpciones": [
+        null,
+        "Reglamento no garantiza compatibilidad técnica.",
+        "El significado es ámbito semántico.",
+        "Interoperabilidad no reemplaza seguridad."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T12-006",
+      "enunciado": "¿Cuál es el objetivo de la dimensión temporal de interoperabilidad?",
+      "opciones": [
+        "Eliminar automáticamente todo expediente al cabo de un año",
+        "Garantizar acceso y comprensión a lo largo del tiempo, preservando integridad y capacidad de consulta",
+        "Usar un formato distinto en cada puesto",
+        "Impedir toda migración de formato"
+      ],
+      "correcta": 1,
+      "justificacion": "Art. 6 y normas de conservación buscan mantener acceso y verificabilidad futura.",
+      "trampa": "La conservación no es solo disponer de una copia.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331",
+      "explicacionesOpciones": [
+        "Eliminar exige política y normativa de conservación.",
+        null,
+        "Formatos heterogéneos sin plan dificultan acceso futuro.",
+        "Migración controlada puede resultar necesaria por obsolescencia."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T12-007",
+      "enunciado": "¿Qué regla establece art. 11 sobre estándares?",
+      "opciones": [
+        "Utilizar exclusivamente un estándar privado siempre",
+        "No admitir estándares abiertos salvo emergencia",
+        "Usar estándares abiertos y, complementariamente si procede, de uso generalizado; exclusividad no abierta solo en supuesto limitado",
+        "Cada oficina puede exigir cualquier formato sin alternativa"
+      ],
+      "correcta": 2,
+      "justificacion": "El art. 11 busca independencia tecnológica; cuando exista alternativa abierta funcional debe ofrecerse.",
+      "trampa": "No confundir complemento generalizado y exclusividad.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331",
+      "explicacionesOpciones": [
+        "La exclusividad no abierta está limitada.",
+        "Los estándares abiertos son regla, no excepción.",
+        null,
+        "La elección debe respetar neutralidad e interoperabilidad."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T12-008",
+      "enunciado": "¿Qué aporta la NTI de Catálogo de estándares?",
+      "opciones": [
+        "Autorizar automáticamente cualquier formato de archivo",
+        "Decidir quién tiene competencia municipal",
+        "Asignar categoría ENS al sistema",
+        "Relacionar estándares, criterios de selección y estados del ciclo de vida (admitido/en abandono)"
+      ],
+      "correcta": 3,
+      "justificacion": "El catálogo concreta el art. 11 y organiza estándares aplicables con sus estados.",
+      "trampa": "No confundir catálogo con inventario de activos.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-13501",
+      "explicacionesOpciones": [
+        "No autoriza cualquier extensión imaginable.",
+        "No atribuye competencia administrativa.",
+        "La categoría ENS se determina por impacto en dimensiones.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T12-009",
+      "enunciado": "¿Qué elementos componen un documento electrónico a efectos de la NTI?",
+      "opciones": [
+        "Contenido, firma electrónica que corresponda y metadatos",
+        "Solo nombre y extensión del archivo",
+        "Una captura de pantalla sin metadatos",
+        "Únicamente su hash sin contenido"
+      ],
+      "correcta": 0,
+      "justificacion": "NTI documento identifica contenido, firma y metadatos, aplicados conforme a normativa.",
+      "trampa": "Un fichero aislado no garantiza estructura documental.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-13169",
+      "explicacionesOpciones": [
+        null,
+        "Nombre/extensión no son conjunto suficiente.",
+        "La captura no acredita documentación y metadatos legales.",
+        "La huella es evidencia de integridad, no sustituye al contenido."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T12-010",
+      "enunciado": "¿Qué información incluye el índice electrónico según la NTI de expediente para cada documento?",
+      "opciones": [
+        "Solo su título libre",
+        "Identificador, huella digital y función resumen utilizada, con otros campos según norma",
+        "La contraseña del funcionario",
+        "Únicamente un enlace externo modificable"
+      ],
+      "correcta": 1,
+      "justificacion": "La NTI recoge identificador, huella y función resumen; fecha incorporación/orden opcionales según texto.",
+      "trampa": "No confundir índice autenticado con lista manual.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-13170",
+      "explicacionesOpciones": [
+        "El título solo no asegura identificación e integridad.",
+        null,
+        "No deben incluirse contraseñas.",
+        "El enlace variable no sustituye identificación y huella verificable."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T12-011",
+      "enunciado": "¿Qué contempla una política de gestión de documentos electrónicos?",
+      "opciones": [
+        "Solo compra de discos",
+        "Borrar toda documentación después de la resolución",
+        "Responsabilidades, procesos, controles, metadatos, conservación y acceso",
+        "Únicamente uso de una aplicación de nube concreta"
+      ],
+      "correcta": 2,
+      "justificacion": "La NTI de política de gestión establece procesos y responsabilidades de ciclo documental.",
+      "trampa": "La política no es una configuración técnica aislada.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-10048",
+      "explicacionesOpciones": [
+        "El almacenamiento es un componente, no toda la política.",
+        "La eliminación se rige por valoración y reglas de disposición.",
+        null,
+        "No exige un proveedor específico."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T12-012",
+      "enunciado": "Ante obsolescencia de un formato conservado, ¿qué contempla el ENI?",
+      "opciones": [
+        "Cambiar extensión manualmente sin verificar archivo",
+        "Destruir los originales sin evaluación",
+        "Publicar el expediente íntegro para conservarlo",
+        "Copiado auténtico con cambio de formato, etiquetado y migración/conversión normalizada cuando proceda"
+      ],
+      "correcta": 3,
+      "justificacion": "Art. 23 prevé procedimientos normalizados y preservación de integridad, firma y metadatos.",
+      "trampa": "Conversión no equivale a renombrar extensión.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331",
+      "explicacionesOpciones": [
+        "Renombrar no transforma formato ni garantiza integridad.",
+        "Eliminar requiere política y normativa archivística.",
+        "Conservación no obliga a difusión pública.",
+        null
+      ]
+    }
+  ]
+}

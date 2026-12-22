@@ -1,0 +1,245 @@
+{
+  "tema": 5,
+  "preguntas": [
+    {
+      "id": "TOL-TIC-T05-001",
+      "enunciado": "Una persona que promueve un procedimiento como titular de un interés legítimo individual, ¿es interesada a efectos de LPAC?",
+      "opciones": [
+        "Sí, aunque no sea titular de un derecho subjetivo",
+        "No, solo si tiene un derecho subjetivo",
+        "No, salvo si es funcionaria",
+        "Sí, solo después de agotar recursos"
+      ],
+      "correcta": 0,
+      "justificacion": "El art. 4 incluye quienes promueven el procedimiento como titulares de derechos o intereses legítimos.",
+      "trampa": "Interés legítimo y derecho subjetivo no son equivalentes.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a4",
+      "explicacionesOpciones": [
+        null,
+        "La titularidad de un interés legítimo es suficiente en este supuesto.",
+        "La condición funcionarial no es requisito.",
+        "La condición se adquiere en el marco del procedimiento, no tras recurrir."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T05-002",
+      "enunciado": "¿Cuándo se presume la representación en la tramitación de un expediente?",
+      "opciones": [
+        "Siempre y para cualquier solicitud",
+        "En actos y gestiones de mero trámite",
+        "Solo al interponer un recurso",
+        "Siempre al renunciar a derechos"
+      ],
+      "correcta": 1,
+      "justificacion": "Art. 5.3: en mero trámite se presume; para solicitudes, recursos, desistimiento o renuncia debe acreditarse.",
+      "trampa": "Distínguelo de los actos que requieren acreditación.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a5",
+      "explicacionesOpciones": [
+        "No se presume para toda solicitud.",
+        null,
+        "Interponer recursos exige acreditación.",
+        "Renunciar a derechos exige acreditación."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T05-003",
+      "enunciado": "¿Para qué actuaciones puede exigir obligatoriamente firma la Administración según el art. 11.2?",
+      "opciones": [
+        "Para leer cualquier pantalla pública",
+        "Para comprobar el calendario de festivos",
+        "Para presentar solicitudes, declaraciones/comunicaciones, recursos, desistimientos o renuncias",
+        "Para recibir cualquier aviso de correo electrónico"
+      ],
+      "correcta": 2,
+      "justificacion": "La identificación basta en general; la firma es obligatoria para los actos enumerados.",
+      "trampa": "No confundas identificación con firma.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a11",
+      "explicacionesOpciones": [
+        "Leer información pública no exige firma.",
+        "Consultar un calendario no es un acto de los enumerados.",
+        null,
+        "Recibir un aviso no es firmar un trámite."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T05-004",
+      "enunciado": "¿Quién debe relacionarse electrónicamente para los trámites de un procedimiento en todo caso según art. 14.2?",
+      "opciones": [
+        "Toda persona física sin excepción",
+        "Todos los menores de edad",
+        "Cualquier visitante de la web municipal",
+        "Una sociedad con personalidad jurídica"
+      ],
+      "correcta": 3,
+      "justificacion": "El art. 14.2 incluye personas jurídicas; las físicas en general eligen salvo obligación específica.",
+      "trampa": "Distingue sujeto obligado de usuario del portal.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14",
+      "explicacionesOpciones": [
+        "Las personas físicas normalmente pueden elegir.",
+        "La edad no establece obligación universal electrónica.",
+        "Visitar la web no supone esa obligación.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T05-005",
+      "enunciado": "Después de presentar un documento en el registro electrónico, ¿qué debe generarse automáticamente?",
+      "opciones": [
+        "Recibo con copia autenticada, fecha y hora y número de entrada; constancia de otros documentos aportados",
+        "Solo aviso informal sin referencia",
+        "Resolución favorable del expediente",
+        "Autorización para cualquier trámite posterior"
+      ],
+      "correcta": 0,
+      "justificacion": "Art. 16.3: recibo automático que acredita la presentación e integridad de documentos acompañantes.",
+      "trampa": "Registro no equivale a aprobación.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16",
+      "explicacionesOpciones": [
+        null,
+        "El aviso informal no cumple los requisitos.",
+        "Registrar no resuelve el fondo del expediente.",
+        "El recibo no confiere derechos materiales ilimitados."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T05-006",
+      "enunciado": "Un plazo expresado en días sin indicación de naturales, ¿cómo se computa en regla general?",
+      "opciones": [
+        "Se cuentan todos los días incluidos domingos",
+        "Días hábiles, excluidos sábados, domingos y festivos",
+        "Se cuentan solo lunes y martes",
+        "Días naturales salvo sábados"
+      ],
+      "correcta": 1,
+      "justificacion": "Art. 30.2: regla de días hábiles salvo que ley o Derecho UE establezca otro cómputo.",
+      "trampa": "No confundir con los diez días naturales de la notificación electrónica.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30",
+      "explicacionesOpciones": [
+        "Los domingos son inhábiles.",
+        null,
+        "No se limita a esos dos días.",
+        "También se excluyen domingos y festivos en el cómputo hábil."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T05-007",
+      "enunciado": "Una persona jurídica presenta presencialmente la solicitud. Se requiere subsanación electrónica. ¿Qué fecha cuenta como presentación?",
+      "opciones": [
+        "Fecha en que preparó el documento",
+        "La primera entrega en papel necesariamente",
+        "Fecha de realización de la subsanación electrónica",
+        "La fecha de la resolución de admisión"
+      ],
+      "correcta": 2,
+      "justificacion": "Art. 68.4 establece la fecha de subsanación para los obligados electrónicos.",
+      "trampa": "Diferencia de la subsanación general de defectos documentales.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68",
+      "explicacionesOpciones": [
+        "La preparación no acredita presentación.",
+        "No rige automáticamente la fecha presencial.",
+        null,
+        "La admisión posterior no determina la fecha de presentación."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T05-008",
+      "enunciado": "¿Qué forma debe tener el expediente administrativo?",
+      "opciones": [
+        "Siempre un conjunto de papeles sin índice",
+        "Solo las notas privadas del personal instructor",
+        "Únicamente la resolución final sin antecedentes",
+        "Formato electrónico con agregación ordenada de documentos y actuaciones, e índice numerado al remitirse"
+      ],
+      "correcta": 3,
+      "justificacion": "Art. 70 describe expediente electrónico, ordenado y con índice autenticado en remisión.",
+      "trampa": "La documentación auxiliar no se incorpora automáticamente.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a70",
+      "explicacionesOpciones": [
+        "La regla es expediente electrónico ordenado.",
+        "Las notas y borradores auxiliares están excluidos, con excepciones legales.",
+        "Se incorporan antecedentes y actuaciones que fundamentan la resolución.",
+        null
+      ]
+    },
+    {
+      "id": "TOL-TIC-T05-009",
+      "enunciado": "¿Cuánto dura, en régimen ordinario, el trámite de audiencia tras la instrucción y antes de propuesta de resolución?",
+      "opciones": [
+        "Entre diez y quince días",
+        "Dos horas",
+        "Treinta días naturales siempre",
+        "Cinco meses"
+      ],
+      "correcta": 0,
+      "justificacion": "El art. 82.2 fija un plazo no inferior a diez ni superior a quince días.",
+      "trampa": "No confundas audiencia ordinaria con alegaciones iniciales.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a82",
+      "explicacionesOpciones": [
+        null,
+        "Dos horas no es el plazo legal.",
+        "Treinta días corresponde a otros trámites.",
+        "Cinco meses no es el plazo de audiencia."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T05-010",
+      "enunciado": "¿En qué plazo debe resolverse el procedimiento simplificado salvo que reste menos para el ordinario?",
+      "opciones": [
+        "Diez días naturales desde solicitud",
+        "Treinta días desde el siguiente a la notificación del acuerdo de simplificación",
+        "Tres meses adicionales desde que concluye instrucción",
+        "Seis meses desde presentación de alegaciones"
+      ],
+      "correcta": 1,
+      "justificacion": "El art. 96.6 fija treinta días desde el siguiente a la notificación del acuerdo.",
+      "trampa": "El inicio de cómputo no es siempre la solicitud inicial.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a96",
+      "explicacionesOpciones": [
+        "Diez días naturales no es la regla del art. 96.",
+        null,
+        "La simplificación no añade tres meses.",
+        "Seis meses no es la duración general del simplificado."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T05-011",
+      "enunciado": "El acto no pone fin a la vía administrativa y es recurrible en vía administrativa ordinaria. ¿Qué recurso corresponde?",
+      "opciones": [
+        "Reposición potestativa",
+        "Recurso extraordinario de revisión en todo caso",
+        "Alzada ante el superior jerárquico del órgano que dictó el acto",
+        "Solo requerimiento entre Administraciones"
+      ],
+      "correcta": 2,
+      "justificacion": "Art. 121: alzada contra actos y resoluciones del 112.1 que no ponen fin a la vía administrativa.",
+      "trampa": "Reposición se refiere a actos que sí agotan vía.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a121",
+      "explicacionesOpciones": [
+        "Reposición potestativa es cuando el acto agota vía administrativa.",
+        "El extraordinario se reserva para motivos tasados frente a actos firmes.",
+        null,
+        "El requerimiento entre Administraciones no sustituye al recurso ordinario."
+      ]
+    },
+    {
+      "id": "TOL-TIC-T05-012",
+      "enunciado": "¿Qué puede hacer la Administración ante un error material, de hecho o aritmético en sus actos?",
+      "opciones": [
+        "Solo pedir al juzgado que lo rectifique",
+        "Rectificarlo exclusivamente dentro de diez días",
+        "Revocar cualquier acto favorable libremente",
+        "Rectificarlo en cualquier momento, de oficio o a instancia del interesado"
+      ],
+      "correcta": 3,
+      "justificacion": "Art. 109.2 prevé la rectificación de errores materiales, de hecho o aritméticos.",
+      "trampa": "Rectificación no es revisión de fondo ni revocación indiscriminada.",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a109",
+      "explicacionesOpciones": [
+        "No necesita siempre intervención judicial.",
+        "No se limita a diez días.",
+        "La regla no autoriza revocar actos favorables sin procedimiento.",
+        null
+      ]
+    }
+  ]
+}

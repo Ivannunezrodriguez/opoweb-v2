@@ -1,5 +1,5 @@
 export const consent='opoweb-mail-optin-v1';
-export const allowed=/^opoweb-(?:(?:la-puebla|diputacion|diputacion-auxiliar-c2|uc3m|olias-c2)-practice-progress-v[12]|study-progress:[a-z0-9-]+|(?:test-history|error-bank)-v1:[a-z0-9-]+:tema-[0-9]+)$/;
+export const allowed=/^opoweb-(?:(?:la-puebla|diputacion|diputacion-auxiliar-c2|uc3m|toledo-tic-c1|olias-c2)-practice-progress-v[12]|study-progress:[a-z0-9-]+|(?:test-history|error-bank)-v1:[a-z0-9-]+:tema-[0-9]+)$/;
 export const same=(a,b)=>JSON.stringify(a,sort)===JSON.stringify(b,sort);
 function sort(_,v){
   return v && typeof v==='object' && !Array.isArray(v)
