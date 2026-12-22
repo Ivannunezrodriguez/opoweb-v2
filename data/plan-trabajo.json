@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "policy": {
     "purpose": "Registro MAESTRO único, editable solo en repositorio privado opoweb-dev. opoweb-v2/data/plan-trabajo.json es copia filtrada y derivada para plan.html, nunca se edita directamente.",
     "states": [
@@ -998,7 +998,11 @@
             "content/toledo-especialista-tic-c1/tema-26/manual.md",
             "content/toledo-especialista-tic-c1/tema-27/manual.md",
             "content/toledo-especialista-tic-c1/tema-28/manual.md",
-            "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/50871435682"
+            "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/50871435682",
+            "content/toledo-especialista-tic-c1/tema-01/manual.md",
+            "content/toledo-especialista-tic-c1/tema-02/manual.md",
+            "content/toledo-especialista-tic-c1/tema-03/manual.md",
+            "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/51041539479"
           ],
           "completedSubsteps": [
             "21/12/2026: extracción del PDF oficial BOP 235, anuncio 5689, CSV 2026.00005689: 40 temas (8 generales/32 específicos). Apertura BOE 19/12, plazo de 20 hábiles; fecha final calculada no oficial.",
@@ -1007,9 +1011,11 @@
             "21/12: T23 integrado con manual por los siete incisos, ficha de 8 tarjetas, 12 preguntas explicadas y supuesto de tramitación con cuatro apartados y rúbrica. Node y Chromium 390/1280 PASS en selector, corrección −1/3, teclado, enlaces y regresión T22. Pendiente exportación ordinaria y Pages.",
             "21/12: T21 integrado y cotejado: arquitectura relacional/NoSQL, concurrencia, disponibilidad, protección, copias, recuperación y administración. Manual, 8 tarjetas, 12 preguntas explicadas y supuesto con RPO/RTO y rúbrica. Node y Chromium 390/1280 PASS en navegación, ficha, corrección −1/3, teclado y regresión T22/T23. Pendiente exportación ordinaria y Pages.",
             "21/12: T24 integrado con manual, 8 tarjetas, 12 preguntas explicadas y supuesto de priorización de solicitudes con rúbrica. Fuentes técnicas Python/Microsoft cotejadas; T21 y T23 JCCM Informática tienen solape parcial sin material equivalente terminado, sin copiar ni ampliar alcance JCCM. Node, Python para fórmula/desempate/validación y Chromium 390/1280 PASS. Pendiente publicación.",
-            "21/12: T21–T28 desplegados en Pages 50871435682, versión 9136b170. Comprobados 8 manuales, 8 fichas (64 tarjetas), 8 bancos (96 preguntas) y 8 supuestos en la versión publicada. Pendiente comprobar uso en navegador público y cierre por tema."
+            "21/12: T21–T28 desplegados en Pages 50871435682, versión 9136b170. Comprobados 8 manuales, 8 fichas (64 tarjetas), 8 bancos (96 preguntas) y 8 supuestos en la versión publicada. Pendiente comprobar uso en navegador público y cierre por tema.",
+            "22/12: T21–40 publicados, site 7e15125, 240 preguntas, 160 tarjetas, 20 supuestos. HTTPS paridad SHA256 54/54 recursos; copia de site Chromium 390/1280 PASS en 24 recorridos T29–40. T25–28 pendientes 48 explicaciones por alternativa; no acredita prueba Chromium directa contra Pages ni cierre de la convocatoria.",
+            "22/12: lote T1–3 de parte general, reutiliza tronco constitucional y local de La Puebla, amplía título VIII CE, competencias y servicios LRBRL actualizada, título X Toledo y organigrama fechado (STC 103/2013 frente a regla local histórica). 24 tarjetas, 36 preguntas con 108 explicaciones de distractores; validadores Node T1–3 y Chromium 390/1280 PASS en copia local. Pendiente exportación ordinaria y Pages; no certificación jurídica integral de ROGAA."
           ],
-          "nextAction": "Continuar T29 (CI/CD) y T30–32 por orden, sin rehacer T21–28. Control de publicación: comprobar ficha TIC, navegación y corrección en Pages, tarjeta Radar y privacidad. Registrar solo cierres acreditados."
+          "nextAction": "T4–8: reutilizar tronco común y cerrar solo carencias de actos/procedimiento, empleo público, igualdad y PRL. T9–20: siguiente bloque técnico. Verificar publicación de T1–3 y completar T25–28 por reservas. No rehacer T21–40. Cerrar solo si se acreditan criterios completos."
         }
       ]
     },
@@ -11154,6 +11160,24 @@
         "content/toledo-especialista-tic-c1/tema-22/preguntas.json"
       ],
       "limit": "Pendiente navegador, publicación y explicaciones específicas de los demás bancos."
+    },
+    {
+      "id": "LOG-20261222-TIC-T01-T03-Y-PAGES-T29-T40",
+      "at": "2026-12-22",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "T1–3 complemento general: 24 tarjetas/36 preguntas/108 distractores, Node T1–3 y navegador Chromium 390/1280 en copia local, sin duplicar tronco común. Pages 51041539479 site 7e15125: HTTPS paridad 54/54 y navegador sobre copia exacta de site T29–40 24 recorridos PASS.",
+      "evidence": [
+        "data/programa-toledo-especialista-tic-c1-2026.json",
+        "content/toledo-especialista-tic-c1/index.html",
+        "content/toledo-especialista-tic-c1/tema-01/manual.md",
+        "content/toledo-especialista-tic-c1/tema-02/manual.md",
+        "content/toledo-especialista-tic-c1/tema-03/manual.md",
+        "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/51041539479"
+      ],
+      "limit": "T1–3 pendientes publicación ordinaria; no se acredita examen oficial ni consolidación integral del reglamento municipal, E2E directo a Pages ni cierre de tarea. Sin nuevos Actions manuales."
     }
   ],
   "decisions": [
@@ -11592,5 +11616,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-21T18:50:22.000Z"
+  "updatedAtUtc": "2026-12-22T11:57:45.000Z"
 }

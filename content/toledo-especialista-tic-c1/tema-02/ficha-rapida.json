@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+    "label": "BOE · LRBRL consolidada"
+  },
+  "additionalSources": [
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a3",
+      "label": "LRBRL · artículo 3"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a7",
+      "label": "LRBRL · artículo 7"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a11",
+      "label": "LRBRL · artículo 11"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a16",
+      "label": "LRBRL · artículo 16"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a19",
+      "label": "LRBRL · artículo 19"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a20",
+      "label": "LRBRL · artículo 20"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a22",
+      "label": "LRBRL · artículo 22"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a25",
+      "label": "LRBRL · artículo 25"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a26",
+      "label": "LRBRL · artículo 26"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a27",
+      "label": "LRBRL · artículo 27"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-33252",
+      "label": "ROF · RD 2568/1986"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Entidades locales",
+      "fact": "Municipio, provincia e isla son territoriales; comarcas, áreas metropolitanas y mancomunidades también son locales.",
+      "trap": "Entidad local no equivale siempre a territorial.",
+      "articles": "LRBRL 3"
+    },
+    {
+      "title": "Competencias",
+      "fact": "Propias por ley; delegadas bajo acuerdo o disposición y controles.",
+      "trap": "Las distintas requieren 7.4: sostenibilidad y ausencia de duplicidad acreditadas.",
+      "articles": "LRBRL 7"
+    },
+    {
+      "title": "Municipio y padrón",
+      "fact": "Territorio, población, organización; padrón prueba residencia y domicilio.",
+      "trap": "No acredita por sí solo regularidad migratoria ni propiedad.",
+      "articles": "LRBRL 11–18"
+    },
+    {
+      "title": "Órganos comunes",
+      "fact": "Alcalde, tenientes, Pleno y Comisión Especial de Cuentas; Junta necesaria superando 5.000.",
+      "trap": "Título X aplica régimen organizativo especial.",
+      "articles": "LRBRL 19–23"
+    },
+    {
+      "title": "Competencia TIC",
+      "fact": "Participación ciudadana en uso eficiente y sostenible de TIC (ñ); accesibilidad universal (q) vigente desde 23/10/2026.",
+      "trap": "Materia propia no equivale a servicio mínimo.",
+      "articles": "LRBRL 25"
+    },
+    {
+      "title": "Servicios mínimos",
+      "fact": "Todos: agua, alumbrado, residuos, alcantarillado, acceso, pavimento, cementerio y limpieza; >5.000 añade biblioteca, parque y tratamiento.",
+      "trap": "El límite dice superior a, no igual o superior.",
+      "articles": "LRBRL 26.1"
+    },
+    {
+      "title": "Umbrales",
+      "fact": " >20.000 añade protección civil, atención social inmediata, incendios y deporte público; >50.000 transporte urbano y medio ambiente urbano.",
+      "trap": "Coordinación de servicios tasados por Diputación en <20.000.",
+      "articles": "LRBRL 26"
+    },
+    {
+      "title": "Delegaciones",
+      "fact": "Mínimo cinco años, aceptación municipal, financiación suficiente y control del delegante.",
+      "trap": "Sin financiación adecuada la delegación es nula.",
+      "articles": "LRBRL 27"
+    }
+  ]
+}

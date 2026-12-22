@@ -29,30 +29,78 @@ function buildDownload(row) {
     payload:{schemaVersion:1,callId,exportedAt:row.saved_at,progress}};
 }
 
+const callNames = new Map([
+  ['diputacion-toledo-administrativo-c1-2026','Diputación de Toledo · Administrativo C1'],
+  ['diputacion-toledo-auxiliar-c2-2026','Diputación de Toledo · Auxiliar C2'],
+  ['la-puebla-auxiliar-administrativo-2026','La Puebla de Montalbán · Auxiliar'],
+  ['olias-del-rey-auxiliar-edificios-c2-2026','Olías del Rey · Auxiliar de edificios'],
+  ['uc3m-auxiliar-administrativa-c2-2026','UC3M · Auxiliar C2']
+]);
+function describeCopy(row){
+  const k=row.study_key, data=row.progress?.data;
+  if(!data || k===consent)return null;
+  const [,id,theme]=k.split(':');
+  const call=practiceCalls.get(k)||id;
+  const name=callNames.get(call)||call?.replaceAll('-',' ')||'Otros archivos';
+  const topic=theme?.split('-')[1];
+  const count=(n,one,many)=>n+' '+(n===1?one:many);
+  let title='Archivo de estudio';
+  if(k.startsWith('opoweb-error-bank-')){
+    const n=Object.keys(data).filter(x=>/^\d+$/.test(x)&&data[x]).length;
+    if(!n)return null;
+    title='Tema '+topic+' · '+count(n,'pregunta para repasar','preguntas para repasar');
+  }else if(k.startsWith('opoweb-test-history-')&&Array.isArray(data)){
+    if(!data.length)return null;
+    title='Tema '+topic+' · Historial · '+count(data.length,'intento','intentos');
+  }else if(k.startsWith('opoweb-study-progress:')){
+    const n=Object.keys(data).length;
+    if(!n)return null;
+    title='Estudio · '+count(n,'tema registrado','temas registrados');
+  }else if(practiceCalls.has(k)&&Array.isArray(data.attempts)){
+    const legacy=k==='opoweb-la-puebla-practice-progress-v1';
+    title=(legacy?'Práctica anterior':'Práctica')+' · '+count(data.attempts.length,'intento','intentos');
+  }
+  const manual=row.device_id==='00000000-0000-4000-8000-000000000001'?'':' · Copia manual';
+  return {name,title:title+manual};
+}
 function show(rows) {
   list.replaceChildren();
+  const groups=new Map();
+  let total=0;
   for (const row of rows) {
-    const item = document.createElement('li');
-    const data = row.progress.data;
-    const attempts = Array.isArray(data) ? data : data?.attempts;
-    const summary = Array.isArray(attempts) ? ' · ' + attempts.length + ' intentos' : '';
-    item.textContent = row.study_key.replace(/^opoweb-/, '') + summary + ' · ' +
-      new Date(row.saved_at).toLocaleString('es-ES') + ' · ' + row.device_id.slice(0,8) + ' ';
-    const download = document.createElement('button');
-    download.type = 'button';
-    download.className = 'btn secondary';
-    const file = buildDownload(row);
-    download.textContent = file.label;
-    download.onclick = () => {
-      const link = document.createElement('a');
-      link.href = URL.createObjectURL(new Blob([JSON.stringify(file.payload)], {type:'application/json'}));
-      link.download = file.name;
-      link.click();
-      setTimeout(() => URL.revokeObjectURL(link.href), 5000);
-    };
-    item.append(download);
-    list.append(item);
+    const info=describeCopy(row);
+    if(!info)continue;
+    total++;
+    if(!groups.has(info.name))groups.set(info.name,[]);
+    groups.get(info.name).push({row,title:info.title});
   }
+  for(const [name,entries] of groups){
+    const group=document.createElement('li');
+    const heading=document.createElement('strong');
+    heading.textContent=name;
+    const items=document.createElement('ul');
+    group.append(heading,items);
+    list.append(group);
+    for(const {row,title} of entries){
+      const item = document.createElement('li');
+      item.textContent=title+' · '+new Date(row.saved_at).toLocaleString('es-ES',{dateStyle:'short',timeStyle:'short'})+' ';
+      const download = document.createElement('button');
+      download.type = 'button';
+      download.className = 'btn secondary';
+      const file = buildDownload(row);
+      download.textContent = file.label;
+      download.onclick = () => {
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(new Blob([JSON.stringify(file.payload)], {type:'application/json'}));
+        link.download = file.name;
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(link.href), 5000);
+      };
+      item.append(download);
+      items.append(item);
+    }
+  }
+  return total;
 }
 const sessionKey='opoweb-sync-session-v1', ownerKey='opoweb-sync-owner';
 const prefix='opoweb-sync-base:', resetPrefix='opoweb-sync-reset:';
@@ -65,7 +113,8 @@ function report(text,detail=''){
   message.textContent=detail;
 }
 function signedIn(user){
-  uid=user;
+  uid=user?.id;
+  account.querySelector('[data-user-email]').textContent=user?.email || '';
   account.hidden=!uid;
   form.hidden=!!uid;
   if(!uid){list.replaceChildren();mail.checked=false;}
@@ -176,7 +225,7 @@ async function connect(session,gen){
   await rpc(session.access_token,{},{});
   if(gen!==epoch)return;
   localStorage.setItem(ownerKey,id);
-  signedIn(id);
+  signedIn(session.user);
   request(0);
 }
 form.addEventListener('submit',async e=>{
@@ -189,13 +238,16 @@ form.addEventListener('submit',async e=>{
   try{
     const c=await client();
     const {data,error}=await c.signInWithPassword({email,password});
-    if(error)throw {code:error.status};
+    if(error)throw {code:error.status,reason:error.code};
     await connect(data.session,gen);
     form.reset();
   }catch(e){
     if(gen===epoch){
       if(auth)await auth.signOut({scope:'local'}).catch(()=>{});
-      report('No se pudo conectar','Comprueba tu conexión, el correo y la contraseña de la cuenta de estudio.');
+      if(e.reason==='invalid_credentials')report('Datos de acceso incorrectos','Revisa el correo y la contraseña de tu cuenta de estudio.');
+      else if(e.code===429)report('Demasiados intentos','Espera unos minutos antes de volver a entrar.');
+      else if(e.code===403)report('Acceso restringido','Usa la cuenta de estudio autorizada para este perfil.');
+      else report('No se pudo conectar','Comprueba la conexión e inténtalo de nuevo. El progreso local se conserva.');
     }
   }finally{form.querySelector('fieldset').disabled=false;}
 });
@@ -213,9 +265,8 @@ panel.querySelector('[data-list]').onclick=async()=>{
     const {data:{session}}=await auth.getSession();
     const rows=await api('study_backups?select=study_key,device_id,saved_at,progress&order=saved_at.desc&limit=100',session.access_token);
     if(gen!==epoch)return;
-    const copies=rows.filter(r=>r.study_key!==consent&&r.progress.data);
-    show(copies);
-    message.textContent=copies.length?'Últimos archivos disponibles (máximo 100).':'Aún no hay resultados guardados.';
+    const n=show(rows);
+    message.textContent=n?'Copias por convocatoria. Se muestran hasta 100 registros recientes.':'Todavía no hay resultados para mostrar.';
   }catch{message.textContent='No se pudieron consultar las copias.';}
 };
 mail.onchange=async()=>{
@@ -245,7 +296,7 @@ async function resume(){
     if(!localStorage.getItem(sessionKey))return;
     const c=await client(),{data:{session}}=await c.getSession();
     if(session&&session.user.id===localStorage.getItem(ownerKey)&&gen===epoch){
-      signedIn(session.user.id);request(0);
+      signedIn(session.user);request(0);
     }else if(session)await connect(session,gen);
     else report('Inicia sesión para sincronizar');
   }catch{report('Sin conexión','Los resultados siguen en este navegador.');}
