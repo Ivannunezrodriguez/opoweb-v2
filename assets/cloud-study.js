@@ -39,7 +39,19 @@ const callNames = new Map([
 function describeCopy(row){
   const k=row.study_key, data=row.progress?.data;
   if(!data || k===consent)return null;
-  if(k==='opoweb-toledo-tic-c1-practice-progress-v1')return {name:'Ayuntamiento de Toledo · TIC C1',title:'Simulacros T21–40 · Intentos guardados '+(data.attempts?.length||0)};
+  if(k==='opoweb-toledo-tic-c1-practice-progress-v1'){
+    const attempts=data.attempts;
+    if(!Array.isArray(attempts)||!attempts.length)return null;
+    const full=attempts.filter(a=>a?.title==='TIC Toledo · T1–40').length;
+    const partial=attempts.filter(a=>a?.title==='TIC Toledo · T21–40').length;
+    const other=attempts.length-full-partial;
+    const parts=[];
+    if(full)parts.push(full+(full===1?' integral':' integrales'));
+    if(partial)parts.push(partial+(partial===1?' parcial':' parciales'));
+    if(other)parts.push(other+' sin clasificar');
+    const total=attempts.length+(attempts.length===1?' intento':' intentos');
+    return {name:'Ayuntamiento de Toledo · TIC C1',title:'Simulacros TIC · '+total+' ('+parts.join(' / ')+')'};
+  }
   const [,id,theme]=k.split(':');
   const call=practiceCalls.get(k)||id;
   const name=callNames.get(call)||call?.replaceAll('-',' ')||'Otros archivos';

@@ -41,6 +41,19 @@ function init(){
   const get=id=>root.querySelector('[data-'+id+']');
   const dialog=get('dialog'),start=get('start'),form=get('form'),summary=get('summary');
   const scope=get('scope');
+  const pending=get('pending'),header=dialog.querySelector('header');
+  function sizeHeader(){
+    dialog.style.setProperty('--tic-head',(header.offsetHeight+12)+'px');
+  }
+  if(typeof ResizeObserver!=='undefined')new ResizeObserver(sizeHeader).observe(header);
+  pending.onclick=()=>{
+    if(!state||finished)return;
+    const i=state.answers.findIndex(v=>v==null);
+    if(i<0)return;
+    const card=form.querySelectorAll('fieldset')[i];
+    card.querySelector('input').focus({preventScroll:true});
+    card.scrollIntoView({block:'start'});
+  };
   const draft=key+'-draft', duration=3600000;
   let state=null,interval,finished=false;
   const format=n=>n.toFixed(2).replace('.',',');
@@ -88,6 +101,7 @@ function init(){
     const {items,answers}=state;
     const r=score(items,answers);
     get('finish').hidden=true;
+    pending.hidden=true;
     get('time').textContent='Corregido';
     summary.hidden=false;
     summary.replaceChildren();
@@ -106,7 +120,7 @@ function init(){
       add(card,'p',q.justificacion);
       if(q.trampa)add(card,'p','Foco examen · '+q.trampa);
       const details=add(card,'details','');
-      add(details,'summary','Revisar las demás opciones');
+      add(details,'summary','Revisar las demás opciones · '+(i<40?'Pregunta '+(i+1):'Reserva '+(i-39)));
       q.explicacionesOpciones.forEach((v,j)=>{if(j!==q.correcta)add(details,'p',String.fromCharCode(65+j)+' · '+v);});
       if(q.referencia)add(card,'small',q.referencia);
     });
@@ -141,19 +155,21 @@ function init(){
       if(resume()?.id===state.id)localStorage.removeItem(draft);
       history();
     }catch{add(summary,'p','No se ha podido guardar la nota. Conserva el resultado antes de salir.');}
-    dialog.scrollTop=0;summary.focus();
+    dialog.scrollTop=0;summary.focus({preventScroll:true});
   }
   function tick(){
     if(finished||!state)return;
     const left=Math.ceil((state.end-Date.now())/1000);
     if(left<=0){finish();return;}
     get('time').textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');
+    pending.disabled=!state.answers.some(v=>v==null);
     get('count').textContent=state.answers.slice(0,40).filter(v=>v!=null).length+'/40 · R '+state.answers.slice(40).filter(v=>v!=null).length+'/5';
   }
   function render(){
     finished=false;
     summary.hidden=true;summary.replaceChildren();
     get('finish').hidden=false;
+    pending.hidden=false;
     form.replaceChildren();
     state.items.forEach((q,i)=>{
       const card=add(form,'fieldset','');
@@ -169,6 +185,7 @@ function init(){
         };
       });
       const blank=add(card,'button','Dejar en blanco');
+      blank.setAttribute('aria-label','Dejar en blanco '+(i<40?'pregunta '+(i+1):'reserva '+(i-39)));
       blank.type='button';blank.className='btn secondary';
       blank.onclick=()=>{
         if(finished||Date.now()>=state.end){tick();return;}
@@ -176,7 +193,7 @@ function init(){
         state.answers[i]=null;persist();tick();
       };
     });
-    dialog.showModal();dialog.scrollTop=0;
+    dialog.showModal();sizeHeader();dialog.scrollTop=0;
     interval=setInterval(tick,500);tick();
   }
   start.onclick=async()=>{

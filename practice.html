@@ -53,13 +53,18 @@
       <ul></ul>
     </div>
   </details>
-  <script type="module" src="assets/cloud-study.js?v=7"></script>
+  <script type="module" src="assets/cloud-study.js?v=8"></script>
 
   <style>
   #tic-trial{margin:1rem auto;width:min(94%,70rem);padding:1rem}
   #tic-trial .eyebrow{color:var(--muted)}
   #tic-trial [hidden]{display:none}
   #tic-trial dialog{background:var(--bg);color:var(--text);border:0;width:min(100%,52rem);max-width:100%;height:100dvh;max-height:100dvh;padding:0;overscroll-behavior:contain;overflow-wrap:anywhere}
+  #tic-trial dialog{scroll-padding-top:var(--tic-head,9rem)}
+  #tic-trial :focus-visible{outline:3px solid currentColor;outline-offset:3px}
+  #tic-trial label:focus-within{outline:2px solid currentColor}
+  #tic-trial select{max-width:100%}
+  @media(max-height:460px){#tic-trial dialog header{position:static}#tic-trial dialog{scroll-padding-top:0}}
   #tic-trial dialog::backdrop{background:#071225cc}
   #tic-trial header{display:flex;align-items:center;justify-content:space-between;gap:.45rem;flex-wrap:wrap;position:sticky;top:0;background:var(--surface);padding:.6rem;border-bottom:1px solid var(--border);font-variant-numeric:tabular-nums}
   #tic-trial fieldset,#tic-trial [data-summary]{border:1px solid var(--border);background:var(--surface);margin:1.6rem .8rem 1rem;min-width:0;padding:1rem;border-radius:12px}
@@ -80,6 +85,7 @@
         <option value="partial">Parcial · Temas 21–40</option>
       </select>
     </label>
+    <p><a href="content/toledo-especialista-tic-c1/tema-17/supuesto.html">Segundo ejercicio · Dos supuestos escritos en 120 minutos</a></p>
     <p data-distribution></p>
     <p><strong>60 minutos · 40 preguntas + 5 reservas.</strong> Cada error resta un tercio de acierto y los blancos no penalizan. Las reservas se corrigen aparte.</p>
     <details><summary>Cómo se calcula la nota</summary>
@@ -90,14 +96,15 @@
     <button class="btn" type="button" disabled data-start>Empezar simulacro</button>
     <span data-last></span><span data-info role="status"></span>
     <dialog data-dialog aria-label="Simulacro de TIC Toledo">
-      <header><strong data-time></strong><span data-count></span>
+      <header><strong role="timer" aria-label="Tiempo restante" data-time></strong><span data-count></span>
+        <button type="button" class="btn secondary" data-pending>Primera en blanco</button>
         <button class="btn" type="button" data-finish>Entregar</button>
         <button class="btn secondary" type="button" data-exit>Salir</button></header>
       <p data-warning role="status"></p><section data-summary tabindex="-1" hidden></section>
       <div data-form></div>
     </dialog>
   </section>
-  <script type="module" src="assets/tic-trial.mjs?v=2"></script>
+  <script type="module" src="assets/tic-trial.mjs?v=3"></script>
 
   <aside class="panel" style="max-width:1100px;margin:1rem auto;padding:1rem" aria-label="Examen real de La Puebla"><strong>Examen real de La Puebla de Montalbán 2026</strong><p>Simulacro histórico completo: 50 preguntas y 5 reservas, 60 minutos y corrección con plantilla definitiva de 24/11/2026. Anulaciones oficiales 18 y 34 sustituidas por reservas 1 y 2.</p><a href="content/la-puebla/examen-real-2026.html">Abrir examen real y comprobación de respuestas</a></aside>
   <section id="official-exam-archive" class="panel" style="max-width:1100px;margin:1rem auto;padding:1rem" aria-labelledby="official-exam-archive-title">
