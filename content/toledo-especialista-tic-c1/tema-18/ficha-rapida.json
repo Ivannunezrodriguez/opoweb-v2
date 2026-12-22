@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+    "label": "NIST SP 800-145 · Definición de nube"
+  },
+  "additionalSources": [
+    {
+      "url": "https://learn.microsoft.com/es-es/azure/security/fundamentals/shared-responsibility",
+      "label": "Microsoft · Responsabilidad compartida"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/hybrid/",
+      "label": "Microsoft · Híbrida y multinube"
+    },
+    {
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+      "label": "Kubernetes · Pods"
+    },
+    {
+      "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+      "label": "Kubernetes · Sondas"
+    },
+    {
+      "url": "https://learn.microsoft.com/es-es/azure/well-architected/reliability/metrics",
+      "label": "Microsoft · Métricas de fiabilidad"
+    },
+    {
+      "url": "https://learn.microsoft.com/es-es/azure/well-architected/cost-optimization/principles",
+      "label": "Microsoft · Optimización de costes"
+    },
+    {
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "label": "BOE · Reglamento (UE) 2016/679"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "label": "BOE · RD 311/2022, anexo II"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Elasticidad",
+      "articles": "NIST SP 800-145 · Definición de nube",
+      "fact": "La elasticidad ajusta recursos al alza y a la baja según la demanda.",
+      "trap": "Medir el consumo no reduce por sí solo las instancias."
+    },
+    {
+      "title": "Responsabilidad en IaaS",
+      "articles": "Microsoft · Responsabilidad compartida",
+      "fact": "En IaaS estándar el cliente gestiona el sistema operativo invitado y sus aplicaciones.",
+      "trap": "Distingue el sistema invitado del anfitrión."
+    },
+    {
+      "title": "PaaS",
+      "articles": "NIST SP 800-145 · Definición de nube",
+      "fact": "En PaaS se despliegan aplicaciones sobre una plataforma mantenida por el proveedor.",
+      "trap": "Busca quién administra el entorno de ejecución."
+    },
+    {
+      "title": "Despliegue privado",
+      "articles": "NIST SP 800-145 · Definición de nube",
+      "fact": "Una nube privada se destina al uso exclusivo de una organización y puede alojarse fuera de ella.",
+      "trap": "La ubicación física no decide la exclusividad."
+    },
+    {
+      "title": "Multinube",
+      "articles": "Microsoft · Híbrida y multinube",
+      "fact": "Multinube indica el uso de varios proveedores de nube y no presupone integración entre ellos.",
+      "trap": "Dos proveedores no acreditan portabilidad."
+    },
+    {
+      "title": "Unidad de ejecución",
+      "articles": "Kubernetes · Pods",
+      "fact": "Un Pod agrupa uno o más contenedores que comparten contexto de red y pueden compartir volúmenes.",
+      "trap": "Un Pod puede contener varios contenedores."
+    },
+    {
+      "title": "Preparación",
+      "articles": "Kubernetes · Sondas",
+      "fact": "Una comprobación de preparación fallida deja el Pod fuera de los destinos listos del servicio estándar.",
+      "trap": "Dejar de recibir tráfico y reiniciar son decisiones diferentes."
+    },
+    {
+      "title": "Encargo de tratamiento",
+      "articles": "BOE · Reglamento (UE) 2016/679",
+      "fact": "El responsable elige entre supresión y devolución. La conservación exigida por el Derecho de la Unión o de los Estados miembros constituye una excepción.",
+      "trap": "Devolver los datos no autoriza a guardar una copia libremente."
+    }
+  ],
+  "editorialNote": "Ejemplos didácticos. Los parámetros de capacidad y tiempo se fijan en cada ejercicio."
+}

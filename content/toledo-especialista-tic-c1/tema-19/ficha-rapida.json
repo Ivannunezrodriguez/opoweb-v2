@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "kind": "FICHA_COTEJO_FOCAL",
+  "asOf": "22/12/2026",
+  "source": {
+    "url": "https://csrc.nist.gov/pubs/sp/800/125/final",
+    "label": "NIST SP 800-125 · Virtualización"
+  },
+  "additionalSources": [
+    {
+      "url": "https://learn.microsoft.com/es-es/windows-server/virtualization/hyper-v/overview",
+      "label": "Microsoft · Hyper-V"
+    },
+    {
+      "url": "https://learn.microsoft.com/es-es/azure/virtual-desktop/overview",
+      "label": "Microsoft · Azure Virtual Desktop"
+    },
+    {
+      "url": "https://learn.microsoft.com/es-es/virtualization/windowscontainers/about/containers-vs-vm",
+      "label": "Microsoft · Contenedores y VM"
+    },
+    {
+      "url": "https://kubernetes.io/es/docs/concepts/overview/",
+      "label": "Kubernetes · Orquestación"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/manage/live-migration-overview",
+      "label": "Microsoft · Migración en vivo"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/failover-clustering/failover-clustering-overview",
+      "label": "Microsoft · Clúster de conmutación por error"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/replication-overview",
+      "label": "Microsoft · Hyper-V Replica"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery",
+      "label": "Microsoft · Recuperación ante desastres"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Hipervisor",
+      "articles": "Microsoft · Hyper-V",
+      "fact": "En Hyper-V el hipervisor actúa directamente sobre el hardware. La partición raíz presta funciones de gestión.",
+      "trap": "La presencia de Windows en la gestión puede despistar."
+    },
+    {
+      "title": "Aplicación remota",
+      "articles": "Microsoft · Azure Virtual Desktop",
+      "fact": "RemoteApp publica aplicaciones individuales ejecutadas en el entorno remoto.",
+      "trap": "La ventana local puede pertenecer a un proceso remoto."
+    },
+    {
+      "title": "Multisesión",
+      "articles": "Microsoft · Azure Virtual Desktop",
+      "fact": "Un host multisesión atiende a varios usuarios con sesiones separadas en una misma instancia del sistema.",
+      "trap": "Varias sesiones no implican varios sistemas invitados."
+    },
+    {
+      "title": "Contenedores",
+      "articles": "Microsoft · Contenedores y VM",
+      "fact": "El aislamiento de procesos permite separar los espacios de usuario mientras se comparte el núcleo del anfitrión.",
+      "trap": "No generalices al aislamiento mediante máquinas virtuales ligeras."
+    },
+    {
+      "title": "Mantenimiento",
+      "articles": "Microsoft · Migración en vivo",
+      "fact": "Una migración en vivo transfiere una máquina en ejecución entre hosts compatibles sin exigir un apagado planificado del invitado.",
+      "trap": "El origen debe poder participar en la operación."
+    },
+    {
+      "title": "Caída imprevista",
+      "articles": "Microsoft · Clúster de conmutación por error",
+      "fact": "Ante el fallo del host, el clúster puede reiniciar la carga en un nodo apto y producirse una interrupción.",
+      "trap": "Alta disponibilidad admite un intervalo de recuperación."
+    },
+    {
+      "title": "Réplica asíncrona",
+      "articles": "Microsoft · Hyper-V Replica",
+      "fact": "La réplica asíncrona admite un desfase entre las escrituras locales y su llegada al destino.",
+      "trap": "Mide el último punto recuperable."
+    },
+    {
+      "title": "Prueba de recuperación",
+      "articles": "Microsoft · Recuperación ante desastres",
+      "fact": "La prueba de recuperación debe validar el proceso de negocio y sus dependencias en el entorno alternativo.",
+      "trap": "Arrancar infraestructura es solo una fase de la recuperación."
+    }
+  ],
+  "editorialNote": "Ejemplos didácticos. Los parámetros de capacidad y tiempo se fijan en cada ejercicio."
+}
