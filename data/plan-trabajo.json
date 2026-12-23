@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "policy": {
     "purpose": "Registro MAESTRO único, editable solo en repositorio privado opoweb-dev. opoweb-v2/data/plan-trabajo.json es copia filtrada y derivada para plan.html, nunca se edita directamente.",
     "states": [
@@ -1002,7 +1002,25 @@
             "content/toledo-especialista-tic-c1/tema-01/manual.md",
             "content/toledo-especialista-tic-c1/tema-02/manual.md",
             "content/toledo-especialista-tic-c1/tema-03/manual.md",
-            "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/51041539479"
+            "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/51041539479",
+            "practice.html",
+            "assets/tic-trial.mjs",
+            "content/toledo-especialista-tic-c1/tema-36/manual.md",
+            "content/toledo-especialista-tic-c1/tema-36/preguntas.json",
+            "content/toledo-especialista-tic-c1/tema-36/ficha-rapida.json",
+            "content/toledo-especialista-tic-c1/tema-38/manual.md",
+            "content/toledo-especialista-tic-c1/tema-38/preguntas.json",
+            "content/toledo-especialista-tic-c1/tema-38/ficha-rapida.json",
+            "content/toledo-especialista-tic-c1/tema-36/supuesto.html",
+            "content/toledo-especialista-tic-c1/tema-38/supuesto.html",
+            "content/toledo-especialista-tic-c1/tema-30/manual.md",
+            "content/toledo-especialista-tic-c1/tema-30/preguntas.json",
+            "content/toledo-especialista-tic-c1/tema-30/ficha-rapida.json",
+            "content/toledo-especialista-tic-c1/tema-31/manual.md",
+            "content/toledo-especialista-tic-c1/tema-31/preguntas.json",
+            "content/toledo-especialista-tic-c1/tema-31/ficha-rapida.json",
+            "content/toledo-especialista-tic-c1/tema-30/supuesto.html",
+            "content/toledo-especialista-tic-c1/tema-31/supuesto.html"
           ],
           "completedSubsteps": [
             "21/12/2026: extracción del PDF oficial BOP 235, anuncio 5689, CSV 2026.00005689: 40 temas (8 generales/32 específicos). Apertura BOE 19/12, plazo de 20 hábiles; fecha final calculada no oficial.",
@@ -1013,9 +1031,15 @@
             "21/12: T24 integrado con manual, 8 tarjetas, 12 preguntas explicadas y supuesto de priorización de solicitudes con rúbrica. Fuentes técnicas Python/Microsoft cotejadas; T21 y T23 JCCM Informática tienen solape parcial sin material equivalente terminado, sin copiar ni ampliar alcance JCCM. Node, Python para fórmula/desempate/validación y Chromium 390/1280 PASS. Pendiente publicación.",
             "21/12: T21–T28 desplegados en Pages 50871435682, versión 9136b170. Comprobados 8 manuales, 8 fichas (64 tarjetas), 8 bancos (96 preguntas) y 8 supuestos en la versión publicada. Pendiente comprobar uso en navegador público y cierre por tema.",
             "22/12: T21–40 publicados, site 7e15125, 240 preguntas, 160 tarjetas, 20 supuestos. HTTPS paridad SHA256 54/54 recursos; copia de site Chromium 390/1280 PASS en 24 recorridos T29–40. T25–28 pendientes 48 explicaciones por alternativa; no acredita prueba Chromium directa contra Pages ni cierre de la convocatoria.",
-            "22/12: lote T1–3 de parte general, reutiliza tronco constitucional y local de La Puebla, amplía título VIII CE, competencias y servicios LRBRL actualizada, título X Toledo y organigrama fechado (STC 103/2013 frente a regla local histórica). 24 tarjetas, 36 preguntas con 108 explicaciones de distractores; validadores Node T1–3 y Chromium 390/1280 PASS en copia local. Pendiente exportación ordinaria y Pages; no certificación jurídica integral de ROGAA."
+            "22/12: lote T1–3 de parte general, reutiliza tronco constitucional y local de La Puebla, amplía título VIII CE, competencias y servicios LRBRL actualizada, título X Toledo y organigrama fechado (STC 103/2013 frente a regla local histórica). 24 tarjetas, 36 preguntas con 108 explicaciones de distractores; validadores Node T1–3 y Chromium 390/1280 PASS en copia local. Pendiente exportación ordinaria y Pages; no certificación jurídica integral de ROGAA.",
+            "23/12/2026 · T1–40 con manual en programa. 9692c5e y 7c8f16c incorporan simulacros integral y parcial y práctica T17/T20. Publicador 51157742692 correcto. En Pages se comprobó por teclado el selector de ambos modos y su distribución, y se observó el enlace al segundo ejercicio. No se generaron notas en producción.",
+            "23/12/2026 · T22/T23, práctica escrita de SQL y modelado de 120 min con rúbricas ocultas de 10 + 10, corrección del estado migrado y criterio del vencimiento. Validador Python con SQLite y Node T23 correctos. Simulacros con identificación de modalidad, contador accesible y retorno al botón. Prueba en memoria de 80 sorteos (3600 posiciones), correspondencia de explicaciones y nota con reservas. DOM simulado en ambas modalidades para apertura, contador, retorno y reanudación. Pendiente publicación del lote y prueba de accesibilidad en navegador.",
+            "23/12/2026 · QA DOT #7981484755: incorporada corrección focal de impresión T22/T23 (body min-height 0 y margen de layout, ocultación de guía de formato en papel), criterios de claridad dentro de puntos existentes y distinción del baremo didáctico 10+10 frente al oficial (cada caso 0–20, media si varios, mínimo 10/20). Cotejada base 6.1.2 BOP 235, anuncio 5689, CSV 2026.00005689 en original archivado. Validadores Python T22 SQLite y Node T23 PASS; comprobación Chromium nueva no ejecutable en este entorno (binario ausente); QA DOT anterior acreditó solución CSS en copia local, no la revisión nueva. Pendiente impresión y verificación HTTPS tras publicación ordinaria.",
+            "23/12/2026 · T36 y T38. Incorporación focal del cotejo de Dot con verificación de RFC 2863, 3416 y 5424, registro IANA IPFIX, ENI arts. 13–14, NTI de conexión II.3–4 y ENS anexo II. Corregidos el distractor de conversión de octetos y el enlace del art. 14, sin cambiar claves. Sesión opcional de redes de 120 min con pruebas de continuidad y dos rúbricas de 20. Validadores Node en memoria y 120 sorteos de ambas modalidades, 5400 posiciones alineadas. No acredita publicación, impresión ni lector de pantalla.",
+            "23/12/2026 · T30 y T31. Práctica de incidencia y cambio de versión (50 + 55 + 15 min). Dos rúbricas de 20 puntos con soluciones plegadas. Cotejo IEEE SWEBOK V4.0a cap. 7, OpenTelemetry, Google SRE, SemVer 2.0.0, Git, npm ci y ENS anexo II (copias mp.info.6, continuidad op.cont.1–4 y cambios op.exp.5). T30-011 fija el instante del fallo y T31-005 distingue la función pública compatible. Node T30 y T31 PASS, 120 sorteos de ambos modos con 5400 posiciones alineadas, 24 claves y opciones intactas. En la consulta HTTPS anterior a este lote, los cuatro supuestos T22/23/36/38 diferían de main y práctica servía tic-trial v3 frente a v4 privada. No acreditar publicación aún.",
+            "23/12/2026 · Incorporación focal QA DOT #8006800812 T15: arts. 7, 12–15 RD 1112/2018 y fallo 2.c) STC 100/2019 cotejados con BOE. Declaración, pregunta T15-010, alcance competencial de T15-011/012 y supuesto municipal precisados. 12 IDs y claves conservados, 8 tarjetas y cuatro apartados de 5 puntos. Verificación estructural local; publicación y revisión de cauce municipal específico pendientes."
           ],
-          "nextAction": "T4–8: reutilizar tronco común y cerrar solo carencias de actos/procedimiento, empleo público, igualdad y PRL. T9–20: siguiente bloque técnico. Verificar publicación de T1–3 y completar T25–28 por reservas. No rehacer T21–40. Cerrar solo si se acreditan criterios completos."
+          "nextAction": "Tras el publicador ordinario, cotejar HTTPS, teclado e impresión sin pistas en T22/23, T36/38 y T30/31 y árbol accesible de ambos simulacros. Continuar correcciones focales T32–35, T37 y T39–40 según reservas. Revisar los demás supuestos y fuentes por epígrafe antes del cierre."
         }
       ]
     },
@@ -11178,6 +11202,51 @@
         "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/51041539479"
       ],
       "limit": "T1–3 pendientes publicación ordinaria; no se acredita examen oficial ni consolidación integral del reglamento municipal, E2E directo a Pages ni cierre de tarea. Sin nuevos Actions manuales."
+    },
+    {
+      "id": "LOG-20261223-TIC-T22-T23-QA-FORMATO-IMPRESION",
+      "at": "2026-12-23",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Corrección en ambos supuestos escritos de baremo, claridad e impresión según base 6.1.2 BOP y QA DOT. Python SQLite y Node PASS.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-22/supuesto.html",
+        "content/toledo-especialista-tic-c1/tema-23/supuesto.html",
+        "https://www.toledo.es/wp-content/uploads/2026/12/anuncio_2026-5689.pdf"
+      ],
+      "limit": "No modifica claves ni rúbrica total 10+10; el navegador/impresión de la versión final y la publicación quedan pendientes. Sin Actions manuales."
+    },
+    {
+      "id": "LOG-20261223-PUBLISH-URL-TIC",
+      "at": "2026-12-23",
+      "taskIds": [
+        "OPS-04",
+        "QA-PUBLISH-02"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Integrada corrección exacta de URL municipal en 1346eaa: prueba independiente de autorización 387 URLs únicas, cero rechazos, regresiones de query, fragmento, credenciales, ruta y HTTP superadas.",
+      "evidence": [],
+      "limit": "No acredita exportador integral, CI, despliegue ni nuevo cierre; esperar publicador ordinario."
+    },
+    {
+      "id": "LOG-20261223-TIC-T15-ALCANCE-COMPETENCIAL",
+      "at": "2026-12-23",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "T15: corrige literal de declaración y distingue texto estatal de reglas autonómicas/locales a partir de STC 100/2019; adapta manual, ficha, tres preguntas y supuesto de inscripción accesible. Verificación estructural 12 claves, 48 opciones, 36 distractores explicados, 8 tarjetas y cuatro soluciones plegadas.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-15/manual.md",
+        "content/toledo-especialista-tic-c1/tema-15/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-15/preguntas.json",
+        "content/toledo-especialista-tic-c1/tema-15/supuesto.html",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699",
+        "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-11912"
+      ],
+      "limit": "Cotejo focal, no auditoría integral del tema ni publicación. Procedimiento municipal específico no acreditado. No se modifican claves ni rúbrica."
     }
   ],
   "decisions": [
@@ -11616,5 +11685,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-22T11:57:45.000Z"
+  "updatedAtUtc": "2026-12-23T21:59:28.000Z"
 }

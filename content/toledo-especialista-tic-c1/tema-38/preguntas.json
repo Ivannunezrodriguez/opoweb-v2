@@ -53,7 +53,7 @@
       "correcta": 1,
       "justificacion": "La interconexión requiere direccionamiento coordinado para evitar conflictos y mantener rutas coherentes.",
       "trampa": "El medio de acceso no cambia la necesidad del plan.",
-      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a13",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a14",
       "explicacionesOpciones": [
         "El desacuerdo de prefijos puede impedir la conectividad interadministrativa.",
         null,
@@ -191,7 +191,7 @@
         "Eliminar el inventario para evitar dependencia de equipos"
       ],
       "correcta": 1,
-      "justificacion": "La dependencia común y la ausencia de pruebas pueden hacer ineficaz la redundancia.",
+      "justificacion": "La dependencia común y la ausencia de pruebas pueden hacer ineficaz la redundancia. El anexo II del ENS vincula el análisis de impacto (op.cont.1) al nivel MEDIO o ALTO de disponibilidad y las medidas op.cont.2 a 4 al nivel ALTO. La configuración concreta debe justificarse según el riesgo.",
       "trampa": "Una alta disponibilidad de la red no garantiza por sí sola una aplicación disponible.",
       "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
       "explicacionesOpciones": [

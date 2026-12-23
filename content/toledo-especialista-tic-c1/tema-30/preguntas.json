@@ -13,7 +13,7 @@
       "correcta": 0,
       "justificacion": "Se elimina un defecto observado sin cambiar la regla ni el entorno.",
       "trampa": "Fíjate en el fallo observado y en la regla que ya estaba vigente.",
-      "referencia": "https://ieeecs-media.computer.org/media/education/swebok/swebok-v3.pdf#page=107",
+      "referencia": "https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf#page=170",
       "explicacionesOpciones": [
         null,
         "Adapta ante un cambio externo, que no se ha producido.",
@@ -33,7 +33,7 @@
       "correcta": 2,
       "justificacion": "La causa es un cambio del entorno externo al que el sistema debe ajustarse.",
       "trampa": "El cambio viene del proveedor, no de una funcionalidad nueva.",
-      "referencia": "https://ieeecs-media.computer.org/media/education/swebok/swebok-v3.pdf#page=107",
+      "referencia": "https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf#page=170",
       "explicacionesOpciones": [
         "No se describe un defecto frente a la interfaz anterior.",
         "La intervención responde a un cambio externo definido, no solo a un riesgo latente.",
@@ -53,7 +53,7 @@
       "correcta": 1,
       "justificacion": "Se mejora un atributo de calidad previamente conforme.",
       "trampa": "Cumplir ya el objetivo cambia la clasificación.",
-      "referencia": "https://ieeecs-media.computer.org/media/education/swebok/swebok-v3.pdf#page=107",
+      "referencia": "https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf#page=170",
       "explicacionesOpciones": [
         "La finalidad declarada es mejorar el rendimiento actual, no reducir un fallo futuro.",
         null,
@@ -73,7 +73,7 @@
       "correcta": 3,
       "justificacion": "El objetivo explícito es evitar defectos futuros antes de que se manifiesten.",
       "trampa": "Una refactorización se clasifica por lo que busca resolver.",
-      "referencia": "https://ieeecs-media.computer.org/media/education/swebok/swebok-v3.pdf#page=107",
+      "referencia": "https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf#page=170",
       "explicacionesOpciones": [
         "No consta un defecto observado que haya que corregir.",
         "No cambia una plataforma o requisito externo.",
@@ -113,7 +113,7 @@
       "correcta": 3,
       "justificacion": "La traza agrupa segmentos del mismo recorrido y sus tiempos.",
       "trampa": "Una métrica agregada no describe el viaje de una solicitud.",
-      "referencia": "https://opentelemetry.io/docs/concepts/signals/",
+      "referencia": "https://opentelemetry.io/docs/concepts/signals/traces/",
       "explicacionesOpciones": [
         "Una media no identifica la solicitud ni su recorrido.",
         "Un contador agregado no relaciona los pasos de una petición.",
@@ -133,7 +133,7 @@
       "correcta": 0,
       "justificacion": "Un contador acumulativo permite calcular el incremento en cada ventana.",
       "trampa": "Nivel instantáneo y total acumulado no son intercambiables.",
-      "referencia": "https://opentelemetry.io/docs/concepts/signals/",
+      "referencia": "https://opentelemetry.io/docs/concepts/signals/metrics/",
       "explicacionesOpciones": [
         null,
         "Las solicitudes en curso son un nivel que sube y baja, no el total completado.",
@@ -173,7 +173,7 @@
       "correcta": 3,
       "justificacion": "9.801 ÷ 9.900 = 0,99; 99 fueron fallidas.",
       "trampa": "El denominador es el número de solicitudes válidas.",
-      "referencia": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "referencia": "https://sre.google/sre-book/service-level-objectives/",
       "explicacionesOpciones": [
         "Dividir por 10.000 añade respuestas que no constan en la población.",
         "Confunde el valor absoluto o su escala con la proporción.",
@@ -193,7 +193,7 @@
       "correcta": 1,
       "justificacion": "Es un objetivo cuantificado, con población y ventana de medida.",
       "trampa": "El objetivo no es el resultado medido ni una cláusula de contrato.",
-      "referencia": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "referencia": "https://sre.google/sre-book/service-level-objectives/",
       "explicacionesOpciones": [
         "Es el valor observado de un indicador, no el objetivo.",
         null,
@@ -203,7 +203,7 @@
     },
     {
       "id": "TOL-TIC-T30-011",
-      "enunciado": "Una restauración tarda 25 min y recupera datos de hace 12 min. Los objetivos eran RTO de 30 min y RPO de 5 min. ¿Qué ocurre?",
+      "enunciado": "El servicio vuelve a estar operativo 25 minutos después de la interrupción. Se recupera el estado de 12 minutos antes del fallo. Con RTO de 30 minutos y RPO de 5 minutos, ¿qué ocurre?",
       "opciones": [
         "Cumple los dos",
         "Incumple el RTO y cumple el RPO",
@@ -212,7 +212,7 @@
       ],
       "correcta": 2,
       "justificacion": "25 ≤ 30, pero 12 > 5. Tiempo para recuperar y antigüedad de los datos son magnitudes distintas.",
-      "trampa": "No intercambies el tiempo de recuperación y la antigüedad de los datos.",
+      "trampa": "Mide el retroceso desde la interrupción hasta el último estado recuperable. No sumes el tiempo que tardó la restauración.",
       "referencia": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
       "explicacionesOpciones": [
         "Se pierden potencialmente más minutos de datos de los tolerados.",

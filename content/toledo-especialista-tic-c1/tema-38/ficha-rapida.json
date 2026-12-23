@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
-  "asOf": "22/12/2026",
+  "asOf": "23/12/2026",
   "source": {
     "label": "BOE · RD 4/2010, Esquema Nacional de Interoperabilidad, arts. 13–14",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a13"
@@ -30,6 +30,10 @@
     {
       "label": "PAe · Sistema de Información Administrativa",
       "url": "https://administracionelectronica.gob.es/ctt/sia"
+    },
+    {
+      "label": "BOE · ENI, art. 14",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a14"
     }
   ],
   "cards": [
@@ -47,9 +51,9 @@
     },
     {
       "title": "NTI de conexión: II",
-      "fact": "Distingue punto de presencia, proveedor de acceso (PAS) y usuario final.",
-      "trap": "Entidad local normalmente asignada a PAS de su Comunidad Autónoma según la NTI.",
-      "articles": "Tema 38 · preparación técnica y cotejo oficial 22/12/2026"
+      "fact": "II.3.2 asigna la Administración local al PAS de su comunidad autónoma. II.4.3 dirige la solicitud del órgano final a su PAS.",
+      "trap": "La entidad local no pasa a ser PAS por utilizar SARA.",
+      "articles": "NTI de conexión · II.3 y II.4"
     },
     {
       "title": "Área de Conexión: III",
@@ -71,15 +75,15 @@
     },
     {
       "title": "Planificación y continuidad",
-      "fact": "Inventario, segmentación, control de cambios, dependencias, capacidad y conmutación probada.",
-      "trap": "Dos enlaces aún pueden compartir un fallo físico.",
-      "articles": "Tema 38 · preparación técnica y cotejo oficial 22/12/2026"
+      "fact": "Disponibilidad de nivel MEDIO o ALTO para op.cont.1. Nivel ALTO para plan, pruebas periódicas y medios alternativos (op.cont.2 a 4).",
+      "trap": "La categoría global no determina por sí sola el nivel de disponibilidad.",
+      "articles": "RD 311/2022 · Anexo II"
     },
     {
       "title": "ENS: vigilancia",
-      "fact": "Seguimiento continuo y reevaluación; monitorización, detección y recuperación verificable.",
+      "fact": "Detección, métricas y vigilancia (op.mon.1 a 3) se aplican en todas las categorías con distintos refuerzos.",
       "trap": "Un monitor de red verde no acredita un trámite completado.",
-      "articles": "Tema 38 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "RD 311/2022 · Anexo II"
     }
   ]
 }
