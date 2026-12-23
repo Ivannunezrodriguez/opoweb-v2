@@ -58,15 +58,19 @@ Selecciona pantallas representativas, estados de error y procesos completos. Inc
 
 ## 5. Declaración, comunicaciones y reclamaciones
 
-La declaración de accesibilidad debe ser clara, detallada y accesible. Indica situación de conformidad, contenido inaccesible, causas, alternativas, mecanismo de comunicación y vía de reclamación. Se actualiza como mínimo **una vez al año** o cada vez que se realiza la revisión de accesibilidad del artículo 17. La carga desproporcionada exige evaluación justificada de las circunstancias. No exime automáticamente a todo el sitio.
+La declaración de accesibilidad debe ser clara, detallada y accesible. Indica situación de conformidad, contenido inaccesible, causas, alternativas, mecanismo de comunicación y vía de reclamación. Se actualiza como mínimo **una vez al año** o cada vez que se realiza la revisión de accesibilidad del artículo 17. En la web debe poder consultarse desde todas las páginas mediante el enlace «Accesibilidad». La carga desproporcionada exige evaluación escrita y revisión de esta al menos **una vez al año** (art. 7.5); no exime automáticamente a todo el sitio ni elimina la obligación de identificar las partes inaccesibles y ofrecer alternativas cuando proceda.
 
 | Actuación | Regla del RD 1112/2018 |
 |---|---|
 | Comunicación de incidencia o sugerencia | Canal del artículo 11 |
 | Solicitud de información accesible o queja registrada | Respuesta en **20 días hábiles**, artículo 12 |
-| Aclaración necesaria | **10 días hábiles** para efectuarla, con posible suspensión |
-| Reclamación tras desacuerdo o falta de respuesta en plazo | **Unidad responsable de accesibilidad** o superior jerárquico si la propia unidad respondió |
-| Respuesta a la reclamación | Máximo de **2 meses**, artículo 13 |
+| Aclaración necesaria (arts. 12.4 y 13.5) | **10 días hábiles** para efectuarla, con posible suspensión. Si no se aclara, continúa la tramitación |
+| Reclamación tras desestimación, desacuerdo, respuesta incompleta o falta de respuesta en plazo | **Unidad responsable de accesibilidad** o superior jerárquico si la propia unidad respondió |
+| Respuesta a la reclamación | Máximo de **2 meses**, artículo 13; falta de notificación en plazo: desestimación según el texto estatal |
+
+**Alcance competencial.** La STC 100/2019, fallo 2.c), declaró sin carácter básico los apartados 1, 3, 4 y 6 del artículo 12 y el inciso de veinte días hábiles del artículo 13.1 (párrafo segundo), además de sus apartados 2 a 6. No los anuló. En preguntas que piden el texto del real decreto, conserva esas cifras y órganos; ante un caso municipal real, comprueba el procedimiento autonómico/local aplicable y la unidad indicada en la declaración de accesibilidad. No hemos acreditado un cauce municipal específico de Toledo distinto del texto estatal.
+
+La respuesta del artículo 12.5 identifica la unidad que responde, la decisión y, cuando proceda, la información accesible, las medidas con su unidad y plazo estimado, así como el órgano y cauce de reclamación. Contra la resolución proceden los recursos administrativos que correspondan (art. 14 y art. 112 de la Ley 39/2015).
 
 > ⚠️ **¡Foco Examen!:** La periodicidad de actualización de la declaración y los plazos para responder a una queja son obligaciones distintas.
 
@@ -74,6 +78,7 @@ La declaración de accesibilidad debe ser clara, detallada y accesible. Indica s
 
 - [BOP de Toledo, 10 de diciembre de 2026 · Programa](https://www.toledo.es/wp-content/uploads/2026/12/anuncio_2026-5689.pdf)
 - [RD 1112/2018 · Accesibilidad web y móvil](https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699)
+- [STC 100/2019 · Fallo 2.c) y alcance competencial](https://www.boe.es/buscar/doc.php?id=BOE-A-2019-11912)
 - [Directiva 2016/2102 · Accesibilidad](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-82305)
 - [Decisión 2021/1339 · Referencia armonizada](https://www.boe.es/doue/2021/289/L00053-00055.pdf)
 - [Comisión Europea · Estándares de accesibilidad](https://digital-strategy.ec.europa.eu/en/policies/latest-changes-accessibility-standard)

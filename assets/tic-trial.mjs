@@ -163,7 +163,9 @@ function init(){
     if(left<=0){finish();return;}
     get('time').textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');
     pending.disabled=!state.answers.some(v=>v==null);
-    get('count').textContent=state.answers.slice(0,40).filter(v=>v!=null).length+'/40 · R '+state.answers.slice(40).filter(v=>v!=null).length+'/5';
+    const count=get('count');
+    const progress='Contestadas: '+state.answers.slice(0,40).filter(v=>v!=null).length+'/40 · Reservas: '+state.answers.slice(40).filter(v=>v!=null).length+'/5';
+    if(count.textContent!==progress)count.textContent=progress;
   }
   function render(){
     finished=false;
@@ -193,6 +195,7 @@ function init(){
         state.answers[i]=null;persist();tick();
       };
     });
+    dialog.setAttribute('aria-label',state.scope==='full'?'Simulacro integral de TIC Toledo, temas 1 a 40':'Simulacro parcial de TIC Toledo, temas 21 a 40');
     dialog.showModal();sizeHeader();dialog.scrollTop=0;
     interval=setInterval(tick,500);tick();
   }
@@ -219,7 +222,7 @@ function init(){
   };
   get('finish').onclick=()=>{if(confirm('¿Entregar y corregir? Ya no podrás cambiar las respuestas.'))finish();};
   get('exit').onclick=()=>dialog.close();
-  dialog.onclose=()=>{clearInterval(interval);state=null;form.replaceChildren();label();get('info').textContent=resume()?'El reloj sigue en marcha. Continúa en este navegador.':'';};
+  dialog.onclose=()=>{clearInterval(interval);state=null;form.replaceChildren();label();start.focus();get('info').textContent=resume()?'El reloj sigue en marcha. Continúa en este navegador.':'';};
   document.addEventListener('visibilitychange',()=>{if(!document.hidden&&dialog.open)tick();});
   window.addEventListener('opoweb-pulled',history);
   label();history();start.disabled=false;

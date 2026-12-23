@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
-  "asOf": "22/12/2026",
+  "asOf": "23/12/2026",
   "source": {
     "label": "IETF · Arquitectura SNMP (RFC 3411)",
     "url": "https://www.rfc-editor.org/rfc/rfc3411"
@@ -30,13 +30,25 @@
     {
       "label": "IETF · Marco de telemetría de redes (RFC 9232)",
       "url": "https://www.rfc-editor.org/rfc/rfc9232"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc3416",
+      "label": "RFC 3416 · Notificaciones"
+    },
+    {
+      "url": "https://www.iana.org/assignments/ipfix/ipfix.xhtml",
+      "label": "IANA · Elementos IPFIX"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+      "label": "ENS · Inventario de activos"
     }
   ],
   "cards": [
     {
       "title": "SNMP",
       "fact": "Gestor, agente, objetos MIB y sus identificadores; sondeo y notificaciones.",
-      "trap": "Leer no implica modificar el equipo.",
+      "trap": "SNMPv2-Trap no pide confirmación. InformRequest espera respuesta, sin garantizar la entrega.",
       "articles": "Tema 36 · preparación técnica"
     },
     {
@@ -47,14 +59,14 @@
     },
     {
       "title": "Syslog",
-      "fact": "Registros de eventos; severidad y categoría de origen. Sincronizar y correlacionar.",
+      "fact": "PRI = 8 × facility + severidad. El resto de PRI entre 8 da la severidad, de 0 (emergencia) a 7 (depuración).",
       "trap": "Una alerta no demuestra por sí sola la causa.",
       "articles": "Tema 36 · preparación técnica"
     },
     {
       "title": "NetFlow/IPFIX",
       "fact": "Información de flujos y plantillas; puede estar agregada o muestreada.",
-      "trap": "No equivale a conservar todas las cargas útiles.",
+      "trap": "La plantilla puede incluir fragmentos de carga útil. Comprueba los campos exportados.",
       "articles": "Tema 36 · preparación técnica"
     },
     {
@@ -65,7 +77,7 @@
     },
     {
       "title": "Utilización",
-      "fact": "Delta de octetos × 8 / segundos / capacidad en bit/s.",
+      "fact": "Utilización (%) = 100 × incremento de octetos × 8 / (segundos × capacidad en bit/s).",
       "trap": "Considera reinicios, discontinuidad y dirección del enlace.",
       "articles": "Tema 36 · preparación técnica"
     },

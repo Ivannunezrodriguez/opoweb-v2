@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
-  "asOf": "21/12/2026",
+  "asOf": "23/12/2026",
   "source": {
     "label": "Git · Ramas y referencias",
     "url": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell"
@@ -22,6 +22,18 @@
     {
       "label": "npm · npm ci",
       "url": "https://docs.npmjs.com/cli/v11/commands/npm-ci"
+    },
+    {
+      "label": "Git · Etiquetas",
+      "url": "https://git-scm.com/docs/git-tag"
+    },
+    {
+      "label": "Git · Estrategias de ramas",
+      "url": "https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows"
+    },
+    {
+      "label": "BOE · ENS, anexo II, op.exp.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
     }
   ],
   "cards": [
@@ -34,7 +46,7 @@
     {
       "title": "Commit, rama y etiqueta",
       "fact": "Commit: revisión; rama: referencia móvil; etiqueta: referencia que identifica una revisión de interés.",
-      "trap": "Una etiqueta no es una instalación en producción.",
+      "trap": "Una etiqueta puede reemplazarse. Conserva el commit resuelto y la huella del artefacto.",
       "articles": "Tema 31 · preparación técnica"
     },
     {
@@ -57,8 +69,8 @@
     },
     {
       "title": "Versionado semántico",
-      "fact": "MAJOR incompatible; MINOR compatible con funcionalidad; PATCH arreglo compatible, para una API estable.",
-      "trap": "Cambiar documentación no vuelve compatible una eliminación de API.",
+      "fact": "API estable: PATCH para arreglos compatibles, MINOR para nueva función compatible o deprecación pública y MAJOR para incompatibilidades.",
+      "trap": "2.5.0-rc.1 precede a 2.5.0. Los metadatos de compilación no alteran la precedencia.",
       "articles": "Tema 31 · preparación técnica"
     },
     {

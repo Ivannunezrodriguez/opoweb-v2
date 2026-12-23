@@ -51,7 +51,7 @@
         "La severidad determina qué usuario podrá leer el evento"
       ],
       "correcta": 1,
-      "justificacion": "Son dos dimensiones del valor PRI en el formato syslog.",
+      "justificacion": "PRI = 8 × facility + severidad. La facility clasifica el origen y la severidad expresa la gravedad, desde 0 (emergencia) hasta 7 (depuración).",
       "trampa": "El nivel numérico no mide tráfico ni latencia.",
       "referencia": "https://www.rfc-editor.org/rfc/rfc5424",
       "explicacionesOpciones": [
@@ -85,7 +85,7 @@
       "id": "TOL-TIC-T36-005",
       "enunciado": "En un enlace de 100 Mbit/s, el contador de octetos de entrada aumenta 375.000.000 en 60 segundos sin reinicios. ¿Cuál es la utilización media de entrada?",
       "opciones": [
-        "5 %",
+        "6,25 %",
         "50 %",
         "62,5 %",
         "100 %"
@@ -95,7 +95,7 @@
       "trampa": "Convierte octetos a bits y no mezcles unidades.",
       "referencia": "https://www.rfc-editor.org/rfc/rfc2863",
       "explicacionesOpciones": [
-        "Omitir la conversión por ocho no produce la tasa declarada.",
+        "Dividir 375.000.000 entre 60 da 6.250.000 octetos/s. Compararlo directamente con 100.000.000 bit/s omite el factor 8 y da ese 6,25 % aparente.",
         null,
         "No corresponde a dividir 50 Mbit/s entre 100 Mbit/s.",
         "El incremento no alcanza la capacidad nominal durante la ventana."
@@ -111,7 +111,7 @@
         "Detectar reinicio o discontinuidad, descartar o tratar el intervalo y recalcular desde una muestra válida"
       ],
       "correcta": 3,
-      "justificacion": "Una discontinuidad rompe la hipótesis de que ambos valores pertenecen a la misma secuencia del contador.",
+      "justificacion": "Una discontinuidad rompe la hipótesis de que ambos valores pertenecen a la misma secuencia del contador. Si cambia ifCounterDiscontinuityTime, descarta el intervalo. Comprueba también sysUpTime para detectar una reinicialización del agente.",
       "trampa": "Los contadores de anchura finita también pueden desbordarse; la regla debe conocer la fuente.",
       "referencia": "https://www.rfc-editor.org/rfc/rfc2863",
       "explicacionesOpciones": [

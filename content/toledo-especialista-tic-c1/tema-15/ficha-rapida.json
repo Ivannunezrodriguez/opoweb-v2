@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
-  "asOf": "22/12/2026",
+  "asOf": "23/12/2026",
   "source": {
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699",
     "label": "RD 1112/2018 · Accesibilidad web y móvil"
@@ -18,6 +18,10 @@
     {
       "url": "https://www.w3.org/TR/WCAG22/",
       "label": "W3C · WCAG 2.2"
+    },
+    {
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-11912",
+      "label": "STC 100/2019 · Fallo 2.c)"
     }
   ],
   "cards": [
@@ -66,8 +70,8 @@
     {
       "title": "Declaración",
       "articles": "RD 1112/2018 · Accesibilidad web y móvil",
-      "fact": "La declaración debe mantenerse actualizada al menos anualmente y al efectuar una revisión de accesibilidad.",
-      "trap": "La declaración tiene su propia periodicidad."
+      "fact": "El artículo 15.1 exige actualizar la declaración como mínimo una vez al año, o cada vez que se realice una revisión de accesibilidad.",
+      "trap": "No confundas la periodicidad con los plazos del procedimiento: la STC 100/2019 niega carácter básico a determinados apartados de los arts. 12 y 13, sin anular su texto."
     }
   ],
   "editorialNote": "Cotejo por epígrafes. Distingue los requisitos normativos de los ejemplos prácticos."

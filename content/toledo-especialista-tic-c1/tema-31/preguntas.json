@@ -73,7 +73,7 @@
       "correcta": 3,
       "justificacion": "Permite controlar qué cambios llegan a cada línea y probar su compatibilidad.",
       "trampa": "Un traslado puntual de un commit no copia toda la rama.",
-      "referencia": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+      "referencia": "https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows",
       "explicacionesOpciones": [
         "Eliminar la línea no da soporte a 2.x.",
         "La fusión arrastraría cambios no deseados.",
@@ -83,7 +83,7 @@
     },
     {
       "id": "TOL-TIC-T31-005",
-      "enunciado": "Una API pública estable pasa de 2.4.3 a una versión con una mejora compatible. ¿Qué versión corresponde a esa mejora según SemVer?",
+      "enunciado": "Una API pública estable en 2.4.3 añade una funcionalidad nueva a su contrato público sin romper la compatibilidad. ¿Qué versión corresponde según SemVer 2.0.0?",
       "opciones": [
         "2.4.4",
         "2.5.0",
@@ -92,7 +92,7 @@
       ],
       "correcta": 1,
       "justificacion": "Una funcionalidad compatible sube MINOR y reinicia PATCH a cero.",
-      "trampa": "Se versiona según el contrato público, no por el número de ficheros.",
+      "trampa": "Una mejora interna sustancial permite elevar MINOR. Una nueva función pública compatible obliga a hacerlo.",
       "referencia": "https://semver.org/spec/v2.0.0.html",
       "explicacionesOpciones": [
         "PATCH se reserva para arreglos compatibles.",
@@ -171,9 +171,9 @@
         "El commit referenciado por la etiqueta de release"
       ],
       "correcta": 3,
-      "justificacion": "La etiqueta identifica una revisión; un evento verificado del entorno acredita el despliegue.",
+      "justificacion": "El commit resuelto al publicar identifica la revisión. Como la etiqueta puede reasignarse, registra el commit y verifica además la huella desplegada en el entorno.",
       "trampa": "Una publicación en Git no demuestra un despliegue.",
-      "referencia": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+      "referencia": "https://git-scm.com/docs/git-tag",
       "explicacionesOpciones": [
         "Una fecha no identifica el código inequívocamente.",
         "La rama es un puntero móvil.",

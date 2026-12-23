@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
-  "asOf": "21/12/2026",
+  "asOf": "23/12/2026",
   "source": {
-    "label": "IEEE Computer Society · SWEBOK (mantenimiento)",
-    "url": "https://ieeecs-media.computer.org/media/education/swebok/swebok-v3.pdf#page=107"
+    "label": "IEEE · SWEBOK V4.0a, cap. 7, § 1.6",
+    "url": "https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf#page=170"
   },
   "additionalSources": [
     {
@@ -18,6 +18,22 @@
     {
       "label": "NIST · Planificación de contingencia",
       "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+    },
+    {
+      "label": "Google SRE · Objetivos de servicio",
+      "url": "https://sre.google/sre-book/service-level-objectives/"
+    },
+    {
+      "label": "OpenTelemetry · Métricas",
+      "url": "https://opentelemetry.io/docs/concepts/signals/metrics/"
+    },
+    {
+      "label": "OpenTelemetry · Trazas",
+      "url": "https://opentelemetry.io/docs/concepts/signals/traces/"
+    },
+    {
+      "label": "BOE · ENS, anexo II, continuidad y copias",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
     }
   ],
   "cards": [
@@ -53,7 +69,7 @@
     },
     {
       "title": "Métricas, logs y trazas",
-      "fact": "Agregados, eventos contextualizados y recorrido de una solicitud.",
+      "fact": "Contador para eventos, gauge para un nivel actual, histograma para distribución. Los spans de una traza enlazan operaciones.",
       "trap": "Un contador no localiza el paso lento; una traza muestreada no mide por sí sola el volumen.",
       "articles": "Tema 30 · preparación técnica"
     },
@@ -65,8 +81,8 @@
     },
     {
       "title": "RTO y RPO",
-      "fact": "Tiempo máximo objetivo y pérdida temporal de datos tolerada.",
-      "trap": "Un respaldo exitoso no acredita ni su restauración ni el cumplimiento de los objetivos.",
+      "fact": "RTO limita el tiempo hasta recuperar el servicio. RPO limita el retroceso admisible desde el fallo hasta el estado recuperable.",
+      "trap": "Con disponibilidad de nivel MEDIO, mp.info.6 R1 ya exige probar las copias y su restauración.",
       "articles": "Tema 30 · preparación técnica"
     }
   ]
