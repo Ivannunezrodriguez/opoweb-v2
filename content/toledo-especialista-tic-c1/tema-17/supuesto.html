@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Práctica escrita · Sistemas y archivo municipal · TIC Toledo</title>
 <link rel="stylesheet" href="../../../assets/styles.css">
-<style>main{overflow-wrap:anywhere}fieldset{min-width:0;margin:1rem 0}label,summary{display:block;padding:.55rem;cursor:pointer}summary{display:list-item;font-weight:bold}input[type=checkbox]{width:1.25rem;height:1.25rem;vertical-align:middle}output{font-size:1.2rem;font-weight:bold}summary:focus-visible,label:focus-within{outline:2px solid currentColor}@media print{button,nav{display:none}}</style></head>
+<style>main{overflow-wrap:anywhere}fieldset{min-width:0;margin:1rem 0}label,summary{display:block;padding:.55rem;cursor:pointer}summary{display:list-item;font-weight:bold}input[type=checkbox]{width:1.25rem;height:1.25rem;vertical-align:middle}output{font-size:1.2rem;font-weight:bold}summary:focus-visible,label:focus-within{outline:2px solid currentColor}@media print{body{min-height:0}.layout{margin:0}button,nav,details,.autocorreccion{display:none}}</style></head>
 <body><main id="contenido" class="layout"><section class="panel">
 <nav><a href="../index.html">TIC Toledo</a> · <a href="../../../index.html#toledo-especialista-tic-c1-2026/tema-17">Tema 17</a> · <a href="../../../index.html#toledo-especialista-tic-c1-2026/tema-20">Tema 20</a></nav>
 <h1>Segundo ejercicio · Dos incidencias municipales</h1>
@@ -10,7 +10,7 @@
 <p>Según la <a href="https://www.toledo.es/wp-content/uploads/2026/12/anuncio_2026-5689.pdf">base 6.1.2</a>, si hay varios supuestos se calcula la media aritmética de las notas sobre 20. El mínimo de la prueba es <strong>10 sobre 20</strong>. El reparto del tiempo, los enunciados y los puntos por criterio son didácticos.</p>
 <h2>Caso 1 · El registro no imprime justificantes</h2><p>El Ayuntamiento tiene 100 puestos. Se actualizan 10 y dos no imprimen. Los otros 90 no han recibido el cambio. En los dos afectados se accede al registro, se genera el PDF y hay asiento confirmado. El servicio de cola se detiene al cargar el controlador. Quedan 40 minutos para cerrar la oficina.</p><ol><li>Cuantifica el alcance y distingue hechos de hipótesis. Decide qué hacer con el despliegue.</li><li>Organiza la atención de las personas que ya tienen asiento y de las que esperan.</li><li>Diseña una prueba piloto de corrección y define criterios de reanudación.</li></ol>
 <h2>Caso 2 · Recuperación del archivo municipal</h2><p>A las 09:00 se interrumpe el servicio. El último punto recuperable es de las 08:48. El objetivo de pérdida máxima de datos (RPO) es 15 minutos. El objetivo de recuperación del servicio (RTO) es 60 minutos. Hay que preparar el entorno durante 8 minutos, restaurar 360 GiB y validar durante 7 minutos. Las fases son consecutivas. El caudal sostenido inicial es 128 MiB/s. Usa 1 GiB = 1 024 MiB.</p><ol><li>Valora el RPO y explica qué se conoce sobre los expedientes afectados.</li><li>Calcula la hora de apertura y el margen del RTO. Repite el cálculo para 160 MiB/s.</li><li>Propón una decisión si no mejora el caudal y redacta el parte de recuperación.</li></ol>
-<h2>Autocorrección</h2><p>Marca solo los criterios que figuren en tu respuesta escrita. Cada marca vale un punto en su caso. Sin JavaScript puedes sumar las marcas de ambos casos y dividirlas entre dos. Esta hoja no envía ni guarda tus respuestas.</p>
+<h2 class="autocorreccion">Autocorrección</h2><p class="autocorreccion">Marca solo los criterios que figuren en tu respuesta escrita. Cada marca vale un punto en su caso. Sin JavaScript puedes sumar las marcas de ambos casos y dividirlas entre dos. Esta hoja no envía ni guarda tus respuestas.</p>
 <details><summary>Caso 1 · El registro no imprime justificantes · Ver solución y puntuar</summary>
 <fieldset><legend>Análisis del incidente · 5 puntos</legend><p>2/10 = 20 % del piloto. Hay dos incidencias confirmadas en 100 puestos, pero el resto no ha recibido el cambio. El PDF generado y el asiento confirmado sitúan el problema observado en la salida impresa. Queda por probar la relación causal con el controlador.</p>
 <label><input type="checkbox" data-case="0"> Calcula el porcentaje del piloto</label>
@@ -61,9 +61,9 @@
 <label><input type="checkbox" data-case="1"> Indica pruebas funcionales</label>
 <label><input type="checkbox" data-case="1"> Reparte responsabilidades</label>
 <label><input type="checkbox" data-case="1"> Redacta con orden y precisión</label></fieldset></details>
-<p><output aria-live="polite"></output></p>
-<p>Ejemplo de cálculo. Con 8 y 14 puntos la media es 11 sobre 20. Para localizar qué mejorar, revisa los criterios sin marcar antes de repetir el ejercicio.</p>
-<a href="../../../practice.html#tic-trial">Volver a los simulacros</a>
+<p class="autocorreccion"><output aria-live="polite"></output></p>
+<p class="autocorreccion">Ejemplo de cálculo. Con 8 y 14 puntos la media es 11 sobre 20. Para localizar qué mejorar, revisa los criterios sin marcar antes de repetir el ejercicio.</p>
+<a class="autocorreccion" href="../../../practice.html#tic-trial">Volver a los simulacros</a>
 </section></main>
 <script>
 function updateGrade(){

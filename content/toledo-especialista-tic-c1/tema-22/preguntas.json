@@ -23,7 +23,7 @@
     },
     {
       "id": "TOL-TIC-T22-002",
-      "enunciado": "En R(expediente, etiqueta, nombreExpediente), la única clave candidata es (expediente, etiqueta) y expediente determina nombreExpediente. ¿Qué incumple primero?",
+      "enunciado": "En R(expediente, etiqueta, nombreExpediente), que cumple 1FN, la única clave candidata es (expediente, etiqueta) y expediente determina nombreExpediente. ¿Qué incumple primero?",
       "opciones": [
         "4FN por definición",
         "2FN",
@@ -133,7 +133,7 @@
       "correcta": 0,
       "justificacion": "Una FK mantiene la integridad referencial entre filas.",
       "trampa": "Un valor por defecto puede infringir la FK.",
-      "referencia": "https://www.postgresql.org/docs/19/sql-savepoint.html",
+      "referencia": "https://www.postgresql.org/docs/19/ddl-constraints.html",
       "explicacionesOpciones": [
         null,
         "Solo establece el orden del resultado.",
@@ -233,7 +233,7 @@
       "correcta": 1,
       "justificacion": "IS NULL prueba explícitamente la ausencia; la comparación ordinaria con NULL da desconocido.",
       "trampa": "NULL no es una cadena vacía ni un cero.",
-      "referencia": "https://www.postgresql.org/docs/19/queries-table-expressions.html",
+      "referencia": "https://www.postgresql.org/docs/19/functions-comparison.html",
       "explicacionesOpciones": [
         "La igualdad con NULL produce un resultado desconocido.",
         null,

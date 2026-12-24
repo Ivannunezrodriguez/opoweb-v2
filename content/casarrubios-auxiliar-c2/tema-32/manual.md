@@ -18,7 +18,7 @@ Tipifica por el art. 183 y comprueba el régimen especial aplicable (por ejemplo
 
 **Infracciones conexas:** si entre dos o más infracciones existe relación de causa a efecto, se aplica la sanción de la más grave en su cuantía máxima (art. 190); fuera de ese supuesto se imponen las multas de cada infracción. No lo confundas con la infracción continuada ni con las reglas del art. 191: las multas de los distintos responsables son independientes y la reposición en plazo por el infractor reduce la multa en un 75 %. Si hay indicios de delito se traslada al Ministerio Fiscal y se detiene el procedimiento sancionador en los términos del art. 198; la reposición no equivale a una segunda sanción. [art. 190](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-106), [art. 191](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-107) y [art. 198](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-114).
 
-**Competencia:** con la salvedad de autoridades/funcionarios del art. 185.6, el municipio instruye y resuelve multas propuestas hasta 60.000 € en municipios de menos de 10.000 habitantes de derecho o hasta 300.000 € en los restantes. Si se supera el umbral, instruye el municipio y resuelve la Comunidad Autónoma; hasta 600.000 € la persona titular de la consejería y por encima el Consejo de Gobierno. Existe además intervención autonómica por inacción municipal después de requerimiento, en los términos del art. 196.2.b. No deduzcas el tramo de Casarrubios sin el dato oficial que corresponda. [art. 196](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-112).
+**Competencia:** con la salvedad de autoridades/funcionarios del art. 185.6, el municipio instruye y resuelve multas propuestas hasta 60.000 € en municipios de menos de 10.000 habitantes de derecho o hasta 300.000 € en los restantes. Si se supera el umbral, instruye el municipio y resuelve la Comunidad Autónoma; hasta 600.000 € la persona titular de la consejería y por encima el Consejo de Gobierno. Existe además intervención autonómica por inacción municipal después de requerimiento, en los términos del art. 196.2.b. Para Casarrubios, comprueba el dato oficial en la fecha afectada; véase el apartado de padrón de este tema. [art. 196](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-112).
 
 ## Preguntas de repaso
 
@@ -37,3 +37,38 @@ Tipifica por el art. 183 y comprueba el régimen especial aplicable (por ejemplo
 4. Desde el día siguiente a la firmeza de la resolución. [art. 188](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-104).
 5. Instruye el municipio; resuelve la persona titular de la consejería autonómica. [art. 196](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-112).
 6. No. Se comunica al Ministerio Fiscal y se detiene el expediente sancionador en los términos legales; puede proceder reposición. [art. 198](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-114).
+
+## Aplicación específica a Casarrubios: población y competencia
+
+El [INE, tabla 2902, serie DPOP20554](https://www.ine.es/jaxiT3/Tabla.htm?L=0&t=2902), [datos oficiales descargables](https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2902?nult=2), registra 7.424 personas a 1/01/2025 y 7.794 a 1/01/2026. La cifra de 2025 produce efectos desde el 31/12/2025 según el [RD 1117/2025](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25362); la de 2026 desde el 31/12/2026 según el [RD 1089/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458). Distingue fecha de referencia, publicación y efectos. Ambas quedan por debajo de 10.000: en el supuesto ordinario del art. 196.1 TRLOTAU el límite municipal de sanción propuesta es 60.000 €. No se trata de la cuantía de una infracción real ni descarta los supuestos especiales del art. 185.6.
+
+El municipio instruye, pero la Comunidad Autónoma resuelve cuando se rebasa el límite municipal; si no se inicia y notifica el procedimiento tras requerimiento en dos meses, puede corresponderle además instrucción y resolución. En la vía autonómica, hasta 600.000 € resuelve la persona titular de la consejería; por encima, Consejo de Gobierno a propuesta de aquélla. El máximo temporal ordinario del expediente sancionador es un año desde el inicio. Los ingresos por sanciones se destinan al patrimonio público de suelo y a actuaciones de restauración ambiental y territorial, no son un ingreso sin destino. [Arts. 196–197](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-112).
+
+### Casos de aplicación
+
+Supón que no concurre la excepción del art. 185.6 ni otra especialidad.
+
+1. ¿Qué cifra oficial de población resulta aplicable el 22/12/2026 y qué cifra tiene efectos desde el 31/12/2026?
+2. En enero de 2027 se propone una sanción de 60.000 € para una infracción urbanística en Casarrubios. ¿Quién instruye y resuelve?
+3. Se proponen en Casarrubios dos multas de 600.000 € y 600.001 €, en expedientes independientes. ¿Qué órgano instruye y cuál resuelve cada una?
+4. La Junta requiere al municipio para incoar un procedimiento y este no resuelve ni notifica la incoación durante los dos meses siguientes a la recepción. ¿Qué habilita el art. 196.2.b?
+5. ¿Los ingresos de multas urbanísticas pueden entenderse sin destino específico? ¿Cuál es la duración máxima ordinaria del procedimiento?
+
+### Soluciones de los casos
+
+1. **7.424 hasta el 30/12/2026; 7.794 desde el 31/12/2026.** Ambas son cifras padronales oficiales; la población de referencia se mide a 1 de enero, no en la fecha de la declaración. RD 1117/2025 y RD 1089/2026, art. 1.
+2. **Municipio.** El umbral de 60.000 € incluye exactamente ese importe y el municipio tiene menos de 10.000 habitantes. Art. 196.1.
+3. **Municipio instruye ambos; consejería resuelve el de 600.000 €, Consejo de Gobierno el de 600.001 € a propuesta de la persona titular de la consejería.** Art. 196.2.a y 196.3.
+4. **Instrucción y resolución autonómicas.** Distingue del supuesto cuantitativo, en el que instruye el municipio. Art. 196.2.b.
+5. **No.** Patrimonio público de suelo y actuaciones de restauración del medio ambiente y territorio. Un año desde iniciación de procedimiento. Art. 197.1 y 197.3.
+
+
+| Multa propuesta en Casarrubios | Instrucción | Resolución según el art. 196.1–3 por cuantía |
+| --- | --- | --- |
+| Hasta 60.000 € | Municipio | Municipio |
+| Más de 60.000 € y hasta 600.000 € | Municipio | Titular de la consejería competente |
+| Más de 600.000 € | Municipio | Consejo de Gobierno a propuesta de la persona titular de la consejería |
+
+Se mantienen las salvedades de los arts. 185.6 y 196.2.b del texto refundido urbanístico autonómico.
+
+> **¡Foco Examen!** En un municipio de menos de 10.000 habitantes, pasar de **60.000 a 60.001 €** cambia quién resuelve. La instrucción sigue siendo municipal en el supuesto del art. 196.2.a.

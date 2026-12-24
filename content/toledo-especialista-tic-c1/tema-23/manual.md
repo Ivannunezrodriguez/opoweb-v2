@@ -30,7 +30,7 @@ En una secuencia, cada participante tiene una línea de vida; un fragmento `alt`
 
 Una entidad representa objetos distinguibles; sus atributos describen propiedades. Una relación liga ocurrencias. Documenta mínimos y máximos en ambos sentidos, identificadores y restricciones que el dibujo no expresa bien.
 - **1:N:** Unidad (0..N expedientes) y Expediente (1 unidad). En el modelo lógico coloca la FK no nula en Expediente.
-- **N:M:** Expediente (0..N etiquetas) y Etiqueta (0..N expedientes). Usa una entidad asociativa **ExpedienteEtiqueta**, que puede incluir la fecha de asignación. Si solo se admite una asignación vigente por pareja, impide duplicarla. Si se necesita histórico, no cambies la clave sin acordar cómo se distingue cada episodio.
+- **N:M:** Expediente (0..N etiquetas) y Etiqueta (0..N expedientes). Usa una entidad asociativa **ExpedienteEtiqueta**, que puede incluir la fecha de asignación. Si solo se admite una asignación vigente por pareja, impide duplicarla con PK compuesta o UNIQUE y ambas FK no nulas; si se implementa en SQLite, declarar NOT NULL explícitamente evita su excepción de PK en tablas ordinarias. Si se necesita histórico, no cambies la clave sin acordar cómo se distingue cada episodio.
 - **Entidad dependiente:** Aportación puede usar `(expediente_id, número)` si «número» solo identifica dentro del expediente. Comprueba qué requisitos de conservación limitan el borrado.
 - **Opcionalidad:** permitir NULL implementa una referencia opcional en lado hijo; no impone que cada padre tenga al menos un hijo. Las restricciones interfilas complejas pueden requerir validación adicional y pruebas.
 
@@ -43,6 +43,7 @@ Para procesos entre áreas y participantes usa **BPMN 2.0.2**: eventos de inicio
 - **XOR**: decisión exclusiva cuando debe tomarse una rama; condiciones no ambiguas y rama por defecto si procede. La unión XOR no sincroniza.
 - **AND**: salida por todas las ramas; al sincronizar, espera un token de cada entrada. No unas con AND dos ramas mutuamente excluyentes: una entrada nunca llegará.
 - **OR inclusiva**: admite una o varias ramas según condiciones; su unión depende de las ramas activadas y del contexto de ejecución. No equivale al AND.
+- En una espera exclusiva basada en eventos, las salidas conducen a eventos intermedios receptores o tareas de recepción admitidas; no llevan guardas de datos. Correlacionar el mensaje con la instancia; tras vencer el evento ganador, cancelar las otras alternativas para esa espera, sin descartar documentos tardíos por defecto. Si mensaje y temporizador coinciden, acordar precedencia y probar la frontera.
 - Un temporizador en borde de una tarea de espera puede interrumpirla (contorno continuo) o abrir seguimiento sin cancelarla (discontinuo). La elección depende del efecto real al vencer el plazo.
 - Valida roles, excepciones, estado final y camino de retorno. Rotula actividades como «Validar documentación» y las ramas con condiciones verificables.
 

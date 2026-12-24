@@ -97,6 +97,7 @@ const CALLS = [
     shortLabel: 'Casarrubios · C2',
     programmeUrl: 'data/programa-casarrubios-auxiliar-c2-2026.json',
     callSheetUrl: 'content/casarrubios-auxiliar-c2/index.html',
+    callSheetCopy: { title: 'Convocatoria publicada en el BOE', summary: 'Tres plazas de carrera por oposición libre. BOE 24/12/2026: primer día hábil computable 28/12/2026 y fin calculado 26/01/2027. Consulta las bases, posibles rectificaciones y entrenamientos en la ficha.' },
     contentRoot: 'content/casarrubios-auxiliar-c2',
     availableThemes: 0,
     practiceUrl: null
@@ -478,6 +479,21 @@ function normaliseQuestions(payload) {
   }));
 }
 
+// Solo para los minitests TIC: una permutación por intento, compartida por
+// representación y corrección. Los bancos y simulacros no se modifican.
+function shuffleTopicOptions(question, random = Math.random) {
+  const {options, correct, explicacionesOpciones: notes} = question;
+  if (!Array.isArray(options) || !Number.isInteger(correct) || correct < 0 ||
+      correct >= options.length || !Array.isArray(notes) || notes.length !== options.length) return question;
+  const order = options.map((_, index) => index);
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  return {...question, options: order.map(i => options[i]),
+    correct: order.indexOf(correct), explicacionesOpciones: order.map(i => notes[i])};
+}
+
 function renderTest(theme, questions) {
   return `<section id="theme-test" class="panel"><h2>Test del Tema ${theme.numero}</h2><p class="search-count">${questions.length} preguntas. Comprueba cada respuesta para ver la explicación y fijar tu elección, o corrige todo al final.</p><form id="test-form">${questions.map((question, qIndex) => `<fieldset class="question-card"><legend><strong>${qIndex + 1}. ${escapeHtml(question.text)}</strong></legend>${question.options.map((option, oIndex) => `<label class="answer-option"><input type="radio" name="q-${qIndex}" value="${oIndex}"><span>${escapeHtml(option)}</span></label>`).join('')}<div class="answer-feedback" id="feedback-${qIndex}" hidden></div></fieldset>`).join('')}<button class="btn" type="submit">Corregir test</button></form></section>`;
 }
@@ -654,6 +670,7 @@ async function loadSources(theme) {
 async function loadQuestions(theme) {
   const slot = document.querySelector('#test-slot');
   if (!slot) return;
+  const call = activeCall;
   if (theme.preguntasDisponible === false) {
     if (theme.preguntasMotivo) {
       slot.innerHTML = '<p class="panel notice" id="theme-test-unavailable">'+escapeHtml(theme.preguntasMotivo)+'</p>';
@@ -667,7 +684,11 @@ async function loadQuestions(theme) {
       if (response.status === 404) { slot.innerHTML = ''; return; }
       throw new Error(`HTTP ${response.status}`);
     }
-    const questions = normaliseQuestions(await response.json());
+    const normalised = normaliseQuestions(await response.json());
+    if (!slot.isConnected || activeCall !== call) return;
+    const questions = call.id === 'toledo-especialista-tic-c1-2026'
+      ? normalised.map(question => shuffleTopicOptions(question))
+      : normalised;
     if (!questions.length) { slot.innerHTML = ''; return; }
     slot.innerHTML = renderTest(theme, questions);
     activateTest(questions);
