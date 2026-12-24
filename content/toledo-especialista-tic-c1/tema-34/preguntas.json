@@ -13,7 +13,7 @@
       "correcta": 0,
       "justificacion": "La fibra evita interferencia electromagnética en la transmisión y puede cubrir el alcance con ópticas adecuadas.",
       "trampa": "Fibra y módulos deben ser compatibles.",
-      "referencia": "https://www.juniper.net/documentation/us/en/hardware/lwc-hardware-guide/lwc/topics/topic-map/lwc-cable-transceiver-planning.html",
+      "referencia": "https://www.juniper.net/documentation/us/en/software/junos/interfaces-ethernet-switches/topics/concept/overview-optical-transceivers.html",
       "explicacionesOpciones": [
         null,
         "Superar la especificación del enlace no resuelve distancia ni interferencia.",
@@ -86,12 +86,12 @@
       "enunciado": "¿Qué diferencia caracteriza a IPv6 en el caso general?",
       "opciones": [
         "Tiene direcciones de 64 bits",
-        "Usa direcciones de 128 bits y no dispone de broadcast IPv4",
+        "Usa direcciones de 128 bits y no tiene direcciones de broadcast",
         "Los routers de tránsito pueden fragmentar como en IPv4",
         "Siempre obliga a traducir direcciones para comunicar subredes"
       ],
       "correcta": 1,
-      "justificacion": "El protocolo usa direcciones de 128 bits y emplea multicast para funciones que no requieren broadcast.",
+      "justificacion": "IPv6 define direcciones de 128 bits y reemplaza las funciones de difusión por multicast cuando corresponde.",
       "trampa": "No confundas el tamaño de un prefijo o parte de interfaz con la dirección completa.",
       "referencia": "https://www.rfc-editor.org/rfc/rfc4291",
       "explicacionesOpciones": [
@@ -132,7 +132,7 @@
       ],
       "correcta": 0,
       "justificacion": "La caché DNS evita consultar por cada petición y conserva el registro durante el tiempo permitido.",
-      "trampa": "Actualizar el servidor autoritativo no vacía de inmediato todas las cachés.",
+      "trampa": "Actualizar el autoritativo no vacía de inmediato las cachés. El enunciado especifica TTL aún vigente; serve-stale es otra situación excepcional.",
       "referencia": "https://www.rfc-editor.org/rfc/rfc1034",
       "explicacionesOpciones": [
         null,
@@ -213,7 +213,7 @@
       "correcta": 2,
       "justificacion": "Los dos caminos comparten dominios de fallo; hay que verificar independencia y conmutación.",
       "trampa": "Duplicar componentes no elimina dependencias compartidas.",
-      "referencia": "https://docs.kernel.org/networking/bridge.html",
+      "referencia": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
       "explicacionesOpciones": [
         "Ethernet no exige diversidad física, aunque esta mejora resiliencia.",
         "El problema no depende de la versión IP.",
@@ -231,7 +231,7 @@
         "Cambiar el protocolo del transporte a UDP"
       ],
       "correcta": 0,
-      "justificacion": "La diferencia entre destino esperado y respuesta del resolvedor apunta a la capa de nombres.",
+      "justificacion": "Contrastar nombre, registro autoritativo, resolvedor y TTL permite localizar la discrepancia; si el resolvedor no logra renovar, comprobar también serve-stale.",
       "trampa": "Verifica el mismo servicio; acceder solo por IP puede cambiar nombre o certificado.",
       "referencia": "https://www.rfc-editor.org/rfc/rfc1034",
       "explicacionesOpciones": [

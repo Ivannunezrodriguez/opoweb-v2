@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
-  "asOf": "22/12/2026",
+  "asOf": "24/12/2026",
   "source": {
-    "label": "UIT-T · X.200 Modelo de referencia OSI",
-    "url": "https://www.itu.int/itu-t/recommendations/rec.aspx?lang=en&rec=2820"
+    "label": "UIT-T · X.200 (07/1994) OSI",
+    "url": "https://www.itu.int/rec/T-REC-X.200-199407-I/es"
   },
   "additionalSources": [
     {
@@ -38,6 +38,22 @@
     {
       "label": "IETF · Extensiones DNS para IPv6 (RFC 3596)",
       "url": "https://www.rfc-editor.org/rfc/rfc3596"
+    },
+    {
+      "label": "IETF · UDP (RFC 768)",
+      "url": "https://www.rfc-editor.org/rfc/rfc768"
+    },
+    {
+      "label": "IETF · Direcciones de documentación (RFC 5737)",
+      "url": "https://www.rfc-editor.org/rfc/rfc5737"
+    },
+    {
+      "label": "IETF · DNS A (RFC 1035)",
+      "url": "https://www.rfc-editor.org/rfc/rfc1035"
+    },
+    {
+      "label": "DOUE/BOE · RGPD arts. 5, 6 y 32",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
     }
   ],
   "cards": [
@@ -45,49 +61,49 @@
       "title": "Siete capas OSI",
       "fact": "Física, enlace, red, transporte, sesión, presentación y aplicación.",
       "trap": "Distingue niveles conceptuales de protocolos concretos.",
-      "articles": "Tema 37 · preparación técnica"
+      "articles": "UIT-T X.200"
     },
     {
       "title": "TCP/IP",
       "fact": "Enlace, internet, transporte y aplicación son una agrupación habitual.",
       "trap": "No hay correspondencia exacta de siete a cuatro.",
-      "articles": "Tema 37 · preparación técnica"
+      "articles": "RFC 1122"
     },
     {
       "title": "Interfaces y protocolos",
       "fact": "Servicio entre niveles; reglas entre entidades pares.",
       "trap": "Una interfaz lógica no es necesariamente una toma de red.",
-      "articles": "Tema 37 · preparación técnica"
+      "articles": "UIT-T X.200"
     },
     {
       "title": "Encapsulación",
       "fact": "Datos de aplicación → unidad de transporte → paquete IP → trama de enlace.",
-      "trap": "Los dispositivos de encaminamiento cambian tramas por salto.",
-      "articles": "Tema 37 · preparación técnica"
+      "trap": "La primera trama IPv4 de datos se envía al siguiente salto; si falta caché, puede preceder ARP broadcast.",
+      "articles": "RFC 1122 / RFC 826"
     },
     {
       "title": "Direcciones y puertos",
       "fact": "MAC en enlace, IP en red, puerto TCP/UDP en transporte.",
       "trap": "Un puerto convencional no identifica por sí solo el protocolo real.",
-      "articles": "Tema 37 · preparación técnica"
+      "articles": "RFC 1122 / IANA"
     },
     {
       "title": "ARP y ND",
       "fact": "ARP resuelve vecino IPv4; ND con ICMPv6 atiende vecinos y routers IPv6.",
       "trap": "No busques una MAC remota a través del router.",
-      "articles": "Tema 37 · preparación técnica"
+      "articles": "RFC 826 / RFC 4861"
     },
     {
       "title": "TCP y DNS",
-      "fact": "TCP es un flujo; DNS A/AAAA identifica direcciones.",
+      "fact": "TCP es un flujo ordenado de bytes; DNS A = IPv4 y AAAA = IPv6.",
       "trap": "No confundas escritura de aplicación con segmento o lectura.",
-      "articles": "Tema 37 · preparación técnica"
+      "articles": "RFC 9293 / RFC 1035 / RFC 3596"
     },
     {
       "title": "Diagnóstico por capas",
-      "fact": "Comprueba medio, configuración, ruta, nombres, transporte y servicio.",
+      "fact": "Comprueba medio, configuración, ruta, nombres, transporte y servicio; minimiza y protege capturas personales.",
       "trap": "Una captura parcial o una respuesta ICMP no prueba disponibilidad de negocio.",
-      "articles": "Tema 37 · preparación técnica"
+      "articles": "RFC 9232 / RGPD arts. 5, 6 y 32"
     }
   ]
 }

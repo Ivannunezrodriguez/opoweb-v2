@@ -13,7 +13,7 @@
       "correcta": 0,
       "justificacion": "El gobierno fija derechos de decisión y responsabilidad sobre el indicador.",
       "trampa": "El gobierno no se reduce a una herramienta de almacenamiento.",
-      "referencia": "https://www.w3.org/TR/vocab-dcat-3/",
+      "referencia": "https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-architecture",
       "explicacionesOpciones": [
         null,
         "Duplicar datos no elimina discrepancias semánticas.",
@@ -33,7 +33,7 @@
       "correcta": 2,
       "justificacion": "920/1.000 = 92 % de completitud para ese campo.",
       "trampa": "Una fecha presente puede seguir siendo incorrecta.",
-      "referencia": "https://data.europa.eu/mqa/",
+      "referencia": "https://www.w3.org/TR/vocab-dqv/",
       "explicacionesOpciones": [
         "Haría falta contrastarlas con una referencia fiable.",
         "No se informa de duplicados.",
@@ -73,7 +73,7 @@
       "correcta": 3,
       "justificacion": "Permite seguir la procedencia e investigar el efecto del cambio.",
       "trampa": "Conocer la definición no demuestra cómo se produjo la cifra.",
-      "referencia": "https://learn.microsoft.com/en-us/purview/data-gov-classic-lineage-user-guide",
+      "referencia": "https://www.w3.org/TR/prov-o/",
       "explicacionesOpciones": [
         "El color no registra transformaciones.",
         "El tamaño no explica la procedencia del dato.",
@@ -93,7 +93,7 @@
       "correcta": 1,
       "justificacion": "Es una entidad reutilizada por varios procesos y gestionada con una identidad común.",
       "trampa": "Distingue entidades de eventos que las referencian.",
-      "referencia": "https://www.w3.org/TR/vocab-dcat-3/",
+      "referencia": "https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-architecture",
       "explicacionesOpciones": [
         "Es un evento transaccional.",
         null,
@@ -173,7 +173,7 @@
       "correcta": 3,
       "justificacion": "El análisis cambia de nivel en las dimensiones temporal y organizativa.",
       "trampa": "El panel consulta agregaciones; no necesita escribir en el sistema de citas.",
-      "referencia": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-fact-tables",
+      "referencia": "https://learn.microsoft.com/en-us/power-bi/explore-reports/end-user-drill",
       "explicacionesOpciones": [
         "No se modifica el estado de ninguna cita.",
         "El cambio de granularidad no es un control de confidencialidad.",
@@ -193,7 +193,7 @@
       "correcta": 1,
       "justificacion": "Reproduce el orden temporal real y reduce la fuga de información.",
       "trampa": "Datos del futuro pueden inflar el rendimiento medido.",
-      "referencia": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "referencia": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
       "explicacionesOpciones": [
         "Permite que el entrenamiento vea circunstancias futuras.",
         null,
@@ -213,7 +213,7 @@
       "correcta": 2,
       "justificacion": "La monitorización y supervisión permiten detectar deriva e impactos y responder.",
       "trampa": "Un resultado medio aceptable puede ocultar un mal desempeño en un centro.",
-      "referencia": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "referencia": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
       "explicacionesOpciones": [
         "No capta cambios posteriores.",
         "Impide revisar resultados que no se ajustan al contexto.",
@@ -233,7 +233,7 @@
       "correcta": 0,
       "justificacion": "Son preguntas distintas y la predicción introduce incertidumbre y validación.",
       "trampa": "Predecir valores no demuestra causalidad.",
-      "referencia": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "referencia": "https://www.ibm.com/es-es/think/topics/prescriptive-analytics",
       "explicacionesOpciones": [
         null,
         "Una estimación apoya una decisión, no la sustituye automáticamente.",

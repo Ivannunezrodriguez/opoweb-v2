@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
-  "asOf": "22/12/2026",
+  "asOf": "24/12/2026",
   "source": {
     "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
     "label": "NIST SP 800-41 rev. 1 · políticas de cortafuegos"
@@ -30,6 +30,22 @@
     {
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
       "label": "BOE · RD 311/2022, ENS"
+    },
+    {
+      "url": "https://csrc.nist.gov/glossary/term/false_positive",
+      "label": "NIST · glosario de falso positivo"
+    },
+    {
+      "url": "https://github.com/cisagov/kev-data",
+      "label": "CISA · datos KEV"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-5370",
+      "label": "BOE · ITS notificación de incidentes"
+    },
+    {
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "label": "DOUE/BOE · RGPD arts. 33–34"
     }
   ],
   "cards": [
@@ -37,49 +53,49 @@
       "title": "Segmentación",
       "fact": "Separa zonas y controla flujos entre ellas.",
       "trap": "VLAN aislada lógicamente no equivale a autorización de tránsito.",
-      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "NIST SP 800-41 rev. 1"
     },
     {
       "title": "Cortafuegos",
       "fact": "Aplica una política de tráfico; el de estado considera conexiones.",
       "trap": "Una regla permitida no autentica por sí sola a la persona.",
-      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "NIST SP 800-41 rev. 1"
     },
     {
       "title": "IDS / IPS",
       "fact": "IDS alerta; IPS puede bloquear según política.",
       "trap": "Una alerta no demuestra por sí sola un incidente.",
-      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "NIST SP 800-94"
     },
     {
       "title": "VPN",
       "fact": "Canal protegido; control de identidad y privilegios adicional.",
       "trap": "Una VPN no concede acceso universal.",
-      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "NIST SP 800-77 rev. 1"
     },
     {
       "title": "Zero Trust",
       "fact": "Decisión explícita por recurso, identidad, dispositivo y contexto.",
       "trap": "La LAN no da confianza implícita.",
-      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "NIST SP 800-207"
     },
     {
       "title": "Vulnerabilidades",
-      "fact": "Inventario, aplicabilidad, exposición, impacto, explotación conocida y verificación.",
+      "fact": "Prioriza CVE aplicables según exposición, impacto y explotación conocida; verifica tratamiento.",
       "trap": "KEV no prueba compromiso local.",
-      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "CISA KEV"
     },
     {
       "title": "Detección",
-      "fact": "Correlación y validación de señales, falsos positivos y negativos.",
+      "fact": "Falso positivo: actividad benigna mal clasificada. Falso negativo: amenaza no detectada.",
       "trap": "La ausencia de alertas no garantiza seguridad.",
-      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "NIST glosario / SP 800-94"
     },
     {
       "title": "Respuesta y ENS",
-      "fact": "Contención proporcional, evidencias, recuperación validada, mejora continua.",
-      "trap": "El cierre no es apagar la alarma.",
-      "articles": "Tema 39 · preparación técnica y cotejo oficial 22/12/2026"
+      "fact": "ENS op.exp.7/9: gestión/registro; impacto significativo: CCN. Brecha RGPD: autoridad de control si riesgo no improbable; si es posible ≤72 h desde constancia.",
+      "trap": "Comunicación a interesados: probable alto riesgo, sin demora indebida y salvo art. 34.3. No equiparar alerta con brecha.",
+      "articles": "ENS arts. 25 y 33.2; RGPD arts. 33–34"
     }
   ]
 }

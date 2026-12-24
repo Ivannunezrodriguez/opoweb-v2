@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
-  "asOf": "22/12/2026",
+  "asOf": "24/12/2026",
   "source": {
     "url": "https://top10.owasp.org/2025/0x00_2025-Introduction/",
     "label": "OWASP · riesgos web 2025"
@@ -34,6 +34,18 @@
     {
       "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Application_Development_Cheat_Sheet.html",
       "label": "OWASP · desarrollo seguro"
+    },
+    {
+      "url": "https://csrc.nist.gov/projects/ssdf/publications",
+      "label": "NIST · catálogo de publicaciones SSDF"
+    },
+    {
+      "url": "https://asvs.owasp.org/",
+      "label": "OWASP · ASVS 5.0.0"
+    },
+    {
+      "url": "https://devguide.owasp.org/en/05-implementation/05-static-analysis/",
+      "label": "OWASP · SAST y pruebas complementarias"
     }
   ],
   "cards": [
@@ -41,49 +53,49 @@
       "title": "OWASP web 2025",
       "fact": "A01 acceso, A03 suministro, A09 registro/alerta, A10 excepciones.",
       "trap": "No memorizar la edición de 2021 como actual.",
-      "articles": "Tema 40 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "OWASP web 2025"
     },
     {
       "title": "API 2023: objeto / propiedad / función",
-      "fact": "API1 titularidad, API3 campos, API5 operaciones.",
+      "fact": "API1 autorización por objeto, API3 campos, API5 operaciones. El permiso puede derivar de delegación autorizada.",
       "trap": "Ocultar botones no sustituye permisos en servidor.",
-      "articles": "Tema 40 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "OWASP API 2023"
     },
     {
       "title": "Riesgos API",
       "fact": "API4 consumo, API6 flujo de negocio, API7 SSRF, API9 inventario.",
       "trap": "Un límite de tráfico no sustituye las reglas de negocio.",
-      "articles": "Tema 40 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "OWASP API 2023"
     },
     {
       "title": "Identidad y privilegios",
       "fact": "Autenticación, autorización, mínimo privilegio, revocación.",
       "trap": "Identidad válida no implica acceso a todo.",
-      "articles": "Tema 40 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "OWASP Authorization Cheat Sheet"
     },
     {
       "title": "Secretos y criptografía",
-      "fact": "Gestor de secretos, rotación, TLS, cifrado adecuado, hash de contraseñas con sal.",
+      "fact": "Gestor de secretos, revocación/rotación, TLS, cifrado adecuado, hash con sal si hay verificador local.",
       "trap": "No reutilizar credenciales de producción en pruebas.",
-      "articles": "Tema 40 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "OWASP Secrets / Password Storage Cheat Sheets"
     },
     {
       "title": "SSDF",
-      "fact": "v1.1 final; revisión 1.2 consultada es borrador.",
+      "fact": "v1.1 final 03/02/2022; v1.2 rev. 1 borrador 17/12/2025 según catálogo NIST a 24/12/2026.",
       "trap": "Seguridad durante todo el ciclo, no solo al final.",
-      "articles": "Tema 40 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "NIST SSDF publicaciones"
     },
     {
       "title": "Suministro",
       "fact": "SBOM, procedencia, integridad, versiones, permisos de construcción.",
       "trap": "Una versión fijada puede seguir siendo insegura.",
-      "articles": "Tema 40 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "NIST SP 800-218"
     },
     {
       "title": "Pruebas y remediación",
-      "fact": "SAST, DAST, SCA, casos de acceso y verificación de corrección.",
+      "fact": "SAST, DAST, SCA y casos de permiso; ASVS como requisitos verificables, no Top 10 como certificación.",
       "trap": "Un escáner sin hallazgos no acredita ausencia de fallos.",
-      "articles": "Tema 40 · preparación técnica y cotejo oficial 22/12/2026"
+      "articles": "OWASP Developer Guide / ASVS 5.0.0"
     }
   ]
 }
