@@ -569,20 +569,24 @@
       "fuenteOEP": null,
       "tasa": 12,
       "ponderacion": null,
-      "publicacionBOE": null,
+      "publicacionBOE": {
+        "referencia": "BOE-A-2026-27063",
+        "fecha": "2026-12-24",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27063"
+      },
       "publicacionBOP": {
         "fecha": "2026-12-04",
         "numero": 232,
         "anuncio": "2026/5564"
       },
       "plazoSolicitudes": {
-        "estado": "PENDIENTE_BOE",
+        "estado": "BOE_PUBLICADO_PLAZO_RELATIVO",
         "regla": "20 días hábiles desde el día siguiente a la publicación en el BOE",
-        "advertencia": null,
+        "advertencia": "Primer día hábil computable 28/12/2026 y último calculado 26/01/2027: excluidos fines de semana, 25/12, 01/01 y 06/01. Calendarios oficiales BOE-A-2025-23702 y BOE-A-2026-23826; festivos locales DOCM 2025/9468 y 2026/8930 fuera del intervalo. Consultar sede y posibles rectificaciones; no es una fecha final publicada expresamente.",
         "hasta": null,
         "fechaConfirmada": null,
         "fechaPrudente": null,
-        "fechaTeoricaBOE": null,
+        "fechaTeoricaBOE": "2027-01-26",
         "bop": null,
         "boe": null
       }

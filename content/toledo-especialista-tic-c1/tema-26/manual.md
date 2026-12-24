@@ -39,3 +39,4 @@ Define navegadores soportados y verifica con pruebas reales. Baseline ayuda a co
 - [OWASP · Validación defensiva](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html)
 - [React · Componentes](https://react.dev/learn)
 - [Express · Rutas](https://expressjs.com/en/guide/routing.html)
+- [OWASP · Comprobación de permisos en cada petición](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)

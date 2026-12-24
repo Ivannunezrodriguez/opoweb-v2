@@ -13,7 +13,7 @@ Una relación representa un conjunto de tuplas, cada una formada por atributos c
 | Clave alternativa | Candidata no elegida como primaria | código único |
 | Clave foránea (FK) | Referencia una clave admitida del mismo u otro esquema relacional | expediente.unidad_id |
 
-La integridad de entidad impide claves primarias nulas o duplicadas. La referencial impide referencias huérfanas; una FK anulable puede ser NULL. Una relación N:M se implementa con tabla intermedia, cuyas claves referencian a las entidades participantes. Una relación 1:N coloca normalmente la FK en el lado N.
+La integridad de entidad impide claves primarias nulas o duplicadas. La referencial impide referencias huérfanas; una FK anulable puede ser NULL. Una relación N:M se implementa con tabla intermedia, cuyas claves referencian a las entidades participantes. Una relación 1:N coloca normalmente la FK en el lado N. En PostgreSQL, una FK compuesta permite nulos parciales por defecto (MATCH SIMPLE); MATCH FULL exige todos nulos o una referencia completa válida. NOT NULL en todas las columnas impide omitir la referencia.
 
 > ⚠️ **¡Foco Examen!:** Una PK puede tener varias columnas; una FK no tiene que ser única ni obligatoria salvo restricciones adicionales.
 
@@ -128,7 +128,15 @@ La compatibilidad entre gestores se favorece mediante SQL estándar, tipos porta
 - Abre «Resolver supuesto de SQL» en la cabecera del tema: consulta, transacción, índice y migración.
 - En PostgreSQL, un procedimiento llamado con CALL no siempre puede controlar transacciones: comprueba el contexto de llamada. Una función no es el lugar para confirmar la transacción que ejecuta la consulta.
 - Para un índice compuesto, el orden depende de predicados, rangos y ordenación. No conviertas «el orden importa» en «siempre se ignora al faltar la primera columna». Contrasta el plan con la versión concreta del gestor.
-- En una migración a SQLite, activa y verifica claves foráneas en cada conexión según el modo de compilación y configuración. Prueba inserciones huérfanas, consultas con cero resultados de la parte derecha y la reversión de transacciones.
-- Fuentes: [rutinas PostgreSQL 19](https://www.postgresql.org/docs/19/sql-createprocedure.html), [índices multicolumna](https://www.postgresql.org/docs/19/indexes-multicolumn.html), [planes](https://www.postgresql.org/docs/19/using-explain.html) y [claves foráneas SQLite](https://www.sqlite.org/foreignkeys.html).
+- En una migración a SQLite, activa y verifica claves foráneas en cada conexión según el modo de compilación y configuración. Prueba inserciones huérfanas, consultas con cero resultados de la parte derecha y la reversión de transacciones. SQLite tiene una excepción histórica al SQL estándar: una PK en una tabla ordinaria puede admitir NULL si no se declara NOT NULL (salvo INTEGER PRIMARY KEY como rowid y tablas STRICT o WITHOUT ROWID). En claves compuestas de entidades asociativas declara las dos columnas NOT NULL; verifica rechazo de nulos y duplicados. Un CHECK puede admitir NULL, así que no sustituye a NOT NULL.
+- Fuentes: [rutinas PostgreSQL 19](https://www.postgresql.org/docs/19/sql-createprocedure.html), [índices multicolumna](https://www.postgresql.org/docs/19/indexes-multicolumn.html), [planes](https://www.postgresql.org/docs/19/using-explain.html) y [claves foráneas SQLite](https://www.sqlite.org/foreignkeys.html) y [CREATE TABLE SQLite, sección 3.5](https://www.sqlite.org/lang_createtable.html#the_primary_key).
+
+## Referencias del test · PostgreSQL 19
+
+- [Restricciones y claves foráneas](https://www.postgresql.org/docs/19/ddl-constraints.html)
+- [Combinaciones de tablas y filtros](https://www.postgresql.org/docs/19/queries-table-expressions.html)
+- [Valores nulos y comparaciones](https://www.postgresql.org/docs/19/functions-comparison.html)
+- [Puntos de salvaguarda](https://www.postgresql.org/docs/19/sql-savepoint.html)
+- [Concesión de privilegios](https://www.postgresql.org/docs/19/sql-grant.html)
 
 **Estado editorial:** material original. Los ejemplos no prescriben un gestor de examen. Consulta el test integrado y el supuesto; no extrapoles la ejecución SQLite a rutinas o planes de PostgreSQL.

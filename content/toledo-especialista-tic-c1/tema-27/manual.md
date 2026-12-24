@@ -36,3 +36,5 @@ Para un usuario con inicio de sesión, usa biblioteca mantenida y flujo de códi
 - [OpenID Foundation · OpenID Connect](https://openid.net/specs/openid-connect-core-1_0.html)
 - [CloudEvents · Eventos](https://github.com/cloudevents/spec/blob/main/cloudevents/spec.md)
 - [IETF · Marco OAuth 2.0](https://www.rfc-editor.org/rfc/rfc6749)
+- [OWASP · Comprobación de permisos en cada petición](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
+- [JSON Schema · Diferencia entre un valor null y una propiedad ausente](https://json-schema.org/understanding-json-schema/reference/null)

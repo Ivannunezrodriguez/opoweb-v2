@@ -17,7 +17,7 @@ Un empleado abre un expediente en el visor municipal. La aplicación solicita ab
 | Servicio | Función en segundo plano bajo una identidad | Cola de impresión |
 | Controlador | Comunicación con un dispositivo o subsistema | Controlador de almacenamiento |
 
-Un servicio con amplios permisos puede ejecutarse en **modo usuario**. Los privilegios de una cuenta y el modo de ejecución del procesador son conceptos distintos. Un fallo en código de núcleo puede comprometer la estabilidad de todo el equipo.
+Un servicio con amplios permisos puede ejecutarse en **modo usuario**; también hay controladores en modo usuario, no todos son código de núcleo. Los privilegios de una cuenta y el modo de ejecución del procesador son conceptos distintos. Un fallo en código de núcleo puede comprometer la estabilidad de todo el equipo.
 
 ### Proceso e hilo
 
@@ -42,7 +42,7 @@ La **memoria virtual** proporciona direcciones que se traducen mediante tablas d
 | RAM libre escasa | Parte puede ser caché recuperable | Consultar MemAvailable y presión sostenida |
 | Intercambio intenso y servicio lento | Posible exceso de memoria activa para la RAM disponible | Identificar procesos, carga y evolución temporal |
 
-**Ejemplo.** Para páginas de 4096 bytes, un área alineada de 10 000 bytes necesita tres páginas. La capacidad asignada asciende a 12 288 bytes y quedan 2288 bytes en la última página. Este cálculo no indica cuántas páginas residen ya en RAM.
+**Ejemplo.** Para páginas de 4096 bytes, un área alineada de 10 000 bytes necesita tres páginas. La capacidad cubierta por esas páginas asciende a 12 288 bytes y quedan 2288 bytes en la última página. Este cálculo no indica cuántas páginas residen ya en RAM.
 
 El sistema de archivos organiza nombres, directorios, metadatos y datos. En GNU/Linux el **VFS** ofrece una interfaz común a sistemas de archivos distintos. Una entrada de directorio relaciona un nombre con un objeto. El **inodo** representa el objeto y sus metadatos. Un descriptor abierto identifica una referencia en la tabla del proceso.
 
@@ -59,7 +59,7 @@ En Windows un volumen NTFS puede aparecer como una unidad o montarse en una carp
 | Observar actividad | Administrador de tareas y Visor de eventos | ps, top y journalctl en sistemas con systemd |
 | Automatizar | PowerShell y Programador de tareas | Intérprete de órdenes y temporizadores de systemd |
 
-**Autenticación** verifica identidad. **Autorización** decide el acceso solicitado. **Auditoría** registra sucesos según la política configurada. En Windows, la DACL interviene en la decisión de acceso y la SACL puede indicar qué intentos auditar. Verificar los grupos efectivos del token evita atribuir una incidencia a la contraseña cuando el problema son los permisos.
+**Autenticación** verifica identidad. **Autorización** decide el acceso solicitado. **Auditoría** registra sucesos según la política configurada. En Windows, la DACL interviene en la decisión de acceso y la SACL puede indicar qué intentos auditar. Distinguir DACL nula (sin lista: permite acceso al objeto según ese control) de DACL vacía (sin ACE: no concede acceso por esa lista); no confundir con otros controles de seguridad. Verificar los grupos efectivos del token evita atribuir una incidencia a la contraseña cuando el problema son los permisos.
 
 En GNU/Linux **640** en un archivo ordinario concede lectura y escritura al propietario, lectura al grupo y ningún permiso al resto. Los valores son lectura 4, escritura 2 y ejecución 1. En un directorio, ejecución significa atravesarlo o buscar por nombre. Leer su contenido permite listar nombres. Eliminar una entrada depende de los permisos sobre el directorio y de restricciones adicionales.
 
@@ -81,7 +81,7 @@ En un móvil corporativo se comprueban soporte del fabricante, nivel de parches,
 
 ## 5. Automatización, endurecimiento y actualización
 
-Una tarea de inventario debe definir identidad de ejecución, alcance, condiciones de inicio, registro de resultados y tratamiento de errores. En systemd la unidad **.timer** determina cuándo activar la unidad asociada y **.service** describe el trabajo. OnCalendar expresa un calendario. El inicio efectivo puede variar por la precisión configurada.
+Una tarea de inventario debe definir identidad de ejecución, alcance, condiciones de inicio, registro de resultados y tratamiento de errores. En systemd la unidad **.timer** determina cuándo activar la unidad asociada y **.service** describe el trabajo. OnCalendar expresa un calendario. El inicio efectivo puede variar por AccuracySec y RandomizedDelaySec; si la unidad ya está activa, el temporizador no crea otra instancia por ese vencimiento. Persistent=yes en temporizadores OnCalendar permite recuperar una activación perdida durante inactividad, no garantiza ejecutar una por cada vencimiento omitido. Comprobar hora civil/zona horaria y registro real de la ejecución.
 
 Un cambio **idempotente** compara el estado observado con el deseado y solo aplica las diferencias. Si se ejecuta dos veces la instrucción de asegurar pertenencia a un grupo, la segunda pasada debe conservar el estado correcto. Registrar el resultado permite distinguir un equipo ya conforme de otro inaccesible.
 

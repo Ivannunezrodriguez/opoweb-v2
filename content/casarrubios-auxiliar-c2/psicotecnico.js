@@ -21,6 +21,7 @@ function sourceUrl(value){
  return null;
 }
 let bank=[], interval=0, deadline=0, running=false;
+const answers=new Map();
 function el(tag, text, cls){
  const node=document.createElement(tag); if(text!==undefined) node.textContent=text; if(cls)node.className=cls; return node;
 }
@@ -34,16 +35,27 @@ function render(){
    const label=el('label',undefined,'answer-option'), option=el('input'); option.type='radio'; option.name=q.id; option.value=String(j);
    label.append(option,el('span',s)); box.append(label);
   });
+  const blank=el('button','Dejar en blanco','btn secondary'); blank.type='button';
+  blank.setAttribute('aria-label','Dejar en blanco la pregunta '+(i+1));
+  blank.addEventListener('click',()=>{
+   if(!running)return;
+   if(Date.now()>=deadline){finish(true);return;}
+   answers.delete(q.id);
+   box.querySelectorAll('input[type="radio"]').forEach(input=>{input.checked=false;});
+  });
+  box.append(blank);
   const note=el('p',undefined,'answer-feedback'); note.hidden=true; box.append(note); items.append(box);
  });
 }
 function finish(timeout){
  if(!running) return;
  running=false; clearInterval(interval);
- const values=new FormData(form), fields=[...items.querySelectorAll('fieldset')];
+ if(timeout) clock.textContent='00:00';
+ const fields=[...items.querySelectorAll('fieldset')];
  let aciertos=0,errores=0,blancos=0;
  bank.forEach((q,i)=>{
-  const raw=values.get(q.id), correct=raw!==null&&Number(raw)===q.correcta;
+  const raw=answers.get(q.id)??null, correct=raw!==null&&Number(raw)===q.correcta;
+  fields[i].querySelectorAll('input[type="radio"]').forEach(input=>{input.checked=raw!==null&&input.value===raw;});
   if(raw===null) blancos++; else if(correct) aciertos++; else errores++;
   const note=fields[i].querySelector('.answer-feedback');
   note.classList.add(correct?'correct':raw===null?'unanswered':'incorrect');
@@ -64,13 +76,19 @@ function tick(){
 }
 function begin(){
  if(running||!bank.length)return;
- render(); result.hidden=true; reset.hidden=true; submit.disabled=false; attempt.hidden=false;
+ answers.clear(); render(); result.hidden=true; reset.hidden=true; submit.disabled=false; attempt.hidden=false;
  running=true; start.disabled=true; status.textContent='Intento en curso.';
  deadline=Date.now()+minutes*60*1000; tick(); interval=setInterval(tick,250);
  items.querySelector('input')?.focus();
 }
 start.addEventListener('click',begin);
 reset.addEventListener('click',begin);
+form.addEventListener('change',e=>{
+ const input=e.target;
+ if(!running||!input.matches('input[type="radio"]')||!input.checked)return;
+ if(Date.now()>=deadline){finish(true);return;}
+ answers.set(input.name,input.value);
+});
 form.addEventListener('submit',e=>{e.preventDefault();finish(Date.now()>=deadline);});
 fetch(bankFile,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status); return r.json();}).then(data=>{
  if(!Array.isArray(data.preguntas)||data.preguntas.length!==expected)throw Error('Banco incompleto');

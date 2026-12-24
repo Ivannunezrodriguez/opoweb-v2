@@ -36,3 +36,4 @@ Un comando pide una acción; un **evento** comunica un hecho ya ocurrido: «Soli
 - [OpenAPI Initiative · Especificación](https://spec.openapis.org/oas/latest.html)
 - [CloudEvents · Especificación](https://github.com/cloudevents/spec/blob/main/cloudevents/spec.md)
 - [Microsoft Learn · Consumidores en competencia](https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers)
+- [AWS · Patrón transactional outbox y coherencia entre escritura y publicación](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html)

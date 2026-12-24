@@ -56,3 +56,45 @@ Manual específico para Auxiliar Administrativo C2 de Casarrubios del Monte. Sig
 7. **Cumplimiento** en el primero; **invalidez y liquidación** en el segundo ([art. 42 LCSP](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a4-4), [art. 209 LCSP](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-21), [art. 210 LCSP](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-22)).
 
 Estas preguntas son de repaso resuelto. No se incorporan a un test puntuable ni certifican el formato del examen.
+
+## 6. Contratación local y umbrales vigentes
+
+Cotejo focal de 22/12/2026. **No confundas tres decisiones**: quién contrata, qué procedimiento puede utilizarse y si procede regulación armonizada o recurso especial. Todas las cantidades de valor estimado se calculan sin IVA. Los presupuestos utilizados en las preguntas son inventados, no corresponden a Casarrubios.
+
+- En régimen local ordinario, la Alcaldía es órgano de contratación en obras, suministros, servicios, concesiones y contratos administrativos especiales si el valor estimado no supera simultáneamente el 10 % de los recursos ordinarios y seis millones de euros. Para contratos plurianuales, el máximo de duración es cuatro años incluidas prórrogas; acumula todas las anualidades y toma el presupuesto del primer ejercicio. De excederse, corresponde al Pleno. Distingue delegaciones, juntas de contratación constituidas y municipios de gran población (Junta de Gobierno Local). [DA segunda LCSP, apartados 1–5](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#da-2).
+- Para contratos privados y adquisición de bienes inmuebles y derechos patrimoniales, la regla de la DA segunda.9 utiliza el presupuesto base de licitación, con límites del 10 % y tres millones. Para enajenación patrimonial, atiende al valor; la DA segunda.10 reserva además ciertos bienes a Pleno.
+- La mesa de contratación asiste al órgano, no lo sustituye. En entidades locales participan obligatoriamente los responsables de asesoramiento jurídico y de intervención. No puede integrarla personal eventual; el interino solo si se acredita la falta de funcionarios de carrera suficientemente cualificados. [DA segunda.7](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#da-2).
+
+| Régimen | Obras | Suministros y servicios locales ordinarios |
+| --- | --- | --- |
+| Menor (art. 118) | Menos de 40.000 € | Menos de 15.000 € |
+| Abierto simplificado (art. 159.1) | Hasta 2.000.000 € inclusive | Menos de 140.000 € |
+| Tramitación simplificada del art. 159.6 | Menos de 80.000 € | Menos de 60.000 € |
+| Regulación armonizada (arts. 20–22) | Desde 5.404.000 € inclusive | Desde 216.000 € inclusive |
+| Recurso especial por cuantía (art. 44) | Más de 3.000.000 € | Más de 100.000 € |
+
+Los umbrales de regulación armonizada siguen sujetos a las exclusiones y especialidades del art. 19 y de los lotes. Los nuevos importes de regulación armonizada se aplican desde el 1/01/2026 ([Orden HAC/1517/2025](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605)). En las concesiones el umbral armonizado es 5.404.000 € y el del recurso especial supera 3.000.000 €. Los servicios específicos del anexo IV tienen umbral armonizado de 750.000 €. La cuantía no es condición suficiente: el art. 159.1 limita los criterios sometidos a juicio de valor al 25 % general (45 % en prestaciones intelectuales); el apartado 6 no se aplica a prestaciones intelectuales. En recurso especial comprueba los actos recurribles y especialidades del art. 44, no exige régimen armonizado. [Arts. 20–22](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-2), [art. 159](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-71), [art. 44](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a4-6).
+
+### Casos de aplicación
+
+1. Municipio ordinario con recursos ordinarios de 8 millones de euros y suministro de 800.000 € de valor estimado, sin delegaciones ni junta de contratación constituida. ¿Alcaldía o Pleno?
+2. Mismos recursos, contrato de servicios de 200.000 € anuales durante cuatro años y prórroga de un año prevista. ¿Qué órgano?
+3. Expediente de adquisición de inmueble, presupuesto base de 3,1 millones y recursos ordinarios de 40 millones. ¿Cabe atribuirlo a Alcaldía por no superar el 10 %?
+4. Suministro ordinario de 140.000 € de valor estimado. ¿Cumple el criterio cuantitativo de abierto simplificado? ¿Está ya sujeto a regulación armonizada por cuantía local?
+5. Contrato municipal ordinario de servicios de valor estimado 216.000 €. ¿Alcanza la regulación armonizada?
+6. Obra de valor estimado de 80.000 € exactos: ¿cabe la tramitación simplificada del art. 159.6 por cuantía?
+7. Adjudicación de un suministro ordinario de 110.000 €, sin supuesto de emergencia. ¿Puede ser recurrible en vía especial aunque no sea armonizado?
+8. ¿Puede un trabajador eventual formar parte de la mesa de contratación municipal porque conozca bien el expediente?
+
+### Soluciones de los casos
+
+1. **Alcaldía.** 8.000.000 × 10 % = 800.000 €; el valor es exactamente el máximo porcentual y no excede 6 millones. DA segunda.1.
+2. **Pleno.** Cinco años incluidas prórrogas y 1.000.000 € acumulados exceden respectivamente cuatro años y 800.000 €. DA segunda.1–2.
+3. **No, Pleno.** Aunque 3,1 millones sean inferiores a cuatro millones (10 %), superan el límite absoluto de tres millones de la DA segunda.9–10 para la adquisición.
+4. **No al simplificado por cuantía; tampoco armonizado por cuantía local.** Para el simplificado el límite de 140.000 € es estricto; el umbral local ordinario es 216.000 €. Arts. 21.1 y 159.1.
+5. **Sí.** El umbral del art. 22.1.b es inclusivo; se presupone que no es un servicio especial del anexo IV.
+6. **No.** 80.000 € no es inferior a 80.000 €. Puede examinarse el procedimiento simplificado ordinario y sus restantes requisitos. Art. 159.6.
+7. **Sí, por tratarse de una adjudicación sujeta al art. 44.** 110.000 € supera 100.000 €, aunque no alcanza 216.000 €. Los dos umbrales tienen finalidades distintas.
+8. **No.** La DA segunda.7 excluye personal eventual de las mesas y de la emisión de informes de valoración. El supuesto especial de interinos es distinto.
+
+> **¡Foco Examen!** En suministros ordinarios municipales distingue **valor estimado superior a 100.000 €** para el recurso especial contra actos recurribles, **inferior a 140.000 €** para el requisito económico del simplificado y **desde 216.000 €** para regulación armonizada. Comprueba los demás requisitos en los arts. 21, 44 y 159 LCSP.

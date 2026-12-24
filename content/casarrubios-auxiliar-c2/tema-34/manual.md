@@ -1,6 +1,6 @@
 # Tema 34 · Planeamiento y tasa urbanística de Casarrubios del Monte
 
-Manual específico de repaso C2, según el [Anexo I del BOP de Toledo n.º 232, p. 26](https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026#page=12). Fuentes consultadas el 12/12/2026. No se certifica el régimen de una parcela concreta ni la cuota aplicable a una obra.
+Manual específico de repaso C2, según el [Anexo I del BOP de Toledo n.º 232, p. 26](https://bop.diputoledo.es/webEbop/DocGet?id=26115549%3B0&insert_number=5564&insert_year=2026#page=12). Fuentes consultadas el 12/12/2026; artículos de obras en vía pública cotejados el 22/12/2026. No se certifica el régimen de una parcela concreta ni la cuota aplicable a una obra.
 
 ## 1. Qué buscar en el planeamiento local
 
@@ -24,9 +24,9 @@ Para estudiar la ordenanza, localiza cuatro cosas antes de leer importes: **hech
 
 ## 3. Qué cambió en 2023
 
-El [BOP 218 de 15/11/2023, p. 24](https://bop.diputoledo.es/webEbop/DocGet?anexo=0&bop=218&insert_year=2023&publication_date=15112023#page=24) acredita una modificación definitiva que incorpora los artículos sobre **obras en vía pública**. Los arts. 42–45 publicados ahí se refieren a instalaciones, ocupación y coordinación de servicios en espacios públicos. Para un caso de una zanja en la vía pública se comprueba el epígrafe específico; no basta con ver la regla de una obra en una finca privada.
+El [BOP 218 de 15/11/2023, p. 24](https://bop.diputoledo.es/webEbop/DocGet?anexo=0&bop=218&insert_year=2023&publication_date=15112023#page=24) acredita una modificación definitiva que incorpora los artículos sobre **obras en vía pública**. Los arts. **42–51** incorporados se refieren a obras en vía pública, desde instalaciones y coordinación de servicios hasta reposición, horarios, garantía y órdenes municipales (pp. 24–26 del BOP). El [PDF municipal, pp. 32–37](https://casarrubiosdelmonte.es/documentos/ordenanzas/fiscales/25-LICENCIAS-URBANISTICAS-Y-PRESTACION-SSPPMM-ORDEN-URBANISTICO.pdf#page=32) coincide en los extremos comprobados. Para un caso de una zanja en la vía pública se comprueba el epígrafe específico; no basta con ver la regla de una obra en una finca privada.
 
-Ese anuncio no contiene por sí solo todo el texto de la ordenanza. Para una liquidación real, comprueba el texto y sus modificaciones en el BOP, fecha de aplicación y epígrafe exacto, y la documentación del instrumento urbanístico competente. El [art. 17.4 del texto refundido](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a17) exige la publicación del acuerdo definitivo y del texto íntegro de la ordenanza o su modificación. Aquí no se extrapolan cuotas ni plazos de una edición antigua.
+**Distingue los plazos publicados:** protección del pavimento, cuatro años desde la certificación de renovación con las excepciones procedentes (art. 43); planificación de actuaciones ordinarias antes del 1 de diciembre (44), sin incluir reparaciones imprevistas urgentes, que no quedan dispensadas de licencia (45); rodadura en 24 horas desde terminación de la base de hormigón salvo autorización expresa (46); ensayos de calidad a costa del titular (47); horario ordinario de 8 a 18 horas en laborables de lunes a viernes, con excepciones justificadas (48); garantía de reposición de dos años (49). Los arts. 50 y 51 regulan petición escrita por imprevistos y órdenes municipales.\n\nEse anuncio no contiene por sí solo todo el texto de la ordenanza. Para una liquidación real, comprueba el texto y sus modificaciones en el BOP, fecha de aplicación y epígrafe exacto, y la documentación del instrumento urbanístico competente. El [art. 17.4 del texto refundido](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a17) exige la publicación del acuerdo definitivo y del texto íntegro de la ordenanza o su modificación. Aquí no se extrapolan cuotas ni plazos de una edición antigua.
 
 ## 4. Repaso activo
 
@@ -45,3 +45,23 @@ Ese anuncio no contiene por sí solo todo el texto de la ordenanza. Para una liq
 4. **No.** La liquidación de una tasa y el acto urbanístico son decisiones distintas. [Art. 20.4.h](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a20).
 5. **No.** Puede haber actividad municipal de control en esa modalidad. [Art. 20.4.h](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a20).
 6. **Una modificación.** Añade un apartado sobre obras en la vía pública, no un texto consolidado completo. [BOP 218, p. 24](https://bop.diputoledo.es/webEbop/DocGet?anexo=0&bop=218&insert_year=2023&publication_date=15112023#page=24).
+
+## 5. Casos de obras en vía pública
+
+1. Una calle renovada hace tres años y debidamente certificada va a abrirse de nuevo, sin que concurra excepción. ¿Ha terminado el periodo protegido?
+2. ¿Antes de qué fecha se presenta el plan anual de sustitución de redes? ¿La reparación imprevista urgente debe figurar en él?
+3. Terminada la base de hormigón de una reposición, ¿cuál es el máximo ordinario para reponer la capa de rodadura?
+4. El Ayuntamiento exige ensayos de calidad en una obra de reposición. ¿Quién asume su coste?
+5. ¿Cuál es el horario ordinario para ejecutar trabajos de calle en días laborables?
+6. ¿Cuánto dura la garantía de la reposición desde la terminación de obra debidamente comunicada? ¿Coincide con la protección de pavimento renovado?
+
+## Soluciones de los casos
+
+1. **No, el periodo protegido es de cuatro años**, con las excepciones previstas. [BOP 218, art. 43](https://bop.diputoledo.es/webEbop/DocGet?anexo=0&bop=218&insert_year=2023&publication_date=15112023#page=24).
+2. **Antes del 1 de diciembre.** La reparación urgente e imprevista queda fuera del plan, no de la licencia. [Arts. 44–45](https://bop.diputoledo.es/webEbop/DocGet?anexo=0&bop=218&insert_year=2023&publication_date=15112023#page=24).
+3. **24 horas**, salvo autorización expresa. [Art. 46](https://bop.diputoledo.es/webEbop/DocGet?anexo=0&bop=218&insert_year=2023&publication_date=15112023#page=25).
+4. **El titular de la licencia.** [Art. 47](https://bop.diputoledo.es/webEbop/DocGet?anexo=0&bop=218&insert_year=2023&publication_date=15112023#page=25).
+5. **8 a 18 horas, laborables de lunes a viernes**, con posibilidad de horario especial justificado. [Art. 48](https://bop.diputoledo.es/webEbop/DocGet?anexo=0&bop=218&insert_year=2023&publication_date=15112023#page=25).
+6. **Dos años desde la terminación de las obras, debidamente comunicada al Ayuntamiento.** No se confunde con los cuatro años del periodo de protección. [Art. 43](https://bop.diputoledo.es/webEbop/DocGet?anexo=0&bop=218&insert_year=2023&publication_date=15112023#page=24) y [art. 49](https://bop.diputoledo.es/webEbop/DocGet?anexo=0&bop=218&insert_year=2023&publication_date=15112023#page=26).
+
+> **¡Foco Examen!** Los **dos años de garantía** por reposición del suelo municipal empiezan al terminar las obras, con la terminación debidamente comunicada al Ayuntamiento (art. 49). Para los **cuatro años de protección** del pavimento renovado, busca la fecha del certificado de fin de obra (art. 43).
