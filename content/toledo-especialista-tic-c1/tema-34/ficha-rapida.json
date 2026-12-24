@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
-  "asOf": "22/12/2026",
+  "asOf": "24/12/2026",
   "source": {
     "label": "Linux Kernel · Puentes Ethernet",
     "url": "https://docs.kernel.org/networking/bridge.html"
@@ -37,11 +37,39 @@
     },
     {
       "label": "Juniper · Transceptores ópticos y alcance",
-      "url": "https://www.juniper.net/documentation/us/en/hardware/lwc-hardware-guide/lwc/topics/topic-map/lwc-cable-transceiver-planning.html"
+      "url": "https://www.juniper.net/documentation/us/en/software/junos/interfaces-ethernet-switches/topics/concept/overview-optical-transceivers.html"
     },
     {
       "label": "IETF · Arquitectura de direccionamiento IPv6 (RFC 4291)",
       "url": "https://www.rfc-editor.org/rfc/rfc4291"
+    },
+    {
+      "label": "IETF · /31 punto a punto",
+      "url": "https://www.rfc-editor.org/rfc/rfc3021"
+    },
+    {
+      "label": "IETF · Neighbor Discovery",
+      "url": "https://www.rfc-editor.org/rfc/rfc4861"
+    },
+    {
+      "label": "IETF · SLAAC",
+      "url": "https://www.rfc-editor.org/rfc/rfc4862"
+    },
+    {
+      "label": "IETF · DHCPv6 RFC9915",
+      "url": "https://www.rfc-editor.org/rfc/rfc9915"
+    },
+    {
+      "label": "IETF · DNS serve-stale",
+      "url": "https://www.rfc-editor.org/rfc/rfc8767"
+    },
+    {
+      "label": "BOE · ENS op.cont.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
+    },
+    {
+      "label": "Cisco · Fibra e interferencia",
+      "url": "https://www.cisco.com/c/en/us/td/docs/sanity/suman/CPwE-Physical-Infrastructure_Feb2023.html"
     }
   ],
   "cards": [
@@ -59,25 +87,25 @@
     },
     {
       "title": "CIDR",
-      "fact": "Identifica el prefijo y selecciona la ruta coincidente más específica.",
+      "fact": "Identifica el prefijo más específico; /26 = 64 direcciones, 62 hosts ordinarios; /31 punto a punto es excepción.",
       "trap": "192.0.2.77/26 está en la red 192.0.2.64, no en la .0.",
       "articles": "Tema 34 · preparación técnica"
     },
     {
       "title": "IPv4, IPv6 y transporte",
-      "fact": "IPv4 32 bits; IPv6 128, sin broadcast. TCP flujo fiable; UDP datagramas.",
+      "fact": "IPv4 32 bits; IPv6 128, sin broadcast ni fragmentación en routers. TCP flujo fiable; UDP datagramas.",
       "trap": "TCP no cifra ni garantiza latencia.",
       "articles": "Tema 34 · preparación técnica"
     },
     {
       "title": "DHCP y DNS",
-      "fact": "DHCP asigna configuración; DNS resuelve nombres y usa caché con TTL.",
-      "trap": "La concesión no controla la caché DNS.",
+      "fact": "DHCPv4 configura red; DHCPv6 RFC9915 sustituye RFC8415; RA anuncia routers. DNS usa TTL y serve-stale excepcional.",
+      "trap": "DHCPv6 no sustituye RA; esperar TTL no siempre basta si falla el refresco del resolvedor.",
       "articles": "Tema 34 · preparación técnica"
     },
     {
       "title": "NAT y NAPT",
-      "fact": "Traducción de direcciones; NAPT añade puertos para multiplexar flujos.",
+      "fact": "NAPT añade puertos TCP/UDP o identificadores de consultas ICMP a la traducción de direcciones.",
       "trap": "No sustituye filtrado o autorización.",
       "articles": "Tema 34 · preparación técnica"
     },
@@ -89,7 +117,7 @@
     },
     {
       "title": "Redundancia e incidencias",
-      "fact": "Comprueba dependencias comunes y conmutación. Acota por capas y valida el servicio.",
+      "fact": "Comprueba dominios de fallo comunes, conmutación y recuperación; ENS op.cont.4 según disponibilidad ALTA.",
       "trap": "Llegar a una IP no prueba que nombre, certificado y aplicación funcionen.",
       "articles": "Tema 34 · preparación técnica"
     }

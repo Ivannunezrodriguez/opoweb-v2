@@ -13,7 +13,7 @@
       "correcta": 0,
       "justificacion": "El orden comienza por la transmisión de señales y termina por la interfaz de comunicación de aplicación.",
       "trampa": "La pregunta exige el sentido de abajo arriba.",
-      "referencia": "https://www.itu.int/itu-t/recommendations/rec.aspx?lang=en&rec=2820",
+      "referencia": "https://www.itu.int/rec/T-REC-X.200-199407-I/es",
       "explicacionesOpciones": [
         null,
         "Se han invertido física y enlace y también otros niveles.",
@@ -73,7 +73,7 @@
       "correcta": 3,
       "justificacion": "Una entidad usa el servicio inferior y aplica las reglas de su nivel para comunicarse con la entidad par.",
       "trampa": "La interfaz puede ser lógica sin ser un puerto físico.",
-      "referencia": "https://www.itu.int/itu-t/recommendations/rec.aspx?lang=en&rec=2820",
+      "referencia": "https://www.itu.int/rec/T-REC-X.200-199407-I/es",
       "explicacionesOpciones": [
         "Se pueden definir interfaces de servicio en niveles distintos.",
         "No se limita a comunicar redes IP.",
@@ -83,7 +83,7 @@
     },
     {
       "id": "TOL-TIC-T37-005",
-      "enunciado": "Un equipo envía un paquete IP a una red remota a través de su router. ¿Qué dirección de destino tiene normalmente la primera trama Ethernet?",
+      "enunciado": "Un equipo envía un paquete IP a una red remota a través de su router. Una vez resuelto el vecino, ¿qué dirección de destino tiene normalmente la primera trama Ethernet de datos que encapsula ese paquete IP?",
       "opciones": [
         "La MAC del servidor remoto en todos los enlaces",
         "La MAC de la interfaz del siguiente salto en la LAN",
@@ -91,8 +91,8 @@
         "La MAC de origen replicada como destino"
       ],
       "correcta": 1,
-      "justificacion": "El encaminamiento selecciona el siguiente salto y el enlace debe entregar ahí la trama; el destino IP identifica al remoto en ausencia de traducción.",
-      "trampa": "Las direcciones de enlace cambian por salto y no sustituyen a las de red.",
+      "justificacion": "El encaminamiento selecciona el siguiente salto y el enlace debe entregar ahí la trama; el destino IP identifica al remoto en ausencia de traducción. Si no había entrada ARP utilizable, una solicitud ARP broadcast puede haberse emitido antes; no es la trama de datos preguntada.",
+      "trampa": "Las direcciones de enlace cambian por salto; distingue una solicitud ARP broadcast de la trama de datos IPv4.",
       "referencia": "https://www.rfc-editor.org/rfc/rfc1122",
       "explicacionesOpciones": [
         "La MAC remota no es normalmente visible en la LAN local.",
@@ -171,7 +171,7 @@
         "Una dirección IPv4 y una dirección IPv6, respectivamente"
       ],
       "correcta": 3,
-      "justificacion": "Las familias de direcciones tienen registros distintos.",
+      "justificacion": "El registro A se define en RFC 1035 para IPv4 y el registro AAAA en RFC 3596 para IPv6.",
       "trampa": "No debes confundir el nombre consultado con la dirección que se devuelve.",
       "referencia": "https://www.rfc-editor.org/rfc/rfc3596",
       "explicacionesOpciones": [
@@ -231,7 +231,7 @@
         "Asumir que un puerto conocido confirma por sí solo el protocolo y su contenido"
       ],
       "correcta": 0,
-      "justificacion": "El análisis con alcance medido permite formular y comprobar hipótesis sin recopilar información innecesaria.",
+      "justificacion": "El análisis con alcance medido permite formular y comprobar hipótesis sin recopilar información innecesaria. Si el registro identifica personas, los arts. 5, 6 y 32 RGPD exigen tratar los datos con finalidad, base jurídica, minimización, conservación justificada y seguridad adecuada.",
       "trampa": "Una captura parcial tiene límites y requiere documentar dónde y cuándo se obtuvo.",
       "referencia": "https://www.rfc-editor.org/rfc/rfc9232",
       "explicacionesOpciones": [

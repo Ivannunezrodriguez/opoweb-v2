@@ -63,7 +63,7 @@
     },
     {
       "id": "TOL-TIC-T39-004",
-      "enunciado": "Un sensor genera una alerta por actividad legítima previamente aprobada. ¿Cómo se clasifica al confirmarlo?",
+      "enunciado": "Un sensor clasifica erróneamente como maliciosa una actividad que, tras comprobar el contexto y la evidencia, se confirma benigna. ¿Cómo se clasifica la detección?",
       "opciones": [
         "Incidente probado por definición",
         "Falso negativo",
@@ -71,9 +71,9 @@
         "Falso positivo"
       ],
       "correcta": 3,
-      "justificacion": "Una señal de amenaza que no corresponde a un incidente real es falso positivo.",
+      "justificacion": "Se ha clasificado actividad benigna como maliciosa; la confirmación del contexto permite distinguir el falso positivo de una amenaza real.",
       "trampa": "Hay que validar contexto y evidencia antes de clasificar.",
-      "referencia": "https://csrc.nist.gov/pubs/sp/800/94/final",
+      "referencia": "https://csrc.nist.gov/glossary/term/false_positive",
       "explicacionesOpciones": [
         "La alerta requiere validación, no prueba concluyente.",
         "Un falso negativo es actividad relevante no detectada.",
@@ -173,7 +173,7 @@
       "correcta": 0,
       "justificacion": "El riesgo real depende del activo y contexto, además de la información de amenaza.",
       "trampa": "La severidad aislada no determina todas las prioridades.",
-      "referencia": "https://cisagov.github.io/kev-data/",
+      "referencia": "https://github.com/cisagov/kev-data",
       "explicacionesOpciones": [
         null,
         "El orden temporal no refleja criticidad ni exposición.",
@@ -183,7 +183,7 @@
     },
     {
       "id": "TOL-TIC-T39-010",
-      "enunciado": "Un producto figura en el catálogo KEV y se usa en un municipio. ¿Qué se concluye?",
+      "enunciado": "Una vulnerabilidad de un producto utilizado en un municipio figura en el catálogo KEV. ¿Qué se concluye?",
       "opciones": [
         "Que todos los equipos están comprometidos",
         "Que el catálogo sustituye el inventario",
@@ -193,7 +193,7 @@
       "correcta": 2,
       "justificacion": "KEV señala vulnerabilidades explotadas conocidas; el estado local requiere comprobación.",
       "trampa": "Evidencia general de explotación no es evidencia local de compromiso.",
-      "referencia": "https://cisagov.github.io/kev-data/",
+      "referencia": "https://github.com/cisagov/kev-data",
       "explicacionesOpciones": [
         "No se puede inferir compromiso de todas las instalaciones.",
         "El inventario permite identificar versiones aplicables.",

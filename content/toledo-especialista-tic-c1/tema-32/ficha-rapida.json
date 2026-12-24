@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
-  "asOf": "22/12/2026",
+  "asOf": "24/12/2026",
   "source": {
     "label": "ISTQB · Foundation Level Syllabus v4.0.1",
     "url": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf"
@@ -24,9 +24,9 @@
       "articles": "Tema 32 · preparación técnica"
     },
     {
-      "title": "Unitarias e integración",
-      "fact": "Aislar una pieza frente a comprobar el contrato entre varias.",
-      "trap": "Una prueba automatizada no es necesariamente unitaria.",
+      "title": "Unitarias y dos escalas de integración",
+      "fact": "ISTQB distingue componente, integración de componentes, sistema, integración de sistemas y aceptación.",
+      "trap": "Integrar un servicio con su BD no es lo mismo que integrar dos sistemas independientes. Automatizada no significa unitaria.",
       "articles": "Tema 32 · preparación técnica"
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "title": "Cobertura",
-      "fact": "Especifica si mides sentencias, ramas, riesgos o requisitos.",
+      "fact": "En ISTQB, 100 % de ramas implica 100 % de sentencias, no al revés. Ramas incluye transferencias condicionadas y no condicionadas.",
       "trap": "El 100 % de cobertura no certifica que no existan fallos.",
       "articles": "Tema 32 · preparación técnica"
     },
@@ -61,8 +61,8 @@
     },
     {
       "title": "Accesibilidad y aceptación",
-      "fact": "Teclado, foco, reflujo y resultados de negocio comprobables.",
-      "trap": "Una captura o una puntuación automática no prueba conformidad completa.",
+      "fact": "Teclado, foco visible y no totalmente oculto (WCAG 2.2 2.4.11 AA), reflujo a 320 CSS px y aceptación observable.",
+      "trap": "Una auditoría automática no acredita conformidad completa; el marco jurídico se distingue en T15.",
       "articles": "Tema 32 · preparación técnica"
     }
   ]

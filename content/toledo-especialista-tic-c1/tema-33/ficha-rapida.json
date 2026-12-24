@@ -1,35 +1,63 @@
 {
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
-  "asOf": "22/12/2026",
+  "asOf": "24/12/2026",
   "source": {
     "label": "W3C · Data Catalog Vocabulary (DCAT) 3",
     "url": "https://www.w3.org/TR/vocab-dcat-3/"
   },
   "additionalSources": [
     {
-      "label": "Microsoft Learn · Linaje de datos",
-      "url": "https://learn.microsoft.com/en-us/purview/data-gov-classic-lineage-user-guide"
-    },
-    {
       "label": "Microsoft Learn · Modelado dimensional",
       "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-fact-tables"
-    },
-    {
-      "label": "NIST · AI Risk Management Framework",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     },
     {
       "label": "Microsoft Learn · Lakehouse",
       "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/lakehouse-overview"
     },
     {
-      "label": "Comisión Europea · Metadata Quality Assessment",
-      "url": "https://data.europa.eu/mqa/"
-    },
-    {
       "label": "Microsoft Learn · ETL y ELT",
       "url": "https://learn.microsoft.com/en-us/fabric/data-factory/data-factory-overview"
+    },
+    {
+      "label": "W3C · DQV (nota)",
+      "url": "https://www.w3.org/TR/vocab-dqv/"
+    },
+    {
+      "label": "W3C · PROV-O",
+      "url": "https://www.w3.org/TR/prov-o/"
+    },
+    {
+      "label": "Microsoft Learn · Gestión de datos",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/data-management-architecture"
+    },
+    {
+      "label": "Microsoft Learn · Linaje en Fabric",
+      "url": "https://learn.microsoft.com/en-us/fabric/governance/lineage"
+    },
+    {
+      "label": "Portal UE · Metodología MQA",
+      "url": "https://data.europa.eu/mqa/methodology?locale=en"
+    },
+    {
+      "label": "Microsoft Learn · Drill-down",
+      "url": "https://learn.microsoft.com/en-us/power-bi/explore-reports/end-user-drill"
+    },
+    {
+      "label": "scikit-learn · Validación temporal",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html"
+    },
+    {
+      "label": "IBM · Tipos de análisis",
+      "url": "https://www.ibm.com/es-es/think/topics/prescriptive-analytics"
+    },
+    {
+      "label": "NIST · AI RMF 1.0",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+    },
+    {
+      "label": "NIST · Estado de actualización",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
   ],
   "cards": [
@@ -42,18 +70,18 @@
     {
       "title": "Calidad",
       "fact": "Define exactitud, completitud, unicidad, consistencia y actualidad con medidas.",
-      "trap": "Un campo completo no necesariamente contiene un valor exacto.",
+      "trap": "La completitud no certifica exactitud; MQA evalúa metadatos, no las filas del conjunto.",
       "articles": "Tema 33 · preparación técnica"
     },
     {
       "title": "Catálogo y metadatos",
-      "fact": "Inventario comprensible, propietario, definición, acceso y características técnicas.",
+      "fact": "DCAT 3 distingue conjunto, distribución y servicio; el catálogo documenta activos.",
       "trap": "Encontrar un activo no concede permiso.",
       "articles": "Tema 33 · preparación técnica"
     },
     {
       "title": "Linaje",
-      "fact": "Conecta origen, transformaciones y destino; ayuda a investigar impacto.",
+      "fact": "PROV-O describe entidades, actividades y agentes; el linaje depende de la instrumentación.",
       "trap": "Un glosario no reconstruye cómo se calculó un valor.",
       "articles": "Tema 33 · preparación técnica"
     },
@@ -66,18 +94,18 @@
     {
       "title": "Almacén, lago y lakehouse",
       "fact": "Datos analíticos modelados, almacenamiento flexible y combinación gobernada con tablas.",
-      "trap": "No todas las capas requieren los mismos accesos ni garantías.",
+      "trap": "Un lago sin capa de tablas no aporta por sí solo transacciones; el alcance depende de la implementación.",
       "articles": "Tema 33 · preparación técnica"
     },
     {
       "title": "ETL/ELT y OLAP",
       "fact": "La transformación cambia de orden; OLAP analiza por dimensiones.",
-      "trap": "Si cambias el grano puedes duplicar las medidas.",
+      "trap": "Unir varios estados por cita multiplica el grano; una cita válida no es necesariamente atendida.",
       "articles": "Tema 33 · preparación técnica"
     },
     {
       "title": "Paneles e IA",
-      "fact": "Define KPI, valida la predicción y controla deriva, sesgos y supervisión.",
+      "fact": "KPI definido, validación cronológica sin fuga; NIST AI RMF 1.0 voluntario, GOVERN transversal.",
       "trap": "Una predicción no demuestra causa ni sustituye una decisión.",
       "articles": "Tema 33 · preparación técnica"
     }

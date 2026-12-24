@@ -183,7 +183,7 @@
     },
     {
       "id": "TOL-TIC-T40-010",
-      "enunciado": "¿Qué versión del SSDF NIST se identifica como final a fecha del cotejo?",
+      "enunciado": "¿Qué versión del SSDF NIST se identifica como final a fecha de 24/12/2026, según el catálogo de publicaciones de NIST?",
       "opciones": [
         "v1.2 rev.1, por haber terminado el comentario del borrador",
         "La antigua nota CSWP 13 retirada como última versión",
@@ -193,7 +193,7 @@
       "correcta": 2,
       "justificacion": "NIST SP 800-218 1.1 es final y su revisión consultada tiene estado de borrador.",
       "trampa": "Periodo de comentarios cerrado no convierte un borrador en final.",
-      "referencia": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "referencia": "https://csrc.nist.gov/projects/ssdf/publications",
       "explicacionesOpciones": [
         "El cierre de comentarios no acredita la publicación final.",
         "CSWP 13 fue sustituida por el documento SP 800-218.",
@@ -233,7 +233,7 @@
       "correcta": 3,
       "justificacion": "Los métodos tienen alcances complementarios; seguridad requiere controles y verificación efectiva.",
       "trampa": "No convertir resultado de herramienta en garantía absoluta.",
-      "referencia": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Application_Development_Cheat_Sheet.html",
+      "referencia": "https://devguide.owasp.org/en/05-implementation/05-static-analysis/",
       "explicacionesOpciones": [
         "SAST es estático y SCA no reemplaza el resto de revisiones.",
         "DAST observa comportamiento en ejecución; SAST analiza código o artefactos.",

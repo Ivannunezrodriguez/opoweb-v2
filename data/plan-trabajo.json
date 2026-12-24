@@ -1056,7 +1056,23 @@
             "content/toledo-especialista-tic-c1/tema-28/supuesto.html",
             "content/toledo-especialista-tic-c1/tema-29/supuesto.html",
             "assets/app.js",
-            "index.html"
+            "index.html",
+            "content/toledo-especialista-tic-c1/tema-35/manual.md",
+            "content/toledo-especialista-tic-c1/tema-35/preguntas.json",
+            "content/toledo-especialista-tic-c1/tema-35/ficha-rapida.json",
+            "content/toledo-especialista-tic-c1/tema-35/supuesto.html",
+            "content/toledo-especialista-tic-c1/tema-37/manual.md",
+            "content/toledo-especialista-tic-c1/tema-37/preguntas.json",
+            "content/toledo-especialista-tic-c1/tema-37/ficha-rapida.json",
+            "content/toledo-especialista-tic-c1/tema-37/supuesto.html",
+            "content/toledo-especialista-tic-c1/tema-39/manual.md",
+            "content/toledo-especialista-tic-c1/tema-39/preguntas.json",
+            "content/toledo-especialista-tic-c1/tema-39/ficha-rapida.json",
+            "content/toledo-especialista-tic-c1/tema-39/supuesto.html",
+            "content/toledo-especialista-tic-c1/tema-40/manual.md",
+            "content/toledo-especialista-tic-c1/tema-40/preguntas.json",
+            "content/toledo-especialista-tic-c1/tema-40/ficha-rapida.json",
+            "content/toledo-especialista-tic-c1/tema-40/supuesto.html"
           ],
           "completedSubsteps": [
             "21/12/2026: extracción del PDF oficial BOP 235, anuncio 5689, CSV 2026.00005689: 40 temas (8 generales/32 específicos). Apertura BOE 19/12, plazo de 20 hábiles; fecha final calculada no oficial.",
@@ -1077,9 +1093,15 @@
             "24/12/2026 · Antes del lote, cotejo directo HTTPS con main a0b1a82: 8/8 huellas iguales (practice.html, assets/tic-trial.mjs y supuestos T22, T23, T30, T31, T36 y T38). Confirma la versión servida, sin acreditar lector de pantalla.",
             "24/12/2026 · Integración editorial de Dot sobre 26 bases coincidentes. Revisados 13 manuales, 5 bancos y 8 supuestos (T09–15 y T17). Cotejo focal de normas, incluyendo reforma CE 69.3, LRBRL, empleo público, ENS, NTI y documentación técnica. Ajustes de umbrales, referencias y plazos, con enlace CE 141 y referencias PostgreSQL 19. PASS Node T01–03 y Python T22, SQLite con PK compuesta y NULL, 60 IDs y claves conservados, 180 distractores y 1440 permutaciones. CSS de impresión y rutas comprobados de forma estática. Sin PDF propio por falta de binario Chromium. No equivale a validación jurídica íntegra ni a publicación.",
             "24/12/2026 · Lote Dot #8024230944 sobre 11 bases verificadas de 0befa3e. Impresión sin soluciones por CSS en T16, T18–21 y T24–29 (44 desplegables). T16/18/19/20 conservan 120 min y rúbrica de 4 × 5 puntos. Revisados migración y capacidad N+1, RPO/RTO, cancelación, recibos automáticos y adjuntos (art. 16.3 LPAC), autorización, pagos, caducidad y retorno compatible. Añadidas cuatro referencias de bancos a manuales T25–27 tras cotejo AWS, OWASP y JSON Schema. PASS Node T21 y T24–29, 84 preguntas con 2016 permutaciones de control, cálculo de cargas y prueba SQLite con contacto NULL. Pages antes del lote coincide en practice.html y assets/tic-trial.mjs, difiere en las 26 rutas anteriores. Impresión verificada estáticamente, sin PDF propio por falta de Chromium. Publicación y accesibilidad pendientes.",
-            "24/12/2026 · Lote #8035428064. Minitests TIC con una permutación por intento que mantiene opción, clave y explicación. PASS Node sobre las 480 preguntas de los 40 bancos, 4 opciones, clave única por índice, trampa, referencia, justificación, tres notas diferenciadas y 11.520 permutaciones. Comprobación estructural, pendiente de auditoría semántica. Sin cambios en simulacros ni progreso. Pages previo coincide con practice.html y assets/tic-trial.mjs, todavía difiere en el supuesto T25 de c57e1bf."
+            "24/12/2026 · Lote #8035428064. Minitests TIC con una permutación por intento que mantiene opción, clave y explicación. PASS Node sobre las 480 preguntas de los 40 bancos, 4 opciones, clave única por índice, trampa, referencia, justificación, tres notas diferenciadas y 11.520 permutaciones. Comprobación estructural, pendiente de auditoría semántica. Sin cambios en simulacros ni progreso. Pages previo coincide con practice.html y assets/tic-trial.mjs, todavía difiere en el supuesto T25 de c57e1bf.",
+            "24/12/2026 · T32 calidad: precisiones ISTQB CTFL 4.0.1 §§2.2.1, 4.3.1–2 (cinco niveles; dos escalas de integración; ramas incluyen flujo condicional e incondicional; 100 % ramas implica 100 % sentencias, no viceversa) y WCAG 2.2 2.4.11 AA, referencia T15. Manual con cuatro Foco Examen y tablas; ficha de 8 tarjetas actualizada; supuesto de 25 min orientativos, cuatro soluciones y rúbrica 4×5 preservada; CSS de impresión oculta soluciones. Validador Node T32 PASS: 12 preguntas, claves y distractores intactos; comprobación estructural de impresión. Cotejo focal, no auditoría integral. No se generó PDF ni se comprobó teclado/navegador: falta ejecutable Chromium real; nueva versión aún no publicada. Sin Actions manuales.",
+            "24/12/2026 · T33 gestión y gobierno del dato: cotejo focal W3C DCAT3, DQV (nota), PROV-O, Microsoft Learn, MQA, scikit-learn y NIST AI RMF 1.0; distinguir calidad de metadatos/filas, arquitectura, grano, KPI y borrador SI RMF 2.0. Manual con cuatro Foco Examen y tablas, 8 tarjetas actualizadas, 8 referencias de banco afinadas sin modificar 12 IDs, claves, opciones o explicaciones. Supuesto de citas atendidas distingue estado/periodo, no infiere cifra; conserva 4×5, CSS impresión sin respuestas. Node T33 PASS; regresión sintética 1.250 citas/2.800 eventos (96 % completitud, 1.100 eventos atendidos frente a 800 IDs sintéticos); comprobación SQLite y Node. Cotejo focal, no auditoría integral. Las cifras de atendidas de la regresión son ficticias, no resultado del supuesto; impresión solo estática, navegador y Pages pendientes. Sin Actions manuales.",
+            "24/12/2026 · T34 redes: cotejo focal RFC 9915 (STD 102, enero 2026, sustituye RFC8415), RA y SLAAC RFC4861/4862, DNS serve-stale RFC8767, IPv6 RFC4291/8200, /31 RFC3021, NAPT RFC3022, ópticas Juniper/Cisco y ENS anexo II op.cont.4 según disponibilidad ALTA. Manual con 4 Foco Examen y tablas capas/CIDR/IPv4-IPv6, 8 tarjetas actualizadas. 12 IDs y claves conservados, opción correcta T34-005 precisada sin cambiar posición, referencias 001/011 y explicaciones focales ajustadas. Supuesto B precisa refresco/TTL y D independencia por riesgo, 4×5, CSS impresión. PASS Node T34 y regresión de prefijo más específico; Python ipaddress /26 62 hosts ordinarios, /31 2 extremos punto a punto. Cotejo focal, no auditoría integral. Las alternativas ENS dependen del nivel de disponibilidad, no se presume categoría ni se ordena duplicar cualquier enlace. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales.",
+            "24/12/2026 · T35 LAN: cotejo focal IEEE 802.3/802.11, 802.1Q-2022 (RSTP, 802.1w histórico), 802.1AX-2020, 802.1X-2020, RFC3748 y RFC9190 §5.4, RD 311/2022 anexo II mp.com.4. Manual con cuatro Foco Examen y tablas, distinción de refuerzos ENS, EAPOL/RADIUS y comprobación de revocación en EAP-TLS con TLS 1.3. 8 tarjetas actualizadas; 7 referencias de banco y 2 justificaciones afinadas, conservados 12 IDs, claves, opciones y explicaciones por opción. Supuesto 4×5, rúbrica ENS contextual, decisión de acceso y baja con comprobación de sesiones, CSS de impresión. PASS Node T35 e invariantes de banco. Cotejo focal, no auditoría integral. No se asigna categoría ENS a la biblioteca ficticia ni se toma NIST SP 800-153 como especificación WPA3. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales.",
+            "24/12/2026 · T37 OSI/TCP-IP: cotejo focal de UIT-T X.200 (07/1994), RFC1122/826/4861/5737/9293/768/1035/3596/9232, IANA y RGPD arts. 5, 6 y 32. Manual con cuatro Foco Examen y tablas OSI-TCP/IP, encapsulación, TCP/UDP y diagnóstico; 8 tarjetas. Enunciado 005 distingue primera trama de datos tras resolver vecino de solicitud ARP broadcast; 001/004 vinculan a recomendación X.200 española; 009/012 justifican DNS y privacidad. Conservados 12 IDs, claves, alternativas y explicaciones por opción. Supuesto B explicita /24, ruta por defecto sin más específica ni NAT, D privacidad y conservación; 4×5 preservado, CSS impresión. PASS Node T37, invariantes de banco y Python ipaddress (router local, destino fuera de subred y prefijo documental). Cotejo focal, no auditoría integral. Las direcciones son ejemplos documentales, no configuración de producción; no se presume categoría ENS ni periodo de conservación universal. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales.",
+            "24/12/2026 · T39–40 cotejo focal de #7977267306. T39 NIST 800-41/94/77/207/61r3, glosario falso positivo y CISA KEV (CVE, no producto comprometido); ENS RD311/2022 arts.25,33.2, op.exp.7/9, ITS 2018 IV y RGPD arts.33–34 con umbrales diferenciados, plazo 72 h condicionado, deber de registro y excepciones. Enunciados 004/010 precisados, refs 004/009/010; rúbrica D integra evaluación/escalado sin sumar puntos. T40 OWASP web 2025/API 2023; catálogo NIST SSDF v1.1 final 03/02/2022, v1.2 borrador 17/12/2025 al 24/12/2026, ASVS 5.0.0 y Developer Guide; API1 autorización por objeto, federación vs verificador local, pregunta 010 fechada, refs 010/012. Ambos manuales epígrafes literales, tablas y 11 Foco Examen, 16 tarjetas, 24 IDs/claves/alternativas/explicaciones por opción intactos, dos supuestos 4×5 cada uno y CSS impresión. PASS Node T39/T40 e invariantes de banco. Cotejo focal, no auditoría integral. No presumir compromiso local, categoría ENS, impacto significativo o brecha personal ni convertir fechas de CISA en obligaciones municipales. ASVS como apoyo verificable, no certificación. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales."
           ],
-          "nextAction": "Tras publicación ordinaria cotejar las 26 rutas de 0befa3e y las 14 editoriales del lote #8024230944. Probar impresión con soluciones abiertas, teclado y árbol de accesibilidad en Pages para ambos simulacros. Continuar correcciones focales T32–35, T37 y T39–40 según reservas y revisar los demás supuestos y fuentes por epígrafe antes del cierre. Comprobar también la corrección del minitest barajado en Pages."
+          "nextAction": "Verificar estado de publicación ordinaria y paridad exacta de lotes editoriales 26+14 y T32–35/T37/T39–40, QA navegador/PDF con soluciones abiertas y teclado, minitest barajado, dos simulacros y árbol accesible. Revisar cobertura integral por epígrafe, incl. T04–05 con DOT según reserva y bloques pendientes, sin volver a generar los bancos ya examinados. No marcar HECHO por el cotejo focal."
         }
       ]
     },
@@ -11287,6 +11309,105 @@
         "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-11912"
       ],
       "limit": "Cotejo focal, no auditoría integral del tema ni publicación. Procedimiento municipal específico no acreditado. No se modifican claves ni rúbrica."
+    },
+    {
+      "id": "LOG-20261224-TIC-T32-CALIDAD-FOCO-IMPRESION",
+      "at": "2026-12-24",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "T32 calidad: precisiones ISTQB CTFL 4.0.1 §§2.2.1, 4.3.1–2 (cinco niveles; dos escalas de integración; ramas incluyen flujo condicional e incondicional; 100 % ramas implica 100 % sentencias, no viceversa) y WCAG 2.2 2.4.11 AA, referencia T15. Manual con cuatro Foco Examen y tablas; ficha de 8 tarjetas actualizada; supuesto de 25 min orientativos, cuatro soluciones y rúbrica 4×5 preservada; CSS de impresión oculta soluciones. Validador Node T32 PASS: 12 preguntas, claves y distractores intactos; comprobación estructural de impresión.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-32/manual.md",
+        "content/toledo-especialista-tic-c1/tema-32/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-32/supuesto.html"
+      ],
+      "limit": "Cotejo focal, no auditoría integral. No se generó PDF ni se comprobó teclado/navegador: falta ejecutable Chromium real; nueva versión aún no publicada. Sin Actions manuales."
+    },
+    {
+      "id": "LOG-20261224-TIC-T33-DATO-KPI-FUENTES",
+      "at": "2026-12-24",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "T33 gestión y gobierno del dato: cotejo focal W3C DCAT3, DQV (nota), PROV-O, Microsoft Learn, MQA, scikit-learn y NIST AI RMF 1.0; distinguir calidad de metadatos/filas, arquitectura, grano, KPI y borrador SI RMF 2.0. Manual con cuatro Foco Examen y tablas, 8 tarjetas actualizadas, 8 referencias de banco afinadas sin modificar 12 IDs, claves, opciones o explicaciones. Supuesto de citas atendidas distingue estado/periodo, no infiere cifra; conserva 4×5, CSS impresión sin respuestas. Node T33 PASS; regresión sintética 1.250 citas/2.800 eventos (96 % completitud, 1.100 eventos atendidos frente a 800 IDs sintéticos); comprobación SQLite y Node.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-33/manual.md",
+        "content/toledo-especialista-tic-c1/tema-33/preguntas.json",
+        "content/toledo-especialista-tic-c1/tema-33/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-33/supuesto.html"
+      ],
+      "limit": "Cotejo focal, no auditoría integral. Las cifras de atendidas de la regresión son ficticias, no resultado del supuesto; impresión solo estática, navegador y Pages pendientes. Sin Actions manuales."
+    },
+    {
+      "id": "LOG-20261224-TIC-T34-REDES-DHCPV6-DNS",
+      "at": "2026-12-24",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "T34 redes: cotejo focal RFC 9915 (STD 102, enero 2026, sustituye RFC8415), RA y SLAAC RFC4861/4862, DNS serve-stale RFC8767, IPv6 RFC4291/8200, /31 RFC3021, NAPT RFC3022, ópticas Juniper/Cisco y ENS anexo II op.cont.4 según disponibilidad ALTA. Manual con 4 Foco Examen y tablas capas/CIDR/IPv4-IPv6, 8 tarjetas actualizadas. 12 IDs y claves conservados, opción correcta T34-005 precisada sin cambiar posición, referencias 001/011 y explicaciones focales ajustadas. Supuesto B precisa refresco/TTL y D independencia por riesgo, 4×5, CSS impresión. PASS Node T34 y regresión de prefijo más específico; Python ipaddress /26 62 hosts ordinarios, /31 2 extremos punto a punto.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-34/manual.md",
+        "content/toledo-especialista-tic-c1/tema-34/preguntas.json",
+        "content/toledo-especialista-tic-c1/tema-34/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-34/supuesto.html"
+      ],
+      "limit": "Cotejo focal, no auditoría integral. Las alternativas ENS dependen del nivel de disponibilidad, no se presume categoría ni se ordena duplicar cualquier enlace. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales."
+    },
+    {
+      "id": "LOG-20261224-TIC-T35-LAN-ENS-8021X",
+      "at": "2026-12-24",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "T35 LAN: cotejo focal IEEE 802.3/802.11, 802.1Q-2022 (RSTP, 802.1w histórico), 802.1AX-2020, 802.1X-2020, RFC3748 y RFC9190 §5.4, RD 311/2022 anexo II mp.com.4. Manual con cuatro Foco Examen y tablas, distinción de refuerzos ENS, EAPOL/RADIUS y comprobación de revocación en EAP-TLS con TLS 1.3. 8 tarjetas actualizadas; 7 referencias de banco y 2 justificaciones afinadas, conservados 12 IDs, claves, opciones y explicaciones por opción. Supuesto 4×5, rúbrica ENS contextual, decisión de acceso y baja con comprobación de sesiones, CSS de impresión. PASS Node T35 e invariantes de banco.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-35/manual.md",
+        "content/toledo-especialista-tic-c1/tema-35/preguntas.json",
+        "content/toledo-especialista-tic-c1/tema-35/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-35/supuesto.html"
+      ],
+      "limit": "Cotejo focal, no auditoría integral. No se asigna categoría ENS a la biblioteca ficticia ni se toma NIST SP 800-153 como especificación WPA3. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales."
+    },
+    {
+      "id": "LOG-20261224-TIC-T37-OSI-ARP-RGPD",
+      "at": "2026-12-24",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "T37 OSI/TCP-IP: cotejo focal de UIT-T X.200 (07/1994), RFC1122/826/4861/5737/9293/768/1035/3596/9232, IANA y RGPD arts. 5, 6 y 32. Manual con cuatro Foco Examen y tablas OSI-TCP/IP, encapsulación, TCP/UDP y diagnóstico; 8 tarjetas. Enunciado 005 distingue primera trama de datos tras resolver vecino de solicitud ARP broadcast; 001/004 vinculan a recomendación X.200 española; 009/012 justifican DNS y privacidad. Conservados 12 IDs, claves, alternativas y explicaciones por opción. Supuesto B explicita /24, ruta por defecto sin más específica ni NAT, D privacidad y conservación; 4×5 preservado, CSS impresión. PASS Node T37, invariantes de banco y Python ipaddress (router local, destino fuera de subred y prefijo documental).",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-37/manual.md",
+        "content/toledo-especialista-tic-c1/tema-37/preguntas.json",
+        "content/toledo-especialista-tic-c1/tema-37/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-37/supuesto.html"
+      ],
+      "limit": "Cotejo focal, no auditoría integral. Las direcciones son ejemplos documentales, no configuración de producción; no se presume categoría ENS ni periodo de conservación universal. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales."
+    },
+    {
+      "id": "LOG-20261224-TIC-T39-T40-ENS-OWASP",
+      "at": "2026-12-24",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "T39–40 cotejo focal de #7977267306. T39 NIST 800-41/94/77/207/61r3, glosario falso positivo y CISA KEV (CVE, no producto comprometido); ENS RD311/2022 arts.25,33.2, op.exp.7/9, ITS 2018 IV y RGPD arts.33–34 con umbrales diferenciados, plazo 72 h condicionado, deber de registro y excepciones. Enunciados 004/010 precisados, refs 004/009/010; rúbrica D integra evaluación/escalado sin sumar puntos. T40 OWASP web 2025/API 2023; catálogo NIST SSDF v1.1 final 03/02/2022, v1.2 borrador 17/12/2025 al 24/12/2026, ASVS 5.0.0 y Developer Guide; API1 autorización por objeto, federación vs verificador local, pregunta 010 fechada, refs 010/012. Ambos manuales epígrafes literales, tablas y 11 Foco Examen, 16 tarjetas, 24 IDs/claves/alternativas/explicaciones por opción intactos, dos supuestos 4×5 cada uno y CSS impresión. PASS Node T39/T40 e invariantes de banco.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-39/manual.md",
+        "content/toledo-especialista-tic-c1/tema-39/preguntas.json",
+        "content/toledo-especialista-tic-c1/tema-39/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-39/supuesto.html",
+        "content/toledo-especialista-tic-c1/tema-40/manual.md",
+        "content/toledo-especialista-tic-c1/tema-40/preguntas.json",
+        "content/toledo-especialista-tic-c1/tema-40/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-40/supuesto.html"
+      ],
+      "limit": "Cotejo focal, no auditoría integral. No presumir compromiso local, categoría ENS, impacto significativo o brecha personal ni convertir fechas de CISA en obligaciones municipales. ASVS como apoyo verificable, no certificación. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales."
     }
   ],
   "decisions": [
@@ -11725,5 +11846,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-24T14:36:10.000Z"
+  "updatedAtUtc": "2026-12-24T19:31:55.000Z"
 }
