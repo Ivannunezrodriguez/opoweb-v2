@@ -33,3 +33,30 @@ Si un Ayuntamiento promueve el acto en su propio término, el acuerdo de aprobac
 4. No; exige acto expreso y prevé silencio desestimatorio. [art. 166](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-82), apartado 4.
 5. No; ha de cumplir los requisitos y produce los efectos equivalentes. [art. 165](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-81), apartado 3.
 6. No. El art. 173.4 regula cómo puede continuar el expediente y quién decide definitivamente. [art. 173](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-89).
+
+## Casos de intervención urbanística
+
+1. Se transmite un local con licencia vigente y el adquirente quiere mantener la actividad autorizada sin modificarla. ¿Qué trámite corresponde por el cambio de titularidad y qué consecuencia puede tener omitirlo?
+2. Un promotor presenta una declaración responsable incompleta, y el Ayuntamiento le pide que aporte la información técnica necesaria. ¿Qué sucede con el cómputo previo al inicio? ¿Qué plazo de reacción municipal hay que distinguir de esa antelación? ¿La inacción municipal permite actuar contra el planeamiento?
+3. Se pide licencia para una actividad que requiere autorización ambiental preceptiva, todavía no obtenida. ¿Puede el Ayuntamiento resolver favorablemente porque se agota el plazo ordinario de obras?
+4. Una obra ya autorizada está sin terminar cuando se aprueba un nuevo planeamiento que resulta incompatible con la licencia. ¿Puede el municipio suspenderla cautelarmente sin límite temporal y revocarla sin audiencia?
+5. Una licencia de obras no indica plazo de comienzo, suspensión ni terminación; tampoco consta duración en el proyecto. ¿Qué límites supletorios debes recordar?
+6. Una actividad periódica desmontable reúne todos los requisitos urbanísticos de la autorización provisional. ¿Puede autorizarse de una vez durante seis años? ¿Se indemniza al promotor por el desmontaje debido al vencimiento?
+
+## Soluciones de los casos
+
+1. **Comunicación previa.** Hay que acreditar la transmisión y el requisito del art. 156.1.a; no solicitar necesariamente una licencia nueva. Si se omite la comunicación, los titulares responden solidariamente de las responsabilidades derivadas de la actuación amparada por la licencia. [Art. 157.2.a](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-73).
+2. **Se interrumpe el cómputo y se reinicia al atender el requerimiento.** No confundir la antelación de quince días del art. 158.2, con sus salvedades, con los veinte días hábiles de reacción municipal del apartado 5. Los veinte días hábiles se cuentan desde la presentación. La falta de respuesta no legaliza lo contrario al planeamiento (art. 159.1). [Art. 158.2–5](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-74).
+3. **No.** Se suspenden la tramitación de la licencia y el plazo de resolución hasta acreditar el resultado ambiental favorable y, cuando proceda, incorporar sus medidas al proyecto. Una autorización ausente o desfavorable impide conceder la licencia. [Art. 163.2](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-79).
+4. **No en ambos casos.** Se declara motivadamente la disconformidad y se acuerda una suspensión de hasta cuatro meses. Durante ese periodo, antes de revocar total o parcialmente, se oye a la persona interesada y se determina, si corresponde, la indemnización y las condiciones de terminación o continuación. [Art. 162.2](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-78).
+5. **Tres meses para comenzar y quince meses desde la notificación para terminar.** La suspensión no puede superar un mes seguido ni, sumada, el 20 % del tiempo total previsto. Si el proyecto sí fija duración, esta se cuenta desde que termina el plazo inicial de tres meses. No confundirlos con el plazo para resolver la solicitud. [Art. 167.2](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-83).
+6. **No y no.** Para actividades periódicas, la autorización única alcanza cuatro años como máximo y admite renovación por igual periodo mediante nueva solicitud una vez transcurrido el periodo. El vencimiento comporta el cese y desmontaje, sin indemnización por esa causa. [Art. 172.1–3 y 5](https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1#a1-88).
+
+| Supuesto | Plazo que debes aplicar | Punto de partida o referencia |
+| --- | --- | --- |
+| Declaración o comunicación (art. 158.2–3) | Al menos **15 días** de antelación, con las salvedades del planeamiento y las ordenanzas | Fecha prevista de inicio. Si se requiere subsanación, el cómputo se reinicia al atenderla. |
+| Reacción municipal (art. 158.5) | **20 días hábiles** | Presentación de la declaración o comunicación. |
+| Inicio de obra sin plazo expreso (art. 167.2.a) | **3 meses** | Recepción de la notificación de concesión. |
+| Terminación sin plazo en licencia ni proyecto (art. 167.2.c) | **15 meses** | Notificación de la concesión. No se añaden los tres meses iniciales. |
+
+> **¡Foco Examen!** Separa los tres relojes: plazo del procedimiento (art. 166), antelación y reacción ante declaración/comunicación (art. 158), y ejecución de la obra ya autorizada (art. 167). La autorización ambiental pendiente no permite conceder por silencio.

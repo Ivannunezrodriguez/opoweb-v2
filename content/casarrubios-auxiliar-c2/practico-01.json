@@ -48,7 +48,7 @@
         "El día de emisión del requerimiento."
       ],
       "correcta": 0,
-      "explicacion": "Para una persona obligada a la vía electrónica, cuenta la fecha de la subsanación electrónica.",
+      "explicacion": "El artículo 68.4 obliga a subsanar la presentación presencial mediante el canal electrónico cuando el solicitante está obligado a usarlo. La fecha a efectos de presentación es la de esa subsanación, no la entrega en papel ni la emisión del requerimiento.",
       "fuente": {
         "texto": "Ley 39/2015 · art. 68",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68"
@@ -82,7 +82,7 @@
         "No existe trámite de subsanación de la representación."
       ],
       "correcta": 2,
-      "explicacion": "La falta se puede subsanar dentro de diez días o de un plazo superior cuando las circunstancias del caso lo requieran.",
+      "explicacion": "El artículo 5.6 concede diez días para acreditar la representación, ampliables a un plazo superior si el caso lo requiere. No confundir con otros tipos de subsanación ni entender que el defecto determina por sí solo el rechazo definitivo.",
       "fuente": {
         "texto": "Ley 39/2015 · art. 5",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a5"
@@ -99,7 +99,7 @@
         "Únicamente una confirmación visual sin copia."
       ],
       "correcta": 0,
-      "explicacion": "El recibo se genera automáticamente e incorpora copia autenticada, fecha y hora y número de entrada; también se acredita la documentación adjunta.",
+      "explicacion": "El recibo electrónico acredita el contenido mediante copia autenticada, momento de presentación y asiento de entrada; también acredita los documentos acompañantes de manera que se preserve su integridad. Una pantalla de confirmación sin copia ni número de registro no equivale al recibo del artículo 16.3.",
       "fuente": {
         "texto": "Ley 39/2015 · art. 16",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16"
@@ -116,7 +116,7 @@
         "No; con carácter general no debe exigir que se aporte otra vez."
       ],
       "correcta": 3,
-      "explicacion": "Con carácter general se puede recabar la documentación ya aportada; excepcionalmente se puede pedir de nuevo si no se consigue recabar, conforme al artículo.",
+      "explicacion": "El artículo 28.2–3 evita volver a pedir documentos ya disponibles. Si se aportaron antes, la interesada indica cuándo y ante qué órgano; la Administración los recaba, con las salvedades de oposición y consentimiento legal. Solo excepcionalmente, si no logra obtenerlos, puede solicitarlos otra vez.",
       "fuente": {
         "texto": "Ley 39/2015 · art. 28",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a28"
@@ -125,7 +125,7 @@
     {
       "id": "CAS-PR01-08",
       "tipo": "Registro y plazos",
-      "pregunta": "El requerimiento concede diez días y no dice que sean naturales. ¿Cómo se computan conforme a la regla general?",
+      "pregunta": "El requerimiento concede diez días. Ni una ley ni el Derecho de la Unión Europea establecen un cómputo distinto. ¿Cómo se computan?",
       "opciones": [
         "Como naturales, incluidos fines de semana y festivos.",
         "Como hábiles, excluyendo sábados, domingos y festivos.",
@@ -133,7 +133,7 @@
         "Como días de apertura de la oficina, aunque el calendario los declare inhábiles."
       ],
       "correcta": 1,
-      "explicacion": "Si la norma no dispone otra cosa, los plazos en días se entienden hábiles.",
+      "explicacion": "El plazo se cuenta en días hábiles, sin sábados, domingos ni festivos declarados. La apertura de una oficina en un día inhábil no lo convierte en hábil a estos efectos.",
       "fuente": {
         "texto": "Ley 39/2015 · art. 30",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30"
@@ -159,7 +159,7 @@
     {
       "id": "CAS-PR01-10",
       "tipo": "Registro y plazos",
-      "pregunta": "La interesada pide ampliar un plazo que ya ha vencido. ¿Puede concederse una ampliación ordinaria al amparo de este artículo?",
+      "pregunta": "La interesada pide ampliar un plazo que ya ha vencido. ¿Puede concederse una ampliación ordinaria al amparo del artículo 32 de la Ley 39/2015?",
       "opciones": [
         "Sí; siempre que no exceda de la mitad del plazo original.",
         "Sí; si presenta el escrito el primer día hábil siguiente.",
@@ -167,7 +167,7 @@
         "Sí; automáticamente cuando el trámite era electrónico."
       ],
       "correcta": 2,
-      "explicacion": "Ni la petición ni la decisión pueden producirse después del vencimiento; un plazo vencido no se amplía.",
+      "explicacion": "La regla de ampliación ordinaria permite, si se cumplen sus requisitos, hasta la mitad del plazo original, pero tanto la solicitud como la decisión deben producirse antes de que venza. El plazo ya vencido no se amplía por esta vía.",
       "fuente": {
         "texto": "Ley 39/2015 · art. 32",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a32"
@@ -184,7 +184,7 @@
         "Diez días."
       ],
       "correcta": 3,
-      "explicacion": "La notificación debe cursarse dentro de los diez días siguientes a la fecha en que se dictó el acto.",
+      "explicacion": "El período general para cursar la notificación es de diez días desde que se dictó el acto; por el art. 30.2 son hábiles salvo cómputo legal distinto. No confundir este plazo con los diez días naturales de acceso a una notificación electrónica obligatoria.",
       "fuente": {
         "texto": "Ley 39/2015 · art. 40",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a40"
@@ -218,7 +218,7 @@
         "Se entiende rechazada."
       ],
       "correcta": 3,
-      "explicacion": "En este caso la ley vincula el rechazo al transcurso de diez días naturales sin acceso.",
+      "explicacion": "Si la relación electrónica es obligatoria o la persona eligió expresamente esa notificación, la falta de acceso durante diez días naturales desde la puesta a disposición produce el rechazo. No se cuenta solo en días hábiles ni a partir del correo de aviso.",
       "fuente": {
         "texto": "Ley 39/2015 · art. 43",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43"
@@ -269,7 +269,7 @@
         "Ningún recurso administrativo."
       ],
       "correcta": 0,
-      "explicacion": "Contra resoluciones que no ponen fin a la vía administrativa procede alzada ante el superior.",
+      "explicacion": "La alzada corresponde al superior jerárquico porque el acto no agota la vía administrativa. Puede presentarse ante el órgano autor o ante el competente para resolver; no es reposición ni revisión extraordinaria.",
       "fuente": {
         "texto": "Ley 39/2015 · art. 121",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a121"
@@ -286,7 +286,7 @@
         "En cualquier momento sin límite."
       ],
       "correcta": 1,
-      "explicacion": "El plazo de interposición de la alzada frente a un acto expreso es un mes.",
+      "explicacion": "Se dispone de un mes para interponer alzada contra un acto expreso. Los tres meses corresponden a su resolución y notificación; frente a un acto presunto, la interposición puede realizarse desde que surte efecto el silencio, sin ese plazo mensual.",
       "fuente": {
         "texto": "Ley 39/2015 · art. 122",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a122"
@@ -303,7 +303,7 @@
         "Reposición potestativa ante el mismo órgano o impugnación directa ante la jurisdicción contenciosa."
       ],
       "correcta": 3,
-      "explicacion": "Contra actos que agotan la vía administrativa cabe la reposición potestativa o la impugnación directa en vía contenciosa.",
+      "explicacion": "La reposición es opcional, ante el órgano que dictó el acto, o puede acudirse directamente al orden contencioso-administrativo. Si se elige reposición, se espera su resolución expresa o desestimación presunta antes del recurso judicial.",
       "fuente": {
         "texto": "Ley 39/2015 · art. 123",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a123"
@@ -312,7 +312,7 @@
     {
       "id": "CAS-PR01-19",
       "tipo": "Notificaciones y recursos",
-      "pregunta": "La interesada recurre una resolución y no se acuerda expresamente ninguna suspensión. ¿La mera interposición suspende por regla general la ejecución?",
+      "pregunta": "La interesada recurre una resolución sin solicitar la suspensión. ¿La mera interposición suspende por regla general la ejecución?",
       "opciones": [
         "No, salvo que una disposición establezca lo contrario.",
         "Sí, siempre, hasta la resolución del recurso.",
@@ -320,7 +320,7 @@
         "Solo sí cuando el escrito se presenta en papel."
       ],
       "correcta": 0,
-      "explicacion": "Como regla general, recurrir no suspende la ejecución; la suspensión tiene sus propios requisitos.",
+      "explicacion": "Recurrir no paraliza por sí solo el acto, salvo que una disposición lo establezca. El art. 117 contempla suspensión acordada de oficio o a petición y, si se solicita, suspensión por falta de decisión expresa notificada en un mes desde la entrada en el registro electrónico competente.",
       "fuente": {
         "texto": "Ley 39/2015 · art. 117",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a117"
@@ -337,7 +337,7 @@
         "No, pero solo si hay un recurso de alzada ya presentado."
       ],
       "correcta": 2,
-      "explicacion": "Fuera de las excepciones legales, se debe dictar resolución expresa y notificarla.",
+      "explicacion": "El vencimiento del plazo no borra el deber de resolver y notificar expresamente si no concurre una excepción legal. En procedimientos iniciados a solicitud, el sentido del silencio afecta al contenido de la resolución posterior según el art. 24.3, no elimina ese deber.",
       "fuente": {
         "texto": "Ley 39/2015 · art. 21",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21"

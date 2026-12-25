@@ -584,11 +584,23 @@ const QUICK_FICHA_HOSTS = new Set([
   'www.novell.com', 'novell.com', 'www.usb.org', 'usb.org',
   'www.intel.com', 'intel.com', 'nvmexpress.org', 'www.nvmexpress.org', 'www.postgresql.org', 'www.sqlite.org', 'openstax.org', 'www.omg.org', 'swehb.nasa.gov', 'www.mongodb.com', 'csrc.nist.gov', 'top10.owasp.org', 'api-security.owasp.org', 'cheatsheetseries.owasp.org', 'www.cisa.gov', 'cisagov.github.io', 'docs.python.org'
 ]);
+// Fuentes revisadas de los temas TIC 33–40; no habilitar hosts compartidos completos.
+const QUICK_FICHA_EXACT_URLS = new Set([
+  'https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html',
+  'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf',
+  'https://www.cisco.com/c/en/us/td/docs/sanity/suman/CPwE-Physical-Infrastructure_Feb2023.html',
+  'https://1.ieee802.org/maintenance/p802-1q-rev/',
+  'https://1.ieee802.org/tsn/802-1ax-rev/',
+  'https://1.ieee802.org/security/802-1x/',
+  'https://github.com/cisagov/kev-data',
+  'https://asvs.owasp.org/',
+  'https://devguide.owasp.org/en/05-implementation/05-static-analysis/'
+]);
 function validQuickFichaSource(source) {
   if (!source || typeof source.label !== 'string' || !source.label.trim()) return false;
   try {
     const url = new URL(source.url);
-    return url.protocol === 'https:' && QUICK_FICHA_HOSTS.has(url.hostname) &&
+    return url.protocol === 'https:' && (QUICK_FICHA_HOSTS.has(url.hostname) || QUICK_FICHA_EXACT_URLS.has(url.href)) &&
       !url.username && !url.password;
   } catch (_) { return false; }
 }

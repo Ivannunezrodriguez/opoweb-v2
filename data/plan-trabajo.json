@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "policy": {
     "purpose": "Registro MAESTRO único, editable solo en repositorio privado opoweb-dev. opoweb-v2/data/plan-trabajo.json es copia filtrada y derivada para plan.html, nunca se edita directamente.",
     "states": [
@@ -421,7 +421,8 @@
             "content/jccm-2026/auxiliar-c2-excel-2019-01.html",
             "content/jccm-2026/inscripcion-turno-libre-2026.html",
             "content/jccm-2026/union-europea-comun.html",
-            "content/jccm-2026/tema-04-test.html"
+            "content/jccm-2026/tema-04-test.html",
+            "content/jccm-2026/informatica-c1-acceso-datos.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -503,7 +504,8 @@
             "15/12: guía de solicitud de los tres procesos, con fichas oficiales exactas, última solicitud válida por proceso, registro separado del 046, bonificación general y exención especial. La URL 1014757 devolvió el buscador en consulta directa; se prioriza el portal oficial. DOCM, pruebas de portada y guía, Chromium 390/1280 PASS. No se inició ningún trámite.",
             "15/12: Pages verificado para tres selectores, cuatro guías, cinco prácticas de 50 preguntas + 8 reservas, portada, inscripción y repaso común UE.",
             "15/12: T04 Auxiliar C2: cuatro incisos del programa oficial corregido y 19 anclas BOE confirmados; matriz enlaza las 45 preguntas ya cotejadas. E2E ordinario 49565570394 validó corrección y reinicio en local y Pages (escritorio/móvil) sobre el mismo banco, que se conserva intacto.",
-            "15/12: T03 Auxiliar C2: alineados manual, ficha, aviso, banco y matriz con el programa corregido y las 79 preguntas. Las aserciones de T03 pasaron en el E2E ordinario 49565570394 a 390/1280 local y Pages. 79 enunciados, alternativas y claves idénticos; 54 referencias en matriz. Ejemplo focal de arts. 48.8 y 53.1."
+            "15/12: T03 Auxiliar C2: alineados manual, ficha, aviso, banco y matriz con el programa corregido y las 79 preguntas. Las aserciones de T03 pasaron en el E2E ordinario 49565570394 a 390/1280 local y Pages. 79 enunciados, alternativas y claves idénticos; 54 referencias en matriz. Ejemplo focal de arts. 48.8 y 53.1.",
+            "25/12/2026 · Informática C1 T28 (específico 18). Adaptación de #8065339361 cotejada con el programa individualizado de 20/11/2026, Microsoft, Oracle Java SE 21, OWASP y WHATWG. Guía, ficha, test local de 12 preguntas con 36 distractores explicados, trampa y fuente, supuesto de 15 minutos con rúbrica de cuatro puntos. Enlaces desde ficha y visor sin alterar la acreditación del programa. PASS validador de programas individualizados, navegación de tres itinerarios y seis recorridos de corrección con DOM simulado. SQLite verifica aislamiento de unidad, reversión ante fallo de auditoría y repetición sin duplicar. No prueba controladores reales. Pendientes publicación, teclado y móvil en Pages."
           ],
           "remainingSubsteps": [
             "T03: comprobar los textos nuevos tras publicación y terminar el cotejo exhaustivo de los apartados del programa (79 preguntas existentes, no 60). No repetir la prueba funcional si la lógica no cambia.",
@@ -517,7 +519,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Fondo activo (no suspender): aprovechar primero incisos comunes de TIC Toledo y legislación municipal; un bloque específico completo cuando no desplace prioridad inmediata. Objetivo de preparación interna septiembre 2027; previsión institucional último trimestre 2027, aún no fecha oficial. No generar nuevas microfichas aisladas ni repetir guía T1/T2; aumentar intensidad según calendario oficial y finalización de las municipales.",
+          "nextAction": "Verificar tras publicación ordinaria el enlace T28 específico 18, sus 12 correcciones y el supuesto en móvil y escritorio. Mantener el cruce por incisos de Dot con TIC Toledo, sin duplicar bancos ni acreditar cobertura total. Fondo activo (no suspender): aprovechar primero incisos comunes de TIC Toledo y legislación municipal; un bloque específico completo cuando no desplace prioridad inmediata. Objetivo de preparación interna septiembre 2027; previsión institucional último trimestre 2027, aún no fecha oficial. No generar nuevas microfichas aisladas ni repetir guía T1/T2; aumentar intensidad según calendario oficial y finalización de las municipales.",
           "priority": "ALTA"
         },
         {
@@ -769,7 +771,7 @@
           "title": "Hemeroteca de exámenes reales y pool transversal de preguntas oficiales",
           "state": "EN_CURSO",
           "acceptance": "Primera entrega usable: localizar al menos tres cuestionarios reales de dos organismos distintos, incluyendo reutilización del examen La Puebla existente sin duplicarlo, y al menos una nueva pareja cuestionario/plantilla oficial. Catálogo con organismo, puesto/subgrupo, convocatoria, fecha, ejercicio, URL oficial, versión, procedencia y condiciones de reutilización. Importador normalizado e idempotente para preguntas/opciones, claves definitivas/provisionales/no acreditadas, reservas y anulaciones; conservar texto original, número y versión, tema y referencias al corte normativo. No incorporar preguntas con clave dudosa, anulada o desactualizada al pool activo salvo etiqueta y modo histórico no puntuable; mantener simulacro histórico fiel a la plantilla aplicable. Detectar duplicados exactos y proponer equivalencias semánticas para revisión sin perder procedencia. Integrar filtro por tema/organismo/año y modo solo preguntas oficiales en práctica existente; distinguir preguntas propias y adaptadas. Verificar conteos, deduplicación, corrección, navegación móvil/escritorio y publicación filtrada mediante CI agrupada. No copiar material de terceros sin permiso; enlazar cuando no haya reutilización autorizada.",
-          "nextAction": "Hemeroteca de fondo: solo exámenes y plantillas oficiales pertinentes para convocatorias activas cercanas, respetando procedencia/permisos y sin reutilizar ítems no cotejados. No dedicar ciclos a búsquedas generales ni procesos celebrados salvo acto oficial/valor directo.",
+          "nextAction": "Tras publicación ordinaria comprobar en Pages las dos filas Madrid TIC, cuatro enlaces, filtros Madrid/2026/informática, combinación incompatible y reinicio; confirmar que el catálogo privado no se sirve y TIC conserva caché v5. Luego solo exámenes/plantillas oficiales pertinentes para convocatorias activas cercanas, respetando procedencia y permisos; no duplicar bancos ni importar ítems no cotejados.",
           "evidencePaths": [
             "data/plan-trabajo.json",
             "content/la-puebla/simulacros.json",
@@ -794,7 +796,8 @@
             "13/12: Hemeroteca en Pages con seis recursos; filtro de organismo/año/puesto, combinación sin resultados y reinicio verificados a 390/1280.",
             "14/12: Indexadas las tres plantillas definitivas oficiales del proceso histórico de Casarrubios, BOE-A-2025-21489; sin cuadernillos ni importación. Primero anula 22 y usa R1; tercero corrige pregunta 2 del supuesto 2. Se mantiene separado de las bases de diciembre de 2026.",
             "14/12: tres parejas cuadernillo/plantilla definitiva ordinaria de JCCM, OEP 2023–2024. Cotejados seis PDF, fechas, turno y recuentos; se registran solo enlaces, diferencias de formato y sustituciones, sin copiar claves o enunciados. Node pasa y rechaza provisional.",
-            "15/12/2026: Examen real Diputación C1 OPE 2026, primer ejercicio: 14 páginas transcritas, 50 ordinarias + 5 reservas, 220 alternativas, numeración original y clasificación temática orientativa. Validación estructural en memoria: 55 IDs únicos, 55 enunciados/opciones no repetidos dentro del examen, cuatro opciones cada uno y 14 páginas representadas. Sin hoja personal, clave oficial, revisión jurídica completa, segundo cotejo literal ni permiso de publicación; se conserva privado y no puntuable."
+            "15/12/2026: Examen real Diputación C1 OPE 2026, primer ejercicio: 14 páginas transcritas, 50 ordinarias + 5 reservas, 220 alternativas, numeración original y clasificación temática orientativa. Validación estructural en memoria: 55 IDs únicos, 55 enunciados/opciones no repetidos dentro del examen, cuatro opciones cada uno y 14 páginas representadas. Sin hoja personal, clave oficial, revisión jurídica completa, segundo cotejo literal ni permiso de publicación; se conserva privado y no puntuable.",
+            "25/12/2026 · Integrados los dos registros de solo enlace de Madrid TIC C1 (27/06/2026, 90 y 30 preguntas), con cuatro enlaces a cuadernillos y plantillas definitivas y filtro de organismo/año/puesto. Entrega Dot #8027367687, destino combinado #8055311080: los blobs de practice.html y catálogo coinciden exactamente con los prevalidados. Verificación independiente: 11 registros anteriores idénticos, 13 totales, ambos nuevos SOLO_ENLACE con activePoolAllowed false, catálogo publicationAllowed false, dos filas públicas y cuatro enlaces, sin modificar línea de caché TIC v5. No se copia ni activa ninguna pregunta o clave. Dot verificó previamente el funcionamiento en Chromium local 390/1280 y exportación candidata #8059192416; el lote integrado necesita publicación ordinaria y comprobación en Pages."
           ]
         },
         {
@@ -944,7 +947,8 @@
             "assets/app.js",
             "content/casarrubios-auxiliar-c2/psicotecnico.js",
             "index.html",
-            "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27063"
+            "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27063",
+            "https://www.boe.es/buscar/act.php?id=DOCM-q-2023-90063&p=20261029&tn=1"
           ],
           "completedSubsteps": [
             "07/12: ficha de bases e inscripción, estructura de los tres ejercicios y bolsa, 41 temas en títulos abreviados con Anexo I completo enlazado, ruta inicial de reutilización y huecos. Preparación específica incompleta.",
@@ -968,9 +972,10 @@
             "15/12: práctica focal Access T41, ocho preguntas originales sobre relaciones, criterios, Null, selección, formularios e informes. Cotejo Microsoft y Node de la tabla, teclado/navegación 390/1280 PASS. No acredita ejecución de Access ni cubre el tema completo. Pendiente Pages.",
             "15/12: en Pages las prácticas T37 prevención y T41 Access con blobs exactos, previamente verificadas en Chromium.",
             "18/12: supervisión focal de siete situaciones de protección de datos T39. Se corrige caso 7 por art. 77.2 LO 3/2018 vigente desde 10/05/2023 y se conserva distinción de potestades generales RGPD. El error estaba también en manual C2 T10, DT-C2-T10-014 y su copia DIP-C2-SIM-005-Q28; corregidos en lote con misma clave. Prueba Node de mapa y página PASS, confrontación JSON de todos los IDs/claves y copia PASS. Pendiente verificar publicación corregida.",
-            "24/12/2026 · Lote Dot #8035428064. Verificadas las 13 bases y destinos sobre 2514971. BOP 232, anexo I pp. 25–26 y base 4.2, DOCM 2026/8840 y BOE-A-2026-27063. Tres plazas, 20 hábiles, 28/12/2026 primer hábil y 26/01/2027 fin calculado sujeto a rectificación. 31 casos razonados T21/22/23/32/34, cinco focos y tabla de competencias. Cotejo focal del Estatuto, ordenanza electrónica y corrección, LCSP, TRLOTAU, INE DPOP20554 y BOP 218/2023. Node con DOM simulado sobre 3 bancos (120 preguntas) verifica blanco, respuesta tardía, reloj y reinicio. Mapa de 41 entradas. Pages previo aún con ficha anterior."
+            "24/12/2026 · Lote Dot #8035428064. Verificadas las 13 bases y destinos sobre 2514971. BOP 232, anexo I pp. 25–26 y base 4.2, DOCM 2026/8840 y BOE-A-2026-27063. Tres plazas, 20 hábiles, 28/12/2026 primer hábil y 26/01/2027 fin calculado sujeto a rectificación. 31 casos razonados T21/22/23/32/34, cinco focos y tabla de competencias. Cotejo focal del Estatuto, ordenanza electrónica y corrección, LCSP, TRLOTAU, INE DPOP20554 y BOP 218/2023. Node con DOM simulado sobre 3 bancos (120 preguntas) verifica blanco, respuesta tardía, reloj y reinicio. Mapa de 41 entradas. Pages previo aún con ficha anterior.",
+            "25/12/2026 · Casarrubios, base fb150e2a. BOP 232 anexo I, T31 y T33. Integración de Dot #8043436315 y #8055311080 tras cotejo de bases, rutas y diferencias. 12 casos razonados, 11 preguntas de repaso previas conservadas. Dos tablas y Foco Examen. Precisiones de plazos del art. 158, repercusión obligatoria del art. 142.2 y ejemplo acumulado del art. 139.1.b TRLOTAU (texto de 29/10/2026). Bancos #8047569713, #8051623568 y #8052869422: 50 + 4 + 13 ítems revisados, sin cambiar las 120 claves, opciones ni IDs. Cotejo focal de fuentes jurídicas, municipales, lingüísticas y de ofimática. PASS estructura de 120 preguntas, renderizado de manuales, mapa 41 y motor local con DOM simulado (ocultación, blanco, vencimiento y reinicio). Pages previo aún con ficha anterior. No acredita auditoría semántica integral ni publicación."
           ],
-          "nextAction": "Verificar publicación ordinaria de ficha, plazo, 31 casos y tres entrenamientos en móvil y escritorio. Probar blanco y vencimiento con teclado. Vigilar rectificaciones, admisión y fecha de examen."
+          "nextAction": "Tras publicación ordinaria verificar T31 y T33 desde el mapa, 12 casos, tablas, corrección y navegación con teclado en los tres entrenamientos de móvil y escritorio. Verificar también el lote anterior de 31 casos. Vigilar rectificaciones del BOE-A-2026-27063 y admisión. El 26/01/2027 sigue siendo el fin calculado, sujeto a cambios."
         },
         {
           "id": "STUDY-TOLEDO-TIC-C1-01",
@@ -1099,9 +1104,10 @@
             "24/12/2026 · T34 redes: cotejo focal RFC 9915 (STD 102, enero 2026, sustituye RFC8415), RA y SLAAC RFC4861/4862, DNS serve-stale RFC8767, IPv6 RFC4291/8200, /31 RFC3021, NAPT RFC3022, ópticas Juniper/Cisco y ENS anexo II op.cont.4 según disponibilidad ALTA. Manual con 4 Foco Examen y tablas capas/CIDR/IPv4-IPv6, 8 tarjetas actualizadas. 12 IDs y claves conservados, opción correcta T34-005 precisada sin cambiar posición, referencias 001/011 y explicaciones focales ajustadas. Supuesto B precisa refresco/TTL y D independencia por riesgo, 4×5, CSS impresión. PASS Node T34 y regresión de prefijo más específico; Python ipaddress /26 62 hosts ordinarios, /31 2 extremos punto a punto. Cotejo focal, no auditoría integral. Las alternativas ENS dependen del nivel de disponibilidad, no se presume categoría ni se ordena duplicar cualquier enlace. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales.",
             "24/12/2026 · T35 LAN: cotejo focal IEEE 802.3/802.11, 802.1Q-2022 (RSTP, 802.1w histórico), 802.1AX-2020, 802.1X-2020, RFC3748 y RFC9190 §5.4, RD 311/2022 anexo II mp.com.4. Manual con cuatro Foco Examen y tablas, distinción de refuerzos ENS, EAPOL/RADIUS y comprobación de revocación en EAP-TLS con TLS 1.3. 8 tarjetas actualizadas; 7 referencias de banco y 2 justificaciones afinadas, conservados 12 IDs, claves, opciones y explicaciones por opción. Supuesto 4×5, rúbrica ENS contextual, decisión de acceso y baja con comprobación de sesiones, CSS de impresión. PASS Node T35 e invariantes de banco. Cotejo focal, no auditoría integral. No se asigna categoría ENS a la biblioteca ficticia ni se toma NIST SP 800-153 como especificación WPA3. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales.",
             "24/12/2026 · T37 OSI/TCP-IP: cotejo focal de UIT-T X.200 (07/1994), RFC1122/826/4861/5737/9293/768/1035/3596/9232, IANA y RGPD arts. 5, 6 y 32. Manual con cuatro Foco Examen y tablas OSI-TCP/IP, encapsulación, TCP/UDP y diagnóstico; 8 tarjetas. Enunciado 005 distingue primera trama de datos tras resolver vecino de solicitud ARP broadcast; 001/004 vinculan a recomendación X.200 española; 009/012 justifican DNS y privacidad. Conservados 12 IDs, claves, alternativas y explicaciones por opción. Supuesto B explicita /24, ruta por defecto sin más específica ni NAT, D privacidad y conservación; 4×5 preservado, CSS impresión. PASS Node T37, invariantes de banco y Python ipaddress (router local, destino fuera de subred y prefijo documental). Cotejo focal, no auditoría integral. Las direcciones son ejemplos documentales, no configuración de producción; no se presume categoría ENS ni periodo de conservación universal. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales.",
-            "24/12/2026 · T39–40 cotejo focal de #7977267306. T39 NIST 800-41/94/77/207/61r3, glosario falso positivo y CISA KEV (CVE, no producto comprometido); ENS RD311/2022 arts.25,33.2, op.exp.7/9, ITS 2018 IV y RGPD arts.33–34 con umbrales diferenciados, plazo 72 h condicionado, deber de registro y excepciones. Enunciados 004/010 precisados, refs 004/009/010; rúbrica D integra evaluación/escalado sin sumar puntos. T40 OWASP web 2025/API 2023; catálogo NIST SSDF v1.1 final 03/02/2022, v1.2 borrador 17/12/2025 al 24/12/2026, ASVS 5.0.0 y Developer Guide; API1 autorización por objeto, federación vs verificador local, pregunta 010 fechada, refs 010/012. Ambos manuales epígrafes literales, tablas y 11 Foco Examen, 16 tarjetas, 24 IDs/claves/alternativas/explicaciones por opción intactos, dos supuestos 4×5 cada uno y CSS impresión. PASS Node T39/T40 e invariantes de banco. Cotejo focal, no auditoría integral. No presumir compromiso local, categoría ENS, impacto significativo o brecha personal ni convertir fechas de CISA en obligaciones municipales. ASVS como apoyo verificable, no certificación. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales."
+            "24/12/2026 · T39–40 cotejo focal de #7977267306. T39 NIST 800-41/94/77/207/61r3, glosario falso positivo y CISA KEV (CVE, no producto comprometido); ENS RD311/2022 arts.25,33.2, op.exp.7/9, ITS 2018 IV y RGPD arts.33–34 con umbrales diferenciados, plazo 72 h condicionado, deber de registro y excepciones. Enunciados 004/010 precisados, refs 004/009/010; rúbrica D integra evaluación/escalado sin sumar puntos. T40 OWASP web 2025/API 2023; catálogo NIST SSDF v1.1 final 03/02/2022, v1.2 borrador 17/12/2025 al 24/12/2026, ASVS 5.0.0 y Developer Guide; API1 autorización por objeto, federación vs verificador local, pregunta 010 fechada, refs 010/012. Ambos manuales epígrafes literales, tablas y 11 Foco Examen, 16 tarjetas, 24 IDs/claves/alternativas/explicaciones por opción intactos, dos supuestos 4×5 cada uno y CSS impresión. PASS Node T39/T40 e invariantes de banco. Cotejo focal, no auditoría integral. No presumir compromiso local, categoría ENS, impacto significativo o brecha personal ni convertir fechas de CISA en obligaciones municipales. ASVS como apoyo verificable, no certificación. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales.",
+            "25/12/2026 · Base dcdca786. Comprobada por HTTPS y SHA de blob la paridad de 26 + 14 + 28 rutas editoriales anteriores en Pages, incluidas las preguntas sin cambio de T32. Integración focal de #8044819618, #8050277140 y #8054041280. Reproducida la caída a extracto de T33/34/35/39/40. Nueve URL exactas cotejadas con scikit-learn, NIST, Cisco, IEEE 802, CISA y OWASP. Prueba aislada del renderizador real sobre 40 fichas, 320 tarjetas y cinco enlaces negativos. Reproducida la reaparición de un borrador corregido desde otra pestaña. PASS Node con DOM y almacenamiento sintéticos en ambos simulacros, 45 preguntas sin soluciones antes de corregir, correspondencia al barajar, foco, blanco, reanudación, entrega manual y vencimiento, carga concurrente, borrador anterior y cuota. 480 ítems con cuatro alternativas y controles estructurales. Sin cambio de clave de progreso. Pendiente navegador, validación completa de exportación y publicación del nuevo lote."
           ],
-          "nextAction": "Verificar estado de publicación ordinaria y paridad exacta de lotes editoriales 26+14 y T32–35/T37/T39–40, QA navegador/PDF con soluciones abiertas y teclado, minitest barajado, dos simulacros y árbol accesible. Revisar cobertura integral por epígrafe, incl. T04–05 con DOT según reserva y bloques pendientes, sin volver a generar los bancos ya examinados. No marcar HECHO por el cotejo focal."
+          "nextAction": "Comprobar tras publicación ordinaria las cinco fichas en móvil y escritorio, los dos simulacros con teclado y árbol de accesibilidad y la reanudación en dos pestañas con datos sintéticos. Verificar los PDF pendientes y minitest, revisar cobertura integral por epígrafe, incl. T04–05 según reservas de Dot. Conservar caché TIC v5 al integrar Hemeroteca. No cerrar por recuento."
         }
       ]
     },
@@ -11408,6 +11414,19 @@
         "content/toledo-especialista-tic-c1/tema-40/supuesto.html"
       ],
       "limit": "Cotejo focal, no auditoría integral. No presumir compromiso local, categoría ENS, impacto significativo o brecha personal ni convertir fechas de CISA en obligaciones municipales. ASVS como apoyo verificable, no certificación. Impresión estática; QA navegador/PDF y Pages pendientes. Sin Actions manuales."
+    },
+    {
+      "id": "LOG-20261225-HEMEROTECA-MADRID-TIC",
+      "at": "2026-12-25",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "Integrados dos registros históricos de Madrid TIC C1 y su acceso en Hemeroteca; 90+30 preguntas solo vía enlaces oficiales, 13 registros privados (11 anteriores intactos), cuatro enlaces de cuestionario/plantilla y dos filas públicas. Blobs exactos a conciliación Dot; validación estructural y v5 conservado.",
+      "evidence": [
+        "practice.html"
+      ],
+      "limit": "No se publica catálogo privado ni se incorpora ninguna pregunta al pool. Cotejo de fuentes y navegador preintegración documentado por Dot; este ciclo verifica identidad de blobs y estructura, no publicación Pages ni cierre integral."
     }
   ],
   "decisions": [
@@ -11846,5 +11865,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-24T19:31:55.000Z"
+  "updatedAtUtc": "2026-12-25T14:36:03.000Z"
 }
