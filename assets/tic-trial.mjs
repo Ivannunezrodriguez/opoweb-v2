@@ -55,7 +55,8 @@ function init(){
     card.scrollIntoView({block:'start'});
   };
   const draft=key+'-draft', duration=3600000;
-  let state=null,interval,finished=false;
+  const tabId=crypto.randomUUID();
+  let state=null,interval,finished=false,volatileDraft=false,lostDraft=false;
   const format=n=>n.toFixed(2).replace('.',',');
   function add(parent,tag,text){
     const node=document.createElement(tag);
@@ -91,11 +92,27 @@ function init(){
     start.textContent=d?(d.end<=Date.now()?'Corregir intento vencido':'Continuar simulacro'):'Empezar simulacro';
   }
   function persist(){
-    try{localStorage.setItem(draft,JSON.stringify(state));}
-    catch{get('warning').textContent='Sin espacio local. Mantén esta página abierta hasta corregir.';}
+    try{localStorage.setItem(draft,JSON.stringify(state));return true;}
+    catch{get('warning').textContent='Sin espacio local. Mantén esta página abierta hasta corregir.';return false;}
+  }
+  // Una pestaña que retoma el borrador lo reclama; una anterior no puede
+  // sobrescribir respuestas ni resucitar un intento ya corregido.
+  function ownsDraft(){
+    if(!state)return false;
+    try{
+      const current=stored(draft);
+      return current?current.id===state.id&&current.owner===tabId:volatileDraft;
+    }catch{return volatileDraft;}
+  }
+  function ensureOwner(){
+    if(ownsDraft())return true;
+    lostDraft=true;
+    clearInterval(interval);
+    if(dialog.open)dialog.close();
+    return false;
   }
   function finish(){
-    if(finished||!state)return;
+    if(finished||!state||!ensureOwner())return;
     finished=true;
     clearInterval(interval);
     const {items,answers}=state;
@@ -182,7 +199,9 @@ function init(){
         input.type='radio';input.name='tic-'+i;input.value=j;input.checked=state.answers[i]===j;
         row.append(input,document.createTextNode(' '+String.fromCharCode(65+j)+'. '+opt));
         input.onchange=()=>{
-          if(finished||Date.now()>=state.end){input.checked=false;const old=state.answers[i];if(old!=null)card.querySelectorAll('input')[old].checked=true;tick();return;}
+          if(!state||finished)return;
+          if(!ensureOwner())return;
+          if(Date.now()>=state.end){input.checked=false;const old=state.answers[i];if(old!=null)card.querySelectorAll('input')[old].checked=true;tick();return;}
           state.answers[i]=j;persist();tick();
         };
       });
@@ -190,7 +209,8 @@ function init(){
       blank.setAttribute('aria-label','Dejar en blanco '+(i<40?'pregunta '+(i+1):'reserva '+(i-39)));
       blank.type='button';blank.className='btn secondary';
       blank.onclick=()=>{
-        if(finished||Date.now()>=state.end){tick();return;}
+        if(!state||finished||!ensureOwner())return;
+        if(Date.now()>=state.end){tick();return;}
         card.querySelectorAll('input').forEach(el=>el.checked=false);
         state.answers[i]=null;persist();tick();
       };
@@ -213,8 +233,19 @@ function init(){
           if(!response.ok)throw Error();
           return response.json();
         }));
-        state={scope:scope.value,id:'tic-'+crypto.randomUUID(),items:generate(banks),answers:Array(45).fill(null),end:Date.now()+duration};
-        persist();
+        // Otra pestaña puede haber empezado mientras se cargaban los bancos.
+        state=resume()||{scope:full?'full':'partial',id:'tic-'+crypto.randomUUID(),items:generate(banks),answers:Array(45).fill(null),end:Date.now()+duration};
+      }
+      state.owner=tabId;lostDraft=false;volatileDraft=false;
+      if(!persist()){
+        volatileDraft=!resume();
+        if(!volatileDraft){
+          get('info').textContent='No se pudo retomar de forma segura el borrador guardado. Conserva la pestaña anterior.';
+          state=null;return;
+        }
+      }
+      if(!ownsDraft()){
+        state=null;get('info').textContent='El simulacro está abierto en otra pestaña. Vuelve a continuarlo aquí si lo necesitas.';return;
       }
       render();get('info').textContent='';
     }catch{get('info').textContent='No se pudo abrir la prueba. Comprueba la conexión y vuelve a intentarlo.';}
@@ -222,8 +253,20 @@ function init(){
   };
   get('finish').onclick=()=>{if(confirm('¿Entregar y corregir? Ya no podrás cambiar las respuestas.'))finish();};
   get('exit').onclick=()=>dialog.close();
-  dialog.onclose=()=>{clearInterval(interval);state=null;form.replaceChildren();label();start.focus();get('info').textContent=resume()?'El reloj sigue en marcha. Continúa en este navegador.':'';};
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&dialog.open)tick();});
+  dialog.onclose=()=>{
+    clearInterval(interval);state=null;form.replaceChildren();label();start.focus();
+    get('info').textContent=lostDraft?'El simulacro se retomó o corrigió en otra pestaña. Esta vista se cerró para proteger las respuestas.':
+      resume()?'El reloj sigue en marcha. Continúa en este navegador.':'';
+    lostDraft=false;
+  };
+  window.addEventListener('storage',event=>{
+    if(event.key===draft||event.key===null){
+      if(dialog.open&&!finished&&state)ensureOwner();
+      else if(!dialog.open&&!start.disabled)label();
+    }
+    if(event.key===key||event.key===null)history();
+  });
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&dialog.open){if(finished||ensureOwner())tick();}});
   window.addEventListener('opoweb-pulled',history);
   label();history();start.disabled=false;
 }

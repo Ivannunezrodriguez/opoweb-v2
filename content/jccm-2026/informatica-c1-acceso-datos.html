@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acceso a datos · T28 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}#test,#caso{break-before:page}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 28 · Parte específica 18</p>
+<h1>Acceso a datos con ODBC, JDBC y servicios web</h1>
+<p>Un portal muestra el estado de un expediente. El navegador pide el dato, el servidor comprueba el permiso y el controlador comunica la consulta al gestor. En cada pregunta, localiza <strong>qué componente toma la decisión</strong>.</p>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_0.pdf">Programa individualizado</a> · <a href="https://empleopublico.castillalamancha.es/procesos-selectivos/abiertos/turno-libre/2025-2026-cuerpo-ejecutivo-escala-administrativa-de-0">Proceso oficial</a> · Cotejo de 25/12/2026. Práctica original sin valor oficial. Puedes resolverla sin iniciar sesión. Al recargar se pierden las respuestas.</p>
+<h2>1. Del programa a la fuente de datos</h2>
+<p>Una aplicación puede trabajar con varios sistemas gestores de bases de datos (SGBD). La interfaz común reduce las diferencias en el código de acceso. El <strong>controlador</strong> concreto implementa las operaciones para cada gestor. Antes de cambiar de SGBD revisa el dialecto SQL, los tipos de datos y el soporte de transacciones.</p>
+<h3>ODBC · Open Database Connectivity</h3>
+<p>La aplicación llama al <strong>Driver Manager</strong>, que carga el controlador adecuado. Este se comunica con la fuente. Un <strong>DSN</strong> identifica una configuración de conexión. Con <code>SQLDriverConnect</code> se pueden indicar el controlador y los atributos necesarios directamente en la cadena.</p>
+<ol><li>Reserva los manejadores de entorno, conexión y sentencia. Cada uno identifica un contexto distinto.</li>
+<li>Conecta, prepara la consulta, enlaza los parámetros y ejecuta. <code>SQLFetch</code> permite avanzar por los resultados.</li>
+<li>Si una llamada devuelve <code>SQL_ERROR</code> o <code>SQL_SUCCESS_WITH_INFO</code>, lee los diagnósticos del manejador con <code>SQLGetDiagRec</code>. Recorre los registros desde el primero hasta <code>SQL_NO_DATA</code>. Conserva el estado SQL de cinco caracteres, el código nativo y el mensaje sin difundir datos sensibles.</li>
+<li>Resuelve la transacción si procede, libera la sentencia, desconecta y libera los manejadores restantes.</li></ol>
+<p><a href="https://learn.microsoft.com/en-us/sql/odbc/reference/odbc-architecture?view=sql-server-ver17">Arquitectura ODBC</a> · <a href="https://learn.microsoft.com/en-us/sql/odbc/reference/syntax/sqldriverconnect-function?view=sql-server-ver17">Conexión y atributos</a> · <a href="https://learn.microsoft.com/en-us/sql/odbc/reference/syntax/sqlgetdiagrec-function?view=sql-server-ver16">Diagnósticos</a></p>
+<h3>JDBC · Acceso desde Java</h3>
+<p><code>DataSource</code> proporciona conexiones. En una consulta de lectura, <code>Connection</code> prepara la sentencia, <code>PreparedStatement</code> enlaza los valores y <code>ResultSet</code> permite recorrer filas. Los índices de los parámetros empiezan en <strong>1</strong>.</p>
+<pre><code>String sql = "SELECT estado FROM expediente WHERE id = ? AND unidad = ?";
+try (Connection c = fuente.getConnection();
+     PreparedStatement p = c.prepareStatement(sql)) {
+    p.setLong(1, idValidado);
+    p.setString(2, unidadAutorizada);
+    try (ResultSet filas = p.executeQuery()) {
+        if (filas.next()) mostrar(filas.getString("estado"));
+    }
+}</code></pre>
+<p>Fragmento de lectura con confirmación automática. El servidor obtiene la unidad de la identidad autorizada. El bloque cierra primero el resultado, luego la sentencia y por último la conexión. Si existe un <strong>pool</strong>, se devuelve el uso de la conexión lógica y la física puede reutilizarse.</p>
+<aside><strong>¡Foco Examen!</strong> En una escritura de varios pasos con una conexión local, desactiva la confirmación automática antes de empezar. Comprueba las filas afectadas y llama a <code>commit()</code> solo al completar el conjunto. Si falla antes de confirmar, usa <code>rollback()</code>. Cambiar a confirmación automática durante la transacción puede confirmar sus cambios.</aside>
+<h2>2. Otros proveedores e intercambio entre gestores</h2>
+<p>En ADO.NET, el proveedor ofrece <code>Connection</code> y <code>Command</code>. Un <code>DataReader</code> recorre filas hacia delante en modo de lectura. Un <code>DataAdapter</code> puede llenar un <code>DataSet</code> para trabajar sin mantener abierta la conexión. <a href="https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/ado-net-architecture">Arquitectura de ADO.NET</a>.</p>
+<p>Si un gestor A alimenta a B cada noche, decide entre consultar el origen o copiar datos. En un proceso de extracción, transformación y carga (ETL), conserva una clave estable, distingue el valor nulo de la cadena vacía, acuerda la zona horaria y compara recuentos y contenido. Al repetir un lote, evita duplicar filas. <strong>Confirmar en A no confirma en B.</strong> Dos conexiones locales independientes carecen de una garantía conjunta de atomicidad. <a href="https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl">Microsoft · etapas de ETL</a>.</p>
+<h2>3. Acceso desde el navegador</h2>
+<p>El navegador envía una petición HTTPS a una API. El servicio autentica al usuario, comprueba su permiso sobre el expediente, valida el identificador, consulta mediante un controlador y devuelve solo los campos autorizados. Las credenciales de base de datos permanecen en el servidor.</p>
+<p><strong>TLS</strong> protege el canal. <strong>CORS</strong> regula cómo se comparten las respuestas entre orígenes en el navegador. La decisión de permitir que una persona consulte una fila corresponde al servicio. Parametrizar evita interpretar valores como instrucciones, pero no concede ni comprueba permisos.</p>
+<h2 id="ficha">Ficha rápida</h2>
+<div class="table-wrap" role="region" aria-label="Ficha rápida: operaciones en un supuesto" tabindex="0"><table><caption>Cómo identificar la operación en un supuesto</caption><thead><tr><th scope="col">Pista</th><th scope="col">Qué elegir</th><th scope="col">Error frecuente</th></tr></thead><tbody>
+<tr><td>Fuente configurada</td><td>DSN en ODBC</td><td>Confundirla con el controlador</td></tr>
+<tr><td>Estado y código nativo</td><td>SQLGetDiagRec</td><td>Repetir la operación antes de leer el diagnóstico</td></tr>
+<tr><td>Consulta con valores</td><td>PreparedStatement y parámetros</td><td>Concatenar texto</td></tr>
+<tr><td>Dos escrituras locales</td><td>Una conexión y una transacción</td><td>Confirmar tras la primera</td></tr>
+<tr><td>Acceso a una fila</td><td>Permiso en el servidor</td><td>Confiar en un campo del navegador</td></tr>
+</tbody></table></div>
+<h2 id="test">Test de 12 preguntas</h2><p>Marca una alternativa por pregunta. Puedes dejarla en blanco. La corrección muestra el recuento y permite revisar cada alternativa. Sin penalización en este repaso.</p>
+<noscript>Sin JavaScript, abre la solución de cada pregunta para corregirte de forma manual.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S18-001" data-key="2">
+<legend>1. Una aplicación ODBC solicita abrir una fuente de datos registrada. ¿Qué componente selecciona y carga el controlador apropiado?</legend>
+<label><input type="radio" name="JCCM-INF-S18-001" value="0"> A. El sistema gestor de la BD</label>
+<label><input type="radio" name="JCCM-INF-S18-001" value="1"> B. El fichero que guarda los resultados</label>
+<label><input type="radio" name="JCCM-INF-S18-001" value="2"> C. El administrador de controladores (Driver Manager)</label>
+<label><input type="radio" name="JCCM-INF-S18-001" value="3"> D. La interfaz gráfica de la aplicación</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 1</summary>
+<p><strong>Correcta C.</strong> El Driver Manager identifica y carga el controlador de la fuente y le remite las llamadas ODBC.</p>
+<ul><li><strong>A.</strong> El SGBD procesa consultas una vez establecida la comunicación.</li><li><strong>B.</strong> Un fichero de resultados contiene datos de salida y no selecciona bibliotecas.</li><li><strong>D.</strong> La interfaz gráfica recoge la elección del usuario. La carga la gestiona la capa ODBC.</li></ul>
+<p><strong>¡Foco Examen!</strong> Distingue quién elige el controlador y quién traduce las llamadas para el gestor.</p>
+<a href="https://learn.microsoft.com/en-us/sql/odbc/reference/odbc-architecture?view=sql-server-ver17">Microsoft · arquitectura ODBC</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S18-002" data-key="0">
+<legend>2. Se conocen el controlador y los parámetros necesarios para conectarse. ¿Qué opción ODBC permite una conexión sin depender de un DSN configurado previamente?</legend>
+<label><input type="radio" name="JCCM-INF-S18-002" value="0"> A. SQLDriverConnect con cadena de conexión suficiente</label>
+<label><input type="radio" name="JCCM-INF-S18-002" value="1"> B. SQLGetDiagRec con el nombre de la tabla</label>
+<label><input type="radio" name="JCCM-INF-S18-002" value="2"> C. SQLEndTran con el identificador de usuario</label>
+<label><input type="radio" name="JCCM-INF-S18-002" value="3"> D. SQLFetch con el nombre de servidor</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 2</summary>
+<p><strong>Correcta A.</strong> SQLDriverConnect admite una cadena con DRIVER y los atributos requeridos por el controlador sin un DSN previo.</p>
+<ul><li><strong>B.</strong> SQLGetDiagRec recupera un registro de diagnóstico de un manejador.</li><li><strong>C.</strong> SQLEndTran confirma o revierte una transacción.</li><li><strong>D.</strong> SQLFetch avanza por un conjunto de resultados ya obtenido.</li></ul>
+<p><strong>¡Foco Examen!</strong> Sin DSN sigue haciendo falta un controlador compatible.</p>
+<a href="https://learn.microsoft.com/en-us/sql/odbc/reference/develop-app/connecting-with-sqldriverconnect?view=sql-server-ver17">Microsoft · SQLDriverConnect</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S18-003" data-key="3">
+<legend>3. Una llamada ODBC devuelve SQL_ERROR. ¿Qué llamada obtiene SQLSTATE, código nativo y mensaje del registro de diagnóstico?</legend>
+<label><input type="radio" name="JCCM-INF-S18-003" value="0"> A. SQLConnect</label>
+<label><input type="radio" name="JCCM-INF-S18-003" value="1"> B. SQLGetFunctions</label>
+<label><input type="radio" name="JCCM-INF-S18-003" value="2"> C. SQLFetch</label>
+<label><input type="radio" name="JCCM-INF-S18-003" value="3"> D. SQLGetDiagRec</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 3</summary>
+<p><strong>Correcta D.</strong> SQLGetDiagRec lee SQLSTATE, código nativo y mensaje para el número de registro y manejador indicados.</p>
+<ul><li><strong>A.</strong> SQLConnect solicita una conexión. Puede generar un error, pero no lee sus detalles.</li><li><strong>B.</strong> SQLGetFunctions consulta las funciones que soporta el controlador.</li><li><strong>C.</strong> SQLFetch recupera la siguiente fila o conjunto de filas.</li></ul>
+<p><strong>¡Foco Examen!</strong> Lee los diagnósticos antes de que otra llamada ordinaria sobre el mismo manejador los sustituya.</p>
+<a href="https://learn.microsoft.com/en-us/sql/odbc/reference/syntax/sqlgetdiagrec-function?view=sql-server-ver16">Microsoft · SQLGetDiagRec</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S18-004" data-key="1">
+<legend>4. En una aplicación Java se desea obtener conexiones de una fuente de datos configurada externamente. ¿Qué interfaz JDBC representa la fábrica de conexiones?</legend>
+<label><input type="radio" name="JCCM-INF-S18-004" value="0"> A. ResultSet</label>
+<label><input type="radio" name="JCCM-INF-S18-004" value="1"> B. javax.sql.DataSource</label>
+<label><input type="radio" name="JCCM-INF-S18-004" value="2"> C. PreparedStatement</label>
+<label><input type="radio" name="JCCM-INF-S18-004" value="3"> D. DatabaseMetaData</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 4</summary>
+<p><strong>Correcta B.</strong> DataSource es la fábrica que ofrece getConnection() para la fuente configurada.</p>
+<ul><li><strong>A.</strong> ResultSet permite recorrer filas de una consulta.</li><li><strong>C.</strong> PreparedStatement representa una sentencia preparada en una conexión.</li><li><strong>D.</strong> DatabaseMetaData describe el gestor y su controlador.</li></ul>
+<p><strong>¡Foco Examen!</strong> Una implementación básica de DataSource puede funcionar sin agrupación de conexiones.</p>
+<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.sql/javax/sql/DataSource.html">Oracle · DataSource</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S18-005" data-key="3">
+<legend>5. Una aplicación JDBC termina una transacción sobre una conexión lógica obtenida de un pool. ¿Qué debe hacer ahora con esa conexión?</legend>
+<label><input type="radio" name="JCCM-INF-S18-005" value="0"> A. Mantenerla abierta por si llega otra petición</label>
+<label><input type="radio" name="JCCM-INF-S18-005" value="1"> B. Cerrar todas las conexiones físicas del servidor</label>
+<label><input type="radio" name="JCCM-INF-S18-005" value="2"> C. Crear un segundo pool para liberar la primera</label>
+<label><input type="radio" name="JCCM-INF-S18-005" value="3"> D. Cerrar el objeto Connection para devolver su uso al pool</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 5</summary>
+<p><strong>Correcta D.</strong> Al cerrar la conexión lógica, el gestor del pool puede reutilizar la conexión física.</p>
+<ul><li><strong>A.</strong> Retener el objeto impide que otros usuarios del pool aprovechen el recurso.</li><li><strong>B.</strong> Cerrar todas las conexiones físicas afectaría a otras peticiones. El gestor del pool administra su ciclo de vida.</li><li><strong>C.</strong> Crear otro pool no entrega el recurso prestado al original.</li></ul>
+<p><strong>¡Foco Examen!</strong> Resuelve la transacción antes de cerrar. Cerrar y confirmar son operaciones distintas.</p>
+<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.sql/javax/sql/PooledConnection.html">Oracle · PooledConnection</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S18-006" data-key="0">
+<legend>6. Un PreparedStatement contiene exclusivamente SELECT id, estado FROM expediente WHERE id = ?. ¿Qué método devuelve las filas como ResultSet?</legend>
+<label><input type="radio" name="JCCM-INF-S18-006" value="0"> A. executeQuery()</label>
+<label><input type="radio" name="JCCM-INF-S18-006" value="1"> B. executeUpdate()</label>
+<label><input type="radio" name="JCCM-INF-S18-006" value="2"> C. getUpdateCount()</label>
+<label><input type="radio" name="JCCM-INF-S18-006" value="3"> D. commit()</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 6</summary>
+<p><strong>Correcta A.</strong> executeQuery() ejecuta la consulta preparada y devuelve el ResultSet.</p>
+<ul><li><strong>B.</strong> executeUpdate() sirve para sentencias de actualización o que no devuelven un conjunto de resultados.</li><li><strong>C.</strong> getUpdateCount() consulta el recuento de actualización, no ejecuta el SELECT.</li><li><strong>D.</strong> commit() pertenece a Connection y confirma una transacción.</li></ul>
+<p><strong>¡Foco Examen!</strong> La consulta ya está preparada. Se llama al método sin volver a pasar el texto SQL.</p>
+<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.sql/java/sql/PreparedStatement.html">Oracle · PreparedStatement</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S18-007" data-key="2">
+<legend>7. El valor de un filtro de apellidos puede incluir apóstrofos. ¿Cómo se evita que el valor se interprete como estructura de la consulta SQL?</legend>
+<label><input type="radio" name="JCCM-INF-S18-007" value="0"> A. Validar únicamente la longitud del valor</label>
+<label><input type="radio" name="JCCM-INF-S18-007" value="1"> B. Añadir el valor al texto SQL entre comillas sin más</label>
+<label><input type="radio" name="JCCM-INF-S18-007" value="2"> C. Usar un parámetro de la sentencia y enlazar el valor por la API</label>
+<label><input type="radio" name="JCCM-INF-S18-007" value="3"> D. Convertir la contraseña de conexión a Base64</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 7</summary>
+<p><strong>Correcta C.</strong> El marcador representa un valor que se enlaza por separado, por ejemplo con setString.</p>
+<ul><li><strong>A.</strong> Limitar la longitud no separa el dato de la sintaxis SQL.</li><li><strong>B.</strong> Concatenar el valor mezcla texto y datos. Un apóstrofo legítimo puede alterar la interpretación.</li><li><strong>D.</strong> Base64 cambia la representación de una credencial y no interviene en la construcción del filtro.</li></ul>
+<p><strong>¡Foco Examen!</strong> Los parámetros enlazan valores. Para elegir una columna de ordenación usa una lista de nombres permitidos.</p>
+<a href="https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html">OWASP · parámetros</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S18-008" data-key="1">
+<legend>8. En una transacción local JDBC con confirmación automática desactivada, la segunda escritura falla antes de confirmar. La transacción sigue activa. ¿Qué operación revierte todos los cambios pendientes de esa conexión?</legend>
+<label><input type="radio" name="JCCM-INF-S18-008" value="0"> A. close() sin resolver explícitamente la transacción</label>
+<label><input type="radio" name="JCCM-INF-S18-008" value="1"> B. rollback()</label>
+<label><input type="radio" name="JCCM-INF-S18-008" value="2"> C. executeQuery()</label>
+<label><input type="radio" name="JCCM-INF-S18-008" value="3"> D. setAutoCommit(true)</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 8</summary>
+<p><strong>Correcta B.</strong> rollback() revierte los cambios pendientes de esa transacción local y libera los bloqueos correspondientes.</p>
+<ul><li><strong>A.</strong> El resultado de cerrar una conexión con una transacción activa depende de la implementación.</li><li><strong>C.</strong> executeQuery() ejecuta una consulta y no revierte la operación anterior.</li><li><strong>D.</strong> Pasar de confirmación manual a automática durante la transacción la confirma.</li></ul>
+<p><strong>¡Foco Examen!</strong> El alcance es una conexión. No deshace lo ya confirmado en otro gestor.</p>
+<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.sql/java/sql/Connection.html">Oracle · Connection</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S18-009" data-key="3">
+<legend>9. Un servicio exclusivamente de lectura consulta solo tres columnas autorizadas de una tabla. ¿Qué permiso de base de datos limita mejor el impacto de errores del servicio?</legend>
+<label><input type="radio" name="JCCM-INF-S18-009" value="0"> A. Credenciales de administrador de toda la BD</label>
+<label><input type="radio" name="JCCM-INF-S18-009" value="1"> B. Permiso de escritura sobre todas las tablas</label>
+<label><input type="radio" name="JCCM-INF-S18-009" value="2"> C. Permiso de creación de usuarios, sin consulta</label>
+<label><input type="radio" name="JCCM-INF-S18-009" value="3"> D. Acceso SELECT solo a una vista que exponga esos datos</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 9</summary>
+<p><strong>Correcta D.</strong> Conceder solo SELECT sobre una vista limitada permite consultar las columnas necesarias sin acceso directo a la tabla.</p>
+<ul><li><strong>A.</strong> Los privilegios de administración exceden la necesidad de lectura.</li><li><strong>B.</strong> El servicio no necesita alterar datos de ninguna tabla.</li><li><strong>C.</strong> Crear cuentas no concede la lectura de las tres columnas.</li></ul>
+<p><strong>¡Foco Examen!</strong> Restringir columnas no sustituye al control de qué filas puede consultar cada persona.</p>
+<a href="https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html">OWASP · permisos mínimos</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S18-010" data-key="0">
+<legend>10. Un navegador solicita por HTTPS el estado de un expediente. ¿Dónde debe comprobarse la identidad y el permiso para consultar ese expediente?</legend>
+<label><input type="radio" name="JCCM-INF-S18-010" value="0"> A. En el servicio servidor que atiende la API</label>
+<label><input type="radio" name="JCCM-INF-S18-010" value="1"> B. En la capa TLS, sin una decisión adicional de negocio</label>
+<label><input type="radio" name="JCCM-INF-S18-010" value="2"> C. En la comprobación de rol ejecutada solo por JavaScript</label>
+<label><input type="radio" name="JCCM-INF-S18-010" value="3"> D. En una lista de expedientes almacenada por el navegador</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 10</summary>
+<p><strong>Correcta A.</strong> La API comprueba identidad y permiso sobre el expediente antes de devolver información.</p>
+<ul><li><strong>B.</strong> TLS protege el canal, pero no decide qué expediente puede leer el usuario.</li><li><strong>C.</strong> Una condición ejecutada solo en el cliente no garantiza que la petición esté autorizada.</li><li><strong>D.</strong> Una lista local puede estar desactualizada y no es una fuente fiable de permisos.</li></ul>
+<p><strong>¡Foco Examen!</strong> Iniciar sesión acredita una identidad. Cada recurso exige comprobar la autorización.</p>
+<a href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html">OWASP · autorización</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S18-011" data-key="1">
+<legend>11. Una API HTTPS permite una petición de origen distinto según sus cabeceras CORS. ¿Qué se puede afirmar de esa autorización de origen?</legend>
+<label><input type="radio" name="JCCM-INF-S18-011" value="0"> A. Garantiza que todo usuario puede ver cualquier expediente</label>
+<label><input type="radio" name="JCCM-INF-S18-011" value="1"> B. Regula el acceso del navegador a respuestas entre orígenes, sin reemplazar autorización por expediente</label>
+<label><input type="radio" name="JCCM-INF-S18-011" value="2"> C. Concede permisos SELECT en el SGBD</label>
+<label><input type="radio" name="JCCM-INF-S18-011" value="3"> D. Hace innecesario comprobar el rol de sesión</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 11</summary>
+<p><strong>Correcta B.</strong> CORS determina cuándo el navegador puede compartir la respuesta con el código de otro origen. La API sigue controlando el acceso al recurso.</p>
+<ul><li><strong>A.</strong> Permitir un origen no concede permiso general para consultar datos personales.</li><li><strong>C.</strong> Los permisos SQL se configuran en el gestor de datos.</li><li><strong>D.</strong> El rol y el ámbito autorizado se siguen comprobando en el servidor.</li></ul>
+<p><strong>¡Foco Examen!</strong> Un origen web y una identidad de usuario representan cosas distintas.</p>
+<a href="https://fetch.spec.whatwg.org/#http-cors-protocol">WHATWG · CORS</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S18-012" data-key="2">
+<legend>12. Una aplicación .NET usa un proveedor ADO.NET y requiere recorrer filas hacia delante sin editarlas por ese objeto. ¿Qué objeto encaja?</legend>
+<label><input type="radio" name="JCCM-INF-S18-012" value="0"> A. DataAdapter</label>
+<label><input type="radio" name="JCCM-INF-S18-012" value="1"> B. Connection sin ejecutar un comando</label>
+<label><input type="radio" name="JCCM-INF-S18-012" value="2"> C. DataReader</label>
+<label><input type="radio" name="JCCM-INF-S18-012" value="3"> D. DataSet para mantener tablas y relaciones en memoria</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 12</summary>
+<p><strong>Correcta C.</strong> DataReader ofrece lectura secuencial hacia delante y de solo lectura.</p>
+<ul><li><strong>A.</strong> DataAdapter sirve de puente entre el origen y un DataSet, por ejemplo para cargar tablas en memoria.</li><li><strong>B.</strong> Connection establece la conexión, pero por sí sola no recorre filas.</li><li><strong>D.</strong> DataSet mantiene datos y relaciones en memoria para su uso desconectado.</li></ul>
+<p><strong>¡Foco Examen!</strong> Una lectura secuencial consume una conexión mientras está activa. Libera el lector al terminar.</p>
+<a href="https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/dataadapters-and-datareaders">Microsoft · DataReader</a>
+</details></fieldset>
+</section>
+<div class="controls"><button id="corregir" type="button" hidden>Corregir test</button><button type="button" id="repetir" hidden>Repetir test</button></div>
+<p role="status" id="resultado" tabindex="-1"></p>
+<h2 id="caso">Supuesto · Dos unidades, dos gestores</h2>
+<p><strong>15 minutos · 4 puntos de práctica.</strong> Cada unidad tiene su gestor. El expediente 1 pertenece a A y el 2 a B. Ambos están pendientes. Un operador de A solo puede consultar y resolver expedientes de A. Cada resolución exige una anotación de auditoría en el mismo gestor. El portal usa Java y una aplicación anterior usa ODBC. No hay transacción distribuida.</p>
+<ol><li>Dibuja ambos recorridos e indica qué información permanece en el servidor.</li>
+<li>Escribe una consulta que devuelva solo el identificador y el estado. Explica qué valores enlazas y de dónde proceden.</li>
+<li>Detalla qué ocurre si la auditoría falla tras actualizar el expediente. ¿Cómo evitarías una segunda resolución al repetir la petición?</li>
+<li>La aplicación antigua no conecta mediante su DSN. Ordena el diagnóstico antes de proponer cambios.</li></ol>
+<details><summary>Solución y rúbrica · 1 punto por apartado</summary>
+<h3>1. Recorridos</h3><p>Medio punto por cada recorrido completo. Navegador → HTTPS → API con identidad y permisos → DataSource y conexión JDBC → controlador → gestor A. Aplicación antigua → Driver Manager → controlador ODBC → gestor autorizado. La configuración de acceso y las credenciales se mantienen fuera del navegador.</p>
+<h3>2. Consulta y ámbito</h3>
+<pre><code>SELECT id, estado FROM expediente
+WHERE id = ? AND unidad = ?</code></pre>
+<p>Medio punto por la proyección y ambos filtros. Medio por enlazar el identificador validado y la unidad A obtenida de la sesión verificada. Si el operador solicita el 2, no recibe datos de B.</p>
+<h3>3. Atomicidad y repetición</h3>
+<pre><code>UPDATE expediente SET estado = 'RESUELTO'
+WHERE id = ? AND unidad = ? AND estado = 'PENDIENTE'</code></pre>
+<p>Medio punto por usar una conexión, desactivar la confirmación automática y exigir una sola fila modificada antes de insertar la auditoría. Medio por confirmar ambas escrituras juntas, revertir si falla la segunda y no repetir la anotación si la actualización afecta a cero filas. Si se perdió la respuesta de confirmación, comprueba el resultado persistido antes de reintentar. Una clave única de operación ayuda a reconocer repeticiones.</p>
+<h3>4. Diagnóstico</h3>
+<p>Medio punto por recoger SQLSTATE, código nativo y mensaje en el manejador adecuado. Medio por comprobar DSN, controlador y arquitectura del proceso, conectividad, TLS y permisos de la cuenta del servicio. Usa un entorno de ensayo autorizado y evita mostrar errores internos en el navegador.</p>
+</details>
+<p><a href="#test">Volver al test</a> · <a href="diagnostico-informatica.html">Diagnóstico general de Informática</a> · <a href="index.html#jccm-informatica">Volver a JCCM</a></p>
+</main>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>
