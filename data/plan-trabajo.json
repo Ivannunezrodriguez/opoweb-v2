@@ -14,7 +14,7 @@
     "deduplication": "Usar id estable; buscar tarea existente antes de crear otra. Nuevos hallazgos se agregan como tareas sólo si tienen entregable y criterio de cierre.",
     "closePhases": "Una fase se considera completada únicamente cuando TODAS sus tareas están HECHO; los bloqueos pendientes impiden el cierre.",
     "sourceOfTruth": "Fuente editable única: opoweb-dev/main/data/plan-trabajo.json. La publicación pública la genera tools/build-public-site.mjs; AUDITORIA_CONTINUA.md, docs/PLAN_UNICO_OPOWEB_RADAR.md y demás planes son históricos, no colas activas.",
-    "priorities": "Desde 21/12/2026, decisión del usuario: prioridad urgente La Puebla segundo ejercicio 15/01/2027 (aprovechar cinco modelos ya publicados, no rehacerlos; resolver solo carencias y cotejo final 14/01); prioridad de generación TIC C1 Toledo (2 plazas), luego Casarrubios C2 (3 plazas), Olías y Diputación C2 según fecha/laguna oficial y utilidad. JCCM tres itinerarios sigue activo en preparación de fondo: previsión institucional último trimestre 2027, septiembre objetivo interno de disponibilidad, no fecha oficial. Reutilizar tronco común y específicos coincidentes; aumentar intensidad según calendario confirmado. Mantener Radar, bolsas y plazos, especialmente inscripciones JCCM 29/12/2026. Reparto orientativo de preparación editorial: 60% TIC Toledo, 25% municipales y La Puebla según carencias, 15% JCCM/tronco común; redistribuir al aparecer fecha oficial o bloqueo. No deteriorar vigilancia, QA ni cuota; cero gasto adicional, publicaciones agrupadas y sin Actions manuales rutinarias. Objetivo interno TIC: estudiar como si la prueba fuera en marzo de 2027, no fecha confirmada ni inferida del plazo de resolución. Tiempo de ESTUDIO orientativo distinto del reparto EDITORIAL: 45% TIC, 30% La Puebla/municipales próximas, 15% Diputación según fase y utilidad, 10% JCCM. Reajustar por examen oficial y rendimiento, intensificar La Puebla antes del 15/01.",
+    "priorities": "Desde 26/12/2026, prioridad urgente La Puebla segundo ejercicio 15/01/2027 (cinco modelos ya publicados, no rehacerlos; resolver solo carencias y cotejo final 14/01). TIC Toledo C1: preparación editorial cerrada, estudio activo y mantenimiento solo ante defecto o acto oficial. JCCM tres itinerarios activa, completar bloques específicos y tronco común sin duplicar; objetivo interno septiembre 2027, previsión institucional último trimestre 2027, no fecha oficial. Diputación y Olías según fecha/acto oficial o carencia realmente útil. Casarrubios C2 descartada de preparación y seguimiento dedicado; conservar íntegro hito inicial HECHO, fuentes y material reutilizable; no reactivar automáticamente. Mantener Radar, bolsas y plazos de procesos activos, especialmente JCCM. No crear trabajo para perseguir porcentajes: cerrar por evidencia, concentrar edición en JCCM y lagunas reales de las activas. Cero gasto adicional, publicaciones agrupadas y sin Actions manuales rutinarias. Objetivo interno TIC marzo 2027, no fecha confirmada. Tiempo de ESTUDIO orientativo previo 45% TIC, 30% La Puebla y municipales activas próximas, 15% Diputación según fase y utilidad, 10% JCCM; intensificar La Puebla antes del 15/01 y reajustar por examen oficial y rendimiento; 0% Casarrubios.",
     "evidenceStandard": "HECHO acredita estrictamente la entrega definida, PARCIAL ejecución incompleta con hito verificable, EN_CURSO trabajo activo, BLOQUEADA dependencia objetiva, PENDIENTE sin entregar. Un archivo existente no prueba revisión jurídica, E2E o CI.",
     "syncRule": "NUNCA editar opoweb-v2/main ni site como repositorio fuente; toda corrección pasa por privado, filtro de privacidad, pruebas y publicación que sincroniza ambas ramas públicas.",
     "notGoingBackward": "Antes de iniciar tarea comprobar clave estable, hitos completados, variantes de archivos por SHA, notas históricas ya cerradas, resultado de última CI y si la tarea fue implementada en herramientas privadas.",
@@ -433,7 +433,22 @@
             "content/jccm-2026/informatica-c1-organizacion-datos.html",
             "content/jccm-2026/informatica-c1-arquitectura.html",
             "content/jccm-2026/informatica-c1-fundamentos.html",
-            "content/jccm-2026/informatica-c1-perifericos.html"
+            "content/jccm-2026/informatica-c1-perifericos.html",
+            "content/jccm-2026/informatica-c1-soporte-pc.html",
+            "content/jccm-2026/informatica-c1-sistemas-operativos.html",
+            "content/jccm-2026/informatica-c1-programacion.html",
+            "content/jccm-2026/informatica-c1-aplicaciones-web.html",
+            "content/jccm-2026/informatica-c1-aplicaciones-moviles.html",
+            "content/jccm-2026/informatica-c1-arquitectura-cloud.html",
+            "content/jccm-2026/informatica-c1-lenguajes-spring.html",
+            "content/jccm-2026/informatica-c1-accesibilidad.html",
+            "content/jccm-2026/informatica-c1-desarrollo-agil.html",
+            "content/jccm-2026/informatica-c1-rest-pruebas.html",
+            "content/jccm-2026/informatica-c1-diseno-datos.html",
+            "content/jccm-2026/informatica-c1-administracion-bd.html",
+            "content/jccm-2026/informatica-c1-sql.html",
+            "content/jccm-2026/informatica-c1-continuidad.html",
+            "content/jccm-2026/informatica-c1-salvaguardia.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -522,7 +537,20 @@
             "26/12/2026 · JCCM Informática C1 T12 y T15. Cuatro tablas en regiones con nombre y foco de teclado, desplazamiento interno y ajuste de impresión. DOT verificó sobre copia del sitio con ambos archivos corregidos que a 390 px la página pasó de 632 a 390 px, y probó a 1280 px, corrección, reinicio y PDF A4. Cotejo independiente de las dos huellas finales, contenido de tablas, 96 opciones y scripts sin cambios.",
             "26/12/2026 · T12 y T15 publicados en Pages 78e35ebf. Enlaces en índice y visor C1, tablas a 390 y 1920 px, 48 opciones etiquetadas por tema, prueba por teclado 1 acierto y 11 blancos en cada test con reinicio y retorno del foco.",
             "26/12/2026 · JCCM Informática C1 T11 (específico 1). Epígrafe cotejado en el PDF individualizado de la JCCM, página 2. Datos, información, sistemas, componentes, funciones y calidad. Ficha, 12 preguntas, 48 alternativas explicadas y supuesto de espera media ponderada con rúbrica. PASS en DOM simulado de 91 repartos de notas y reinicio, selector del visor, anclas y cálculos.",
-            "26/12/2026 · JCCM Informática C1 T13 (específico 3). Periféricos y conectividad, impresión, almacenamiento, visualización y digitalización. PDF oficial p. 2. Integrada entrega #8094773180 con enlaces HP, IBM y Epson revisados y tres focos adicionales. Ficha, 12 preguntas, 48 alternativas explicadas y supuesto de 20 minutos. PASS de 91 combinaciones y reinicio en DOM simulado, selector, anclas y volúmenes de 1728 y 6912 MB. DOT verificó T11 y candidato T13 a 390 y 1280 px."
+            "26/12/2026 · JCCM Informática C1 T13 (específico 3). Periféricos y conectividad, impresión, almacenamiento, visualización y digitalización. PDF oficial p. 2. Integrada entrega #8094773180 con enlaces HP, IBM y Epson revisados y tres focos adicionales. Ficha, 12 preguntas, 48 alternativas explicadas y supuesto de 20 minutos. PASS de 91 combinaciones y reinicio en DOM simulado, selector, anclas y volúmenes de 1728 y 6912 MB. DOT verificó T11 y candidato T13 a 390 y 1280 px.",
+            "26/12/2026 · JCCM Informática C1 T14 (específico 4), #8095452017. Programa individualizado 43644cbc p. 2, Microsoft y Kingston. Puesto PC, soporte, montaje DIMM, instalación de Windows, controladores y configuración MSI. Sin repetir TOL-TIC-T17-011 y T19-004/005 del cruce #8064139621. Guía, ficha, 12 preguntas con 48 alternativas explicadas, foco y referencias, supuesto de 20 minutos con rúbrica de 4 puntos. PASS validador de programas, anclas, tablas, visor de tres itinerarios completo y filtrado, seis recorridos y 91 combinaciones con reinicio en DOM simulado. Pages por HTTPS coincide con main para T11 b6dcf4d2 y T13 5b9ce756, índice 695384cb y visor 187c9236 previos a T14. Sin prueba de navegador en esta revisión.",
+            "26/12/2026 · Integrados por lote T16–T18 Informática C1, específicos 6–8 (sistemas operativos, programación, aplicaciones web), entregas DOT #8097355904/#8098410184/#8099681055. Programa 43644cbc p. 2, 36 preguntas locales originales, 144 alternativas explicadas, 3 fichas y 3 supuestos; 35 IDs TIC referenciados (18+10+7), sin copiarlos. Coincidencia de los 3 blobs con entregas prevalidadas, 36 IDs únicos, cuatro alternativas y razones por ítem, claves coherentes, anclas válidas, 273 repartos de aciertos/errores/blancos y reinicio en DOM simulado; visor 36/24/37 temas, filtros de T16–18 y cobertura NO acreditada. DOT #8096011949 confirma T11/T13 publicados en Pages f9561220, publisher 51960941298 y Pages 51960991995 SUCCESS; navegador 390/1280, y QA del candidato T14 pendiente de publicación. Tres HTML nuevos íntegros con QA previo de DOT 390/1280, sin repetir pruebas de versiones idénticas. Integración privada agrupada; publicación y navegación conjunta T14/T16–18 pendientes. Las tres tandas comparten secuencia de posiciones correctas: preservar las versiones ya probadas para este lote, pedir variación en próximas tandas y evitar patrones al integrar simulacros. No certifica cobertura íntegra, navegador físico, contraste en todos los elementos ni progreso personal. No cambiar estados ni denominador.",
+            "26/12/2026 · JCCM Informática C1 T19/específico9 móviles multiplataforma. Epígrafe literal del manifiesto 43644cbc p.2, mapa DOT #8061770053: referencias a TIC T26 007/011/012, sin copiar enunciados. Guía: modelos web/híbrida/nativa/PWA, viewport, inputmode, width/pointer/hover, Pointer Events, geolocalización y jQuery Mobile 1.4 (data-role, navegación, pagecreate y pagecontainershow, obsolescencia 07/10/2021). Fuentes consultadas WHATWG, W3C, MDN y documentación JQM; ficha, 12 preguntas nuevas JCCM-INF-S09, 48 alternativas razonadas y supuesto 20 min/4 puntos. Claves CADBCBADDCBA, tres por letra y secuencia distinta de S06–S08. PASS anclas únicas, claves/explicaciones, 91 repartos de notas, blanco y reinicio DOM simulado; visor 36/24/37 temas y filtro T19 con cobertura NO acreditada. El PDF individualizado actual ya cotejado en el maestro no pudo reabrirse vía buscador; se usó epígrafe exacto del manifiesto y ficha oficial actual con contraste del programa oficial anterior. Chromium local no arrancó: wrapper sin binario instalado. Pendiente QA real de navegador en copia/Pages y publicación ordinaria; no se acredita nuevo cierre ni cobertura completa.",
+            "26/12/2026 · JCCM Informática C1 T20/específico10 arquitectura cliente/servidor, cloud y microservicios. Epígrafe literal del manifiesto 43644cbc p.2; mapa #8061770053, 12 referencias TIC T25-001–012, apoyo T18 001–006 y T19-007 (reutilización ya existente, no sumar cobertura ni copiar enunciados). Guía de roles cliente/servidor, proxy inverso, HTTP sin estado y directivas RFC 9111, cinco características/3 modelos servicio/4 despliegues NIST, escalado, gateway/descubrimiento/mensajería/orquestación, Service/HPA K8s, señales OpenTelemetry y canary. Fuentes: NIST SP 800-145 leído, RFC 9110 §3.3/3.7 y RFC 9111 §5.2.2, Microsoft Architecture Center, Kubernetes, OpenTelemetry. Ficha, 12 preguntas nuevas JCCM-INF-S10, 48 alternativas razonadas, supuesto 20 min/4 puntos. Claves DBACBDCAACDB, tres por letra y secuencia distinta de S06–S09. PASS anclas únicas, 91 repartos de notas, blanco y reinicio DOM simulado; visor 36/24/37 temas y filtro T20 con cobertura NO acreditada. Supuesto capacidad 120, cuatro réplicas para 150, margen teórico 10 peticiones/s. No repetir descarga del programa individualizado ya cotejado; se usa su epígrafe literal y fuentes técnicas. Chromium local ya diagnosticado sin binario operativo en T19: no se acredita nuevo navegador ni publicación. No despliegue cloud/K8s real ni cálculo de capacidad de producción. Pendiente QA conjunto y publicación ordinaria, sin nuevo cierre.",
+            "26/12/2026 · JCCM Informática C1 T21 (específico 11). Programa individualizado, Java, .NET, Python, PL/SQL, Spring Boot y Spring Cloud. Reutiliza T24 TIC para anotaciones y conversión, sin repetir 004/006. Ficha, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos sobre expedientes. Java ejecutado (false/true), recuentos en Python, 91 combinaciones de corrección y reinicio en DOM simulado y selector aislado en 111 casos.",
+            "26/12/2026 · JCCM Informática C1 T22 (específico 12). Cotejo PDF oficial p. 2 y seis preguntas TIC T26/T32. Diseño universal, accesibilidad del servicio, usabilidad y protección del puesto. Ficha, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos sobre citas. Selector, enlaces internos y 91 combinaciones de corrección y reinicio en DOM simulado.",
+            "26/12/2026 · JCCM Informática C1 T23 (específico 13). Cotejo PDF oficial p. 2 y 24 preguntas TIC T28/T29. Scrum, Kanban, XP, CI y DevOps. Pseudocódigo, diagrama SVG y tabla de decisión con simulador de préstamos. Ficha, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. Selector, enlaces internos, 4 combinaciones del simulador y 91 de corrección y reinicio en DOM simulado.",
+            "26/12/2026 · JCCM Informática C1 T24 (específico 14). PDF p. 2 y 20 preguntas TIC T27/T32 cotejadas. REST, JUnit, JMeter y Selenium. Ficha, simulador HTTP local, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. Función Java probada con 64 entradas, selector y enlaces, 8 transiciones y 91 combinaciones de corrección y reinicio en DOM simulado.",
+            "26/12/2026 · JCCM Informática C1 T25 (específico 15). PDF p. 2 y nueve preguntas TIC T21–23. Diseño relacional y NoSQL, ER, normalización, acceso y análisis estructurado/OO. Laboratorio de claves, ficha, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. SQLite con índice, actualización y restricciones comprobadas. Selector, enlaces, 32 cierres y 91 combinaciones de corrección y reinicio en DOM simulado.",
+            "26/12/2026 · JCCM Informática C1 T26 (específico 16). PDF p. 2 y 13 preguntas TIC T21/T22. DBA, arquitectura, objetos, integridad, concurrencia, autorizaciones y recuperación. Ficha, laboratorio, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. Dos conexiones SQLite WAL con COMMIT/ROLLBACK y restricciones verificadas. Selector, enlaces, simulador y 91 combinaciones de corrección y reinicio en DOM simulado.",
+            "26/12/2026 · JCCM Informática C1 T27 (específico 17). PDF p. 2 y TIC T22 003/004/012 más 005/008/009/011 como contraste. Oracle, SQL Server, MySQL y SQL estándar. Ficha, laboratorio WHERE/HAVING, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. SQLite contrastado con las 9 combinaciones, consultas de recuento y empates. Selector y 91 combinaciones en DOM simulado. T28 idéntico en main privado y site público f2508eea.",
+            "26/12/2026 · JCCM Informática C1 T29 (específico 19). PDF p. 2, ENS anexo II y 18 preguntas TIC T17/19/20/30. Seguridad física y lógica, registro de incidencias, mantenimiento y contingencia. Ficha, laboratorio de disponibilidad, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. 12 escenarios contrastados con fracciones en Python. Selector, enlaces y 91 combinaciones de corrección y reinicio en DOM simulado.",
+            "26/12/2026 · JCCM Informática C1 T30 (específico 20). PDF p. 2, ENS, eIDAS reformado y Ley 39/2015. TIC T20 007–009 y 011. Salvaguardia, soportes, defensa de red y firma. Ficha, laboratorio, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. 30 restauraciones con GNU tar 1.35 coinciden con simulador. Selector y 91 combinaciones en DOM simulado."
           ],
           "remainingSubsteps": [
             "T03: comprobar los textos nuevos tras publicación y terminar el cotejo exhaustivo de los apartados del programa (79 preguntas existentes, no 60). No repetir la prueba funcional si la lógica no cambia.",
@@ -536,7 +564,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Verificar tras publicación ordinaria T11 y T13 desde índice y visor, corrección, tablas móviles y teclado. Mantener el cruce por incisos de Dot con TIC Toledo, sin duplicar bancos ni acreditar cobertura total. Fondo activo (no suspender): aprovechar primero incisos comunes de TIC Toledo y legislación municipal; un bloque específico completo cuando no desplace prioridad inmediata. Objetivo de preparación interna septiembre 2027; previsión institucional último trimestre 2027, aún no fecha oficial. No generar nuevas microfichas aisladas ni repetir guía T1/T2; aumentar intensidad según calendario oficial y finalización de las municipales.",
+          "nextAction": "Verificar T14, T16–27 y T29–30 en Pages tras publicación agrupada habitual: paridad de archivos, enlace índice/visor C1, corrección, tablas internas y reinicio por teclado móvil/escritorio; reutilizar QA DOT y no repetir T11/T13 publicados. T21–27 y T29–30 necesitan QA real de navegador; Chromium local sin binario. Mantener secuencias de claves variables. Siguiente hueco específico T31 (T28 ya publicado) u otro libre por reserva DOT y mapa TIC, no duplicar bancos ni acreditar cobertura total. Mantener JCCM activo y adaptación al calendario oficial.",
           "priority": "ALTA"
         },
         {
@@ -679,7 +707,7 @@
             "UC3M: 0/20 declaradas; mantener aparcada salvo instrucción expresa.",
             "Verificar visor, claves, publicación y cobertura real por tema."
           ],
-          "nextAction": "Cerrar fichas solo junto al tema prioritario (TIC Toledo, Casarrubios, La Puebla si carencia), tras cotejo del manual y preguntas; no producir lotes generales ni fichas aisladas JCCM.",
+          "nextAction": "Cerrar fichas solo junto al tema prioritario de convocatoria activa (JCCM, TIC Toledo si defecto, La Puebla si carencia), tras cotejo del manual y preguntas; no producir lotes generales ni fichas aisladas. Reutilizar Casarrubios solo si coincide por inciso; no generar nuevo material para esa convocatoria.",
           "priority": "ALTA"
         },
         {
@@ -991,7 +1019,8 @@
             "18/12: supervisión focal de siete situaciones de protección de datos T39. Se corrige caso 7 por art. 77.2 LO 3/2018 vigente desde 10/05/2023 y se conserva distinción de potestades generales RGPD. El error estaba también en manual C2 T10, DT-C2-T10-014 y su copia DIP-C2-SIM-005-Q28; corregidos en lote con misma clave. Prueba Node de mapa y página PASS, confrontación JSON de todos los IDs/claves y copia PASS. Pendiente verificar publicación corregida.",
             "24/12/2026 · Lote Dot #8035428064. Verificadas las 13 bases y destinos sobre 2514971. BOP 232, anexo I pp. 25–26 y base 4.2, DOCM 2026/8840 y BOE-A-2026-27063. Tres plazas, 20 hábiles, 28/12/2026 primer hábil y 26/01/2027 fin calculado sujeto a rectificación. 31 casos razonados T21/22/23/32/34, cinco focos y tabla de competencias. Cotejo focal del Estatuto, ordenanza electrónica y corrección, LCSP, TRLOTAU, INE DPOP20554 y BOP 218/2023. Node con DOM simulado sobre 3 bancos (120 preguntas) verifica blanco, respuesta tardía, reloj y reinicio. Mapa de 41 entradas. Pages previo aún con ficha anterior.",
             "25/12/2026 · Casarrubios, base fb150e2a. BOP 232 anexo I, T31 y T33. Integración de Dot #8043436315 y #8055311080 tras cotejo de bases, rutas y diferencias. 12 casos razonados, 11 preguntas de repaso previas conservadas. Dos tablas y Foco Examen. Precisiones de plazos del art. 158, repercusión obligatoria del art. 142.2 y ejemplo acumulado del art. 139.1.b TRLOTAU (texto de 29/10/2026). Bancos #8047569713, #8051623568 y #8052869422: 50 + 4 + 13 ítems revisados, sin cambiar las 120 claves, opciones ni IDs. Cotejo focal de fuentes jurídicas, municipales, lingüísticas y de ofimática. PASS estructura de 120 preguntas, renderizado de manuales, mapa 41 y motor local con DOM simulado (ocultación, blanco, vencimiento y reinicio). Pages previo aún con ficha anterior. No acredita auditoría semántica integral ni publicación.",
-            "26/12/2026 · Preparación inicial de Casarrubios publicada en Pages b086c88a desde c028b59f. Ficha BOP 232 y BOE-A-2026-27063, programa y mapa de 41 temas, 43 casos en siete manuales y tres prácticas de 50, 50 y 20 preguntas. Paridad HTTPS de 15 archivos frente a main y repetición local de corrección, blanco, vencimiento y reinicio. Dot documentó navegación y corrección en escritorio directo y móvil emulado con los archivos publicados. Cierre del hito de estudio inicial. El móvil fue emulado, no físico. No implica acreditar todo el temario ni el formato definitivo del tercer ejercicio. Continúa la vigilancia de admisión, rectificaciones y plazo calculado al 26/01/2027."
+            "26/12/2026 · Preparación inicial de Casarrubios publicada en Pages b086c88a desde c028b59f. Ficha BOP 232 y BOE-A-2026-27063, programa y mapa de 41 temas, 43 casos en siete manuales y tres prácticas de 50, 50 y 20 preguntas. Paridad HTTPS de 15 archivos frente a main y repetición local de corrección, blanco, vencimiento y reinicio. Dot documentó navegación y corrección en escritorio directo y móvil emulado con los archivos publicados. Cierre del hito de estudio inicial. El móvil fue emulado, no físico. No implica acreditar todo el temario ni el formato definitivo del tercer ejercicio. Continúa la vigilancia de admisión, rectificaciones y plazo calculado al 26/01/2027.",
+            "26/12/2026 · Casarrubios Auxiliar Administrativo C2 (convocatoria 2026) queda fuera del alcance de preparación activa y del seguimiento dedicado desde 26/12/2026. Conservar íntegros hito inicial HECHO y todos los recursos, fuentes, bancos, rutas y pruebas; no eliminar ni reabrir el trabajo terminado. Reutilizar únicamente los incisos compatibles cuando aporten valor a una convocatoria activa. OpoRadar conserva detección de oportunidades distintas del municipio y bolsas/sustituciones; no reiterar esta convocatoria ni sus fases. Concentrar estudio y edición en La Puebla (15/01), TIC Toledo y tres itinerarios JCCM; Diputación/Olías según acto oficial o necesidad útil. Menos frentes y mayor profundidad. No cambiar estados históricos ni denominador."
           ]
         },
         {
@@ -2555,7 +2584,7 @@
           "SESCAM Auxiliar C2",
           "JCCM Informática C1",
           "UC3M C2 (aparcada: conservar, no reabrir)",
-          "Casarrubios del Monte Auxiliar Administrativo C2 (preparación inicial; tras prioridades vigentes)",
+          "Casarrubios del Monte Auxiliar Administrativo C2 (histórico reutilizable, fuera de preparación activa desde 26/12/2026)",
           "Toledo Técnico/a Especialista TIC C1 (40 temas, preparación activa)"
         ]
       },
@@ -2578,8 +2607,8 @@
       "deletion": "Comprobar imports, enlaces, test y workflows antes de eliminar; en el maestro anotar path, SHA, commit y restauración. Fuentes jurídicas y evidencias técnicas no son redundancia de estado: conservar si sustentan calidad.",
       "delivery": "Terminar entregables completos antes de abrir nuevas líneas. Agrupar cambios y compartir una validación de CI, sin gasto adicional ni ejecuciones manuales rutinarias. Distinguir pruebas locales, exportadas y públicas.",
       "priorities": [
-        "OpoWeb: TIC Toledo C1 prioridad editorial; integrar y cerrar T22, continuar bloques con evidencia; La Puebla examen 15/01, cotejo 14/01 y novedades materiales; Casarrubios segundo frente, Diputación según fase y fuente nueva, JCCM fondo activo. Reutilizar fichas, bancos y simulacros, sin duplicar.",
-        "OpoRadar: nuevas oportunidades compatibles y bolsas/sustituciones; Web Alert sigue cambios de procesos activos. RAD-12/13/07 y seguimiento JCCM según riesgo y plazos, sin duplicar rastreos.",
+        "OpoWeb: La Puebla examen 15/01 y cotejo 14/01, novedades materiales; TIC Toledo C1 estudio activo y mantenimiento solo ante defecto/acto real, JCCM tres itinerarios y tronco común como foco editorial de bloques pendientes, Diputación/Olías según fase o fuente nueva. Casarrubios C2 descartada de preparación y seguimiento dedicado; conservar materiales reutilizables, no reactivar automáticamente. No duplicar bancos ni simulacros.",
+        "OpoRadar: nuevas oportunidades compatibles y bolsas/sustituciones; Web Alert sigue cambios de procesos activos. RAD-12/13/07 y seguimiento JCCM según riesgo y plazos, sin duplicar rastreos. No reiterar Casarrubios Auxiliar C2 2026 ni sus fases; mantener detección de oportunidades diferentes del municipio.",
         "QA selectiva por versión y riesgo, preservar rigor jurídico, funcionalidad, privacidad y publicación agrupada; usar pruebas ya válidas. No reauditar oposiciones celebradas salvo necesidad vigente, oficial o reutilización real; OAPGT en espera oficial, UC3M aparcada."
       ],
       "reviewScope": "Un árbol por SHA y un informe histórico leído no equivalen a auditoría completa del contenido de cada archivo. No inflar cobertura.",
@@ -2595,7 +2624,7 @@
       "archive": "Historial Git y documentos técnicos necesarios; no se consultan para decidir siguiente tarea cuando contradigan este plan."
     },
     "priorities": {},
-    "pausedScope": "UC3M: sin trabajo activo ni seguimientos por decisión del usuario (22/11/2026). Mantener materiales históricos y estado pendiente sin reabrir hasta petición expresa. Desde 18/12/2026 se retiran RAD-10 y QA-RETRIBUCIONES-01; se aplazan QA-PLAZOS-CALC-01, OPS-05 y RAD-UI-VENCIMIENTOS-01. Conservar historial, no reactivar automáticamente."
+    "pausedScope": "UC3M: sin trabajo activo ni seguimientos por decisión del usuario (22/11/2026). Mantener materiales históricos y estado pendiente sin reabrir hasta petición expresa. Desde 18/12/2026 se retiran RAD-10 y QA-RETRIBUCIONES-01; se aplazan QA-PLAZOS-CALC-01, OPS-05 y RAD-UI-VENCIMIENTOS-01. Conservar historial, no reactivar automáticamente. Desde 26/12/2026 Casarrubios C2 2026 queda fuera de preparación activa y seguimiento dedicado; no reabrir ni eliminar su hito HECHO y materiales. Radar continúa para ofertas distintas del municipio."
   },
   "bitacora": [
     {
@@ -11658,6 +11687,222 @@
         "data/programa-jccm-informatica-c1-2025-2026.json"
       ],
       "limit": "Pendiente de publicación y prueba en Pages de las versiones finales T11 y T13. No modifica la cobertura acreditada ni el progreso individual."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T16-T18-INTEGRACION",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · Integrados por lote T16–T18 Informática C1, específicos 6–8 (sistemas operativos, programación, aplicaciones web), entregas DOT #8097355904/#8098410184/#8099681055. Programa 43644cbc p. 2, 36 preguntas locales originales, 144 alternativas explicadas, 3 fichas y 3 supuestos; 35 IDs TIC referenciados (18+10+7), sin copiarlos. Coincidencia de los 3 blobs con entregas prevalidadas, 36 IDs únicos, cuatro alternativas y razones por ítem, claves coherentes, anclas válidas, 273 repartos de aciertos/errores/blancos y reinicio en DOM simulado; visor 36/24/37 temas, filtros de T16–18 y cobertura NO acreditada. DOT #8096011949 confirma T11/T13 publicados en Pages f9561220, publisher 51960941298 y Pages 51960991995 SUCCESS; navegador 390/1280, y QA del candidato T14 pendiente de publicación. Tres HTML nuevos íntegros con QA previo de DOT 390/1280, sin repetir pruebas de versiones idénticas.",
+      "evidence": [
+        "content/jccm-2026/informatica-c1-sistemas-operativos.html",
+        "content/jccm-2026/informatica-c1-programacion.html",
+        "content/jccm-2026/informatica-c1-aplicaciones-web.html",
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json",
+        "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/51960991995"
+      ],
+      "limit": "Integración privada agrupada; publicación y navegación conjunta T14/T16–18 pendientes. Las tres tandas comparten secuencia de posiciones correctas: preservar las versiones ya probadas para este lote, pedir variación en próximas tandas y evitar patrones al integrar simulacros. No certifica cobertura íntegra, navegador físico, contraste en todos los elementos ni progreso personal. No cambiar estados ni denominador."
+    },
+    {
+      "id": "LOG-20261226-CASARRUBIOS-FUERA-ALCANCE",
+      "at": "2026-12-26",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01",
+        "STUDY-RECAP-01",
+        "STUDY-TOLEDO-TIC-C1-01",
+        "LP-PRACT-02",
+        "JCCM-2026-01",
+        "RAD-07",
+        "RAD-12",
+        "RAD-13"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "Casarrubios Auxiliar Administrativo C2 (convocatoria 2026) queda fuera del alcance de preparación activa y del seguimiento dedicado desde 26/12/2026. Conservar íntegros hito inicial HECHO y todos los recursos, fuentes, bancos, rutas y pruebas; no eliminar ni reabrir el trabajo terminado. Reutilizar únicamente los incisos compatibles cuando aporten valor a una convocatoria activa. OpoRadar conserva detección de oportunidades distintas del municipio y bolsas/sustituciones; no reiterar esta convocatoria ni sus fases. Concentrar estudio y edición en La Puebla (15/01), TIC Toledo y tres itinerarios JCCM; Diputación/Olías según acto oficial o necesidad útil. Menos frentes y mayor profundidad. No cambiar estados históricos ni denominador. Ajustadas cuatro automatizaciones activas para evitar asignaciones, avisos y auditorías del proceso excluido, con horarios conservados.",
+      "evidence": [
+        "content/casarrubios-auxiliar-c2/index.html",
+        "data/programa-casarrubios-auxiliar-c2-2026.json"
+      ],
+      "limit": "No modifica los materiales, ni estados ni denominador; la proyección pública queda pendiente de publicación ordinaria."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T19-MOVILES",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T19/específico9 móviles multiplataforma. Epígrafe literal del manifiesto 43644cbc p.2, mapa DOT #8061770053: referencias a TIC T26 007/011/012, sin copiar enunciados. Guía: modelos web/híbrida/nativa/PWA, viewport, inputmode, width/pointer/hover, Pointer Events, geolocalización y jQuery Mobile 1.4 (data-role, navegación, pagecreate y pagecontainershow, obsolescencia 07/10/2021). Fuentes consultadas WHATWG, W3C, MDN y documentación JQM; ficha, 12 preguntas nuevas JCCM-INF-S09, 48 alternativas razonadas y supuesto 20 min/4 puntos. Claves CADBCBADDCBA, tres por letra y secuencia distinta de S06–S08. PASS anclas únicas, claves/explicaciones, 91 repartos de notas, blanco y reinicio DOM simulado; visor 36/24/37 temas y filtro T19 con cobertura NO acreditada.",
+      "evidence": [
+        "content/jccm-2026/informatica-c1-aplicaciones-moviles.html",
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "El PDF individualizado actual ya cotejado en el maestro no pudo reabrirse vía buscador; se usó epígrafe exacto del manifiesto y ficha oficial actual con contraste del programa oficial anterior. Chromium local no arrancó: wrapper sin binario instalado. Pendiente QA real de navegador en copia/Pages y publicación ordinaria; no se acredita nuevo cierre ni cobertura completa."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T20-CLOUD",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T20/específico10 arquitectura cliente/servidor, cloud y microservicios. Epígrafe literal del manifiesto 43644cbc p.2; mapa #8061770053, 12 referencias TIC T25-001–012, apoyo T18 001–006 y T19-007 (reutilización ya existente, no sumar cobertura ni copiar enunciados). Guía de roles cliente/servidor, proxy inverso, HTTP sin estado y directivas RFC 9111, cinco características/3 modelos servicio/4 despliegues NIST, escalado, gateway/descubrimiento/mensajería/orquestación, Service/HPA K8s, señales OpenTelemetry y canary. Fuentes: NIST SP 800-145 leído, RFC 9110 §3.3/3.7 y RFC 9111 §5.2.2, Microsoft Architecture Center, Kubernetes, OpenTelemetry. Ficha, 12 preguntas nuevas JCCM-INF-S10, 48 alternativas razonadas, supuesto 20 min/4 puntos. Claves DBACBDCAACDB, tres por letra y secuencia distinta de S06–S09. PASS anclas únicas, 91 repartos de notas, blanco y reinicio DOM simulado; visor 36/24/37 temas y filtro T20 con cobertura NO acreditada. Supuesto capacidad 120, cuatro réplicas para 150, margen teórico 10 peticiones/s.",
+      "evidence": [
+        "content/jccm-2026/informatica-c1-arquitectura-cloud.html",
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "No repetir descarga del programa individualizado ya cotejado; se usa su epígrafe literal y fuentes técnicas. Chromium local ya diagnosticado sin binario operativo en T19: no se acredita nuevo navegador ni publicación. No despliegue cloud/K8s real ni cálculo de capacidad de producción. Pendiente QA conjunto y publicación ordinaria, sin nuevo cierre."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T21-LENGUAJES",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T21 (específico 11). Programa individualizado, Java, .NET, Python, PL/SQL, Spring Boot y Spring Cloud. Reutiliza T24 TIC para anotaciones y conversión, sin repetir 004/006. Ficha, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos sobre expedientes. Java ejecutado (false/true), recuentos en Python, 91 combinaciones de corrección y reinicio en DOM simulado y selector aislado en 111 casos.",
+      "evidence": [
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/informatica-c1-lenguajes-spring.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Pendiente de publicación y prueba real en navegador. No se ejecutó Oracle, .NET ni Spring. No modifica la cobertura acreditada ni el progreso individual."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T22-ACCESIBILIDAD",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T22 (específico 12). Cotejo PDF oficial p. 2 y seis preguntas TIC T26/T32. Diseño universal, accesibilidad del servicio, usabilidad y protección del puesto. Ficha, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos sobre citas. Selector, enlaces internos y 91 combinaciones de corrección y reinicio en DOM simulado.",
+      "evidence": [
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/informatica-c1-accesibilidad.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Pendiente de publicación y prueba real en navegador. No modifica la cobertura acreditada ni el progreso individual."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T23-AGIL",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T23 (específico 13). Cotejo PDF oficial p. 2 y 24 preguntas TIC T28/T29. Scrum, Kanban, XP, CI y DevOps. Pseudocódigo, diagrama SVG y tabla de decisión con simulador de préstamos. Ficha, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. Selector, enlaces internos, 4 combinaciones del simulador y 91 de corrección y reinicio en DOM simulado.",
+      "evidence": [
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/informatica-c1-desarrollo-agil.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Pendiente de publicación y prueba real en navegador. No modifica la cobertura acreditada ni el progreso individual."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T24-REST",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T24 (específico 14). PDF p. 2 y 20 preguntas TIC T27/T32 cotejadas. REST, JUnit, JMeter y Selenium. Ficha, simulador HTTP local, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. Función Java probada con 64 entradas, selector y enlaces, 8 transiciones y 91 combinaciones de corrección y reinicio en DOM simulado.",
+      "evidence": [
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/informatica-c1-rest-pruebas.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Pendiente de publicación y prueba real en navegador. No se ejecutaron JUnit, JMeter ni Selenium. Sin cambio de cobertura acreditada."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T25-DISENO",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T25 (específico 15). PDF p. 2 y nueve preguntas TIC T21–23. Diseño relacional y NoSQL, ER, normalización, acceso y análisis estructurado/OO. Laboratorio de claves, ficha, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. SQLite con índice, actualización y restricciones comprobadas. Selector, enlaces, 32 cierres y 91 combinaciones de corrección y reinicio en DOM simulado.",
+      "evidence": [
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/informatica-c1-diseno-datos.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Pendiente de publicación y prueba real en navegador. Sin cambio de cobertura acreditada."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T26-DBA",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T26 (específico 16). PDF p. 2 y 13 preguntas TIC T21/T22. DBA, arquitectura, objetos, integridad, concurrencia, autorizaciones y recuperación. Ficha, laboratorio, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. Dos conexiones SQLite WAL con COMMIT/ROLLBACK y restricciones verificadas. Selector, enlaces, simulador y 91 combinaciones de corrección y reinicio en DOM simulado.",
+      "evidence": [
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/informatica-c1-administracion-bd.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Pendiente de publicación y prueba real en navegador. Sin cambio de cobertura acreditada."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T27-SQL",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T27 (específico 17). PDF p. 2 y TIC T22 003/004/012 más 005/008/009/011 como contraste. Oracle, SQL Server, MySQL y SQL estándar. Ficha, laboratorio WHERE/HAVING, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. SQLite contrastado con las 9 combinaciones, consultas de recuento y empates. Selector y 91 combinaciones en DOM simulado. T28 idéntico en main privado y site público f2508eea.",
+      "evidence": [
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/informatica-c1-sql.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Pendiente de publicación y prueba real en navegador. Sintaxis de los tres gestores cotejada documentalmente, sin ejecución nativa. Sin cambio de cobertura acreditada."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T29-CONTINUIDAD",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T29 (específico 19). PDF p. 2, ENS anexo II y 18 preguntas TIC T17/19/20/30. Seguridad física y lógica, registro de incidencias, mantenimiento y contingencia. Ficha, laboratorio de disponibilidad, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. 12 escenarios contrastados con fracciones en Python. Selector, enlaces y 91 combinaciones de corrección y reinicio en DOM simulado.",
+      "evidence": [
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/informatica-c1-continuidad.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Pendiente de publicación y prueba real en navegador. Sin cambio de cobertura acreditada."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T30-SALVAGUARDIA",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T30 (específico 20). PDF p. 2, ENS, eIDAS reformado y Ley 39/2015. TIC T20 007–009 y 011. Salvaguardia, soportes, defensa de red y firma. Ficha, laboratorio, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. 30 restauraciones con GNU tar 1.35 coinciden con simulador. Selector y 91 combinaciones en DOM simulado.",
+      "evidence": [
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/informatica-c1-salvaguardia.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Pendiente de publicación y prueba real en navegador. Sin cambio de cobertura acreditada."
     }
   ],
   "decisions": [
@@ -11927,6 +12172,26 @@
         "content/toledo-especialista-tic-c1/tema-22/preguntas.json"
       ],
       "id": "DEC-20261221-TEST-EXPLICADO"
+    },
+    {
+      "id": "DEC-20261226-CASARRUBIOS-FUERA-ALCANCE",
+      "at": "2026-12-26",
+      "taskIds": [
+        "STUDY-CASARRUBIOS-C2-01",
+        "STUDY-RECAP-01",
+        "STUDY-TOLEDO-TIC-C1-01",
+        "LP-PRACT-02",
+        "JCCM-2026-01",
+        "RAD-07",
+        "RAD-12",
+        "RAD-13"
+      ],
+      "summary": "Casarrubios Auxiliar Administrativo C2 (convocatoria 2026) queda fuera del alcance de preparación activa y del seguimiento dedicado desde 26/12/2026. Conservar íntegros hito inicial HECHO y todos los recursos, fuentes, bancos, rutas y pruebas; no eliminar ni reabrir el trabajo terminado. Reutilizar únicamente los incisos compatibles cuando aporten valor a una convocatoria activa. OpoRadar conserva detección de oportunidades distintas del municipio y bolsas/sustituciones; no reiterar esta convocatoria ni sus fases. Concentrar estudio y edición en La Puebla (15/01), TIC Toledo y tres itinerarios JCCM; Diputación/Olías según acto oficial o necesidad útil. Menos frentes y mayor profundidad. No cambiar estados históricos ni denominador.",
+      "supersedes": "DEC-20261221-PRIORIDAD-MUNICIPAL-JCCM-FONDO",
+      "evidence": [
+        "https://github.com/Ivannunezrodriguez/opoweb-dev/issues/53#issuecomment-8099950855"
+      ],
+      "limit": "Se mantiene el hito HECHO y alcance histórico; sin nuevas tareas, sin cambios de cifras ni datos personales de candidaturas."
     }
   ],
   "executionBoard": {
@@ -11936,7 +12201,7 @@
       {
         "id": "AHORA",
         "title": "Trabajo activo y vigilancia prioritaria",
-        "description": "Mantener Radar y vigilancia de plazos. Revisar La Puebla ante lagunas o novedades oficiales. TIC Toledo y Casarrubios pasan a mantenimiento ante cambios de bases, fecha o incidencias. Continuar con los bloques específicos pendientes de JCCM según calendario.",
+        "description": "Mantener Radar y vigilancia de plazos activos. La Puebla ante lagunas o novedades oficiales; TIC Toledo mantenimiento ante defecto material o acto oficial. Completar bloques específicos pendientes de JCCM con fuentes primarias; Olías y Diputación solo según acto/laguna útil. Casarrubios C2 excluida de preparación y seguimiento dedicado.",
         "taskIds": [
           "STUDY-RECAP-01",
           "RAD-07",
@@ -11970,7 +12235,7 @@
       {
         "id": "APARCADA",
         "title": "Suspendido por decisión del usuario",
-        "description": "UC3M aparcada por decisión anterior; RAD-10 y QA-RETRIBUCIONES-01 retiradas del alcance activo; QA-PLAZOS-CALC-01, OPS-05 y RAD-UI-VENCIMIENTOS-01 aplazadas. No desarrollar ni reactivar automáticamente. Conservar estado, entregables, IDs y evidencia histórica; no contabilizar como HECHO.",
+        "description": "UC3M aparcada por decisión anterior; RAD-10 y QA-RETRIBUCIONES-01 retiradas del alcance activo; QA-PLAZOS-CALC-01, OPS-05 y RAD-UI-VENCIMIENTOS-01 aplazadas. No desarrollar ni reactivar automáticamente. Conservar estado, entregables, IDs y evidencia histórica; no contabilizar como HECHO. Casarrubios C2 queda fuera de preparación y vigilancia dedicada; su ID no se incorpora a esta cola de tareas abiertas porque el hito de preparación inicial permanece HECHO histórico.",
         "taskIds": [
           "UC3M-01",
           "RAD-10",
@@ -12102,5 +12367,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-26T14:04:27.000Z"
+  "updatedAtUtc": "2026-12-26T20:00:55.000Z"
 }

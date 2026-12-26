@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aplicaciones móviles · T19 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 19 · Parte específica 9 · Repaso focal 26/12/2026</p>
+<h1>Aplicaciones móviles multiplataforma</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_1.pdf#page=2">Programa individualizado oficial, p. 2</a> · Aplicaciones Móviles Multiplataforma. HTML5 (Mobile profile), CSS (mobile Profile), JavaScript para móviles, JQueryMobile. <a href="https://empleopublico.castillalamancha.es/procesos-selectivos/abiertos/turno-libre/2025-2026-cuerpo-ejecutivo-escala-administrativa-de-0">Ficha del proceso 2025–2026</a>.</p>
+<p><strong>Reutilización:</strong> <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-26">TIC T26</a>, preguntas 007, 011 y 012, repasa reflujo, mejora con @supports y compatibilidad real. Son apoyo; aquí trabajamos los restantes incisos del tema, sin copiar esas preguntas. Las referencias de jQuery Mobile se estudian en el contexto histórico de la rama 1.4; no se carga la biblioteca ni se propone instalarla.</p>
+<h2 id="modelos">1. Tipos de aplicación multiplataforma</h2>
+<p>El objetivo es reutilizar diseño y código entre dispositivos y sistemas, pero el grado de reutilización depende de las APIs, el entorno de ejecución y las capacidades disponibles. Una aplicación web móvil se ejecuta en el navegador; una híbrida clásica empaqueta una interfaz web en un contenedor nativo que puede comunicarla con APIs del dispositivo mediante un puente. Una aplicación nativa utiliza los SDK de la plataforma, aunque existen herramientas que comparten lógica y generan interfaces nativas. Una PWA es una aplicación web que puede incorporar instalación y trabajo sin conexión cuando el navegador y la implementación lo permiten: estas capacidades no son automáticas.</p>
+<div class="table-wrap" role="region" aria-label="Modelos de aplicación" tabindex="0"><table><thead><tr><th scope="col">Modelo</th><th scope="col">Entorno</th><th scope="col">Implicación</th></tr></thead><tbody>
+<tr><td>Web móvil</td><td>Navegador</td><td>Distribución por URL; capacidades según API, navegador y permisos</td></tr>
+<tr><td>Híbrida clásica</td><td>Contenedor nativo y WebView</td><td>Interfaz web empaquetada; acceso adicional mediante integraciones</td></tr>
+<tr><td>Nativa / multiplataforma nativa</td><td>Aplicación instalada</td><td>SDK del sistema; compartir código no elimina pruebas por dispositivo</td></tr>
+<tr><td>PWA</td><td>Web con capacidades progresivas</td><td>Instalación y offline dependen de soporte, diseño y configuración</td></tr>
+</tbody></table></div>
+<blockquote>⚠️ <strong>¡Foco Examen!:</strong> compartir código no equivale a disponer de todas las APIs de todos los dispositivos, y una web adaptable no adquiere por sí sola funcionamiento sin conexión.</blockquote>
+<h2 id="html">2. HTML5 para móviles</h2>
+<p>HTML aporta semántica y controles de formulario. El denominado «perfil móvil» del temario incluye usar estándares web adecuados para pantallas y entradas variadas, sin asumir un lenguaje HTML distinto. La etiqueta meta viewport con <code>width=device-width</code> indica que el ancho de referencia se adapte al dispositivo en píxeles CSS; <code>initial-scale=1</code> fija la escala inicial. No bloquees el zoom del usuario.</p>
+<pre>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;label for="cp"&gt;Código postal&lt;/label&gt;
+&lt;input id="cp" name="cp" type="text" inputmode="numeric" pattern="[0-9]{5}" required&gt;</pre>
+<p>Un código postal es un identificador: conserva ceros iniciales. <code>inputmode</code> solicita un tipo de entrada cómodo, no valida valores. <code>pattern</code> y <code>required</code> son restricciones del formulario: también valida los datos en servidor. <code>type=email</code> aplica la comprobación de formato del control, mientras que <code>inputmode=email</code> orienta el teclado. Asocia cada etiqueta a su control; usa botones y enlaces reales.</p>
+<blockquote>⚠️ <strong>¡Foco Examen!:</strong> viewport trabaja con píxeles CSS, no con la resolución física del panel. Mostrar el teclado numérico no garantiza que el usuario introduzca solo dígitos.</blockquote>
+<h2 id="css">3. CSS para móviles</h2>
+<p>Mobile first significa diseñar una base funcional para espacios reducidos y añadir mejoras con condiciones de tamaño o capacidad. Flexbox y Grid organizan el espacio disponible, no el modelo del teléfono. Evita anchos rígidos innecesarios, permite reordenar campos manteniendo el orden lógico y conserva zonas de interacción manejables. En consultas de medios, <code>width</code> se refiere al ancho del viewport; <code>pointer</code> y <code>hover</code> a características del dispositivo apuntador principal, no a una marca ni necesariamente al tamaño.</p>
+<pre>.paneles { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+@media (min-width: 600px) {
+  .paneles { grid-template-columns: 1fr 1fr; }
+}
+@media (pointer: coarse) {
+  button { padding: .8rem 1rem; }
+}</pre>
+<div class="table-wrap" role="region" aria-label="Condiciones CSS" tabindex="0"><table><thead><tr><th scope="col">Consulta</th><th scope="col">Comprueba</th><th scope="col">No implica</th></tr></thead><tbody><tr><td>min-width: 600px</td><td>Viewport de al menos 600 píxeles CSS</td><td>Resolución física de 600 px</td></tr><tr><td>pointer: coarse</td><td>Apuntador principal de precisión limitada</td><td>Que sea siempre un móvil</td></tr><tr><td>hover: none</td><td>Apuntador principal sin capacidad cómoda de hover</td><td>Que no haya teclado u otro puntero</td></tr><tr><td>any-hover: hover</td><td>Algún apuntador disponible puede hacer hover</td><td>Que sea el principal</td></tr></tbody></table></div>
+<p>No suprimas acciones esenciales por depender solo de pasar el puntero. Para reducir recursos innecesarios, utiliza imágenes ajustadas al tamaño necesario y evita cargar trabajo costoso para pantallas que no lo requieren. Revisa compatibilidad real y deja alternativas funcionales.</p>
+<blockquote>⚠️ <strong>¡Foco Examen!:</strong> pointer y hover describen la entrada principal; any-pointer y any-hover examinan también otras entradas. No confundas orientación de pantalla, ancho y capacidad táctil.</blockquote>
+<h2 id="js">4. JavaScript móvil</h2>
+<p>Los Pointer Events unifican interacciones de ratón, tacto y lápiz mediante propiedades como <code>pointerId</code> y <code>pointerType</code>. <code>pointerdown</code> inicia una interacción, <code>pointerup</code> termina de forma ordinaria y <code>pointercancel</code> avisa de que la secuencia ya no continúa, por ejemplo si el navegador interpreta el gesto como desplazamiento. Un arrastre debe limpiar su estado tanto al finalizar como al cancelarse. CSS <code>touch-action</code> expresa las manipulaciones de desplazamiento o zoom permitidas en un ámbito; no desactives desplazamiento o zoom en toda la página.</p>
+<pre>let activo = null;
+zona.addEventListener("pointerdown", e =&gt; { activo = e.pointerId; });
+function terminar(e) {
+  if (activo === e.pointerId) activo = null;
+}
+zona.addEventListener("pointerup", terminar);
+zona.addEventListener("pointercancel", terminar);</pre>
+<p>La API de geolocalización ofrece lecturas puntuales (<code>getCurrentPosition</code>) o seguimiento (<code>watchPosition</code>, que devuelve un identificador para <code>clearWatch</code>). Requiere un contexto seguro y permiso del usuario; proporciona una estimación con precisión y marca temporal, no una garantía de GPS. Ofrece alternativas cuando el usuario deniegue permiso o no se pueda obtener una posición. Reduce llamadas innecesarias y detén el seguimiento cuando deje de ser útil.</p>
+<blockquote>⚠️ <strong>¡Foco Examen!:</strong> no confundas pointercancel con un pointerup normal; tampoco confundas la API de geolocalización con acceso incondicional a un sensor físico.</blockquote>
+<h2 id="jqm">5. jQuery Mobile: arquitectura histórica y navegación</h2>
+<p>jQuery Mobile fue una biblioteca de interfaz web basada en jQuery que añadía estilos, widgets y navegación adecuada para distintos dispositivos. En 1.4 se configura marcado mediante atributos <code>data-*</code> y se puede usar su API de widgets. Un nodo con <code>data-role="page"</code> identifica una vista que el marco de navegación gestiona. Una página puede tener cabecera y pie con sus roles; el contenido puede usar <code>role="main"</code> y clase <code>ui-content</code>. Cada vista de un documento multipágina necesita identificador único.</p>
+<pre>&lt;div data-role="page" id="inicio"&gt;
+  &lt;div data-role="header"&gt;&lt;h1&gt;Citas&lt;/h1&gt;&lt;/div&gt;
+  &lt;main class="ui-content"&gt;
+    &lt;a href="#detalle"&gt;Abrir detalle&lt;/a&gt;
+  &lt;/main&gt;
+&lt;/div&gt;
+&lt;div data-role="page" id="detalle"&gt;
+  &lt;main class="ui-content"&gt;Detalle de cita&lt;/main&gt;
+&lt;/div&gt;</pre>
+<p>Dentro de un documento multipágina, un enlace al identificador de otra vista activa la navegación del framework. Las páginas externas pueden cargarse por Ajax cuando se cumplen las condiciones de la biblioteca. En un enlace concreto <code>data-ajax="false"</code> impide esa navegación Ajax y delega la carga al navegador. No equivale a trabajar offline. El atributo <code>data-role="listview"</code> se aplica a listas para convertirlas en widgets de presentación.</p>
+<p>En jQuery Mobile 1.4, <code>pagecreate</code> se dispara tras crear la vista en el DOM y permitir que los widgets realicen la mejora del marcado; sirve para inicializar esa vista. <code>pagecontainershow</code> se emite en el contenedor tras terminar la transición a la vista; no es el mismo momento. El antiguo evento <code>pageshow</code> figura obsoleto desde 1.4.0 y la sustitución documentada es <code>pagecontainershow</code>, que se dispara en otro elemento.</p>
+<blockquote>⚠️ <strong>¡Foco Examen!:</strong> el equipo declaró obsoleto jQuery Mobile el <strong>7 de octubre de 2021</strong>. Estúdialo porque figura en el programa, no porque sea una recomendación para un proyecto nuevo. No confundir jQuery Mobile con jQuery Core ni con una aplicación nativa.</blockquote>
+<h2 id="ficha">Ficha rápida</h2>
+<ul><li>Web, híbrida y nativa: distingue el entorno de ejecución y las integraciones.</li><li>Viewport: ancho de referencia CSS y escala inicial; conservar zoom.</li><li>inputmode orienta entrada; required y pattern validan reglas del formulario.</li><li>Mobile first: base simple y mejoras; width, pointer y hover son conceptos distintos.</li><li>Pointer Events: identificar secuencia, terminar en pointerup o pointercancel.</li><li>Geolocalización: permiso, contexto seguro, getCurrentPosition / watchPosition / clearWatch.</li><li>jQuery Mobile 1.4: data-role page, hash a ID único, data-ajax false, pagecreate frente a pagecontainershow.</li><li>Obsolescencia jQuery Mobile: 7/10/2021; conocimiento histórico, no instalarlo en OpoWeb.</li></ul>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S09-001" data-key="2"><legend>1. Una aplicación instalada incluye una WebView que ejecuta una interfaz HTML/CSS/JS y un puente hacia APIs nativas. ¿Qué descripción es más precisa?</legend><label><input type="radio" name="JCCM-INF-S09-001" value="0"> A. Web móvil servida únicamente por URL</label><label><input type="radio" name="JCCM-INF-S09-001" value="1"> B. Aplicación nativa sin ninguna interfaz web</label><label><input type="radio" name="JCCM-INF-S09-001" value="2"> C. Aplicación híbrida clásica</label><label><input type="radio" name="JCCM-INF-S09-001" value="3"> D. Hoja CSS independiente</label><button type="button" aria-label="Dejar en blanco la pregunta 1">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No describe el contenedor instalado ni el puente.</li><li>La interfaz sí usa tecnologías web.</li><li>Combina contenedor instalado, WebView e integración nativa.</li><li>Una hoja CSS no compone una aplicación.</li></ol><a href="#modelos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S09-002" data-key="0"><legend>2. En una página móvil, ¿qué configura de forma más directa el ancho de referencia del viewport según la anchura del dispositivo en píxeles CSS?</legend><label><input type="radio" name="JCCM-INF-S09-002" value="0"> A. meta viewport con width=device-width</label><label><input type="radio" name="JCCM-INF-S09-002" value="1"> B. meta charset con UTF-8</label><label><input type="radio" name="JCCM-INF-S09-002" value="2"> C. lang en el elemento html</label><label><input type="radio" name="JCCM-INF-S09-002" value="3"> D. El atributo name de un input</label><button type="button" aria-label="Dejar en blanco la pregunta 2">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Es la configuración de viewport prevista.</li><li>Selecciona codificación, no tamaño.</li><li>Declara idioma, no anchura.</li><li>Identifica el control de formulario.</li></ol><a href="#html">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S09-003" data-key="3"><legend>3. Un código postal de cinco dígitos puede empezar por cero. ¿Qué opción facilita la entrada numérica sin tratar el identificador como cantidad?</legend><label><input type="radio" name="JCCM-INF-S09-003" value="0"> A. type=number y min=10000</label><label><input type="radio" name="JCCM-INF-S09-003" value="1"> B. type=range y max=99999</label><label><input type="radio" name="JCCM-INF-S09-003" value="2"> C. type=text con disabled</label><label><input type="radio" name="JCCM-INF-S09-003" value="3"> D. type=text, inputmode=numeric y pattern de cinco dígitos</label><button type="button" aria-label="Dejar en blanco la pregunta 3">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Puede excluir códigos con cero inicial y modela una cantidad.</li><li>Un selector de rango no preserva la forma del identificador.</li><li>Un control deshabilitado no permite escribir.</li><li>Conserva cadena, sugiere teclado numérico y añade una restricción de formato.</li></ol><a href="#html">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S09-004" data-key="1"><legend>4. Se define una cuadrícula de una columna y @media (min-width: 600px) cambia a dos. ¿Cuál es el resultado a un viewport de 580 píxeles CSS?</legend><label><input type="radio" name="JCCM-INF-S09-004" value="0"> A. Dos columnas, porque la mayoría de pantallas tienen más de 600 píxeles físicos</label><label><input type="radio" name="JCCM-INF-S09-004" value="1"> B. Una columna; no se cumple la consulta</label><label><input type="radio" name="JCCM-INF-S09-004" value="2"> C. Cero columnas hasta cambiar de orientación</label><label><input type="radio" name="JCCM-INF-S09-004" value="3"> D. Dos columnas, porque el DPR siempre es superior a 1</label><button type="button" aria-label="Dejar en blanco la pregunta 4">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>El criterio no es la resolución física.</li><li>580 es menor que 600 píxeles CSS.</li><li>La cuadrícula de base sigue activa.</li><li>La densidad física no cambia por sí sola el ancho CSS indicado.</li></ol><a href="#css">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S09-005" data-key="2"><legend>5. ¿Qué expresa @media (pointer: coarse) según Media Queries?</legend><label><input type="radio" name="JCCM-INF-S09-005" value="0"> A. El dispositivo siempre es un teléfono</label><label><input type="radio" name="JCCM-INF-S09-005" value="1"> B. El usuario no dispone de teclado físico</label><label><input type="radio" name="JCCM-INF-S09-005" value="2"> C. El apuntador principal tiene precisión limitada</label><label><input type="radio" name="JCCM-INF-S09-005" value="3"> D. Todos los apuntadores disponibles pueden hacer hover</label><button type="button" aria-label="Dejar en blanco la pregunta 5">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No identifica una categoría de dispositivo.</li><li>No describe la existencia de teclado.</li><li>Es una consulta de precisión de la entrada apuntadora principal.</li><li>La capacidad hover es una característica diferenciada.</li></ol><a href="#css">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S09-006" data-key="1"><legend>6. Un portátil táctil puede contar también con un ratón. ¿Qué consulta detecta la capacidad de hacer hover de algún apuntador disponible, aunque no sea el principal?</legend><label><input type="radio" name="JCCM-INF-S09-006" value="0"> A. orientation: landscape</label><label><input type="radio" name="JCCM-INF-S09-006" value="1"> B. any-hover: hover</label><label><input type="radio" name="JCCM-INF-S09-006" value="2"> C. pointer: none</label><label><input type="radio" name="JCCM-INF-S09-006" value="3"> D. width: 600px</label><button type="button" aria-label="Dejar en blanco la pregunta 6">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Detecta una relación de dimensiones, no una entrada.</li><li>any-hover considera las capacidades agregadas de los apuntadores disponibles.</li><li>Describe falta de apuntador principal.</li><li>Comprueba un ancho de viewport concreto.</li></ol><a href="#css">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S09-007" data-key="0"><legend>7. Durante un arrastre táctil, el navegador interpreta el gesto como desplazamiento y envía pointercancel. ¿Qué debe hacer el código del arrastre?</legend><label><input type="radio" name="JCCM-INF-S09-007" value="0"> A. Limpiar el estado de ese puntero y no esperar necesariamente pointerup</label><label><input type="radio" name="JCCM-INF-S09-007" value="1"> B. Confirmar siempre el arrastre como si acabara correctamente</label><label><input type="radio" name="JCCM-INF-S09-007" value="2"> C. Mantener el puntero activo hasta recargar</label><label><input type="radio" name="JCCM-INF-S09-007" value="3"> D. Sustituir el gesto por una llamada a geolocalización</label><button type="button" aria-label="Dejar en blanco la pregunta 7">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>La cancelación termina la secuencia para ese puntero.</li><li>La cancelación no es una finalización exitosa.</li><li>Dejaría un estado incoherente.</li><li>Son APIs independientes.</li></ol><a href="#js">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S09-008" data-key="3"><legend>8. Una aplicación web inicia watchPosition y ya no necesita recibir posiciones. ¿Qué operación detiene ese seguimiento?</legend><label><input type="radio" name="JCCM-INF-S09-008" value="0"> A. Volver a llamar a getCurrentPosition</label><label><input type="radio" name="JCCM-INF-S09-008" value="1"> B. Cambiar inputmode a none</label><label><input type="radio" name="JCCM-INF-S09-008" value="2"> C. Ocultar el mapa con CSS</label><label><input type="radio" name="JCCM-INF-S09-008" value="3"> D. Llamar a clearWatch con el identificador devuelto</label><button type="button" aria-label="Dejar en blanco la pregunta 8">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Solicita una lectura puntual, no cancela el seguimiento anterior.</li><li>Afecta a la entrada virtual.</li><li>Ocultar la vista no cancela la suscripción.</li><li>El identificador permite cancelar el seguimiento correspondiente.</li></ol><a href="#js">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S09-009" data-key="3"><legend>9. En un documento multipágina jQuery Mobile 1.4, ¿cómo se identifica una vista a la que se enlaza internamente con #detalle?</legend><label><input type="radio" name="JCCM-INF-S09-009" value="0"> A. Mediante data-id=detalle sin atributo id</label><label><input type="radio" name="JCCM-INF-S09-009" value="1"> B. Solo con class=detalle</label><label><input type="radio" name="JCCM-INF-S09-009" value="2"> C. Con data-role=header e id=detalle</label><label><input type="radio" name="JCCM-INF-S09-009" value="3"> D. Con data-role=page e id=detalle</label><button type="button" aria-label="Dejar en blanco la pregunta 9">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>El enlace por fragmento necesita el identificador del nodo.</li><li>Una clase no es un identificador de fragmento.</li><li>Es una cabecera, no un contenedor de vista.</li><li>El framework encuentra el contenedor page por ID único.</li></ol><a href="#jqm">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S09-010" data-key="2"><legend>10. ¿Qué evento jQuery Mobile 1.4 permite inicializar una vista tras su creación y mejora inicial de widgets?</legend><label><input type="radio" name="JCCM-INF-S09-010" value="0"> A. pointercancel</label><label><input type="radio" name="JCCM-INF-S09-010" value="1"> B. pagecontainerremove</label><label><input type="radio" name="JCCM-INF-S09-010" value="2"> C. pagecreate</label><label><input type="radio" name="JCCM-INF-S09-010" value="3"> D. clearWatch</label><button type="button" aria-label="Dejar en blanco la pregunta 10">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Es una cancelación de evento apuntador.</li><li>Se relaciona con retirada de una vista externa.</li><li>Se dispara una vez creada la vista y mejorado su marcado.</li><li>Es un método de geolocalización.</li></ol><a href="#jqm">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S09-011" data-key="1"><legend>11. En jQuery Mobile 1.4, ¿qué evento documentado sustituye a pageshow y se emite en el contenedor al terminar la transición?</legend><label><input type="radio" name="JCCM-INF-S09-011" value="0"> A. pagebeforecreate</label><label><input type="radio" name="JCCM-INF-S09-011" value="1"> B. pagecontainershow</label><label><input type="radio" name="JCCM-INF-S09-011" value="2"> C. pagecontainerremove</label><label><input type="radio" name="JCCM-INF-S09-011" value="3"> D. pointerup</label><button type="button" aria-label="Dejar en blanco la pregunta 11">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Se vincula a la fase previa a la creación.</li><li>Es el sustituto documentado del evento pageshow.</li><li>Se emite antes de una retirada externa, no al mostrar.</li><li>Pertenece a Pointer Events.</li></ol><a href="#jqm">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S09-012" data-key="0"><legend>12. ¿Qué tratamiento debe recibir jQuery Mobile en un temario oficial que todavía lo exige?</legend><label><input type="radio" name="JCCM-INF-S09-012" value="0"> A. Estudiar sus conceptos y API histórica; el proyecto se declaró obsoleto en 2021</label><label><input type="radio" name="JCCM-INF-S09-012" value="1"> B. Afirmar que es el estándar vigente obligatorio para desarrollar móviles</label><label><input type="radio" name="JCCM-INF-S09-012" value="2"> C. Confundirlo con jQuery Core y decir que ambos fueron retirados en 2021</label><label><input type="radio" name="JCCM-INF-S09-012" value="3"> D. Asegurar que cualquier app jQuery Mobile funciona offline por defecto</label><button type="button" aria-label="Dejar en blanco la pregunta 12">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Distingue exigencia del programa y recomendación tecnológica actual.</li><li>La obsolescencia contradice la recomendación para proyectos nuevos.</li><li>Son proyectos distintos; la declaración se refiere a Mobile.</li><li>La navegación por Ajax no proporciona offline automático.</li></ol><a href="#jqm">Repasar este apartado</a></details></fieldset>
+</section>
+<div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" aria-live="polite" tabindex="-1"></p>
+<h2 id="caso">Supuesto · Adaptación móvil de un portal de citas</h2>
+<p><strong>20 minutos · 4 puntos de práctica.</strong> Un portal ficticio funciona actualmente en escritorio. La nueva interfaz debe servir a un móvil con viewport de 360 píxeles CSS y a una tableta de 800. Se requiere introducir un código postal, permitir el gesto de arrastre opcional en una lista y ofrecer citas cercanas si se concede permiso de ubicación. El proveedor anterior dejó una vista jQuery Mobile con las páginas inicio y detalle. La tarea es documentar la migración, sin instalar dependencias obsoletas.</p>
+<ol><li>Diseña la configuración viewport y el campo de código postal, explicando cómo preservar ceros iniciales.</li><li>Propón una regla CSS mobile first con corte de 600px e indica cuántas columnas resultan en ambos dispositivos.</li><li>Describe cómo terminar el arrastre cuando llega pointercancel y cómo manejar la denegación de geolocalización.</li><li>Identifica el marcado de una vista jQuery Mobile y distingue pagecreate de pagecontainershow; indica si conviene iniciar un desarrollo nuevo con la biblioteca.</li></ol>
+<details><summary>Solución y rúbrica de autocorrección (4 puntos)</summary>
+<ol><li><strong>1 punto:</strong> viewport width=device-width con zoom preservado (0,5), type=text con inputmode=numeric y patrón de cinco dígitos conservando ceros, validación independiente (0,5).</li><li><strong>1 punto:</strong> base de una columna y media query min-width:600px para dos (0,5); 360 → una y 800 → dos (0,5).</li><li><strong>1 punto:</strong> cancelar estado del pointerId sin confirmar el arrastre (0,5); solicitar permiso y facilitar búsqueda manual ante denegación, detener un seguimiento innecesario (0,5).</li><li><strong>1 punto:</strong> data-role=page e ID único; pagecreate tras creación/mejora y pagecontainershow al finalizar transición (0,5); jQuery Mobile obsoleto desde 2021, conservar conocimiento histórico sin elegirlo como dependencia nueva (0,5).</li></ol></details>
+<h2 id="fuentes">Fuentes y alcance</h2>
+<ul>
+<li><a href="https://empleopublico.castillalamancha.es/procesos-selectivos/abiertos/turno-libre/2025-2026-cuerpo-ejecutivo-escala-administrativa-de-0">JCCM: ficha del proceso y programa individualizado</a>. Epígrafe literal del manifiesto OpoWeb cotejado previamente; esta entrega no pudo volver a abrir el PDF individualizado mediante el buscador. <a href="https://empleopublico.castillalamancha.es/system/files/ficheros/c1_escala_administrativa_de_informatica_1.pdf">Programa oficial anterior de contraste, tema específico 9</a>.</li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport">MDN: viewport</a>; <a href="https://html.spec.whatwg.org/multipage/interaction.html#input-modalities:-the-inputmode-attribute">WHATWG HTML: inputmode</a>.</li>
+<li><a href="https://www.w3.org/TR/mediaqueries-4/">W3C Media Queries Level 4</a>; <a href="https://www.w3.org/TR/2026/CRD-pointerevents3-20260522/">W3C Pointer Events 3, CRD 22/05/2026</a>; <a href="https://www.w3.org/TR/geolocation/">W3C Geolocation</a>.</li>
+<li><a href="https://demos.jquerymobile.com/1.4.5/pages/">jQuery Mobile 1.4.5: páginas</a>; <a href="https://demos.jquerymobile.com/1.4.5/navigation-linking-pages/">navegación</a>; <a href="https://api.jquerymobile.com/1.4/data-attribute/">atributos</a>; <a href="https://api.jquerymobile.com/pagecreate/">pagecreate</a>; <a href="https://api.jquerymobile.com/1.4/pagecontainer/">pagecontainer</a>; <a href="https://api.jquerymobile.com/pageshow/">pageshow (obsoleto)</a>; <a href="https://blog.jquerymobile.com/2021/10/07/jquery-maintainers-continue-modernization-initiative-with-deprecation-of-jquery-mobile/">comunicado de obsolescencia del 7/10/2021</a>.</li>
+</ul>
+<p>Material focal de repaso de los incisos del programa; no certifica cobertura íntegra, no es un examen oficial y no prueba la ejecución de jQuery Mobile en dispositivos.</p>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

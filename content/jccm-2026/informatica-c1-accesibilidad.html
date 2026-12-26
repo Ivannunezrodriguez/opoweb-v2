@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accesibilidad y usabilidad · T22 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 22 · Parte específica 12 · Repaso de <strong>26/12/2026</strong></p>
+<h1>Accesibilidad, diseño universal y usabilidad</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_1.pdf#page=2">Programa oficial, tema 12</a> · Accesibilidad, diseño universal y usabilidad. Acceso y usabilidad de las tecnologías, productos y servicios relacionados con la sociedad de la información. Confidencialidad y disponibilidad de la información en puestos de usuario final.</p>
+<p>Imagina que solicitas una cita. Puedes elegir día con el teclado, pero tardas en entender qué oficina te corresponde. Al terminar, la pantalla muestra tus datos al siguiente usuario. Son tres problemas distintos. Aprende a identificar qué prueba detecta cada uno.</p>
+<h2 id="universal">1. Diseñar para todas las personas</h2>
+<p>El artículo 2 del Real Decreto Legislativo 1/2013 distingue la condición que debe cumplir el servicio, la forma de proyectarlo y las adaptaciones para un caso particular.</p>
+<div class="table-wrap" role="region" aria-label="Conceptos de accesibilidad" tabindex="0"><table><thead><tr><th scope="col">Concepto</th><th scope="col">Criterio</th><th scope="col">Ejemplo en la cita</th></tr></thead><tbody>
+<tr><th scope="row">Accesibilidad universal</th><td>Comprensión y uso seguro, cómodo y con la mayor autonomía posible. Incluye la accesibilidad cognitiva.</td><td>Se entiende qué oficina elegir y se puede completar el trámite sin ayuda.</td></tr>
+<tr><th scope="row">Diseño universal</th><td>Desde el origen, siempre que sea posible, para el mayor número de personas sin adaptación especializada.</td><td>El selector ofrece botones y entrada directa de fecha en lugar de exigir arrastrar.</td></tr>
+<tr><th scope="row">Ajuste razonable</th><td>Adaptación necesaria, adecuada y eficaz para una persona concreta, sin carga desproporcionada o indebida.</td><td>Facilitar un formato alternativo adaptado a una necesidad individual.</td></tr></tbody></table></div>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> El diseño universal admite productos de apoyo cuando se necesitan. Una interfaz inclusiva puede utilizarse con lector de pantalla.</aside>
+<h2 id="servicio">2. Del dispositivo al justificante</h2>
+<p>El artículo 5 del Real Decreto 1112/2018 exige cuatro propiedades a los sitios web y aplicaciones móviles incluidos en su ámbito. Las WCAG del <strong>W3C</strong> permiten concretarlas en pruebas. Para determinar la conformidad legal hay que comprobar el ámbito, las exclusiones y la norma aplicable del artículo 6.</p>
+<ul><li><strong>Perceptible.</strong> Describe la función de las imágenes informativas. Si quedan plazas, acompaña el verde con texto. Amplía la vista y comprueba que las instrucciones siguen visibles.</li>
+<li><strong>Operable.</strong> Recorre con Tab y Mayús+Tab, comprueba el foco visible, activa los controles y verifica que puedes salir del calendario sin ratón.</li>
+<li><strong>Comprensible.</strong> Anticipa el formato de fecha. Si falla, identifica el campo y explica cómo corregirlo sin perder el resto del formulario.</li>
+<li><strong>Robusto.</strong> Usa controles nativos. Comprueba con tecnología de apoyo que cada control expone nombre, función y estado, incluidos los cambios al desplegar una lista.</li></ul>
+<p>En un quiosco comprueba además la altura, el alcance físico y la privacidad de la salida de audio. En móvil prueba la navegación táctil con lector y el aumento del texto. Recorre también la identificación, la firma y la descarga de un justificante con texto seleccionable, etiquetas y orden de lectura lógico.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Un escáner puede detectar que existe texto alternativo. Para saber si expresa la función del icono hay que interpretarlo en contexto.</aside>
+<h2 id="medir">3. Medir la usabilidad</h2>
+<p>Según ISO 9241-11, hay que fijar usuarios, objetivos y contexto de uso. Compara dos versiones con personas de experiencia similar, la misma tarea, dispositivos equivalentes y un criterio previo de éxito. Registra abandonos y ayudas.</p>
+<ul><li><strong>Eficacia.</strong> Exactitud y grado de cumplimiento. Si <strong>8 de 10</strong> obtienen la cita correcta, el éxito es del <strong>80 %</strong>. Una reserva para otra oficina cuenta como fallo.</li>
+<li><strong>Eficiencia.</strong> Recursos empleados en relación con el resultado. Si el grupo invierte <strong>40 minutos</strong> en total, consume <strong>5 minutos por cita correcta</strong>, incluidos los intentos fallidos.</li>
+<li><strong>Satisfacción.</strong> Recoge la valoración y las dificultades percibidas tras la tarea. Pregunta qué generó dudas y compara respuestas con el mismo cuestionario.</li></ul>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> El tiempo medio de quienes terminan puede bajar si los usuarios con más dificultades abandonan. Examina también la tasa de éxito.</aside>
+<h2 id="puesto">4. Proteger el puesto de usuario final</h2>
+<div class="table-wrap" role="region" aria-label="Riesgos y controles" tabindex="0"><table><thead><tr><th scope="col">Dimensión</th><th scope="col">Incidente</th><th scope="col">Control y comprobación</th></tr></thead><tbody>
+<tr><th scope="row">Confidencialidad</th><td>Otra persona lee una cita ajena.</td><td>Cuenta individual y permisos mínimos. Retira impresos, bloquea al ausentarte y cierra la sesión al terminar. Comprueba que el siguiente usuario no accede al documento descargado.</td></tr>
+<tr><th scope="row">Disponibilidad</th><td>Un fallo del equipo impide recuperar citas.</td><td>Guarda en el repositorio autorizado con copias. Prueba la restauración y el acceso desde un puesto alternativo autorizado.</td></tr>
+<tr><th scope="row">Integridad</th><td>Se altera la fecha guardada sin autorización.</td><td>Restringe la edición, registra cambios y contrasta el dato recuperado con la versión válida.</td></tr></tbody></table></div>
+<p>El anexo II del Esquema Nacional de Seguridad distingue puesto despejado (mp.eq.1) y bloqueo (mp.eq.2). Cuando procede este último, tras <strong>un tiempo prudencial de inactividad</strong> se exige nueva autenticación. El refuerzo R1 cancela sesiones tras <strong>un intervalo superior</strong>. Ante pérdida del portátil, comunica el incidente por el canal establecido y solicita la protección de los accesos afectados.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> El cifrado del disco protege datos en reposo. Si el equipo está desbloqueado, alguien puede leer la pantalla. Si se pierde la única clave, también puede perderse la disponibilidad.</aside>
+<h2 id="ficha">Ficha de repaso</h2>
+<p>¿Quién puede usarlo? Accesibilidad. ¿Cuándo se diseñó? Desde el origen. ¿Consigue la cita? Eficacia. ¿Con qué recursos? Eficiencia. ¿Cómo lo valora? Satisfacción. ¿Quién puede verla? Confidencialidad. ¿Sigue correcta? Integridad. ¿Puede recuperarla cuando la necesita? Disponibilidad.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S12-001" data-key="2"><legend>1. Desde el primer prototipo, una sede permite escribir la fecha o elegirla en un calendario accesible. ¿Qué estrategia aplica?</legend>
+<label><input type="radio" name="JCCM-INF-S12-001" value="0"> A. Ajuste individual</label>
+<label><input type="radio" name="JCCM-INF-S12-001" value="1"> B. Control de integridad</label>
+<label><input type="radio" name="JCCM-INF-S12-001" value="2"> C. Diseño universal</label>
+<label><input type="radio" name="JCCM-INF-S12-001" value="3"> D. Evaluación de satisfacción</label><button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No responde a una petición particular.</li><li>No verifica alteraciones del dato.</li><li>Ofrece formas diversas de uso desde el origen.</li><li>No recoge valoraciones.</li></ol><a href="#universal">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S12-002" data-key="0"><legend>2. Una persona necesita un lector de pantalla para utilizar una aplicación diseñada para todos. ¿Qué se deduce?</legend>
+<label><input type="radio" name="JCCM-INF-S12-002" value="0"> A. Es compatible con el diseño universal</label>
+<label><input type="radio" name="JCCM-INF-S12-002" value="1"> B. Hay una infracción automática</label>
+<label><input type="radio" name="JCCM-INF-S12-002" value="2"> C. Es un fallo de disponibilidad</label>
+<label><input type="radio" name="JCCM-INF-S12-002" value="3"> D. Procede retirar la compatibilidad con el lector</label><button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El artículo 2.l admite productos de apoyo.</li><li>Se debe examinar la accesibilidad efectiva.</li><li>El supuesto no indica interrupción del servicio.</li><li>Se eliminaría una vía de acceso.</li></ol><a href="#universal">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S12-003" data-key="3"><legend>3. ¿Qué mejora aborda más directamente una barrera cognitiva al elegir oficina?</legend>
+<label><input type="radio" name="JCCM-INF-S12-003" value="0"> A. Aumentar el brillo</label>
+<label><input type="radio" name="JCCM-INF-S12-003" value="1"> B. Añadir otra impresora</label>
+<label><input type="radio" name="JCCM-INF-S12-003" value="2"> C. Elevar la resolución</label>
+<label><input type="radio" name="JCCM-INF-S12-003" value="3"> D. Sustituir siglas opacas por nombres y ejemplos</label><button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Modifica la visibilidad.</li><li>Aporta capacidad de impresión.</li><li>Aumenta el detalle gráfico.</li><li>Facilita interpretar las opciones.</li></ol><a href="#universal">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S12-004" data-key="1"><legend>4. En un mapa de citas solo el color diferencia días libres y ocupados. ¿Qué principio falla de forma directa?</legend>
+<label><input type="radio" name="JCCM-INF-S12-004" value="0"> A. Robustez</label>
+<label><input type="radio" name="JCCM-INF-S12-004" value="1"> B. Perceptibilidad</label>
+<label><input type="radio" name="JCCM-INF-S12-004" value="2"> C. Operabilidad</label>
+<label><input type="radio" name="JCCM-INF-S12-004" value="3"> D. Disponibilidad</label><button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>La causa descrita no es la interoperabilidad.</li><li>Falta una señal que no dependa del color.</li><li>No se describe un obstáculo para activar el control.</li><li>El servicio sigue en funcionamiento.</li></ol><a href="#servicio">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S12-005" data-key="1"><legend>5. El lector anuncia el nombre del menú, pero no indica si está desplegado. ¿Qué revisar primero?</legend>
+<label><input type="radio" name="JCCM-INF-S12-005" value="0"> A. El contraste del título</label>
+<label><input type="radio" name="JCCM-INF-S12-005" value="1"> B. El estado expuesto a la tecnología de apoyo</label>
+<label><input type="radio" name="JCCM-INF-S12-005" value="2"> C. La velocidad del servidor</label>
+<label><input type="radio" name="JCCM-INF-S12-005" value="3"> D. El tamaño del icono</label><button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No comunica el cambio al lector.</li><li>Debe reflejar la apertura y el cierre.</li><li>El fallo se produce al comunicar el estado.</li><li>No modifica su información semántica.</li></ol><a href="#servicio">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S12-006" data-key="3"><legend>6. Un diálogo se abre con teclado y mantiene el foco en su interior. ¿Qué hallazgo demuestra una barrera?</legend>
+<label><input type="radio" name="JCCM-INF-S12-006" value="0"> A. El foco entra en el diálogo</label>
+<label><input type="radio" name="JCCM-INF-S12-006" value="1"> B. Se anuncia el título</label>
+<label><input type="radio" name="JCCM-INF-S12-006" value="2"> C. El fondo queda inactivo mientras es modal</label>
+<label><input type="radio" name="JCCM-INF-S12-006" value="3"> D. Ningún mecanismo de teclado permite cerrarlo o salir</label><button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Es adecuado para interactuar con él.</li><li>Ayuda a orientarse.</li><li>Evita interactuar fuera del diálogo.</li><li>El usuario queda atrapado.</li></ol><a href="#servicio">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S12-007" data-key="0"><legend>7. De 20 personas, 16 envían el formulario y 2 de esas 16 eligen una oficina equivocada. ¿Qué porcentaje alcanza el objetivo correcto?</legend>
+<label><input type="radio" name="JCCM-INF-S12-007" value="0"> A. <strong>70 %</strong></label>
+<label><input type="radio" name="JCCM-INF-S12-007" value="1"> B. <strong>80 %</strong></label>
+<label><input type="radio" name="JCCM-INF-S12-007" value="2"> C. <strong>87,5 %</strong></label>
+<label><input type="radio" name="JCCM-INF-S12-007" value="3"> D. <strong>90 %</strong></label><button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Hay <strong>14 éxitos entre 20</strong>.</li><li>Cuenta todos los envíos.</li><li>Excluye a quienes no envían.</li><li>Solo descuenta los dos errores de oficina.</li></ol><a href="#medir">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S12-008" data-key="2"><legend>8. Con idéntico éxito y contexto, el tiempo total por cita baja de <strong>6 a 4 minutos</strong>. ¿Qué ha mejorado directamente?</legend>
+<label><input type="radio" name="JCCM-INF-S12-008" value="0"> A. Satisfacción</label>
+<label><input type="radio" name="JCCM-INF-S12-008" value="1"> B. Eficacia</label>
+<label><input type="radio" name="JCCM-INF-S12-008" value="2"> C. Eficiencia temporal</label>
+<label><input type="radio" name="JCCM-INF-S12-008" value="3"> D. Confidencialidad</label><button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No se ha preguntado por la experiencia.</li><li>El éxito permanece constante.</li><li>Se emplean menos recursos por resultado.</li><li>No hay evidencia sobre el acceso a los datos.</li></ol><a href="#medir">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S12-009" data-key="3"><legend>9. ¿Qué dato permite valorar directamente la satisfacción tras la reserva?</legend>
+<label><input type="radio" name="JCCM-INF-S12-009" value="0"> A. Cantidad de errores</label>
+<label><input type="radio" name="JCCM-INF-S12-009" value="1"> B. Duración media</label>
+<label><input type="radio" name="JCCM-INF-S12-009" value="2"> C. Número de citas válidas</label>
+<label><input type="radio" name="JCCM-INF-S12-009" value="3"> D. Respuestas a un cuestionario de experiencia</label><button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Describe incidencias en la tarea.</li><li>Mide tiempo empleado.</li><li>Mide resultados.</li><li>Recogen la valoración de las personas.</li></ol><a href="#medir">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S12-010" data-key="2"><legend>10. Una empleada se ausenta dejando abierto un expediente en un portátil con disco cifrado. ¿Qué medida inmediata corresponde?</legend>
+<label><input type="radio" name="JCCM-INF-S12-010" value="0"> A. Crear una copia</label>
+<label><input type="radio" name="JCCM-INF-S12-010" value="1"> B. Apagar solo el monitor</label>
+<label><input type="radio" name="JCCM-INF-S12-010" value="2"> C. Bloquear la sesión</label>
+<label><input type="radio" name="JCCM-INF-S12-010" value="3"> D. Desconectar la red</label><button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No oculta el expediente abierto.</li><li>Puede volver a encenderse sin autenticación.</li><li>Impide continuar sin autenticarse.</li><li>Puede quedar información visible.</li></ol><a href="#puesto">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S12-011" data-key="1"><legend>11. ¿Qué prueba aporta mejor evidencia de que se podrán recuperar las citas tras una avería?</legend>
+<label><input type="radio" name="JCCM-INF-S12-011" value="0"> A. Comprobar el nombre del archivo</label>
+<label><input type="radio" name="JCCM-INF-S12-011" value="1"> B. Restaurar en un entorno autorizado y comprobar la consulta</label>
+<label><input type="radio" name="JCCM-INF-S12-011" value="2"> C. Cambiar la contraseña</label>
+<label><input type="radio" name="JCCM-INF-S12-011" value="3"> D. Revisar el espacio libre</label><button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No demuestra que pueda restaurarse.</li><li>Verifica la recuperación y el uso de los datos.</li><li>Actúa sobre acceso e identificación.</li><li>Solo acredita capacidad.</li></ol><a href="#puesto">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S12-012" data-key="0"><legend>12. El justificante sigue accesible solo para su titular, pero alguien modificó la fecha sin autorización. ¿Qué dimensión se ha vulnerado de forma explícita?</legend>
+<label><input type="radio" name="JCCM-INF-S12-012" value="0"> A. Integridad</label>
+<label><input type="radio" name="JCCM-INF-S12-012" value="1"> B. Disponibilidad</label>
+<label><input type="radio" name="JCCM-INF-S12-012" value="2"> C. Confidencialidad por lectura de terceros</label>
+<label><input type="radio" name="JCCM-INF-S12-012" value="3"> D. Usabilidad percibida</label><button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Se ha alterado el contenido indebidamente.</li><li>El documento sigue accesible.</li><li>No consta divulgación.</li><li>No se evalúa la experiencia.</li></ol><a href="#puesto">Repasar este apartado</a></details></fieldset></section>
+<div class="controls"><button id="corregir" hidden type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" aria-live="polite" tabindex="-1"></p>
+<h2 id="caso">Supuesto · El terminal de citas</h2>
+<p>Tiempo orientativo de <strong>20 minutos</strong>. El terminal solo permite arrastrar una franja. Un aviso rojo sin texto indica errores. De <strong>12 participantes</strong>, <strong>9</strong> reservan correctamente y el grupo emplea <strong>54 minutos</strong>. El justificante queda en Descargas y la agenda solo se guarda en el terminal.</p>
+<ol><li>Corrige las dos barreras e indica cómo probarías los cambios.</li><li>Calcula éxito y tiempo por éxito. ¿Qué información falta para conocer la satisfacción?</li><li>Evita que el siguiente usuario consulte el justificante. Propón una prueba.</li><li>Diseña una prueba de recuperación ante fallo del disco.</li></ol>
+<details><summary>Solución razonada · un punto por apartado completo</summary><ol>
+<li>Ofrece selección directa con teclado y muestra texto asociado al campo. Completa la cita sin ratón y comprueba con lector que se anuncia el error y cómo corregirlo.</li>
+<li><strong>9/12 = 75 %</strong>. El coste medio es de <strong>54/9 = 6 minutos</strong> por reserva correcta. Pregunta también a quienes abandonaron cómo valoraron la tarea.</li>
+<li>Usa sesiones aisladas y borra los temporales al finalizar. Con datos ficticios, inicia una segunda sesión y comprueba Descargas, historial y acceso directo al justificante anterior.</li>
+<li>Migra la agenda al sistema autorizado con copias separadas. Restaura una copia de prueba en un entorno aislado, contrasta citas y fechas y verifica el acceso autorizado desde otro equipo. Registra tiempo y pérdida de datos.</li></ol></details>
+<h2 id="fuentes">Fuentes y práctica complementaria</h2><ul>
+<li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a2">RDL 1/2013, art. 2.k–m</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699#a5">RD 1112/2018, arts. 3–6</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191">RD 311/2022, anexo II</a></li>
+<li><a href="https://www.w3.org/TR/WCAG22/">WCAG 2.2</a> · <a href="https://www.iso.org/standard/63500.html">ISO 9241-11:2018</a></li>
+<li>Banco TIC Toledo · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-26">T26, 001, 002 y 008</a> · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-32">T32, 008 a 010</a>. La última pregunta verifica autorización, no recuperación.</li></ul></main>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SQL y gestores relacionales · T27 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#laboratorio">Laboratorio</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 27 · Parte específica 17 · <strong>26/12/2026</strong></p>
+<h1>Oracle, SQL Server, MySQL y SQL estándar</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_1.pdf#page=2">Programa oficial, tema 17</a> · Sistemas de gestión de bases de datos relacionales: Oracle, SQL Server y MySQL. Lenguajes de interrogación de bases de datos. Estándar ANSI SQL.</p>
+<p>Una academia pide los cursos con al menos dos pruebas de <strong>60 puntos o más</strong>. Primero hay que decidir qué pruebas cuentan. Después hay que decidir qué cursos se muestran. Las dos decisiones tienen su propia cláusula SQL.</p>
+<h2 id="gestores">1. Reconocer los tres gestores</h2>
+<p>Un SGBD relacional organiza los datos mediante relaciones, identifica filas con claves y expresa vínculos con referencias. El lenguaje SQL permite consultar y modificar esos datos. Los gestores implementan un núcleo común y añaden extensiones.</p>
+<div class="table-wrap" role="region" aria-label="Comparación de gestores" tabindex="0"><table><thead><tr><th scope="col">Gestor</th><th scope="col">Organización y programación</th><th scope="col">Administración</th></tr></thead><tbody>
+<tr><th scope="row">Oracle Database 19c</th><td>La instancia reúne memoria y procesos. La base incluye los ficheros. Un esquema agrupa objetos de un usuario. PL/SQL añade bloques, condiciones, bucles y excepciones.</td><td>RMAN gestiona copias y recuperación. Un tablespace agrupa almacenamiento lógico asociado a ficheros de datos.</td></tr>
+<tr><th scope="row">Microsoft SQL Server</th><td>Una instancia puede alojar varias bases. Los esquemas agrupan objetos dentro de una base. Transact-SQL (T-SQL) incorpora variables y control de flujo.</td><td>SQL Server Management Studio (SSMS) es un cliente de administración. Distingue el inicio de sesión de instancia del usuario de base de datos.</td></tr>
+<tr><th scope="row">MySQL 8.4</th><td>DATABASE y SCHEMA son sinónimos. InnoDB es el motor de almacenamiento predeterminado y admite transacciones y claves ajenas. Se pueden definir procedimientos y funciones almacenados.</td><td>mysqldump permite generar una copia lógica con sentencias SQL. Comprueba qué objetos están incluidos y prueba su restauración.</td></tr></tbody></table></div>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> SSMS administra SQL Server, InnoDB almacena datos en MySQL y PL/SQL permite programar en Oracle. Identifica primero si preguntan por un cliente, un motor o un lenguaje.</aside>
+<h2 id="ansi">2. Lenguajes de interrogación y estándar ANSI SQL</h2>
+<p>El álgebra relacional combina operaciones sobre relaciones. La selección conserva filas que cumplen una condición, la proyección elige atributos y la reunión combina tuplas relacionadas. El cálculo relacional expresa mediante predicados qué deben cumplir los resultados. SQL es declarativo en sus consultas: se describe el resultado y el optimizador elige un plan físico.</p>
+<p>La familia ISO/IEC 9075 normaliza SQL. La parte 2, SQL/Foundation, recoge elementos fundamentales. Para estudiar SQL estándar distingue la operación de la sintaxis propia de cada producto. Las clasificaciones siguientes son didácticas.</p>
+<ul><li><strong>DDL.</strong> CREATE define objetos, ALTER cambia su estructura y DROP los elimina.</li><li><strong>DML.</strong> INSERT añade filas, UPDATE modifica y DELETE elimina filas. SELECT se suele estudiar aparte como DQL o dentro de la manipulación de datos.</li>
+<li><strong>DCL.</strong> GRANT concede privilegios y REVOKE los retira.</li><li><strong>Control de transacciones.</strong> COMMIT confirma y ROLLBACK deshace trabajo pendiente. Comprueba el modo de confirmación automática y el comportamiento del DDL en cada gestor.</li></ul>
+<pre><code>CREATE TABLE Prueba (
+  id INTEGER PRIMARY KEY,
+  curso CHAR(1) NOT NULL,
+  puntos INTEGER CHECK (puntos BETWEEN 0 AND 100)
+);
+INSERT INTO Prueba (id, curso, puntos) VALUES (1, 'A', 80);
+UPDATE Prueba SET puntos = 90 WHERE id = 1;
+DELETE FROM Prueba WHERE id = 1;</code></pre>
+<p>Esta secuencia deja la tabla creada y vacía. Se admite NULL en puntos para representar una prueba pendiente. Antes de modificar filas, comprueba con SELECT qué conjunto selecciona el predicado.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> La proyección del álgebra clásica elimina tuplas duplicadas por la semántica de conjuntos. En SQL, SELECT curso puede repetir códigos. SELECT DISTINCT curso los elimina.</aside>
+<h2 id="consulta">3. Construir una consulta paso a paso</h2>
+<ol><li><strong>FROM y JOIN.</strong> Determina el origen y empareja filas mediante ON. INNER JOIN exige coincidencia. LEFT JOIN conserva las filas de la izquierda y completa con nulos cuando falta pareja.</li>
+<li><strong>WHERE.</strong> Conserva filas cuya condición es verdadera. Con NULL, una comparación ordinaria puede resultar desconocida. Busca ausencias con IS NULL.</li>
+<li><strong>GROUP BY.</strong> Forma grupos. Para una consulta portable, agrupa cada expresión seleccionada que no se agregue y que proceda de columnas de la tabla.</li>
+<li><strong>HAVING.</strong> Filtra grupos ya formados. COUNT(*) cuenta filas, COUNT(puntos) cuenta notas no nulas, AVG(puntos) calcula la media de esas notas. SUM, MIN y MAX también ignoran nulos.</li>
+<li><strong>SELECT y DISTINCT.</strong> Proyecta las expresiones solicitadas y, si procede, elimina resultados repetidos.</li>
+<li><strong>ORDER BY.</strong> Ordena el resultado. Si necesitas un subconjunto reproducible, resuelve los empates con una clave única antes de limitar las filas.</li></ol>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Aunque SELECT se escriba al principio, un alias definido allí no está disponible de forma portable en WHERE. El orden lógico tampoco obliga al motor a ejecutar físicamente cada paso en ese orden.</aside>
+<h3 id="laboratorio">Laboratorio · de siete pruebas a dos cursos</h3>
+<div class="table-wrap" role="region" aria-label="Datos ficticios de Prueba en orden de identificador" tabindex="0"><table><thead><tr><th scope="col">Curso</th><th scope="col">Identificadores</th><th scope="col">Puntos respectivos</th></tr></thead><tbody><tr><th scope="row">A</th><td>1, 2, 3</td><td>80, 60, 40</td></tr><tr><th scope="row">B</th><td>4, 5, 6</td><td>90, 80, NULL</td></tr><tr><th scope="row">C</th><td>7</td><td>70</td></tr></tbody></table></div>
+<p>Cada identificador corresponde a una fila. Predice qué cursos aparecerán al exigir un mínimo de <strong>60 puntos</strong> y al menos <strong>2 pruebas</strong> que alcancen ese mínimo.</p>
+<div id="sim" hidden><label>Puntos mínimos por prueba <select id="umbral"><option>0</option><option selected>60</option><option>80</option></select></label><label>Pruebas mínimas por curso <select id="cantidad"><option>1</option><option selected>2</option><option>3</option></select></label><button id="inicio" type="button">Restablecer ejemplo</button></div>
+<pre><code>SELECT curso, COUNT(*) AS total
+FROM Prueba
+WHERE puntos &gt;= <span id="minimo">60</span>
+GROUP BY curso
+HAVING COUNT(*) &gt;= <span id="cuenta">2</span>
+ORDER BY total DESC, curso ASC;</code></pre>
+<p id="decision" role="status">WHERE conserva 5 filas. GROUP BY forma 3 grupos. HAVING conserva A (2) y B (2).</p>
+<details><summary>¿Por qué desaparece el curso C?</summary><p>Su única nota supera el umbral. Esa fila pasa WHERE, pero el grupo no alcanza las dos pruebas necesarias. Si bajas el umbral a <strong>0 puntos</strong>, la nota pendiente de B sigue fuera porque NULL no equivale a cero.</p></details>
+<h2 id="combinar">4. Combinar resultados y consultar ausencias</h2>
+<p>UNION combina resultados y elimina filas duplicadas. UNION ALL conserva las repeticiones. Ambas consultas deben producir el mismo número de columnas con tipos compatibles por posición. JOIN, en cambio, empareja filas de varias fuentes para incorporar columnas.</p>
+<p>Supón que existe un catálogo Curso(codigo) que incluye también el curso D sin pruebas. Para encontrar cursos sin ninguna nota registrada, busca la ausencia de filas con nota para el curso actual.</p>
+<pre><code>SELECT c.codigo
+FROM Curso c
+WHERE NOT EXISTS (
+  SELECT 1 FROM Prueba p
+  WHERE p.curso = c.codigo
+    AND p.puntos IS NOT NULL
+)
+ORDER BY c.codigo;</code></pre>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Un curso con todas las notas pendientes también cumple NOT EXISTS en esta consulta. Para pedir cursos sin ninguna prueba, quita el filtro sobre puntos. NOT IN puede dar desconocido cuando la subconsulta contiene NULL y no hay coincidencia.</aside>
+<h2 id="limite">5. La misma petición en tres dialectos</h2>
+<p>Recupera las <strong>2 mejores notas</strong> excluyendo pendientes. En caso de empate, prioriza el menor identificador.</p>
+<h3>Oracle Database 19c</h3>
+<pre><code>SELECT id, puntos FROM Prueba
+WHERE puntos IS NOT NULL
+ORDER BY puntos DESC, id ASC
+FETCH FIRST 2 ROWS ONLY;</code></pre>
+<h3>SQL Server</h3>
+<pre><code>SELECT TOP (2) id, puntos FROM Prueba
+WHERE puntos IS NOT NULL
+ORDER BY puntos DESC, id ASC;</code></pre>
+<h3>MySQL 8.4</h3>
+<pre><code>SELECT id, puntos FROM Prueba
+WHERE puntos IS NOT NULL
+ORDER BY puntos DESC, id ASC
+LIMIT 2;</code></pre>
+<p>Resultado previsto: la prueba 4 con <strong>90 puntos</strong> y la prueba 1 con <strong>80</strong>. La prueba 5 empata a puntos con la 1. Para seleccionar las dos notas distintas más altas y todas sus coincidencias, calcula DENSE_RANK() OVER (ORDER BY puntos DESC) en una subconsulta sobre notas no nulas y filtra los rangos 1 y 2 desde fuera.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Incluir id en la ventana de DENSE_RANK separaría a quienes empatan en nota. Usa el identificador en la ordenación final si solo quieres estabilizar la presentación.</aside>
+<h2 id="ficha">Ficha rápida</h2><p>Oracle → PL/SQL y RMAN. SQL Server → T-SQL y SSMS. MySQL → InnoDB y mysqldump. WHERE → filas. HAVING → grupos. DISTINCT → duplicados. NOT EXISTS → ausencia. ORDER BY con desempate → selección reproducible.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S17-001" data-key="3"><legend>1. ¿Qué herramienta de Oracle está orientada a gestionar copias de seguridad y recuperación?</legend>
+<label><input type="radio" name="JCCM-INF-S17-001" value="0"> A. SSMS</label>
+<label><input type="radio" name="JCCM-INF-S17-001" value="1"> B. InnoDB</label>
+<label><input type="radio" name="JCCM-INF-S17-001" value="2"> C. PL/SQL</label>
+<label><input type="radio" name="JCCM-INF-S17-001" value="3"> D. RMAN</label><button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Es un cliente de administración de SQL Server.</li><li>Es un motor de almacenamiento de MySQL.</li><li>Es un lenguaje procedimental de Oracle.</li><li>Recovery Manager gestiona operaciones de copia y recuperación.</li></ol><a href="#gestores">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S17-002" data-key="1"><legend>2. ¿Qué pareja corresponde al lenguaje y al cliente de administración de Microsoft SQL Server?</legend>
+<label><input type="radio" name="JCCM-INF-S17-002" value="0"> A. PL/SQL y RMAN</label>
+<label><input type="radio" name="JCCM-INF-S17-002" value="1"> B. T-SQL y SSMS</label>
+<label><input type="radio" name="JCCM-INF-S17-002" value="2"> C. InnoDB y mysqldump</label>
+<label><input type="radio" name="JCCM-INF-S17-002" value="3"> D. T-SQL y RMAN</label><button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Ambos pertenecen a Oracle.</li><li>El primero permite programar y el segundo administrar la instancia.</li><li>Son componentes del entorno MySQL.</li><li>La herramienta de recuperación es de Oracle.</li></ol><a href="#gestores">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S17-003" data-key="0"><legend>3. ¿Qué caracteriza a InnoDB en MySQL 8.4?</legend>
+<label><input type="radio" name="JCCM-INF-S17-003" value="0"> A. Es el motor de almacenamiento predeterminado y admite transacciones</label>
+<label><input type="radio" name="JCCM-INF-S17-003" value="1"> B. Es un editor gráfico de consultas</label>
+<label><input type="radio" name="JCCM-INF-S17-003" value="2"> C. Es el lenguaje procedimental de Oracle</label>
+<label><input type="radio" name="JCCM-INF-S17-003" value="3"> D. Es un formato de exportación</label><button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>También permite aplicar claves ajenas.</li><li>El motor gestiona el almacenamiento.</li><li>Ese nombre corresponde a PL/SQL.</li><li>No identifica un fichero de volcado.</li></ol><a href="#gestores">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S17-004" data-key="2"><legend>4. ¿Qué operación del álgebra relacional se corresponde con elegir solo los atributos curso y puntos?</legend>
+<label><input type="radio" name="JCCM-INF-S17-004" value="0"> A. Selección</label>
+<label><input type="radio" name="JCCM-INF-S17-004" value="1"> B. Unión</label>
+<label><input type="radio" name="JCCM-INF-S17-004" value="2"> C. Proyección</label>
+<label><input type="radio" name="JCCM-INF-S17-004" value="3"> D. Producto cartesiano</label><button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Conserva las filas que cumplen un predicado.</li><li>Combina tuplas de relaciones compatibles.</li><li>Elige los atributos del resultado.</li><li>Combina cada tupla con todas las de otra relación.</li></ol><a href="#ansi">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S17-005" data-key="0"><legend>5. ¿Qué orden añade una columna a la estructura de una tabla existente?</legend>
+<label><input type="radio" name="JCCM-INF-S17-005" value="0"> A. ALTER TABLE</label>
+<label><input type="radio" name="JCCM-INF-S17-005" value="1"> B. UPDATE</label>
+<label><input type="radio" name="JCCM-INF-S17-005" value="2"> C. INSERT</label>
+<label><input type="radio" name="JCCM-INF-S17-005" value="3"> D. GRANT</label><button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Modifica la definición de la tabla.</li><li>Modifica valores de filas existentes.</li><li>Agrega filas.</li><li>Concede permisos.</li></ol><a href="#ansi">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S17-006" data-key="3"><legend>6. ¿Qué condición exige que un grupo ya formado reúna al menos tres filas?</legend>
+<label><input type="radio" name="JCCM-INF-S17-006" value="0"> A. WHERE COUNT(*) &gt;= 3</label>
+<label><input type="radio" name="JCCM-INF-S17-006" value="1"> B. ORDER BY COUNT(*)</label>
+<label><input type="radio" name="JCCM-INF-S17-006" value="2"> C. GROUP BY 3</label>
+<label><input type="radio" name="JCCM-INF-S17-006" value="3"> D. HAVING COUNT(*) &gt;= 3</label><button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>El agregado de ese nivel todavía no está disponible en WHERE.</li><li>Ordena sin descartar grupos.</li><li>No establece un tamaño mínimo.</li><li>Evalúa el recuento después de formar los grupos.</li></ol><a href="#consulta">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S17-007" data-key="2"><legend>7. Con los datos del laboratorio, ¿qué cursos quedan con un umbral de <strong>80 puntos</strong> y un mínimo de <strong>2 pruebas</strong>?</legend>
+<label><input type="radio" name="JCCM-INF-S17-007" value="0"> A. A y B</label>
+<label><input type="radio" name="JCCM-INF-S17-007" value="1"> B. Solo A</label>
+<label><input type="radio" name="JCCM-INF-S17-007" value="2"> C. Solo B</label>
+<label><input type="radio" name="JCCM-INF-S17-007" value="3"> D. Ninguno</label><button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>A solo tiene una nota de al menos 80.</li><li>La nota de 60 ya no supera el filtro.</li><li>Conserva las notas 90 y 80.</li><li>El límite incluye el valor 80.</li></ol><a href="#laboratorio">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S17-008" data-key="1"><legend>8. En el curso B se calcula AVG(puntos) sobre 90, 80 y NULL. ¿Qué valor representa la media?</legend>
+<label><input type="radio" name="JCCM-INF-S17-008" value="0"> A. 56,67 aproximadamente</label>
+<label><input type="radio" name="JCCM-INF-S17-008" value="1"> B. 85</label>
+<label><input type="radio" name="JCCM-INF-S17-008" value="2"> C. 170</label>
+<label><input type="radio" name="JCCM-INF-S17-008" value="3"> D. NULL</label><button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Divide entre tres como si la nota ausente valiera cero.</li><li>Suma 170 y divide entre dos valores informados.</li><li>Es la suma de las dos notas.</li><li>Hay dos valores no nulos que permiten calcular la media.</li></ol><a href="#consulta">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S17-009" data-key="2"><legend>9. Dos consultas devuelven respectivamente las filas A, A y A, B en una única columna. ¿Cuántas filas producen UNION y UNION ALL, en ese orden?</legend>
+<label><input type="radio" name="JCCM-INF-S17-009" value="0"> A. 4 y 2</label>
+<label><input type="radio" name="JCCM-INF-S17-009" value="1"> B. 3 y 4</label>
+<label><input type="radio" name="JCCM-INF-S17-009" value="2"> C. 2 y 4</label>
+<label><input type="radio" name="JCCM-INF-S17-009" value="3"> D. 2 y 3</label><button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Invierte el tratamiento de los duplicados.</li><li>UNION elimina todas las repeticiones del resultado completo.</li><li>UNION conserva A y B una vez. UNION ALL conserva las cuatro filas.</li><li>UNION ALL tampoco elimina los duplicados internos.</li></ol><a href="#combinar">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S17-010" data-key="0"><legend>10. ¿Qué sucede con un curso que tiene pruebas pero todas con puntos NULL en la consulta NOT EXISTS de la guía?</legend>
+<label><input type="radio" name="JCCM-INF-S17-010" value="0"> A. Se incluye</label>
+<label><input type="radio" name="JCCM-INF-S17-010" value="1"> B. Se excluye porque ya tiene pruebas</label>
+<label><input type="radio" name="JCCM-INF-S17-010" value="2"> C. Se devuelve una fila por prueba</label>
+<label><input type="radio" name="JCCM-INF-S17-010" value="3"> D. Se transforma cada NULL en cero</label><button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>No existe ninguna fila de ese curso con puntos informados.</li><li>La subconsulta también exige una nota no nula.</li><li>La consulta externa recorre el catálogo de cursos.</li><li>El predicado no modifica los valores.</li></ol><a href="#combinar">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S17-011" data-key="3"><legend>11. En SQL Server, ¿qué garantiza que TOP (2) elija las mismas dos filas con datos fijos y empates de nota?</legend>
+<label><input type="radio" name="JCCM-INF-S17-011" value="0"> A. Ordenar solo por puntos</label>
+<label><input type="radio" name="JCCM-INF-S17-011" value="1"> B. Usar DISTINCT sin ordenar</label>
+<label><input type="radio" name="JCCM-INF-S17-011" value="2"> C. Incluir id en SELECT sin ordenar</label>
+<label><input type="radio" name="JCCM-INF-S17-011" value="3"> D. Ordenar por puntos descendentes e id único ascendente</label><button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Las filas empatadas no tienen prioridad definida.</li><li>Eliminar duplicados no establece posiciones.</li><li>Proyectarlo no resuelve el empate.</li><li>La segunda clave ordena los empates de forma inequívoca.</li></ol><a href="#limite">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S17-012" data-key="1"><legend>12. Se quieren todos los alumnos de las dos puntuaciones distintas más altas. ¿Cómo conservar los empates?</legend>
+<label><input type="radio" name="JCCM-INF-S17-012" value="0"> A. Aplicar LIMIT 2 al resultado final</label>
+<label><input type="radio" name="JCCM-INF-S17-012" value="1"> B. Calcular DENSE_RANK por puntos descendentes y filtrar rangos ≤ 2</label>
+<label><input type="radio" name="JCCM-INF-S17-012" value="2"> C. Aplicar ROW_NUMBER y tomar dos filas</label>
+<label><input type="radio" name="JCCM-INF-S17-012" value="3"> D. Calcular DENSE_RANK por puntos e identificador único</label><button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Solo admite dos filas.</li><li>Los empates comparten rango y no dejan huecos.</li><li>Cada fila recibe un número distinto.</li><li>El identificador deshace los empates.</li></ol><a href="#limite">Repasar este apartado</a></details></fieldset></section>
+<div class="controls"><button id="corregir" hidden type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" aria-live="polite" tabindex="-1"></p>
+<h2 id="caso">Supuesto · Informe de resultados</h2>
+<p>Tiempo orientativo de <strong>20 minutos</strong>. Utiliza las siete pruebas del laboratorio y el catálogo A, B, C y D. D no tiene pruebas. La academia necesita auditar qué notas se han publicado y destacar las dos puntuaciones distintas más altas.</p>
+<ol><li>Escribe una consulta que liste todos los cursos y cuente las notas informadas, incluidos los cursos sin ninguna.</li><li>Calcula los recuentos y localiza qué curso tiene una prueba pendiente.</li><li>Devuelve todas las pruebas de las dos notas distintas más altas. Explica el desempate.</li><li>Indica cómo limitarías el informe a dos filas en cada gestor si cambiase el requisito.</li></ol>
+<details><summary>Solución · un punto por apartado completo</summary><ol>
+<li><pre><code>SELECT c.codigo, COUNT(p.puntos) AS notas
+FROM Curso c
+LEFT JOIN Prueba p ON p.curso = c.codigo
+GROUP BY c.codigo
+ORDER BY c.codigo;</code></pre>La reunión externa conserva D. Contar la columna puntos excluye tanto las notas pendientes como la fila extendida con nulos.</li>
+<li>A tiene 3, B tiene 2, C tiene 1 y D tiene 0. En B hay tres pruebas y dos notas. Para detectar pendientes compara COUNT(p.id) con COUNT(p.puntos).</li>
+<li><pre><code>SELECT id, puntos
+FROM (
+  SELECT id, puntos,
+         DENSE_RANK() OVER (ORDER BY puntos DESC) AS posicion
+  FROM Prueba
+  WHERE puntos IS NOT NULL
+) r
+WHERE posicion &lt;= 2
+ORDER BY puntos DESC, id ASC;</code></pre>El resultado es 4, 1 y 5. Las dos notas de <strong>80 puntos</strong> comparten el segundo rango. El identificador solo ordena su presentación.</li>
+<li>Usa el orden por puntos descendente e id ascendente. Oracle 19c admite FETCH FIRST 2 ROWS ONLY al final, SQL Server permite TOP (2) tras SELECT y MySQL 8.4 admite LIMIT 2 al final. Quedan los identificadores 4 y 1.</li></ol></details>
+<h2 id="fuentes">Fuentes y práctica complementaria</h2>
+<ul><li><a href="https://www.iso.org/standard/76584.html">ISO/IEC 9075-2, SQL/Foundation</a> · <a href="https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/SELECT.html">Oracle SELECT</a> · <a href="https://docs.oracle.com/en/database/oracle/oracle-database/19/rcmrf/RMAN.html">RMAN</a></li>
+<li>Microsoft · <a href="https://learn.microsoft.com/es-es/sql/t-sql/queries/select-transact-sql">SELECT y orden lógico</a> · <a href="https://learn.microsoft.com/es-es/sql/t-sql/queries/top-transact-sql">TOP</a> · <a href="https://learn.microsoft.com/es-es/ssms/administer-servers-with-sql-server-management-studio">SSMS</a></li>
+<li>MySQL 8.4 · <a href="https://dev.mysql.com/doc/refman/8.4/en/select.html">SELECT</a> · <a href="https://dev.mysql.com/doc/refman/8.4/en/innodb-introduction.html">InnoDB</a> · <a href="https://dev.mysql.com/doc/refman/8.4/en/mysqldump-sql-format.html">mysqldump</a></li>
+<li><a href="../../index.html#toledo-especialista-tic-c1-2026/tema-22">TIC Toledo T22 · preguntas 003, 004 y 012</a> · <a href="informatica-c1-acceso-datos.html">Continuar con T28 · ODBC y JDBC</a></li></ul></main>
+<script>
+(() => {
+ const el = id => document.getElementById(id);
+ const notas = [['A',80],['A',60],['A',40],['B',90],['B',80],['B',null],['C',70]];
+ function mostrar() {
+   const minimo = Number(el('umbral').value), cantidad = Number(el('cantidad').value);
+   const filas = notas.filter(([,p]) => p !== null && p >= minimo);
+   const grupos = new Map();
+   for(const [curso] of filas) grupos.set(curso,(grupos.get(curso)||0)+1);
+   const salida = [...grupos].filter(([,n])=> n >= cantidad).sort((a,b)=> b[1]-a[1] || a[0].localeCompare(b[0]));
+   el('minimo').textContent = minimo;
+   el('cuenta').textContent = cantidad;
+   el('decision').textContent = 'Filas tras WHERE: '+filas.length+'. Grupos antes de HAVING: '+grupos.size+'. Resultado: '+(salida.map(([c,n])=>c+' ('+n+')').join(', ')||'sin filas')+'.';
+ }
+ el('umbral').onchange = el('cantidad').onchange = mostrar;
+ el('inicio').onclick = () => { el('umbral').value='60'; el('cantidad').value='2'; mostrar(); };
+ mostrar();
+ el('sim').hidden = false;
+})();
+</script>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

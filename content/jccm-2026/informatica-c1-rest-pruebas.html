@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>API REST y pruebas · T24 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#laboratorio">Simulador</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 24 · Parte específica 14 · <strong>26/12/2026</strong></p>
+<h1>API REST y pruebas con JUnit, JMeter y Selenium</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_1.pdf#page=2">Programa oficial, tema 14</a> · Desarrollo de API’s REST. Testing en desarrollo y principales frameworks: JUnit, JMeter y Selenium.</p>
+<p>Una aplicación de citas muestra «Guardada», pero la cita desaparece al recargar. ¿Cómo averiguar si falla la regla de negocio, la API o la pantalla? Sigue el recorrido de una cita de prueba desde el código hasta el navegador.</p>
+<h2 id="rest">1. Diseñar una API REST</h2>
+<p>REST es un estilo arquitectónico. Un <strong>recurso</strong> es aquello que se identifica, por ejemplo una cita. Su URI puede ser <code>/citas/42</code>. Una <strong>representación</strong> expresa su estado en un formato como JSON. El recurso puede tener varias representaciones.</p>
+<ul><li><strong>Cliente y servidor.</strong> Separan la interfaz de usuario y la gestión de los recursos.</li>
+<li><strong>Sin estado de sesión en el servidor.</strong> Cada petición lleva el contexto necesario para procesarla. El servidor sí puede conservar las citas en una base de datos.</li>
+<li><strong>Caché.</strong> La respuesta debe permitir determinar si puede reutilizarse. Un dato sensible exige valorar quién puede almacenarlo.</li>
+<li><strong>Interfaz uniforme.</strong> Identifica recursos, permite manipularlos mediante representaciones, utiliza mensajes autodescriptivos y ofrece enlaces o controles para descubrir las siguientes acciones.</li>
+<li><strong>Capas.</strong> Pueden intervenir intermediarios. El envío de código ejecutable al cliente, llamado código bajo demanda, es opcional.</li></ul>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Intercambiar JSON por HTTP no acredita todas las restricciones REST. Autenticación, autorización y formato de datos son decisiones distintas.</aside>
+<h3 id="http">Métodos y contrato HTTP</h3>
+<div class="table-wrap" role="region" aria-label="Métodos HTTP" tabindex="0"><table><thead><tr><th scope="col">Método</th><th scope="col">Intención</th><th scope="col">Seguro / idempotente</th></tr></thead><tbody>
+<tr><th scope="row">GET</th><td>Obtener una representación.</td><td>Sí / Sí</td></tr>
+<tr><th scope="row">HEAD</th><td>Consultar como GET, sin contenido de respuesta.</td><td>Sí / Sí</td></tr>
+<tr><th scope="row">POST</th><td>Pedir al recurso que procese el contenido según su semántica.</td><td>No / Sin garantía general</td></tr>
+<tr><th scope="row">PUT</th><td>Crear o sustituir el estado en la URI elegida.</td><td>No / Sí</td></tr>
+<tr><th scope="row">DELETE</th><td>Retirar la asociación entre la URI y su funcionalidad actual.</td><td>No / Sí</td></tr></tbody></table></div>
+<p>Seguro significa que el cliente no solicita una modificación del estado. Idempotente significa que repetir peticiones idénticas tiene el mismo efecto previsto que ejecutarlas una vez. Pueden variar los registros internos y las respuestas.</p>
+<p><code>Content-Type</code> identifica el tipo del contenido enviado. <code>Accept</code> expresa preferencias de respuesta. En un alta con POST, el contrato puede exigir <code>201 Created</code> y <code>Location: /citas/42</code>. Conviene verificar también los campos y consultar el recurso creado.</p>
+<ul><li><strong>200</strong> indica éxito, <strong>201</strong> creación, <strong>202</strong> aceptación con procesamiento pendiente y <strong>204</strong> éxito sin contenido.</li><li><strong>400</strong> indica un error atribuible a la petición, <strong>404</strong> recurso no encontrado o cuya existencia no se revela, <strong>409</strong> conflicto con el estado actual y <strong>415</strong> formato de contenido no admitido.</li><li><strong>500</strong> señala un error interno inesperado y <strong>503</strong> indisponibilidad temporal del servicio.</li></ul>
+<h3 id="laboratorio">Simulador · una sola cita</h3>
+<p>Empieza sin cita. Pulsa PUT dos veces, consulta con GET, elimina y vuelve a consultar. Predice el código antes de cada paso. Esta práctica solo modifica una variable de la página.</p>
+<div id="sim" hidden><div class="controls"><button type="button" id="put">PUT /citas/42</button><button type="button" id="get">GET /citas/42</button><button type="button" id="del">DELETE /citas/42</button><button type="button" id="inicio">Reiniciar cita</button></div><p id="decision" role="status">Estado inicial · Sin cita</p></div>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Si PUT crea la representación inexistente corresponde <strong>201</strong>. Al actualizar con éxito puede devolver <strong>200</strong> o <strong>204</strong>. Aquí elegimos <strong>204</strong>. El cambio de código es compatible con la idempotencia.</aside>
+<h2 id="pruebas">2. Elegir qué comprobar</h2>
+<p>La revisión estática examina código o especificaciones sin ejecutar el programa. Las pruebas dinámicas ejecutan software. Para cada prueba fija precondiciones, entradas, resultado esperado y limpieza de datos.</p>
+<div class="table-wrap" role="region" aria-label="Niveles de prueba" tabindex="0"><table><thead><tr><th scope="col">Nivel</th><th scope="col">Pregunta sobre la cita</th></tr></thead><tbody>
+<tr><th scope="row">Unidad</th><td>¿La función rechaza una duración inválida sin depender de la red?</td></tr>
+<tr><th scope="row">Integración</th><td>¿El servicio escribe y recupera la cita de la base de pruebas?</td></tr>
+<tr><th scope="row">Sistema</th><td>¿La aplicación integrada conserva la cita al recargar?</td></tr>
+<tr><th scope="row">Aceptación</th><td>¿El personal puede resolver el trámite según los criterios acordados?</td></tr></tbody></table></div>
+<p>La prueba de confirmación reproduce el fallo corregido. La regresión busca daños en otras funciones, como cambiar o anular una cita. En caja negra se deducen casos del contrato. En caja blanca se estudian sentencias y ramas internas.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> La herramienta no determina el nivel. Con JUnit puedes comprobar una función aislada o integrar un servicio con una base real de pruebas.</aside>
+<h2 id="junit">3. JUnit Jupiter · comprobar una regla en Java</h2>
+<p>Supón que el sistema admite duraciones enteras de <strong>1 a 60 minutos</strong>, incluidos ambos extremos. Prueba los límites y sus vecinos exteriores. <code>@Test</code> marca una prueba. <code>@BeforeEach</code> prepara cada prueba y <code>@AfterEach</code> limpia después. <code>@BeforeAll</code> prepara el conjunto una vez.</p>
+<pre><code>import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
+
+class DuracionTest {
+    static int validar(int minutos) {
+        if (minutos &lt; 1 || minutos &gt; 60) {
+            throw new IllegalArgumentException();
+        }
+        return minutos;
+    }
+
+    @Test void extremosValidos() {
+        assertEquals(1, validar(1));
+        assertEquals(60, validar(60));
+    }
+
+    @Test void fueraDeRango() {
+        assertThrows(IllegalArgumentException.class, () -&gt; validar(0));
+        assertThrows(IllegalArgumentException.class, () -&gt; validar(61));
+    }
+}</code></pre>
+<p>En <code>assertEquals</code> escribe primero el esperado y luego el observado. La expresión lambda retrasa la llamada para que JUnit pueda observar la excepción. Para repetir la misma prueba con distintos datos se puede usar <code>@ParameterizedTest</code> con una fuente como <code>@ValueSource</code>.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> <code>assertThrows</code> acepta el tipo indicado o un subtipo. Para exigir la clase exacta existe <code>assertThrowsExactly</code>.</aside>
+<h2 id="jmeter">4. Apache JMeter · medir el servicio</h2>
+<ol><li>En un entorno de pruebas con datos ficticios, define un Thread Group de <strong>10 hilos</strong>, arranque gradual de <strong>20 segundos</strong> y <strong>3 iteraciones</strong> por hilo.</li><li>Añade un único HTTP Request por iteración para consultar una cita existente. Usa una Response Assertion para exigir <strong>200</strong> y comprueba también que el cuerpo contiene el identificador correcto.</li><li>Sin reintentos, redirecciones ni solicitudes adicionales se esperan <strong>30 muestras</strong>. Un Timer introduce una pausa. Un Listener permite recoger resultados.</li><li>Examina errores, rendimiento en peticiones por unidad de tiempo y percentiles. Si el p95 es <strong>700 ms</strong>, aproximadamente el <strong>95 %</strong> de las muestras tarda como máximo ese tiempo. No conoces el máximo.</li></ol>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> El arranque gradual reparte el inicio de los hilos. No fija la duración total ni garantiza una tasa de peticiones. Un muestreador HTTP tampoco mide el pintado de la pantalla.</aside>
+<h2 id="selenium">5. Selenium WebDriver · observar la pantalla</h2>
+<p>Con una cita de prueba y un navegador ya iniciado en el formulario, localiza el botón mediante un identificador estable. Espera al resultado observable de la acción. El siguiente fragmento Java presupone un <code>driver</code> disponible y un aviso inicialmente vacío.</p>
+<pre><code>driver.findElement(By.id("guardar")).click();
+WebDriverWait espera = new WebDriverWait(
+    driver, Duration.ofSeconds(5));
+espera.until(ExpectedConditions.textToBePresentInElementLocated(
+    By.id("aviso"), "Guardada"));
+driver.navigate().refresh();
+espera.until(ExpectedConditions.visibilityOfElementLocated(
+    By.id("cita-42")));</code></pre>
+<p>La espera explícita comprueba una condición hasta que se cumple o vence el límite de <strong>5 segundos por espera</strong>. La implícita afecta a la búsqueda de elementos. Evita mezclarlas. Cierra la sesión de WebDriver con <code>quit()</code> durante la limpieza, incluso si falla la prueba.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Encontrar un elemento en el DOM no garantiza que esté visible. Ver «Guardada» tampoco demuestra persistencia. Para aislar la causa contrasta la lectura de la API con la pantalla recargada.</aside>
+<h2 id="ficha">Ficha rápida</h2><p>URI → recurso. JSON → representación. PUT → crear o reemplazar. JUnit → aserciones. JMeter → carga y tiempos del servicio. Selenium → interacción con navegador. Confirmación → fallo corregido. Regresión → efectos colaterales.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S14-001" data-key="1"><legend>1. ¿Qué diseño respeta la restricción REST de ausencia de estado de sesión?</legend>
+<label><input type="radio" name="JCCM-INF-S14-001" value="0"> A. Recordar en el servidor el último formulario de cada cliente para interpretar la siguiente orden</label>
+<label><input type="radio" name="JCCM-INF-S14-001" value="1"> B. Guardar citas y recibir en cada petición el contexto necesario</label>
+<label><input type="radio" name="JCCM-INF-S14-001" value="2"> C. Exigir una conexión permanente para saber qué cita se consulta</label>
+<label><input type="radio" name="JCCM-INF-S14-001" value="3"> D. Eliminar los registros después de cada consulta</label><button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>La orden depende del contexto de sesión anterior.</li><li>Se conserva el estado del recurso sin depender de una conversación previa.</li><li>La petición dependería de esa conexión.</li><li>La restricción no obliga a borrar recursos y la consulta modificaría los datos.</li></ol><a href="#rest">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S14-002" data-key="3"><legend>2. ¿Qué restricción REST es opcional?</legend>
+<label><input type="radio" name="JCCM-INF-S14-002" value="0"> A. Interfaz uniforme</label>
+<label><input type="radio" name="JCCM-INF-S14-002" value="1"> B. Separación cliente y servidor</label>
+<label><input type="radio" name="JCCM-INF-S14-002" value="2"> C. Sistema por capas</label>
+<label><input type="radio" name="JCCM-INF-S14-002" value="3"> D. Código bajo demanda</label><button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Es una restricción central.</li><li>Forma parte del estilo.</li><li>Permite intermediarios sin acoplar al cliente a la estructura interna.</li><li>El servidor puede extender la funcionalidad del cliente enviando código.</li></ol><a href="#rest">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S14-003" data-key="2"><legend>3. Se quiere consultar la información de cabecera equivalente a GET sin recibir el contenido de respuesta. ¿Qué método corresponde?</legend>
+<label><input type="radio" name="JCCM-INF-S14-003" value="0"> A. PUT</label>
+<label><input type="radio" name="JCCM-INF-S14-003" value="1"> B. DELETE</label>
+<label><input type="radio" name="JCCM-INF-S14-003" value="2"> C. HEAD</label>
+<label><input type="radio" name="JCCM-INF-S14-003" value="3"> D. POST</label><button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Crea o reemplaza el estado del destino.</li><li>Retira la asociación del recurso.</li><li>Solicita una respuesta sin contenido con semántica de consulta.</li><li>Solicita procesar el contenido enviado.</li></ol><a href="#http">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S14-004" data-key="0"><legend>4. El servidor rechaza la petición porque su contenido se envía en un formato no soportado. ¿Qué código es el más específico?</legend>
+<label><input type="radio" name="JCCM-INF-S14-004" value="0"> A. 415</label>
+<label><input type="radio" name="JCCM-INF-S14-004" value="1"> B. 409</label>
+<label><input type="radio" name="JCCM-INF-S14-004" value="2"> C. 503</label>
+<label><input type="radio" name="JCCM-INF-S14-004" value="3"> D. 204</label><button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El problema es el tipo o codificación del contenido recibido.</li><li>Indica conflicto con el estado del recurso.</li><li>Indica indisponibilidad temporal.</li><li>Es una respuesta de éxito.</li></ol><a href="#http">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S14-005" data-key="2"><legend>5. Se necesita crear una lista vacía nueva antes de cada prueba de JUnit Jupiter. ¿Qué anotación corresponde al método de preparación?</legend>
+<label><input type="radio" name="JCCM-INF-S14-005" value="0"> A. @AfterEach</label>
+<label><input type="radio" name="JCCM-INF-S14-005" value="1"> B. @BeforeAll</label>
+<label><input type="radio" name="JCCM-INF-S14-005" value="2"> C. @BeforeEach</label>
+<label><input type="radio" name="JCCM-INF-S14-005" value="3"> D. @Test</label><button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Actúa después de cada prueba.</li><li>Prepara el conjunto una vez.</li><li>Ejecuta la preparación antes de cada prueba.</li><li>Identifica la propia prueba.</li></ol><a href="#junit">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S14-006" data-key="1"><legend>6. Si la función lanza una subclase del tipo esperado, ¿qué aserción falla por exigir el tipo exacto?</legend>
+<label><input type="radio" name="JCCM-INF-S14-006" value="0"> A. assertThrows</label>
+<label><input type="radio" name="JCCM-INF-S14-006" value="1"> B. assertThrowsExactly</label>
+<label><input type="radio" name="JCCM-INF-S14-006" value="2"> C. assertTrue(true)</label>
+<label><input type="radio" name="JCCM-INF-S14-006" value="3"> D. assertEquals(1, 1)</label><button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Acepta subclases compatibles.</li><li>Exige igualdad de clase.</li><li>La expresión es verdadera y no examina la excepción.</li><li>Compara dos valores iguales sin ejecutar la función.</li></ol><a href="#junit">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S14-007" data-key="3"><legend>7. Una duración válida está entre <strong>1 y 60 minutos</strong> inclusive. ¿Qué conjunto comprueba ambos límites y sus vecinos exteriores inmediatos?</legend>
+<label><input type="radio" name="JCCM-INF-S14-007" value="0"> A. 1, 2, 59, 60</label>
+<label><input type="radio" name="JCCM-INF-S14-007" value="1"> B. 0, 30, 60, 62</label>
+<label><input type="radio" name="JCCM-INF-S14-007" value="2"> C. 0, 1, 30, 61</label>
+<label><input type="radio" name="JCCM-INF-S14-007" value="3"> D. 0, 1, 60, 61</label><button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Todos pertenecen al intervalo.</li><li>Faltan el mínimo y el primer valor superior inválido.</li><li>Falta el máximo válido.</li><li>Comprueba cada transición entre válido e inválido.</li></ol><a href="#junit">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S14-008" data-key="0"><legend>8. JMeter ejecuta <strong>8 hilos</strong> con <strong>4 iteraciones</strong> y <strong>2 peticiones</strong> por iteración. Sin muestras extra ni interrupciones, ¿cuántas peticiones realiza?</legend>
+<label><input type="radio" name="JCCM-INF-S14-008" value="0"> A. 64</label>
+<label><input type="radio" name="JCCM-INF-S14-008" value="1"> B. 32</label>
+<label><input type="radio" name="JCCM-INF-S14-008" value="2"> C. 16</label>
+<label><input type="radio" name="JCCM-INF-S14-008" value="3"> D. 14</label><button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Se multiplican los tres factores.</li><li>Solo contabiliza iteraciones acumuladas.</li><li>Omite las repeticiones por hilo.</li><li>Sumar los factores no cuenta las ejecuciones anidadas.</li></ol><a href="#jmeter">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S14-009" data-key="3"><legend>9. Todas las respuestas HTTP son 200, pero algunas contienen una página de error. ¿Qué componente de JMeter permite detectarlo directamente?</legend>
+<label><input type="radio" name="JCCM-INF-S14-009" value="0"> A. Thread Group</label>
+<label><input type="radio" name="JCCM-INF-S14-009" value="1"> B. Timer</label>
+<label><input type="radio" name="JCCM-INF-S14-009" value="2"> C. HTTP Request</label>
+<label><input type="radio" name="JCCM-INF-S14-009" value="3"> D. Response Assertion sobre el cuerpo</label><button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Determina el perfil de ejecución.</li><li>Introduce esperas.</li><li>Envía la petición.</li><li>Puede exigir el contenido esperado y marcar el fallo.</li></ol><a href="#jmeter">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S14-010" data-key="0"><legend>10. En JMeter se amplía el periodo de arranque manteniendo los hilos y las iteraciones. ¿Qué cambia directamente?</legend>
+<label><input type="radio" name="JCCM-INF-S14-010" value="0"> A. La distribución temporal del inicio de los hilos</label>
+<label><input type="radio" name="JCCM-INF-S14-010" value="1"> B. El número de iteraciones por hilo</label>
+<label><input type="radio" name="JCCM-INF-S14-010" value="2"> C. El código HTTP esperado</label>
+<label><input type="radio" name="JCCM-INF-S14-010" value="3"> D. El tiempo máximo de cada petición</label><button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El arranque se extiende durante más tiempo.</li><li>Ese parámetro no cambia.</li><li>Lo fija el contrato de prueba.</li><li>El arranque no es un timeout.</li></ol><a href="#jmeter">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S14-011" data-key="1"><legend>11. Selenium encuentra el aviso, pero su texto se rellena después mediante JavaScript. ¿Qué espera comprueba el requisito?</legend>
+<label><input type="radio" name="JCCM-INF-S14-011" value="0"> A. Esperar solo a que exista el elemento</label>
+<label><input type="radio" name="JCCM-INF-S14-011" value="1"> B. Esperar a que el elemento contenga el texto previsto</label>
+<label><input type="radio" name="JCCM-INF-S14-011" value="2"> C. Dormir siempre <strong>2 segundos</strong></label>
+<label><input type="radio" name="JCCM-INF-S14-011" value="3"> D. Aumentar exclusivamente la espera implícita</label><button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Ya existe aunque esté vacío.</li><li>Observa directamente el resultado que se quiere verificar.</li><li>Puede sobrar tiempo o resultar insuficiente.</li><li>La búsqueda ya encuentra el nodo.</li></ol><a href="#selenium">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S14-012" data-key="2"><legend>12. Una cita aparece al consultar la API tras recargar, pero la interfaz no la muestra. ¿Cuál es la comprobación más útil para acotar la causa?</legend>
+<label><input type="radio" name="JCCM-INF-S14-012" value="0"> A. Aumentar inmediatamente la carga</label>
+<label><input type="radio" name="JCCM-INF-S14-012" value="1"> B. Dar por perdida la escritura</label>
+<label><input type="radio" name="JCCM-INF-S14-012" value="2"> C. Comparar la petición del navegador, su respuesta y el elemento renderizado para la misma cita</label>
+<label><input type="radio" name="JCCM-INF-S14-012" value="3"> D. Eliminar la comprobación visual</label><button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No explica la discrepancia funcional.</li><li>La lectura de la API aporta evidencia en sentido contrario.</li><li>Distingue una consulta distinta, un filtro y un fallo de presentación.</li><li>Dejaría sin comprobar el fallo observado.</li></ol><a href="#selenium">Repasar este apartado</a></details></fieldset></section>
+<div class="controls"><button id="corregir" hidden type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" aria-live="polite" tabindex="-1"></p>
+<h2 id="caso">Supuesto · La cita que desaparece</h2>
+<p>Tiempo orientativo de <strong>20 minutos</strong>. El entorno de pruebas comienza sin cita 42. El contrato de PUT exige <strong>201</strong> al crear y <strong>204</strong> al sustituir. La duración válida va de <strong>1 a 60 minutos</strong>. Se exige p95 de <strong>800 ms o menos</strong> y errores por debajo del <strong>1 %</strong>. Se observan <strong>5 errores en 500 muestras</strong> y un p95 de <strong>780 ms</strong>.</p>
+<ol><li>Diseña una secuencia que compruebe creación, repetición y persistencia.</li><li>Propón dos casos de JUnit para la frontera superior e indica la aserción adecuada.</li><li>Evalúa por separado los dos criterios de rendimiento y emite un resultado global.</li><li>Describe cómo distinguirías un aviso prematuro de una cita que se guarda pero no se dibuja.</li></ol>
+<details><summary>Solución · un punto por apartado completo</summary><ol>
+<li>Envía PUT a <code>/citas/42</code> con duración válida. Espera <strong>201</strong>. Repite el mismo PUT y espera <strong>204</strong> sin contenido. GET debe devolver <strong>200</strong> y los datos esperados. Comprueba en la colección que solo hay una cita con esa identidad.</li>
+<li><code>assertEquals(60, validar(60))</code> confirma el máximo incluido. <code>assertThrows(IllegalArgumentException.class, () -&gt; validar(61))</code> cubre el primer valor exterior.</li>
+<li>El p95 cumple porque <strong>780 ≤ 800 ms</strong>. Los errores suponen <strong>5/500 = 1 %</strong>. El umbral es estricto, así que falla el conjunto.</li>
+<li>Observa la respuesta de guardado y el momento del aviso. Contrasta GET con los datos enviados y recarga mediante Selenium. Si GET devuelve la cita y la respuesta que usa la pantalla también la incluye, revisa filtros y renderizado. Si GET falla, investiga escritura y lectura antes de atribuirlo a la interfaz.</li></ol></details>
+<h2 id="fuentes">Fuentes y práctica complementaria</h2>
+<ul><li><a href="https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm">Fielding, capítulo 5</a> · <a href="https://www.rfc-editor.org/rfc/rfc9110.html">RFC 9110, apartados 8, 9 y 15</a></li>
+<li><a href="https://docs.junit.org/current/writing-tests/annotations.html">JUnit Jupiter, anotaciones</a> · <a href="https://docs.junit.org/current/writing-tests/assertions.html">Aserciones</a> · <a href="https://jmeter.apache.org/usermanual/component_reference.html">Apache JMeter</a> · <a href="https://www.selenium.dev/documentation/webdriver/waits/">Esperas de Selenium</a></li>
+<li>TIC Toledo · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-27">T27, contrato HTTP</a> · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-32">T32, niveles y criterios de prueba</a>.</li></ul></main>
+<script>
+(() => {
+ const byId = id => document.getElementById(id);
+ let existe = false;
+ function mostrar(texto) {
+   byId('decision').textContent = texto + (existe ? ' · Una cita' : ' · Sin cita');
+ }
+ byId('put').onclick = () => {
+   const estado = existe ? '204 No Content' : '201 Created';
+   existe = true;
+   mostrar('PUT → ' + estado);
+ };
+ byId('get').onclick = () => mostrar(existe ? 'GET → 200 OK · {"id":42}' : 'GET → 404 Not Found');
+ byId('del').onclick = () => {
+   const estado = existe ? '204 No Content' : '404 Not Found';
+   existe = false;
+   mostrar('DELETE → ' + estado);
+ };
+ byId('inicio').onclick = () => { existe = false; mostrar('Estado inicial'); };
+ byId('sim').hidden = false;
+})();
+</script>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seguridad y continuidad · T29 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#laboratorio">Laboratorio</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 29 · Parte específica 19 · <strong>26/12/2026</strong></p>
+<h1>Seguridad y continuidad del servicio</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_1.pdf#page=2">Programa oficial, tema 19</a> · Seguridad física y lógica en la explotación de los sistemas de información. Herramientas para su control. Gestión del registro de incidencias. Plan de contingencias. Interrupción del servicio. Mantenimientos programados y no programados. Caída del sistema. Medidas preventivas y de recuperación.</p>
+<p>La sede electrónica responde, pero ya no genera justificantes. Un indicador muestra el servidor en verde. ¿Se puede dar por recuperado el registro? Para decidirlo hay que definir qué debe poder hacer el ciudadano y comprobarlo de principio a fin.</p>
+<h2 id="controles">1. Seguridad física y lógica en explotación</h2>
+<p>En explotación, el sistema presta servicio real. El inventario debe permitir localizar activos, dependencias, responsables y configuraciones de referencia. Así se puede anticipar qué trámites se verían afectados por una avería.</p>
+<div class="table-wrap" role="region" aria-label="Controles y evidencias" tabindex="0"><table><thead><tr><th scope="col">Riesgo</th><th scope="col">Control</th><th scope="col">Cómo comprobarlo</th></tr></thead><tbody>
+<tr><th scope="row">Entrada indebida al centro de datos</th><td>Áreas restringidas, identificación, autorización y acompañamiento de visitas.</td><td>Contrastar entradas y salidas con los accesos autorizados.</td></tr>
+<tr><th scope="row">Pérdida de suministro</th><td>Sistema de alimentación ininterrumpida (SAI) y, cuando proceda, generación de respaldo.</td><td>Revisar alarmas y pruebas de autonomía con carga representativa.</td></tr>
+<tr><th scope="row">Temperatura o agua</th><td>Climatización, sensores y avisos al personal de guardia.</td><td>Verificar que una señal de prueba llega al destinatario previsto.</td></tr>
+<tr><th scope="row">Acceso lógico indebido</th><td>Identidad individual, autenticación reforzada y permisos por función.</td><td>Revisar privilegios efectivos y bajas de cuentas.</td></tr>
+<tr><th scope="row">Alteración de configuración</th><td>Control de cambios, historial de versiones y supervisión de integridad.</td><td>Comparar la configuración activa con la versión aprobada.</td></tr></tbody></table></div>
+<p>Un control <strong>preventivo</strong> reduce la probabilidad del fallo, uno <strong>detectivo</strong> avisa de su aparición y uno <strong>correctivo</strong> reduce el daño o restablece el servicio. Una misma herramienta puede cumplir varias funciones.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Una tarjeta electrónica que abre la sala protege el acceso físico. Clasifica el control según el acceso que regula. El SAI tiene autonomía limitada y no recupera ficheros borrados.</aside>
+<h2 id="registro">2. Herramientas y registro de incidencias</h2>
+<p>Un evento es un hecho observado. Una alerta llama la atención sobre una condición. Una incidencia de servicio supone una interrupción o degradación imprevista. Si hay indicios de que se han comprometido datos o sistemas, activa también el procedimiento de seguridad. La causa subyacente puede seguir investigándose después de recuperar el servicio.</p>
+<ul><li><strong>Monitorización.</strong> Las métricas cuantifican errores, latencias y saturación. Una prueba sintética reproduce un recorrido controlado con datos de prueba.</li>
+<li><strong>Registros y trazas.</strong> Un registro describe un hecho con su fecha, origen y resultado. Una traza sigue la misma operación por varios componentes. Sincronizar los relojes permite ordenar los hechos.</li>
+<li><strong>SIEM.</strong> Centraliza y correlaciona eventos de seguridad de distintas fuentes. Una alerta requiere valoración.</li>
+<li><strong>Gestor de incidencias.</strong> Asigna responsables, conserva la cronología de decisiones y permite seguir la resolución hasta su validación.</li></ul>
+<h3>Ejemplo de ficha resuelta</h3>
+<ol><li><strong>Apertura.</strong> INC-029, <strong>09:02</strong>. Soporte recibe aviso de que la sede dejó de emitir justificantes a las <strong>09:00</strong>. Afecta a todas las oficinas. El plazo interno del ejercicio termina esa mañana.</li>
+<li><strong>Clasificación.</strong> Impacto amplio y urgencia alta. Aplicar la matriz de prioridad acordada. Asignar al equipo de explotación y escalar al responsable del servicio si se supera el criterio del plan.</li>
+<li><strong>Seguimiento.</strong> A las <strong>09:08</strong> se habilita el circuito alternativo autorizado. Registrar quién lo activó, motivo, aviso a las oficinas y referencia a los registros protegidos. Conservar los originales y evitar copiar datos personales innecesarios al ticket.</li>
+<li><strong>Recuperación.</strong> A las <strong>09:17</strong> vuelve el proceso. A las <strong>09:22</strong> se valida una operación completa, con asiento único y justificante recuperable. Registrar las dos horas por separado.</li>
+<li><strong>Cierre.</strong> Conciliar la cola pendiente, comprobar duplicados, comunicar el resultado y vincular el análisis de causa y la medida preventiva con responsable y fecha de revisión.</li></ol>
+<p>El anexo II del Esquema Nacional de Seguridad (ENS) diferencia la gestión de incidentes (op.exp.7), el registro de actividad (op.exp.8) y la documentación de la gestión del incidente (op.exp.9). Esta última incluye los informes de las distintas fases, las intervenciones urgentes y los cambios derivados.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> La hora de detección puede ser posterior al inicio real. En el ejemplo se tardó <strong>2 minutos</strong> en detectar la incidencia y <strong>22 minutos</strong> en recuperar el servicio ordinario validado.</aside>
+<h2 id="mantenimiento">3. Interrupción y mantenimiento</h2>
+<p>Una caída total impide prestar el servicio. Una degradación puede afectar solo a una función, una oficina o parte de la capacidad. Una interrupción planificada tiene alcance y ventana acordados. También puede realizarse un mantenimiento sin interrupción si se conserva capacidad suficiente.</p>
+<div class="table-wrap" role="region" aria-label="Planificación del mantenimiento" tabindex="0"><table><thead><tr><th scope="col">Situación</th><th scope="col">Antes de intervenir</th><th scope="col">Después</th></tr></thead><tbody>
+<tr><th scope="row">Programado</th><td>Delimitar equipos y dependencias, autorizar la ventana, avisar, preparar alternativa y acordar cuándo revertir.</td><td>Ejecutar pruebas funcionales, confirmar el fin de ventana y actualizar inventario e historial.</td></tr>
+<tr><th scope="row">No programado</th><td>Valorar urgencia e impacto, aplicar el procedimiento de emergencia, registrar la autorización y proteger evidencias.</td><td>Validar la recuperación, comunicar riesgos pendientes y revisar la intervención.</td></tr></tbody></table></div>
+<p>La planificación responde a <strong>cuándo</strong> se interviene. La finalidad responde a <strong>por qué</strong>. Sustituir baterías del SAI antes de que fallen es preventivo. Reparar en una ventana acordada una fuente que ya falló en un equipo redundante es correctivo y programado. Adaptar una aplicación a un nuevo entorno es adaptativo. Mejorar su rendimiento es perfectivo.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Una reparación correctiva puede programarse. Una urgencia también requiere trazabilidad y comprobación posterior.</aside>
+<h2 id="continuidad">4. Plan de contingencias y caída del sistema</h2>
+<p>El análisis de impacto en el negocio (BIA) identifica servicios críticos, dependencias y consecuencias de la interrupción a medida que transcurre el tiempo. El análisis de riesgos estudia amenazas, probabilidad e impacto. El plan de continuidad organiza cómo seguir prestando las funciones esenciales. Los procedimientos de contingencia concretan las acciones ante escenarios determinados.</p>
+<ol><li><strong>Preparar.</strong> Priorizar trámites, identificar personal, instalaciones, electricidad, comunicaciones, identidad, bases de datos y proveedores necesarios. Definir el nivel mínimo aceptable y quién decide la activación.</li>
+<li><strong>Activar.</strong> Confirmar el alcance, avisar a los responsables y registrar decisiones. Aplicar medidas de contención si se sospecha un incidente de seguridad. Comunicar el canal alternativo y el momento de la próxima actualización.</li>
+<li><strong>Continuar.</strong> Usar los medios previstos, con las garantías de seguridad exigidas. Mantener identificadores únicos para las operaciones en espera. Si se trabaja con capacidad reducida, priorizar las funciones esenciales.</li>
+<li><strong>Recuperar.</strong> Verificar la integridad del entorno, restablecer las dependencias en orden y comprobar datos y configuración. La conmutación traslada el servicio a un recurso alternativo. La restauración recupera un estado guardado.</li>
+<li><strong>Retornar.</strong> Probar el circuito completo, conciliar operaciones pendientes y volver al entorno ordinario de forma controlada. Registrar resultados y corregir el plan tras cada ensayo o incidente.</li></ol>
+<p>En el anexo II del ENS, la dimensión de disponibilidad guía la aplicación de op.cont.1 a op.cont.4. La tabla de referencia contempla el análisis de impacto desde el nivel <strong>MEDIO</strong> y, para el nivel <strong>ALTO</strong>, el plan, sus pruebas periódicas y los medios alternativos.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> El arranque del servidor solo acredita un paso técnico. La recuperación exige comprobar la función acordada, incluidos sus datos y dependencias.</aside>
+<h3 id="objetivos">Objetivos y resultados</h3>
+<p>El <strong>RTO</strong> fija el tiempo objetivo de recuperación. El <strong>RPO</strong> indica cuánta actividad reciente se admite perder, expresada en tiempo. Si el fallo ocurre a las <strong>09:00</strong> y el último punto recuperable es de las <strong>08:56</strong>, la exposición a pérdida es de <strong>4 minutos</strong>. El tiempo de reparación no interviene en ese cálculo.</p>
+<p>Un indicador de servicio (SLI) mide lo ocurrido. Un objetivo (SLO) fija la meta y un acuerdo (SLA) recoge compromisos y condiciones. Antes de calcular disponibilidad comprueba si se mide por tiempo o por solicitudes y qué exclusiones se han pactado.</p>
+<h2 id="laboratorio">Laboratorio · ¿se alcanza el 99 %?</h2>
+<p>El periodo observado dura <strong>600 minutos</strong>. Se detiene el servicio durante toda la ventana programada y hay una segunda caída imprevista sin solapamiento. El objetivo es al menos <strong>99 %</strong>. Compara el resultado contando todo el periodo y excluyendo únicamente la ventana prevista.</p>
+<div id="sim" hidden><label>Parada programada en minutos <select id="prevista"><option>0</option><option selected>30</option><option>60</option></select></label><label>Caída imprevista en minutos <select id="fallo"><option>0</option><option>5</option><option selected>6</option><option>12</option></select></label><button id="inicio" type="button">Restablecer ejemplo</button></div>
+<p>Disponibilidad = tiempo operativo dividido entre tiempo evaluable, multiplicado por <strong>100</strong>.</p>
+<div id="decision" role="status"><p>Periodo completo: <strong>564 / 600 = 94 %</strong>. No cumple.</p><p>Sin ventana programada: <strong>564 / 570 ≈ 98,95 %</strong>. No cumple.</p></div>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Si se excluye la ventana, se reduce el tiempo evaluable. Las horas efectivamente operativas siguen siendo las mismas. Decide el cumplimiento antes de redondear.</aside>
+<h2 id="ficha">Ficha rápida</h2><p>Control físico → sala y suministro. Control lógico → identidad y permisos. Actividad → hechos técnicos. Incidencia → decisiones y seguimiento. BIA → impacto de la interrupción. RTO → tiempo de recuperación. RPO → antigüedad admisible de los datos. Cierre → operación validada y pendientes conciliados.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S19-001" data-key="1"><legend>1. Una tarjeta electrónica permite entrar en la sala de servidores. ¿Qué protege directamente este control?</legend>
+<label><input type="radio" name="JCCM-INF-S19-001" value="0"> A. La integridad de una tabla</label>
+<label><input type="radio" name="JCCM-INF-S19-001" value="1"> B. El acceso físico a una zona restringida</label>
+<label><input type="radio" name="JCCM-INF-S19-001" value="2"> C. La autorización de una consulta SQL</label>
+<label><input type="radio" name="JCCM-INF-S19-001" value="3"> D. La recuperación de datos</label><button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>El acceso a la sala no valida las filas.</li><li>La tecnología de identificación no cambia el lugar que se protege.</li><li>Depende de permisos en el gestor.</li><li>No restaura información.</li></ol><a href="#controles">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S19-002" data-key="3"><legend>2. Un sensor envía un aviso cuando sube la temperatura. ¿Qué función cumple el aviso?</legend>
+<label><input type="radio" name="JCCM-INF-S19-002" value="0"> A. Correctiva</label>
+<label><input type="radio" name="JCCM-INF-S19-002" value="1"> B. De restauración</label>
+<label><input type="radio" name="JCCM-INF-S19-002" value="2"> C. De autenticación</label>
+<label><input type="radio" name="JCCM-INF-S19-002" value="3"> D. Detectiva</label><button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>El aviso no enfría la sala.</li><li>No repone un estado anterior.</li><li>No acredita una identidad.</li><li>Permite advertir una condición anómala.</li></ol><a href="#controles">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S19-003" data-key="0"><legend>3. ¿Qué evidencia demuestra mejor que la alarma de alimentación llega al equipo de guardia?</legend>
+<label><input type="radio" name="JCCM-INF-S19-003" value="0"> A. Una prueba controlada con hora de emisión y acuse del destinatario previsto</label>
+<label><input type="radio" name="JCCM-INF-S19-003" value="1"> B. El inventario del SAI</label>
+<label><input type="radio" name="JCCM-INF-S19-003" value="2"> C. La factura del sensor</label>
+<label><input type="radio" name="JCCM-INF-S19-003" value="3"> D. El diagrama eléctrico</label><button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Verifica el recorrido completo del aviso.</li><li>Solo demuestra que figura registrado.</li><li>Documenta una compra.</li><li>Describe el diseño sin comprobar la entrega del aviso.</li></ol><a href="#controles">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S19-004" data-key="2"><legend>4. ¿Qué elemento pertenece específicamente al registro de la gestión de incidentes del ENS, op.exp.9?</legend>
+<label><input type="radio" name="JCCM-INF-S19-004" value="0"> A. El listado de cuentas activas</label>
+<label><input type="radio" name="JCCM-INF-S19-004" value="1"> B. Una métrica aislada de uso de CPU</label>
+<label><input type="radio" name="JCCM-INF-S19-004" value="2"> C. La cronología de medidas urgentes y cambios derivados del incidente</label>
+<label><input type="radio" name="JCCM-INF-S19-004" value="3"> D. El plano de la sala</label><button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Sirve para revisar identidades.</li><li>Es una observación técnica sin contexto de gestión.</li><li>Permite reconstruir qué se hizo y cómo evolucionó la respuesta.</li><li>Documenta instalaciones.</li></ol><a href="#registro">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S19-005" data-key="2"><legend>5. Dos oficinas notifican el mismo error. ¿Qué dato permite priorizarlo frente a otro que afecta al mismo número de oficinas?</legend>
+<label><input type="radio" name="JCCM-INF-S19-005" value="0"> A. La longitud del mensaje</label>
+<label><input type="radio" name="JCCM-INF-S19-005" value="1"> B. El número de caracteres del identificador</label>
+<label><input type="radio" name="JCCM-INF-S19-005" value="2"> C. La proximidad de un vencimiento y la existencia de una alternativa</label>
+<label><input type="radio" name="JCCM-INF-S19-005" value="3"> D. El orden alfabético de las oficinas</label><button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No mide el perjuicio.</li><li>Es una propiedad administrativa.</li><li>Permite evaluar la urgencia y las consecuencias de esperar.</li><li>No refleja el impacto sobre el servicio.</li></ol><a href="#registro">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S19-006" data-key="0"><legend>6. Una fuente redundante ya falló. Su reparación se autoriza para una ventana acordada. ¿Cómo se clasifica?</legend>
+<label><input type="radio" name="JCCM-INF-S19-006" value="0"> A. Correctiva y programada</label>
+<label><input type="radio" name="JCCM-INF-S19-006" value="1"> B. Preventiva y programada</label>
+<label><input type="radio" name="JCCM-INF-S19-006" value="2"> C. Adaptativa y urgente</label>
+<label><input type="radio" name="JCCM-INF-S19-006" value="3"> D. Perfectiva e imprevista</label><button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Repara un defecto existente en un momento previsto.</li><li>La fuente ya está averiada.</li><li>No se está adaptando el equipo a otro entorno.</li><li>La intervención tiene fecha y busca reparar.</li></ol><a href="#mantenimiento">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S19-007" data-key="3"><legend>7. En una intervención urgente, ¿qué práctica permite revisar después si el cambio resolvió el problema?</legend>
+<label><input type="radio" name="JCCM-INF-S19-007" value="0"> A. Anotar únicamente la hora de cierre</label>
+<label><input type="radio" name="JCCM-INF-S19-007" value="1"> B. Sustituir el diagnóstico inicial por el final</label>
+<label><input type="radio" name="JCCM-INF-S19-007" value="2"> C. Cerrar al iniciarse el servidor</label>
+<label><input type="radio" name="JCCM-INF-S19-007" value="3"> D. Vincular autorización, cambio, resultado y prueba funcional</label><button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Falta la actuación realizada.</li><li>Se pierde la evolución de las hipótesis.</li><li>Queda pendiente probar la función afectada.</li><li>Relaciona la decisión con su efecto observable.</li></ol><a href="#mantenimiento">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S19-008" data-key="1"><legend>8. ¿Qué pregunta responde directamente el análisis de impacto en el negocio?</legend>
+<label><input type="radio" name="JCCM-INF-S19-008" value="0"> A. ¿Cuál es la marca del conmutador?</label>
+<label><input type="radio" name="JCCM-INF-S19-008" value="1"> B. ¿Qué trámites dejan de ser viables si la interrupción se prolonga?</label>
+<label><input type="radio" name="JCCM-INF-S19-008" value="2"> C. ¿Cuántas cuentas hay en el directorio?</label>
+<label><input type="radio" name="JCCM-INF-S19-008" value="3"> D. ¿Qué versión tiene el cliente de correo?</label><button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Es un dato de inventario.</li><li>Relaciona la duración de la caída con sus consecuencias.</li><li>Es un recuento de identidades.</li><li>Describe una configuración.</li></ol><a href="#continuidad">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S19-009" data-key="0"><legend>9. Según op.cont.4 del ENS, ¿qué debe mantenerse al pasar a medios alternativos?</legend>
+<label><input type="radio" name="JCCM-INF-S19-009" value="0"> A. Las garantías de seguridad de los medios originales</label>
+<label><input type="radio" name="JCCM-INF-S19-009" value="1"> B. La misma marca de equipos</label>
+<label><input type="radio" name="JCCM-INF-S19-009" value="2"> C. La dirección física del centro original</label>
+<label><input type="radio" name="JCCM-INF-S19-009" value="3"> D. La misma interfaz gráfica</label><button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>La contingencia debe prever cómo conservarlas.</li><li>La equivalencia de garantías no exige idéntico fabricante.</li><li>El recurso alternativo puede estar en otra ubicación.</li><li>Su apariencia no acredita seguridad.</li></ol><a href="#continuidad">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S19-010" data-key="2"><legend>10. Durante el modo alternativo se han recogido solicitudes. ¿Qué paso reduce el riesgo de duplicarlas al volver al sistema ordinario?</legend>
+<label><input type="radio" name="JCCM-INF-S19-010" value="0"> A. Volver a introducir todas sin verificar</label>
+<label><input type="radio" name="JCCM-INF-S19-010" value="1"> B. Descartar las recogidas durante la caída</label>
+<label><input type="radio" name="JCCM-INF-S19-010" value="2"> C. Conciliar identificadores y trasladar solo las pendientes verificadas</label>
+<label><input type="radio" name="JCCM-INF-S19-010" value="3"> D. Ordenar por nombre y aceptar solo una por persona</label><button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Algunas podrían haberse registrado antes.</li><li>Se perderían solicitudes válidas.</li><li>Separa registros existentes de operaciones aún no incorporadas.</li><li>Una persona puede presentar varias solicitudes válidas.</li></ol><a href="#continuidad">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S19-011" data-key="3"><legend>11. Una caída empieza a las <strong>12:00</strong>, se detecta a las <strong>12:04</strong> y se valida la recuperación a las <strong>12:19</strong>. El último dato recuperable es de las <strong>11:57</strong>. ¿Qué intervalo se compara con el RPO?</legend>
+<label><input type="radio" name="JCCM-INF-S19-011" value="0"> A. <strong>19 minutos</strong></label>
+<label><input type="radio" name="JCCM-INF-S19-011" value="1"> B. <strong>15 minutos</strong></label>
+<label><input type="radio" name="JCCM-INF-S19-011" value="2"> C. <strong>4 minutos</strong></label>
+<label><input type="radio" name="JCCM-INF-S19-011" value="3"> D. <strong>3 minutos</strong></label><button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Mide la interrupción hasta la validación.</li><li>Mide desde la detección hasta la validación.</li><li>Es el retraso en detectar el fallo.</li><li>Van desde el último estado recuperable hasta el inicio del fallo.</li></ol><a href="#objetivos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S19-012" data-key="1"><legend>12. En un periodo de <strong>600 minutos</strong>, se excluyen <strong>60 minutos</strong> de mantenimiento y hay <strong>5 minutos</strong> de caída fuera de esa ventana. ¿Qué fracción mide la disponibilidad pactada?</legend>
+<label><input type="radio" name="JCCM-INF-S19-012" value="0"> A. 595/600</label>
+<label><input type="radio" name="JCCM-INF-S19-012" value="1"> B. 535/540</label>
+<label><input type="radio" name="JCCM-INF-S19-012" value="2"> C. 535/600</label>
+<label><input type="radio" name="JCCM-INF-S19-012" value="3"> D. 540/535</label><button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>El denominador sigue incluyendo la ventana excluida.</li><li>Se evalúan <strong>540 minutos</strong> y se pierden <strong>5</strong> de ellos.</li><li>Penaliza también la parada excluida.</li><li>Invierte el tiempo evaluable y el operativo.</li></ol><a href="#laboratorio">Repasar este apartado</a></details></fieldset></section>
+<div class="controls"><button id="corregir" hidden type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" aria-live="polite" tabindex="-1"></p>
+<h2 id="caso">Supuesto · Incidencia tras una parada</h2>
+<p>Tiempo orientativo de <strong>20 minutos</strong>. La sede tiene una ventana autorizada de <strong>08:00 a 08:30</strong>. A las <strong>08:30</strong> la portada responde pero la firma sigue inoperativa. La alerta llega a las <strong>08:34</strong>. El trámite completo se valida a las <strong>08:49</strong>. El contrato mide la interrupción imprevista desde el fin de ventana y fija un RTO de <strong>15 minutos</strong>. Se recibieron <strong>12 solicitudes</strong> por el circuito alternativo, de las cuales <strong>3</strong> ya constan correctamente en el registro ordinario.</p>
+<ol><li>Separa los periodos previstos e imprevistos y calcula el retraso de detección.</li><li>Explica si se cumple el objetivo y qué evidencia conservarías.</li><li>Redacta el contenido mínimo del parte de seguimiento sin inventar una causa.</li><li>Calcula cuántas solicitudes faltan por incorporar y propón una mejora preventiva.</li></ol>
+<details><summary>Solución · un punto por apartado completo</summary><ol>
+<li>La ventana dura <strong>30 minutos</strong>. El exceso desde su fin hasta la validación dura <strong>19 minutos</strong>. La alerta se retrasa <strong>4 minutos</strong> respecto al inicio de ese exceso.</li>
+<li>Se incumple el RTO por <strong>4 minutos</strong>. Conservar el resultado de una prueba de firma, asiento y descarga del justificante, con hora e identificador de prueba.</li>
+<li>«Firma no disponible desde las <strong>08:30</strong>. Alerta a las <strong>08:34</strong>. Portada accesible. Circuito alternativo en uso. Causa pendiente de análisis». Completar con identificador, responsables, decisiones, avisos y referencias a evidencias reales.</li>
+<li>Quedan <strong>9 solicitudes</strong>. Conciliar antes y después del traslado, verificando el asiento único de las doce. Para futuras ventanas, programar una prueba de firma con tiempo suficiente para revertir antes del final previsto.</li></ol></details>
+<h2 id="fuentes">Fuentes y práctica complementaria</h2>
+<ul><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191">Real Decreto 311/2022, anexo II</a> · Explotación (op.exp), continuidad (op.cont) e instalaciones (mp.if).</li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final">NIST SP 800-34 Rev. 1</a> · Guía técnica complementaria de planificación de contingencias.</li>
+<li>TIC Toledo · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-17">T17, equipos piloto</a> · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-19">T19, disponibilidad</a> · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-20">T20, recuperación</a> · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-30">T30, mantenimiento y métricas</a>.</li></ul></main>
+<script>
+(() => {
+ const el = id => document.getElementById(id);
+ function mostrar() {
+   const prevista = Number(el('prevista').value), fallo = Number(el('fallo').value);
+   const activo = 600 - prevista - fallo;
+   function linea(nombre,total) {
+     const porcentaje = (100*activo/total).toFixed(2).replace('.',',');
+     const resultado = 100*activo >= 99*total ? 'Cumple' : 'No cumple';
+     return nombre + ': ' + activo + ' / ' + total + ' (' + porcentaje + ' %). ' + resultado + '.';
+   }
+   el('decision').textContent = linea('Periodo completo',600) + ' ' + linea('Sin ventana programada',600-prevista);
+ }
+ el('prevista').onchange = el('fallo').onchange = mostrar;
+ el('inicio').onclick = () => { el('prevista').value='30'; el('fallo').value='6'; mostrar(); };
+ mostrar();
+ el('sim').hidden = false;
+})();
+</script>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

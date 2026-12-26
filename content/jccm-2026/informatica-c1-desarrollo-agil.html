@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Desarrollo ágil y DevOps · T23 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#laboratorio">Simulador</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 23 · Parte específica 13 · <strong>26/12/2026</strong></p>
+<h1>Desarrollo ágil, integración continua y DevOps</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_1.pdf#page=2">Programa oficial, tema 13</a> · Desarrollo ágil de aplicaciones. Modelo de integración continua. DevOps. Técnicas de programación. Pseudocódigo. Diagramas de flujo, tablas de decisión. Metodologías ágiles: SCRUM, KANBAN, otras.</p>
+<p>Una biblioteca quiere que su aplicación decida si puede prestar un ejemplar. Sigue la misma petición desde que el equipo la recibe hasta que comprueba su funcionamiento en producción.</p>
+<h2 id="agil">1. De la necesidad a la entrega</h2>
+<p>El desarrollo ágil busca entregar software útil con frecuencia y adaptar el plan a lo aprendido. Una historia expresa quién necesita algo, qué necesita y para qué. Ejemplo: «Como bibliotecaria quiero ver el motivo del rechazo para poder explicárselo al lector».</p>
+<ul><li><strong>Iterar</strong> es revisar y mejorar una solución. Cambiar el mensaje tras observar a los usuarios es una iteración.</li><li><strong>Incrementar</strong> es añadir capacidad utilizable. Incorporar después la reserva de ejemplares amplía el producto.</li><li><strong>XP (Extreme Programming)</strong> aporta prácticas como programación en pareja, integración continua y desarrollo guiado por pruebas (TDD). En TDD se escribe una prueba que falla por el motivo esperado, se programa lo mínimo para superarla y se refactoriza manteniendo el comportamiento.</li></ul>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Un criterio de aceptación concreta un resultado de esa historia. La definición de terminado establece exigencias de calidad para el incremento.</aside>
+<h2 id="scrum">2. Scrum y Kanban</h2>
+<h3>Scrum · trabajar hacia un objetivo</h3>
+<p>El empirismo se apoya en transparencia, inspección y adaptación. El <strong>Product Owner</strong> responde de maximizar el valor y ordenar el Product Backlog. Los <strong>Developers</strong> deciden cómo realizar el trabajo y adaptan su plan. El <strong>Scrum Master</strong> promueve el uso correcto de Scrum y la eficacia del equipo.</p>
+<p>Relaciona cada artefacto con su compromiso. Product Backlog con objetivo del producto, Sprint Backlog con objetivo del Sprint e incremento con definición de terminado.</p>
+<div class="table-wrap" role="region" aria-label="Eventos de Scrum" tabindex="0"><table><thead><tr><th scope="col">Evento</th><th scope="col">Finalidad</th><th scope="col">Tiempo para Sprint de <strong>un mes</strong></th></tr></thead><tbody>
+<tr><th scope="row">Planning</th><td>Acordar por qué, qué y cómo.</td><td>Máximo <strong>8 horas</strong></td></tr>
+<tr><th scope="row">Daily Scrum</th><td>Inspeccionar el avance hacia el objetivo y adaptar el plan.</td><td><strong>15 minutos cada día laborable</strong></td></tr>
+<tr><th scope="row">Review</th><td>Valorar el resultado con interesados y decidir adaptaciones.</td><td>Máximo <strong>4 horas</strong></td></tr>
+<tr><th scope="row">Retrospective</th><td>Mejorar calidad, herramientas e interacción del equipo.</td><td>Máximo <strong>3 horas</strong></td></tr></tbody></table></div>
+<p>El Sprint dura <strong>un mes como máximo</strong> y contiene los demás eventos. En Sprints más cortos suelen acortarse planificación, revisión y retrospectiva. Puede haber varios incrementos y entregas antes de la revisión.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> La Daily pertenece a los <strong>Developers</strong>. El <strong>Product Owner</strong> y el <strong>Scrum Master</strong> participan como desarrolladores si trabajan activamente en elementos del Sprint Backlog.</aside>
+<h3 id="kanban">Kanban · optimizar el flujo</h3>
+<p>Define qué significa empezar y terminar, visualiza los estados, explicita las políticas y controla el trabajo en curso. En un sistema de arrastre se toma trabajo nuevo cuando hay capacidad. Si se acumulan cambios en revisión, ayuda a terminarlos antes de abrir más.</p>
+<ul><li><strong>WIP</strong> cuenta elementos iniciados sin terminar, incluidos los bloqueados.</li><li><strong>Rendimiento (throughput)</strong> cuenta los terminados por unidad de tiempo.</li><li><strong>Edad</strong> mide desde el inicio hasta ahora para trabajo abierto. El <strong>tiempo de ciclo</strong> abarca desde el inicio hasta el fin para trabajo terminado.</li><li>La expectativa de nivel de servicio (SLE) combina plazo y probabilidad, por ejemplo <strong>85 % en 5 días o menos</strong>, a partir de tiempos de ciclo históricos si existen.</li></ul>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Kanban puede complementar a Scrum. El tablero por sí solo no controla el flujo y una SLE no garantiza cada entrega.</aside>
+<h2 id="ci">3. Integración continua y DevOps</h2>
+<p>DevOps une desarrollo y operaciones mediante responsabilidad compartida, automatización y aprendizaje a partir del servicio real. El equipo que modifica el préstamo también observa los rechazos inesperados y corrige su causa.</p>
+<ol><li><strong>Integración continua (CI).</strong> Integrar pequeños cambios con frecuencia en una línea común. Cada integración activa compilación y pruebas automáticas. Si falla la versión compartida, se prioriza repararla o revertir el cambio.</li>
+<li><strong>Entrega continua.</strong> Mantener una versión desplegable. Identificar el artefacto por versión, probarlo en preproducción y promover el mismo artefacto. Puede existir una autorización manual para producción.</li>
+<li><strong>Despliegue continuo.</strong> Cada cambio que supera los controles llega automáticamente a producción. Una bandera de funcionalidad permite decidir por separado cuándo mostrarlo.</li>
+<li><strong>Operación.</strong> Observar errores y latencia, comparar con la referencia y detener o revertir si se supera el umbral acordado. Añadir una prueba de regresión para evitar repetir el fallo.</li></ol>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Ejecutar pruebas en una rama aislada durante semanas no demuestra integración frecuente. Las siglas CD pueden referirse a entrega o a despliegue. Busca qué paso está automatizado.</aside>
+<h2 id="tecnicas">4. De la regla al algoritmo</h2>
+<p>Regla del ejercicio: si el carné está inactivo, se rechaza la petición. Con carné activo se ofrece una reserva si no hay ejemplar libre y se permite el préstamo si lo hay.</p>
+<h3>Programación estructurada y modular</h3>
+<p>La secuencia ordena instrucciones, la selección elige una rama y la iteración procesa varias peticiones. Descomponer el problema permite probar la función de decisión sin modificar registros. Aquí cada entrada es booleana y cada llamada devuelve una sola acción.</p>
+<pre><code>FUNCIÓN decidir(activo, libre)
+  SI NO activo ENTONCES
+    DEVOLVER "Rechazar"
+  FIN SI
+  SI libre ENTONCES
+    DEVOLVER "Prestar"
+  FIN SI
+  DEVOLVER "Ofrecer reserva"
+FIN FUNCIÓN
+
+PARA CADA petición EN lote
+  acción ← decidir(petición.activo, petición.libre)
+  MOSTRAR acción
+FIN PARA</code></pre>
+<p>Con un lote vacío el cuerpo se ejecuta <strong>cero veces</strong>. Un bucle MIENTRAS también comprueba antes de entrar. REPETIR…HASTA comprueba al final y ejecuta el cuerpo al menos <strong>una vez</strong>.</p>
+<h3>Diagrama de flujo de la función</h3>
+<p>El óvalo marca inicio o fin, el rombo una decisión, el rectángulo un proceso y el paralelogramo la entrada o salida. Sigue las flechas desde arriba. Cada salida termina la función.</p>
+<svg viewBox="0 0 480 350" role="img" aria-labelledby="flujo" style="width:100%;max-width:32rem;display:block;margin:auto;font-size:16px" fill="currentColor" text-anchor="middle">
+<title id="flujo">Inicio. ¿Activo? Si no, rechazar. Si sí, ¿libre? Si no, ofrecer reserva. Si sí, prestar. Todas las ramas terminan.</title>
+<defs><marker id="punta" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z"/></marker></defs>
+<g stroke="currentColor" fill="none" stroke-width="1.6"><ellipse cx="145" cy="22" rx="50" ry="19"/><path d="M145 58L234 96L145 134L56 96Z M145 157L234 195L145 233L56 195Z M300 76H464L450 116H286Z M300 175H464L450 215H286Z M68 253H236L222 293H54Z"/><ellipse cx="145" cy="328" rx="44" ry="18"/>
+<g marker-end="url(#punta)"><path d="M145 41V58"/><path d="M234 96H292"/><path d="M145 134V157"/><path d="M234 195H292"/><path d="M145 233V253"/><path d="M145 293V310"/><path d="M457 96H475V328H189"/><path d="M375 215V328H189"/></g></g>
+<text x="145" y="28">Inicio</text><text x="145" y="102">¿Activo?</text><text x="145" y="201">¿Libre?</text><text x="375" y="102">Rechazar</text><text x="375" y="201">Ofrecer reserva</text><text x="145" y="279">Prestar</text><text x="145" y="334">Fin</text><text x="260" y="90">No</text><text x="260" y="189">No</text><text x="164" y="151">Sí</text><text x="164" y="249">Sí</text></svg>
+<h3 id="laboratorio">Tabla de decisión y simulador</h3>
+<p>Dos condiciones binarias independientes generan <strong>2² = 4 combinaciones</strong>. Cada columna recoge una regla. Las dos primeras combinaciones se agrupan porque, con carné inactivo, la disponibilidad resulta indiferente.</p>
+<div class="table-wrap" role="region" aria-label="Reglas del préstamo" tabindex="0"><table><thead><tr><th scope="col">Condición o acción</th><th scope="col">R1</th><th scope="col">R2</th><th scope="col">R3</th></tr></thead><tbody>
+<tr><th scope="row">Carné activo</th><td>No</td><td>Sí</td><td>Sí</td></tr><tr><th scope="row">Ejemplar libre</th><td>Indiferente</td><td>No</td><td>Sí</td></tr><tr><th scope="row">Acción</th><td>Rechazar</td><td>Ofrecer reserva</td><td>Prestar</td></tr></tbody></table></div>
+<div id="sim" hidden><p>Predice la acción antes de cambiar cada condición.</p><label><input id="activo" type="checkbox"> Carné activo</label><label><input id="libre" type="checkbox"> Ejemplar libre</label><p id="decision" role="status"></p></div>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> «Indiferente» acepta ambos valores. Tres casos pueden cubrir las tres reglas reducidas. Para comprobar todas las combinaciones originales se necesitan cuatro.</aside>
+<h2 id="ficha">Ficha rápida</h2><p>Producto e interesados → Review. Proceso del equipo → retrospectiva. Trabajo abierto → edad. Terminado → tiempo de ciclo. Integrar → CI. Publicar automáticamente tras los controles → despliegue continuo. Rombo → bifurcación. Columna → regla.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S13-001" data-key="3"><legend>1. El equipo quiere revisar por qué sus pruebas tardan demasiado y acordar una mejora. ¿Qué evento de Scrum encaja mejor?</legend>
+<label><input type="radio" name="JCCM-INF-S13-001" value="0"> A. Review</label>
+<label><input type="radio" name="JCCM-INF-S13-001" value="1"> B. Planning</label>
+<label><input type="radio" name="JCCM-INF-S13-001" value="2"> C. Refinamiento</label>
+<label><input type="radio" name="JCCM-INF-S13-001" value="3"> D. Retrospectiva</label><button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Inspecciona el resultado del Sprint con los interesados.</li><li>Inicia el Sprint y acuerda su plan.</li><li>Detalla elementos del Product Backlog.</li><li>Examina la forma de trabajar para mejorar la calidad y la eficacia.</li></ol><a href="#scrum">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S13-002" data-key="1"><legend>2. En un Sprint de <strong>dos semanas</strong>, ¿qué duración establece Scrum para la Daily?</legend>
+<label><input type="radio" name="JCCM-INF-S13-002" value="0"> A. <strong>7,5 minutos</strong></label>
+<label><input type="radio" name="JCCM-INF-S13-002" value="1"> B. <strong>15 minutos</strong></label>
+<label><input type="radio" name="JCCM-INF-S13-002" value="2"> C. <strong>30 minutos</strong></label>
+<label><input type="radio" name="JCCM-INF-S13-002" value="3"> D. La que decida el Product Owner</label><button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No se prorratea con el Sprint.</li><li>La duración propia de la Daily se mantiene.</li><li>Duplica la duración prevista.</li><li>El marco fija el tiempo del evento.</li></ol><a href="#scrum">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S13-003" data-key="0"><legend>3. ¿Quién responde de ordenar el Product Backlog aunque delegue la tarea?</legend>
+<label><input type="radio" name="JCCM-INF-S13-003" value="0"> A. Product Owner</label>
+<label><input type="radio" name="JCCM-INF-S13-003" value="1"> B. Scrum Master</label>
+<label><input type="radio" name="JCCM-INF-S13-003" value="2"> C. Developers</label>
+<label><input type="radio" name="JCCM-INF-S13-003" value="3"> D. Usuarios finales</label><button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Mantiene la responsabilidad al delegar.</li><li>Ayuda a aplicar Scrum.</li><li>Organizan cómo ejecutar el trabajo del Sprint.</li><li>Aportan información sobre sus necesidades.</li></ol><a href="#scrum">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S13-004" data-key="2"><legend>4. Una petición se registra el lunes, se empieza el miércoles y se termina el viernes, siempre a las 10 h. ¿Cuál es su tiempo de ciclo en horas naturales?</legend>
+<label><input type="radio" name="JCCM-INF-S13-004" value="0"> A. <strong>96 horas</strong></label>
+<label><input type="radio" name="JCCM-INF-S13-004" value="1"> B. <strong>24 horas</strong></label>
+<label><input type="radio" name="JCCM-INF-S13-004" value="2"> C. <strong>48 horas</strong></label>
+<label><input type="radio" name="JCCM-INF-S13-004" value="3"> D. <strong>72 horas</strong></label><button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Incluye la espera previa al inicio.</li><li>Solo cubre un día completo.</li><li>Transcurren dos días desde el inicio hasta el fin.</li><li>Contar tres fechas no equivale a tres días completos.</li></ol><a href="#kanban">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S13-005" data-key="2"><legend>5. ¿Qué secuencia refleja un ciclo de TDD?</legend>
+<label><input type="radio" name="JCCM-INF-S13-005" value="0"> A. Programar, publicar, probar</label>
+<label><input type="radio" name="JCCM-INF-S13-005" value="1"> B. Refactorizar, desplegar, especificar</label>
+<label><input type="radio" name="JCCM-INF-S13-005" value="2"> C. Prueba que falla, solución mínima, refactorización</label>
+<label><input type="radio" name="JCCM-INF-S13-005" value="3"> D. Escribir todas las funciones y después las pruebas</label><button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>La prueba llega después de entregar.</li><li>Falta la prueba inicial.</li><li>Cada paso verifica el comportamiento antes de mejorar el diseño.</li><li>La prueba no guía cada cambio.</li></ol><a href="#agil">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S13-006" data-key="0"><legend>6. La compilación de la rama común falla tras integrar un cambio. ¿Qué actuación preserva mejor la CI?</legend>
+<label><input type="radio" name="JCCM-INF-S13-006" value="0"> A. Diagnosticar y corregir o revertir de inmediato</label>
+<label><input type="radio" name="JCCM-INF-S13-006" value="1"> B. Posponerlo hasta la Review</label>
+<label><input type="radio" name="JCCM-INF-S13-006" value="2"> C. Eliminar la comprobación fallida sin analizarla</label>
+<label><input type="radio" name="JCCM-INF-S13-006" value="3"> D. Seguir integrando cambios independientes sin revisar el fallo</label><button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Recupera una base compartida verificable.</li><li>Prolonga el fallo para el equipo.</li><li>Oculta la señal de error.</li><li>Dificulta aislar la causa.</li></ol><a href="#ci">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S13-007" data-key="3"><legend>7. El código ya está en producción, pero la opción de reserva está desactivada mediante configuración. ¿Qué se ha separado?</legend>
+<label><input type="radio" name="JCCM-INF-S13-007" value="0"> A. El análisis y el diseño</label>
+<label><input type="radio" name="JCCM-INF-S13-007" value="1"> B. El compilador y el intérprete</label>
+<label><input type="radio" name="JCCM-INF-S13-007" value="2"> C. La prueba y la refactorización</label>
+<label><input type="radio" name="JCCM-INF-S13-007" value="3"> D. El despliegue y la activación funcional</label><button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>No describe las etapas de requisitos.</li><li>No se identifica la tecnología de ejecución.</li><li>No se describe un ciclo de TDD.</li><li>El código puede estar instalado antes de exponer la función.</li></ol><a href="#ci">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S13-008" data-key="1"><legend>8. ¿Qué práctica refleja mejor la responsabilidad compartida en DevOps?</legend>
+<label><input type="radio" name="JCCM-INF-S13-008" value="0"> A. Cerrar la tarea al compilar</label>
+<label><input type="radio" name="JCCM-INF-S13-008" value="1"> B. Revisar juntos los errores reales e incorporar una prueba de regresión</label>
+<label><input type="radio" name="JCCM-INF-S13-008" value="2"> C. Reservar las métricas exclusivamente a operaciones</label>
+<label><input type="radio" name="JCCM-INF-S13-008" value="3"> D. Contar únicamente los despliegues</label><button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Deja sin observar el servicio real.</li><li>La operación alimenta la mejora del software.</li><li>Impide al equipo aprender del uso real.</li><li>La frecuencia no informa por sí sola de la calidad.</li></ol><a href="#ci">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S13-009" data-key="0"><legend>9. Con un lote vacío, ¿qué estructura ejecutaría el cuerpo al menos una vez aunque no hubiera elementos?</legend>
+<label><input type="radio" name="JCCM-INF-S13-009" value="0"> A. REPETIR…HASTA</label>
+<label><input type="radio" name="JCCM-INF-S13-009" value="1"> B. MIENTRAS queden elementos</label>
+<label><input type="radio" name="JCCM-INF-S13-009" value="2"> C. PARA CADA elemento del lote</label>
+<label><input type="radio" name="JCCM-INF-S13-009" value="3"> D. SI el lote tiene elementos</label><button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Evalúa al final. Hay que proteger el acceso al primer elemento.</li><li>Comprueba la condición antes de entrar.</li><li>No hay ningún elemento que recorrer.</li><li>La condición resulta falsa.</li></ol><a href="#tecnicas">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S13-010" data-key="3"><legend>10. En el diagrama, ¿qué símbolo representa la pregunta «¿Está activo el carné?»?</legend>
+<label><input type="radio" name="JCCM-INF-S13-010" value="0"> A. Óvalo</label>
+<label><input type="radio" name="JCCM-INF-S13-010" value="1"> B. Rectángulo</label>
+<label><input type="radio" name="JCCM-INF-S13-010" value="2"> C. Paralelogramo</label>
+<label><input type="radio" name="JCCM-INF-S13-010" value="3"> D. Rombo</label><button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Delimita el inicio o fin.</li><li>Representa un proceso.</li><li>Indica entrada o salida.</li><li>Bifurca el recorrido según la respuesta.</li></ol><a href="#tecnicas">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S13-011" data-key="1"><legend>11. Una tabla tiene tres condiciones binarias independientes. Una regla fija dos de ellas y deja la tercera indiferente. ¿Cuántas combinaciones cubre esa regla?</legend>
+<label><input type="radio" name="JCCM-INF-S13-011" value="0"> A. Una</label>
+<label><input type="radio" name="JCCM-INF-S13-011" value="1"> B. Dos</label>
+<label><input type="radio" name="JCCM-INF-S13-011" value="2"> C. Cuatro</label>
+<label><input type="radio" name="JCCM-INF-S13-011" value="3"> D. Ocho</label><button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>La tercera condición admite dos valores.</li><li>Cada valor de la condición libre produce una combinación.</li><li>Haría falta dejar libres dos condiciones.</li><li>Es el total de la tabla completa.</li></ol><a href="#laboratorio">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S13-012" data-key="2"><legend>12. Se cambia el algoritmo para prestar siempre que haya ejemplar libre antes de mirar el carné. ¿Qué caso revela el defecto?</legend>
+<label><input type="radio" name="JCCM-INF-S13-012" value="0"> A. Activo y libre</label>
+<label><input type="radio" name="JCCM-INF-S13-012" value="1"> B. Activo y ocupado</label>
+<label><input type="radio" name="JCCM-INF-S13-012" value="2"> C. Inactivo y libre</label>
+<label><input type="radio" name="JCCM-INF-S13-012" value="3"> D. Inactivo y ocupado</label><button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Ambas versiones permiten prestar.</li><li>La comprobación adelantada no se activa.</li><li>Se prestaría cuando corresponde rechazar.</li><li>El ejemplar ocupado no activa el préstamo adelantado.</li></ol><a href="#laboratorio">Repasar este apartado</a></details></fieldset></section>
+<div class="controls"><button id="corregir" hidden type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" aria-live="polite" tabindex="-1"></p>
+<h2 id="caso">Supuesto · Cambio de política de préstamo</h2>
+<p>Tiempo orientativo de <strong>20 minutos</strong>. La biblioteca introduce una tercera condición booleana. Si el lector ha alcanzado el límite, se rechaza tanto el préstamo como la reserva, aunque el carné esté activo. El resto de reglas se mantiene.</p>
+<ol><li>Calcula las combinaciones y escribe las reglas reducidas sin solapamientos.</li><li>Adapta la función. Indica qué rombo cambia y qué salida conserva.</li><li>Propón dos pruebas que fallen con la versión anterior y una de regresión.</li><li>Explica cómo integrar y desplegar el cambio si producción exige aprobación manual. Indica qué vigilarías.</li></ol>
+<details><summary>Solución · un punto por apartado completo</summary>
+<ol><li><strong>8 combinaciones</strong>. Inactivo → rechazar (4). Activo con límite alcanzado → rechazar (2). Activo bajo el límite y sin ejemplar → ofrecer reserva (1). Activo bajo el límite y con ejemplar → prestar (1).</li>
+<li>Recibe también el parámetro limiteAlcanzado. El primer rombo pasa a preguntar «¿Activo y bajo el límite?». La rama negativa sigue rechazando.
+<pre><code>SI NO activo O limiteAlcanzado ENTONCES
+  DEVOLVER "Rechazar"
+FIN SI
+SI libre ENTONCES
+  DEVOLVER "Prestar"
+FIN SI
+DEVOLVER "Ofrecer reserva"</code></pre></li>
+<li>Con carné activo y límite alcanzado, prueba ejemplar libre y ocupado. Antes se prestaba o se ofrecía reserva. Ahora ambos deben rechazarse. Con carné activo, bajo el límite y ejemplar libre se debe seguir prestando.</li>
+<li>Integra en la línea común y automatiza las ocho combinaciones. Prueba el artefacto en preproducción y solicita la aprobación antes de promoverlo. Es entrega continua. Vigila los rechazos por motivo y comprueba que no aumentan los de lectores habilitados.</li></ol></details>
+<h2 id="fuentes">Fuentes y práctica complementaria</h2>
+<ul><li><a href="https://agilemanifesto.org/iso/es/principles.html">Principios ágiles</a> · <a href="https://scrumguides.org/scrum-guide.html">Guía Scrum</a> · <a href="https://kanbanguides.org/english/">Guía Kanban</a> · <a href="https://www.agilealliance.org/wp-content/uploads/2021/02/AgilePracticeGuide.pdf#page=117">XP</a></li>
+<li><a href="https://martinfowler.com/articles/continuousIntegration.html">Integración continua</a> · <a href="https://learn.microsoft.com/en-us/devops/what-is-devops">DevOps</a> · <a href="https://glossary.istqb.org/en_US/term/decision-table-testing">Pruebas de tablas de decisión</a></li>
+<li>TIC Toledo · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-28">T28, requisitos y agilidad</a> · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-29">T29, integración y entrega</a>.</li></ul></main>
+<script>
+(() => {
+ const byId = id => document.getElementById(id);
+ function actualizar() {
+   byId('decision').textContent = !byId('activo').checked ? 'R1 · Rechazar' : byId('libre').checked ? 'R3 · Prestar' : 'R2 · Ofrecer reserva';
+ }
+ byId('activo').onchange = byId('libre').onchange = actualizar;
+ actualizar();
+ byId('sim').hidden = false;
+})();
+</script>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

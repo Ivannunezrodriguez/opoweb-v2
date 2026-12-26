@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salvaguardia y firma electrónica · T30 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#laboratorio">Laboratorio</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 30 · Parte específica 20 · <strong>26/12/2026</strong></p>
+<h1>Copias de seguridad, redes y firma electrónica</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_1.pdf#page=2">Programa oficial, tema 20</a> · Políticas de salvaguardia. Herramientas de copias de seguridad de la información. Gestión de soportes. Herramientas y técnicas de seguridad en redes conectadas a Internet. Firma electrónica.</p>
+<p>Una oficina recibe una solicitud firmada. Al recuperar el expediente tras una avería, puede abrir el PDF pero falta el fichero de firma separada. ¿Está completo el expediente? La respuesta depende de qué se guardó, cómo se protegió y qué se comprobó al restaurarlo.</p>
+<h2 id="politica">1. Política de salvaguardia</h2>
+<p>Empieza por la operación que debe poder repetirse después del fallo. Para volver a consultar y validar una solicitud pueden hacer falta el documento original, su firma, los metadatos de registro, las relaciones con otros anexos y las evidencias de validación.</p>
+<ul><li><strong>Alcance.</strong> Inventaría información, configuraciones, aplicaciones y dependencias. Define qué responsable autoriza cada recuperación.</li>
+<li><strong>Frecuencia y conservación.</strong> El RPO limita la pérdida temporal admisible. El RTO fija el objetivo de recuperación del servicio. La retención determina hasta cuándo se conserva cada versión. Una copia frecuente puede caducar antes de que se descubra un error antiguo.</li>
+<li><strong>Protección.</strong> Separa los destinos de los fallos que podrían afectar al original, limita privilegios y protege las claves necesarias para restaurar. Una copia desconectada y una copia inmutable reducen riesgos distintos.</li>
+<li><strong>Verificación.</strong> Revisa avisos, catálogo y errores. Restaura en un entorno separado, compara contenido y permisos, abre los documentos y ejecuta el trámite de prueba. Anota tiempos y desviaciones.</li></ul>
+<p>En el anexo II del Esquema Nacional de Seguridad (ENS), mp.info.6 regula las copias. Para disponibilidad de nivel <strong>MEDIO</strong> se añade R1, pruebas regulares de copia y recuperación según criticidad e impacto. El nivel <strong>ALTO</strong> incorpora además R2, separación de al menos <strong>una copia</strong> para evitar pérdidas simultáneas.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Una réplica puede propagar un borrado y una sincronización puede sobrescribir la versión válida. Comprueba qué estado anterior es recuperable.</aside>
+<h2 id="copias">2. Tipos y herramientas de copia</h2>
+<div class="table-wrap" role="region" aria-label="Comparación de copias convencionales" tabindex="0"><table><thead><tr><th scope="col">Modalidad</th><th scope="col">Qué guarda</th><th scope="col">Qué se restaura</th></tr></thead><tbody>
+<tr><th scope="row">Completa</th><td>Todo el conjunto seleccionado.</td><td>La completa del punto elegido.</td></tr>
+<tr><th scope="row">Incremental</th><td>Cambios desde la copia anterior de la cadena.</td><td>La completa y cada incremento posterior hasta el objetivo, en orden.</td></tr>
+<tr><th scope="row">Diferencial</th><td>Cambios desde la completa de referencia.</td><td>La completa y el diferencial del punto elegido.</td></tr></tbody></table></div>
+<p>Una copia de ficheros permite recuperar elementos concretos. Una imagen de volumen conserva una estructura más amplia. Una instantánea fija un estado y puede depender del almacenamiento original. Con una base de datos activa, utiliza un procedimiento que asegure coherencia entre los datos y sus registros de recuperación.</p>
+<ul><li><strong>GNU tar.</strong> Puede crear archivos incrementales con <code>--listed-incremental</code>. El fichero de estado sirve para decidir qué incluir en la siguiente copia. Los archivos de respaldo contienen los datos recuperables.</li>
+<li><strong>Oracle RMAN.</strong> Gestiona copias y recuperación de bases Oracle. Diferencia el respaldo del motor de la copia de anexos externos.</li>
+<li><strong>mysqldump.</strong> Genera exportaciones lógicas de MySQL. Verifica objetos incluidos y consistencia del volcado. Ensaya la importación antes de darla por válida.</li></ul>
+<h3 id="laboratorio">Laboratorio · falta un soporte</h3>
+<p>El <strong>día 0</strong> se guarda la completa F0 con el expediente inicial. Cada uno de los <strong>tres días siguientes</strong> se incorpora un lote distinto. I1, I2 e I3 son incrementales encadenados. D1, D2 y D3 comparan siempre con F0. No hay otras copias ni reconstrucciones sintéticas.</p>
+<div id="sim" hidden>
+<label>Modalidad <select id="tipo"><option value="I">Incremental</option><option value="D">Diferencial</option></select></label>
+<label>Estado que quieres recuperar <select id="dia"><option value="1">Día 1</option><option value="2">Día 2</option><option value="3" selected>Día 3</option></select></label>
+<label>Soporte no disponible <select id="falta"><option value="-">Ninguno</option><option value="0">Completa F0</option><option value="1">Copia del día 1</option><option value="2" selected>Copia del día 2</option><option value="3">Copia del día 3</option></select></label>
+<button id="inicio" type="button">Restablecer ejemplo</button></div>
+<p id="decision" role="status">Para recuperar el día 3 con incrementales hacen falta F0, I1, I2 e I3. Sin I2 falta el lote del día 2.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Cambia a diferencial manteniendo ausente el soporte del <strong>día 2</strong>. D3 ya reúne los cambios respecto de F0. Perder D2 impide recuperar ese punto exacto con esta política, pero no el del <strong>día 3</strong>.</aside>
+<h2 id="soportes">3. Gestión de soportes de información</h2>
+<p>El ENS agrupa en mp.si el marcado, la protección criptográfica, la custodia, el transporte y el borrado o destrucción. Aplica las medidas que correspondan a la información y al sistema.</p>
+<ol><li><strong>Alta.</strong> Identifica el soporte mediante un código, registra propietario, clasificación, ubicación y estado. Evita identificar expedientes personales en etiquetas visibles.</li>
+<li><strong>Uso y custodia.</strong> Restringe el acceso, controla las condiciones ambientales y comprueba la legibilidad. Planifica migraciones antes de que el lector quede obsoleto.</li>
+<li><strong>Traslado.</strong> Registra salida, origen, destino, persona que entrega y recibe, fechas y confirmación de recepción. Ante una discrepancia, documenta y activa el procedimiento de incidencias.</li>
+<li><strong>Reutilización o baja.</strong> Comprueba que se autoriza el destino final y que se cumplen las obligaciones de conservación. Aplica el procedimiento de borrado seguro o destrucción adecuado al medio y conserva evidencia de su verificación.</li></ol>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Eliminar una entrada del directorio o hacer un formateo rápido no demuestra que la información haya quedado irrecuperable.</aside>
+<h2 id="red">4. Protección de redes conectadas a Internet</h2>
+<p>Una sede pública necesita recibir solicitudes sin exponer directamente su base de datos. Separa las zonas por función, autoriza únicamente las comunicaciones necesarias y registra las decisiones relevantes.</p>
+<div class="table-wrap" role="region" aria-label="Funciones de los controles de red" tabindex="0"><table><thead><tr><th scope="col">Control</th><th scope="col">Función y límite</th></tr></thead><tbody>
+<tr><th scope="row">Cortafuegos</th><td>Aplica reglas de comunicación entre zonas. Permitir HTTPS no demuestra que cada solicitud sea válida.</td></tr>
+<tr><th scope="row">DMZ y segmentación</th><td>Separan los servicios expuestos de las redes internas. Las comunicaciones entre zonas siguen necesitando control.</td></tr>
+<tr><th scope="row">Proxy inverso y WAF</th><td>El proxy recibe peticiones en nombre de los servidores. El WAF aplica reglas sobre tráfico web. La aplicación debe seguir comprobando permisos.</td></tr>
+<tr><th scope="row">IDS e IPS</th><td>Un IDS detecta y alerta. Un IPS en línea puede impedir el paso de tráfico según su política.</td></tr>
+<tr><th scope="row">TLS y VPN</th><td>TLS protege la comunicación entre sus extremos. Una VPN conecta entornos o usuarios mediante un túnel protegido. La autorización sobre cada expediente sigue siendo independiente.</td></tr></tbody></table></div>
+<p>Complementa los controles con actualización de equipos, autenticación multifactor para accesos sensibles, supervisión de alertas y revisión periódica de permisos.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Una conexión HTTPS protege el tránsito. Por sí sola no acredita que el solicitante firmara un documento conservado después.</aside>
+<h2 id="firma">5. Firma electrónica</h2>
+<p>El Reglamento eIDAS distingue la firma electrónica, la avanzada y la cualificada. La firma vincula al firmante con los datos que utiliza para firmar. En una firma digital basada en certificado, se firma con la clave privada y se verifica con la pública. Para validar también se comprueban el certificado, la confianza y su estado en el momento pertinente.</p>
+<ul><li><strong>Electrónica.</strong> Datos electrónicos asociados a otros datos electrónicos que la persona firmante usa para firmar. El artículo 25 impide rechazar sus efectos o su admisión como prueba únicamente por ser electrónica o por no ser cualificada.</li>
+<li><strong>Avanzada.</strong> El artículo 26 exige vínculo único con el firmante, identificación, control exclusivo con alto grado de confianza sobre los datos de creación y detección de modificaciones posteriores de lo firmado.</li>
+<li><strong>Cualificada.</strong> Es avanzada, se crea con un dispositivo cualificado y se basa en un certificado cualificado de firma electrónica. El artículo 25.2 le reconoce efecto jurídico equivalente al de la firma manuscrita.</li></ul>
+<p>La persona física firma. El sello electrónico de una persona jurídica aporta garantías de origen e integridad. El sello de tiempo vincula datos a un instante. El cifrado protege la confidencialidad. Una firma válida puede acompañar a un documento legible por terceros.</p>
+<h3 id="tramites">Identificación y firma en el procedimiento administrativo</h3>
+<p>Según el artículo 11 de la Ley 39/2015, para las actuaciones se admite con carácter general la identificación. Las <strong>Administraciones Públicas</strong> exigen obligatoriamente firma en estos cinco supuestos:</p>
+<ul><li>Formular solicitudes.</li><li>Presentar declaraciones responsables o comunicaciones.</li><li>Interponer recursos.</li><li>Desistir de acciones.</li><li>Renunciar a derechos.</li></ul>
+<p>El artículo 10 contempla distintos sistemas admitidos. Para conservar una firma separada guarda el documento exacto, el fichero de firma y los elementos de validación necesarios. Comprueba que al restaurarlos se mantiene su asociación.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Que un trámite exija firma no determina por sí solo que deba ser cualificada. Un certificado cualificado tampoco basta si falta el dispositivo cualificado exigido por eIDAS.</aside>
+<h2 id="ficha">Ficha rápida</h2><p>Incremental → cadena completa. Diferencial → base y diferencial elegido. Custodia → quién tuvo el soporte. IDS → alerta. IPS → puede bloquear. TLS → canal. Firma → firmante e integridad. Sello de tiempo → momento. Cualificada → avanzada más certificado y dispositivo cualificados.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S20-001" data-key="2"><legend>1. Una oficina genera copias cada hora, pero solo conserva versiones de las últimas <strong>48 horas</strong>. Un error se descubre tras <strong>5 días</strong>. ¿Qué parámetro explica que ya no quede la versión sana?</legend>
+<label><input type="radio" name="JCCM-INF-S20-001" value="0"> A. La frecuencia</label>
+<label><input type="radio" name="JCCM-INF-S20-001" value="1"> B. El tiempo de restauración</label>
+<label><input type="radio" name="JCCM-INF-S20-001" value="2"> C. La retención</label>
+<label><input type="radio" name="JCCM-INF-S20-001" value="3"> D. El ancho de banda</label><button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Indica cada cuánto se genera una copia.</li><li>Mide lo que se tarda en recuperar el servicio.</li><li>El intervalo conservado es menor que el tiempo transcurrido desde el error.</li><li>Afecta a la transferencia, pero no determina la caducidad prevista.</li></ol><a href="#politica">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S20-002" data-key="0"><legend>2. En la medida mp.info.6 del ENS, ¿qué añade específicamente el refuerzo R2?</legend>
+<label><input type="radio" name="JCCM-INF-S20-002" value="0"> A. Separar al menos una copia para evitar una pérdida simultánea</label>
+<label><input type="radio" name="JCCM-INF-S20-002" value="1"> B. Programar exclusivamente copias incrementales</label>
+<label><input type="radio" name="JCCM-INF-S20-002" value="2"> C. Sustituir los ensayos de R1</label>
+<label><input type="radio" name="JCCM-INF-S20-002" value="3"> D. Conservar todas las copias en el sistema de origen</label><button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Protege frente a un incidente común al original y al respaldo.</li><li>La separación no impone ese método.</li><li>Los refuerzos son acumulativos en el nivel alto.</li><li>Mantendría la exposición al mismo incidente.</li></ol><a href="#politica">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S20-003" data-key="3"><legend>3. ¿Qué herramienta permite generar un volcado lógico de una base MySQL en sentencias SQL?</legend>
+<label><input type="radio" name="JCCM-INF-S20-003" value="0"> A. RMAN</label>
+<label><input type="radio" name="JCCM-INF-S20-003" value="1"> B. Un IDS</label>
+<label><input type="radio" name="JCCM-INF-S20-003" value="2"> C. Un SAI</label>
+<label><input type="radio" name="JCCM-INF-S20-003" value="3"> D. mysqldump</label><button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Se utiliza para gestionar recuperación en Oracle.</li><li>Su función es detectar eventos de seguridad.</li><li>Aporta alimentación durante un intervalo limitado.</li><li>Exporta definiciones y datos según las opciones escogidas.</li></ol><a href="#copias">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S20-004" data-key="1"><legend>4. La política usa F0 y diferenciales diarios. Se pierde D2, pero se conservan D1 y D3. ¿Qué punto deja de estar disponible de forma exacta con las copias descritas?</legend>
+<label><input type="radio" name="JCCM-INF-S20-004" value="0"> A. El del <strong>día 1</strong></label>
+<label><input type="radio" name="JCCM-INF-S20-004" value="1"> B. El del <strong>día 2</strong></label>
+<label><input type="radio" name="JCCM-INF-S20-004" value="2"> C. El del <strong>día 3</strong></label>
+<label><input type="radio" name="JCCM-INF-S20-004" value="3"> D. El de la copia base</label><button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Se mantienen F0 y D1.</li><li>D3 contiene también los cambios posteriores y no se dispone de una cadena para retroceder.</li><li>F0 y D3 bastan para ese punto.</li><li>F0 sigue disponible.</li></ol><a href="#laboratorio">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S20-005" data-key="1"><legend>5. Un soporte salió de la oficina, pero se desconoce quién lo recibió. ¿Qué evidencia falta para cerrar el traslado?</legend>
+<label><input type="radio" name="JCCM-INF-S20-005" value="0"> A. La capacidad del dispositivo</label>
+<label><input type="radio" name="JCCM-INF-S20-005" value="1"> B. La confirmación de recepción vinculada al identificador y al destinatario</label>
+<label><input type="radio" name="JCCM-INF-S20-005" value="2"> C. La versión del sistema operativo</label>
+<label><input type="radio" name="JCCM-INF-S20-005" value="3"> D. La velocidad de escritura</label><button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Describe el medio, no su entrega.</li><li>Permite reconstruir el cambio de custodia.</li><li>No documenta quién asumió la custodia.</li><li>No acredita el destino.</li></ol><a href="#soportes">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S20-006" data-key="2"><legend>6. ¿Qué comprobación es más útil antes de retirar un lector antiguo del que dependen copias aún vigentes?</legend>
+<label><input type="radio" name="JCCM-INF-S20-006" value="0"> A. Confirmar el color de las etiquetas</label>
+<label><input type="radio" name="JCCM-INF-S20-006" value="1"> B. Contar los soportes del almacén</label>
+<label><input type="radio" name="JCCM-INF-S20-006" value="2"> C. Ensayar la recuperación desde el medio de destino tras la migración</label>
+<label><input type="radio" name="JCCM-INF-S20-006" value="3"> D. Borrar el catálogo histórico</label><button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No acredita acceso futuro a la información.</li><li>El inventario no demuestra legibilidad.</li><li>Comprueba que se puede prescindir del lector antiguo.</li><li>Eliminaría información necesaria para localizar versiones.</li></ol><a href="#soportes">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S20-007" data-key="0"><legend>7. ¿Qué control está diseñado específicamente para aplicar reglas a las peticiones de una aplicación web?</legend>
+<label><input type="radio" name="JCCM-INF-S20-007" value="0"> A. WAF</label>
+<label><input type="radio" name="JCCM-INF-S20-007" value="1"> B. SAI</label>
+<label><input type="radio" name="JCCM-INF-S20-007" value="2"> C. Catálogo de copias</label>
+<label><input type="radio" name="JCCM-INF-S20-007" value="3"> D. Sello de tiempo</label><button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Analiza tráfico de aplicación web conforme a su política.</li><li>Protege la alimentación eléctrica.</li><li>Permite localizar versiones.</li><li>Vincula datos con un instante.</li></ol><a href="#red">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S20-008" data-key="3"><legend>8. Un dispositivo está en línea y puede impedir el paso del tráfico que incumple su política de prevención de intrusiones. ¿Qué denominación es la más precisa?</legend>
+<label><input type="radio" name="JCCM-INF-S20-008" value="0"> A. IDS pasivo</label>
+<label><input type="radio" name="JCCM-INF-S20-008" value="1"> B. DMZ</label>
+<label><input type="radio" name="JCCM-INF-S20-008" value="2"> C. VPN</label>
+<label><input type="radio" name="JCCM-INF-S20-008" value="3"> D. IPS</label><button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Detecta y alerta sin bloquear directamente el flujo observado.</li><li>Es una zona de red.</li><li>Ofrece un canal protegido entre extremos.</li><li>Puede intervenir activamente sobre el tráfico.</li></ol><a href="#red">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S20-009" data-key="2"><legend>9. Una solicitud llegó por HTTPS. ¿Qué conclusión permite extraer ese dato por sí solo?</legend>
+<label><input type="radio" name="JCCM-INF-S20-009" value="0"> A. El solicitante usó una firma cualificada</label>
+<label><input type="radio" name="JCCM-INF-S20-009" value="1"> B. El fichero permanecerá cifrado en el archivo</label>
+<label><input type="radio" name="JCCM-INF-S20-009" value="2"> C. La comunicación utilizó TLS entre sus extremos</label>
+<label><input type="radio" name="JCCM-INF-S20-009" value="3"> D. El usuario tenía derecho a consultar cualquier expediente</label><button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>La protección del transporte no demuestra el tipo de firma.</li><li>La protección en reposo se configura por separado.</li><li>La evidencia se refiere al canal.</li><li>Los permisos se deciden por separado.</li></ol><a href="#red">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S20-010" data-key="3"><legend>10. ¿Qué debe añadirse a una firma avanzada para que sea cualificada según eIDAS?</legend>
+<label><input type="radio" name="JCCM-INF-S20-010" value="0"> A. Solo un sello de tiempo</label>
+<label><input type="radio" name="JCCM-INF-S20-010" value="1"> B. Únicamente un certificado cualificado</label>
+<label><input type="radio" name="JCCM-INF-S20-010" value="2"> C. Una imagen de la rúbrica</label>
+<label><input type="radio" name="JCCM-INF-S20-010" value="3"> D. Certificado cualificado de firma y dispositivo cualificado de creación de firma</label><button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Aporta información temporal.</li><li>Falta el requisito del dispositivo.</li><li>No acredita las condiciones técnicas exigidas.</li><li>Se exigen ambos elementos junto a la condición de avanzada.</li></ol><a href="#firma">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S20-011" data-key="1"><legend>11. ¿Qué afirmación refleja el artículo 25 de eIDAS?</legend>
+<label><input type="radio" name="JCCM-INF-S20-011" value="0"> A. Toda firma electrónica equivale automáticamente a una manuscrita</label>
+<label><input type="radio" name="JCCM-INF-S20-011" value="1"> B. No cabe excluir una firma como prueba únicamente por no ser cualificada</label>
+<label><input type="radio" name="JCCM-INF-S20-011" value="2"> C. Un sello de persona jurídica equivale a cualquier firma personal</label>
+<label><input type="radio" name="JCCM-INF-S20-011" value="3"> D. La firma avanzada exige siempre cifrar el documento</label><button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>El reconocimiento expreso de equivalencia corresponde a la cualificada.</li><li>Su valoración puede atender a las demás circunstancias.</li><li>Firma y sello cumplen funciones distintas.</li><li>La confidencialidad no es un requisito de esa categoría.</li></ol><a href="#firma">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S20-012" data-key="0"><legend>12. Según el artículo 11.2 de la Ley 39/2015, ¿qué actuación figura expresamente entre las que requieren firma?</legend>
+<label><input type="radio" name="JCCM-INF-S20-012" value="0"> A. Desistir de acciones</label>
+<label><input type="radio" name="JCCM-INF-S20-012" value="1"> B. Consultar el estado de tramitación</label>
+<label><input type="radio" name="JCCM-INF-S20-012" value="2"> C. Leer información pública de una sede</label>
+<label><input type="radio" name="JCCM-INF-S20-012" value="3"> D. Consultar el calendario de días inhábiles</label><button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El precepto distingue desistir de acciones y renunciar a derechos.</li><li>No figura en la enumeración obligatoria del artículo 11.2.</li><li>No es uno de los cinco supuestos.</li><li>Es una consulta informativa.</li></ol><a href="#tramites">Repasar este apartado</a></details></fieldset></section>
+<div class="controls"><button id="corregir" hidden type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" aria-live="polite" tabindex="-1"></p>
+<h2 id="caso">Supuesto · Recuperar una solicitud con firma separada</h2>
+<p>Tiempo orientativo de <strong>20 minutos</strong>. El registro conserva F0, I1 e I3. Falta I2. Existe además un diferencial D3 respecto de F0 que incluye el repositorio documental y la base de datos en un punto coherente. Tras recuperar ese estado, el PDF abre, pero el validador indica que falta la firma separada. El soporte de D3 ha vuelto del almacén externo.</p>
+<ol><li>Elige la ruta de recuperación al cierre del <strong>día 3</strong> y justifica qué piezas necesitas.</li><li>Indica cómo documentarías el retorno del soporte y protegerías los originales.</li><li>Explica qué comprobarías antes de dar el expediente por recuperado.</li><li>Razona si basta la conexión HTTPS original y qué implica que se trate de una solicitud administrativa.</li></ol>
+<details><summary>Solución · un punto por apartado completo</summary><ol>
+<li>Restaurar F0 y después D3 en un entorno separado. El diferencial acumula los cambios respecto de F0. La ruta incremental está incompleta por la pérdida de I2.</li>
+<li>Comprobar identificador, precinto si procede, origen, responsable de entrega, receptor y fecha. Registrar el movimiento y restringir el acceso. Trabajar con una copia verificada y conservar el original.</li>
+<li>Buscar el fichero de firma en el catálogo, revisar si estaba dentro del alcance del respaldo y comprobar su asociación con la versión exacta del PDF. Contrastar el asiento, anexos y evidencias de validación. Si falta la firma, documentar la recuperación parcial y buscar otra fuente autorizada. No cerrar el expediente como íntegro.</li>
+<li>HTTPS protegió el transporte. No reemplaza la firma. Formular una solicitud figura en el artículo 11.2. Hay que comprobar el sistema de firma admitido y la validez de la evidencia recuperada, sin presuponer que deba ser cualificada.</li></ol></details>
+<h2 id="fuentes">Fuentes y práctica complementaria</h2>
+<ul><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191">ENS, anexo II</a> · mp.si, mp.com y mp.info.6.</li>
+<li><a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-81822">eIDAS, artículos 3, 25 y 26</a> · <a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80608">Reforma de eIDAS</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a11">Ley 39/2015, artículos 10 y 11</a>.</li>
+<li><a href="https://www.gnu.org/software/tar/manual/tar.pdf#page=98">GNU tar</a> · <a href="https://docs.oracle.com/en/database/oracle/oracle-database/19/rcmrf/RMAN.html">RMAN</a> · <a href="https://dev.mysql.com/doc/refman/8.4/en/mysqldump-sql-format.html">mysqldump</a>.</li>
+<li><a href="../../index.html#toledo-especialista-tic-c1-2026/tema-20">TIC Toledo T20 · preguntas 007 a 009 y 011</a> · <a href="informatica-c1-continuidad.html">Repaso de continuidad y recuperación</a>.</li></ul></main>
+<script>
+(() => {
+ const el = id => document.getElementById(id);
+ function mostrar() {
+   const tipo=el('tipo').value, dia=Number(el('dia').value), falta=el('falta').value;
+   const plan=['F0'];
+   if(tipo==='I') {
+     for(let i=1;i<=dia;i++) plan.push('I'+i);
+   } else plan.push('D'+dia);
+   const ausente=plan.find(p=>p.slice(1)===falta);
+   el('decision').textContent='Orden de restauración: '+plan.join(' → ')+'. '+(ausente?'Recuperación incompleta. Falta '+ausente+'.':'Se puede recuperar el estado elegido.');
+ }
+ for(const id of ['tipo','dia','falta']) el(id).onchange=mostrar;
+ el('inicio').onclick=()=>{el('tipo').value='I';el('dia').value='3';el('falta').value='2';mostrar();};
+ mostrar();
+ el('sim').hidden=false;
+})();
+</script>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>
