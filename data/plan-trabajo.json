@@ -431,7 +431,9 @@
             "content/jccm-2026/tema-04-test.html",
             "content/jccm-2026/informatica-c1-acceso-datos.html",
             "content/jccm-2026/informatica-c1-organizacion-datos.html",
-            "content/jccm-2026/informatica-c1-arquitectura.html"
+            "content/jccm-2026/informatica-c1-arquitectura.html",
+            "content/jccm-2026/informatica-c1-fundamentos.html",
+            "content/jccm-2026/informatica-c1-perifericos.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -517,7 +519,10 @@
             "25/12/2026 · Informática C1 T28 (específico 18). Adaptación de #8065339361 cotejada con el programa individualizado de 20/11/2026, Microsoft, Oracle Java SE 21, OWASP y WHATWG. Guía, ficha, test local de 12 preguntas con 36 distractores explicados, trampa y fuente, supuesto de 15 minutos con rúbrica de cuatro puntos. Enlaces desde ficha y visor sin alterar la acreditación del programa. PASS validador de programas individualizados, navegación de tres itinerarios y seis recorridos de corrección con DOM simulado. SQLite verifica aislamiento de unidad, reversión ante fallo de auditoría y repetición sin duplicar. No prueba controladores reales. Pendientes publicación, teclado y móvil en Pages.",
             "26/12/2026 · Informática C1 T15 (específico 5), reserva #8089707610. Programa individualizado de 20/11/2026, IBM, NIST, PostgreSQL, Python, GNU, W3C y RFC 4180/8259/3629. Guía, ficha, test local con 12 preguntas, 36 distractores explicados, trampas y referencias. Supuesto de importación de 20 min con rúbrica de 4 puntos. PASS validador de programas, visor de tres itinerarios con y sin filtro, seis recorridos de corrección con DOM simulado y comprobación independiente de CSV, duplicados, orden estable, búsqueda y desplazamiento. T28 ya accesible por HTTPS. T15 pendiente de publicación y prueba real. Sin acreditar cobertura completa.",
             "26/12/2026 · JCCM Informática C1 T12 (específico 2). Epígrafe cotejado en el PDF individualizado de la JCCM, página 2. Arquitectura, CPU, memoria y E/S con ficha, test local de 12 preguntas, 48 alternativas explicadas y supuesto de digitalización. Enlaces en índice y visor. PASS sintaxis, anclas, correspondencia de claves y seis escenarios de corrección y reinicio en DOM simulado.",
-            "26/12/2026 · JCCM Informática C1 T12 y T15. Cuatro tablas en regiones con nombre y foco de teclado, desplazamiento interno y ajuste de impresión. DOT verificó sobre copia del sitio con ambos archivos corregidos que a 390 px la página pasó de 632 a 390 px, y probó a 1280 px, corrección, reinicio y PDF A4. Cotejo independiente de las dos huellas finales, contenido de tablas, 96 opciones y scripts sin cambios."
+            "26/12/2026 · JCCM Informática C1 T12 y T15. Cuatro tablas en regiones con nombre y foco de teclado, desplazamiento interno y ajuste de impresión. DOT verificó sobre copia del sitio con ambos archivos corregidos que a 390 px la página pasó de 632 a 390 px, y probó a 1280 px, corrección, reinicio y PDF A4. Cotejo independiente de las dos huellas finales, contenido de tablas, 96 opciones y scripts sin cambios.",
+            "26/12/2026 · T12 y T15 publicados en Pages 78e35ebf. Enlaces en índice y visor C1, tablas a 390 y 1920 px, 48 opciones etiquetadas por tema, prueba por teclado 1 acierto y 11 blancos en cada test con reinicio y retorno del foco.",
+            "26/12/2026 · JCCM Informática C1 T11 (específico 1). Epígrafe cotejado en el PDF individualizado de la JCCM, página 2. Datos, información, sistemas, componentes, funciones y calidad. Ficha, 12 preguntas, 48 alternativas explicadas y supuesto de espera media ponderada con rúbrica. PASS en DOM simulado de 91 repartos de notas y reinicio, selector del visor, anclas y cálculos.",
+            "26/12/2026 · JCCM Informática C1 T13 (específico 3). Periféricos y conectividad, impresión, almacenamiento, visualización y digitalización. PDF oficial p. 2. Integrada entrega #8094773180 con enlaces HP, IBM y Epson revisados y tres focos adicionales. Ficha, 12 preguntas, 48 alternativas explicadas y supuesto de 20 minutos. PASS de 91 combinaciones y reinicio en DOM simulado, selector, anclas y volúmenes de 1728 y 6912 MB. DOT verificó T11 y candidato T13 a 390 y 1280 px."
           ],
           "remainingSubsteps": [
             "T03: comprobar los textos nuevos tras publicación y terminar el cotejo exhaustivo de los apartados del programa (79 preguntas existentes, no 60). No repetir la prueba funcional si la lógica no cambia.",
@@ -531,7 +536,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Verificar tras publicación ordinaria T12 y T15 (específicos 2 y 5) desde índice y visor, corrección, teclado y móvil en Pages. Mantener el cruce por incisos de Dot con TIC Toledo, sin duplicar bancos ni acreditar cobertura total. Fondo activo (no suspender): aprovechar primero incisos comunes de TIC Toledo y legislación municipal; un bloque específico completo cuando no desplace prioridad inmediata. Objetivo de preparación interna septiembre 2027; previsión institucional último trimestre 2027, aún no fecha oficial. No generar nuevas microfichas aisladas ni repetir guía T1/T2; aumentar intensidad según calendario oficial y finalización de las municipales.",
+          "nextAction": "Verificar tras publicación ordinaria T11 y T13 desde índice y visor, corrección, tablas móviles y teclado. Mantener el cruce por incisos de Dot con TIC Toledo, sin duplicar bancos ni acreditar cobertura total. Fondo activo (no suspender): aprovechar primero incisos comunes de TIC Toledo y legislación municipal; un bloque específico completo cuando no desplace prioridad inmediata. Objetivo de preparación interna septiembre 2027; previsión institucional último trimestre 2027, aún no fecha oficial. No generar nuevas microfichas aisladas ni repetir guía T1/T2; aumentar intensidad según calendario oficial y finalización de las municipales.",
           "priority": "ALTA"
         },
         {
@@ -992,7 +997,7 @@
         {
           "id": "STUDY-TOLEDO-TIC-C1-01",
           "title": "Preparar Técnico/a Especialista TIC C1 Ayuntamiento de Toledo (2 plazas)",
-          "state": "EN_CURSO",
+          "state": "HECHO",
           "priority": "ALTA",
           "acceptance": "40 epígrafes del Anexo I cotejados con fuentes primarias; manuales, preguntas verificadas, simulacros 40+5/60 min A−E/3 y supuestos escritos 120 min con rúbrica, accesibles y probados en publicación; conservar fecha oficial pendiente y reutilización JCCM sin duplicar.",
           "evidencePaths": [
@@ -1097,7 +1102,9 @@
             "https://www.toledo.es/wp-content/uploads/2026/08/reglamento-organico-del-pleno.pdf",
             "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700",
             "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-27039",
-            "https://www.boe.es/ccaa/docm/2026/236/q42191-42240.pdf#page=39"
+            "https://www.boe.es/ccaa/docm/2026/236/q42191-42240.pdf#page=39",
+            "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/51947190719",
+            "https://github.com/Ivannunezrodriguez/opoweb-v2/commit/78e35ebfb537cfc39cfc88998bc91f2b65da6003"
           ],
           "completedSubsteps": [
             "21/12/2026: extracción del PDF oficial BOP 235, anuncio 5689, CSV 2026.00005689: 40 temas (8 generales/32 específicos). Apertura BOE 19/12, plazo de 20 hábiles; fecha final calculada no oficial.",
@@ -1131,9 +1138,9 @@
             "26/12/2026 · Conciliación #8088262467 T06–08: DOT cotejó los tres epígrafes del BOP 235, 36 preguntas, 144 alternativas, 108 distractores y 24 tarjetas, 44 aserciones y navegador candidato. T07–08 conformes sin modificar archivos. T06: bases y hashes del delta DOT idénticos; relectura independiente de RDL 42/2026 arts. 48–49/DT y convalidación, Ley 4/2026 DF11 y Ley 10/2026 CLM art.17 en DOCM original. Integrada ficha exacta y mejorado manual candidato con dos tablas, tres Foco Examen, distinción cómputo nacimiento/adopción, régimen transitorio, reingreso sin reserva y redacción posterior del art.49.1.e. PASS estático: 8 tarjetas, 12 preguntas sin modificar, 20=6+11+3/34=6+22+6, tablas 12 filas correctas y fechas. La QA de DOT corresponde al candidato anterior a la ampliación exclusivamente del manual; falta revisión de render final y publicación. Acumulado 38/40 con cotejo documentado: 35 conformes en publicación anterior y T03/T06/T09 privados pendientes, T04–05 reservados. No implica cierre integral.",
             "26/12/2026 · TIC Toledo. Cotejo acumulado de 40/40 epígrafes según entregas por bloques, 480 claves y 320 tarjetas. Publicación aa0d9d79 verificada en T03, T06 y T09 a 390 y 2560 px, 36 preguntas visibles y supuesto T09 por teclado. T04–05 integrados en privado tras cotejo con BOE. T04 precisa doble silencio e interrupción. T05 corrige representación, plazos y art. 96.7 con tabla de aplicación. Claves y opciones intactas. DOT probó candidatos previos al refuerzo editorial de ambos manuales.",
             "26/12/2026 · Comprobación de 35 archivos idénticos entre main privado y site (32 supuestos T09–40, índice TIC, motor del simulacro y practice.html). Ampliación de pruebas: enlaces, tiempos, baremos, soluciones plegadas y estilos de impresión de los 32 supuestos. Media del T17, 80 simulacros y 861 distribuciones de titulares por 4 escenarios de reservas (3.444 casos) correctos. Detectados en copia aislada tres fallos inducidos de enlace, solución abierta y penalización.",
-            "26/12/2026 · DOT #8092450762. Sobre copia aislada con los seis recursos finales de T04–05 y 40 bancos, Chromium 390 y 1280 px, 16 tarjetas y 24 preguntas. Tres intentos sintéticos de simulacro con reservas separadas y notas 5, 0 y 4,75. Aún pendiente verificar la versión desplegada."
-          ],
-          "nextAction": "Verificar tras publicación ordinaria T04–05 (manuales finales, tabla móvil, ficha y banco T05) y conciliar pruebas de simulacros y supuestos con los criterios de aceptación. Mantener fecha oficial pendiente."
+            "26/12/2026 · DOT #8092450762. Sobre copia aislada con los seis recursos finales de T04–05 y 40 bancos, Chromium 390 y 1280 px, 16 tarjetas y 24 preguntas. Tres intentos sintéticos de simulacro con reservas separadas y notas 5, 0 y 4,75. Aún pendiente verificar la versión desplegada.",
+            "26/12/2026 · Cierre de preparación TIC Toledo C1. 40 epígrafes cotejados, 480 preguntas y 320 tarjetas. Publicación 874 desde 95f1ce0c, Pages 78e35ebf. Comprobados en la web los dos temas finales, 24 preguntas con 96 opciones, doble silencio y tabla de tramitación simplificada. Selector integral y parcial de 40+5 en 60 minutos, ensayo con bancos finales en copia aislada y 80 simulacros automáticos con penalización y reservas. Ejercicio escrito T17 de 120 minutos en Pages, dos rúbricas por teclado con media 0, 0,5, 1, 0,5 y 0 sobre 20. Fecha oficial pendiente. Se conserva la reutilización por incisos en JCCM."
+          ]
         }
       ]
     },
@@ -11594,6 +11601,63 @@
         "content/jccm-2026/informatica-c1-organizacion-datos.html"
       ],
       "limit": "TIC T04–05 y JCCM T12/T15 en copias de prueba. Verificar tras publicación en Pages. Quedan comprobaciones de contraste manual en móvil."
+    },
+    {
+      "id": "LOG-20261226-TIC-CIERRE-JCCM-PAGES-874",
+      "at": "2026-12-26",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01",
+        "JCCM-2026-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "26/12/2026 · Cierre de preparación TIC Toledo C1. 40 epígrafes cotejados, 480 preguntas y 320 tarjetas. Publicación 874 desde 95f1ce0c, Pages 78e35ebf. Comprobados en la web los dos temas finales, 24 preguntas con 96 opciones, doble silencio y tabla de tramitación simplificada. Selector integral y parcial de 40+5 en 60 minutos, ensayo con bancos finales en copia aislada y 80 simulacros automáticos con penalización y reservas. Ejercicio escrito T17 de 120 minutos en Pages, dos rúbricas por teclado con media 0, 0,5, 1, 0,5 y 0 sobre 20. Fecha oficial pendiente. Se conserva la reutilización por incisos en JCCM.",
+      "evidence": [
+        "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/51947190719",
+        "https://github.com/Ivannunezrodriguez/opoweb-v2/commit/78e35ebfb537cfc39cfc88998bc91f2b65da6003",
+        "content/toledo-especialista-tic-c1/tema-04/manual.md",
+        "content/toledo-especialista-tic-c1/tema-04/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-04/preguntas.json",
+        "content/toledo-especialista-tic-c1/tema-05/manual.md",
+        "content/toledo-especialista-tic-c1/tema-05/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-05/preguntas.json",
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/informatica-c1-arquitectura.html",
+        "content/jccm-2026/informatica-c1-organizacion-datos.html"
+      ],
+      "limit": "Cierre editorial de TIC Toledo. No supone convocatoria de examen con fecha ni certificación de accesibilidad. Las pruebas TIC de corrección completa se realizaron aisladas para no modificar estadísticas reales. JCCM sigue en curso."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T11-FUNDAMENTOS",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T11 (específico 1). Epígrafe cotejado en el PDF individualizado de la JCCM, página 2. Datos, información, sistemas, componentes, funciones y calidad. Ficha, 12 preguntas, 48 alternativas explicadas y supuesto de espera media ponderada con rúbrica. PASS en DOM simulado de 91 repartos de notas y reinicio, selector del visor, anclas y cálculos.",
+      "evidence": [
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/informatica-c1-fundamentos.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Pendiente de publicación y prueba en navegador. No modifica la cobertura acreditada ni el progreso individual."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T13-PERIFERICOS",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T13 (específico 3). Periféricos y conectividad, impresión, almacenamiento, visualización y digitalización. PDF oficial p. 2. Integrada entrega #8094773180 con enlaces HP, IBM y Epson revisados y tres focos adicionales. Ficha, 12 preguntas, 48 alternativas explicadas y supuesto de 20 minutos. PASS de 91 combinaciones y reinicio en DOM simulado, selector, anclas y volúmenes de 1728 y 6912 MB. DOT verificó T11 y candidato T13 a 390 y 1280 px.",
+      "evidence": [
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/informatica-c1-perifericos.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Pendiente de publicación y prueba en Pages de las versiones finales T11 y T13. No modifica la cobertura acreditada ni el progreso individual."
     }
   ],
   "decisions": [
@@ -11866,15 +11930,14 @@
     }
   ],
   "executionBoard": {
-    "date": "2026-12-21",
+    "date": "2026-12-26",
     "description": "Vista de ejecución vigente: los HECHO se conservan como histórico y las tareas fuera del alcance activo en APARCADA, con su estado histórico sin falsear cierres. Cada tarea abierta pertenece a una sola cola. Informar trabajo ejecutable, dependencias, vigilancia y cancelaciones por separado. Prioridades ajustadas a horizonte oficial y cierre por bloque el 21/12/2026.",
     "lanes": [
       {
         "id": "AHORA",
         "title": "Trabajo activo y vigilancia prioritaria",
-        "description": "Trabajo editorial por cierres: TIC Toledo C1 primero; Casarrubios y defectos funcionales de convocatorias municipales activas después, La Puebla ante laguna o novedad oficial. Radar y seguimiento oportuno no se demoran. JCCM comparte tronco y conserva vigilancia de plazos; su elaboración específica pasa a DESPUES como fondo activo, no suspensión.",
+        "description": "Mantener Radar y vigilancia de plazos. Revisar La Puebla ante lagunas o novedades oficiales. TIC Toledo y Casarrubios pasan a mantenimiento ante cambios de bases, fecha o incidencias. Continuar con los bloques específicos pendientes de JCCM según calendario.",
         "taskIds": [
-          "STUDY-TOLEDO-TIC-C1-01",
           "STUDY-RECAP-01",
           "RAD-07",
           "RAD-12",
@@ -11919,6 +11982,10 @@
       }
     ],
     "recentClosures": [
+      {
+        "id": "STUDY-TOLEDO-TIC-C1-01",
+        "scope": "26/12/2026 · Cierre de preparación TIC Toledo C1. 40 epígrafes cotejados, 480 preguntas y 320 tarjetas. Publicación 874 desde 95f1ce0c, Pages 78e35ebf. Comprobados en la web los dos temas finales, 24 preguntas con 96 opciones, doble silencio y tabla de tramitación simplificada. Selector integral y parcial de 40+5 en 60 minutos, ensayo con bancos finales en copia aislada y 80 simulacros automáticos con penalización y reservas. Ejercicio escrito T17 de 120 minutos en Pages, dos rúbricas por teclado con media 0, 0,5, 1, 0,5 y 0 sobre 20. Fecha oficial pendiente. Se conserva la reutilización por incisos en JCCM."
+      },
       {
         "id": "STUDY-CASARRUBIOS-C2-01",
         "scope": "Preparación inicial de Casarrubios publicada en Pages b086c88a desde c028b59f. Ficha BOP 232 y BOE-A-2026-27063, programa y mapa de 41 temas, 43 casos en siete manuales y tres prácticas de 50, 50 y 20 preguntas. Paridad HTTPS de 15 archivos frente a main y repetición local de corrección, blanco, vencimiento y reinicio. Dot documentó navegación y corrección en escritorio directo y móvil emulado con los archivos publicados. Cierre del hito de estudio inicial. El móvil fue emulado, no físico. No implica acreditar todo el temario ni el formato definitivo del tercer ejercicio. Continúa la vigilancia de admisión, rectificaciones y plazo calculado al 26/01/2027."
@@ -12035,5 +12102,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-26T12:21:09.000Z"
+  "updatedAtUtc": "2026-12-26T14:04:27.000Z"
 }
