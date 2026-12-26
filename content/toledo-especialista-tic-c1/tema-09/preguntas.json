@@ -186,18 +186,18 @@
       "enunciado": "¿Cuándo debe realizarse una evaluación de impacto de protección de datos según art. 35?",
       "opciones": [
         "Solo después de recibir una sanción",
-        "Antes de un tratamiento susceptible de entrañar alto riesgo para derechos y libertades",
+        "Antes de iniciar un tratamiento cuando sea probable que entrañe un alto riesgo para los derechos y libertades de las personas físicas",
         "Únicamente si el proveedor lo pide",
         "Siempre después de la publicación de datos"
       ],
       "correcta": 1,
-      "justificacion": "RGPD 35 exige evaluación previa a tratamiento probable de alto riesgo; si riesgo residual alto, consulta previa 36.",
+      "justificacion": "El art. 35 RGPD exige evaluar antes de tratar si es probable un alto riesgo. Si hay DPD, el responsable recaba su asesoramiento. Si persiste un alto riesgo sin mitigar, procede consulta previa a la autoridad (art. 36).",
       "trampa": "Evaluación de impacto no equivale a análisis técnico de seguridad solamente.",
       "referencia": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
       "explicacionesOpciones": [
         "Una sanción no es el desencadenante necesario.",
         null,
-        "La obligación corresponde al responsable.",
+        "La petición del proveedor no determina el umbral. El responsable valora la naturaleza, el alcance, el contexto y los fines del tratamiento.",
         "Debe realizarse antes del tratamiento."
       ]
     },
@@ -211,11 +211,11 @@
         "Un mes desde la primera reclamación"
       ],
       "correcta": 2,
-      "justificacion": "RGPD 33 y AEPD: plazo desde constancia; si se supera, motivar retraso. El encargado avisa al responsable sin demora.",
+      "justificacion": "El responsable notifica sin dilación indebida y, de ser posible, a más tardar en 72 horas desde que tiene constancia. Si supera ese plazo, debe motivarlo. El encargado avisa al responsable sin dilación indebida (art. 33 RGPD).",
       "trampa": "No esperar a finalizar la investigación, se puede informar por fases.",
       "referencia": "https://www.aepd.es/derechos-y-deberes/cumple-tus-deberes/medidas-de-cumplimiento/brechas-de-datos-personales-notificacion",
       "explicacionesOpciones": [
-        "Siete días podría superar la obligación.",
+        "La constancia de la brecha inicia el cómputo. Si faltan datos se pueden aportar por fases sin dilación indebida, sin esperar al cierre de la investigación.",
         "Se cuenta desde constancia, no necesariamente ocurrencia.",
         null,
         "No depende de reclamación individual."
@@ -231,7 +231,7 @@
         "Sin dilación indebida cuando sea probable alto riesgo, salvo excepciones del art. 34.3"
       ],
       "correcta": 3,
-      "justificacion": "El art. 34 contempla comunicación por alto riesgo y excepciones como protección que vuelve datos ininteligibles.",
+      "justificacion": "El art. 34.3 contempla protección eficaz de los datos afectados, medidas posteriores que eliminen la probabilidad del alto riesgo o esfuerzo desproporcionado. En este último caso debe informarse por comunicación pública o medida semejante igualmente efectiva.",
       "trampa": "El umbral de comunicación a afectados es distinto al de notificación de autoridad.",
       "referencia": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
       "explicacionesOpciones": [

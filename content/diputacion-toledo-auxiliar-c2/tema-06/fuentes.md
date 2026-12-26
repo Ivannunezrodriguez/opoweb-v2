@@ -1,5 +1,13 @@
 # Tema 6 — Fuentes oficiales y límites de verificación
 
+## Permisos del personal funcionario — cotejo **26/12/2026**
+
+- [RDL 42/2026, art. 2 y DT única](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700): nueva redacción de los arts. 48 y 49 TREBEP desde el **26/11/2026**, con régimen transitorio de semanas adicionales.
+- [Convalidación por el Congreso de los Diputados de **22/12/2026**, BOE **24/12/2026**](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-27039).
+- [Ley 4/2026, DF undécima](https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528): precedente de octubre, contrastado con redacción posterior del RDL 42/2026.
+
+La revisión distingue el texto publicado del Acuerdo provincial de 2023 y la regla básica estatal posterior. Se actualizan exclusivamente los permisos del manual y ocho ítems documentales (DT-C2-T06-013–020). No acredita la consolidación íntegra del Acuerdo ni la cadena estatutaria del OAPGT; el banco permanece no evaluable.
+
 ## Acuerdo Regulador
 
 - [Portal de transparencia de la Diputación de Toledo](https://transparencia.diputoledo.es/p/2221-convenios-colectivos-y-acuerdos-laborales-vigentes): acuerdo original publicado el **28/12/2023** y modificaciones de **14/01/2025**, **16/01/2026** y **20/02/2026**.
