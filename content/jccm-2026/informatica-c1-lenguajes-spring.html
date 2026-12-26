@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lenguajes y Spring · T21 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 21 · Parte específica 11 · Repaso de 26/12/2026</p>
+<h1>Lenguajes de programación y Spring</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_1.pdf#page=2">Programa individualizado oficial</a> · Lenguajes de programación: Java, .NET, Python y PL/SQL. Principales frameworks: Spring Boot y Spring Cloud.</p>
+<p>Una oficina gestiona expedientes con una aplicación Java, importa lotes mediante Python y consulta una base Oracle. Otra unidad utiliza C#. Para seguir el recorrido de una solicitud, identifica qué código se escribe, qué lo ejecuta y qué parte resuelve cada herramienta.</p>
+<h2 id="java">1. Java y .NET</h2>
+<div class="table-wrap" role="region" aria-label="Comparación entre Java y .NET" tabindex="0"><table><thead><tr><th scope="col">Concepto</th><th scope="col">Java</th><th scope="col">.NET</th></tr></thead><tbody>
+<tr><td>Lenguaje</td><td>Java</td><td>C#, F# o Visual Basic, entre otros</td></tr>
+<tr><td>Compilación habitual</td><td>javac transforma el fuente .java en archivos .class con bytecode.</td><td>El compilador del lenguaje genera CIL y metadatos en un ensamblado.</td></tr>
+<tr><td>Ejecución</td><td>La máquina virtual Java (JVM) carga y ejecuta el bytecode.</td><td>El entorno de ejecución común (CLR) gestiona el código administrado.</td></tr>
+<tr><td>Memoria</td><td>El recolector recupera espacio de objetos inalcanzables.</td><td>También existe recolección automática. Para recursos como archivos se utiliza, por ejemplo, using en C#.</td></tr>
+</tbody></table></div>
+<p>El JDK incluye herramientas de desarrollo como <code>javac</code>. La JVM puede interpretar instrucciones y compilar código a instrucciones nativas durante la ejecución (JIT). En .NET, JIT también puede traducir el código intermedio al ejecutarlo. La compilación anticipada (AOT) genera código nativo antes de la ejecución.</p>
+<p>Java y C# tienen tipado estático. Una variable declarada con <code>var</code> en un contexto de inferencia local mantiene un tipo determinado en compilación. En Java, los tipos primitivos como <code>int</code> contienen valores y las variables de tipo objeto contienen referencias. En C#, distingue los tipos por valor, como <code>int</code> y los <code>struct</code>, de los tipos por referencia, como las clases.</p>
+<pre><code>String a = new String("TO");
+String b = new String("TO");
+System.out.println(a == b);      // false
+System.out.println(a.equals(b)); // true</code></pre>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> En Java, <code>==</code> entre estas referencias compara identidad. <code>String.equals</code> compara contenido. La implementación heredada de <code>Object.equals</code> compara identidad si la clase no redefine el método.</aside>
+<h2 id="python">2. Python y las colecciones</h2>
+<p>Python tiene tipado dinámico. Un nombre puede vincularse a objetos de tipos distintos. Las sangrías delimitan bloques. <code>def</code> define funciones y <code>return</code> devuelve un resultado. Sin un retorno explícito, una función ordinaria que termina normalmente devuelve <code>None</code>.</p>
+<ul><li><code>list</code> conserva orden, admite repetidos y permite cambios.</li><li><code>tuple</code> fija las referencias de sus posiciones. Un objeto mutable contenido en ella sí puede cambiar.</li><li><code>set</code> agrupa elementos distintos y no garantiza orden de inserción.</li><li><code>dict</code> asocia claves únicas a valores. Una asignación a una clave existente sustituye el valor.</li></ul>
+<pre><code>oficinas = ["A", "B", "A"]
+total = {}
+for sede in oficinas:
+    total[sede] = total.get(sede, 0) + 1
+# total contiene {"A": 2, "B": 1}</code></pre>
+<p>En <code>range(1, 4)</code> se recorren 1, 2 y 3. En <code>copia = oficinas</code> ambos nombres apuntan a la misma lista. <code>oficinas.copy()</code> crea una lista nueva con los mismos elementos, sin copiar recursivamente su contenido.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Convertir la lista en conjunto permite contar oficinas distintas, pero pierde la frecuencia de cada una. Para conservarla, utiliza un diccionario.</aside>
+<p><a href="../../index.html#toledo-especialista-tic-c1-2026/tema-24">Repasar en TIC Toledo T24</a> las anotaciones de tipos y la captura de errores de conversión.</p>
+<h2 id="plsql">3. PL/SQL en Oracle</h2>
+<p>SQL expresa qué datos se necesitan. PL/SQL añade variables, decisiones, bucles y tratamiento de excepciones. En un bloque anónimo, <code>DECLARE</code> y <code>EXCEPTION</code> son opcionales. La parte ejecutable empieza con <code>BEGIN</code> y el bloque termina con <code>END;</code>.</p>
+<pre><code>DECLARE
+  v_total NUMBER;
+BEGIN
+  SELECT COUNT(*) INTO v_total
+  FROM expedientes
+  WHERE estado = 'PENDIENTE';
+  DBMS_OUTPUT.PUT_LINE(v_total);
+END;</code></pre>
+<p><code>%TYPE</code> permite declarar una variable con el tipo de una columna. <code>%ROWTYPE</code> proporciona un registro con los campos de una fila. Una función declara un tipo de retorno. Un procedimiento puede comunicar resultados mediante parámetros <code>OUT</code>. Un paquete agrupa elementos relacionados, con una especificación pública y, cuando procede, un cuerpo de implementación.</p>
+<div class="table-wrap" role="region" aria-label="Resultados de consultas PL/SQL" tabindex="0"><table><thead><tr><th scope="col">Consulta</th><th scope="col">Resultado</th></tr></thead><tbody>
+<tr><td>SELECT INTO escalar sin filas</td><td>Excepción NO_DATA_FOUND.</td></tr>
+<tr><td>SELECT INTO escalar con una fila</td><td>Asigna los valores, aunque uno sea NULL.</td></tr>
+<tr><td>SELECT INTO escalar con varias filas</td><td>Excepción TOO_MANY_ROWS.</td></tr>
+<tr><td>COUNT(*) del ejemplo, sin coincidencias</td><td>Una fila cuyo valor es cero.</td></tr></tbody></table></div>
+<p>Si esperas varias filas, un bucle <code>FOR</code> de cursor puede recorrerlas. <code>COMMIT</code> confirma la transacción y <code>ROLLBACK</code> revierte cambios pendientes. El cierre del bloque con <code>END;</code> no equivale por sí mismo a confirmar la transacción.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> El ejemplo cuenta todas las filas que cumplen la condición sin agrupar. Si añades <code>GROUP BY</code> y no hay grupos, la consulta sí puede devolver cero filas.</aside>
+<h2 id="spring">4. Spring Boot y Spring Cloud</h2>
+<p>Spring administra objetos denominados <em>beans</em>. Mediante la inyección de dependencias, un servicio puede recibir su repositorio en el constructor. Spring Boot facilita arrancar una aplicación Spring con dependencias agrupadas en <em>starters</em> y configuración automática condicionada por las bibliotecas, propiedades y componentes presentes.</p>
+<p><code>@SpringBootApplication</code> reúne la configuración de la aplicación, la activación de la autoconfiguración y la exploración de componentes. Por defecto, la exploración parte del paquete de la clase anotada. Colocarla en el paquete raíz de la aplicación facilita localizar componentes en los subpaquetes.</p>
+<ul><li><strong>Spring Cloud Config.</strong> Proporciona configuración externa centralizada para aplicaciones en varios entornos.</li><li><strong>Descubrimiento de servicios.</strong> Permite localizar instancias mediante identificadores lógicos.</li><li><strong>Gateway.</strong> Encauza peticiones hacia servicios según reglas de enrutamiento.</li><li><strong>Circuit breaker.</strong> Cuando se abre el circuito, se evitan temporalmente llamadas al servicio que falla. En estado semiabierto se permiten pruebas limitadas de recuperación.</li></ul>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Un reintento vuelve a llamar. Un circuito abierto corta llamadas. Una aplicación Spring Boot puede funcionar sola o usar componentes de Spring Cloud.</aside>
+<p><a href="informatica-c1-arquitectura-cloud.html">Conectar con el T20 de arquitectura y microservicios</a>.</p>
+<h2 id="ficha">Ficha rápida</h2><ul><li>Java → javac → bytecode → JVM.</li><li>C# → CIL y metadatos → CLR en la ruta administrada habitual.</li><li>Python → lista para secuencias, conjunto para elementos distintos, diccionario para recuentos por clave.</li><li>PL/SQL → distinguir cero filas de una fila con cero o NULL.</li><li>Boot → arranque y autoconfiguración. Cloud → patrones distribuidos.</li></ul>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S11-001" data-key="1"><legend>1. En la ruta habitual de Java, ¿qué produce javac al compilar una clase sencilla?</legend>
+<label><input type="radio" name="JCCM-INF-S11-001" value="0"> A. Un ensamblado con CIL</label>
+<label><input type="radio" name="JCCM-INF-S11-001" value="1"> B. Un archivo .class con bytecode</label>
+<label><input type="radio" name="JCCM-INF-S11-001" value="2"> C. Una instancia de la JVM</label>
+<label><input type="radio" name="JCCM-INF-S11-001" value="3"> D. Una tabla de Oracle</label><button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Corresponde al entorno .NET.</li><li>La máquina virtual puede cargar la clase compilada.</li><li>La máquina virtual ejecuta el programa.</li><li>Compilar Java no crea una tabla.</li></ol><a href="#java">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S11-002" data-key="3"><legend>2. En Java, x e y son dos objetos String distintos creados mediante new con el mismo texto. ¿Qué devuelven x == y y x.equals(y), respectivamente?</legend>
+<label><input type="radio" name="JCCM-INF-S11-002" value="0"> A. true y false</label>
+<label><input type="radio" name="JCCM-INF-S11-002" value="1"> B. true y true</label>
+<label><input type="radio" name="JCCM-INF-S11-002" value="2"> C. false y false</label>
+<label><input type="radio" name="JCCM-INF-S11-002" value="3"> D. false y true</label><button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>El primer operador no compara el contenido textual.</li><li>Crear objetos distintos impide que compartan identidad.</li><li>String redefine equals para comparar caracteres.</li><li>Las referencias son distintas y el contenido coincide.</li></ol><a href="#java">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S11-003" data-key="0"><legend>3. ¿Qué relación existe entre C#, .NET y CLR?</legend>
+<label><input type="radio" name="JCCM-INF-S11-003" value="0"> A. Lenguaje, plataforma y entorno de ejecución, respectivamente</label>
+<label><input type="radio" name="JCCM-INF-S11-003" value="1"> B. Tres compiladores sucesivos</label>
+<label><input type="radio" name="JCCM-INF-S11-003" value="2"> C. .NET es el lenguaje y C# el entorno</label>
+<label><input type="radio" name="JCCM-INF-S11-003" value="3"> D. CLR es una biblioteca de componentes gráficos</label><button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Son tres niveles distintos del desarrollo administrado.</li><li>CLR proporciona servicios de ejecución.</li><li>C# es el lenguaje de la pareja.</li><li>Sus responsabilidades incluyen ejecución y gestión de memoria.</li></ol><a href="#java">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S11-004" data-key="2"><legend>4. En .NET, ¿qué operación caracteriza a la compilación JIT del código administrado?</legend>
+<label><input type="radio" name="JCCM-INF-S11-004" value="0"> A. Generar metadatos al escribir un comentario</label>
+<label><input type="radio" name="JCCM-INF-S11-004" value="1"> B. Convertir SQL en un archivo de clase</label>
+<label><input type="radio" name="JCCM-INF-S11-004" value="2"> C. Traducir código intermedio a código nativo durante la ejecución</label>
+<label><input type="radio" name="JCCM-INF-S11-004" value="3"> D. Eliminar los objetos que ya no son alcanzables</label><button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Un comentario no activa la compilación JIT.</li><li>Mezcla la consulta con un artefacto Java.</li><li>Se genera código para la arquitectura de destino cuando se necesita.</li><li>Es trabajo del recolector de memoria.</li></ol><a href="#java">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S11-005" data-key="0"><legend>5. En Python se ejecuta a = [1], después b = a y finalmente b.append(2). ¿Qué contiene a?</legend>
+<label><input type="radio" name="JCCM-INF-S11-005" value="0"> A. [1, 2]</label>
+<label><input type="radio" name="JCCM-INF-S11-005" value="1"> B. [1]</label>
+<label><input type="radio" name="JCCM-INF-S11-005" value="2"> C. None</label>
+<label><input type="radio" name="JCCM-INF-S11-005" value="3"> D. [2]</label><button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Ambos nombres apuntan a la misma lista.</li><li>Esto sucedería al modificar una copia independiente de la lista exterior.</li><li>append devuelve None, pero aquí no se asigna su retorno a la variable a.</li><li>append añade un elemento sin borrar el anterior.</li></ol><a href="#python">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S11-006" data-key="2"><legend>6. Con un diccionario vacío d, se ejecuta d[k] = d.get(k, 0) + 1 para cada k de la secuencia A, B, A, A. ¿Cuánto valen len(d) y d["A"]?</legend>
+<label><input type="radio" name="JCCM-INF-S11-006" value="0"> A. 4 y 3</label>
+<label><input type="radio" name="JCCM-INF-S11-006" value="1"> B. 2 y 1</label>
+<label><input type="radio" name="JCCM-INF-S11-006" value="2"> C. 2 y 3</label>
+<label><input type="radio" name="JCCM-INF-S11-006" value="3"> D. 3 y 2</label><button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Hay cuatro entradas procesadas, pero solo dos claves.</li><li>El valor previo se recupera con get en lugar de reiniciarlo.</li><li>El diccionario tiene dos claves y A aparece tres veces.</li><li>Intercambia la frecuencia de A con el total de claves.</li></ol><a href="#python">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S11-007" data-key="3"><legend>7. Un SELECT estado INTO v_estado encuentra una fila cuyo estado es NULL. ¿Qué sucede si la variable admite nulos?</legend>
+<label><input type="radio" name="JCCM-INF-S11-007" value="0"> A. Se lanza NO_DATA_FOUND</label>
+<label><input type="radio" name="JCCM-INF-S11-007" value="1"> B. Se lanza TOO_MANY_ROWS</label>
+<label><input type="radio" name="JCCM-INF-S11-007" value="2"> C. Se guarda automáticamente el número cero</label>
+<label><input type="radio" name="JCCM-INF-S11-007" value="3"> D. Se asigna NULL</label><button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Se ha recuperado una fila.</li><li>La consulta no ha superado una fila.</li><li>No se ha aplicado ninguna sustitución del nulo.</li><li>La existencia de la fila y el valor de su columna son cuestiones diferentes.</li></ol><a href="#plsql">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S11-008" data-key="1"><legend>8. En PL/SQL se ejecuta SELECT COUNT(*) INTO n FROM citas WHERE id = 7 sin filas coincidentes. ¿Qué ocurre?</legend>
+<label><input type="radio" name="JCCM-INF-S11-008" value="0"> A. Se lanza NO_DATA_FOUND</label>
+<label><input type="radio" name="JCCM-INF-S11-008" value="1"> B. n recibe 0</label>
+<label><input type="radio" name="JCCM-INF-S11-008" value="2"> C. n recibe NULL</label>
+<label><input type="radio" name="JCCM-INF-S11-008" value="3"> D. Se lanza TOO_MANY_ROWS</label><button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>La agregación sin grupos devuelve una fila.</li><li>El recuento de las filas que cumplen el filtro es cero.</li><li>COUNT devuelve un número incluso para el conjunto vacío.</li><li>El recuento global produce un único resultado.</li></ol><a href="#plsql">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S11-009" data-key="3"><legend>9. Para una sola variable que debe seguir el tipo de la columna expedientes.codigo, ¿qué declaración es adecuada en PL/SQL?</legend>
+<label><input type="radio" name="JCCM-INF-S11-009" value="0"> A. v expedientes%ROWTYPE;</label>
+<label><input type="radio" name="JCCM-INF-S11-009" value="1"> B. v NUMBER;</label>
+<label><input type="radio" name="JCCM-INF-S11-009" value="2"> C. v expedientes.codigo%ROWTYPE;</label>
+<label><input type="radio" name="JCCM-INF-S11-009" value="3"> D. v expedientes.codigo%TYPE;</label><button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Declara un registro de la fila completa.</li><li>Fija un tipo concreto y no expresa la dependencia de la columna.</li><li>Una columna escalar no describe la fila que necesita ROWTYPE.</li><li>La variable toma el tipo de la columna indicada.</li></ol><a href="#plsql">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S11-010" data-key="0"><legend>10. ¿Qué activa normalmente @SpringBootApplication además de identificar la configuración de la aplicación?</legend>
+<label><input type="radio" name="JCCM-INF-S11-010" value="0"> A. Autoconfiguración y exploración de componentes</label>
+<label><input type="radio" name="JCCM-INF-S11-010" value="1"> B. Un servidor centralizado de configuración para toda la red</label>
+<label><input type="radio" name="JCCM-INF-S11-010" value="2"> C. La publicación automática en un registro externo</label>
+<label><input type="radio" name="JCCM-INF-S11-010" value="3"> D. La creación de una tabla por cada clase</label><button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Las dos forman parte de la anotación compuesta.</li><li>Esa función requiere componentes y configuración adicionales.</li><li>No se deduce que exista un registro configurado.</li><li>La persistencia depende de otros componentes y ajustes.</li></ol><a href="#spring">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S11-011" data-key="1"><legend>11. Tres aplicaciones necesitan leer sus propiedades desde una fuente central por entorno. ¿Qué componente encaja mejor?</legend>
+<label><input type="radio" name="JCCM-INF-S11-011" value="0"> A. Spring Cloud Gateway</label>
+<label><input type="radio" name="JCCM-INF-S11-011" value="1"> B. Spring Cloud Config</label>
+<label><input type="radio" name="JCCM-INF-S11-011" value="2"> C. Recolector de memoria</label>
+<label><input type="radio" name="JCCM-INF-S11-011" value="3"> D. Cursor de PL/SQL</label><button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Se ocupa del enrutamiento de solicitudes.</li><li>Permite distribuir configuración externa a varias aplicaciones.</li><li>Recupera memoria durante la ejecución.</li><li>Recorre resultados de consultas.</li></ol><a href="#spring">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S11-012" data-key="2"><legend>12. Un servicio externo falla repetidamente. Se quiere suspender el envío de llamadas y después admitir unas pocas de prueba. ¿Qué patrón responde a este objetivo?</legend>
+<label><input type="radio" name="JCCM-INF-S11-012" value="0"> A. Reintento inmediato</label>
+<label><input type="radio" name="JCCM-INF-S11-012" value="1"> B. Descubrimiento de servicios</label>
+<label><input type="radio" name="JCCM-INF-S11-012" value="2"> C. Circuit breaker</label>
+<label><input type="radio" name="JCCM-INF-S11-012" value="3"> D. Inyección por constructor</label><button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Genera nuevas llamadas al producirse un error.</li><li>Localiza instancias mediante un nombre lógico.</li><li>Los estados abierto y semiabierto permiten cortar y probar la recuperación.</li><li>Determina cómo recibe un objeto sus dependencias.</li></ol><a href="#spring">Repasar este apartado</a></details></fieldset></section>
+<div class="controls"><button id="corregir" hidden type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" aria-live="polite" tabindex="-1"></p>
+<h2 id="caso">Supuesto · Incidencias en la importación de expedientes</h2>
+<p><strong>20 minutos · 4 puntos de práctica.</strong> El fichero trae seis códigos de expediente en este orden: 08, 12, 08, 23, 12, 08. Cada código debe conservarse como texto. La base permite varias actuaciones por expediente. Un servicio Java recibe el lote y una aplicación C# consulta el resumen.</p>
+<ol><li>Con el algoritmo Python del apartado 2, calcula las frecuencias y las apariciones sobrantes si se quiere enviar una sola entrada por código.</li><li>Para el código 08 hay cuatro actuaciones. ¿Qué pasa al seleccionar sus cuatro identificadores con un SELECT INTO escalar? Propón cómo obtener solo el número de actuaciones y cómo recorrer sus detalles.</li><li>El servicio compara dos objetos String distintos que contienen «08» mediante ==. Diagnostica el resultado y propón una comparación de contenido. Identifica el entorno habitual de ejecución de Java y el de C#.</li><li>Hay que compartir propiedades entre entornos y evitar llamadas continuas a un proveedor caído. Elige dos componentes o patrones y justifica su función.</li></ol>
+<details><summary>Solución y rúbrica · 1 punto por apartado</summary><ol><li>«08» aparece 3 veces, «12» 2 y «23» 1. Son tres claves distintas y sobran 6 − 3 = 3 apariciones. Se conserva el cero inicial.</li><li>TOO_MANY_ROWS. Para contar, emplear <code>SELECT COUNT(*) INTO n FROM actuaciones WHERE codigo = '08';</code> (4). Para inspeccionar cada actuación, usar un bucle de cursor.</li><li>La comparación de identidad da false. Con los valores no nulos del caso, <code>a.equals(b)</code> da true. Java se ejecuta en la JVM y C# administrado en el CLR.</li><li>Spring Cloud Config para las propiedades por entorno. Circuit breaker para dejar de llamar al proveedor mientras el circuito esté abierto y probar su recuperación de forma limitada.</li></ol></details>
+<h2 id="fuentes">Fuentes de consulta</h2><ul><li><a href="https://docs.oracle.com/en/java/javase/21/docs/specs/man/javac.html">Java · javac</a></li><li><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html">Java · Object</a></li><li><a href="https://learn.microsoft.com/en-us/dotnet/standard/managed-execution-process">Microsoft · ejecución administrada</a></li><li><a href="https://docs.python.org/3/tutorial/controlflow.html">Python · control de flujo</a></li><li><a href="https://docs.python.org/3/tutorial/datastructures.html">Python · estructuras de datos</a></li><li><a href="https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/overview.html">Oracle · PL/SQL</a></li><li><a href="https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/SELECT-INTO-statement.html">Oracle · SELECT INTO</a></li><li><a href="https://docs.spring.io/spring-boot/reference/using/auto-configuration.html">Spring Boot · autoconfiguración</a></li><li><a href="https://docs.spring.io/spring-boot/reference/using/using-the-springbootapplication-annotation.html">Spring Boot · anotación principal</a></li><li><a href="https://spring.io/projects/spring-cloud">Spring Cloud · proyectos</a></li><li><a href="https://spring.io/projects/spring-cloud-config">Spring Cloud Config</a></li><li><a href="https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/processing-query-result-sets.html">Oracle · cursores y resultados</a></li><li><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html">Java · String</a></li><li><a href="https://docs.spring.io/spring-cloud-circuitbreaker/reference/index.html">Spring Cloud Circuit Breaker</a></li><li><a href="https://learn.microsoft.com/en-us/dotnet/core/introduction">Microsoft · introducción a .NET</a></li></ul><p><a href="#test">Volver al test</a> · <a href="index.html#jccm-informatica">Volver al índice</a></p></main>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

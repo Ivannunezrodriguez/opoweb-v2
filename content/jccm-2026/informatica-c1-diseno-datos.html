@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diseño de datos · T25 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#laboratorio">Claves</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 25 · Parte específica 15 · <strong>26/12/2026</strong></p>
+<h1>Diseño de bases de datos y análisis de sistemas</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_1.pdf#page=2">Programa oficial, tema 15</a> · Técnicas de diseño de bases de datos relacionales y no relacionales. Diagramas de entidad-relación. Normalización. Modos y técnicas de acceso a datos. Análisis y diseño de sistemas de información orientación estructurada y orientación a objetos.</p>
+<p>Un centro imparte cursos en varias sedes. Al cambiar el nombre de una sede, algunas matrículas siguen mostrando el nombre antiguo. ¿Dónde debería guardarse ese dato? Sigue el caso desde las reglas del centro hasta la consulta SQL.</p>
+<h2 id="modelo">1. Del enunciado al diagrama entidad-relación</h2>
+<ul><li><strong>Conceptual.</strong> Identifica entidades, atributos, relaciones y restricciones del negocio. Un alumno puede cursar varias ediciones y una edición admite varios alumnos.</li>
+<li><strong>Lógico.</strong> Traduce el modelo a relaciones, claves y restricciones. Identifica cada edición por un código único. Cada edición se imparte en una sola sede y cada alumno solo se matricula una vez en cada edición.</li>
+<li><strong>Físico.</strong> Elige tipos concretos, organización del almacenamiento, índices y particiones según el volumen y las consultas.</li></ul>
+<h3>Cómo leer los extremos</h3>
+<p>La cardinalidad máxima indica cuántas asociaciones son posibles. La mínima marca si la participación es opcional u obligatoria. En el siguiente diagrama lógico, el número junto a una entidad indica cuántas instancias de ella corresponden a una instancia del otro extremo.</p>
+<svg viewBox="0 0 368 218" style="width:100%;max-width:31rem;display:block;margin:auto" role="img" aria-labelledby="er" fill="currentColor" text-anchor="middle" font-size="14">
+<title id="er">Un alumno tiene cero o muchas matrículas. Cada matrícula pertenece a un alumno y una edición. Cada edición tiene cero o muchas matrículas y pertenece a una sede. Una sede puede tener cero o muchas ediciones.</title>
+<g stroke="currentColor" fill="none" stroke-width="1.5"><rect x="4" y="12" width="116" height="58" rx="6"/><rect x="240" y="12" width="124" height="58" rx="6"/><rect x="240" y="146" width="124" height="58" rx="6"/><rect x="4" y="146" width="116" height="58" rx="6"/><path d="M120 41H240 M302 70V146 M120 175H240"/></g>
+<g font-weight="bold"><text x="62" y="36">Alumno</text><text x="302" y="36">Matrícula</text><text x="302" y="170">Edición</text><text x="62" y="170">Sede</text></g>
+<text x="62" y="56">A</text><text x="302" y="56">A, C, E</text><text x="302" y="190">C, S</text><text x="62" y="190">S, N</text>
+<text x="132" y="33">1</text><text x="216" y="33">0..*</text><text x="277" y="88">0..*</text><text x="287" y="138">1</text><text x="132" y="167">1</text><text x="216" y="167">0..*</text></svg>
+<p>Usaremos A para alumno, C para código de edición, S para sede, N para nombre de sede y E para evaluación. La evaluación concreta pertenece a la pareja alumno-edición.</p>
+<ul><li><strong>1:1.</strong> Una clave ajena con restricción UNIQUE impide repetir el destino. NOT NULL obliga a participar al lado que contiene la clave ajena.</li><li><strong>1:N.</strong> La clave ajena de sede va en Edición, el lado múltiple.</li><li><strong>N:M.</strong> Matrícula enlaza Alumno y Edición. La clave compuesta (A,C) impide duplicar la misma pareja.</li></ul>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Una clave ajena garantiza que el valor referenciado exista cuando no es nulo. Por sí sola no obliga a que toda sede tenga alguna edición.</aside>
+<h2 id="normal">2. Normalización y dependencias funcionales</h2>
+<p>En la tabla inicial R(A,C,S,N,E), X → Y significa que dos filas que coinciden en X deben coincidir en Y. Se deriva de una regla del negocio. Una muestra sin duplicados no basta para demostrarla.</p>
+<ul><li>C → S. Cada edición tiene una sola sede.</li><li>S → N. El identificador de sede determina su nombre. No suponemos nombres únicos.</li><li>AC → E. La evaluación depende de la matrícula completa.</li></ul>
+<p>Una <strong>superclave</strong> determina todos los atributos. Una <strong>clave candidata</strong> es una superclave mínima por inclusión. Si quitas cualquier atributo deja de identificar la fila. Una candidata se elige como primaria. Un atributo primo pertenece a alguna candidata.</p>
+<h3 id="laboratorio">Laboratorio · calcula el cierre X⁺</h3>
+<p>Empieza por C. Añade S y comprueba si ganas información. Después deja marcados solo A y C. El cierre se calcula añadiendo lo que determinan los atributos conocidos hasta que nada cambie.</p>
+<div id="sim" hidden><div role="group" aria-label="Atributos de partida" class="controls"><label><input id="A" type="checkbox"> A · Alumno</label><label><input id="C" type="checkbox"> C · Edición</label><label><input id="S" type="checkbox"> S · Sede</label><label><input id="N" type="checkbox"> N · Nombre</label><label><input id="E" type="checkbox"> E · Evaluación</label></div><button id="inicio" type="button">Quitar selección</button><p id="decision" role="status"></p></div>
+<p>Solución manual. C⁺ = {C,S,N}. AC⁺ = {A,C,S,N,E}. Como A y C no aparecen a la derecha de ninguna de las dependencias dadas, ambas deben estar en toda clave. AC basta y es la única candidata. ACS también identifica la fila, pero S sobra.</p>
+<div class="table-wrap" role="region" aria-label="Formas normales" tabindex="0"><table><thead><tr><th scope="col">Forma</th><th scope="col">Requisito</th><th scope="col">Aplicación</th></tr></thead><tbody>
+<tr><th scope="row">1FN</th><td>Un valor atómico por atributo y fila según su dominio.</td><td>Una fila por matrícula, sin listas de ediciones en una celda.</td></tr>
+<tr><th scope="row">2FN</th><td>1FN y ningún atributo no primo depende de una parte propia de una clave candidata.</td><td>C determina S y, por transitividad, N. Separar Matrícula(A,C,E) y EdiciónAmpliada(C,S,N).</td></tr>
+<tr><th scope="row">3FN</th><td>Para cada dependencia no trivial X → B con B único atributo, X es superclave o B es primo.</td><td>En EdiciónAmpliada, S → N incumple ambas opciones. Separar Edición(C,S) y Sede(S,N).</td></tr>
+<tr><th scope="row">FNBC</th><td>Todo determinante de una dependencia no trivial es superclave.</td><td>AC, C y S identifican sus respectivas filas en las tres relaciones finales.</td></tr></tbody></table></div>
+<p>La descomposición evita repetir el nombre de sede, permite registrar una sede sin matrículas y evita perderla al borrar la última matrícula. Es sin pérdida porque en cada división los atributos comunes determinan una de las relaciones resultantes. Se preservan las tres dependencias, cada una comprobable en su propia tabla. Alumno(A) funciona además como catálogo independiente.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> En R(X,Y,Z) con XY → Z y Z → Y, las candidatas son XY y XZ. Se cumple 3FN porque Y es primo. Falla FNBC porque Z no determina X.</aside>
+<h2 id="nosql">3. Diseñar según los patrones de consulta</h2>
+<p>Primero identifica qué se lee en conjunto, qué cambia por separado y qué consistencia necesita cada operación. El modelo relacional facilita restricciones y cruces entre entidades. En NoSQL también hay que diseñar la estructura y decidir qué duplicaciones se toleran.</p>
+<div class="table-wrap" role="region" aria-label="Modelos de datos no relacionales" tabindex="0"><table><thead><tr><th scope="col">Modelo</th><th scope="col">Uso en el centro</th><th scope="col">Decisión de diseño</th></tr></thead><tbody>
+<tr><th scope="row">Clave-valor</th><td>Recuperar preferencias por identificador.</td><td>Elegir una clave estable para la lectura completa.</td></tr>
+<tr><th scope="row">Documental</th><td>Ficha de edición con programa y apartados.</td><td>Incrustar datos acotados que se leen juntos. Referenciar una sede compartida que cambia de nombre.</td></tr>
+<tr><th scope="row">Familias de columnas</th><td>Historial de accesos por curso y periodo.</td><td>Elegir partición y orden para consultas previstas, evitando concentrar toda la carga en una clave.</td></tr>
+<tr><th scope="row">Grafo</th><td>Recorrer cadenas de prerrequisitos entre cursos.</td><td>Modelar cursos como nodos y requisitos como aristas dirigidas.</td></tr></tbody></table></div>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Desnormalizar puede ahorrar lecturas, pero obliga a decidir qué copia es la referencia y cómo se actualizan las demás. Un valor histórico conservado deliberadamente tiene otra finalidad.</aside>
+<h2 id="acceso">4. Acceso físico y acceso desde una aplicación</h2>
+<ul><li><strong>Secuencial.</strong> Recorre registros sucesivamente. Puede compensar si se lee casi toda la tabla.</li>
+<li><strong>Directo por dispersión.</strong> Una función hash dirige la clave a un grupo de posiciones. Hay que resolver posibles colisiones. Resulta apropiado para igualdad, sin orden natural para intervalos.</li>
+<li><strong>Indexado.</strong> Un árbol B permite búsquedas por igualdad o rango. Un recorrido secuencial indexado puede localizar el inicio y continuar en orden. Los índices ocupan espacio y encarecen las escrituras.</li>
+<li><strong>Desde el programa.</strong> Un controlador como JDBC permite enviar SQL parametrizado. Un ORM traduce operaciones entre objetos y tablas. Un cursor recorre resultados de forma progresiva. Inspecciona las consultas generadas para detectar lecturas repetitivas.</li></ul>
+<pre><code>CREATE INDEX por_edicion ON Matricula(C, A);
+
+SELECT m.A, s.N, m.E
+FROM Matricula AS m
+JOIN Edicion AS d ON d.C = m.C
+JOIN Sede AS s ON s.S = d.S
+WHERE m.C = ?
+ORDER BY m.A;</code></pre>
+<p>El parámetro se enlaza al ejecutar la consulta. Para listar alumnos de una edición interesa empezar por C y luego ordenar por A. La clave primaria (A,C) empieza por alumno. Comprueba el plan de ejecución antes de mantener un índice adicional.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Que exista un índice no obliga al optimizador a usarlo. La posición de las columnas importa y el orden del resultado se solicita con ORDER BY.</aside>
+<h2 id="analisis">5. Análisis estructurado y orientación a objetos</h2>
+<p>El análisis concreta qué debe ocurrir. El diseño decide cómo se distribuyen responsabilidades, módulos e interfaces. Requisito verificable: al repetir la misma matrícula debe conservarse una sola fila y mostrarse un aviso.</p>
+<h3>Enfoque estructurado</h3>
+<p>Descompón el sistema en procesos. El diagrama de contexto representa el sistema como un único proceso, con entidades externas y flujos de entrada y salida. Al refinarlo conserva esos flujos externos. El diccionario define los datos y la especificación del proceso detalla las reglas.</p>
+<ul><li>Entrada desde Secretaría: solicitud con alumno y edición.</li><li>Proceso Registrar matrícula: consulta los almacenes de alumnos, ediciones y matrículas. Si procede, escribe la matrícula.</li><li>Salida hacia Secretaría: confirmación o motivo del rechazo. En diseño, divide validación, persistencia y notificación en módulos cohesionados.</li></ul>
+<h3>Enfoque orientado a objetos</h3>
+<p>El caso de uso expresa el objetivo de Secretaría. El diagrama de clases representa Alumno, Edición y Matrícula con atributos, operaciones y asociaciones. En un diagrama de secuencia, la interfaz llama al servicio de matrícula, que solicita al repositorio guardar y devuelve el resultado. Un diagrama de estados representa cómo una matrícula pasa de pendiente a confirmada o anulada.</p>
+<p>Encapsular protege las reglas de cambio de estado. El polimorfismo permite que distintos notificadores respondan a la misma operación. Busca alta cohesión dentro de cada componente y bajo acoplamiento entre ellos.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Un flujo de datos indica qué información circula. Para expresar el orden temporal de mensajes entre instancias usa un diagrama de secuencia.</aside>
+<h2 id="ficha">Ficha rápida</h2><p>Parcial → revisar 2FN. Dependencia entre no primos → revisar 3FN. Determinante sin ser superclave → revisar FNBC. Igualdad → hash o árbol B. Intervalo → árbol B. Procesos y almacenes → DFD. Responsabilidades y mensajes → objetos.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S15-001" data-key="2"><legend>1. ¿En qué fase se decide particionar la tabla de matrículas para mejorar el acceso?</legend>
+<label><input type="radio" name="JCCM-INF-S15-001" value="0"> A. Análisis de requisitos</label>
+<label><input type="radio" name="JCCM-INF-S15-001" value="1"> B. Modelo conceptual</label>
+<label><input type="radio" name="JCCM-INF-S15-001" value="2"> C. Diseño físico</label>
+<label><input type="radio" name="JCCM-INF-S15-001" value="3"> D. Diagrama de contexto</label><button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Define qué necesita el centro.</li><li>Describe entidades y reglas de negocio.</li><li>Decide cómo organizar los datos almacenados.</li><li>Delimita el intercambio con el exterior.</li></ol><a href="#modelo">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S15-002" data-key="0"><legend>2. Edición contiene una clave ajena S obligatoria hacia Sede. ¿Qué permite esa restricción por sí sola?</legend>
+<label><input type="radio" name="JCCM-INF-S15-002" value="0"> A. Que exista una sede sin ediciones</label>
+<label><input type="radio" name="JCCM-INF-S15-002" value="1"> B. Que una edición carezca de sede</label>
+<label><input type="radio" name="JCCM-INF-S15-002" value="2"> C. Que una edición apunte a una sede inexistente</label>
+<label><input type="radio" name="JCCM-INF-S15-002" value="3"> D. Que una edición tenga varias sedes en la misma celda atómica</label><button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>La clave se comprueba desde cada edición.</li><li>La columna obligatoria impide el nulo.</li><li>La referencia debe corresponder a una sede.</li><li>El atributo contiene una sola referencia.</li></ol><a href="#modelo">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S15-003" data-key="3"><legend>3. Con C → S, S → N y AC → E, ¿cuál es el cierre de C?</legend>
+<label><input type="radio" name="JCCM-INF-S15-003" value="0"> A. C y S</label>
+<label><input type="radio" name="JCCM-INF-S15-003" value="1"> B. C, S, N y E</label>
+<label><input type="radio" name="JCCM-INF-S15-003" value="2"> C. Todos los atributos</label>
+<label><input type="radio" name="JCCM-INF-S15-003" value="3"> D. C, S y N</label><button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Falta aplicar S → N.</li><li>La evaluación requiere también A.</li><li>No se deduce el alumno.</li><li>Incluye la partida y las consecuencias directa y transitiva.</li></ol><a href="#laboratorio">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S15-004" data-key="1"><legend>4. En el ejemplo, ¿por qué ACS no es una clave candidata?</legend>
+<label><input type="radio" name="JCCM-INF-S15-004" value="0"> A. Porque no determina E</label>
+<label><input type="radio" name="JCCM-INF-S15-004" value="1"> B. Porque al retirar S sigue identificando la fila</label>
+<label><input type="radio" name="JCCM-INF-S15-004" value="2"> C. Porque una candidata no admite tres atributos</label>
+<label><input type="radio" name="JCCM-INF-S15-004" value="3"> D. Porque debe incluir N</label><button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Contiene AC, que determina E.</li><li>Es superclave, pero no mínima.</li><li>No hay tal límite general.</li><li>El nombre se deduce de la sede.</li></ol><a href="#laboratorio">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S15-005" data-key="0"><legend>5. En EdiciónAmpliada(C,S,N) con única candidata C, C → S y S → N, ¿qué impide alcanzar 3FN?</legend>
+<label><input type="radio" name="JCCM-INF-S15-005" value="0"> A. S determina N sin ser superclave y N no es primo</label>
+<label><input type="radio" name="JCCM-INF-S15-005" value="1"> B. La clave tiene un solo atributo</label>
+<label><input type="radio" name="JCCM-INF-S15-005" value="2"> C. C determina S</label>
+<label><input type="radio" name="JCCM-INF-S15-005" value="3"> D. El nombre puede repetirse</label><button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Incumple las dos alternativas de 3FN.</li><li>Las claves simples son válidas.</li><li>C es clave y puede determinar S.</li><li>Un nombre repetido no vulnera por sí solo la forma normal.</li></ol><a href="#normal">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S15-006" data-key="2"><legend>6. ¿Qué distingue a FNBC de 3FN en una dependencia no trivial con un solo atributo a la derecha?</legend>
+<label><input type="radio" name="JCCM-INF-S15-006" value="0"> A. Admite listas en una celda</label>
+<label><input type="radio" name="JCCM-INF-S15-006" value="1"> B. Prohíbe claves compuestas</label>
+<label><input type="radio" name="JCCM-INF-S15-006" value="2"> C. Exige superclave a la izquierda incluso si el atributo derecho es primo</label>
+<label><input type="radio" name="JCCM-INF-S15-006" value="3"> D. Obliga a crear índices</label><button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No modifica la exigencia de atomicidad.</li><li>Una clave compuesta puede ser determinante.</li><li>Elimina la excepción de 3FN.</li><li>Es una propiedad lógica de las dependencias.</li></ol><a href="#normal">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S15-007" data-key="1"><legend>7. Un programa breve pertenece a una sola edición y se lee siempre con ella. En un modelo documental, ¿qué opción favorece esa lectura?</legend>
+<label><input type="radio" name="JCCM-INF-S15-007" value="0"> A. Crear un grafo para recorrer sedes</label>
+<label><input type="radio" name="JCCM-INF-S15-007" value="1"> B. Incrustar el programa en el documento de edición</label>
+<label><input type="radio" name="JCCM-INF-S15-007" value="2"> C. Copiarlo a cada alumno</label>
+<label><input type="radio" name="JCCM-INF-S15-007" value="3"> D. Separar cada palabra en un documento</label><button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>El problema no requiere recorridos.</li><li>Está acotado y comparte el patrón de lectura.</li><li>Multiplica copias sin facilitar la consulta por edición.</li><li>Fragmenta innecesariamente la lectura.</li></ol><a href="#nosql">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S15-008" data-key="3"><legend>8. Se quiere recorrer una cadena de prerrequisitos de longitud desconocida. ¿Qué representación expresa directamente el problema?</legend>
+<label><input type="radio" name="JCCM-INF-S15-008" value="0"> A. Una clave con el total de cursos</label>
+<label><input type="radio" name="JCCM-INF-S15-008" value="1"> B. Un índice de nombres</label>
+<label><input type="radio" name="JCCM-INF-S15-008" value="2"> C. Una lista sin relaciones</label>
+<label><input type="radio" name="JCCM-INF-S15-008" value="3"> D. Un grafo con aristas dirigidas</label><button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>El total pierde las conexiones.</li><li>Localiza textos, pero no expresa dependencias.</li><li>No representa qué curso exige a cuál.</li><li>Permite seguir la dirección de cada requisito.</li></ol><a href="#nosql">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S15-009" data-key="1"><legend>9. ¿Qué acceso conserva un orden útil para localizar el inicio de un intervalo y recorrerlo?</legend>
+<label><input type="radio" name="JCCM-INF-S15-009" value="0"> A. Dispersión pura</label>
+<label><input type="radio" name="JCCM-INF-S15-009" value="1"> B. Índice de árbol B</label>
+<label><input type="radio" name="JCCM-INF-S15-009" value="2"> C. Lectura de posiciones aleatorias</label>
+<label><input type="radio" name="JCCM-INF-S15-009" value="3"> D. Un ORM por sí solo</label><button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Las claves cercanas pueden caer en posiciones alejadas.</li><li>Mantiene claves ordenadas y admite rangos.</li><li>No aporta continuidad de claves.</li><li>Abstrae el acceso, pero no fija el índice físico.</li></ol><a href="#acceso">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S15-010" data-key="3"><legend>10. Para filtrar por C y ordenar por A dentro de cada edición, ¿qué índice compuesto sigue directamente ese patrón?</legend>
+<label><input type="radio" name="JCCM-INF-S15-010" value="0"> A. (A,C)</label>
+<label><input type="radio" name="JCCM-INF-S15-010" value="1"> B. (E,A)</label>
+<label><input type="radio" name="JCCM-INF-S15-010" value="2"> C. (C,E)</label>
+<label><input type="radio" name="JCCM-INF-S15-010" value="3"> D. (C,A)</label><button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Intercala ediciones al avanzar por alumno.</li><li>Empieza por la evaluación, que no se filtra.</li><li>Agrupa por edición, pero ordena luego por evaluación.</li><li>Fija la edición y recorre sus alumnos ordenados.</li></ol><a href="#acceso">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S15-011" data-key="2"><legend>11. Al descomponer un proceso de un DFD, ¿qué hay que mantener respecto del nivel superior?</legend>
+<label><input type="radio" name="JCCM-INF-S15-011" value="0"> A. El número de procesos</label>
+<label><input type="radio" name="JCCM-INF-S15-011" value="1"> B. El orden cronológico de mensajes</label>
+<label><input type="radio" name="JCCM-INF-S15-011" value="2"> C. La correspondencia de entradas y salidas externas</label>
+<label><input type="radio" name="JCCM-INF-S15-011" value="3"> D. Una clase por almacén</label><button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Precisamente se amplía el detalle.</li><li>El DFD representa flujos de información.</li><li>Es el equilibrio entre niveles.</li><li>El análisis estructurado no exige esa traducción.</li></ol><a href="#analisis">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S15-012" data-key="0"><legend>12. Una operación avisar se ejecuta de modo distinto según el tipo de notificador. ¿Qué concepto explica esa sustitución bajo una interfaz común?</legend>
+<label><input type="radio" name="JCCM-INF-S15-012" value="0"> A. Polimorfismo</label>
+<label><input type="radio" name="JCCM-INF-S15-012" value="1"> B. Integridad referencial</label>
+<label><input type="radio" name="JCCM-INF-S15-012" value="2"> C. Normalización</label>
+<label><input type="radio" name="JCCM-INF-S15-012" value="3"> D. Particionamiento</label><button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Diferentes implementaciones responden a la misma operación.</li><li>Comprueba referencias entre filas.</li><li>Estudia dependencias y redundancia.</li><li>Distribuye físicamente datos.</li></ol><a href="#analisis">Repasar este apartado</a></details></fieldset></section>
+<div class="controls"><button id="corregir" hidden type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" aria-live="polite" tabindex="-1"></p>
+<h2 id="caso">Supuesto · Talleres municipales</h2>
+<p>Tiempo orientativo de <strong>20 minutos</strong>. Una tabla contiene persona P, taller T, aula L, edificio B y asistencia H. Hay una fila por pareja persona-taller. Los valores son atómicos y las dependencias de partida son T → L, L → B y PT → H.</p>
+<ol><li>Calcula la clave candidata y la máxima forma normal inicial.</li><li>Descompón hasta FNBC y justifica que puedes reconstruir los datos.</li><li>Elige un índice para buscar por taller y ordenar por persona. ¿Qué coste añade?</li><li>Representa el alta como proceso estructurado y después como colaboración entre objetos.</li></ol>
+<details><summary>Solución · un punto por apartado completo</summary><ol>
+<li>PT determina H, L y B. Ni P ni T se deducen de otros atributos. La clave es PT. Solo se cumple 1FN porque L depende de T, parte de la clave.</li>
+<li>Participación(P,T,H), Taller(T,L) y Aula(L,B), con claves PT, T y L. La unión por T recupera el aula única de cada taller y la unión por L su edificio único. Cada dependencia se comprueba en una tabla y sus determinantes son claves de esas tablas.</li>
+<li>Árbol B sobre (T,P). Ocupa espacio y se actualiza al insertar o borrar participaciones. Comprueba el plan y el tiempo de consulta.</li>
+<li>En un DFD, el proceso recibe la solicitud, consulta talleres, comprueba duplicados y registra la participación o devuelve un rechazo. En objetos, la interfaz pide el alta al servicio, que valida y solicita guardar al repositorio. La clave compuesta impide duplicados incluso ante peticiones simultáneas.</li></ol></details>
+<h2 id="fuentes">Fuentes y práctica complementaria</h2>
+<ul><li><a href="https://opentextbc.ca/dbdesign01/chapter/chapter-8-entity-relationship-model/">Modelo entidad-relación</a> · <a href="https://opentextbc.ca/dbdesign01/chapter/chapter-12-normalization/">Normalización</a> · <a href="https://grape.ics.uci.edu/wiki/asterix/raw-attachment/wiki/cs122a-2017-winter/CS122aLecture9.pdf#page=4">3FN y FNBC</a></li>
+<li><a href="https://learn.microsoft.com/es-es/azure/architecture/data-guide/technology-choices/understand-data-store-models">Modelos de almacenamiento</a> · <a href="https://www.mongodb.com/docs/manual/data-modeling/best-practices/">MongoDB</a> · <a href="https://www.postgresql.org/docs/current/indexes-types.html">Índices en PostgreSQL</a></li>
+<li><a href="https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=32">MÉTRICA v.3</a> · <a href="https://www.omg.org/spec/UML/2.5.1/">UML</a></li>
+<li>TIC Toledo · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-21">T21, modelos</a> · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-22">T22, diseño</a> · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-23">T23, análisis</a>.</li></ul></main>
+<script>
+(() => {
+ const byId = id => document.getElementById(id);
+ const atributos = [...'ACSNE'];
+ function cierre(entrada) {
+   const conocidos = new Set(entrada);
+   let antes;
+   do {
+     antes = conocidos.size;
+     for (const [izq,der] of [['S','N'],['C','S'],['AC','E']]) {
+       if ([...izq].every(x => conocidos.has(x))) conocidos.add(der);
+     }
+   } while (antes !== conocidos.size);
+   return atributos.filter(x => conocidos.has(x));
+ }
+ function calcular() {
+   const seleccion = atributos.filter(x => byId(x).checked);
+   const salida = cierre(seleccion);
+   const faltan = atributos.filter(x => !salida.includes(x));
+   const tipo = faltan.length ? 'Faltan ' + faltan.join(', ') : seleccion.some(x => cierre(seleccion.filter(y => y !== x)).length === atributos.length) ? 'Superclave no mínima' : 'Clave candidata';
+   byId('decision').textContent = 'Cierre = {' + salida.join(', ') + '} · ' + tipo;
+ }
+ atributos.forEach(x => byId(x).onchange = calcular);
+ byId('inicio').onclick = () => { atributos.forEach(x => byId(x).checked = false); calcular(); };
+ calcular();
+ byId('sim').hidden = false;
+})();
+</script>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

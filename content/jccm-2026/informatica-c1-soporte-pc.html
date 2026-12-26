@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soporte de PC · T14 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 14 · Parte específica 4</p>
+<h1>Soporte de PC e instalación de equipos y aplicaciones</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_0.pdf#page=2">Programa oficial, página 2</a> · Ordenadores Personales. Administración y soporte de dispositivos PC. Instalación y configuración software. Instalación y configuración hardware.</p>
+<p>Tras renovar un puesto compartido, el PC arranca pero el segundo turno no encuentra la aplicación y el lector de tarjetas aparece con un aviso. ¿Qué comprobarías antes de reinstalar nada?</p>
+<h2>1. El PC como puesto de trabajo</h2>
+<p>La placa base conecta procesador, memoria y dispositivos. El firmware inicializa el equipo y selecciona cómo arrancar. El sistema operativo gestiona los recursos y utiliza controladores para comunicarse con el hardware. La aplicación puede depender además del perfil que inicia sesión. <strong>Localiza la primera capa que falla</strong> y prueba un cambio cada vez.</p>
+<p>Antes de intervenir, reproduce el problema con datos de prueba. Anota el modelo, la versión y arquitectura del sistema, el último cambio y a qué perfiles afecta. En Windows, <code>systeminfo</code> ayuda a inventariar el sistema y la memoria. Contrasta los datos con el manual del modelo y los requisitos de la aplicación. Conserva solo la información técnica necesaria.</p>
+<div class="table-wrap" role="region" aria-label="Diagnóstico por capas" tabindex="0"><table><thead><tr><th scope="col">Síntoma</th><th scope="col">Primera comprobación</th><th scope="col">Prueba de recuperación</th></tr></thead><tbody><tr><td>El PC no enciende</td><td>Alimentación externa y conexiones</td><td>Encendido y diagnóstico inicial</td></tr><tr><td>Falta RAM tras ampliar</td><td>Capacidad detectada en firmware y ranuras admitidas</td><td>Capacidad esperada y prueba de memoria</td></tr><tr><td>Windows muestra un dispositivo con aviso</td><td>Estado, código e identificadores</td><td>Estado correcto y operación real</td></tr><tr><td>Falla solo un perfil</td><td>Contexto de instalación, configuración y permisos</td><td>Misma tarea con ambos perfiles estándar</td></tr></tbody></table></div>
+<p>Para Windows 11, comprueba entre otros requisitos un procesador compatible de 64 bits con dos o más núcleos a 1 GHz o más, 4 GB de RAM, dispositivo de almacenamiento de al menos 64 GB, firmware UEFI capaz de arranque seguro y TPM 2.0. Son mínimos de compatibilidad. Dimensiona el puesto para sus aplicaciones y carga real.</p>
+<h2>2. Instalar y configurar hardware</h2>
+<ol><li><strong>Preparar.</strong> Confirma autorización, ventana de trabajo, respaldo recuperable y modo de volver a la configuración anterior. Para ampliar memoria, verifica generación, formato, límites por ranura y orden de montaje indicado para la placa.</li>
+<li><strong>Montar.</strong> En un sobremesa, apaga y desconecta la alimentación. Sigue el manual y utiliza protección antiestática. Sujeta el DIMM por las esquinas de la placa, alinea su muesca con la guía y comprueba el cierre. Si no encaja, detente.</li>
+<li><strong>Comprobar.</strong> Tras cerrar y reconectar, compara la memoria que detecta el firmware con la prevista. Si falta un módulo ya en esta etapa, revisa montaje y compatibilidad antes de tocar aplicaciones. Verifica después el sistema operativo y la estabilidad bajo carga.</li></ol>
+<p>Al instalar Windows mediante Setup en modo UEFI, el disco de sistema debe emplear <strong>GPT</strong>. Si contiene datos y está en MBR, detén la instalación y valora una conversión compatible con respaldo verificado. El formato NTFS de un volumen no indica si la tabla de particiones es GPT o MBR.</p>
+<aside><strong>¡Foco Examen!</strong> La memoria reconocida por el firmware, la disponible para el sistema y la que queda libre con aplicaciones abiertas son medidas diferentes.</aside>
+<h2>3. Del dispositivo al controlador</h2>
+<p>En el Administrador de dispositivos consulta <strong>Propiedades → Detalles → Id. de hardware</strong>. Windows contrasta esos identificadores con los paquetes de controladores. Elige un paquete oficial compatible con el dispositivo, la versión y la arquitectura del sistema. Comprueba el proveedor y la versión antes y después del cambio.</p>
+<p>El <strong>código 28</strong> indica que faltan controladores instalados. Revisa en <code>%SystemRoot%\inf\SetupAPI.dev.log</code> las entradas del dispositivo y la hora del intento. Si un cambio causa una regresión, recupera la versión anterior validada cuando esté disponible. Comprueba de nuevo el estado del dispositivo y realiza una prueba funcional desde la aplicación.</p>
+<h2>4. Instalar, configurar y validar software</h2>
+<p>Comprueba procedencia, versión, requisitos, licencia y dependencias del paquete. Prueba primero en un equipo representativo. Si el fabricante ofrece ambos ámbitos MSI, decide entre <strong>por usuario</strong> para el perfil correspondiente y <strong>por equipo</strong> para el puesto compartido. Configura los ajustes de cada perfil y verifica el acceso a los recursos necesarios con permisos ordinarios.</p>
+<p>En Windows Installer, <code>/i</code> instala o configura y <code>/x</code> desinstala. <code>/qn</code> suprime la interfaz. <code>/L*v</code> registra información detallada en un archivo cuyo directorio debe existir. Estas opciones pertenecen a Windows Installer y no se pueden presuponer para cualquier instalador EXE.</p>
+<div class="table-wrap" role="region" aria-label="Ficha de códigos MSI" tabindex="0"><table><thead><tr><th scope="col">Código</th><th scope="col">Interpretación</th><th scope="col">Decisión</th></tr></thead><tbody><tr><td>0</td><td>Éxito</td><td>Validar versión y uso</td></tr><tr><td>3010</td><td>Éxito con reinicio necesario</td><td>Coordinar reinicio y probar después</td></tr><tr><td>1641</td><td>Éxito con reinicio iniciado</td><td>Esperar la vuelta del sistema y comprobar</td></tr><tr><td>1618</td><td>Otra instalación en curso</td><td>Esperar y reprogramar</td></tr><tr><td>1603</td><td>Error fatal de instalación</td><td>Consultar el registro y aislar la causa</td></tr></tbody></table></div>
+<aside><strong>¡Foco Examen!</strong> El modo silencioso controla lo que ve el usuario. El ámbito controla a quién se instala. El código de salida informa del resultado. Para cerrar la incidencia hay que comprobar la tarea de trabajo.</aside>
+<h2 id="ficha">Ficha rápida</h2>
+<ul><li><strong>Antes</strong> · Reproducir, inventariar, asegurar recuperación y definir qué prueba dará el cambio por bueno.</li><li><strong>Hardware</strong> · Compatibilidad, protección antiestática, montaje, detección y prueba.</li><li><strong>Controlador</strong> · Identificador, estado, versión y registro de SetupAPI.</li><li><strong>Aplicación</strong> · Ámbito, dependencias, configuración, código MSI y prueba con el perfil destinatario.</li><li><strong>Cierre</strong> · Registrar versión final, evidencia funcional y vía de reversión. Si la prueba falla, recuperar el estado anterior o escalar con el diagnóstico.</li></ul>
+<h2 id="test">Test de 12 preguntas</h2><p>Marca una alternativa por pregunta. Puedes dejarla en blanco. La corrección muestra el recuento y permite revisar cada alternativa. Sin penalización en este repaso.</p>
+<noscript>Sin JavaScript, abre la solución de cada pregunta para corregirte de forma manual.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S04-001" data-key="2"><legend>1. Antes de ampliar un puesto Windows necesitas identificar su versión del sistema y la memoria física total. ¿Qué utilidad de consola permite consultar ambos datos directamente?</legend>
+<label><input type="radio" name="JCCM-INF-S04-001" value="0"> A. whoami</label>
+<label><input type="radio" name="JCCM-INF-S04-001" value="1"> B. hostname</label>
+<label><input type="radio" name="JCCM-INF-S04-001" value="2"> C. systeminfo</label>
+<label><input type="radio" name="JCCM-INF-S04-001" value="3"> D. ipconfig</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 1</summary>
+<p><strong>Correcta C.</strong> Reúne la configuración del sistema operativo y propiedades del hardware, entre ellas la memoria.</p>
+<ul><li><strong>A.</strong> Identifica la cuenta que ejecuta la consulta.</li><li><strong>B.</strong> Devuelve el nombre del equipo, insuficiente para dimensionar la ampliación.</li><li><strong>D.</strong> Describe la configuración IP de los adaptadores.</li></ul>
+<p><strong>¡Foco Examen!</strong> Inventariar el puesto exige distinguir el equipo de la sesión iniciada.</p><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/systeminfo">Microsoft · systeminfo</a></details></fieldset>
+<fieldset id="JCCM-INF-S04-002" data-key="0"><legend>2. Para Windows 11 ordinario, ¿qué combinación recoge los mínimos de RAM y capacidad del dispositivo de almacenamiento indicados por Microsoft?</legend>
+<label><input type="radio" name="JCCM-INF-S04-002" value="0"> A. 4 GB y 64 GB</label>
+<label><input type="radio" name="JCCM-INF-S04-002" value="1"> B. 8 GB y 64 GB</label>
+<label><input type="radio" name="JCCM-INF-S04-002" value="2"> C. 4 GB y 32 GB</label>
+<label><input type="radio" name="JCCM-INF-S04-002" value="3"> D. 64 GB y 4 GB</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 2</summary>
+<p><strong>Correcta A.</strong> Son los dos umbrales solicitados. Aún hay que comprobar los demás requisitos.</p>
+<ul><li><strong>B.</strong> 8 GB pueden ser convenientes, pero superan el mínimo de RAM.</li><li><strong>C.</strong> 32 GB quedan por debajo de la capacidad exigida.</li><li><strong>D.</strong> Se han intercambiado las magnitudes de memoria y almacenamiento.</li></ul>
+<p><strong>¡Foco Examen!</strong> Capacidad del dispositivo y espacio libre para una actualización son medidas distintas.</p><a href="https://www.microsoft.com/en-us/windows/windows-11-specifications">Microsoft · requisitos de Windows 11</a></details></fieldset>
+<fieldset id="JCCM-INF-S04-003" data-key="3"><legend>3. Un PC tiene 16 GB de RAM y un SSD de 512 GB. ¿Qué pareja de requisitos de firmware y módulo de confianza debes comprobar para Windows 11?</legend>
+<label><input type="radio" name="JCCM-INF-S04-003" value="0"> A. BIOS exclusivamente heredada y TPM 2.0</label>
+<label><input type="radio" name="JCCM-INF-S04-003" value="1"> B. UEFI con capacidad de arranque seguro y TPM 1.2</label>
+<label><input type="radio" name="JCCM-INF-S04-003" value="2"> C. UEFI sin capacidad de arranque seguro y TPM 2.0</label>
+<label><input type="radio" name="JCCM-INF-S04-003" value="3"> D. UEFI con capacidad de arranque seguro y TPM 2.0</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 3</summary>
+<p><strong>Correcta D.</strong> Microsoft exige firmware UEFI capaz de arranque seguro y TPM 2.0.</p>
+<ul><li><strong>A.</strong> El modo heredado exclusivo carece del requisito UEFI.</li><li><strong>B.</strong> La versión 1.2 queda por debajo de la requerida.</li><li><strong>C.</strong> Tener UEFI sin esa capacidad deja un requisito pendiente.</li></ul>
+<p><strong>¡Foco Examen!</strong> Que la capacidad exista y que una opción esté activada son comprobaciones distintas.</p><a href="https://www.microsoft.com/en-us/windows/windows-11-specifications">Microsoft · requisitos de Windows 11</a></details></fieldset>
+<fieldset id="JCCM-INF-S04-004" data-key="1"><legend>4. Con el equipo desconectado y protección antiestática, la muesca de un DIMM no coincide con la guía del zócalo. ¿Qué procede?</legend>
+<label><input type="radio" name="JCCM-INF-S04-004" value="0"> A. Cerrar las pestañas antes de introducirlo</label>
+<label><input type="radio" name="JCCM-INF-S04-004" value="1"> B. Detenerse y revisar orientación y compatibilidad</label>
+<label><input type="radio" name="JCCM-INF-S04-004" value="2"> C. Actualizar el controlador de memoria desde Windows</label>
+<label><input type="radio" name="JCCM-INF-S04-004" value="3"> D. Reordenar las unidades de arranque</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 4</summary>
+<p><strong>Correcta B.</strong> La llave mecánica debe encajar. Hay que comprobar el módulo y su posición antes de presionar.</p>
+<ul><li><strong>A.</strong> Los cierres deben sujetar el módulo una vez asentado.</li><li><strong>C.</strong> Un controlador no altera la geometría del conector.</li><li><strong>D.</strong> El orden de arranque selecciona dispositivos de inicio, sin modificar el zócalo.</li></ul>
+<p><strong>¡Foco Examen!</strong> La capacidad en GB no determina la compatibilidad física.</p><a href="https://www.kingston.com/en/support/technical/how-to-install-memory-desktop-pc">Kingston · montaje de memoria DIMM</a></details></fieldset>
+<fieldset id="JCCM-INF-S04-005" data-key="3"><legend>5. Windows Setup se ha iniciado en modo UEFI. El disco de sistema está en MBR y contiene archivos que deben conservarse. ¿Cuál es la actuación adecuada?</legend>
+<label><input type="radio" name="JCCM-INF-S04-005" value="0"> A. Borrar las particiones para que Setup las regenere</label>
+<label><input type="radio" name="JCCM-INF-S04-005" value="1"> B. Formatear el volumen en NTFS y conservar MBR</label>
+<label><input type="radio" name="JCCM-INF-S04-005" value="2"> C. Cambiar la letra de la unidad</label>
+<label><input type="radio" name="JCCM-INF-S04-005" value="3"> D. Comprobar el respaldo y evaluar una conversión compatible a GPT antes de modificar el disco</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 5</summary>
+<p><strong>Correcta D.</strong> Con el modo UEFI exigido se necesita GPT para ese disco de arranque. La conversión requiere validar el caso y disponer de recuperación.</p>
+<ul><li><strong>A.</strong> Borrar particiones compromete los datos que se deben preservar.</li><li><strong>B.</strong> NTFS es un sistema de archivos. Formatear destruye datos y no resuelve el estilo de partición.</li><li><strong>C.</strong> La letra identifica un volumen dentro del sistema y no cambia la tabla de particiones.</li></ul>
+<p><strong>¡Foco Examen!</strong> Distingue modo de inicio, estilo de partición y sistema de archivos.</p><a href="https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-setup-installing-using-the-mbr-or-gpt-partition-style?view=windows-11">Microsoft · UEFI y GPT</a></details></fieldset>
+<fieldset id="JCCM-INF-S04-006" data-key="0"><legend>6. Dos dispositivos aparecen con el mismo nombre comercial. ¿Qué propiedad utiliza Windows para asociar el dispositivo con un paquete de controlador compatible?</legend>
+<label><input type="radio" name="JCCM-INF-S04-006" value="0"> A. Id. de hardware</label>
+<label><input type="radio" name="JCCM-INF-S04-006" value="1"> B. Letra de unidad</label>
+<label><input type="radio" name="JCCM-INF-S04-006" value="2"> C. Nombre de usuario</label>
+<label><input type="radio" name="JCCM-INF-S04-006" value="3"> D. Etiqueta del volumen</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 6</summary>
+<p><strong>Correcta A.</strong> Es una cadena que Windows contrasta con los identificadores declarados por los paquetes.</p>
+<ul><li><strong>B.</strong> La letra facilita el acceso a un volumen y puede cambiar.</li><li><strong>C.</strong> La cuenta identifica al usuario que inicia sesión.</li><li><strong>D.</strong> La etiqueta describe el volumen, no el dispositivo que se enumera.</li></ul>
+<p><strong>¡Foco Examen!</strong> Un identificador de hardware puede corresponder a muchas unidades del mismo modelo.</p><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/install/hardware-ids">Microsoft · identificadores de hardware</a></details></fieldset>
+<fieldset id="JCCM-INF-S04-007" data-key="2"><legend>7. ¿Qué indica específicamente el código 28 del Administrador de dispositivos?</legend>
+<label><input type="radio" name="JCCM-INF-S04-007" value="0"> A. El dispositivo se ha deshabilitado manualmente</label>
+<label><input type="radio" name="JCCM-INF-S04-007" value="1"> B. El arranque se produjo en modo heredado</label>
+<label><input type="radio" name="JCCM-INF-S04-007" value="2"> C. Los controladores del dispositivo no están instalados</label>
+<label><input type="radio" name="JCCM-INF-S04-007" value="3"> D. Ha terminado una instalación MSI con reinicio pendiente</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 7</summary>
+<p><strong>Correcta C.</strong> Hay que investigar la instalación del controlador, incluida la disponibilidad de un paquete compatible.</p>
+<ul><li><strong>A.</strong> Deshabilitar es otro estado del dispositivo.</li><li><strong>B.</strong> El código se refiere a la instalación del dispositivo, sin determinar el modo de inicio.</li><li><strong>D.</strong> El reinicio pendiente tras una instalación MSI satisfactoria se identifica con 3010.</li></ul>
+<p><strong>¡Foco Examen!</strong> El código identifica el estado. Por sí solo no prueba una avería física.</p><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/install/cm-prob-failed-install">Microsoft · código 28</a></details></fieldset>
+<fieldset id="JCCM-INF-S04-008" data-key="1"><legend>8. Se investiga la instalación de un dispositivo en Windows. ¿Qué registro predeterminado recoge detalles de SetupAPI sobre esa operación?</legend>
+<label><input type="radio" name="JCCM-INF-S04-008" value="0"> A. El log de acceso del servidor web</label>
+<label><input type="radio" name="JCCM-INF-S04-008" value="1"> B. %SystemRoot%\inf\SetupAPI.dev.log</label>
+<label><input type="radio" name="JCCM-INF-S04-008" value="2"> C. El historial de documentos recientes</label>
+<label><input type="radio" name="JCCM-INF-S04-008" value="3"> D. El registro detallado de un MSI de ofimática</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 8</summary>
+<p><strong>Correcta B.</strong> SetupAPI registra allí la instalación de dispositivos y los problemas de firma que detecta.</p>
+<ul><li><strong>A.</strong> Registra peticiones HTTP, ajenas a esta instalación local.</li><li><strong>C.</strong> Enumera archivos utilizados, sin el diagnóstico del controlador.</li><li><strong>D.</strong> Ese archivo corresponde a la transacción de la aplicación indicada.</li></ul>
+<p><strong>¡Foco Examen!</strong> Localiza primero qué componente produjo la incidencia.</p><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/install/setupapi-device-installation-log-entries">Microsoft · registro de SetupAPI</a></details></fieldset>
+<fieldset id="JCCM-INF-S04-009" data-key="0"><legend>9. Una aplicación MSI admite ambos contextos de instalación. Se quiere ofrecer a todos los usuarios de un mismo PC compartido. ¿Qué contexto corresponde?</legend>
+<label><input type="radio" name="JCCM-INF-S04-009" value="0"> A. Por equipo</label>
+<label><input type="radio" name="JCCM-INF-S04-009" value="1"> B. Por usuario en la cuenta técnica</label>
+<label><input type="radio" name="JCCM-INF-S04-009" value="2"> C. Por usuario en el primer turno</label>
+<label><input type="radio" name="JCCM-INF-S04-009" value="3"> D. Por usuario con interfaz silenciosa</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 9</summary>
+<p><strong>Correcta A.</strong> El contexto por equipo proporciona la instalación común para quienes usan el PC.</p>
+<ul><li><strong>B.</strong> Limita la instalación al perfil técnico.</li><li><strong>C.</strong> El perfil del primer turno no abarca las demás cuentas.</li><li><strong>D.</strong> Ocultar la interfaz no cambia el contexto de la instalación.</li></ul>
+<p><strong>¡Foco Examen!</strong> El ámbito del paquete y los permisos sobre los datos de trabajo se verifican por separado.</p><a href="https://learn.microsoft.com/en-us/windows/win32/msi/installation-context">Microsoft · contexto de instalación</a></details></fieldset>
+<fieldset id="JCCM-INF-S04-010" data-key="2"><legend>10. En Windows Installer, ¿qué opción inicia la instalación o configuración de un producto MSI?</legend>
+<label><input type="radio" name="JCCM-INF-S04-010" value="0"> A. /x</label>
+<label><input type="radio" name="JCCM-INF-S04-010" value="1"> B. /qn</label>
+<label><input type="radio" name="JCCM-INF-S04-010" value="2"> C. /i</label>
+<label><input type="radio" name="JCCM-INF-S04-010" value="3"> D. /L</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 10</summary>
+<p><strong>Correcta C.</strong> Es la operación que instala o configura el producto especificado.</p>
+<ul><li><strong>A.</strong> Solicita la desinstalación.</li><li><strong>B.</strong> Controla la visibilidad de la interfaz.</li><li><strong>D.</strong> Configura la escritura del registro de instalación.</li></ul>
+<p><strong>¡Foco Examen!</strong> Operación, presentación y trazabilidad son decisiones independientes.</p><a href="https://learn.microsoft.com/en-us/windows/win32/msi/command-line-options">Microsoft · opciones de Windows Installer</a></details></fieldset>
+<fieldset id="JCCM-INF-S04-011" data-key="1"><legend>11. Un despliegue MSI devuelve 3010. ¿Qué anotarías en el parte?</legend>
+<label><input type="radio" name="JCCM-INF-S04-011" value="0"> A. Fallo fatal</label>
+<label><input type="radio" name="JCCM-INF-S04-011" value="1"> B. Operación satisfactoria que requiere reiniciar para completarse</label>
+<label><input type="radio" name="JCCM-INF-S04-011" value="2"> C. Otra instalación en curso</label>
+<label><input type="radio" name="JCCM-INF-S04-011" value="3"> D. El instalador ya ha iniciado el reinicio</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 11</summary>
+<p><strong>Correcta B.</strong> 3010 indica éxito y exige completar el reinicio antes de dar por validado el puesto.</p>
+<ul><li><strong>A.</strong> El fallo fatal corresponde a 1603.</li><li><strong>C.</strong> La concurrencia de otra instalación se señala con 1618.</li><li><strong>D.</strong> 1641 indica que el instalador ha iniciado el reinicio.</li></ul>
+<p><strong>¡Foco Examen!</strong> Un código distinto de cero puede indicar éxito.</p><a href="https://learn.microsoft.com/en-us/windows/win32/msi/error-codes">Microsoft · códigos de Windows Installer</a></details></fieldset>
+<fieldset id="JCCM-INF-S04-012" data-key="3"><legend>12. El instalador devuelve 1618 durante una actualización. ¿Qué decisión se ajusta al significado del código?</legend>
+<label><input type="radio" name="JCCM-INF-S04-012" value="0"> A. Marcar la actualización como terminada</label>
+<label><input type="radio" name="JCCM-INF-S04-012" value="1"> B. Sustituir la memoria RAM</label>
+<label><input type="radio" name="JCCM-INF-S04-012" value="2"> C. Tratarlo como reinicio ya iniciado</label>
+<label><input type="radio" name="JCCM-INF-S04-012" value="3"> D. Esperar a que termine la otra instalación y reprogramar el intento</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 12</summary>
+<p><strong>Correcta D.</strong> Ya hay una instalación en curso. Debe concluir antes de iniciar la siguiente.</p>
+<ul><li><strong>A.</strong> No hay confirmación de que el producto se haya actualizado.</li><li><strong>B.</strong> El código identifica concurrencia, sin evidenciar un fallo de memoria.</li><li><strong>C.</strong> Un reinicio iniciado por el instalador se identifica con 1641.</li></ul>
+<p><strong>¡Foco Examen!</strong> No confundas una espera por concurrencia con un error fatal del paquete.</p><a href="https://learn.microsoft.com/en-us/windows/win32/msi/error-codes">Microsoft · códigos de Windows Installer</a></details></fieldset></section><div class="controls"><button id="corregir" type="button" hidden>Corregir test</button><button type="button" id="repetir" hidden>Repetir test</button></div><p role="status" id="resultado" tabindex="-1"></p>
+<h2 id="caso">Supuesto · Renovación de cuatro puestos compartidos</h2>
+<p><strong>20 minutos · 4 puntos de práctica.</strong> Cada equipo debe pasar de 8 a 16 GB añadiendo un módulo de 8 GB. La aplicación MSI admite instalación por equipo y debe funcionar con el lector de tarjetas en ambos turnos. Las copias están verificadas y hay una ventana de reinicio autorizada.</p>
+<ol><li>En A el firmware sigue mostrando 8 GB. ¿Cuánta memoria falta en ese puesto y qué revisarías antes de volver a arrancarlo?</li><li>En B el lector muestra código 28. Indica qué significa, qué identificador buscarías y dónde comprobarías el intento de instalación.</li><li>En C el MSI devuelve 3010 y en D devuelve 1618. Decide qué hacer en cada uno y si alguno puede darse por validado solo con ese código.</li><li>Tras completar el despliegue, solo la cuenta técnica ve la aplicación en D. El parte confirma una instalación por usuario. Propón una corrección y una prueba de aceptación para los cuatro puestos.</li></ol>
+<details><summary>Ver solución y rúbrica de autoevaluación</summary>
+<ol><li><strong>A · 1 punto.</strong> Faltan 16 − 8 = 8 GB (0,5). Apagar y desconectar, proteger frente a descargas electrostáticas y verificar compatibilidad, ranura y asiento del módulo. Comprobar 16 GB en firmware al reiniciar (0,5).</li>
+<li><strong>B · 1 punto.</strong> Faltan controladores instalados. Localizar el Id. de hardware (0,5). Revisar SetupAPI.dev.log, contrastar el paquete compatible y probar el lector con una tarjeta de prueba tras instalarlo (0,5).</li>
+<li><strong>C y D · 1 punto.</strong> C requiere reiniciar tras el éxito y verificar después (0,5). D debe esperar a que finalice la instalación concurrente y reintentar. Ninguno está validado por el código aislado (0,5).</li>
+<li><strong>Despliegue · 1 punto.</strong> Seguir el procedimiento del fabricante para retirar la instalación del perfil técnico y desplegar por equipo (0,5). Verificar 16 GB por equipo y probar apertura y lectura con cada perfil de turno en cada puesto. Son 4 × 2 = 8 pruebas funcionales. Documentar fallos y revertir el cambio afectado si impide trabajar (0,5).</li></ol></details>
+<h2>Fuentes de consulta</h2><ul><li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/systeminfo">Microsoft · systeminfo</a></li><li><a href="https://www.microsoft.com/en-us/windows/windows-11-specifications">Microsoft · requisitos de Windows 11</a></li><li><a href="https://www.kingston.com/en/support/technical/how-to-install-memory-desktop-pc">Kingston · montaje de memoria DIMM</a></li><li><a href="https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-setup-installing-using-the-mbr-or-gpt-partition-style?view=windows-11">Microsoft · UEFI y GPT</a></li><li><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/install/hardware-ids">Microsoft · identificadores de hardware</a></li><li><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/install/cm-prob-failed-install">Microsoft · código 28</a></li><li><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/install/setupapi-device-installation-log-entries">Microsoft · registro de SetupAPI</a></li><li><a href="https://learn.microsoft.com/en-us/windows/win32/msi/installation-context">Microsoft · contexto de instalación</a></li><li><a href="https://learn.microsoft.com/en-us/windows/win32/msi/command-line-options">Microsoft · opciones de Windows Installer</a></li><li><a href="https://learn.microsoft.com/en-us/windows/win32/msi/error-codes">Microsoft · códigos de Windows Installer</a></li></ul>
+<p><a href="#test">Volver al test</a> · <a href="diagnostico-informatica.html">Diagnóstico general de Informática</a> · <a href="index.html#jccm-informatica">Volver a JCCM</a></p>
+</main>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

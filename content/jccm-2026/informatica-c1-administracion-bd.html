@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Administración de bases de datos · T26 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#laboratorio">Laboratorio</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 26 · Parte específica 16 · <strong>26/12/2026</strong></p>
+<h1>Administración de bases de datos</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_1.pdf#page=2">Programa oficial, tema 16</a> · Administración de bases de datos, funciones y responsabilidades. Sistemas de gestión de bases de datos. Tipos, características y elementos. Integridad, control de concurrencia, bloqueos, gestión de autorizaciones y recuperación de errores. El modelo relacional: Definición, arquitectura y objetos.</p>
+<p>Secretaría corrige el número de plazas libres de un curso. Una persona sigue viendo el valor anterior aunque la corrección ya se ha confirmado. Antes de restaurar una copia conviene averiguar qué versión está leyendo esa sesión.</p>
+<h2 id="dba">1. Quién administra los datos</h2>
+<p>Una base de datos reúne datos relacionados. El sistema gestor de bases de datos (SGBD) es el software que permite definirlos, consultarlos, modificarlos y protegerlos. El administrador de bases de datos (DBA) mantiene el servicio y verifica que sus controles funcionen.</p>
+<ul><li><strong>Planificar.</strong> Estimar volumen y crecimiento. Acordar con los responsables del servicio cuánta pérdida de datos y cuánto tiempo de interrupción pueden tolerar.</li>
+<li><strong>Implantar.</strong> Instalar, configurar y actualizar el gestor. Probar los cambios de esquema, preparar la reversión y documentar las dependencias.</li>
+<li><strong>Operar.</strong> Revisar espacio, tiempos de consulta, bloqueos y alertas. Comparar planes de ejecución y estadísticas antes y después de ajustar índices.</li>
+<li><strong>Proteger.</strong> Aplicar permisos aprobados, revisar cuentas, conservar trazas y ensayar recuperaciones en un entorno separado.</li></ul>
+<p>El área responsable define quién puede alterar las plazas y qué significa un dato válido. El DBA traduce esas decisiones a controles técnicos. El equipo de desarrollo delimita las transacciones y trata los errores de la aplicación.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Una consulta lenta puede deberse a una espera por bloqueo. Antes de crear un índice, comprueba si la sesión está ejecutando trabajo o esperando a otra.</aside>
+<h2 id="arquitectura">2. Tipos y arquitectura de un SGBD</h2>
+<p>Clasifica el gestor según el criterio que pregunte el examen. Por modelo de datos, el jerárquico organiza árboles, el de red permite vínculos entre registros, el relacional utiliza relaciones y el orientado a objetos incorpora identidad y comportamiento. Entre los no relacionales destacan documentos, clave-valor, familias de columnas y grafos.</p>
+<p>Por despliegue, un motor embebido como SQLite se integra en el proceso de la aplicación. En cliente-servidor, como PostgreSQL, varios clientes se comunican con un servicio. Un sistema distribuido coordina datos en varios nodos. Un gestor relacional puede ser distribuido.</p>
+<div class="table-wrap" role="region" aria-label="Esquemas de la arquitectura de tres niveles" tabindex="0"><table><thead><tr><th scope="col">Nivel</th><th scope="col">Describe</th><th scope="col">Ejemplo</th></tr></thead><tbody>
+<tr><th scope="row">Externo</th><td>La parte que ve cada perfil.</td><td>El alumnado ve curso y plazas libres.</td></tr>
+<tr><th scope="row">Conceptual</th><td>La estructura lógica global y sus restricciones.</td><td>Curso se identifica por código y tiene un cupo.</td></tr>
+<tr><th scope="row">Interno</th><td>La organización física de los datos.</td><td>Páginas, ficheros e índices de acceso.</td></tr></tbody></table></div>
+<p><strong>Independencia física.</strong> Cambiar la organización interna manteniendo el esquema conceptual. <strong>Independencia lógica.</strong> Modificar el esquema conceptual manteniendo los esquemas externos, por ejemplo al dividir una tabla y conservar la vista utilizada por la aplicación.</p>
+<h3>Cómo se resuelve una consulta</h3>
+<ol><li>El analizador interpreta la sentencia y resuelve nombres con ayuda del catálogo, que almacena metadatos.</li><li>El optimizador compara planes utilizando estadísticas y estimaciones de coste. El ejecutor realiza las operaciones elegidas.</li><li>El gestor de almacenamiento accede a las páginas y el de búferes mantiene datos en memoria. El control de transacciones coordina la concurrencia y la recuperación.</li></ol>
+<p>En Oracle, distingue la base de datos física, formada por ficheros, de la instancia que la gestiona mediante memoria y procesos. En PostgreSQL, una base puede contener varios esquemas que agrupan objetos. En SQLite, varias conexiones pueden acceder al mismo archivo.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Externo, conceptual e interno describen abstracciones de datos. Presentación, lógica de negocio y persistencia describen capas de aplicación.</aside>
+<h2 id="objetos">3. Modelo relacional, objetos e integridad</h2>
+<p>Una relación es un conjunto de tuplas definidas sobre atributos con dominios. El dominio delimita los valores admisibles. El grado cuenta atributos y la cardinalidad cuenta tuplas. En el modelo matemático las tuplas no se repiten ni tienen orden. SQL puede devolver duplicados y exige ORDER BY si se necesita un orden de presentación.</p>
+<ul><li><strong>Tabla.</strong> Guarda filas. Una clave candidata identifica cada fila de forma mínima. La primaria es la candidata elegida.</li><li><strong>Vista ordinaria.</strong> Guarda una definición de consulta. Una vista materializada almacena el resultado y puede necesitar actualización.</li>
+<li><strong>Índice.</strong> Mantiene una estructura auxiliar de acceso. Una secuencia genera valores y puede dejar huecos.</li><li><strong>Rutina y disparador.</strong> Una rutina encapsula operaciones. Un disparador se activa ante un evento definido, por ejemplo una actualización.</li></ul>
+<pre><code>CREATE TABLE Curso (
+  codigo INTEGER PRIMARY KEY,
+  cupo INTEGER NOT NULL CHECK (cupo &gt;= 0),
+  libres INTEGER NOT NULL CHECK (libres BETWEEN 0 AND cupo)
+);
+INSERT INTO Curso VALUES (7, 10, 4);
+CREATE VIEW Oferta AS SELECT codigo, libres FROM Curso;</code></pre>
+<p>La integridad de entidad impide que la clave primaria sea nula o esté duplicada en el modelo relacional. La integridad referencial exige que una clave ajena informada apunte a una clave válida. Las restricciones de dominio y de negocio delimitan los valores y sus relaciones. Aquí se prohíbe tener más plazas libres que cupo.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Si una expresión CHECK devuelve desconocido por un nulo, no basta para rechazarlo. Declara NOT NULL cuando el dato sea obligatorio.</aside>
+<h2 id="concurrencia">4. Transacciones, aislamiento y bloqueos</h2>
+<p>ACID resume cuatro garantías. <strong>Atomicidad</strong> agrupa el trabajo en un todo que se confirma o se deshace. <strong>Consistencia</strong> exige conservar las reglas de validez. <strong>Aislamiento</strong> delimita lo que observan otras transacciones. <strong>Durabilidad</strong> protege los cambios confirmados frente a fallos según las garantías del sistema.</p>
+<p>BEGIN abre la transacción, COMMIT la confirma y ROLLBACK la cancela. SAVEPOINT marca un punto de retorno parcial dentro de la transacción.</p>
+<div class="table-wrap" role="region" aria-label="Anomalías de concurrencia" tabindex="0"><table><thead><tr><th scope="col">Fenómeno</th><th scope="col">Cómo detectarlo</th></tr></thead><tbody>
+<tr><th scope="row">Lectura sucia</th><td>Se lee un cambio ajeno que todavía podría deshacerse.</td></tr>
+<tr><th scope="row">Lectura no repetible</th><td>Al volver a consultar la misma fila dentro de una transacción aparece otro valor tras una confirmación ajena.</td></tr>
+<tr><th scope="row">Fantasma</th><td>La misma condición de búsqueda encuentra un conjunto distinto de filas tras cambios ajenos confirmados.</td></tr>
+<tr><th scope="row">Actualización perdida</th><td>Una escritura calculada con datos antiguos sobrescribe el resultado de otra.</td></tr></tbody></table></div>
+<p>En el esquema clásico, Read Uncommitted permite lecturas sucias. Read Committed las evita. Repeatable Read evita además las lecturas no repetibles, aunque el estándar admite fantasmas. Serializable exige un efecto equivalente a algún orden en serie. PostgreSQL trata Read Uncommitted como Read Committed y su Repeatable Read también evita fantasmas.</p>
+<p>En el modelo clásico de bloqueos, dos lectores con bloqueo compartido son compatibles. Un bloqueo exclusivo entra en conflicto con otro compartido o exclusivo sobre el mismo elemento. Con control multiversión (MVCC), un lector puede consultar una versión anterior mientras otra sesión escribe.</p>
+<p>Hay <strong>interbloqueo</strong> cuando A retiene un recurso y necesita otro que mantiene B, mientras B necesita el de A. El gestor puede abortar una transacción para romper el ciclo. Solicita los recursos en un orden común, acorta las transacciones y prepara reintentos controlados de la operación completa.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Una espera aislada no demuestra un interbloqueo. Busca un ciclo de dependencias entre las sesiones.</aside>
+<h3 id="laboratorio">Laboratorio · dos conexiones y una misma fila</h3>
+<p>Ejemplo de SQLite en modo WAL con conexiones independientes. A empieza una transacción de lectura y consulta el curso 7. B inicia una escritura y cambia las plazas libres de <strong>4 a 3</strong>. Elige cómo termina B y predice qué verá A antes y después de renovar su lectura.</p>
+<div id="sim" hidden><div class="controls"><button id="confirmar" type="button">B · COMMIT</button><button id="cancelar" type="button">B · ROLLBACK</button><button id="renovar" type="button">A · Finalizar y volver a leer</button><button id="inicio" type="button">Reiniciar</button></div><p id="decision" role="status"></p></div>
+<details><summary>Comprobar el razonamiento</summary><p>A conserva su instantánea con <strong>4 plazas</strong> durante la transacción. Si B confirma, la nueva lectura de A devuelve <strong>3</strong>. Si B cancela, devuelve <strong>4</strong>. En PostgreSQL con Read Committed una nueva sentencia de lectura puede ver cambios ya confirmados dentro de la misma transacción.</p></details>
+<h2 id="permisos">5. Gestión de autorizaciones</h2>
+<p>La autenticación comprueba la identidad. La autorización decide qué acciones permite esa identidad. La auditoría deja evidencias de las operaciones. Asigna derechos mediante roles, separa administración y uso diario y revisa privilegios heredados.</p>
+<pre><code>-- PostgreSQL. El rol ya existe y tiene acceso al esquema.
+GRANT SELECT ON Oferta TO consulta_cursos;
+REVOKE SELECT ON Oferta FROM consulta_cursos;</code></pre>
+<p>Comprueba el efecto con una cuenta representativa. Revisar solo la concesión directa puede ocultar permisos obtenidos a través de otros roles o de PUBLIC. En PostgreSQL, WITH GRANT OPTION permite conceder a terceros el privilegio recibido sobre el objeto.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Quitar una vía de acceso no elimina necesariamente todas las demás. Revisa los privilegios efectivos.</aside>
+<h2 id="recuperacion">6. Recuperación de errores</h2>
+<ul><li><strong>Error de operación sin confirmar.</strong> Revierte la transacción o vuelve al punto de salvaguarda si procede.</li>
+<li><strong>Caída del gestor.</strong> El registro de escritura anticipada (WAL) guarda información de los cambios antes de escribir las páginas correspondientes en su ubicación definitiva. Un punto de control acota el trabajo de recuperación.</li>
+<li><strong>Pérdida de soporte o borrado confirmado.</strong> En PostgreSQL, para recuperar un instante concreto se necesita una copia base adecuada y la serie continua de registros WAL hasta el objetivo. Restaura por separado, valida los datos y decide cómo reconciliar cambios posteriores legítimos.</li></ul>
+<p>El RPO fija la pérdida de datos tolerable medida en tiempo. El RTO fija el tiempo objetivo de recuperación del servicio. Compara los objetivos con los resultados de una restauración ensayada, incluyendo la verificación funcional.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Un checkpoint no sustituye a la copia de seguridad. ROLLBACK tampoco revierte un COMMIT que ya terminó correctamente.</aside>
+<h2 id="ficha">Ficha rápida</h2><p>Metadatos → catálogo. Ficheros y páginas → nivel interno. Columnas → grado. Filas → cardinalidad. Lectura de datos sin confirmar → sucia. Espera circular → interbloqueo. Pérdida admisible → RPO. Restablecimiento → RTO.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S16-001" data-key="0"><legend>1. Antes de crear un índice para una consulta que acaba de ralentizarse, ¿qué dato permite distinguir una espera de un problema del plan?</legend>
+<label><input type="radio" name="JCCM-INF-S16-001" value="0"> A. El estado de la sesión y qué recurso espera</label>
+<label><input type="radio" name="JCCM-INF-S16-001" value="1"> B. El nombre de la base</label>
+<label><input type="radio" name="JCCM-INF-S16-001" value="2"> C. El número de cuentas creadas</label>
+<label><input type="radio" name="JCCM-INF-S16-001" value="3"> D. La fecha de creación de la tabla</label><button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Permite localizar un bloqueo y la sesión que lo mantiene.</li><li>Identifica el catálogo de trabajo.</li><li>No indica quién bloquea la consulta.</li><li>No describe la actividad actual.</li></ol><a href="#dba">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S16-002" data-key="2"><legend>2. Se cambia la ubicación de los ficheros sin modificar las relaciones lógicas. ¿Qué propiedad se ilustra?</legend>
+<label><input type="radio" name="JCCM-INF-S16-002" value="0"> A. Independencia lógica</label>
+<label><input type="radio" name="JCCM-INF-S16-002" value="1"> B. Atomicidad</label>
+<label><input type="radio" name="JCCM-INF-S16-002" value="2"> C. Independencia física</label>
+<label><input type="radio" name="JCCM-INF-S16-002" value="3"> D. Integridad de entidad</label><button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Protege las vistas externas frente a cambios conceptuales.</li><li>Trata de confirmar o deshacer una unidad completa.</li><li>Se modifica el almacenamiento manteniendo el nivel conceptual.</li><li>Se refiere a la identidad de las filas.</li></ol><a href="#arquitectura">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S16-003" data-key="1"><legend>3. ¿Qué elemento contiene definiciones de columnas y restricciones consultables por el gestor?</legend>
+<label><input type="radio" name="JCCM-INF-S16-003" value="0"> A. El conjunto de resultados</label>
+<label><input type="radio" name="JCCM-INF-S16-003" value="1"> B. El catálogo del sistema</label>
+<label><input type="radio" name="JCCM-INF-S16-003" value="2"> C. El registro de escritura anticipada</label>
+<label><input type="radio" name="JCCM-INF-S16-003" value="3"> D. La cola de bloqueos</label><button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Contiene los datos devueltos por una consulta.</li><li>Reúne metadatos sobre objetos y restricciones.</li><li>Está orientado a la recuperación de cambios.</li><li>Describe solicitudes de acceso en espera.</li></ol><a href="#arquitectura">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S16-004" data-key="3"><legend>4. En Oracle, ¿qué elementos caracterizan a una instancia frente a los ficheros de la base?</legend>
+<label><input type="radio" name="JCCM-INF-S16-004" value="0"> A. Filas y columnas</label>
+<label><input type="radio" name="JCCM-INF-S16-004" value="1"> B. Ficheros de datos y de control</label>
+<label><input type="radio" name="JCCM-INF-S16-004" value="2"> C. Claves candidatas y ajenas</label>
+<label><input type="radio" name="JCCM-INF-S16-004" value="3"> D. Memoria y procesos de la instancia</label><button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Describen relaciones.</li><li>Forman parte del almacenamiento físico.</li><li>Definen identidad y referencias.</li><li>Gestionan el acceso a la base física.</li></ol><a href="#arquitectura">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S16-005" data-key="1"><legend>5. Una relación tiene <strong>6 atributos</strong> y <strong>80 tuplas</strong>. Tras borrar <strong>5 tuplas</strong>, ¿cuáles son su grado y su cardinalidad?</legend>
+<label><input type="radio" name="JCCM-INF-S16-005" value="0"> A. 5 y 80</label>
+<label><input type="radio" name="JCCM-INF-S16-005" value="1"> B. 6 y 75</label>
+<label><input type="radio" name="JCCM-INF-S16-005" value="2"> C. 75 y 6</label>
+<label><input type="radio" name="JCCM-INF-S16-005" value="3"> D. 6 y 80</label><button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Confunde las filas eliminadas con los atributos.</li><li>El grado permanece y la cardinalidad disminuye.</li><li>Invierte ambos conceptos.</li><li>Ignora el borrado.</li></ol><a href="#objetos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S16-006" data-key="3"><legend>6. ¿Qué objeto conserva el resultado de una consulta y puede necesitar un refresco para incorporar cambios?</legend>
+<label><input type="radio" name="JCCM-INF-S16-006" value="0"> A. Vista ordinaria</label>
+<label><input type="radio" name="JCCM-INF-S16-006" value="1"> B. Secuencia</label>
+<label><input type="radio" name="JCCM-INF-S16-006" value="2"> C. Disparador</label>
+<label><input type="radio" name="JCCM-INF-S16-006" value="3"> D. Vista materializada</label><button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Conserva la definición de consulta.</li><li>Genera valores.</li><li>Ejecuta acciones ante un evento.</li><li>Almacena filas calculadas que pueden quedar desactualizadas.</li></ol><a href="#objetos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S16-007" data-key="0"><legend>7. En una columna que admite nulos, ¿qué ocurre con CHECK (libres &gt;= 0) si se intenta guardar NULL sin otras restricciones?</legend>
+<label><input type="radio" name="JCCM-INF-S16-007" value="0"> A. Puede aceptarse porque el resultado es desconocido</label>
+<label><input type="radio" name="JCCM-INF-S16-007" value="1"> B. Se convierte automáticamente en cero</label>
+<label><input type="radio" name="JCCM-INF-S16-007" value="2"> C. Se rechaza porque la comparación devuelve falso</label>
+<label><input type="radio" name="JCCM-INF-S16-007" value="3"> D. Se elimina la fila anterior</label><button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Para impedirlo se añade NOT NULL.</li><li>CHECK no transforma el dato.</li><li>Comparar un nulo con cero da desconocido.</li><li>La validación no ordena un borrado.</li></ol><a href="#objetos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S16-008" data-key="2"><legend>8. Durante una transacción se repite la búsqueda de cursos con plazas. Otra sesión ha insertado y confirmado un curso que ahora aparece. ¿Qué fenómeno describe?</legend>
+<label><input type="radio" name="JCCM-INF-S16-008" value="0"> A. Lectura sucia</label>
+<label><input type="radio" name="JCCM-INF-S16-008" value="1"> B. Actualización perdida</label>
+<label><input type="radio" name="JCCM-INF-S16-008" value="2"> C. Lectura fantasma</label>
+<label><input type="radio" name="JCCM-INF-S16-008" value="3"> D. Interbloqueo</label><button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>La inserción ya se confirmó.</li><li>No se sobrescribe una escritura anterior.</li><li>Cambia el conjunto que cumple la condición.</li><li>No hay espera circular.</li></ol><a href="#concurrencia">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S16-009" data-key="3"><legend>9. A mantiene el bloqueo de X y espera Y. B mantiene el de Y y espera X. ¿Qué medida preventiva ataca directamente esta causa?</legend>
+<label><input type="radio" name="JCCM-INF-S16-009" value="0"> A. Aumentar el tiempo máximo de espera</label>
+<label><input type="radio" name="JCCM-INF-S16-009" value="1"> B. Crear una vista ordinaria</label>
+<label><input type="radio" name="JCCM-INF-S16-009" value="2"> C. Añadir copias de seguridad</label>
+<label><input type="radio" name="JCCM-INF-S16-009" value="3"> D. Pedir los recursos siempre en el mismo orden</label><button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>El ciclo seguiría existiendo.</li><li>No cambia el orden de adquisición.</li><li>Ayuda a recuperar datos, no evita el ciclo.</li><li>Evita que cada sesión adquiera primero el recurso opuesto.</li></ol><a href="#concurrencia">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S16-010" data-key="0"><legend>10. En el laboratorio SQLite WAL, B confirma el cambio después de que A haya leído cuatro plazas. ¿Qué lee A antes de finalizar su misma transacción de lectura?</legend>
+<label><input type="radio" name="JCCM-INF-S16-010" value="0"> A. Cuatro</label>
+<label><input type="radio" name="JCCM-INF-S16-010" value="1"> B. Tres</label>
+<label><input type="radio" name="JCCM-INF-S16-010" value="2"> C. Cero</label>
+<label><input type="radio" name="JCCM-INF-S16-010" value="3"> D. Un valor nulo</label><button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Conserva la instantánea de su lectura.</li><li>Es el valor que verá al renovar la lectura.</li><li>El cambio no elimina plazas adicionales.</li><li>La columna lo prohíbe y no se ha escrito ese valor.</li></ol><a href="#laboratorio">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S16-011" data-key="2"><legend>11. Un usuario de PostgreSQL conserva acceso a una vista tras retirarle el permiso directo. ¿Qué comprobarías primero?</legend>
+<label><input type="radio" name="JCCM-INF-S16-011" value="0"> A. La última copia base</label>
+<label><input type="radio" name="JCCM-INF-S16-011" value="1"> B. La cardinalidad de la vista</label>
+<label><input type="radio" name="JCCM-INF-S16-011" value="2"> C. Las concesiones a PUBLIC y a roles heredados</label>
+<label><input type="radio" name="JCCM-INF-S16-011" value="3"> D. El orden físico de los registros</label><button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No describe las autorizaciones actuales.</li><li>La cantidad de filas no otorga permisos.</li><li>Pueden seguir proporcionando SELECT.</li><li>No cambia los privilegios.</li></ol><a href="#permisos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S16-012" data-key="1"><legend>12. ¿Qué función desempeña un punto de control en la recuperación de una caída?</legend>
+<label><input type="radio" name="JCCM-INF-S16-012" value="0"> A. Sustituye las copias base</label>
+<label><input type="radio" name="JCCM-INF-S16-012" value="1"> B. Acota el trabajo de recuperación del gestor</label>
+<label><input type="radio" name="JCCM-INF-S16-012" value="2"> C. Permite cancelar cualquier confirmación pasada</label>
+<label><input type="radio" name="JCCM-INF-S16-012" value="3"> D. Garantiza que ningún usuario quede bloqueado</label><button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No protege por sí solo contra la pérdida del soporte.</li><li>Permite partir del estado registrado para rehacer los cambios necesarios.</li><li>No es un punto de salvaguarda de la sesión.</li><li>No elimina conflictos entre operaciones.</li></ol><a href="#recuperacion">Repasar este apartado</a></details></fieldset></section>
+<div class="controls"><button id="corregir" hidden type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" aria-live="polite" tabindex="-1"></p>
+<h2 id="caso">Supuesto · Incidencia en la oferta de cursos</h2>
+<p>Tiempo orientativo de <strong>20 minutos</strong>. En PostgreSQL, un borrado erróneo confirmado a las <strong>10:00</strong> deja el servicio fuera de uso. Hay una copia base previa y registros continuos hasta las <strong>09:58</strong>. El servicio se valida a las <strong>10:26</strong>. El objetivo de pérdida máxima es de <strong>3 minutos</strong> y el de recuperación, de <strong>25 minutos</strong>.</p>
+<ol><li>Elige una estrategia de recuperación y explica por qué no basta un ROLLBACK.</li><li>Calcula ambos intervalos y comprueba los objetivos.</li><li>Propón controles para validar la recuperación y reconciliar los datos que faltan.</li><li>El personal de consulta solo necesita código y plazas libres. ¿Cómo evitarías que pudiera repetir el borrado?</li></ol>
+<details><summary>Solución · un punto por apartado completo</summary><ol>
+<li>Restaurar la copia base en un entorno separado y reproducir los registros WAL disponibles hasta las <strong>09:58</strong>. El borrado ya se confirmó y queda fuera del alcance de un ROLLBACK posterior.</li>
+<li>La ventana de posible pérdida es de <strong>2 minutos</strong>. Cumple el RPO. El servicio tarda <strong>26 minutos</strong> en recuperarse y supera el RTO en <strong>1 minuto</strong>.</li>
+<li>Comprobar el catálogo de cursos, restricciones y recuentos. Contrastar las operaciones posteriores a las <strong>09:58</strong> con justificantes independientes, recuperar solo las válidas que falten y evitar duplicados. Probar la consulta real antes de reabrir.</li>
+<li>Conceder al rol SELECT sobre Oferta. Comprobar que no es propietario y que carece de permisos de borrado directos o heredados sobre los objetos afectados. Probar con una cuenta equivalente en un entorno aislado.</li></ol></details>
+<h2 id="fuentes">Fuentes y práctica complementaria</h2>
+<ul><li><a href="https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/introduction-to-oracle-database.html">Oracle, base e instancia</a> · <a href="https://sqlite.org/isolation.html">SQLite, aislamiento en modo WAL</a></li>
+<li>PostgreSQL · <a href="https://www.postgresql.org/docs/current/transaction-iso.html">Aislamiento</a> · <a href="https://www.postgresql.org/docs/current/explicit-locking.html">Bloqueos</a> · <a href="https://www.postgresql.org/docs/current/ddl-priv.html">Privilegios</a> · <a href="https://www.postgresql.org/docs/current/continuous-archiving.html">Recuperación a un instante</a></li>
+<li>TIC Toledo · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-21">T21, administración</a> · <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-22">T22, restricciones y transacciones</a>.</li></ul></main>
+<script>
+(() => {
+ const el = id => document.getElementById(id);
+ let resultado;
+ function paso(accion) {
+   if (accion === 'inicio') resultado = '';
+   if (accion === 'confirmar') resultado = 'COMMIT';
+   if (accion === 'cancelar') resultado = 'ROLLBACK';
+   const nueva = accion === 'renovar';
+   const valor = resultado === 'COMMIT' ? 3 : 4;
+   el('decision').textContent = !resultado ? 'A lee 4. B ve su cambio a 3, aún sin confirmar.' :
+     'B · ' + resultado + '. Valor confirmado: ' + valor + '. ' + (nueva ? 'A vuelve a leer y ve ' + valor + '.' : 'A sigue viendo 4 en su instantánea.');
+   el('confirmar').disabled = el('cancelar').disabled = Boolean(resultado);
+   el('renovar').disabled = !resultado || nueva;
+ }
+ for (const id of ['confirmar','cancelar','renovar','inicio']) el(id).onclick = () => paso(id);
+ paso('inicio');
+ el('sim').hidden = false;
+})();
+</script>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>
