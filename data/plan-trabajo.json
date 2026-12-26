@@ -302,9 +302,10 @@
             "07/12: localizado el facsímil íntegro de la aprobación inicial de 2004 (BOP 294, pp. 1–5, I.-9981); falta publicación definitiva y se mantiene el tema fuera de evaluación.",
             "07/12: añadidas diez preguntas compartidas de autocorrección, con soluciones y fuentes fechadas: ocho sobre la reforma publicada en BOP 284/2011 y dos sobre el convenio tipo de BOP 46/2021. No habilita el banco oficial ni altera T06 reservado.",
             "08/12: la matriz compartida con diez preguntas y autocorrección no puntuable está accesible en Pages; no cambia el banco activo ni cierra la cadena normativa.",
-            "26/12/2026 · Corrección transversal del hallazgo DOT #8088262467: T06 C2 manual §§12.4,13–15 y fuentes, más ítems documentales 013–020. BOE RDL42/2026 arts.48–49/DT y convalidación contrastados; conservar histórico del Acuerdo provincial 2023, distinguir regla estatal vigente y régimen transitorio. Actualizados duelo 10/3–5, nacimiento 20/34, art.49.1.c y art.49.1.e posterior. PASS estático: 29 IDs y 116 alternativas, 21 ítems intactos, ocho actualizados, clave 014 de 4 a 5 días; programa preguntasDisponible:false, estado BORRADOR y 0 IDs T06 en simulacros. Sin ficha rápida existente; no crearla por simetría. No cierra OAPGT, no activa test, no certifica el resto del tema ni publicación."
+            "26/12/2026 · Corrección transversal del hallazgo DOT #8088262467: T06 C2 manual §§12.4,13–15 y fuentes, más ítems documentales 013–020. BOE RDL42/2026 arts.48–49/DT y convalidación contrastados; conservar histórico del Acuerdo provincial 2023, distinguir regla estatal vigente y régimen transitorio. Actualizados duelo 10/3–5, nacimiento 20/34, art.49.1.c y art.49.1.e posterior. PASS estático: 29 IDs y 116 alternativas, 21 ítems intactos, ocho actualizados, clave 014 de 4 a 5 días; programa preguntasDisponible:false, estado BORRADOR y 0 IDs T06 en simulacros. Sin ficha rápida existente; no crearla por simetría. No cierra OAPGT, no activa test, no certifica el resto del tema ni publicación.",
+            "26/12/2026 · T06 publicado aa0d9d79 y verificado en Pages a 390 y 2560 px. Aviso OAPGT visible, cero opciones de test disponibles."
           ],
-          "nextAction": "Verificar publicación ordinaria de la corrección focal de permisos del 26/12 sin habilitar banco reservado. Para cierre integral, incorporar únicamente nueva evidencia oficial sobre eficacia de reformas OAPGT y cotejar el banco sin habilitar ítems dudosos."
+          "nextAction": "Incorporar nueva evidencia oficial sobre eficacia de reformas OAPGT y cotejar el banco antes de habilitarlo."
         },
         {
           "id": "DIP-C1-02",
@@ -428,7 +429,9 @@
             "content/jccm-2026/inscripcion-turno-libre-2026.html",
             "content/jccm-2026/union-europea-comun.html",
             "content/jccm-2026/tema-04-test.html",
-            "content/jccm-2026/informatica-c1-acceso-datos.html"
+            "content/jccm-2026/informatica-c1-acceso-datos.html",
+            "content/jccm-2026/informatica-c1-organizacion-datos.html",
+            "content/jccm-2026/informatica-c1-arquitectura.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -511,7 +514,10 @@
             "15/12: Pages verificado para tres selectores, cuatro guías, cinco prácticas de 50 preguntas + 8 reservas, portada, inscripción y repaso común UE.",
             "15/12: T04 Auxiliar C2: cuatro incisos del programa oficial corregido y 19 anclas BOE confirmados; matriz enlaza las 45 preguntas ya cotejadas. E2E ordinario 49565570394 validó corrección y reinicio en local y Pages (escritorio/móvil) sobre el mismo banco, que se conserva intacto.",
             "15/12: T03 Auxiliar C2: alineados manual, ficha, aviso, banco y matriz con el programa corregido y las 79 preguntas. Las aserciones de T03 pasaron en el E2E ordinario 49565570394 a 390/1280 local y Pages. 79 enunciados, alternativas y claves idénticos; 54 referencias en matriz. Ejemplo focal de arts. 48.8 y 53.1.",
-            "25/12/2026 · Informática C1 T28 (específico 18). Adaptación de #8065339361 cotejada con el programa individualizado de 20/11/2026, Microsoft, Oracle Java SE 21, OWASP y WHATWG. Guía, ficha, test local de 12 preguntas con 36 distractores explicados, trampa y fuente, supuesto de 15 minutos con rúbrica de cuatro puntos. Enlaces desde ficha y visor sin alterar la acreditación del programa. PASS validador de programas individualizados, navegación de tres itinerarios y seis recorridos de corrección con DOM simulado. SQLite verifica aislamiento de unidad, reversión ante fallo de auditoría y repetición sin duplicar. No prueba controladores reales. Pendientes publicación, teclado y móvil en Pages."
+            "25/12/2026 · Informática C1 T28 (específico 18). Adaptación de #8065339361 cotejada con el programa individualizado de 20/11/2026, Microsoft, Oracle Java SE 21, OWASP y WHATWG. Guía, ficha, test local de 12 preguntas con 36 distractores explicados, trampa y fuente, supuesto de 15 minutos con rúbrica de cuatro puntos. Enlaces desde ficha y visor sin alterar la acreditación del programa. PASS validador de programas individualizados, navegación de tres itinerarios y seis recorridos de corrección con DOM simulado. SQLite verifica aislamiento de unidad, reversión ante fallo de auditoría y repetición sin duplicar. No prueba controladores reales. Pendientes publicación, teclado y móvil en Pages.",
+            "26/12/2026 · Informática C1 T15 (específico 5), reserva #8089707610. Programa individualizado de 20/11/2026, IBM, NIST, PostgreSQL, Python, GNU, W3C y RFC 4180/8259/3629. Guía, ficha, test local con 12 preguntas, 36 distractores explicados, trampas y referencias. Supuesto de importación de 20 min con rúbrica de 4 puntos. PASS validador de programas, visor de tres itinerarios con y sin filtro, seis recorridos de corrección con DOM simulado y comprobación independiente de CSV, duplicados, orden estable, búsqueda y desplazamiento. T28 ya accesible por HTTPS. T15 pendiente de publicación y prueba real. Sin acreditar cobertura completa.",
+            "26/12/2026 · JCCM Informática C1 T12 (específico 2). Epígrafe cotejado en el PDF individualizado de la JCCM, página 2. Arquitectura, CPU, memoria y E/S con ficha, test local de 12 preguntas, 48 alternativas explicadas y supuesto de digitalización. Enlaces en índice y visor. PASS sintaxis, anclas, correspondencia de claves y seis escenarios de corrección y reinicio en DOM simulado.",
+            "26/12/2026 · JCCM Informática C1 T12 y T15. Cuatro tablas en regiones con nombre y foco de teclado, desplazamiento interno y ajuste de impresión. DOT verificó sobre copia del sitio con ambos archivos corregidos que a 390 px la página pasó de 632 a 390 px, y probó a 1280 px, corrección, reinicio y PDF A4. Cotejo independiente de las dos huellas finales, contenido de tablas, 96 opciones y scripts sin cambios."
           ],
           "remainingSubsteps": [
             "T03: comprobar los textos nuevos tras publicación y terminar el cotejo exhaustivo de los apartados del programa (79 preguntas existentes, no 60). No repetir la prueba funcional si la lógica no cambia.",
@@ -525,7 +531,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Verificar tras publicación ordinaria el enlace T28 específico 18, sus 12 correcciones y el supuesto en móvil y escritorio. Mantener el cruce por incisos de Dot con TIC Toledo, sin duplicar bancos ni acreditar cobertura total. Fondo activo (no suspender): aprovechar primero incisos comunes de TIC Toledo y legislación municipal; un bloque específico completo cuando no desplace prioridad inmediata. Objetivo de preparación interna septiembre 2027; previsión institucional último trimestre 2027, aún no fecha oficial. No generar nuevas microfichas aisladas ni repetir guía T1/T2; aumentar intensidad según calendario oficial y finalización de las municipales.",
+          "nextAction": "Verificar tras publicación ordinaria T12 y T15 (específicos 2 y 5) desde índice y visor, corrección, teclado y móvil en Pages. Mantener el cruce por incisos de Dot con TIC Toledo, sin duplicar bancos ni acreditar cobertura total. Fondo activo (no suspender): aprovechar primero incisos comunes de TIC Toledo y legislación municipal; un bloque específico completo cuando no desplace prioridad inmediata. Objetivo de preparación interna septiembre 2027; previsión institucional último trimestre 2027, aún no fecha oficial. No generar nuevas microfichas aisladas ni repetir guía T1/T2; aumentar intensidad según calendario oficial y finalización de las municipales.",
           "priority": "ALTA"
         },
         {
@@ -1122,9 +1128,12 @@
             "25/12/2026 · Base dcdca786. Comprobada por HTTPS y SHA de blob la paridad de 26 + 14 + 28 rutas editoriales anteriores en Pages, incluidas las preguntas sin cambio de T32. Integración focal de #8044819618, #8050277140 y #8054041280. Reproducida la caída a extracto de T33/34/35/39/40. Nueve URL exactas cotejadas con scikit-learn, NIST, Cisco, IEEE 802, CISA y OWASP. Prueba aislada del renderizador real sobre 40 fichas, 320 tarjetas y cinco enlaces negativos. Reproducida la reaparición de un borrador corregido desde otra pestaña. PASS Node con DOM y almacenamiento sintéticos en ambos simulacros, 45 preguntas sin soluciones antes de corregir, correspondencia al barajar, foco, blanco, reanudación, entrega manual y vencimiento, carga concurrente, borrador anterior y cuota. 480 ítems con cuatro alternativas y controles estructurales. Sin cambio de clave de progreso. Pendiente navegador, validación completa de exportación y publicación del nuevo lote.",
             "26/12/2026 · T09 cotejado por incisos con RGPD, LO 3/2018 y AEPD. Añadidos inventario y bloqueo, excepciones de comunicación y supuesto municipal con dos modalidades de 25 y 120 minutos, cuatro criterios de cinco puntos y soluciones ocultas al imprimir. PASS de 288 permutaciones de las 12 preguntas, 36 distractores, dos tablas, siete bloques Foco Examen y renderizado de 320 tarjetas. Pages previo coincide en app, motor TIC v5 y practice. Dot documentó en la versión publicada cinco fichas, minitests y ambos simulacros a 390/1280, incluida reanudación entre pestañas. Paridad de las cuatro rutas T09 verificada antes de editar. El nuevo contenido todavía requiere publicación y prueba de impresión en navegador. La revisión de Dot T10–40 se registra como evidencia externa por bloques, no como certificación integral.",
             "26/12/2026 · Conciliación #8086170135 y #8087138049. DOT validó T09 candidato c8a22b293 a 390/1280, teclado, dos PDF A4 sin soluciones, y árbol de accesibilidad de ambos simulacros; no acredita publicación. T01–03: cotejo de epígrafes por DOT (BOP 235/2026), 36 IDs, 144 alternativas, 24 tarjetas; T01/02 sin cambios, T03 incorpora Reglamento Orgánico del Pleno BOP 140/2026 y corrección 146/2026 mediante delta exacto. Se verificaron independientemente las tres bases y los tres hashes del candidato, 12 IDs/claves/opciones intactos y 8 tarjetas. La fuente municipal PDF fue comprobada por DOT, la consulta web independiente no pudo abrirla; BOE LRBRL consultado. El candidato queda pendiente de publicación y de contraste público. 35/40 con cotejo documentado incluyendo T03/T09 candidatos; no significa 35 temas cerrados. T04–05 reservados; quedan T06–08 por cotejar.",
-            "26/12/2026 · Conciliación #8088262467 T06–08: DOT cotejó los tres epígrafes del BOP 235, 36 preguntas, 144 alternativas, 108 distractores y 24 tarjetas, 44 aserciones y navegador candidato. T07–08 conformes sin modificar archivos. T06: bases y hashes del delta DOT idénticos; relectura independiente de RDL 42/2026 arts. 48–49/DT y convalidación, Ley 4/2026 DF11 y Ley 10/2026 CLM art.17 en DOCM original. Integrada ficha exacta y mejorado manual candidato con dos tablas, tres Foco Examen, distinción cómputo nacimiento/adopción, régimen transitorio, reingreso sin reserva y redacción posterior del art.49.1.e. PASS estático: 8 tarjetas, 12 preguntas sin modificar, 20=6+11+3/34=6+22+6, tablas 12 filas correctas y fechas. La QA de DOT corresponde al candidato anterior a la ampliación exclusivamente del manual; falta revisión de render final y publicación. Acumulado 38/40 con cotejo documentado: 35 conformes en publicación anterior y T03/T06/T09 privados pendientes, T04–05 reservados. No implica cierre integral."
+            "26/12/2026 · Conciliación #8088262467 T06–08: DOT cotejó los tres epígrafes del BOP 235, 36 preguntas, 144 alternativas, 108 distractores y 24 tarjetas, 44 aserciones y navegador candidato. T07–08 conformes sin modificar archivos. T06: bases y hashes del delta DOT idénticos; relectura independiente de RDL 42/2026 arts. 48–49/DT y convalidación, Ley 4/2026 DF11 y Ley 10/2026 CLM art.17 en DOCM original. Integrada ficha exacta y mejorado manual candidato con dos tablas, tres Foco Examen, distinción cómputo nacimiento/adopción, régimen transitorio, reingreso sin reserva y redacción posterior del art.49.1.e. PASS estático: 8 tarjetas, 12 preguntas sin modificar, 20=6+11+3/34=6+22+6, tablas 12 filas correctas y fechas. La QA de DOT corresponde al candidato anterior a la ampliación exclusivamente del manual; falta revisión de render final y publicación. Acumulado 38/40 con cotejo documentado: 35 conformes en publicación anterior y T03/T06/T09 privados pendientes, T04–05 reservados. No implica cierre integral.",
+            "26/12/2026 · TIC Toledo. Cotejo acumulado de 40/40 epígrafes según entregas por bloques, 480 claves y 320 tarjetas. Publicación aa0d9d79 verificada en T03, T06 y T09 a 390 y 2560 px, 36 preguntas visibles y supuesto T09 por teclado. T04–05 integrados en privado tras cotejo con BOE. T04 precisa doble silencio e interrupción. T05 corrige representación, plazos y art. 96.7 con tabla de aplicación. Claves y opciones intactas. DOT probó candidatos previos al refuerzo editorial de ambos manuales.",
+            "26/12/2026 · Comprobación de 35 archivos idénticos entre main privado y site (32 supuestos T09–40, índice TIC, motor del simulacro y practice.html). Ampliación de pruebas: enlaces, tiempos, baremos, soluciones plegadas y estilos de impresión de los 32 supuestos. Media del T17, 80 simulacros y 861 distribuciones de titulares por 4 escenarios de reservas (3.444 casos) correctos. Detectados en copia aislada tres fallos inducidos de enlace, solución abierta y penalización.",
+            "26/12/2026 · DOT #8092450762. Sobre copia aislada con los seis recursos finales de T04–05 y 40 bancos, Chromium 390 y 1280 px, 16 tarjetas y 24 preguntas. Tres intentos sintéticos de simulacro con reservas separadas y notas 5, 0 y 4,75. Aún pendiente verificar la versión desplegada."
           ],
-          "nextAction": "Coordinar liberación o entrega de T04–05 (únicos epígrafes pendientes de cotejo según #8088262467); comprobar T03/T06/T09 tras publicación ordinaria, incluidos render y pruebas de la versión final. Conciliar evidencias T01–40 para cierre solo al cumplir aceptación. Impacto de permisos en Diputación C2 T06 corregido (pendiente publicación); revisar si el nuevo silencio de DA14.i afecta a contenidos activos, sin campañas genéricas."
+          "nextAction": "Verificar tras publicación ordinaria T04–05 (manuales finales, tabla móvil, ficha y banco T05) y conciliar pruebas de simulacros y supuestos con los criterios de aceptación. Mantener fecha oficial pendiente."
         }
       ]
     },
@@ -11526,6 +11535,65 @@
         "content/diputacion-toledo-auxiliar-c2/tema-06/fuentes.md"
       ],
       "limit": "DIP-C2-01 continúa BLOQUEADA; no se ha modificado programa, matriz, motor ni simulacros. Cotejo focal, no navegador ni publicación del nuevo lote. Sin cambio de estados ni denominador."
+    },
+    {
+      "id": "LOG-20261226-TIC-T04-T05-PAGES",
+      "at": "2026-12-26",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01",
+        "DIP-C2-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · TIC Toledo. Cotejo acumulado de 40/40 epígrafes según entregas por bloques, 480 claves y 320 tarjetas. Publicación aa0d9d79 verificada en T03, T06 y T09 a 390 y 2560 px, 36 preguntas visibles y supuesto T09 por teclado. T04–05 integrados en privado tras cotejo con BOE. T04 precisa doble silencio e interrupción. T05 corrige representación, plazos y art. 96.7 con tabla de aplicación. Claves y opciones intactas. DOT probó candidatos previos al refuerzo editorial de ambos manuales.",
+      "evidence": [
+        "content/toledo-especialista-tic-c1/tema-04/manual.md",
+        "content/toledo-especialista-tic-c1/tema-05/manual.md",
+        "content/toledo-especialista-tic-c1/tema-05/ficha-rapida.json",
+        "content/toledo-especialista-tic-c1/tema-05/preguntas.json"
+      ],
+      "limit": "38 temas cotejados con versión publicada conforme. Pendientes las versiones finales T04–05. Diputación C2 T06 publicado, banco bloqueado por OAPGT."
+    },
+    {
+      "id": "LOG-20261226-TIC-PRUEBAS-32-861",
+      "at": "2026-12-26",
+      "taskIds": [
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "26/12/2026 · Comprobación de 35 archivos idénticos entre main privado y site (32 supuestos T09–40, índice TIC, motor del simulacro y practice.html). Ampliación de pruebas: enlaces, tiempos, baremos, soluciones plegadas y estilos de impresión de los 32 supuestos. Media del T17, 80 simulacros y 861 distribuciones de titulares por 4 escenarios de reservas (3.444 casos) correctos. Detectados en copia aislada tres fallos inducidos de enlace, solución abierta y penalización.",
+      "evidence": [],
+      "limit": "Pruebas estáticas de los supuestos y de ejecución local del motor. No sustituyen la comprobación en navegador de T04–05 tras publicación."
+    },
+    {
+      "id": "LOG-20261226-JCCM-INF-T12-ARQUITECTURA",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T12 (específico 2). Epígrafe cotejado en el PDF individualizado de la JCCM, página 2. Arquitectura, CPU, memoria y E/S con ficha, test local de 12 preguntas, 48 alternativas explicadas y supuesto de digitalización. Enlaces en índice y visor. PASS sintaxis, anclas, correspondencia de claves y seis escenarios de corrección y reinicio en DOM simulado.",
+      "evidence": [
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/informatica-c1-arquitectura.html",
+        "data/programa-jccm-informatica-c1-2025-2026.json"
+      ],
+      "limit": "Pendiente de publicación y prueba en navegador. No modifica la cobertura acreditada ni el progreso individual."
+    },
+    {
+      "id": "LOG-20261226-JCCM-T12-T15-TABLAS-TIC-QA",
+      "at": "2026-12-26",
+      "taskIds": [
+        "JCCM-2026-01",
+        "STUDY-TOLEDO-TIC-C1-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "26/12/2026 · JCCM Informática C1 T12 y T15. Cuatro tablas en regiones con nombre y foco de teclado, desplazamiento interno y ajuste de impresión. DOT verificó sobre copia del sitio con ambos archivos corregidos que a 390 px la página pasó de 632 a 390 px, y probó a 1280 px, corrección, reinicio y PDF A4. Cotejo independiente de las dos huellas finales, contenido de tablas, 96 opciones y scripts sin cambios.",
+      "evidence": [
+        "content/jccm-2026/informatica-c1-arquitectura.html",
+        "content/jccm-2026/informatica-c1-organizacion-datos.html"
+      ],
+      "limit": "TIC T04–05 y JCCM T12/T15 en copias de prueba. Verificar tras publicación en Pages. Quedan comprobaciones de contraste manual en móvil."
     }
   ],
   "decisions": [
@@ -11967,5 +12035,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-26T08:57:12.000Z"
+  "updatedAtUtc": "2026-12-26T12:21:09.000Z"
 }

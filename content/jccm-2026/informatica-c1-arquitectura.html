@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arquitectura de ordenadores · T12 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 12 · Parte específica 2</p>
+<h1>Arquitectura de ordenadores</h1>
+<p>Una oficina digitaliza expedientes. El escáner entrega una imagen, el equipo reconoce el texto y el resultado se guarda en un SSD. Sigue ese recorrido para distinguir quién calcula, dónde están los datos y cómo se mueven.</p>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_1.pdf#page=2">Programa oficial, página 2</a> · Arquitectura de ordenadores. Elementos básicos. Funciones. La unidad central de proceso. La memoria principal. Memorias: tipos, características y modos de funcionamiento. Buses y conexiones de E/S.</p>
+<h2 id="cpu">1. Elementos y funciones de la CPU</h2>
+<p>En el modelo de programa almacenado, la memoria contiene instrucciones y datos. En el modelo clásico de von Neumann comparten espacio de memoria. Harvard separa instrucciones y datos. Un procesador actual puede separar las cachés de instrucciones y datos y compartir la memoria principal.</p>
+<ol><li><strong>Captación.</strong> El contador de programa (PC) indica qué instrucción buscar. En un modelo sencillo, su dirección pasa al registro de direcciones (MAR). El registro de datos (MDR) recibe el contenido leído y la instrucción se guarda en el IR.</li>
+<li><strong>Decodificación.</strong> La unidad de control interpreta el código de operación y coordina las señales que seleccionan registros, memoria y operación.</li>
+<li><strong>Ejecución.</strong> La unidad aritmético-lógica (ALU) suma, compara y realiza operaciones lógicas. Los indicadores de estado pueden reflejar cero, signo, acarreo o desbordamiento.</li>
+<li><strong>Resultado.</strong> Según la instrucción se actualiza un registro, se escribe en memoria o cambia el flujo. Un salto tomado modifica la dirección de continuación.</li></ol>
+<p>Ejemplo simplificado con instrucciones de 4 bytes. Si se capta la instrucción de la dirección 100, la siguiente dirección secuencial es 104. Si esa instrucción salta a 200, la próxima captación se hará en 200. La segmentación permite solapar etapas de varias instrucciones.</p>
+<p>Tiempo de CPU = instrucciones ejecutadas × ciclos medios por instrucción (CPI) ÷ frecuencia en Hz. Con 600 millones de instrucciones, CPI 2 y 3 GHz, se emplean <strong>0,4 segundos</strong>. El tiempo de espera del escáner se mide aparte.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> El IR contiene la instrucción que se interpreta. El PC orienta la siguiente captación. Una frecuencia mayor por sí sola no garantiza menor tiempo de ejecución.</aside>
+<h2 id="mem">2. Memoria principal y jerarquía</h2>
+<div class="table-wrap" role="region" aria-label="Jerarquía de memoria, desplazamiento horizontal disponible" tabindex="0"><table><thead><tr><th scope="col">Elemento</th><th scope="col">Uso habitual</th><th scope="col">Al cortar la alimentación</th></tr></thead><tbody>
+<tr><td>Registros</td><td>Operandos inmediatos de la CPU</td><td>Volátiles</td></tr>
+<tr><td>Caché SRAM</td><td>Copias de bloques de uso probable. No necesita refresco periódico.</td><td>Volátil</td></tr>
+<tr><td>RAM principal DRAM</td><td>Programas y datos activos. Necesita refresco periódico.</td><td>Volátil</td></tr>
+<tr><td>ROM y flash</td><td>Firmware. La flash admite borrado eléctrico por bloques y reprogramación.</td><td>Conservan datos</td></tr>
+<tr><td>SSD convencional</td><td>Almacenamiento persistente, normalmente flash NAND</td><td>Conserva lo grabado</td></tr></tbody></table></div>
+<p>En una memoria de acceso aleatorio se selecciona una dirección directamente. En una cinta, el acceso secuencial exige recorrer las posiciones intermedias. SDRAM sincroniza las operaciones con el reloj. DDR transfiere datos en ambos flancos. Doble canal permite usar dos canales de memoria y es una característica distinta de DDR.</p>
+<p>La caché aprovecha la <strong>localidad temporal</strong> al reutilizar datos recientes y la <strong>espacial</strong> al leer direcciones próximas. En escritura directa se actualiza también el nivel inferior. En escritura diferida un bloque modificado puede quedar pendiente hasta su expulsión.</p>
+<p>La latencia mide cuánto se espera para recibir el dato. El ancho de banda mide el volumen por unidad de tiempo. Si consultar la caché cuesta 2 ns y un fallo añade 80 ns con probabilidad del 5 %, el tiempo medio es <strong>6 ns</strong> (2 + 0,05 × 80).</p>
+<p>La memoria virtual ofrece a cada proceso un espacio de direcciones. La MMU traduce direcciones virtuales a físicas mediante las tablas de páginas y la TLB guarda traducciones recientes. Un fallo de TLB puede resolverse consultando las tablas sin acceder al disco.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> «Estática» significa que la SRAM conserva el bit sin refresco mientras recibe alimentación. Al apagar el equipo se pierde.</aside>
+<h2 id="bus">3. Buses y conexiones de entrada y salida</h2>
+<ul><li><strong>Direcciones.</strong> Seleccionan la posición o dispositivo. Con n bits se distinguen 2ⁿ posiciones. Si cada una representa un byte, 32 bits permiten direccionar 4 GiB.</li>
+<li><strong>Datos.</strong> Transportan el contenido. Un camino de 64 bits lleva 8 bytes por transferencia. A 3.200 MT/s, el máximo teórico de un canal así es 25.600 MB/s, es decir, 25,6 GB/s en decimal.</li>
+<li><strong>Control.</strong> Señala operaciones de lectura o escritura y coordina la transferencia. En enlaces modernos las funciones pueden codificarse en paquetes.</li></ul>
+<p>Un enlace serie envía una secuencia por línea. Un bus paralelo transmite varios bits simultáneamente por líneas distintas. PCI Express utiliza enlaces serie punto a punto y puede agrupar carriles. SATA conecta unidades de almacenamiento. USB conecta periféricos. USB-C identifica el conector y hay cables USB-C que solo admiten datos USB 2.0.</p>
+<div class="table-wrap" role="region" aria-label="Mecanismos de entrada y salida, desplazamiento horizontal disponible" tabindex="0"><table><thead><tr><th scope="col">Mecanismo</th><th scope="col">Papel de la CPU</th></tr></thead><tbody>
+<tr><td>Sondeo</td><td>Consulta el estado del periférico de forma repetida.</td></tr>
+<tr><td>Interrupción</td><td>Atiende un aviso y ejecuta la rutina correspondiente.</td></tr>
+<tr><td>DMA</td><td>Prepara una transferencia. El controlador mueve el bloque entre dispositivo y memoria sin que la CPU copie cada palabra.</td></tr></tbody></table></div>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> DMA e interrupciones se pueden combinar. El controlador puede notificar por interrupción que ha terminado de transferir una imagen.</aside>
+<h2 id="ficha">Ficha rápida</h2><ul><li>PC → dirección. IR → instrucción. ALU → operación. Unidad de control → coordinación.</li><li>SRAM → caché. DRAM → memoria principal con refresco. Flash → persistencia.</li><li>1 byte = 8 bits. 1 MB = 10⁶ bytes. 1 MiB = 2²⁰ bytes.</li><li>Capacidad = posiciones × bytes por posición. Caudal = transferencias por segundo × bytes por transferencia.</li><li>USB-C → forma. DMA → movimiento del bloque. Interrupción → aviso.</li></ul>
+<h2 id="test">Test de 12 preguntas</h2><p>Marca una alternativa por pregunta. Puedes dejarla en blanco. La corrección muestra el recuento y permite revisar cada alternativa. Sin penalización en este repaso.</p>
+<noscript>Sin JavaScript, abre la solución de cada pregunta para corregirte de forma manual.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S02-001" data-key="1"><legend>1. En el ciclo clásico, ¿qué registro contiene la instrucción que está decodificando la unidad de control?</legend>
+<label><input type="radio" name="JCCM-INF-S02-001" value="0"> A. PC</label>
+<label><input type="radio" name="JCCM-INF-S02-001" value="1"> B. IR</label>
+<label><input type="radio" name="JCCM-INF-S02-001" value="2"> C. MAR</label>
+<label><input type="radio" name="JCCM-INF-S02-001" value="3"> D. Registro de estado</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Indica la dirección para captar una instrucción.</li><li>Conserva la instrucción que se interpreta.</li><li>Selecciona una dirección de memoria.</li><li>Recoge indicadores como cero o acarreo.</li></ol><a href="#cpu">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S02-002" data-key="3"><legend>2. Una instrucción resta dos enteros para compararlos. ¿Qué unidad efectúa la operación?</legend>
+<label><input type="radio" name="JCCM-INF-S02-002" value="0"> A. Unidad de control</label>
+<label><input type="radio" name="JCCM-INF-S02-002" value="1"> B. MMU</label>
+<label><input type="radio" name="JCCM-INF-S02-002" value="2"> C. Caché L1</label>
+<label><input type="radio" name="JCCM-INF-S02-002" value="3"> D. ALU</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Coordina las señales de ejecución.</li><li>Traduce direcciones.</li><li>Acerca instrucciones o datos al núcleo.</li><li>Ejecuta operaciones aritméticas y lógicas.</li></ol><a href="#cpu">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S02-003" data-key="0"><legend>3. Un programa ejecuta 900 millones de instrucciones con CPI medio 2 a 3 GHz. ¿Cuánto tiempo de CPU consume?</legend>
+<label><input type="radio" name="JCCM-INF-S02-003" value="0"> A. 0,6 s</label>
+<label><input type="radio" name="JCCM-INF-S02-003" value="1"> B. 0,3 s</label>
+<label><input type="radio" name="JCCM-INF-S02-003" value="2"> C. 1,8 s</label>
+<label><input type="radio" name="JCCM-INF-S02-003" value="3"> D. 0,15 s</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>1.800 millones de ciclos entre 3.000 millones de ciclos por segundo.</li><li>Has supuesto un ciclo por instrucción.</li><li>Esa cifra en miles de millones representa ciclos, aún falta dividir por la frecuencia.</li><li>Has dividido por el CPI cuando hay que multiplicar.</li></ol><a href="#cpu">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S02-004" data-key="2"><legend>4. ¿Qué combinación describe la SRAM convencional?</legend>
+<label><input type="radio" name="JCCM-INF-S02-004" value="0"> A. Volátil y con refresco periódico</label>
+<label><input type="radio" name="JCCM-INF-S02-004" value="1"> B. Persistente y sin refresco</label>
+<label><input type="radio" name="JCCM-INF-S02-004" value="2"> C. Volátil y sin refresco periódico</label>
+<label><input type="radio" name="JCCM-INF-S02-004" value="3"> D. Persistente y de borrado por bloques</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Es la combinación propia de DRAM.</li><li>La SRAM pierde los datos al apagar.</li><li>Mantiene el estado mientras tiene alimentación.</li><li>Describe la flash.</li></ol><a href="#mem">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S02-005" data-key="0"><legend>5. El programa vuelve a consultar el mismo contador en cada iteración. ¿Qué principio aprovecha?</legend>
+<label><input type="radio" name="JCCM-INF-S02-005" value="0"> A. Localidad temporal</label>
+<label><input type="radio" name="JCCM-INF-S02-005" value="1"> B. Localidad espacial</label>
+<label><input type="radio" name="JCCM-INF-S02-005" value="2"> C. Doble canal</label>
+<label><input type="radio" name="JCCM-INF-S02-005" value="3"> D. Segmentación de instrucciones</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Se reutiliza el mismo dato en poco tiempo.</li><li>Se refiere al uso de direcciones próximas.</li><li>Es una configuración de acceso a memoria.</li><li>Solapa etapas de ejecución.</li></ol><a href="#mem">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S02-006" data-key="3"><legend>6. Consultar la caché cuesta 1 ns. El 10 % de los accesos añade 50 ns. ¿Qué media resulta?</legend>
+<label><input type="radio" name="JCCM-INF-S02-006" value="0"> A. 50 ns</label>
+<label><input type="radio" name="JCCM-INF-S02-006" value="1"> B. 5 ns</label>
+<label><input type="radio" name="JCCM-INF-S02-006" value="2"> C. 51 ns</label>
+<label><input type="radio" name="JCCM-INF-S02-006" value="3"> D. 6 ns</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Es la penalización adicional de un fallo.</li><li>Falta la consulta que se paga siempre.</li><li>Es la duración de un acceso con fallo.</li><li>Se suma 1 a 0,10 × 50.</li></ol><a href="#mem">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S02-007" data-key="1"><legend>7. Si no se encuentra una traducción en la TLB, ¿qué puede ocurrir?</legend>
+<label><input type="radio" name="JCCM-INF-S02-007" value="0"> A. Siempre se lee el SSD</label>
+<label><input type="radio" name="JCCM-INF-S02-007" value="1"> B. Se consulta la tabla de páginas y la página ya está presente</label>
+<label><input type="radio" name="JCCM-INF-S02-007" value="2"> C. Se borra toda la RAM</label>
+<label><input type="radio" name="JCCM-INF-S02-007" value="3"> D. Se duplica el ancho del bus</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>La página podría estar ya en RAM.</li><li>Falta la traducción en caché, aunque la página puede residir en memoria.</li><li>Una búsqueda fallida no exige borrar datos.</li><li>El ancho físico no cambia con la traducción.</li></ol><a href="#mem">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S02-008" data-key="2"><legend>8. Con 24 bits de dirección y posiciones de un byte, ¿cuál es la capacidad direccionable?</legend>
+<label><input type="radio" name="JCCM-INF-S02-008" value="0"> A. 24 MiB</label>
+<label><input type="radio" name="JCCM-INF-S02-008" value="1"> B. 3 MiB</label>
+<label><input type="radio" name="JCCM-INF-S02-008" value="2"> C. 16 MiB</label>
+<label><input type="radio" name="JCCM-INF-S02-008" value="3"> D. 32 MiB</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>El número de bits es un exponente.</li><li>No hay que dividir entre ocho las posiciones ya medidas en bytes.</li><li>2²⁴ bytes son 16 × 2²⁰ bytes.</li><li>Haría falta un bit de dirección más.</li></ol><a href="#bus">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S02-009" data-key="1"><legend>9. Un canal de 32 bits útiles trabaja a 800 MT/s. ¿Cuál es su caudal teórico decimal?</legend>
+<label><input type="radio" name="JCCM-INF-S02-009" value="0"> A. 0,8 GB/s</label>
+<label><input type="radio" name="JCCM-INF-S02-009" value="1"> B. 3,2 GB/s</label>
+<label><input type="radio" name="JCCM-INF-S02-009" value="2"> C. 6,4 GB/s</label>
+<label><input type="radio" name="JCCM-INF-S02-009" value="3"> D. 25,6 GB/s</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Has contado un solo byte por transferencia.</li><li>Cuatro bytes por 800 millones de transferencias por segundo.</li><li>MT/s ya cuenta transferencias, incluso en DDR.</li><li>Ese valor corresponde a Gbit/s.</li></ol><a href="#bus">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S02-010" data-key="0"><legend>10. Un escáner debe mover bloques a RAM sin que la CPU copie cada palabra. ¿Qué mecanismo lo permite?</legend>
+<label><input type="radio" name="JCCM-INF-S02-010" value="0"> A. DMA</label>
+<label><input type="radio" name="JCCM-INF-S02-010" value="1"> B. Sondeo</label>
+<label><input type="radio" name="JCCM-INF-S02-010" value="2"> C. Interrupción por sí sola</label>
+<label><input type="radio" name="JCCM-INF-S02-010" value="3"> D. TLB</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El controlador realiza la transferencia configurada.</li><li>Describe cómo se comprueba el estado.</li><li>Avisa al procesador, pero no define quién copia el bloque.</li><li>Guarda traducciones de direcciones.</li></ol><a href="#bus">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S02-011" data-key="3"><legend>11. Solo conoces la forma USB-C del conector de un cable. ¿Qué puedes concluir?</legend>
+<label><input type="radio" name="JCCM-INF-S02-011" value="0"> A. Admite siempre USB4</label>
+<label><input type="radio" name="JCCM-INF-S02-011" value="1"> B. Siempre transmite vídeo</label>
+<label><input type="radio" name="JCCM-INF-S02-011" value="2"> C. Garantiza la máxima potencia de carga</label>
+<label><input type="radio" name="JCCM-INF-S02-011" value="3"> D. Hay que comprobar la especificación de datos</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>También existen cables USB-C para USB 2.0.</li><li>Depende de las capacidades de dispositivos y cable.</li><li>Intervienen fuente, cable y receptor.</li><li>La forma no fija la velocidad.</li></ol><a href="#bus">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S02-012" data-key="2"><legend>12. En un bus clásico, ¿qué señales distinguen una lectura de una escritura?</legend>
+<label><input type="radio" name="JCCM-INF-S02-012" value="0"> A. Datos</label>
+<label><input type="radio" name="JCCM-INF-S02-012" value="1"> B. Direcciones</label>
+<label><input type="radio" name="JCCM-INF-S02-012" value="2"> C. Control</label>
+<label><input type="radio" name="JCCM-INF-S02-012" value="3"> D. Carriles PCIe</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Transportan el valor transferido.</li><li>Identifican el destino de la operación.</li><li>Especifican el tipo de operación.</li><li>Son vías físicas de un enlace serie.</li></ol><a href="#bus">Repasar este apartado</a></details></fieldset></section><div class="controls"><button id="corregir" type="button" hidden>Corregir test</button><button type="button" id="repetir" hidden>Repetir test</button></div><p role="status" id="resultado" tabindex="-1"></p>
+<h2 id="caso">Supuesto · Digitalización de expedientes</h2>
+<p><strong>20 minutos · 4 puntos de práctica.</strong> Cada imagen sin comprimir tiene 2.048 × 1.024 píxeles y 16 bits por píxel. El equipo reserva 128 MiB para imágenes. El escáner entrega una imagen cada 0,25 segundos mediante un enlace que sostiene 12 MiB/s. La CPU tarda 0,10 segundos en procesar cada imagen. Supón etapas independientes, sin cabeceras ni otras cargas.</p>
+<ol><li>Calcula el tamaño en MiB y el máximo de imágenes completas que caben en la reserva.</li><li>Compara producción, transferencia y procesamiento en imágenes por segundo.</li><li>Identifica el cuello de botella y calcula el caudal útil mínimo para mantener el ritmo de producción.</li><li>Explica qué harían DMA y una interrupción al recibir una imagen. ¿Bastaría con duplicar la RAM?</li></ol>
+<details><summary>Solución y rúbrica · 1 punto por apartado</summary><ol><li>2.048 × 1.024 × 2 = 4.194.304 bytes = 4 MiB. Caben 32 imágenes.</li><li>Escáner 4 imágenes/s. Enlace 12 ÷ 4 = 3 imágenes/s. CPU 10 imágenes/s.</li><li>El enlace limita el conjunto a 3 imágenes/s. Se requieren al menos 4 × 4 = 16 MiB/s útiles.</li><li>DMA mueve el bloque a memoria. Una interrupción puede avisar al completarse. Ampliar la RAM podría absorber una ráfaga si se amplía el búfer correspondiente, pero el enlace seguiría transmitiendo 3 imágenes/s.</li></ol></details>
+<h2>Fuentes de consulta</h2><ul><li><a href="https://www.cs.cornell.edu/courses/cs3410/2026fa/notes/arch.html">Cornell · Arquitectura de la CPU</a></li><li><a href="https://www.cs.utexas.edu/~byoung/cs429/slides18-cache1-4up.pdf">Universidad de Texas · Jerarquía y caché</a></li><li><a href="https://www.cs.cornell.edu/courses/cs3410/2025fa/notes/io.html">Cornell · E/S, interrupciones y DMA</a></li><li><a href="https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf#page=3">USB-IF · Conectores y capacidades</a></li></ul>
+<p><a href="#test">Volver al test</a> · <a href="diagnostico-informatica.html">Diagnóstico general de Informática</a> · <a href="index.html#jccm-informatica">Volver a JCCM</a></p>
+</main>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>
