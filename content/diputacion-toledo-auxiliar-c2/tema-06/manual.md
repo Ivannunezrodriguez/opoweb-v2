@@ -459,7 +459,7 @@ La expresión «**no podrá ser inferior a 35 horas**» del texto originario **n
 | **Formación profesional o sindical**, si coincide con jornada | Hasta **42 horas anuales** o proporcional, según condiciones |
 | **Consulta médica propia** | Tiempo **indispensable** y cuando no pueda concertarse fuera de jornada, con justificación |
 
-**Advertencia de vigencia:** la tabla reproduce **artículo 20 del Acuerdo publicado en 2023**. Para aplicar individualmente los permisos en **2026**, deben comprobarse además el **TREBEP y la Ley 4/2011 de Castilla-La Mancha vigentes**, especialmente donde existan reformas legales posteriores, normas imperativas o discrepancias en la redacción. No afirmar que cada casilla está consolidada sin esa segunda revisión.
+**Advertencia de vigencia:** esta tabla reproduce el **artículo 20 del Acuerdo publicado en 2023**; sus dos filas de fallecimiento son **históricas, no la regla básica estatal vigente**. Desde el **26/11/2026**, estudiar los nuevos permisos estatales del TREBEP en §13 (RDL 42/2026). Para aplicar individualmente los permisos, comprobar el ámbito personal, normas imperativas, Ley 4/2011 y eventuales reformas del Acuerdo. No afirmar que cada casilla está consolidada sin esa revisión.
 
 > ⚠️ **¡Foco Examen!:** **Días hábiles** y **días naturales** no son equivalentes. **Asuntos particulares: 6 días laborables**, **matrimonio: 15 naturales**; los permisos por **fallecimiento** y **enfermedad/hospitalización** tienen **hechos causantes diferentes** y no deben mezclarse.
 
@@ -479,12 +479,12 @@ La expresión «**no podrá ser inferior a 35 horas**» del texto originario **n
 
 ---
 
-## 13. Auditoría de compatibilidad legal de permisos en **2026** — **27/10/2026**
+## 13. Auditoría de compatibilidad legal de permisos en **2026** — actualización **26/12/2026**
 
 **Fuentes diferenciadas:**
 
 1. **Acuerdo Regulador de Diputación, BOP Toledo 246/2023**, **art. 20**: acuerdo de ámbito provincial, texto publicado en **2023** (véase §12.4).
-2. **TREBEP**, [Real Decreto Legislativo 5/2015, texto BOE actualizado el **03/10/2026**](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719), especialmente **arts. 48, 49 y 50**: legislación estatal básica que exige contrastar derechos mínimos y reformas posteriores.
+2. **TREBEP**, [Real Decreto Legislativo 5/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719), **arts. 48, 49 y 50**. Para los arts. 48–49, aplicar el [RDL 42/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700), vigente desde el **26/11/2026**, convalidado por el **Congreso de los Diputados** el **22/12/2026** ([BOE de **24/12/2026**](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-27039)); distinguir las redacciones anteriores y la disposición transitoria única.
 3. **Ley 4/2011 de empleo público de Castilla-La Mancha**, [consolidación BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752), **arts. 101–108**. **Advertencia:** la propia página del BOE indica **última actualización integrada 21/03/2024** y «**última actualización en proceso**». Hay reformas autonómicas de **2026** identificadas, pero no completamente incorporadas en la versión consolidada del BOE: no utilizarla como prueba exhaustiva de vigencia de cada precepto.
 
 ### 13.1. Tabla comparativa: hechos causantes distintos
@@ -493,92 +493,97 @@ La expresión «**no podrá ser inferior a 35 horas**» del texto originario **n
 |---|---|---|---|
 | **Enfermedad grave, accidente grave, hospitalización o intervención sin ingreso con reposo domiciliario**, cónyuge, pareja, primer grado o conviviente que requiera cuidados | **5 días hábiles** | **5 días hábiles** | Coincidencia en regla general y supuestos; verificar los requisitos de cada texto |
 | **Mismos hechos** de familiar de **segundo grado** | **4 días hábiles** | **4 días hábiles** | Coincidencia cuantitativa |
-| **Fallecimiento**, cónyuge/pareja/primer grado | **3 días hábiles** misma localidad; **5** distinta | **3 días hábiles** misma localidad; **5** distinta | Diferente hecho causante; no aplicar la regla de hospitalización |
-| **Fallecimiento**, segundo grado | **2 días hábiles** misma localidad; **4** distinta | **2 días hábiles** misma localidad; **4** distinta | Requiere diferenciar grado y localidad |
+| **Duelo**, cónyuge, pareja de hecho o primer grado de consanguinidad | Texto inicial: **3/5 días hábiles** | **10 días hábiles**, art. 48.a bis | No aplicar la cifra histórica ni distinguir por localidad en este grupo |
+| **Duelo**, primer grado de afinidad | Texto inicial: **3/5 días hábiles** | **3 días hábiles** misma localidad; **5 días hábiles** distinta, art. 48.a bis | Distinguir afinidad de consanguinidad |
+| **Duelo**, segundo grado de consanguinidad o afinidad | Texto inicial: **2/4 días hábiles** | **3 días hábiles** misma localidad; **5 días hábiles** distinta, art. 48.a bis | Regla estatal posterior; no usar **2/4** como vigente |
 | **Asuntos particulares** | **6 días laborables** / año (más posibles adicionales por antigüedad) | **6 días** al año, **art. 48.k** | La redacción del Acuerdo puede precisar régimen de disfrute; no atribuir naturaleza de días distinta por analogía |
 | **Matrimonio o pareja formalizada** | **15 días naturales** por matrimonio o inscripción de pareja | **15 días** por matrimonio, registro o constitución formalizada por documento público de pareja | El **art. 48.l** TREBEP contempla expresamente **documento público**; la redacción del Acuerdo de 2023 es más acotada |
 | **Traslado de domicilio sin cambio de residencia** | **1 día natural** en supuesto descrito | **1 día** | Coincide duración; para traslados con cambio de localidad, consultar norma autonómica y Acuerdo |
 | **Lactancia de menor de 12 meses** | Consultar redacción y condiciones completas del art. 20 | **1 hora** de ausencia, divisible en **2 fracciones**; derecho **individual no transferible**, con modalidades de reducción o acumulación | **No reproducir** las restricciones familiares que aparezcan en textos autonómicos antiguos |
 | **Actos preparatorios para donación de órganos o tejidos** | No aparece en resumen previo de art. 20 del Acuerdo | Tiempo **indispensable** si deben realizarse en jornada, **art. 48.m**, efectivo desde **03/03/2025** | **Añadir como novedad estatal posterior**; no deducir inexistencia por omisión del acuerdo |
+| **Ayuda para morir** | No aparece en el resumen de 2023 | Permiso el **día** de la prestación para el personal funcionario designado acompañante, art. 48.n | Novedad estatal desde **26/11/2026** |
 | **Vacaciones generales** | **22 días hábiles**, **art. 19** | **22 días hábiles**, **art. 50** | Mínimo coincidente; considerar escala por antigüedad del Acuerdo |
 
-> ⚠️ **¡Foco Examen!:** **Enfermedad grave u hospitalización**: **5 días hábiles** (cónyuge, pareja, primer grado o conviviente que requiere cuidado) y **4** (segundo grado). **Fallecimiento**: **3/5** días (primer grado) y **2/4** (segundo), distinguiendo localidad. **No mezclar ambos hechos causantes**.
+El permiso por duelo puede iniciarse en las **4 semanas** posteriores al fallecimiento; cabe disfrute discontinuo si las necesidades del servicio lo permiten, comenzando dentro de ese periodo.
 
-### 13.2. Conciliación: cambio estatal sustancial desde **2025**
+> ⚠️ **¡Foco Examen!:** **Hospitalización: 5/4 días hábiles** según vínculo; **duelo: 10 días** para cónyuge, pareja o primer grado de consanguinidad, y **3/5 días** para primer grado de afinidad y segundo grado de consanguinidad/afinidad. No memorizar el **2/4** antiguo como vigente ni trasladar la distinción de localidad al grupo de **10 días**.
 
-El **artículo 49 TREBEP**, reformado por el **Real Decreto-ley 9/2025, de 29 de julio**, establece con carácter general:
+### 13.2. Conciliación: redacción estatal desde el **26/11/2026**
 
-- **Permiso por nacimiento para la madre biológica: 19 semanas**; **32 semanas** cuando existe **una única persona progenitora**.
-- En el régimen general de la madre biológica: **6 semanas** inmediatamente posteriores al parto, **obligatorias**; **11 semanas** en períodos semanales hasta los **12 meses** del menor; **2 semanas** adicionales en períodos semanales hasta los **8 años** del menor.
-- Para las **2 semanas** adicionales hasta los **8 años**, tener presente la **disposición transitoria única del Real Decreto-ley 9/2025**, sobre hechos causantes anteriores y solicitud.
-- Los supuestos de **adopción, guarda, acogimiento y progenitor distinto de la madre** están regulados por sus correspondientes apartados del **artículo 49**: deben estudiarse sus condiciones específicas, sin asumir que cada supuesto comparte todos los mismos requisitos de distribución.
-- **CORRECCIÓN DE REFERENCIA:** la **Ley 4/2026, de 1 de octubre** modifica el **art. 49.e TREBEP**, relativo a **reducción de jornada por cuidado de hijo o persona acogida con cáncer u otra enfermedad grave**; **no** modifica el permiso parental de **hasta 8 semanas**, que está en el **art. 49.g**. Publicación: **03/10/2026**; entrada en vigor: **23/10/2026**. Véase §14.
+Los **arts. 49.1.a y b TREBEP**, en la redacción del RDL 42/2026, establecen los siguientes periodos ordinarios por nacimiento, adopción, guarda con fines de adopción y acogimiento:
+
+| Tramo | Por titular | Monoparentalidad |
+|---|---|---|
+| Descanso obligatorio ininterrumpido, a jornada completa tras el hecho causante | **6 semanas** | **6 semanas** |
+| Descanso acumulado o interrumpido después del obligatorio | **11 semanas** | **22 semanas** |
+| Cuidado del menor hasta cumplir **8 años** | **3 semanas** | **6 semanas** |
+| Total ordinario | **20 semanas** | **34 semanas** |
+
+El límite del segundo tramo es que el menor cumpla **12 meses** en nacimiento, o los **12 meses desde la resolución judicial o decisión administrativa correspondiente** en adopción, guarda o acogimiento. El disfrute interrumpido de los tramos segundo y tercero requiere preaviso de al menos **15 días** por cada período y semanas completas; el art. 49.2 contempla ampliaciones y reglas específicas.
+
+**Régimen transitorio:** las cifras anteriores de **19/32 semanas** corresponden al RDL 9/2025. La DT única del RDL 42/2026 aplica la semana adicional (**2 semanas** en monoparentalidad) a hechos causantes desde el **26/11/2026**, pudiéndose solicitar su disfrute y prestación desde el **01/03/2027**, sin nuevo reconocimiento del derecho. No sumar las semanas de ambas reformas ni confundirlas con el permiso parental separado del art. 49.1.c.
+
+> ⚠️ **¡Foco Examen!:** **20/34** es la regla general de la redacción posterior; **19/32** es la redacción anterior, con su régimen transitorio. **Fecha del hecho causante** y **fecha desde la que se solicita la semana añadida** no son iguales.
 
 ### 13.3. Conflicto documental que debe explicarse en clase
 
 | Texto | Redacción visible en fuentes oficiales | Riesgo |
 |---|---|---|
 | **Ley 4/2011 CLM, art. 102**, consolidación BOE publicada hasta **21/03/2024** | **16 semanas** en el permiso antiguo de maternidad | **DESACTUALIZADO** como respuesta general sobre el derecho aplicable en **2026** |
-| **TREBEP, art. 49.a**, edición actualizada a **03/10/2026** | **19 semanas** en régimen general, **32** en monoparentalidad | Referencia estatal actual, con condicionantes transitorios |
-| **Ley 4/2011 CLM, art. 107.a**, edición antigua de BOE | Combina fallecimiento y enfermedad en reglas previas de **3/2 días** y desplazamiento | No sustituye la redacción vigente y diferenciada del **art. 48.a TREBEP** |
+| **TREBEP, art. 49.1.a**, RDL 42/2026 desde **26/11/2026** | **20 semanas** en régimen general, **34** en monoparentalidad | Referencia estatal vigente, con el régimen transitorio de §13.2 |
+| **Ley 4/2011 CLM, art. 107.a**, edición antigua de BOE | Combina fallecimiento y enfermedad en reglas previas de **3/2 días** y desplazamiento | No sustituye las redacciones vigentes y diferenciadas de **arts. 48.a y 48.a bis TREBEP** |
 | **Ley 4/2011 CLM, art. 107.g**, edición antigua de BOE | Fórmulas de titularidad de lactancia basadas en la madre o uno de los progenitores | No pueden desplazar el carácter **individual y no transferible** del **art. 48.f TREBEP** |
 
 **Criterio de estudio y de auditoría:** donde exista contradicción entre una **redacción autonómica histórica/no consolidada plenamente**, un **acuerdo local anterior** y un **precepto estatal básico posterior**, **no presentar las cifras antiguas como respuesta general vigente**. Para aplicación práctica se debe resolver además ámbito personal, régimen de personal, derecho transitorio y reformas autonómicas posteriores, que esta auditoría **no ha cerrado exhaustivamente**.
 
-> ⚠️ **¡Foco Examen!:** **16 semanas de maternidad** es una cifra todavía visible en el **art. 102 autonómico histórico**, pero el **art. 49.a TREBEP de 2026** establece **19 semanas**, con **32 semanas** en monoparentalidad. No marcar «16» por memorizar un texto consolidado atrasado.
+> ⚠️ **¡Foco Examen!:** El art. 102 autonómico histórico recoge **16 semanas**; en el TREBEP anterior a la reforma de noviembre de 2026 eran **19/32**. La redacción desde **26/11/2026** establece **20/34**, atendiendo a su disposición transitoria única.
 
 ### 13.4. Pendientes expresos
 
 1. Verificar en **DOCM** las reformas autonómicas de **2026** y su incidencia exacta en **arts. 101–108** de la **Ley 4/2011**, dado el aviso de actualización pendiente en BOE.
 2. Auditar permisos no comparados del **art. 20** del Acuerdo de **2023** y reglas particulares del personal laboral frente al funcionario.
-3. Revisar eventuales modificaciones posteriores del Acuerdo Regulador y el régimen transitorio de la reforma estatal de **2025**.
-4. Revisar separadamente **art. 49.e** (cuidado de menor con cáncer u otra enfermedad grave, reformado en **2026**) y **art. 49.g** (permiso parental de **hasta ocho semanas**, reformado en **2025**); ver §14.
+3. Revisar eventuales modificaciones posteriores del Acuerdo Regulador y resolver, según fecha de hecho causante, los regímenes transitorios de las reformas estatales de **2025 y 2026**.
+4. Se ha actualizado la distinción entre **art. 49.1.e** (cuidado por cáncer/enfermedad grave) y **49.1.c** (permiso parental); ver §14. No supone certificar el Acuerdo completo.
 
 **Resultado de esta fase: auditoría parcial de compatibilidad y alertas de obsolescencia. El tema 6 sigue siendo BORRADOR, no se declara plenamente certificado.**
 
 
 ---
 
-## 14. Reforma del **23/10/2026**: cuidado de menores con enfermedad grave y permiso parental
+## 14. Cuidado por enfermedad grave y permiso parental — redacción de **26/11/2026**
 
-**Fuente oficial:** [Ley 4/2026, de 1 de octubre, BOE-A-2026-20528](https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528), **disposición final undécima**, publicada por el **BOE el 03/10/2026** y en vigor desde el **23/10/2026**. El [TREBEP, texto consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719), distingue los apartados **49.e** y **49.g**.
+**Fuentes:** [Ley 4/2026, DF undécima](https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528), vigente desde el **23/10/2026**, y [RDL 42/2026, art. 2](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700), que dio nueva redacción a los arts. 48 y 49 TREBEP desde el **26/11/2026**.
 
 ### 14.1. Distinción que no debe confundirse
 
-| Materia | **Artículo 49.e TREBEP** | **Artículo 49.g TREBEP** |
+| Materia | **Artículo 49.1.e TREBEP** | **Artículo 49.1.c TREBEP** (anterior letra g) |
 |---|---|---|
-| Objeto | **Reducción de jornada** para cuidado de hijo o persona acogida con **cáncer u otra enfermedad grave** | **Permiso parental** para cuidado de hijo, hija o menor acogido por tiempo superior a **un año** |
-| Edad general | Hasta **23 años**, con posible continuidad hasta **26 años** por discapacidad **igual o superior al 65 %** en las condiciones legales | Hasta que el menor cumpla **8 años** |
-| Duración / intensidad | **Reducción de al menos la mitad de la jornada** con las condiciones del precepto | Hasta **8 semanas**, continuas o discontinuas |
-| Retribución | **Retribuciones íntegras**, condicionadas especialmente a la percepción de la otra persona beneficiaria en los términos del artículo | **No retribuido** conforme al texto del TREBEP |
-| Cambio de octubre de 2026 | **Sí: Ley 4/2026, disposición final undécima** | **No: el apartado g fue reformado por RDL 9/2025**, no por la Ley 4/2026 |
-| Aviso / simultaneidad | Aplican requisitos de acreditación y límites específicos; nueva excepción en casos de asistencia intensa | Comunicación con **15 días** de antelación, períodos de **semanas completas** y posible aplazamiento motivado por la Administración |
+| Objeto | Reducción de jornada para cuidado de hijo o persona acogida con cáncer u otra enfermedad grave | Permiso parental para cuidado de hijo, hija o menor acogido por tiempo superior a **1 año** |
+| Edad | Hasta **23 años**, o hasta **26 años** por discapacidad de al menos **65 %**, con requisitos; prórroga excepcional en los supuestos del precepto | Hasta cumplir **8 años** |
+| Duración/intensidad | Reducción de al menos **la mitad de la jornada**, con condiciones | Hasta **8 semanas**, continuas o discontinuas |
+| Retribución | Íntegra con las condiciones legales; comprobar percepción del otro titular | **No retribuido** |
+| Comunicación/simultaneidad | Acreditación y límites de ejercicio simultáneo | Preaviso de **15 días**, semanas completas; posible aplazamiento motivado de la Administración |
 
-> ⚠️ **¡Foco Examen!:** **49.e = reducción de jornada por enfermedad grave**; **49.g = permiso parental de hasta 8 semanas no retribuidas**. Que ambos preceptos se encuentren en el **artículo 49** no los convierte en el mismo permiso.
+> ⚠️ **¡Foco Examen!:** La reforma de noviembre de 2026 sitúa el permiso parental en el **49.1.c**, no en la letra g anterior. No confundirlo con las **3/6 semanas** de cuidado del menor incluidas en el permiso de nacimiento/adopción.
 
-### 14.2. Cambios expresos añadidos al artículo **49.e** por la **Ley 4/2026**
+### 14.2. Regla excepcional del artículo **49.1.e**
 
-**Primera novedad: prórroga excepcional más allá de los límites de edad.** Si la persona a cargo se encuentra en situación de **gran discapacidad o gran dependencia**, necesita cuidados **directos, continuos y permanentes**, y persisten la necesidad acreditada y la **convivencia**, la reducción de jornada puede prolongarse **más allá de los límites de edad** establecidos con carácter general.
+La Ley 4/2026 introdujo la excepción por gran discapacidad o gran dependencia. La redacción **posterior** del RDL 42/2026 precisa como supuestos gran discapacidad o reconocimiento del **grado III de dependencia**, con necesidad de cuidados directos, continuos y permanentes, acreditación y convivencia. En estos casos puede prolongarse la reducción más allá de los límites ordinarios de edad.
 
-**Segunda novedad: reparto de la reducción entre ambos progenitores.** En esos supuestos de especial intensidad asistencial se permite, **excepcionalmente**, compartir simultáneamente el porcentaje de reducción entre **ambos progenitores, adoptantes, guardadores con fines de adopción o acogedores permanentes**, hasta un máximo **conjunto del 100 %** entre los dos, proporcionalmente al tiempo asumido por cada uno y con independencia de su estado civil.
+Excepcionalmente, en esos supuestos de especial intensidad asistencial puede repartirse de forma simultánea y proporcional hasta el **100 % conjunto** entre las dos personas titulares (progenitores, adoptantes, guardadores o acogedores permanentes), con independencia de su estado civil. No presupone doble retribución íntegra; hay que aplicar las condiciones retributivas del precepto. Si ambas prestan servicios en el mismo órgano o entidad, este puede limitar el ejercicio simultáneo por razones fundadas en el funcionamiento del servicio. El RDL permite además, si cada titular reúne los requisitos, reconocer el permiso a ambas personas para cuidado de personas distintas a cargo en una misma unidad familiar.
 
-**Precisión jurídica:** este nuevo reparto **no equivale** a que ambos perciban automáticamente retribuciones íntegras; permanece el régimen de compatibilidad y abono previsto en los párrafos anteriores del **art. 49.e**. Además, si ambos prestan servicios en el mismo órgano o entidad, este puede limitar el ejercicio simultáneo por razones fundadas en el correcto funcionamiento del servicio.
+> ⚠️ **¡Foco Examen!:** **100 % conjunto** no equivale a **100 % por cada titular** ni a doble retribución íntegra automática. No confundir la redacción de octubre con la más reciente de noviembre.
 
-### 14.3. Permiso parental del artículo **49.g**: régimen distinto
+### 14.3. Permiso parental del artículo **49.1.c**
 
-- Para cuidado de hijo, hija o menor acogido durante **más de un año**, hasta cumplir **8 años**.
-- Duración **no superior a 8 semanas**, continuas o discontinuas; **sin carácter retribuido**.
-- Derecho **individual** de progenitores, adoptantes o acogedores, **no transferible**.
-- Disfrute a tiempo completo o parcial **si las necesidades del servicio lo permiten**, según su régimen reglamentario.
-- Comunicación a la Administración con **15 días** de antelación, por **semanas completas**.
-- La Administración puede aplazar motivadamente el período solicitado cuando concurren las condiciones legales y se altera seriamente el funcionamiento de la unidad.
+- Para cuidado de hijo, hija o menor acogido por tiempo superior a **1 año**, hasta cumplir **8 años**.
+- Duración máxima **8 semanas**, continuas o discontinuas, **no retribuidas**.
+- Derecho individual, no transferible.
+- A tiempo completo o parcial según las necesidades del servicio y condiciones reglamentarias.
+- Comunicación a la **Administración** con **15 días** de antelación, por semanas completas.
+- Cuando se cumplan los requisitos de coincidencia de titulares y se altere seriamente el funcionamiento de la unidad, la Administración puede aplazarlo por un plazo razonable, justificándolo por escrito y tras ofrecer una alternativa más flexible.
 
-Las **2 semanas adicionales** de los permisos por nacimiento/adopción del **art. 49.a–c** que pueden disfrutarse hasta los **8 años** forman parte de **otro régimen**: no convertirlas en un cambio del permiso parental del **49.g**.
-
-> ⚠️ **¡Foco Examen!:** **8 semanas no retribuidas** (permiso parental, **49.g**) no son las **2 semanas** adicionales del permiso por nacimiento (art. **49.a–c**), ni la reducción de jornada con retribuciones conforme a condiciones del **49.e**. Tampoco convertir el nuevo **100 %** de reducción **conjunta** entre progenitores en una supuesta retribución íntegra doble.
-
-**Estado editorial:** contraste de los **arts. 49.e y 49.g** y de la **disposición final undécima de la Ley 4/2026** completado para esta cuestión; sigue pendiente la consolidación total de la normativa autonómica y de los Estatutos del OAPGT. **Tema 6: BORRADOR NO CERTIFICADO.**
-
+**Estado editorial:** actualizado el bloque de permisos estatales al **26/12/2026**; el Acuerdo provincial original se conserva como fuente histórica y la cadena estatutaria del OAPGT sigue sin cierre. **Tema 6: BORRADOR NO CERTIFICADO; banco documental no evaluable.**
 
 ---
 
@@ -607,7 +612,7 @@ Las **2 semanas adicionales** de los permisos por nacimiento/adopción del **art
 | Pregunta de oposición | Fuente principal que debe contrastarse | Prevención de error |
 |---|---|---|
 | ¿Qué artículo autonómico regula las reducciones de jornada? | **Ley 4/2011, art. 101** | No confundir con el **art. 49.e TREBEP** (cuidado por enfermedad grave) |
-| ¿Por qué el texto BOE de Ley 4/2011 contiene todavía **16 semanas** por maternidad? | **Ley 4/2011, art. 102**, consolidado hasta 2024; comparación con **TREBEP, art. 49.a**, reformado en 2025 | La redacción autonómica histórica **no debe emplearse como única respuesta sobre la duración básica vigente** |
+| ¿Por qué el texto BOE de Ley 4/2011 contiene todavía **16 semanas** por maternidad? | **Ley 4/2011, art. 102**, consolidado hasta 2024; comparación con **TREBEP, art. 49.1.a**, reformado en 2025 y nuevamente desde **26/11/2026** | La redacción autonómica histórica **no debe emplearse como única respuesta sobre la duración básica vigente** |
 | ¿Dónde se recogen otros permisos del personal funcionario en Castilla-La Mancha? | **Ley 4/2011, art. 107** y **TREBEP, art. 48** | Cotejar **fallecimiento** frente a **enfermedad/hospitalización**, pues los derechos básicos estatales presentan supuestos y duraciones distintas |
 | ¿La reforma de **marzo de 2026** cambió los permisos familiares? | **Ley 1/2026, art. 16** | **No**: reformó **121.1** y **DA 7.ª.6** |
 | ¿La reforma de **abril de 2026** cambió los permisos familiares? | **Ley 2/2026, disposición final tercera** | **No**: reformó **70.2**, referente a **libre designación** |

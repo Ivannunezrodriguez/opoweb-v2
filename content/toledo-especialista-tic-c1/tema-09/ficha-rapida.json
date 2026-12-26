@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "kind": "FICHA_COTEJO_FOCAL",
-  "asOf": "22/12/2026",
+  "asOf": "26/12/2026",
   "source": {
     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
     "label": "EUR-Lex · RGPD"
   },
   "additionalSources": [
     {
-      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679",
-      "label": "EUR-Lex RGPD (UE) 2016/679"
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "label": "BOE · RGPD en español, arts. 33 a 36"
     },
     {
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
@@ -47,9 +47,9 @@
     },
     {
       "title": "Privacidad diseño/defecto",
-      "fact": "Medidas desde diseño, configuración que minimice por defecto cantidad, acceso y conservación.",
-      "trap": "Pseudonimización no es anonimización.",
-      "articles": "RGPD 25"
+      "fact": "Por defecto, limita cantidad, extensión del tratamiento, conservación y acceso a lo necesario para cada fin. El ayuntamiento publica el inventario de actividades con su base legal.",
+      "trap": "El inventario describe tratamientos. No publica los expedientes de las personas.",
+      "articles": "RGPD 25 y 30 · LO 3/2018, arts. 31.2 y 77.1.c"
     },
     {
       "title": "Seguridad",
@@ -65,8 +65,8 @@
     },
     {
       "title": "Brechas",
-      "fact": "Documentar todas; autoridad cuando riesgo (72h desde constancia, si posible); afectados alto riesgo sin dilación, excepciones tasadas.",
-      "trap": "Encargado comunica al responsable sin dilación, no esperar cierre.",
+      "fact": "El encargado avisa al responsable sin dilación indebida. El responsable documenta toda brecha y notifica a la autoridad sin dilación indebida, de ser posible en 72 h desde que tiene constancia, salvo riesgo improbable.",
+      "trap": "Si es probable un alto riesgo, comunica a los afectados sin dilación indebida, salvo las excepciones del art. 34.3. No esperes 72 h.",
       "articles": "RGPD 33–34"
     }
   ]
