@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Organización de datos · T15 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 15 · Parte específica 5</p>
+<h1>Organización de la información, ficheros y algoritmos</h1>
+<p>Una oficina envía una hoja de solicitudes. Al importarla, una coma desplaza las columnas, dos expedientes comparten número y una búsqueda devuelve un resultado incorrecto. Para resolverlo hay que distinguir <strong>cómo se representan los datos, cómo se identifican y cómo se recorren</strong>.</p>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_0.pdf">Programa individualizado</a> · <a href="https://empleopublico.castillalamancha.es/procesos-selectivos/abiertos/turno-libre/2025-2026-cuerpo-ejecutivo-escala-administrativa-de-0">Convocatoria oficial</a> · Cotejo de 26/12/2026. Ejercicios originales. Puedes practicar sin iniciar sesión. Las respuestas se pierden al recargar.</p>
+<h2>1. Del campo a la base de datos</h2>
+<p>El dato <code>007</code> adquiere significado al saber que es un número de solicitud dentro de una oficina. Si los ceros iniciales forman parte del identificador, conviene tratarlo como texto. El diccionario de datos fija nombre, significado, tipo, longitud y valores admitidos.</p>
+<div class="table-wrap" role="region" aria-label="Unidades de organización de datos, desplazamiento horizontal disponible" tabindex="0"><table><caption>Una misma solicitud vista a distintas escalas</caption><thead><tr><th scope="col">Unidad</th><th scope="col">Qué representa</th><th scope="col">Ejemplo</th></tr></thead><tbody>
+<tr><td>Campo</td><td>Un atributo del registro</td><td>Oficina A</td></tr>
+<tr><td>Registro</td><td>Campos de una entrada</td><td>A, 007, pendiente</td></tr>
+<tr><td>Fichero</td><td>Conjunto almacenado según un formato</td><td>Solicitudes de diciembre en CSV</td></tr>
+<tr><td>Biblioteca</td><td>Agrupación reutilizable según el entorno</td><td>Objetos de una aplicación en IBM i</td></tr>
+<tr><td>Base de datos</td><td>Datos relacionados, gestionados con reglas de integridad</td><td>Oficinas y solicitudes vinculadas por una clave ajena</td></tr>
+</tbody></table></div>
+<p>En IBM i una biblioteca agrupa objetos que se localizan por nombre. En programación, una biblioteca puede reunir módulos reutilizables, como un archivo de objetos creado con GNU ar. El <strong>SGBD</strong> es el software que gestiona la base de datos. Una clave primaria identifica cada fila y una ajena exige que la referencia, cuando corresponda, exista en la tabla de destino.</p>
+<p><a href="https://www.ibm.com/docs/en/i/7.5.0?topic=concepts-database-files">IBM · ficheros</a> · <a href="https://www.ibm.com/docs/en/i/7.4.0?topic=objects-library">IBM · bibliotecas</a> · <a href="https://sourceware.org/binutils/docs/binutils/ar.html">GNU ar</a> · <a href="https://www.postgresql.org/docs/18/ddl-constraints.html">PostgreSQL · restricciones</a></p>
+<h2>2. Estructuras de datos</h2>
+<ul><li><strong>Vector.</strong> Permite acceder a una posición por índice. Insertar al principio de un vector compacto puede exigir desplazar el resto.</li>
+<li><strong>Lista enlazada.</strong> Cada nodo guarda un enlace al siguiente. Con el nodo adecuado localizado, insertar después de él solo exige ajustar enlaces. Encontrar antes ese nodo puede requerir recorrer la lista.</li>
+<li><strong>Pila y cola.</strong> En una pila LIFO sale lo último que entró, como al deshacer acciones. En una cola FIFO sale lo primero, como al atender solicitudes por llegada.</li>
+<li><strong>Árbol y grafo.</strong> Un árbol con raíz modela una jerarquía de carpetas. Un grafo permite representar conexiones más generales, incluso recorridos con ciclos.</li>
+<li><strong>Tabla hash.</strong> Una función asigna una clave a una posición. Dos claves distintas pueden llegar a la misma posición. Una solución consiste en conservar allí una lista de entradas y comparar sus claves.</li></ul>
+<aside><strong>¡Foco Examen!</strong> Una colisión no demuestra que dos solicitudes estén duplicadas. Comprueba la clave completa. Una pila o una cola describe cómo se extraen elementos y puede implementarse con distintas estructuras.</aside>
+<p><a href="https://docs.python.org/3/tutorial/datastructures.html">Python · pilas y colas</a> · <a href="https://xlinux.nist.gov/dads/HTML/hashtab.html">NIST · tablas hash</a></p>
+<h2>3. Organización de ficheros y acceso</h2>
+<p>La organización describe cómo se disponen e identifican los registros. El acceso describe cómo se recuperan en una operación concreta. Por ejemplo, COBOL permite recorrer secuencialmente un fichero indexado.</p>
+<ul><li><strong>Secuencial.</strong> Los registros se recorren en sucesión. Es útil para generar un informe completo o procesar un lote de principio a fin.</li>
+<li><strong>Relativa.</strong> Se utiliza un número relativo de registro. Para registros contiguos de longitud fija, sin relleno, el desplazamiento del registro número <em>n</em>, numerando desde 1, es <code>cabecera + (n − 1) × longitud</code>.</li>
+<li><strong>Indexada.</strong> Una estructura auxiliar permite localizar registros por clave. Un índice ordenado puede servir para intervalos. Mantener el índice consume espacio y trabajo adicional en las escrituras.</li></ul>
+<p>Ejemplo con cabecera de 16 bytes y registros de 80 bytes. El primero empieza en el desplazamiento 16, el segundo en el 96 y el quinto en el <strong>336</strong>. Un CSV de longitud variable no admite esta fórmula en general.</p>
+<p><a href="https://www.ibm.com/docs/en/cobol-aix/5.1.0?topic=mode-file-organization-access">IBM · organización y modos de acceso</a> · <a href="https://www.postgresql.org/docs/18/indexes-types.html">PostgreSQL · índices de árbol y hash</a></p>
+<h2>4. Algoritmos y coste</h2>
+<p>Un algoritmo especifica pasos para obtener un resultado a partir de una entrada. Define las condiciones de partida, el resultado esperado y cuándo termina. Para buscar en una lista sin ordenar puedes comparar en secuencia hasta encontrar el valor o agotar los elementos. En el peor caso haces <strong>n comparaciones</strong>.</p>
+<p>Para la <strong>búsqueda binaria</strong> en un vector ordenado de forma ascendente, mantén un intervalo de posiciones posibles. Este ejemplo usa índices desde cero y extremos incluidos.</p>
+<pre><code>izquierda = 0
+derecha = longitud(v) − 1
+mientras izquierda ≤ derecha:
+    centro = izquierda + suelo((derecha − izquierda) / 2)
+    si v[centro] = buscado: devolver centro
+    si v[centro] &lt; buscado: izquierda = centro + 1
+    en otro caso: derecha = centro − 1
+devolver «ausente»</code></pre>
+<p>El intervalo se reduce en cada vuelta. Con 15 valores distintos pueden quedar 15, 7, 3 y 1 candidatos antes de cada comparación central. El peor caso requiere cuatro comparaciones centrales. La búsqueda lineal crece como O(n) y la binaria en vector como O(log n). Ordenar primero también tiene un coste.</p>
+<p>Al ordenar por <a href="https://xlinux.nist.gov/dads/HTML/insertionSort.html">inserción</a> se amplía un prefijo ordenado insertando cada nuevo elemento en su sitio. Si se desplazan únicamente los elementos estrictamente mayores, los iguales conservan su orden. Esta propiedad se llama <strong>estabilidad</strong>. Con los valores en orden inverso pueden producirse hasta n(n − 1)/2 desplazamientos.</p>
+<p><a href="https://xlinux.nist.gov/dads/HTML/algorithm.html">NIST · algoritmo</a> · <a href="https://xlinux.nist.gov/dads/HTML/linearSearch.html">Búsqueda lineal</a> · <a href="https://xlinux.nist.gov/dads/HTML/binarySearch.html">Búsqueda binaria</a> · <a href="https://docs.python.org/3/howto/sorting.html">Python · estabilidad</a></p>
+<h2>5. Formatos y codificación</h2>
+<p><strong>CSV</strong> representa filas y campos. Según RFC 4180, si un valor contiene una coma, enciérralo entre comillas dobles. Una comilla dentro del campo entrecomillado se duplica. Puede haber saltos de línea dentro del campo, por lo que contar líneas físicas puede dar un número de registros incorrecto.</p>
+<pre><code>oficina,numero,asunto
+A,007,"Consulta, fase ""B"""</code></pre>
+<p><strong>JSON</strong> permite objetos con pares nombre y valor y arrays ordenados. Conserva el número de solicitud con <code>{"numero":"007"}</code>. <strong>XML</strong> representa jerarquías con elementos anidados y atributos, por ejemplo <code>&lt;solicitud numero="007"/&gt;</code>.</p>
+<p>El formato fija la estructura. La codificación transforma el texto en bytes. En UTF-8 los caracteres ASCII ocupan un byte y otros caracteres pueden requerir hasta cuatro. Un fichero binario con enteros de varios bytes exige conocer también su tamaño y el orden de los bytes. La extensión del fichero por sí sola no comprueba su contenido.</p>
+<p><a href="https://www.rfc-editor.org/rfc/rfc4180.html">RFC 4180 · CSV</a> · <a href="https://www.rfc-editor.org/rfc/rfc8259.html">RFC 8259 · JSON</a> · <a href="https://www.w3.org/TR/xml/">W3C · XML</a> · <a href="https://www.rfc-editor.org/rfc/rfc3629.html">RFC 3629 · UTF-8</a></p>
+<h2 id="ficha">Ficha rápida</h2>
+<div class="table-wrap" role="region" aria-label="Comprobaciones antes de responder, desplazamiento horizontal disponible" tabindex="0"><table><caption>Qué comprobar antes de elegir una respuesta</caption><thead><tr><th scope="col">Si lees…</th><th scope="col">Piensa en…</th><th scope="col">Comprueba…</th></tr></thead><tbody>
+<tr><td>Dos oficinas con la misma serie</td><td>Clave compuesta</td><td>Unicidad de la pareja</td></tr>
+<tr><td>Deshacer / atender por llegada</td><td>Pila / cola</td><td>Extremo de salida</td></tr>
+<tr><td>Acceso por posición</td><td>Desplazamiento</td><td>Cabecera, tamaño fijo y numeración</td></tr>
+<tr><td>Descartar la mitad</td><td>Búsqueda binaria</td><td>Orden por la clave buscada</td></tr>
+<tr><td>Respetar empates</td><td>Ordenación estable</td><td>Orden de entrada</td></tr>
+<tr><td>Coma dentro del campo</td><td>CSV entrecomillado</td><td>Delimitador y comillas internas</td></tr>
+</tbody></table></div>
+<h2 id="test">Test de 12 preguntas</h2><p>Marca una alternativa por pregunta. Puedes dejarla en blanco. La corrección muestra el recuento y permite revisar cada alternativa. Sin penalización en este repaso.</p>
+<noscript>Sin JavaScript, abre la solución de cada pregunta para corregirte de forma manual.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S05-001" data-key="2">
+<legend>1. En un fichero de solicitudes, cada entrada agrupa número, fecha y estado de una solicitud. ¿Qué representa el conjunto de esos tres valores para una solicitud concreta?</legend>
+<label><input type="radio" name="JCCM-INF-S05-001" value="0"> A. Un campo</label>
+<label><input type="radio" name="JCCM-INF-S05-001" value="1"> B. Una biblioteca</label>
+<label><input type="radio" name="JCCM-INF-S05-001" value="2"> C. Un registro</label>
+<label><input type="radio" name="JCCM-INF-S05-001" value="3"> D. Un índice</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 1</summary>
+<p><strong>Correcta C.</strong> El registro reúne los campos que describen esa solicitud.</p>
+<ul><li><strong>A.</strong> Un campo representa un atributo, por ejemplo el estado.</li><li><strong>B.</strong> La biblioteca agrupa objetos relacionados y permite localizarlos.</li><li><strong>D.</strong> El índice facilita llegar al registro mediante una clave.</li></ul>
+<p><strong>¡Foco Examen!</strong> Un campo puede ser clave sin constituir por sí solo el registro completo.</p>
+<a href="https://www.ibm.com/docs/en/i/7.5.0?topic=concepts-database-files">IBM · registros y campos</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S05-002" data-key="0">
+<legend>2. En IBM i se quiere agrupar ficheros y programas relacionados y localizarlos por su nombre. ¿Qué objeto cumple esa función?</legend>
+<label><input type="radio" name="JCCM-INF-S05-002" value="0"> A. Una biblioteca</label>
+<label><input type="radio" name="JCCM-INF-S05-002" value="1"> B. Una cola FIFO</label>
+<label><input type="radio" name="JCCM-INF-S05-002" value="2"> C. Un registro de datos</label>
+<label><input type="radio" name="JCCM-INF-S05-002" value="3"> D. Una clave ajena</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 2</summary>
+<p><strong>Correcta A.</strong> Una biblioteca agrupa objetos y permite buscarlos por nombre.</p>
+<ul><li><strong>B.</strong> La cola establece el orden de salida de sus elementos.</li><li><strong>C.</strong> El registro representa una entrada estructurada de datos.</li><li><strong>D.</strong> Una clave ajena expresa una referencia entre registros de tablas.</li></ul>
+<p><strong>¡Foco Examen!</strong> Una biblioteca puede contener ficheros de datos y programas. Su función depende del entorno.</p>
+<a href="https://www.ibm.com/docs/en/i/7.4.0?topic=objects-library">IBM i · bibliotecas</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S05-003" data-key="3">
+<legend>3. Se importan solicitudes de dos oficinas. El número se repite entre oficinas, pero es único dentro de cada una. ¿Qué clave primaria conserva la numeración y permite ambas series?</legend>
+<label><input type="radio" name="JCCM-INF-S05-003" value="0"> A. Solo el número</label>
+<label><input type="radio" name="JCCM-INF-S05-003" value="1"> B. Solo la oficina</label>
+<label><input type="radio" name="JCCM-INF-S05-003" value="2"> C. El estado de tramitación</label>
+<label><input type="radio" name="JCCM-INF-S05-003" value="3"> D. La pareja oficina y número</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 3</summary>
+<p><strong>Correcta D.</strong> La pareja identifica cada fila. Sus componentes pueden repetirse por separado y ninguno admite nulos como parte de la clave primaria.</p>
+<ul><li><strong>A.</strong> El mismo número colisionaría entre oficinas.</li><li><strong>B.</strong> Cada oficina solo podría tener una solicitud.</li><li><strong>C.</strong> Muchas solicitudes comparten estado y este puede cambiar.</li></ul>
+<p><strong>¡Foco Examen!</strong> La unicidad de la combinación no exige que cada columna sea única.</p>
+<a href="https://www.postgresql.org/docs/18/ddl-constraints.html">PostgreSQL · claves</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S05-004" data-key="1">
+<legend>4. Un fichero COBOL dispone de clave de registro e índice. Hoy se leen todas sus entradas sucesivamente por orden de clave. ¿Cómo se describe esta operación?</legend>
+<label><input type="radio" name="JCCM-INF-S05-004" value="0"> A. Organización secuencial y acceso aleatorio</label>
+<label><input type="radio" name="JCCM-INF-S05-004" value="1"> B. Organización indexada y acceso secuencial</label>
+<label><input type="radio" name="JCCM-INF-S05-004" value="2"> C. Organización relativa y acceso aleatorio</label>
+<label><input type="radio" name="JCCM-INF-S05-004" value="3"> D. Organización secuencial por líneas</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 4</summary>
+<p><strong>Correcta B.</strong> El índice define la organización y el recorrido sucesivo describe el acceso elegido.</p>
+<ul><li><strong>A.</strong> La lectura sigue un orden y el índice ya existe.</li><li><strong>C.</strong> La organización relativa identificaría posiciones por número relativo.</li><li><strong>D.</strong> Que se recorran registros sucesivos no indica que estén delimitados por saltos de línea.</li></ul>
+<p><strong>¡Foco Examen!</strong> El programa puede cambiar el modo de lectura sin reconstruir el fichero.</p>
+<a href="https://www.ibm.com/docs/en/cobol-aix/5.1.0?topic=mode-file-organization-access">IBM · organización y acceso</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S05-005" data-key="3">
+<legend>5. En un fichero de organización relativa, ¿qué dato identifica directamente la posición lógica a la que se quiere acceder?</legend>
+<label><input type="radio" name="JCCM-INF-S05-005" value="0"> A. El ancho en caracteres de la cabecera</label>
+<label><input type="radio" name="JCCM-INF-S05-005" value="1"> B. La primera palabra del registro</label>
+<label><input type="radio" name="JCCM-INF-S05-005" value="2"> C. El nombre del directorio</label>
+<label><input type="radio" name="JCCM-INF-S05-005" value="3"> D. El número relativo de registro</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 5</summary>
+<p><strong>Correcta D.</strong> El número relativo identifica la posición lógica en este tipo de organización.</p>
+<ul><li><strong>A.</strong> El ancho de la cabecera no identifica una entrada.</li><li><strong>B.</strong> El contenido inicial solo serviría si se hubiera definido otra forma de búsqueda.</li><li><strong>C.</strong> El directorio ayuda a localizar un fichero, no un registro interno.</li></ul>
+<p><strong>¡Foco Examen!</strong> Una posición relativa y una clave de negocio tienen significados distintos.</p>
+<a href="https://www.ibm.com/docs/en/cobol-aix/5.1.0?topic=mode-file-organization-access">IBM · organización y acceso</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S05-006" data-key="0">
+<legend>6. Una aplicación apila las acciones A, B y C, por ese orden. Deshace dos veces, apila D y deshace una vez más. ¿Qué queda en la pila de acciones pendientes de deshacer?</legend>
+<label><input type="radio" name="JCCM-INF-S05-006" value="0"> A. Solo A</label>
+<label><input type="radio" name="JCCM-INF-S05-006" value="1"> B. Solo C</label>
+<label><input type="radio" name="JCCM-INF-S05-006" value="2"> C. A y D</label>
+<label><input type="radio" name="JCCM-INF-S05-006" value="3"> D. B y C</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 6</summary>
+<p><strong>Correcta A.</strong> Salen C y B, entra D y sale D. Permanece A.</p>
+<ul><li><strong>B.</strong> C salió en la primera operación de deshacer.</li><li><strong>C.</strong> D salió en la última operación.</li><li><strong>D.</strong> B y C fueron precisamente las dos primeras extracciones.</li></ul>
+<p><strong>¡Foco Examen!</strong> En una pila LIFO se extrae primero el último elemento añadido.</p>
+<a href="https://docs.python.org/3/tutorial/datastructures.html">Python · pilas y colas</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S05-007" data-key="2">
+<legend>7. Llegan las tareas A, B y C. Se atiende una y llega D. Si todas tienen la misma prioridad y se emplea una cola FIFO, ¿cuál se atiende ahora?</legend>
+<label><input type="radio" name="JCCM-INF-S05-007" value="0"> A. D</label>
+<label><input type="radio" name="JCCM-INF-S05-007" value="1"> B. C</label>
+<label><input type="radio" name="JCCM-INF-S05-007" value="2"> C. B</label>
+<label><input type="radio" name="JCCM-INF-S05-007" value="3"> D. A</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 7</summary>
+<p><strong>Correcta C.</strong> Tras salir A quedan B y C. D entra por detrás de C.</p>
+<ul><li><strong>A.</strong> D se incorporó al final y tiene dos tareas por delante.</li><li><strong>B.</strong> C tiene todavía a B por delante.</li><li><strong>D.</strong> A ya fue atendida.</li></ul>
+<p><strong>¡Foco Examen!</strong> Escribe la cola después de cada operación y marca el extremo por el que sale la siguiente tarea.</p>
+<a href="https://docs.python.org/3/tutorial/datastructures.html">Python · pilas y colas</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S05-008" data-key="1">
+<legend>8. En el vector ordenado [3, 5, 8, 12, 16, 20, 27] se busca 16 con búsqueda binaria, descartando el centro ya examinado. ¿Qué valores se comparan en orden?</legend>
+<label><input type="radio" name="JCCM-INF-S05-008" value="0"> A. 3, 5, 8, 12, 16</label>
+<label><input type="radio" name="JCCM-INF-S05-008" value="1"> B. 12, 20, 16</label>
+<label><input type="radio" name="JCCM-INF-S05-008" value="2"> C. 12, 8, 16</label>
+<label><input type="radio" name="JCCM-INF-S05-008" value="3"> D. 12, 16</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 8</summary>
+<p><strong>Correcta B.</strong> El primer centro es 12. En [16, 20, 27] el centro es 20. Queda [16].</p>
+<ul><li><strong>A.</strong> Es el recorrido lineal desde el principio.</li><li><strong>C.</strong> Como 16 supera 12 se descarta la mitad que contiene 8.</li><li><strong>D.</strong> 16 es el extremo inferior del segundo intervalo, no su centro.</li></ul>
+<p><strong>¡Foco Examen!</strong> Al descartar media tabla conserva el extremo donde aún podría estar el dato.</p>
+<a href="https://xlinux.nist.gov/dads/HTML/binarySearch.html">NIST · búsqueda binaria</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S05-009" data-key="0">
+<legend>9. Se ordena por prioridad ascendente la lista A(2), B(1), C(2), D(1). ¿Qué resultado garantiza una ordenación estable?</legend>
+<label><input type="radio" name="JCCM-INF-S05-009" value="0"> A. B, D, A, C</label>
+<label><input type="radio" name="JCCM-INF-S05-009" value="1"> B. D, B, A, C</label>
+<label><input type="radio" name="JCCM-INF-S05-009" value="2"> C. B, D, C, A</label>
+<label><input type="radio" name="JCCM-INF-S05-009" value="3"> D. A, C, B, D</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 9</summary>
+<p><strong>Correcta A.</strong> B precedía a D y A precedía a C. Se conservan ambos empates en orden ascendente de prioridad.</p>
+<ul><li><strong>B.</strong> Invierte el empate entre B y D.</li><li><strong>C.</strong> Invierte el empate entre A y C.</li><li><strong>D.</strong> Sitúa antes la prioridad 2 que la 1.</li></ul>
+<p><strong>¡Foco Examen!</strong> La estabilidad conserva el orden previo dentro de cada empate.</p>
+<a href="https://docs.python.org/3/howto/sorting.html">Python · estabilidad</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S05-010" data-key="2">
+<legend>10. Según RFC 4180, ¿cómo se representa en CSV un único campo cuyo valor literal es «Oficina, Norte» y con la coma como delimitador?</legend>
+<label><input type="radio" name="JCCM-INF-S05-010" value="0"> A. Oficina, Norte</label>
+<label><input type="radio" name="JCCM-INF-S05-010" value="1"> B. Oficina; Norte</label>
+<label><input type="radio" name="JCCM-INF-S05-010" value="2"> C. "Oficina, Norte"</label>
+<label><input type="radio" name="JCCM-INF-S05-010" value="3"> D. "Oficina"," Norte"</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 10</summary>
+<p><strong>Correcta C.</strong> Las comillas dobles rodean el campo completo y conservan la coma como dato.</p>
+<ul><li><strong>A.</strong> La coma separa dos campos al quedar fuera de comillas.</li><li><strong>B.</strong> El punto y coma cambia el contenido original.</li><li><strong>D.</strong> Las comillas delimitan dos campos distintos separados por la coma.</li></ul>
+<p><strong>¡Foco Examen!</strong> El espacio tras la coma forma parte del valor solicitado.</p>
+<a href="https://www.rfc-editor.org/rfc/rfc4180.html">RFC 4180 §2</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S05-011" data-key="1">
+<legend>11. Un intercambio JSON debe conservar el orden de las fases y admitir que una fase se repita. ¿Qué representación refleja directamente esa secuencia?</legend>
+<label><input type="radio" name="JCCM-INF-S05-011" value="0"> A. {"fase":"alta","fase":"alta"}</label>
+<label><input type="radio" name="JCCM-INF-S05-011" value="1"> B. ["alta","revisión","alta"]</label>
+<label><input type="radio" name="JCCM-INF-S05-011" value="2"> C. {"alta":true,"revisión":true}</label>
+<label><input type="radio" name="JCCM-INF-S05-011" value="3"> D. [alta,revisión,alta]</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 11</summary>
+<p><strong>Correcta B.</strong> Un array JSON conserva el orden de los elementos y admite valores repetidos.</p>
+<ul><li><strong>A.</strong> Los nombres duplicados en objetos dificultan la interoperabilidad y no expresan una secuencia.</li><li><strong>C.</strong> El objeto expresa dos propiedades y pierde la repetición de alta.</li><li><strong>D.</strong> Las cadenas JSON requieren comillas dobles.</li></ul>
+<p><strong>¡Foco Examen!</strong> Los corchetes delimitan arrays y las llaves delimitan objetos.</p>
+<a href="https://www.rfc-editor.org/rfc/rfc8259.html">RFC 8259 §5</a>
+</details></fieldset>
+<fieldset id="JCCM-INF-S05-012" data-key="3">
+<legend>12. En UTF-8, sin marca inicial ni salto final, ¿cuántos octetos ocupa el texto AÑO si Ñ es el carácter U+00D1?</legend>
+<label><input type="radio" name="JCCM-INF-S05-012" value="0"> A. 2</label>
+<label><input type="radio" name="JCCM-INF-S05-012" value="1"> B. 3</label>
+<label><input type="radio" name="JCCM-INF-S05-012" value="2"> C. 6</label>
+<label><input type="radio" name="JCCM-INF-S05-012" value="3"> D. 4</label>
+<button type="button" class="blank" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button>
+<details><summary>Solución de la pregunta 12</summary>
+<p><strong>Correcta D.</strong> A y O ocupan uno cada una. U+00D1 ocupa dos. El total es 1 + 2 + 1.</p>
+<ul><li><strong>A.</strong> Las dos letras ASCII ya requieren dos octetos y falta la Ñ.</li><li><strong>B.</strong> Se han contado los caracteres, no los octetos.</li><li><strong>C.</strong> Asignar dos octetos fijos por carácter no describe UTF-8.</li></ul>
+<p><strong>¡Foco Examen!</strong> La longitud de un texto en caracteres puede diferir de su tamaño en bytes.</p>
+<a href="https://www.rfc-editor.org/rfc/rfc3629.html">RFC 3629 §3</a>
+</details></fieldset>
+</section>
+<div class="controls"><button id="corregir" type="button" hidden>Corregir test</button><button type="button" id="repetir" hidden>Repetir test</button></div>
+<p role="status" id="resultado" tabindex="-1"></p>
+<h2 id="caso">Supuesto · Importación de solicitudes</h2>
+<p><strong>20 minutos · 4 puntos de autoevaluación.</strong> Recibes este CSV ficticio con cabecera. La primera aparición de cada pareja (oficina, número) se conserva y las siguientes se anotan como incidencias. Mantén los ceros iniciales.</p>
+<pre><code>oficina,numero,prioridad,asunto
+A,007,2,"Obras, fase 1"
+B,007,1,Alta
+A,008,1,"Aviso ""urgente"""
+A,007,3,Repetida
+B,010,2,Cierre</code></pre>
+<ol><li>¿Cuántas filas de datos y columnas lees? Transcribe los asuntos de la primera y tercera fila.</li>
+<li>Identifica la incidencia y explica qué perderías usando solo el número como clave.</li>
+<li>Ordena los registros admitidos por prioridad numérica ascendente con ordenación estable. ¿Puedes buscar por pareja mediante búsqueda binaria sobre ese resultado? Construye un índice ordenado por pareja y busca B,007 tomando el centro inferior en caso de empate.</li>
+<li>Se genera además un fichero con cabecera de 64 bytes y registros fijos de 32 bytes. Calcula el desplazamiento del cuarto registro desde el inicio, contando bytes desde cero. ¿Serviría el mismo cálculo para el CSV?</li></ol>
+<details><summary>Ver solución y rúbrica de práctica</summary>
+<ol><li><strong>Lectura · 1 punto.</strong> Cinco filas de datos y cuatro columnas (0,5). Los asuntos son <code>Obras, fase 1</code> y <code>Aviso "urgente"</code> (0,5). Separar por cada coma rompería el primer asunto. Las comillas dobles interiores representan una comilla literal.</li>
+<li><strong>Identidad · 1 punto.</strong> Se descarta la cuarta fila de datos, segunda aparición de A,007 (0,5). B,007 corresponde a otra oficina y se perdería al deduplicar solo por número (0,5).</li>
+<li><strong>Orden y búsqueda · 1 punto.</strong> B,007 → A,008 → A,007 → B,010. En cada prioridad se conserva el orden de entrada (0,5). La pareja no está ordenada. En el índice A,007 → A,008 → B,007 → B,010 se compara primero con A,008 y luego con B,007, que es el centro inferior de las dos posiciones restantes (0,5).</li>
+<li><strong>Posición · 1 punto.</strong> 64 + 3 × 32 = <strong>160 bytes</strong> (0,5). El CSV tiene registros de longitud variable. Hay que recorrerlos respetando las comillas o disponer de un índice de posiciones (0,5).</li></ol>
+<p><a href="https://www.rfc-editor.org/rfc/rfc4180.html">RFC 4180 · campos</a> · <a href="https://docs.python.org/3/howto/sorting.html">Python · estabilidad</a> · <a href="https://xlinux.nist.gov/dads/HTML/binarySearch.html">NIST · búsqueda binaria</a></p></details>
+<p><a href="#test">Volver al test</a> · <a href="diagnostico-informatica.html">Diagnóstico general de Informática</a> · <a href="index.html#jccm-informatica">Volver a JCCM</a></p>
+</main>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

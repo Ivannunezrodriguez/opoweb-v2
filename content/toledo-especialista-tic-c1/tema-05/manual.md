@@ -1,15 +1,15 @@
 # Tema 5 · Procedimiento administrativo común y tramitación electrónica
-Cotejo focal 22/12/2026. Reutiliza [Tema 2 La Puebla: interesados y actividad](https://ivannunezrodriguez.github.io/opoweb-v2/index.html#la-puebla-auxiliar-administrativo-2026/tema-2), [Tema 3 La Puebla: fases y especialidades](https://ivannunezrodriguez.github.io/opoweb-v2/index.html#la-puebla-auxiliar-administrativo-2026/tema-3), [Tema 4 La Puebla: revisión y recursos](https://ivannunezrodriguez.github.io/opoweb-v2/index.html#la-puebla-auxiliar-administrativo-2026/tema-4) y [Tema 13 La Puebla: administración electrónica](https://ivannunezrodriguez.github.io/opoweb-v2/index.html#la-puebla-auxiliar-administrativo-2026/tema-13). El tema 4 TIC concentra acto y notificación; este tema refuerza el flujo electrónico y la revisión, sin duplicar los manuales.
+Cotejo focal 22/12/2026; precisión procedimental 26/12/2026. Reutiliza [Tema 2 La Puebla: interesados y actividad](https://ivannunezrodriguez.github.io/opoweb-v2/index.html#la-puebla-auxiliar-administrativo-2026/tema-2), [Tema 3 La Puebla: fases y especialidades](https://ivannunezrodriguez.github.io/opoweb-v2/index.html#la-puebla-auxiliar-administrativo-2026/tema-3), [Tema 4 La Puebla: revisión y recursos](https://ivannunezrodriguez.github.io/opoweb-v2/index.html#la-puebla-auxiliar-administrativo-2026/tema-4) y [Tema 13 La Puebla: administración electrónica](https://ivannunezrodriguez.github.io/opoweb-v2/index.html#la-puebla-auxiliar-administrativo-2026/tema-13). El tema 4 TIC concentra acto y notificación; este tema refuerza el flujo electrónico y la revisión, sin duplicar los manuales.
 
 ## Sujetos e identificación
-Arts. 3–8: capacidad, derecho/interés legítimo, representación (acreditar para actos con relevancia jurídica enumerados en art. 5; mero trámite presumido), registros electrónicos de apoderamientos, pluralidad y nuevos interesados. Arts. 9–12: identificación y firma diferenciadas; firma para solicitudes, declaraciones/comunicaciones, recursos, desistimiento y renuncia. Apoyo a no obligados electrónicos, incluida firma por funcionario habilitado con consentimiento expreso en condiciones legales.
+Arts. 3–8: capacidad, derecho/interés legítimo, representación (acreditar para solicitar, presentar declaraciones responsables o comunicaciones, recurrir, desistir o renunciar en nombre ajeno; mero trámite presumido, art. 5.3), registros electrónicos de apoderamientos, pluralidad y nuevos interesados. Arts. 9–12: identificación y firma diferenciadas; firma para solicitudes, declaraciones/comunicaciones, recursos, desistimiento y renuncia. Apoyo a no obligados electrónicos, incluida firma por funcionario habilitado con consentimiento expreso en condiciones legales.
 Art. 14: físicas eligen canal salvo obligación; personas jurídicas, entidades sin personalidad, profesionales colegiados obligatorios en su actividad, representantes de obligados y empleados públicos por razón de su condición conforme a regulación. Pueden existir colectivos/procedimientos obligados adicionales por reglamento.
 
 > ⚠️ **¡Foco Examen!:** La capacidad de obrar y la condición de interesado son cuestiones distintas. Identifica el derecho o interés legítimo afectado.
 
 ## Actividad electrónica
 Art. 16: registro electrónico general, asientos y recibo de presentación automático. Lugares válidos en 16.4; oficinas asisten y digitalizan, con excepciones. Art. 17: archivo electrónico único de documentos de procedimientos finalizados, preservación de autenticidad, integridad, acceso y conservación. Arts. 26–28: documentos válidos, copias auténticas y obtención de documentos ya en poder de Administraciones (oposición y excepciones según ley). RD 203/2021 desarrolla el funcionamiento por medios electrónicos: sede, registros, notificación, expediente, copias y archivo; no sustituye la ley.
-Arts. 29–33: distingue días hábiles, naturales (cuando se expresa), horas hábiles y meses/años; vencimiento de fecha a fecha, prórroga si último inhábil. Registro electrónico abierto 24/7, regla de fecha de presentación en inhábil según art. 31; ampliación antes de vencimiento, no superior a mitad del plazo salvo norma; urgencia reduce a mitad excepto presentación de solicitudes y recursos.
+Arts. 29–33: distingue días hábiles, naturales (cuando se expresa), horas hábiles y meses/años; vencimiento de fecha a fecha, prórroga si último inhábil. Los días se computan desde el siguiente a la notificación, publicación o silencio; en meses/años el vencimiento coincide con el día de la notificación, publicación o silencio en el mes/año de vencimiento; si no existe, el último del mes. Art. 31: registro electrónico abierto **las 24 horas de todos los días del año** y fecha/hora oficial de sede. Para plazos del interesado en días hábiles, una presentación en inhábil cuenta a primera hora del siguiente hábil, salvo norma expresa; conserva su orden real frente a otras del inhábil y precede a las del hábil siguiente. Para el plazo de la Administración rige la presentación en su registro y debe comunicarse el inicio efectivo. Solo rige el calendario de esa sede a estos efectos (no art. 30.6). Art. 32: ampliación ordinaria acordada antes del vencimiento, hasta **la mitad del plazo** salvo norma y sin perjuicio de tercero. Incidencia técnica: publicar incidencia y ampliación concreta de plazos no vencidos; ciberincidente que afecte gravemente a servicios/sistemas: la Administración puede acordar ampliación general (no automática). Art. 33: urgencia reduce a **la mitad** excepto presentación de solicitudes y recursos.
 
 > ⚠️ **¡Foco Examen!:** Una persona física también puede estar obligada a relacionarse electrónicamente cuando representa a un sujeto obligado.
 
@@ -18,13 +18,27 @@ Arts. 29–33: distingue días hábiles, naturales (cuando se expresa), horas h�
 - 70–74: expediente electrónico con índice, impulso de oficio, concentración, cumplimiento de trámites y cuestiones incidentales.
 - 75–83: instrucción, alegaciones, prueba, informes y audiencia. Audiencia tras instrucción y antes de propuesta, plazo **10–15 días**; puede omitirse en supuesto art. 82.4. No confundir información pública con audiencia.
 - 84–95: terminación por resolución, desistimiento, renuncia, caducidad e imposibilidad sobrevenida, además de terminación convencional según requisitos. Paralización imputable al interesado en expediente a solicitud requiere aviso de **tres meses** antes de caducidad si trámite indispensable. Reglas especiales sanción y responsabilidad patrimonial.
-- 96: simplificada por interés público/falta de complejidad, **30 días** desde siguiente a notificación del acuerdo salvo que reste menos al ordinario; oposición expresa general si acordada de oficio, con excepción sancionadora leve; si falta trámite previsto hay que volver al ordinario.
+
+### Tramitación simplificada (art. 96)
+
+- Procede por razones de interés público o falta de complejidad. Si se acuerda de oficio, la oposición expresa de cualquier interesado obliga a seguir la vía ordinaria, salvo que el **órgano competente para iniciar el procedimiento sancionador** aprecie elementos suficientes para calificar la infracción como leve (art. 96.5).
+- El plazo de resolución es de **30 días hábiles** desde el **día siguiente** a la notificación del acuerdo, salvo que reste menos para la tramitación ordinaria.
+
+| ¿Qué trámite hace falta? | Consecuencia |
+|---|---|
+| Audiencia ante una resolución desfavorable | Puede mantenerse la vía simplificada porque el artículo 96.6 la contempla. |
+| Un trámite necesario que no figura en el artículo 96.6 | Es obligatorio seguir la vía ordinaria por el artículo 96.7. |
+
+> ⚠️ **¡Foco Examen!:** La clave está en si el trámite necesario figura en la lista legal. Omitir un trámite previsto y necesitar uno ajeno a la lista son supuestos distintos.
+
+### Ejecución
+
 - 97–105: título previo, ejecutoriedad y ejecución forzosa con medios legalmente tasados, proporcionalidad, requerimientos y garantías.
 
 > ⚠️ **¡Foco Examen!:** La urgencia reduce los plazos ordinarios a la mitad, salvo los de presentación de solicitudes y recursos.
 
 ## Revisión y recursos: elegir vía
-106: nulidad, revisión de oficio en cualquier momento con dictamen favorable en supuestos legales. 107: acto favorable anulable, declaración de lesividad antes de impugnar contencioso; no pasados **cuatro años**. 109: revocación de desfavorables dentro de límites y prescripción, rectificación material/de hecho/aritmética en cualquier momento. Art. 110: límites de revisión.
+106: nulidad, revisión de oficio en cualquier momento con dictamen favorable en supuestos legales. 107: acto favorable anulable, declaración de lesividad antes de impugnar contencioso; no pasados **cuatro años** desde que se dictó el acto; caducidad de la lesividad a los **seis meses** desde su inicio (art. 107.3). En revisión de oficio iniciada por la Administración, falta de resolución a los **seis meses** produce caducidad; a solicitud, silencio desestimatorio (106.5). 109: revocación de desfavorables dentro de límites y prescripción, rectificación material/de hecho/aritmética en cualquier momento. Art. 110: límites de revisión.
 112–126: alzada (acto que no agota vía, **un mes** expreso y sin plazo cerrado desde silencio; resolver **tres meses** con excepción doble silencio); reposición potestativa (acto que agota vía, **un mes** expreso y desde silencio en cualquier momento; resolver **un mes**); extraordinario de revisión (acto firme y causas tasadas: error de hecho **cuatro años** y demás motivos **tres meses** según art. 125). No confundir plazos de interposición, resolución y cómputo tras notificación.
 
 ## Recursos frente a actos expresos
