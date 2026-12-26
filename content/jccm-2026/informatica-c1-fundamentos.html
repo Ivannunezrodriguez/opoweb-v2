@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Datos y sistemas de información · T11 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 11 · Parte específica 1</p>
+<h1>Datos y sistemas de información</h1>
+<p>En el panel de una oficina aparece «48». ¿Son solicitudes recibidas, minutos de espera o puestos libres? Para responder hay que conocer qué se ha medido, dónde, cuándo y con qué unidad.</p>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_1.pdf#page=2">Programa oficial, página 2</a> · Informática básica. Concepto de datos e información. Concepto de sistemas de información. Elementos constitutivos de un sistema. Características y funciones.</p>
+<h2 id="datos">1. Del dato a la información</h2>
+<p>La informática estudia el tratamiento automático de la información. Los equipos representan textos, imágenes, sonidos y números mediante secuencias de bits. Para interpretarlas se necesita una regla de codificación. Un byte contiene ocho bits y admite 256 patrones distintos.</p>
+<div class="table-wrap" role="region" aria-label="Datos, metadatos e información" tabindex="0"><table><thead><tr><th scope="col">Concepto</th><th scope="col">Qué aporta</th><th scope="col">Ejemplo</th></tr></thead><tbody>
+<tr><td>Dato</td><td>Representación de un hecho, atributo o medida.</td><td>48</td></tr>
+<tr><td>Metadatos</td><td>Describen significado, unidad, origen o fecha de los datos.</td><td>Campo «espera», minutos, oficina A, turno de mañana.</td></tr>
+<tr><td>Información</td><td>Datos interpretados en un contexto.</td><td>La espera media de la mañana en A fue de 48 minutos.</td></tr>
+<tr><td>Decisión</td><td>Acción elegida al valorar la información y el objetivo.</td><td>Reforzar el turno si la media supera el objetivo de 30 minutos.</td></tr></tbody></table></div>
+<p>La misma cifra puede ser información para la persona que dirige la oficina y dato de entrada para calcular una media provincial. Si las oficinas atendieron volúmenes distintos, se pondera cada media por el número de atenciones.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Un identificador formado por dígitos puede ser texto. Convertir «00048» a entero elimina los ceros iniciales. Sumar identificadores carece de significado.</aside>
+<h2 id="sistema">2. Qué forma un sistema de información</h2>
+<p>Un sistema reúne elementos relacionados que cooperan para alcanzar un objetivo. Un sistema de información organiza recursos para captar, tratar, almacenar y distribuir información que permita trabajar, controlar resultados y tomar decisiones. Puede incluir pasos manuales.</p>
+<ul><li><strong>Objetivo y límites.</strong> Si estudiamos solo la gestión de citas, el envío de avisos puede depender de un servicio externo. La frontera elegida delimita qué pertenece al sistema y qué forma parte del entorno.</li>
+<li><strong>Subsistemas e interfaces.</strong> Agenda y admisión tienen tareas propias. La interfaz define cómo se comunican, por ejemplo, qué identificador se envía al confirmar una cita y cómo se comunica un error.</li>
+<li><strong>Interdependencia.</strong> Si admisión interpreta una cancelación como asistencia, un panel técnicamente correcto puede mostrar una tasa de asistencia falsa.</li></ul>
+<h3>Elementos constitutivos</h3>
+<ul><li><strong>Personas.</strong> Solicitantes, personal de atención, responsables y administradores.</li>
+<li><strong>Procedimientos.</strong> Reglas de reserva, comprobación, cancelación y revisión de incidencias.</li>
+<li><strong>Datos.</strong> Identificadores, franjas, estados e historial de cambios.</li>
+<li><strong>Hardware.</strong> Terminales, lectores y servidores.</li>
+<li><strong>Software.</strong> Sistema operativo, gestor de datos y aplicación de citas.</li>
+<li><strong>Comunicaciones.</strong> Redes y servicios que conectan oficinas y aplicaciones.</li></ul>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Algunas clasificaciones agrupan las comunicaciones con la tecnología. Si te preguntan por el sistema completo, incluye también personas, datos y procedimientos. La aplicación es solo uno de sus componentes.</aside>
+<h2 id="ciclo">3. Funciones y control</h2>
+<ol><li><strong>Entrada.</strong> El usuario aporta un identificador y una fecha. Se comprueba que la fecha existe y el identificador tiene el formato admitido.</li>
+<li><strong>Proceso.</strong> Se consulta la agenda, se comprueba la disponibilidad y se asigna un turno.</li>
+<li><strong>Almacenamiento.</strong> Se conserva la reserva para recuperarla al llegar el usuario.</li>
+<li><strong>Salida y distribución.</strong> Se entrega el justificante al solicitante y se comunica la cita a la oficina.</li>
+<li><strong>Control y realimentación.</strong> Se compara la espera real con el objetivo. Si se supera, se ajustan las franjas y se vuelve a medir el resultado.</li></ol>
+<p>El procesamiento <strong>por lotes</strong> agrupa operaciones, como el resumen nocturno de asistencia. El procesamiento <strong>en línea</strong> permite interactuar con el sistema. En un sistema de <strong>tiempo real</strong>, cumplir la restricción temporal forma parte de la corrección del resultado. Una web rápida no demuestra por sí sola esa garantía.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Generar un informe es una salida. Cuando se utiliza para ajustar el funcionamiento, también interviene en la realimentación.</aside>
+<h2 id="calidad">4. Características y calidad</h2>
+<p>Un sistema puede ser abierto si intercambia información con su entorno. Para evaluarlo conviene separar eficacia (lograr el objetivo), eficiencia (recursos consumidos), disponibilidad (estar operativo cuando se necesita) e interoperabilidad (poder intercambiar y utilizar información con otro sistema).</p>
+<div class="table-wrap" role="region" aria-label="Seis dimensiones de calidad de los datos" tabindex="0"><table><thead><tr><th scope="col">Dimensión</th><th scope="col">Cómo detectar el fallo</th></tr></thead><tbody>
+<tr><td>Completitud</td><td>Falta un valor necesario o un registro esperado.</td></tr>
+<tr><td>Unicidad</td><td>Una misma cita aparece dos veces cuando debe existir una sola fila por cita.</td></tr>
+<tr><td>Validez</td><td>El estado 9 queda fuera del catálogo permitido de 1 a 4.</td></tr>
+<tr><td>Exactitud</td><td>El estado 2 es admisible, pero la cita real está en estado 3.</td></tr>
+<tr><td>Consistencia</td><td>Dos sistemas asignan estados incompatibles a la misma cita en el mismo instante.</td></tr>
+<tr><td>Actualidad u oportunidad</td><td>La cancelación llega después de la hora en que debía liberarse la plaza.</td></tr>
+</tbody></table></div>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Un valor válido puede ser inexacto. Dos registros idénticos pueden coincidir entre sí y estar ambos equivocados. Un campo vacío tampoco equivale a un valor cero.</aside>
+<h2 id="ficha">Ficha rápida</h2><ul><li>Dato → representación. Metadato → descripción. Información → significado en contexto.</li><li>Sistema → objetivo, límites, entorno, componentes e interfaces.</li><li>Entrada → proceso → salida. Almacenamiento → recuperación. Realimentación → ajuste.</li><li>Validez → regla. Exactitud → realidad. Consistencia → concordancia. Unicidad → duplicados.</li></ul>
+<p>Continúa con <a href="informatica-c1-arquitectura.html">T12 · CPU y memoria</a> o <a href="informatica-c1-organizacion-datos.html">T15 · Organización de ficheros</a>.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Marca una alternativa por pregunta. Puedes dejarla en blanco. La corrección muestra el recuento y permite revisar cada alternativa. Sin penalización en este repaso.</p>
+<noscript>Sin JavaScript, abre la solución de cada pregunta para corregirte de forma manual.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S01-001" data-key="2"><legend>1. Un catálogo explica que el campo E mide la espera en minutos. ¿Qué es esa descripción?</legend>
+<label><input type="radio" name="JCCM-INF-S01-001" value="0"> A. Un periférico</label>
+<label><input type="radio" name="JCCM-INF-S01-001" value="1"> B. Una observación de espera</label>
+<label><input type="radio" name="JCCM-INF-S01-001" value="2"> C. Un metadato</label>
+<label><input type="radio" name="JCCM-INF-S01-001" value="3"> D. Una decisión de gestión</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Es un dispositivo físico.</li><li>Falta el valor observado para una atención.</li><li>Describe el significado y la unidad del campo.</li><li>No se ha elegido ninguna acción.</li></ol><a href="#datos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S01-002" data-key="0"><legend>2. Un código debe conservar cinco dígitos, incluidos los ceros iniciales. ¿Qué representación directa elegirías sin reglas adicionales de presentación?</legend>
+<label><input type="radio" name="JCCM-INF-S01-002" value="0"> A. Texto de cinco caracteres</label>
+<label><input type="radio" name="JCCM-INF-S01-002" value="1"> B. Entero sin signo</label>
+<label><input type="radio" name="JCCM-INF-S01-002" value="2"> C. Valor lógico</label>
+<label><input type="radio" name="JCCM-INF-S01-002" value="3"> D. Número en coma flotante</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Conserva cada posición del código.</li><li>Guarda la magnitud y pierde los ceros iniciales.</li><li>Solo distingue dos estados.</li><li>Representa magnitudes numéricas, sin conservar el formato original.</li></ol><a href="#datos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S01-003" data-key="3"><legend>3. ¿Cuántos patrones diferentes permiten seis bits independientes?</legend>
+<label><input type="radio" name="JCCM-INF-S01-003" value="0"> A. 6</label>
+<label><input type="radio" name="JCCM-INF-S01-003" value="1"> B. 12</label>
+<label><input type="radio" name="JCCM-INF-S01-003" value="2"> C. 63</label>
+<label><input type="radio" name="JCCM-INF-S01-003" value="3"> D. 64</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Es la longitud de cada patrón.</li><li>Las posibilidades se multiplican entre posiciones.</li><li>Es el máximo entero sin signo de seis bits, incluyendo el cero se obtienen 64 valores.</li><li>Cada posición admite dos posibilidades y 2⁶ vale 64.</li></ol><a href="#datos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S01-004" data-key="1"><legend>4. El personal sigue un protocolo para corregir reservas duplicadas. ¿A qué componente pertenece la secuencia de pasos descrita?</legend>
+<label><input type="radio" name="JCCM-INF-S01-004" value="0"> A. Hardware</label>
+<label><input type="radio" name="JCCM-INF-S01-004" value="1"> B. Procedimientos</label>
+<label><input type="radio" name="JCCM-INF-S01-004" value="2"> C. Datos</label>
+<label><input type="radio" name="JCCM-INF-S01-004" value="3"> D. Personas</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Incluye los equipos físicos que se utilizan.</li><li>Define cómo debe actuar el personal.</li><li>Las reservas afectadas son los datos.</li><li>Ejecutan el protocolo, pero la pregunta se refiere a las instrucciones.</li></ol><a href="#sistema">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S01-005" data-key="3"><legend>5. Para integrar dos aplicaciones se acuerdan los campos, formatos y respuestas de error de sus mensajes. ¿Qué se está definiendo?</legend>
+<label><input type="radio" name="JCCM-INF-S01-005" value="0"> A. La capacidad de almacenamiento</label>
+<label><input type="radio" name="JCCM-INF-S01-005" value="1"> B. El inventario de equipos</label>
+<label><input type="radio" name="JCCM-INF-S01-005" value="2"> C. La plantilla de personal</label>
+<label><input type="radio" name="JCCM-INF-S01-005" value="3"> D. La interfaz entre subsistemas</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>No se está dimensionando el volumen de datos.</li><li>No se enumeran recursos físicos.</li><li>No se asignan puestos.</li><li>Especifica cómo intercambian información.</li></ol><a href="#sistema">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S01-006" data-key="1"><legend>6. Una oficina recibe un resumen de esperas y modifica las franjas en función de las desviaciones. ¿Qué función ilustra el uso del resumen para ajustar la agenda?</legend>
+<label><input type="radio" name="JCCM-INF-S01-006" value="0"> A. Captura inicial</label>
+<label><input type="radio" name="JCCM-INF-S01-006" value="1"> B. Realimentación</label>
+<label><input type="radio" name="JCCM-INF-S01-006" value="2"> C. Archivo histórico</label>
+<label><input type="radio" name="JCCM-INF-S01-006" value="3"> D. Distribución</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Ya se recogieron y procesaron las esperas.</li><li>El resultado vuelve al sistema y modifica su funcionamiento.</li><li>Conservar el informe no implica aplicar cambios.</li><li>Explica la entrega del informe, no el ajuste posterior.</li></ol><a href="#ciclo">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S01-007" data-key="0"><legend>7. ¿Qué operación representa mejor el procesamiento por lotes?</legend>
+<label><input type="radio" name="JCCM-INF-S01-007" value="0"> A. Agrupar las citas del día y calcular sus estadísticas de madrugada</label>
+<label><input type="radio" name="JCCM-INF-S01-007" value="1"> B. Consultar de forma interactiva una cita concreta</label>
+<label><input type="radio" name="JCCM-INF-S01-007" value="2"> C. Confirmar cada reserva al pulsar un botón</label>
+<label><input type="radio" name="JCCM-INF-S01-007" value="3"> D. Validar un campo mientras se escribe</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El grupo se procesa conjuntamente en una ejecución diferida.</li><li>Es una petición individual en línea.</li><li>Se responde a cada solicitud al recibirla.</li><li>Se comprueba cada entrada durante la interacción.</li></ol><a href="#ciclo">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S01-008" data-key="2"><legend>8. ¿Qué distingue un requisito de tiempo real estricto?</legend>
+<label><input type="radio" name="JCCM-INF-S01-008" value="0"> A. La existencia de una interfaz web</label>
+<label><input type="radio" name="JCCM-INF-S01-008" value="1"> B. Una media de respuesta baja</label>
+<label><input type="radio" name="JCCM-INF-S01-008" value="2"> C. Que superar el plazo haga incorrecta la respuesta aunque el cálculo sea correcto</label>
+<label><input type="radio" name="JCCM-INF-S01-008" value="3"> D. Un gran número de usuarios</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>La interfaz no impone garantías temporales.</li><li>Una media baja puede ocultar incumplimientos puntuales.</li><li>El instante de entrega forma parte del requisito.</li><li>La carga y el límite temporal son cuestiones distintas.</li></ol><a href="#ciclo">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S01-009" data-key="1"><legend>9. El catálogo admite los estados 1 a 4. Se grabó 2 cuando el estado real era 3. ¿Qué diagnóstico procede?</legend>
+<label><input type="radio" name="JCCM-INF-S01-009" value="0"> A. Inválido por rango</label>
+<label><input type="radio" name="JCCM-INF-S01-009" value="1"> B. Válido pero inexacto</label>
+<label><input type="radio" name="JCCM-INF-S01-009" value="2"> C. Incompleto</label>
+<label><input type="radio" name="JCCM-INF-S01-009" value="3"> D. Duplicado</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>El 2 pertenece al conjunto permitido.</li><li>Cumple el catálogo y contradice el hecho real.</li><li>El campo contiene un valor.</li><li>No se ha descrito otra fila para la misma cita.</li></ol><a href="#calidad">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S01-010" data-key="3"><legend>10. Una misma cita tiene dos filas cuando el diseño exige una sola. ¿Qué dimensión se incumple directamente?</legend>
+<label><input type="radio" name="JCCM-INF-S01-010" value="0"> A. Actualidad</label>
+<label><input type="radio" name="JCCM-INF-S01-010" value="1"> B. Validez de formato</label>
+<label><input type="radio" name="JCCM-INF-S01-010" value="2"> C. Completitud</label>
+<label><input type="radio" name="JCCM-INF-S01-010" value="3"> D. Unicidad</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Ambas filas podrían haberse creado a tiempo.</li><li>Los campos podrían ajustarse al formato exigido.</li><li>Pueden estar presentes todos los valores obligatorios.</li><li>Se representa dos veces la misma unidad de observación.</li></ol><a href="#calidad">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S01-011" data-key="2"><legend>11. Las dos sedes muestran estados incompatibles para la misma cita y hora. Sin consultar el documento original, ¿qué puede afirmarse?</legend>
+<label><input type="radio" name="JCCM-INF-S01-011" value="0"> A. La primera sede tiene razón</label>
+<label><input type="radio" name="JCCM-INF-S01-011" value="1"> B. Faltan datos en ambas</label>
+<label><input type="radio" name="JCCM-INF-S01-011" value="2"> C. Existe una inconsistencia</label>
+<label><input type="radio" name="JCCM-INF-S01-011" value="3"> D. Los códigos son inválidos</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>La posición de la sede no identifica la fuente correcta.</li><li>Los dos estados están informados.</li><li>La contradicción se observa sin decidir aún qué estado es exacto.</li><li>Dos códigos permitidos pueden resultar incompatibles.</li></ol><a href="#calidad">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S01-012" data-key="0"><legend>12. Dos equipos alcanzan el mismo objetivo con igual calidad. Uno usa menos horas de personal y los mismos recursos restantes. ¿Qué mejora demuestra?</legend>
+<label><input type="radio" name="JCCM-INF-S01-012" value="0"> A. Eficiencia</label>
+<label><input type="radio" name="JCCM-INF-S01-012" value="1"> B. Mayor eficacia</label>
+<label><input type="radio" name="JCCM-INF-S01-012" value="2"> C. Mayor disponibilidad</label>
+<label><input type="radio" name="JCCM-INF-S01-012" value="3"> D. Mayor interoperabilidad</label><button type="button">Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Obtiene el mismo resultado con menos recursos.</li><li>Ambos cumplen el mismo objetivo.</li><li>No se midió el tiempo operativo.</li><li>No se comprobó intercambio entre sistemas.</li></ol><a href="#calidad">Repasar este apartado</a></details></fieldset></section><div class="controls"><button id="corregir" type="button" hidden>Corregir test</button><button type="button" id="repetir" hidden>Repetir test</button></div><p role="status" id="resultado" tabindex="-1"></p>
+<h2 id="caso">Supuesto · ¿Cuánto se espera para ser atendido?</h2>
+<p><strong>20 minutos · 4 puntos de práctica.</strong> El registro de dos oficinas contiene 102 filas. Sobran dos copias duplicadas. Tras retirarlas, cuatro citas distintas carecen de tiempo de espera. De las restantes, 72 corresponden a A, con una media de 20 minutos, y 24 a B, con una media de 40 minutos. La dirección quiere actuar si la espera media observada supera los 24 minutos.</p>
+<ol><li>Identifica dos problemas de calidad y calcula la completitud del campo de espera sobre las citas únicas.</li><li>Calcula la media de las esperas conocidas. Explica por qué no basta con promediar 20 y 40.</li><li>Decide si se activa la revisión. ¿Puedes afirmar que la media de las 100 citas es la misma?</li><li>Propón un control de entrada y un mecanismo de realimentación.</li></ol>
+<details><summary>Solución y rúbrica · 1 punto por apartado</summary><ol><li>Unicidad y completitud. Hay 100 citas únicas y 96 medidas. Completitud del campo = 96/100 = <strong>96 %</strong>.</li><li>(72 × 20 + 24 × 40) / 96 = 2.400 / 96 = <strong>25 minutos</strong>. La media simple de 30 daría el mismo peso a oficinas de distinto volumen.</li><li>Sí, 25 supera 24. Solo conocemos la media de las 96 observaciones. Asignar cero a las cuatro ausencias rebajaría artificialmente el cálculo a 24 y cambiaría la decisión.</li><li>Comprobar el identificador único al registrar la cita. Ajustar el turno de B y comparar las esperas del periodo siguiente con el objetivo. Se admiten controles equivalentes justificados.</li></ol></details>
+<h2>Fuentes de consulta</h2><ul><li>NIST · <a href="https://csrc.nist.gov/glossary/term/data">Datos</a>, <a href="https://csrc.nist.gov/glossary/term/information">información</a> y <a href="https://csrc.nist.gov/glossary/term/information_system">sistema de información</a>.</li><li><a href="https://openstax.org/books/foundations-information-systems/pages/1-summary">OpenStax · Fundamentos de sistemas de información</a></li><li><a href="https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework">Marco británico de calidad de los datos · dimensiones y ejemplos</a></li></ul>
+<p><a href="#test">Volver al test</a> · <a href="diagnostico-informatica.html">Diagnóstico general de Informática</a> · <a href="index.html#jccm-informatica">Volver a JCCM</a></p>
+</main>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>
