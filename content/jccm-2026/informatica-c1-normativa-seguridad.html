@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Normativa de seguridad · T37 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 37 · Parte específica 27 · <strong>27/12/2026</strong></p>
+<h1>Normativa de seguridad, datos personales y delito informático</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_0.pdf#page=2">Programa oficial, parte específica 27</a> · Normativa sobre seguridad de la información. Normativa de protección de datos personales. El Esquema Nacional de Seguridad. Niveles de seguridad de la información y de los sistemas. Principales normativas y procedimientos. El documento de seguridad. Legislación sobre el uso de internet. El delito informático.</p>
+<p>Una administración debe proteger la continuidad e integridad de sus servicios y los derechos de las personas. Un incidente puede afectar a ambas obligaciones: no son alternativas.</p>
+<h2 id="ens">1. Esquema Nacional de Seguridad (ENS)</h2>
+<p>El RD 311/2022 se aplica a los sistemas del sector público incluido en su artículo 2 y, en los términos del precepto, a sistemas de proveedores privados que prestan servicios o soluciones a ese sector. Sustituyó al RD 3/2010. La gestión de seguridad debe formar parte de todo el ciclo de vida: prevención, detección, respuesta y conservación de información, con reevaluación continua y responsabilidades diferenciadas.</p>
+<p>El anexo I distingue cinco dimensiones: disponibilidad (D), autenticidad (A), integridad (I), confidencialidad (C) y trazabilidad (T). La valoración atiende al impacto en la organización: limitado, grave o muy grave según las consecuencias descritas en el anexo. Cada dimensión afectada recibe nivel BAJO, MEDIO o ALTO; la categoría del sistema es BÁSICA, MEDIA o ALTA. No se promedian niveles: se toma el máximo de cada dimensión entre información y servicios, y la categoría responde al nivel máximo de las dimensiones afectadas.</p>
+<div class="table-wrap" role="region" aria-label="Niveles y categorías ENS" tabindex="0"><table><thead><tr><th scope="col">Concepto</th><th scope="col">Qué se valora</th><th scope="col">Aplicación</th></tr></thead><tbody>
+<tr><th scope="row">D</th><td>Información y servicio accesibles cuando se necesitan.</td><td>Interrupción de un registro electrónico.</td></tr>
+<tr><th scope="row">A</th><td>Identidad y origen auténticos.</td><td>Verificar quien emite una resolución.</td></tr>
+<tr><th scope="row">I</th><td>Corrección y ausencia de modificación indebida.</td><td>Evitar alteración de un expediente.</td></tr>
+<tr><th scope="row">C</th><td>Información accesible solo a quienes corresponda.</td><td>Limitar acceso a datos de salud.</td></tr>
+<tr><th scope="row">T</th><td>Posibilidad de atribuir y reconstruir actuaciones.</td><td>Registro de accesos con protección.</td></tr>
+<tr><th scope="row">Categoría</th><td>Al menos una dimensión ALTA → ALTA; alguna MEDIA sin ALTA → MEDIA; alguna BAJA y ninguna superior → BÁSICA.</td><td>Determina exigencias junto a niveles, riesgos y anexo II.</td></tr>
+</tbody></table></div>
+<p>Según el art. 13, identifica responsables de información, servicio, seguridad y sistema, sin confundir sus decisiones. El art. 28 y anexo II organizan medidas en marco organizativo, operacional y protección. La selección de medidas se documenta en la Declaración de Aplicabilidad firmada por responsable de seguridad; las compensatorias requieren equivalencia o mejora justificada, trazabilidad y aprobación formal. No sustituir el análisis de riesgos por una plantilla.</p>
+<p>Art. 31: auditoría ordinaria al menos cada dos años; extraordinaria si se producen modificaciones sustanciales con repercusión en medidas de seguridad, que reinicia el cómputo. La regla de dos años admite extensión de tres meses por fuerza mayor no imputable a la entidad titular (art. 31.1). En categoría BÁSICA se aplica la autoevaluación del anexo III; art. 38: declaración por autoevaluación para básica, auditoría de certificación para media/alta. La auditoría y certificación no son sinónimos, aunque una auditoría pueda servir para certificación. Publicidad de conformidad en portal/sede conforme a ITS. Arts. 32–34: informe de estado, capacidad de respuesta y prestación de servicios de respuesta a incidentes, con cauces definidos por el ENS. El sector público notifica al CCN los incidentes de impacto significativo conforme a la ITS; los prestadores privados del sector público, al INCIBE-CERT, que informa al CCN-CERT (art. 33).</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Una dimensión ALTA y cuatro BAJAS no equivalen a categoría MEDIA. No confundir nivel de una dimensión con categoría de un sistema.</aside>
+<h2 id="datos">2. Protección de datos personales</h2>
+<p>El Reglamento (UE) 2016/679 (RGPD) y la LO 3/2018 (LOPDGDD) constituyen el marco general. El responsable decide fines y medios del tratamiento; el encargado trata por cuenta del responsable según el art. 28. El DPD asesora, supervisa y coopera con la autoridad de control, sin sustituir la responsabilidad de la organización (arts. 37–39). Las autoridades y organismos públicos deben designar DPD, salvo tribunales en ejercicio de su función judicial; la ley española añade supuestos del art. 34.</p>
+<p>Principios del art. 5: licitud, lealtad, transparencia, finalidad determinada, minimización, exactitud, conservación limitada, integridad/confidencialidad y responsabilidad demostrable. En una administración, obligación legal o misión de interés público/poder público pueden fundamentar tratamiento (art. 6.1 c/e y 6.3, con base normativa); consentimiento no es requisito universal. El interés legítimo no se aplica al tratamiento que realiza una autoridad pública al ejercer sus funciones. Categorías especiales requieren además condición del art. 9.2.</p>
+<p>El art. 32 exige medidas técnicas y organizativas proporcionadas al riesgo: según proceda, seudonimización/cifrado, resiliencia, restauración y verificación periódica. El art. 25 integra protección desde el diseño y por defecto; el art. 35 anticipa evaluación de impacto cuando sea probable alto riesgo. Una certificación ENS no acredita por sí sola todas las obligaciones RGPD.</p>
+<h2 id="procedimientos">3. Documentación, riesgo e incidentes</h2>
+<div class="table-wrap" role="region" aria-label="Documentos y obligaciones" tabindex="0"><table><thead><tr><th scope="col">Documento o procedimiento</th><th scope="col">Finalidad</th><th scope="col">Referencia</th></tr></thead><tbody>
+<tr><th scope="row">Política de seguridad</th><td>Gobernanza y reglas de protección de la organización.</td><td>ENS art. 12</td></tr>
+<tr><th scope="row">Declaración de Aplicabilidad</th><td>Selección y justificación de medidas ENS.</td><td>ENS art. 28</td></tr>
+<tr><th scope="row">Registro de actividades</th><td>Inventario de tratamientos con elementos exigibles, no inventario de usuarios.</td><td>RGPD art. 30</td></tr>
+<tr><th scope="row">Evaluación de impacto</th><td>Valorar alto riesgo probable antes del tratamiento y mitigarlo.</td><td>RGPD art. 35</td></tr>
+<tr><th scope="row">Registro de brechas</th><td>Documentar hechos, efectos y medidas adoptadas, incluso si no se notifican.</td><td>RGPD art. 33.5</td></tr>
+<tr><th scope="row">Documento de seguridad histórico</th><td>Recogía medidas, funciones, incidencias, copias y procedimientos.</td><td>RD 1720/2007 art. 88 (modelo anterior)</td></tr>
+</tbody></table></div>
+<p>El literal «documento de seguridad» obliga a distinguir épocas: el art. 88 del RD 1720/2007 regulaba ese documento y su mantenimiento. La AEPD aclara que las medidas obligatorias de aquel modelo dejaron de ser válidas como modelo general desde el 25/05/2018; el RGPD exige medidas basadas en riesgos y documentación que permita demostrar cumplimiento. Se pueden conservar y revisar documentos útiles, pero no basta replicar niveles históricos de ficheros ni dar por vigente un catálogo fijo. Tampoco se identifica automáticamente ese documento con la Declaración de Aplicabilidad ENS.</p>
+<p>Ante una brecha de datos, el encargado informa al responsable sin demora injustificada. El responsable documenta la brecha y avisa a la autoridad competente sin demora injustificada y, si es posible, dentro de 72 horas desde que tiene constancia, salvo que sea improbable un riesgo para derechos/libertades. Si excede las 72 horas, explica el retraso. Si el alto riesgo es probable, informa a las personas afectadas sin demora injustificada, salvo excepciones del art. 34.3. No esperar al fin de investigación para iniciar el trámite. La comunicación por ENS a los cauces de respuesta aplicables no sustituye la obligación RGPD ni al revés.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Las 72 horas no son tres días hábiles ni el plazo del encargado. Contener, registrar, valorar y notificar según normativa y riesgo.</aside>
+<h2 id="internet">4. Legislación sobre internet</h2>
+<p>Ley 34/2002 (LSSI): regula servicios de la sociedad de la información y contratación electrónica dentro de su ámbito, además de obligaciones de información, comunicaciones comerciales y almacenamiento/recuperación en equipos terminales. No toda actividad administrativa electrónica tiene por ello naturaleza comercial. El art. 21 parte de la prohibición de publicidad electrónica no solicitada o autorizada; existe excepción para relación contractual previa con datos obtenidos lícitamente y productos o servicios similares propios, manteniendo oposición sencilla y gratuita. Art. 22.2: consentimiento informado para dispositivos de almacenamiento/recuperación, salvo fines estrictamente necesarios para transmisión o servicio expresamente solicitado. La excepción técnica no autoriza seguimiento publicitario.</p>
+<p>El marco se complementa por RGPD/LOPDGDD si hay datos personales y normativa sectorial según el servicio. Distingue aviso institucional sobre trámite de publicidad comercial; distingue identificación, autenticación y autorización. No se debe acceder a expedientes por mera posibilidad técnica.</p>
+<h2 id="delito">5. Delito informático: encaje jurídico, no técnicas de ataque</h2>
+<p>El Código Penal no reúne todos los delitos informáticos en un solo tipo. Art. 197.2: determinadas conductas sin autorización sobre datos reservados personales/familiares en perjuicio de tercero. Art. 197 bis.1: acceso, facilitación o permanencia no autorizada, con los elementos del tipo, incluyendo vulneración de medidas de seguridad. Su apartado 2 comprende interceptación técnica no autorizada de transmisiones no públicas. Art. 264: daños graves a datos/programas/documentos electrónicos ajenos sin autorización y con resultado grave; art. 264 bis: obstaculización o interrupción grave de sistemas ajenos sin autorización por las conductas tipificadas. Art. 264 ter y 197 ter contienen requisitos específicos de conducta e intención. Un fallo de servicio no prueba delito ni una herramienta legítima constituye automáticamente delito; la calificación requiere hechos y elementos legales.</p>
+<p>En el trabajo: respeta autorización y alcance, informa de anomalías por canales internos, preserva evidencia y cadena de custodia sin divulgar datos ajenos ni realizar pruebas fuera de permiso. El personal no determina culpabilidad.</p>
+<h2 id="ficha">Ficha rápida</h2><p>ENS: D/A/I/C/T, máximo de nivel → categoría. BÁSICA autoevaluación; MEDIA/ALTA auditoría de certificación. RGPD: responsabilidad demostrable, riesgos de personas, DPD distinto del responsable; registro (30), seguridad (32), brecha (33–34), impacto (35). Documento art. 88 histórico ≠ declaración ENS. LSSI 21 publicidad y 22.2 almacenamiento; CP 197 bis acceso / 264 daños / 264 bis interrupción. Aplicación según hechos, no por etiqueta.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S27-001" data-key="3"><legend>1. Un sistema ENS tiene D=MEDIO, A=BAJO, I=ALTO, C=BAJO y T=BAJO. ¿Categoría?</legend>
+<label><input type="radio" name="JCCM-INF-S27-001" value="0"> A. MEDIA por mayoría</label>
+<label><input type="radio" name="JCCM-INF-S27-001" value="1"> B. BÁSICA por tres niveles bajos</label>
+<label><input type="radio" name="JCCM-INF-S27-001" value="2"> C. No se puede determinar sin media aritmética</label>
+<label><input type="radio" name="JCCM-INF-S27-001" value="3"> D. ALTA</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>No se vota por dimensión.</li><li>Los niveles bajos no eliminan el impacto alto.</li><li>No se calculan medias.</li><li>Anexo I: una dimensión alta determina categoría alta.</li></ol><p><strong>Trampa de examen.</strong> Se toma el máximo, no la media.</p><a href="#ens">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S27-002" data-key="0"><legend>2. ¿Qué dimensión ENS permite reconstruir y atribuir una actuación?</legend>
+<label><input type="radio" name="JCCM-INF-S27-002" value="0"> A. Trazabilidad</label>
+<label><input type="radio" name="JCCM-INF-S27-002" value="1"> B. Disponibilidad</label>
+<label><input type="radio" name="JCCM-INF-S27-002" value="2"> C. Confidencialidad</label>
+<label><input type="radio" name="JCCM-INF-S27-002" value="3"> D. Integridad</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Relaciona acción y evidencia de quién/cuándo.</li><li>Se refiere al acceso cuando se necesita.</li><li>Limita divulgación.</li><li>Evita alteración indebida.</li></ol><p><strong>Trampa de examen.</strong> Identificar quién actuó requiere poder reconstruir la actuación.</p><a href="#ens">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S27-003" data-key="2"><legend>3. ¿Qué exige el art. 38 del ENS a un sistema de categoría MEDIA para certificar conformidad?</legend>
+<label><input type="radio" name="JCCM-INF-S27-003" value="0"> A. Solo declaración por autoevaluación</label>
+<label><input type="radio" name="JCCM-INF-S27-003" value="1"> B. Certificación automática por tener DPD</label>
+<label><input type="radio" name="JCCM-INF-S27-003" value="2"> C. Auditoría de certificación</label>
+<label><input type="radio" name="JCCM-INF-S27-003" value="3"> D. Registro de ficheros en la AEPD</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Es el procedimiento básico de categoría BÁSICA.</li><li>DPD no determina conformidad ENS.</li><li>MEDIA y ALTA requieren auditoría para certificación.</li><li>No es el procedimiento de conformidad ENS.</li></ol><p><strong>Trampa de examen.</strong> La declaración de conformidad de categoría básica no basta en las superiores.</p><a href="#ens">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S27-004" data-key="1"><legend>4. ¿Quién firma la Declaración de Aplicabilidad según art. 28 ENS?</legend>
+<label><input type="radio" name="JCCM-INF-S27-004" value="0"> A. Cualquier usuario del sistema</label>
+<label><input type="radio" name="JCCM-INF-S27-004" value="1"> B. Responsable de la seguridad</label>
+<label><input type="radio" name="JCCM-INF-S27-004" value="2"> C. Proveedor sin intervención de la organización</label>
+<label><input type="radio" name="JCCM-INF-S27-004" value="3"> D. DPD necesariamente</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No es competencia de cualquier usuario.</li><li>Firma la selección de medidas.</li><li>No sustituye responsabilidad definida.</li><li>DPD tiene funciones propias diferenciadas.</li></ol><p><strong>Trampa de examen.</strong> Distingue la firma de la declaración de la titularidad del sistema.</p><a href="#ens">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S27-005" data-key="0"><legend>5. Un organismo público tramita una obligación legal con base normativa adecuada. ¿Es imprescindible recabar consentimiento como base adicional para todo tratamiento?</legend>
+<label><input type="radio" name="JCCM-INF-S27-005" value="0"> A. No; puede basarse en art. 6.1.c RGPD con base legal aplicable</label>
+<label><input type="radio" name="JCCM-INF-S27-005" value="1"> B. Sí, siempre y de cada empleado</label>
+<label><input type="radio" name="JCCM-INF-S27-005" value="2"> C. Sí, porque los tratamientos públicos nunca son lícitos sin consentimiento</label>
+<label><input type="radio" name="JCCM-INF-S27-005" value="3"> D. No, porque RGPD no se aplica a administraciones</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Existen bases distintas del consentimiento; deben cumplirse demás requisitos.</li><li>No es requisito universal.</li><li>Ignora art. 6.1 c/e.</li><li>RGPD también se aplica al sector público.</li></ol><p><strong>Trampa de examen.</strong> El consentimiento es una de varias bases posibles.</p><a href="#datos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S27-006" data-key="3"><legend>6. ¿Cuál es el papel del DPD?</legend>
+<label><input type="radio" name="JCCM-INF-S27-006" value="0"> A. Decidir siempre fines y medios de todos los tratamientos</label>
+<label><input type="radio" name="JCCM-INF-S27-006" value="1"> B. Emitir automáticamente certificaciones ENS</label>
+<label><input type="radio" name="JCCM-INF-S27-006" value="2"> C. Sustituir a la autoridad de control</label>
+<label><input type="radio" name="JCCM-INF-S27-006" value="3"> D. Asesorar y supervisar cumplimiento sin liberar al responsable de sus obligaciones</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Esa es función del responsable.</li><li>No es función general del DPD.</li><li>Coopera con la autoridad, no la sustituye.</li><li>Arts. 38–39: asesoramiento/supervisión con independencia.</li></ol><p><strong>Trampa de examen.</strong> El asesoramiento no transfiere la responsabilidad del tratamiento.</p><a href="#datos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S27-007" data-key="1"><legend>7. Existe una brecha de datos con riesgo probable, sin alto riesgo probable, y sin excepción de notificación. ¿Regla de art. 33 respecto de la autoridad?</legend>
+<label><input type="radio" name="JCCM-INF-S27-007" value="0"> A. Esperar exactamente tres días hábiles</label>
+<label><input type="radio" name="JCCM-INF-S27-007" value="1"> B. Notificar sin demora indebida y, si es posible, antes de 72 horas desde constancia</label>
+<label><input type="radio" name="JCCM-INF-S27-007" value="2"> C. Solo notificar si es delito confirmado</label>
+<label><input type="radio" name="JCCM-INF-S27-007" value="3"> D. No documentar hasta saber todos los afectados</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No se cuentan días hábiles ni se espera al límite.</li><li>Es el plazo y condición establecidos.</li><li>No depende de condena ni tipificación penal.</li><li>Se registra la brecha y se puede completar información por fases.</li></ol><p><strong>Trampa de examen.</strong> Cuenta desde que el responsable tiene constancia.</p><a href="#procedimientos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S27-008" data-key="2"><legend>8. ¿Cuál es la relación del documento de seguridad del RD 1720/2007 con RGPD?</legend>
+<label><input type="radio" name="JCCM-INF-S27-008" value="0"> A. El modelo anterior de niveles es obligatorio sin cambios</label>
+<label><input type="radio" name="JCCM-INF-S27-008" value="1"> B. RGPD elimina cualquier obligación de documentar</label>
+<label><input type="radio" name="JCCM-INF-S27-008" value="2"> C. Modelo histórico; actualmente documentar cumplimiento y medidas proporcionadas al riesgo</label>
+<label><input type="radio" name="JCCM-INF-S27-008" value="3"> D. Se transforma automáticamente en certificado ENS</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>La AEPD precisa que las medidas obligatorias anteriores ya no son válidas como modelo.</li><li>Exige responsabilidad demostrable y documentación.</li><li>Distingue ambos regímenes y permite revisar documentación útil.</li><li>La conformidad ENS tiene procedimiento propio.</li></ol><p><strong>Trampa de examen.</strong> Una plantilla antigua no acredita por sí sola el cumplimiento actual.</p><a href="#procedimientos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S27-009" data-key="3"><legend>9. Una empresa sin relación contractual previa ni autorización expresa envía publicidad por correo. ¿Regla general de art. 21 LSSI?</legend>
+<label><input type="radio" name="JCCM-INF-S27-009" value="0"> A. Permitida si el asunto dice publicidad</label>
+<label><input type="radio" name="JCCM-INF-S27-009" value="1"> B. Permitida si se envía por la noche</label>
+<label><input type="radio" name="JCCM-INF-S27-009" value="2"> C. Permitida si usa TLS</label>
+<label><input type="radio" name="JCCM-INF-S27-009" value="3"> D. Prohibida publicidad electrónica no solicitada/autorizada</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Identificación no suple requisito de autorización o excepción.</li><li>Horario no altera la regla.</li><li>Cifrado no equivale a autorización.</li><li>No concurren solicitud, autorización ni excepción contractual descrita.</li></ol><p><strong>Trampa de examen.</strong> La excepción por relación contractual previa tiene condiciones.</p><a href="#internet">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S27-010" data-key="1"><legend>10. Un dispositivo guarda una preferencia imprescindible para un servicio solicitado expresamente, sin usarla para ningún fin adicional. ¿Art. 22.2 LSSI?</legend>
+<label><input type="radio" name="JCCM-INF-S27-010" value="0"> A. Siempre exige consentimiento incluso para transmisión</label>
+<label><input type="radio" name="JCCM-INF-S27-010" value="1"> B. Puede quedar en excepción estrictamente necesaria</label>
+<label><input type="radio" name="JCCM-INF-S27-010" value="2"> C. Permite además seguimiento de publicidad sin consentimiento</label>
+<label><input type="radio" name="JCCM-INF-S27-010" value="3"> D. La norma solo regula discos de servidores</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Contempla excepciones técnicas.</li><li>La finalidad estrictamente necesaria es decisiva.</li><li>La excepción no cubre finalidades añadidas.</li><li>Regula almacenamiento/recuperación en terminales.</li></ol><p><strong>Trampa de examen.</strong> La necesidad se valora respecto al servicio expresamente solicitado.</p><a href="#internet">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S27-011" data-key="0"><legend>11. Acceso no autorizado a un sistema vulnerando medidas de seguridad, sin que se presupongan otros hechos. ¿Precepto penal de referencia para esos elementos?</legend>
+<label><input type="radio" name="JCCM-INF-S27-011" value="0"> A. 197 bis.1</label>
+<label><input type="radio" name="JCCM-INF-S27-011" value="1"> B. 264 exclusivamente por daños graves</label>
+<label><input type="radio" name="JCCM-INF-S27-011" value="2"> C. Art. 22 LSSI como delito penal</label>
+<label><input type="radio" name="JCCM-INF-S27-011" value="3"> D. Art. 30 RGPD como delito penal</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Es el supuesto de acceso no autorizado con los elementos descritos.</li><li>No consta daño grave a datos.</li><li>No tipifica ese acceso como delito penal.</li><li>Regula registro de actividades.</li></ol><p><strong>Trampa de examen.</strong> Comprueba todos los elementos del tipo, incluida la vulneración de medidas de seguridad.</p><a href="#delito">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S27-012" data-key="2"><legend>12. ¿Qué distingue el art. 264 CP en su supuesto básico?</legend>
+<label><input type="radio" name="JCCM-INF-S27-012" value="0"> A. Cualquier lentitud causada por avería</label>
+<label><input type="radio" name="JCCM-INF-S27-012" value="1"> B. Solo la publicidad por correo sin consentimiento</label>
+<label><input type="radio" name="JCCM-INF-S27-012" value="2"> C. Conducta grave no autorizada sobre datos/programas/documentos ajenos con resultado grave</label>
+<label><input type="radio" name="JCCM-INF-S27-012" value="3"> D. Toda actividad de mantenimiento autorizada</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No basta un fallo técnico.</li><li>No es el objeto del artículo.</li><li>La falta de autorización y gravedad de conducta y resultado son elementos.</li><li>La autorización y hechos son relevantes.</li></ol><p><strong>Trampa de examen.</strong> Distingue el daño a datos de la interrupción del sistema.</p><a href="#delito">Repasar este apartado</a></details></fieldset>
+</section><div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" tabindex="-1"></p>
+<h2 id="caso">Supuesto práctico: incidente en un servicio público</h2>
+<p>Una sede sintética tiene dos servicios: registro (D=MEDIO,A=MEDIO,I=ALTO,C=BAJO,T=MEDIO), consulta (D=BAJO,A=BAJO,I=MEDIO,C=MEDIO,T=BAJO). El lunes a las 10:00 el responsable conoce una brecha de datos personales, con riesgo probable para las personas, pero no alto riesgo probable. No existe excepción de art. 33. No hay evidencia suficiente de delito. El organismo conserva un documento histórico del art. 88.</p>
+<ol><li>Calcula los niveles conjuntos y categoría ENS.</li><li>Identifica documentación ENS relevante y cómo se acredita conformidad.</li><li>Determina la notificación de brecha y el instante de las 72 horas si no cambia la situación.</li><li>Explica qué hacer con el documento histórico y cómo tratar indicios de delito.</li></ol>
+<details><summary>Solución y pauta (1 punto por apartado)</summary><ol><li>D MEDIO, A MEDIO, I ALTO, C MEDIO, T MEDIO; categoría ALTA por I, sin promediar.</li><li>Análisis de riesgos, política, Declaración de Aplicabilidad, evidencias de implementación; auditoría de certificación y publicación del distintivo conforme a art. 38 e ITS. Auditoría ordinaria conforme a art. 31.</li><li>Registrar, contener y notificar a la autoridad competente sin demora y, si es posible, no más tarde del jueves a las 10:00 (72 horas corridas, suponiendo misma zona sin cambio horario); justificar retraso si ocurre. Con los datos descritos no se activa comunicación art. 34 por alto riesgo; reevaluar si cambia. Canal ENS distinto según incidente y procedimiento.</li><li>Revisar el documento histórico frente a riesgos y obligaciones actuales; mantener medidas útiles, actualizar registros y evidencia. Preservar pruebas, restringir acceso, escalar por canales autorizados; no calificar como delito sin hechos suficientes.</li></ol><p>Nota orientativa de 0 a 4, no baremo oficial.</p></details>
+<h2>Fuentes y reutilización</h2><ul><li><a href="https://www.boe.es/eli/es/rd/2022/05/03/311/con">RD 311/2022 ENS consolidado</a>, arts. 2,12,13,28,31–34,38,40 y anexos I–III.</li><li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/2016-05-04/spa">RGPD consolidado</a>, arts. 5,6,9,24,25,28,30,32–35,37–39; <a href="https://www.boe.es/eli/es/lo/2018/12/05/3/con">LOPDGDD</a>, art. 34.</li><li><a href="https://www.boe.es/eli/es/rd/2007/12/21/1720/con">RD 1720/2007</a>, art. 88, lectura histórica; <a href="https://www.aepd.es/preguntas-frecuentes/2-tus-obligaciones-como-responsable-del-tratamiento/9-analisis-de-riesgos/FAQ-0221-sigue-vigente-el-modelo-de-medidas-de-seguridad-del-reglamento-de-desarrollo-de-la-lopd">AEPD: vigencia del modelo anterior</a>.</li><li><a href="https://www.boe.es/eli/es/l/2002/07/11/34/con">Ley 34/2002 consolidada</a>, arts. 21–22; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444">Código Penal consolidado</a>, arts. 197,197 bis/ter,264,264 bis/ter.</li></ul>
+<p>Repaso adicional sin duplicar banco: <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-18">TIC Toledo T18</a> 011/012 y <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-39">T39</a> 009–012 como complemento. Revisar también la ficha JCCM <a href="informatica-c1-seguridad-redes.html">T34</a>. Las referencias no se contabilizan como nuevas preguntas.</p>
+</main>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

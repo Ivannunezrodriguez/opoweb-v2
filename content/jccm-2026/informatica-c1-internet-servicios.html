@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Internet y servicios · T36 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 36 · Parte específica 26 · <strong>27/12/2026</strong></p>
+<h1>Internet, servicios, HTTP/TLS y desarrollo accesible</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_0.pdf#page=2">Programa oficial, parte específica 26</a> · Internet. Concepto y evolución histórica. Principales servicios basados en internet. Correo electrónico, www, FTP, Telnet. Protocolos HTTP, HTTPS y SSL/TLS. Programación en Internet. Accesibilidad y usabilidad.</p>
+<p>Una persona encuentra una sede en el navegador, recibe un correo, descarga un formulario y lo presenta por una aplicación web. Todos usan Internet, pero cada servicio tiene su protocolo y distintos riesgos.</p>
+<h2 id="historia">1. Internet y evolución de la Web</h2>
+<p>Internet es una interconexión de redes que comunican mediante la familia IP y protocolos de Internet. No es propiedad de un único servidor ni equivale a la WWW. Una intranet usa tecnologías de red dentro de una organización con alcance controlado; una extranet permite acceso selectivo a externos autorizados.</p>
+<ul><li><strong>1969:</strong> primeros enlaces de ARPANET, antecedente relevante de redes de paquetes.</li><li><strong>1/1/1983:</strong> transición de ARPANET de NCP a TCP/IP (planeada en RFC 801). Hito, no fecha del nacimiento de la Web.</li><li><strong>Década de 1980:</strong> expansión de redes académicas y DNS, que permite resolución distribuida de nombres. Posterior crecimiento de redes comerciales.</li><li><strong>1989:</strong> Tim Berners-Lee propone la WWW en CERN; en 1990 desarrolla servidor y navegador iniciales. La Web une recursos mediante hipertexto, identificadores y HTTP.</li><li><strong>30/4/1993:</strong> CERN libera el software de la Web al dominio público. El desarrollo de páginas, navegadores y servicios interactivos se generaliza después.</li></ul>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Correo, transferencia de ficheros y terminal remoto existían antes de la WWW. Internet es infraestructura común; Web es un servicio sobre ella.</aside>
+<h2 id="servicios">2. Principales servicios y protocolos</h2>
+<div class="table-wrap" role="region" aria-label="Servicios comunes de Internet" tabindex="0"><table><thead><tr><th scope="col">Servicio</th><th scope="col">Protocolo / función</th><th scope="col">Puertos habituales y límites</th></tr></thead><tbody>
+<tr><th scope="row">Correo saliente</th><td>SMTP: entrega/transferencia entre servidores; submission para envío desde clientes.</td><td>25 TCP habitual entre servidores; 587 submission, 465 TLS implícito según servicio.</td></tr>
+<tr><th scope="row">Correo entrante</th><td>POP3 recupera mensajes; IMAP sincroniza y manipula buzones en servidor.</td><td>110/143 tradicionales; 995/993 TLS implícito respectivamente.</td></tr>
+<tr><th scope="row">WWW</th><td>HTTP intercambia peticiones/respuestas; HTTPS protege el canal mediante TLS.</td><td>80 y 443 por defecto; HTTP/3 usa QUIC sobre UDP.</td></tr>
+<tr><th scope="row">FTP</th><td>Transferencia de ficheros con conexiones diferenciadas de control y datos.</td><td>21 TCP control; en modo activo típico origen de datos 20, pasivo puerto negociado. FTP clásico no cifra.</td></tr>
+<tr><th scope="row">Telnet</th><td>Terminal remoto histórico sobre TCP, normalmente en claro.</td><td>23 TCP habitual. Para administración segura usa SSH según política (22 típico).</td></tr>
+<tr><th scope="row">DNS</th><td>Resolución de nombres y otros datos (A, AAAA, MX, entre otros).</td><td>53 UDP/TCP clásico; existen transporte cifrado y opciones distintas.</td></tr>
+</tbody></table></div>
+<p>Los puertos son valores por defecto o habituales, no garantía de servicio ni prueba de seguridad. Distingue <strong>FTPS</strong> (FTP con TLS) de <strong>SFTP</strong> (protocolo de transferencia sobre SSH), no son nombres alternativos del mismo protocolo.</p>
+<h3>Correo electrónico</h3>
+<p>Un cliente envía correo mediante submission/SMTP; el servidor puede usar registros MX del dominio destino y transmitirlo mediante SMTP. IMAP conserva organización/estado en el servidor; POP3 permite recuperar mensajes y puede configurarse para no borrarlos. MIME permite contenidos de distintos tipos y adjuntos. Webmail es una interfaz HTTP(S) hacia el servicio; no cambia el papel de SMTP para transportar mensajes.</p>
+<p>La protección TLS entre cliente y servidor o entre servidores no garantiza cifrado extremo a extremo del contenido. SPF, DKIM y DMARC ayudan a autenticar dominios y aplicar políticas; no certifican que el contenido sea benigno ni sustituyen la comprobación del remitente y el contexto.</p>
+<h2 id="http">3. HTTP, HTTPS y SSL/TLS</h2>
+<p>HTTP es un protocolo de aplicación petición/respuesta. En una URL como <code>https://example.org/tramites?id=8#ayuda</code>: esquema HTTPS, host example.org, ruta /tramites, consulta id=8 y fragmento ayuda. El fragmento se interpreta en cliente y no forma parte del objetivo HTTP ordinario enviado al servidor. Cookies y sesiones gestionan estado de aplicación sobre la naturaleza sin estado del protocolo; no guardes secretos en URLs.</p>
+<div class="table-wrap" role="region" aria-label="Métodos y estados HTTP" tabindex="0"><table><thead><tr><th scope="col">Elemento</th><th scope="col">Semántica</th><th scope="col">Precaución</th></tr></thead><tbody>
+<tr><th scope="row">GET / HEAD</th><td>Consultar representación; HEAD sin cuerpo de respuesta.</td><td>Son métodos seguros en su semántica, no implican acceso público.</td></tr>
+<tr><th scope="row">POST</th><td>Procesar datos según la semántica del recurso.</td><td>No es idempotente por definición; reenvío puede duplicar operación.</td></tr>
+<tr><th scope="row">PUT / DELETE</th><td>Sustituir estado según representación / retirar asociación del recurso.</td><td>Idempotencia se refiere al efecto pretendido, no a idéntico código de respuesta.</td></tr>
+<tr><th scope="row">2xx / 3xx</th><td>Éxito o redirección/uso de representación según código.</td><td>201 creado; 304 no modificado. No todos los 3xx son redirección a otra URL.</td></tr>
+<tr><th scope="row">4xx / 5xx</th><td>Problemas asociados a petición/cliente o servidor respectivamente.</td><td>401 exige autenticación; 403 deniega; 404 no encontrado; 503 servicio no disponible.</td></tr>
+</tbody></table></div>
+<p>HTTPS usa seguridad de transporte para proteger confidencialidad, integridad y autenticar al servidor bajo las comprobaciones aplicables. No sustituye autorización en la aplicación, ni prueba que el contenido sea verdadero. Comprueba nombre y certificado mediante la confianza configurada; no ignores avisos. SSL es histórico; TLS 1.0/1.1 están deprecados (RFC 8996). TLS 1.3 fue descrito por RFC 8446 (2018); <strong>RFC 9846 de julio de 2026</strong> lo declara obsoleto y revisa ese protocolo manteniendo su versión 1.3. No confundas número de RFC con versión ni obsolescencia documental con prohibición indiscriminada de TLS 1.2: comprueba la política y los perfiles aplicables.</p>
+<h2 id="programacion">4. Programación en Internet</h2>
+<p>En arquitectura cliente-servidor, HTML aporta estructura semántica, CSS presentación y JavaScript comportamiento. El cliente puede consumir una API y representar datos (por ejemplo JSON). En el servidor residen las operaciones, validación y autorización de datos, persistencia y lógica de negocio. Un formulario con atributo <code>required</code> mejora la interacción, pero el servidor debe validar aunque el navegador no lo haga. Los datos no fiables se tratan como datos, no como código.</p>
+<p>Las API HTTP pueden separar recursos y representaciones; acuerda método, datos, códigos de respuesta y errores. REST es un estilo arquitectónico, no cualquier respuesta JSON. Una petición asíncrona permite actualizar parte de la interfaz sin recargar todo; hay que tratar errores de red y respuesta, anunciar resultados y recuperar el foco si corresponde.</p>
+<p>Para una solicitud que crea un asiento, controla reintentos y duplicados con lógica de aplicación; devuelve el justificante solo tras confirmación efectiva. Evita introducir credenciales o información sensible en parámetros de URL y conserva exclusivamente los registros necesarios.</p>
+<h2 id="accesibilidad">5. Accesibilidad y usabilidad</h2>
+<p>Accesibilidad busca que las personas con distintas capacidades puedan percibir, comprender y operar el servicio. Usabilidad observa si los usuarios completan sus tareas con eficacia, eficiencia y satisfacción. Se solapan, pero una web rápida para un usuario de ratón puede excluir a quien navega con teclado.</p>
+<ul><li><strong>Perceptible:</strong> alternativas textuales para imágenes informativas, contraste y contenido que se adapte al tamaño de pantalla.</li><li><strong>Operable:</strong> navegación con teclado, foco visible, controles con nombre y ausencia de trampas.</li><li><strong>Comprensible:</strong> textos claros, etiquetas de campos, instrucciones y errores que permitan corregir.</li><li><strong>Robusto:</strong> marcado semántico y compatibilidad con tecnologías de apoyo.</li></ul>
+<p>WCAG 2.2 es recomendación técnica de W3C; sus niveles A, AA y AAA no equivalen automáticamente a exigencias legales de toda organización. Para sector público, RD 1112/2018 establece ámbito, requisitos y mecanismos; art. 6 regula presunción de conformidad mediante normas armonizadas/especificaciones aplicables. Comprueba la referencia jurídica publicada correspondiente, no supongas que cada última versión WCAG es automáticamente obligatoria.</p>
+<p>Prueba tareas reales con teclado y móvil, zoom, lectura del mensaje de error y tecnologías de apoyo cuando proceda. Una herramienta automática solo cubre parte de los criterios. No afirmes conformidad por un contador sin violaciones.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Un icono rojo sin descripción que señala un campo inválido no basta. Informa del error mediante texto asociado al campo, conserva datos válidos y permite corregir sin depender del color.</aside>
+<h2 id="ficha">Ficha rápida</h2><p>1983 → TCP/IP ARPANET; 1989 → WWW CERN; 1993 → liberación software Web. SMTP → envío, IMAP/POP3 → acceso. FTP ≠ SFTP; Telnet → terminal histórico; SSH → acceso seguro. 443 ≠ garantía de confianza; TLS 1.3 RFC 9846 actualiza 8446. HTML/CSS/JS → estructura/estilo/comportamiento; validación servidor imprescindible. Accesibilidad → perceptible, operable, comprensible y robusta.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S26-001" data-key="2"><legend>1. ¿Qué hito se asocia al 1 de enero de 1983?</legend>
+<label><input type="radio" name="JCCM-INF-S26-001" value="0"> A. CERN libera el software WWW</label>
+<label><input type="radio" name="JCCM-INF-S26-001" value="1"> B. Publicación de WCAG 2.2</label>
+<label><input type="radio" name="JCCM-INF-S26-001" value="2"> C. Transición de ARPANET a TCP/IP</label>
+<label><input type="radio" name="JCCM-INF-S26-001" value="3"> D. Nacimiento del protocolo HTTP/3</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Fue en abril de 1993.</li><li>Es una recomendación publicada décadas después.</li><li>Es el hito de sustitución de NCP por TCP/IP.</li><li>Es un protocolo posterior.</li></ol><p><strong>Trampa de examen.</strong> El cambio de protocolo y el nacimiento de la Web son hitos diferentes.</p><a href="#historia">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S26-002" data-key="1"><legend>2. ¿En qué lugar y año propuso Tim Berners-Lee el proyecto que originó la WWW?</legend>
+<label><input type="radio" name="JCCM-INF-S26-002" value="0"> A. IETF, 1971</label>
+<label><input type="radio" name="JCCM-INF-S26-002" value="1"> B. CERN, 1989</label>
+<label><input type="radio" name="JCCM-INF-S26-002" value="2"> C. ISO, 2006</label>
+<label><input type="radio" name="JCCM-INF-S26-002" value="3"> D. W3C, 1969</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No es la propuesta de la Web.</li><li>CERN sitúa la propuesta inicial en marzo de 1989.</li><li>Fecha y organismo incorrectos.</li><li>W3C se creó posteriormente.</li></ol><p><strong>Trampa de examen.</strong> Distingue la propuesta del primer servidor operativo.</p><a href="#historia">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S26-003" data-key="3"><legend>3. Se quiere que los mensajes leídos y las carpetas se sincronicen en varios clientes manteniendo el buzón servidor. ¿Qué protocolo encaja?</legend>
+<label><input type="radio" name="JCCM-INF-S26-003" value="0"> A. SMTP</label>
+<label><input type="radio" name="JCCM-INF-S26-003" value="1"> B. Telnet</label>
+<label><input type="radio" name="JCCM-INF-S26-003" value="2"> C. FTP</label>
+<label><input type="radio" name="JCCM-INF-S26-003" value="3"> D. IMAP</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Transporta o presenta mensajes salientes.</li><li>Proporciona terminal remoto.</li><li>Transfiere archivos.</li><li>Permite operar y resincronizar buzón remoto.</li></ol><p><strong>Trampa de examen.</strong> Recibir y enviar correo requieren funciones diferentes.</p><a href="#servicios">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S26-004" data-key="0"><legend>4. ¿Qué diferencia FTPS de SFTP?</legend>
+<label><input type="radio" name="JCCM-INF-S26-004" value="0"> A. FTPS protege FTP con TLS; SFTP es transferencia sobre SSH</label>
+<label><input type="radio" name="JCCM-INF-S26-004" value="1"> B. Son nombres del mismo protocolo</label>
+<label><input type="radio" name="JCCM-INF-S26-004" value="2"> C. SFTP utiliza Telnet sin cifrar</label>
+<label><input type="radio" name="JCCM-INF-S26-004" value="3"> D. FTPS es exclusivamente correo</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Distingue los protocolos y capas de protección.</li><li>No son intercambiables.</li><li>No es el transporte SFTP.</li><li>No corresponde a correo.</li></ol><p><strong>Trampa de examen.</strong> Compartir una finalidad no hace compatibles los protocolos.</p><a href="#servicios">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S26-005" data-key="1"><legend>5. ¿Qué caracteriza al FTP pasivo en lo relativo a la conexión de datos?</legend>
+<label><input type="radio" name="JCCM-INF-S26-005" value="0"> A. Todos los datos viajan exclusivamente en la conexión de control</label>
+<label><input type="radio" name="JCCM-INF-S26-005" value="1"> B. El cliente inicia la conexión de datos hacia el puerto que el servidor indica</label>
+<label><input type="radio" name="JCCM-INF-S26-005" value="2"> C. El servidor siempre conecta a puerto 25 del cliente</label>
+<label><input type="radio" name="JCCM-INF-S26-005" value="3"> D. La conexión de datos desaparece del protocolo</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>FTP separa control y datos.</li><li>En pasivo el servidor escucha y el cliente conecta al puerto negociado.</li><li>Puerto 25 se asocia a SMTP.</li><li>Sigue existiendo conexión de datos.</li></ol><p><strong>Trampa de examen.</strong> El modo pasivo cambia quién inicia la conexión de datos.</p><a href="#servicios">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S26-006" data-key="3"><legend>6. En https://example.org/tramites?id=8#ayuda, ¿qué componente se interpreta en cliente y no forma parte del destino HTTP ordinario?</legend>
+<label><input type="radio" name="JCCM-INF-S26-006" value="0"> A. El esquema https</label>
+<label><input type="radio" name="JCCM-INF-S26-006" value="1"> B. La ruta /tramites</label>
+<label><input type="radio" name="JCCM-INF-S26-006" value="2"> C. La consulta id=8</label>
+<label><input type="radio" name="JCCM-INF-S26-006" value="3"> D. El fragmento #ayuda</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Identifica el esquema del URI.</li><li>Es parte del objetivo de petición.</li><li>La consulta forma parte del objetivo.</li><li>El fragmento ayuda a navegación local.</li></ol><p><strong>Trampa de examen.</strong> El navegador interpreta el fragmento localmente.</p><a href="#http">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S26-007" data-key="0"><legend>7. Un cliente envía de nuevo un POST que crea un asiento pero no obtuvo respuesta inicial. ¿Qué diseño previene la creación duplicada?</legend>
+<label><input type="radio" name="JCCM-INF-S26-007" value="0"> A. Control de idempotencia/deduplicación en la aplicación según operación</label>
+<label><input type="radio" name="JCCM-INF-S26-007" value="1"> B. Confiar en que POST es siempre idempotente</label>
+<label><input type="radio" name="JCCM-INF-S26-007" value="2"> C. Desactivar TLS para acelerar</label>
+<label><input type="radio" name="JCCM-INF-S26-007" value="3"> D. Guardar la contraseña en el URL</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Distingue un reintento de una nueva creación.</li><li>POST no garantiza esa semántica por sí mismo.</li><li>No soluciona duplicados y empeora seguridad.</li><li>Expone información sin resolver el problema.</li></ol><p><strong>Trampa de examen.</strong> Una repetición puede duplicar efectos aunque la conexión esté cifrada.</p><a href="#http">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S26-008" data-key="2"><legend>8. ¿Qué cambio describe RFC 9846 de julio de 2026 según el RFC Editor?</legend>
+<label><input type="radio" name="JCCM-INF-S26-008" value="0"> A. Publica TLS 3.0</label>
+<label><input type="radio" name="JCCM-INF-S26-008" value="1"> B. Convierte SSL 3 en protocolo recomendado</label>
+<label><input type="radio" name="JCCM-INF-S26-008" value="2"> C. Revisa TLS 1.3 y declara obsoleto RFC 8446</label>
+<label><input type="radio" name="JCCM-INF-S26-008" value="3"> D. Obliga a sustituir HTTP por FTP</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>El número de RFC no es la versión.</li><li>SSL 3 está deprecado.</li><li>Es la revisión de la especificación 1.3.</li><li>No tiene esa finalidad.</li></ol><p><strong>Trampa de examen.</strong> Distingue la versión del protocolo de la revisión del documento.</p><a href="#http">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S26-009" data-key="3"><legend>9. El formulario web impide dejar vacío un dato mediante required. ¿Qué debe hacer el servidor?</legend>
+<label><input type="radio" name="JCCM-INF-S26-009" value="0"> A. Aceptar todos los datos porque se usó HTML</label>
+<label><input type="radio" name="JCCM-INF-S26-009" value="1"> B. Validar solo si falla el CSS</label>
+<label><input type="radio" name="JCCM-INF-S26-009" value="2"> C. Confiar en JavaScript como mecanismo de autorización</label>
+<label><input type="radio" name="JCCM-INF-S26-009" value="3"> D. Validar y autorizar independientemente del navegador</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>El cliente no es frontera de confianza.</li><li>CSS no determina validez de datos.</li><li>El usuario controla el cliente.</li><li>Comprueba datos y permisos en el servidor.</li></ol><p><strong>Trampa de examen.</strong> El cliente no constituye una frontera de confianza.</p><a href="#programacion">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S26-010" data-key="0"><legend>10. Una interfaz obtiene una respuesta JSON usando una API. ¿Qué afirmación es correcta respecto a REST?</legend>
+<label><input type="radio" name="JCCM-INF-S26-010" value="0"> A. JSON no acredita por sí solo que la API siga el estilo REST</label>
+<label><input type="radio" name="JCCM-INF-S26-010" value="1"> B. Toda respuesta JSON es necesariamente REST</label>
+<label><input type="radio" name="JCCM-INF-S26-010" value="2"> C. REST obliga a una única biblioteca JavaScript</label>
+<label><input type="radio" name="JCCM-INF-S26-010" value="3"> D. Una API REST nunca usa HTTP</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Importan restricciones y diseño arquitectónico.</li><li>El formato no es suficiente.</li><li>No impone una biblioteca concreta.</li><li>HTTP se usa habitualmente.</li></ol><p><strong>Trampa de examen.</strong> El formato de intercambio no define la arquitectura.</p><a href="#programacion">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S26-011" data-key="2"><legend>11. Una página solo permite usar sus controles con ratón, sin equivalente de teclado. ¿Qué principio WCAG se ve afectado de forma más directa?</legend>
+<label><input type="radio" name="JCCM-INF-S26-011" value="0"> A. Robusto, porque todo texto carece de marcado</label>
+<label><input type="radio" name="JCCM-INF-S26-011" value="1"> B. Perceptible, porque todo contenido es invisible</label>
+<label><input type="radio" name="JCCM-INF-S26-011" value="2"> C. Operable, por impedir el manejo con teclado</label>
+<label><input type="radio" name="JCCM-INF-S26-011" value="3"> D. Ninguno si el ratón funciona</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>El problema descrito es de interacción.</li><li>No se afirma que el contenido sea invisible.</li><li>La operación por teclado pertenece a ese principio.</li><li>La accesibilidad incluye otros modos de interacción.</li></ol><p><strong>Trampa de examen.</strong> El teclado afecta al manejo, además de a la presentación.</p><a href="#accesibilidad">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S26-012" data-key="1"><legend>12. Una auditoría automática de accesibilidad no informa de violaciones. ¿Qué conclusión es rigurosa?</legend>
+<label><input type="radio" name="JCCM-INF-S26-012" value="0"> A. Se certifica automáticamente toda conformidad legal</label>
+<label><input type="radio" name="JCCM-INF-S26-012" value="1"> B. Es un resultado parcial; hacen falta verificaciones manuales y requisitos aplicables</label>
+<label><input type="radio" name="JCCM-INF-S26-012" value="2"> C. La usabilidad de todas las personas está garantizada</label>
+<label><input type="radio" name="JCCM-INF-S26-012" value="3"> D. Ya no es necesario probar tareas reales</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No cubre todos los criterios ni sustituye evaluación legal.</li><li>Combina automatización con otros medios de prueba.</li><li>No mide todas las experiencias.</li><li>La navegación real aporta otra evidencia.</li></ol><p><strong>Trampa de examen.</strong> La automatización solo cubre parte de los criterios.</p><a href="#accesibilidad">Repasar este apartado</a></details></fieldset>
+</section><div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" tabindex="-1"></p>
+<h2 id="caso">Supuesto práctico: presentación de una solicitud web</h2>
+<p>Una persona abre un trámite HTTPS. Ha cumplimentado todos los datos, pero el servidor recibe dos POST idénticos tras un corte de conexión. El formulario solo marca en rojo un error y el botón de presentar no puede usarse con teclado. La confirmación del trámite llega por correo y los usuarios consultan su buzón desde varios dispositivos.</p>
+<ol><li>Explica qué protege HTTPS y qué no garantiza sobre la validez del asiento.</li><li>Propón tratamiento del reintento, validación y justificante.</li><li>Identifica dos barreras de acceso y una prueba de usabilidad.</li><li>Distingue los protocolos de envío de confirmación y sincronización del buzón.</li></ol>
+<details><summary>Solución y pauta (1 punto por apartado)</summary><ol><li>TLS protege el tránsito y permite verificar identidad del extremo según configuración. No garantiza autorización ni creación efectiva y única del asiento; comprobar respuesta y persistencia.</li><li>Validación y autorización en servidor. Identificador de operación ligado a la petición prevista y control de deduplicación, con comprobación del resultado anterior; devolver justificante confirmado y evitar falsa confirmación por el navegador.</li><li>Dar texto de error asociado al campo y no depender solo del rojo; control con teclado y foco visible. Probar de principio a fin presentación/corrección desde móvil y teclado con datos de prueba, midiendo éxito y errores; no limitarse a Axe.</li><li>SMTP/submission para enviar/transportar confirmación; IMAP para sincronizar buzón entre dispositivos. No confundir recepción POP3, que no ofrece por sí sola el mismo modelo de sincronización de carpetas.</li></ol><p>Nota orientativa de 0 a 4, no baremo oficial.</p></details>
+<h2>Fuentes y reutilización</h2><ul><li><a href="https://www.rfc-editor.org/info/rfc801/">RFC 801</a> y <a href="https://www.internetsociety.org/news/press-releases/2013/new-years-day-marks-30th-anniversary-of-major-milestone-for-global-internet/">Internet Society, transición 1983</a>; <a href="https://home.cern/science/computing/the-birth-of-the-web">CERN, historia Web</a>.</li><li><a href="https://www.rfc-editor.org/info/rfc5321/">RFC 5321 SMTP</a>, <a href="https://www.rfc-editor.org/info/rfc9051/">RFC 9051 IMAP</a>, <a href="https://www.rfc-editor.org/info/rfc1939/">RFC 1939 POP3</a>, <a href="https://www.rfc-editor.org/rfc/rfc8997.html">RFC 8997 protección de envío/acceso</a>.</li><li><a href="https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml">IANA, registro de servicios/puertos</a>; <a href="https://www.rfc-editor.org/info/rfc6409/">RFC 6409 submission</a> y <a href="https://www.rfc-editor.org/info/rfc4217/">RFC 4217 FTP con TLS</a>.</li><li><a href="https://www.rfc-editor.org/info/rfc959/">RFC 959 FTP</a>, <a href="https://www.rfc-editor.org/info/rfc854/">RFC 854 Telnet</a>, <a href="https://www.rfc-editor.org/info/rfc4251/">RFC 4251 SSH</a>.</li><li><a href="https://www.rfc-editor.org/rfc/rfc9110.html">RFC 9110 HTTP</a>, <a href="https://www.rfc-editor.org/info/rfc9846/">RFC 9846 TLS 1.3</a>, <a href="https://www.rfc-editor.org/info/rfc8446/">RFC 8446 histórico</a>, <a href="https://www.rfc-editor.org/info/rfc8996/">RFC 8996</a>.</li><li><a href="https://html.spec.whatwg.org/multipage/forms.html">WHATWG HTML formularios</a>; <a href="https://www.w3.org/TR/WCAG22/">W3C WCAG 2.2</a>; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699">RD 1112/2018 consolidado</a>.</li></ul>
+<p>Repaso adicional sin duplicar banco: <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-34">TIC Toledo T34</a> 007/012 y <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-37">T37</a> 008/009. Cuatro preguntas existentes. Desarrollos específicos JCCM de accesibilidad y aplicaciones web amplían esos incisos; no duplicar sus bancos.</p>
+</main>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

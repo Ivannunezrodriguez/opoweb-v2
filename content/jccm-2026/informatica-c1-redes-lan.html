@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Redes locales y cableado · T31 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 31 · Parte específica 21 · <strong>26/12/2026</strong></p>
+<h1>Redes locales: topologías, estándares y cableado</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_0.pdf#page=2">Programa oficial, parte específica 21</a> · Conceptos básicos de redes y transmisión de información entre ordenadores. Administración de redes de área local. Gestión de usuarios y dispositivos. Principales topologías y estándares. Cableado estructurado. Elementos físicos y lógicos de conexión de ordenadores y redes.</p>
+<p>Una dependencia municipal tiene ordenadores, teléfonos IP, impresoras y puntos de acceso. Todos conectan físicamente con el mismo armario, pero pertenecen a distintas redes lógicas. Para diagnosticar un fallo hay que saber dónde se interrumpe el recorrido de los datos.</p>
+<h2 id="conceptos">1. Red, transmisión y topología</h2>
+<p>Una LAN conecta equipos dentro de un ámbito local. Una WAN enlaza redes a distancias mayores. La trama Ethernet transporta datos en un enlace; el paquete IP permite encaminarlos entre redes. La capacidad del enlace se expresa en bits por segundo; el rendimiento efectivo es menor por sobrecargas, esperas y otros flujos. La latencia mide el tiempo que tarda la comunicación.</p>
+<div class="table-wrap" role="region" aria-label="Comparación de topologías" tabindex="0"><table><thead><tr><th scope="col">Topología física</th><th scope="col">Disposición</th><th scope="col">Efectos de una avería</th></tr></thead><tbody>
+<tr><th scope="row">Bus</th><td>Medio compartido entre estaciones, históricamente coaxial.</td><td>Una discontinuidad puede afectar a todo el segmento.</td></tr>
+<tr><th scope="row">Estrella</th><td>Enlaces individuales a un dispositivo central.</td><td>La rotura de un cable de puesto afecta a ese enlace; un fallo central puede afectar a todos.</td></tr>
+<tr><th scope="row">Anillo</th><td>Cada equipo se conecta con otros dos en un circuito cerrado.</td><td>Sin mecanismo de protección, una interrupción puede romper el recorrido.</td></tr>
+<tr><th scope="row">Malla</th><td>Varios recorridos alternativos; completa si cada par tiene enlace directo.</td><td>La redundancia puede mantener conectividad si los protocolos y la capacidad lo permiten.</td></tr>
+<tr><th scope="row">Árbol</th><td>Estrellas conectadas jerárquicamente, por ejemplo por plantas.</td><td>Un fallo en un enlace superior puede aislar su rama.</td></tr>
+</tbody></table></div>
+<p>La topología lógica describe el recorrido y la pertenencia de las comunicaciones, no la forma de los cables. Una red físicamente en estrella puede transportar varias VLAN. Las conexiones redundantes requieren un mecanismo que controle los bucles; los protocolos de árbol de expansión permiten conservar enlaces alternativos sin mantener un bucle activo de capa 2.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Un enlace Ethernet conmutado punto a punto y dúplex completo no funciona como el antiguo medio compartido semidúplex que empleaba CSMA/CD.</aside>
+<h2 id="elementos">2. Elementos físicos y lógicos</h2>
+<div class="table-wrap" role="region" aria-label="Elementos y funciones de red" tabindex="0"><table><thead><tr><th scope="col">Elemento</th><th scope="col">Función básica</th><th scope="col">Límite</th></tr></thead><tbody>
+<tr><th scope="row">NIC</th><td>Interfaz de red del equipo; transforma datos en señales según el medio.</td><td>La interfaz puede estar activa sin una configuración IP válida.</td></tr>
+<tr><th scope="row">Repetidor / hub</th><td>Regenera señales; el hub clásico repite hacia los demás puertos.</td><td>No aprende direcciones MAC.</td></tr>
+<tr><th scope="row">Switch / puente</th><td>Aprende MAC de origen y reenvía tramas según MAC destino y VLAN.</td><td>Un switch de capa 2 no encamina IP entre subredes.</td></tr>
+<tr><th scope="row">Router</th><td>Encamina paquetes IP entre redes según sus tablas.</td><td>No sustituye a la autorización de las aplicaciones.</td></tr>
+<tr><th scope="row">Punto de acceso</th><td>Conecta clientes WLAN con una red de distribución.</td><td>La asociación Wi-Fi no garantiza una dirección IP útil.</td></tr>
+<tr><th scope="row">Panel de parcheo y toma</th><td>Terminaciones pasivas del cableado fijo.</td><td>No conmutan ni regeneran tráfico.</td></tr>
+</tbody></table></div>
+<p>Los elementos lógicos incluyen MAC, IP, máscara o prefijo, puerta de enlace, VLAN, tabla MAC, tabla de rutas y servicios (DHCP asigna parámetros, DNS resuelve nombres). El switch puede inundar un destino unicast desconocido por los puertos pertinentes de su VLAN, salvo el de entrada y según su estado de reenvío. Un equipo multicapa puede integrar funciones de conmutación y routing.</p>
+<h2 id="estandares">3. Familias de estándares</h2>
+<ul><li><strong>IEEE 802.3:</strong> Ethernet, distintas velocidades y medios físicos; incluye variantes que suministran alimentación por Ethernet (PoE).</li><li><strong>IEEE 802.11:</strong> WLAN. No equivale a cualquier acceso inalámbrico ni define por sí mismo el cableado de la oficina.</li><li><strong>IEEE 802.1Q:</strong> puentes y redes puenteadas, incluidas VLAN. Un enlace troncal configurado puede transportar varias VLAN etiquetadas; un puerto de acceso normalmente asigna tráfico no etiquetado a una VLAN.</li><li><strong>IEEE 802.1X:</strong> control de acceso a la red basado en puerto. Es diferente de asignar una dirección IP por DHCP.</li></ul>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Una VLAN delimita un dominio de difusión en capa 2. Para comunicar subredes distintas hace falta encaminamiento, sea en un router o equipo multicapa, con las reglas de acceso correspondientes.</aside>
+<h2 id="cableado">4. Cableado estructurado</h2>
+<p>La serie ISO/IEC 11801 define un cableado genérico independiente del fabricante y de un único servicio. En oficinas se organiza por distribuidores de campus, edificio y planta; el troncal enlaza distribuidores, y el cableado horizontal une el distribuidor de planta con la toma de telecomunicaciones. Un armario suele alojar paneles, guías, switches y latiguillos. La toma, el cable fijo y el panel forman el recorrido permanente; los latiguillos añaden las conexiones a equipos.</p>
+<p>Para el ejemplo convencional de par trenzado de oficina con canal de 100 m, se utilizan como máximos de diseño <strong>90 m de enlace permanente</strong> y <strong>100 m de canal</strong>, incluidos latiguillos. No son límites universales para todas las categorías, aplicaciones, fibras o condiciones de instalación; se verifica la norma y especificación elegidas. Categoría 8 para 25/40GBASE-T contempla un canal más corto. La categoría del cable no garantiza por sí sola el rendimiento del canal completo.</p>
+<p>En par trenzado balanceado, la terminación habitual de ocho contactos se conoce como RJ45. T568A y T568B son esquemas de asignación de pares; para un enlace directo se usa el mismo esquema en ambos extremos. La pantalla y su adecuada puesta a tierra dependen del sistema. En fibra, los conectores, transceptores, polaridad y tipo monomodo/multimodo deben ser compatibles. La fibra evita interferencias electromagnéticas en el medio óptico.</p>
+<p>Registra etiquetas coherentes toma–panel–puerto, plano, longitud, categoría y resultados de certificación. Un comprobador de continuidad no certifica por sí solo pérdida de inserción, diafonía ni demás parámetros del enlace.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> 89 m permanentes + 12 m de latiguillos suman 101 m. El enlace fijo cumple el límite de longitud del ejemplo, pero el canal no. Cumplir longitud tampoco certifica el resto de parámetros.</aside>
+<h2 id="gestion">5. Administración de LAN, usuarios y dispositivos</h2>
+<ol><li>Inventaría dispositivos, puertos, VLAN, direcciones y responsables. Diferencia activos, usuarios y cuentas de servicio.</li><li>Configura acceso autorizado, mínimo privilegio y grupos de usuarios. Una MAC no identifica de forma fiable a una persona.</li><li>Aplica el plan IP y DHCP, reservas cuando procedan, DNS, rutas y reglas entre segmentos; mantiene la configuración respaldada.</li><li>Diagnostica de abajo arriba: alimentación, enlace físico y errores; puerto/VLAN y aprendizaje MAC; IP/prefijo, puerta de enlace; DNS y aplicación. Registra el resultado y comprueba la recuperación.</li></ol>
+<p>Por ejemplo, si el enlace está activo, se llega por IP al servidor y falla solo su nombre, comprueba DNS antes de sustituir el cable. Si solo un puesto pierde enlace tras un cambio, verifica latiguillo, toma y puerto antes de intervenir en todo el armario.</p>
+<h2 id="ficha">Ficha rápida</h2><p>Estrella → centro; árbol → jerarquía; malla → caminos alternativos; switch → MAC/VLAN; router → IP; parcheo → pasivo; 802.3 → Ethernet; 802.11 → WLAN; 802.1Q → VLAN; 802.1X → acceso; enlace permanente ≠ canal completo.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S21-001" data-key="1"><legend>1. En una estrella de seis puestos con un switch central, se corta exclusivamente el cable de un puesto. El resto y el switch funcionan correctamente. ¿Qué consecuencia directa debe esperarse?</legend>
+<label><input type="radio" name="JCCM-INF-S21-001" value="0"> A. Caen las seis conexiones</label>
+<label><input type="radio" name="JCCM-INF-S21-001" value="1"> B. Se pierde el enlace de ese puesto</label>
+<label><input type="radio" name="JCCM-INF-S21-001" value="2"> C. La red pasa a ser un anillo</label>
+<label><input type="radio" name="JCCM-INF-S21-001" value="3"> D. Cambian las IP de todos</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>El switch y los otros enlaces siguen disponibles.</li><li>Cada estación dispone de su enlace al centro.</li><li>La rotura no introduce una nueva conexión.</li><li>Una avería física no implica esa reasignación.</li></ol><p><strong>Trampa de examen.</strong> El alcance del fallo depende del punto de corte.</p><a href="#conceptos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S21-002" data-key="3"><legend>2. Dos enlaces entre los mismos switches crean un camino redundante de capa 2. No se han agregado en un enlace lógico. ¿Qué mecanismo evita un bucle de reenvío activo?</legend>
+<label><input type="radio" name="JCCM-INF-S21-002" value="0"> A. DNS</label>
+<label><input type="radio" name="JCCM-INF-S21-002" value="1"> B. DHCP</label>
+<label><input type="radio" name="JCCM-INF-S21-002" value="2"> C. NAT</label>
+<label><input type="radio" name="JCCM-INF-S21-002" value="3"> D. Árbol de expansión</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Resuelve nombres.</li><li>Distribuye configuración IP.</li><li>Traduce direcciones.</li><li>Construye una topología de reenvío sin bucles.</li></ol><p><strong>Trampa de examen.</strong> Dos caminos físicos pueden formar un bucle lógico.</p><a href="#conceptos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S21-003" data-key="2"><legend>3. La oficina usa un switch por planta y todos esos switches enlazan con un distribuidor central. ¿Qué topología describe mejor la estructura física?</legend>
+<label><input type="radio" name="JCCM-INF-S21-003" value="0"> A. Bus</label>
+<label><input type="radio" name="JCCM-INF-S21-003" value="1"> B. Anillo</label>
+<label><input type="radio" name="JCCM-INF-S21-003" value="2"> C. Árbol</label>
+<label><input type="radio" name="JCCM-INF-S21-003" value="3"> D. Malla completa</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No hay un único medio lineal común.</li><li>No se describe un circuito cerrado.</li><li>Hay una jerarquía de ramas.</li><li>No existe un enlace directo entre cada par de equipos.</li></ol><p><strong>Trampa de examen.</strong> Busca la jerarquía entre los concentradores de enlaces.</p><a href="#conceptos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S21-004" data-key="0"><legend>4. Entra en un switch una trama por el puerto 6 con origen MAC X, perteneciente a VLAN 20. ¿Qué asociación puede aprender?</legend>
+<label><input type="radio" name="JCCM-INF-S21-004" value="0"> A. X → puerto 6 en VLAN 20</label>
+<label><input type="radio" name="JCCM-INF-S21-004" value="1"> B. IP X → ruta predeterminada</label>
+<label><input type="radio" name="JCCM-INF-S21-004" value="2"> C. X → puerto de destino de la trama</label>
+<label><input type="radio" name="JCCM-INF-S21-004" value="3"> D. Nombre del usuario → contraseña</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El aprendizaje usa la MAC de origen y el puerto de entrada en la VLAN.</li><li>La trama no le enseña una ruta IP de ese modo.</li><li>El aprendizaje no usa el puerto hacia el destino.</li><li>Una trama no contiene necesariamente identidad ni contraseña.</li></ol><p><strong>Trampa de examen.</strong> Se aprende el origen en la entrada, no el destino.</p><a href="#elementos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S21-005" data-key="1"><legend>5. Hay que comunicar dos subredes IP diferentes de una sede siguiendo reglas autorizadas. ¿Qué función es necesaria?</legend>
+<label><input type="radio" name="JCCM-INF-S21-005" value="0"> A. Repetición eléctrica de señales</label>
+<label><input type="radio" name="JCCM-INF-S21-005" value="1"> B. Encaminamiento entre redes</label>
+<label><input type="radio" name="JCCM-INF-S21-005" value="2"> C. Terminación de cable fijo</label>
+<label><input type="radio" name="JCCM-INF-S21-005" value="3"> D. Resolución de nombres exclusivamente</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Repetir no decide el siguiente salto IP.</li><li>El router o equipo multicapa decide la ruta del paquete.</li><li>El panel pasivo no encamina.</li><li>DNS no sustituye al encaminamiento.</li></ol><p><strong>Trampa de examen.</strong> Separar redes y comunicarlas son funciones distintas.</p><a href="#elementos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S21-006" data-key="0"><legend>6. ¿Qué familia define Ethernet, incluidas variantes con alimentación por par trenzado?</legend>
+<label><input type="radio" name="JCCM-INF-S21-006" value="0"> A. IEEE 802.3</label>
+<label><input type="radio" name="JCCM-INF-S21-006" value="1"> B. IEEE 802.11</label>
+<label><input type="radio" name="JCCM-INF-S21-006" value="2"> C. IEEE 802.1X</label>
+<label><input type="radio" name="JCCM-INF-S21-006" value="3"> D. ISO/IEC 27001</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Es la familia Ethernet; contempla variantes PoE.</li><li>Es WLAN.</li><li>Es control de acceso basado en puerto.</li><li>Es gestión de seguridad de la información.</li></ol><p><strong>Trampa de examen.</strong> 802.11 identifica la LAN inalámbrica.</p><a href="#estandares">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S21-007" data-key="3"><legend>7. Un enlace entre dos switches debe transportar las VLAN 10 y 30 conservando su separación lógica. ¿Qué estándar se asocia a su etiquetado?</legend>
+<label><input type="radio" name="JCCM-INF-S21-007" value="0"> A. IEEE 802.11</label>
+<label><input type="radio" name="JCCM-INF-S21-007" value="1"> B. IEEE 802.1X</label>
+<label><input type="radio" name="JCCM-INF-S21-007" value="2"> C. DHCP</label>
+<label><input type="radio" name="JCCM-INF-S21-007" value="3"> D. IEEE 802.1Q</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Define WLAN, no el etiquetado VLAN de este enlace.</li><li>Controla acceso a la red.</li><li>Asigna parámetros IP.</li><li>Es la familia de puentes y VLAN que define ese etiquetado.</li></ol><p><strong>Trampa de examen.</strong> Las etiquetas de VLAN y la autenticación de acceso cumplen funciones diferentes.</p><a href="#estandares">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S21-008" data-key="2"><legend>8. ¿Qué elemento pertenece al cableado horizontal pasivo entre la zona de trabajo y el armario de planta?</legend>
+<label><input type="radio" name="JCCM-INF-S21-008" value="0"> A. Router de salida</label>
+<label><input type="radio" name="JCCM-INF-S21-008" value="1"> B. Switch de distribución</label>
+<label><input type="radio" name="JCCM-INF-S21-008" value="2"> C. Cable fijo terminado entre toma y panel</label>
+<label><input type="radio" name="JCCM-INF-S21-008" value="3"> D. Servidor DNS</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Es un dispositivo activo de encaminamiento.</li><li>Es activo, no una terminación del cable fijo.</li><li>Forma el recorrido físico permanente descrito.</li><li>Es un servicio lógico.</li></ol><p><strong>Trampa de examen.</strong> Los latiguillos cuentan para el canal.</p><a href="#cableado">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S21-009" data-key="0"><legend>9. Para un enlace convencional cuyo diseño limita la parte permanente a 90 m y el canal a 100 m, se miden 91 m permanentes y 6 m totales de latiguillos. ¿Qué conclusión es correcta respecto a esos dos límites?</legend>
+<label><input type="radio" name="JCCM-INF-S21-009" value="0"> A. Falla el permanente aunque el canal suma 97 m</label>
+<label><input type="radio" name="JCCM-INF-S21-009" value="1"> B. Cumple ambos</label>
+<label><input type="radio" name="JCCM-INF-S21-009" value="2"> C. Falla únicamente el canal</label>
+<label><input type="radio" name="JCCM-INF-S21-009" value="3"> D. Se certifica automáticamente todo el canal</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>91 supera 90; 91+6=97 no supera 100.</li><li>La parte fija excede su límite.</li><li>El canal no excede 100; sí falla el fijo.</li><li>La longitud no certifica otros parámetros.</li></ol><p><strong>Trampa de examen.</strong> Cumplir el total no compensa un tramo fijo excesivo.</p><a href="#cableado">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S21-010" data-key="3"><legend>10. Un técnico valida que cada conductor llega al contacto previsto con una prueba de continuidad. ¿Qué afirmación es correcta?</legend>
+<label><input type="radio" name="JCCM-INF-S21-010" value="0"> A. La categoría del canal queda certificada</label>
+<label><input type="radio" name="JCCM-INF-S21-010" value="1"> B. La pérdida de inserción es cero</label>
+<label><input type="radio" name="JCCM-INF-S21-010" value="2"> C. La diafonía queda descartada</label>
+<label><input type="radio" name="JCCM-INF-S21-010" value="3"> D. Debe medir los parámetros de certificación pertinentes además de la continuidad</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>La continuidad no certifica categoría.</li><li>Los enlaces reales presentan atenuación.</li><li>El mapa de hilos no mide la diafonía.</li><li>La verificación de prestaciones requiere las pruebas adecuadas.</li></ol><p><strong>Trampa de examen.</strong> La continuidad eléctrica no acredita el rendimiento de transmisión.</p><a href="#cableado">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S21-011" data-key="1"><legend>11. Un usuario conecta correctamente y accede al servidor por su IP, pero no por el nombre que corresponde a esa dirección. ¿Qué revisar primero?</legend>
+<label><input type="radio" name="JCCM-INF-S21-011" value="0"> A. Cambiar todos los switches</label>
+<label><input type="radio" name="JCCM-INF-S21-011" value="1"> B. Resolución DNS del cliente</label>
+<label><input type="radio" name="JCCM-INF-S21-011" value="2"> C. Longitud de la fibra troncal</label>
+<label><input type="radio" name="JCCM-INF-S21-011" value="3"> D. Diseñar una malla completa</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>La conectividad IP observada no justifica esa intervención global.</li><li>El síntoma apunta a la resolución de nombre.</li><li>No explica por sí sola la diferencia nombre/IP.</li><li>Cambiar la topología no es el diagnóstico inicial.</li></ol><p><strong>Trampa de examen.</strong> Que funcione por IP permite acotar qué falla al usar el nombre.</p><a href="#gestion">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S21-012" data-key="2"><legend>12. ¿Qué acción encaja mejor en el alta gestionada de un equipo de oficina?</legend>
+<label><input type="radio" name="JCCM-INF-S21-012" value="0"> A. Compartir una cuenta administradora con toda la plantilla</label>
+<label><input type="radio" name="JCCM-INF-S21-012" value="1"> B. Dar acceso a todas las VLAN por defecto</label>
+<label><input type="radio" name="JCCM-INF-S21-012" value="2"> C. Registrar activo/puerto y asignar solo permisos y segmento necesarios</label>
+<label><input type="radio" name="JCCM-INF-S21-012" value="3"> D. Identificar a la persona exclusivamente por la MAC</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Elimina trazabilidad y mínimo privilegio.</li><li>Excede el acceso requerido.</li><li>Combina inventario, segmentación y mínimo privilegio.</li><li>La MAC puede cambiar y no acredita identidad humana.</li></ol><p><strong>Trampa de examen.</strong> Conectar el equipo no justifica conceder acceso general.</p><a href="#gestion">Repasar este apartado</a></details></fieldset>
+</section><div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" tabindex="-1"></p>
+<h2 id="caso">Supuesto práctico: nueva planta de atención</h2>
+<p>Se requiere conectar 16 equipos y dos impresoras. Un switch de 24 puertos destina dos a enlaces ascendentes. Hay 18 tomas ya instaladas. Para el canal de par trenzado del proyecto se fijan 90 m permanentes y 100 m totales. Una toma mide 88 m de enlace fijo y precisa latiguillos de 4 y 9 m. Otra toma mide 91 m fijos y añade 4 m. Los puestos pertenecen a VLAN 10 y las impresoras a VLAN 20.</p>
+<ol><li>Calcula los puertos libres tras conectar todos los equipos y utilizar los dos enlaces ascendentes.</li><li>Comprueba separadamente ambos límites de longitud en cada toma.</li><li>Explica qué función permite imprimir entre VLAN si las reglas lo autorizan.</li><li>Un puesto no tiene enlace tras el alta. Propón tres comprobaciones iniciales antes de cambiar la configuración general.</li></ol>
+<details><summary>Solución y pauta (1 punto por apartado)</summary><ol><li>24 − 2 − 16 − 2 = 4 puertos libres. No se cuentan dos veces los enlaces ascendentes.</li><li>Toma 1: 88 ≤ 90, 88+4+9=101 &gt; 100; falla canal. Toma 2: 91 &gt; 90, 91+4=95 ≤ 100; falla permanente. Ambos deben corregirse y certificarse según el sistema utilizado.</li><li>Encaminamiento IP entre redes por router o switch multicapa con reglas que permitan solo el flujo necesario. VLAN 10 y 20 no se comunican solo por estar en el mismo switch.</li><li>Comprobar alimentación y estado del puerto/interfaz, latiguillo (sustitución controlada por uno conocido) y correspondencia toma–panel–puerto; continuar con pruebas del cableado si persiste. Documentar resultado y restaurar el servicio.</li></ol><p>Nota orientativa de 0 a 4, no baremo oficial.</p></details>
+<h2>Fuentes y reutilización</h2><ul><li><a href="https://www.ieee802.org/3/">IEEE 802.3 Working Group</a> (Ethernet).</li><li><a href="https://1.ieee802.org/maintenance/p802-1q-rev/">IEEE 802.1Q</a> (puentes y VLAN); <a href="https://www.ieee802.org/1/pages/802.1Q.html">familia y antecedentes</a>.</li><li><a href="https://www.ieee802.org/11/abt80211.html">IEEE 802.11</a> (WLAN) y <a href="https://1.ieee802.org/security/802-1x/">IEEE 802.1X</a> (acceso por puerto).</li><li><a href="https://www.iso.org/standard/66182.html">ISO/IEC 11801-1</a> y <a href="https://www.iso.org/standard/66183.html">11801-2</a>, fichas oficiales de alcance; no se afirma haber leído su texto de pago.</li><li><a href="https://www.flukenetworks.com/blog/cabling-chronicles/channel-permanent-link-patch-cords-mptl-e2e-oh-my">Fluke Networks, enlace permanente y canal</a> (documentación técnica de medición); <a href="https://www.flukenetworks.com/knowledge-base/applicationstandards-articles-copper/category-8-cabling-fact-sheet">excepción de categoría 8</a>.</li></ul>
+<p>Repaso adicional sin duplicar banco: <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-34">TIC Toledo T34</a>, preguntas 002–006 y 009; <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-35">TIC Toledo T35</a>, 002–005. Diez preguntas ya existentes; conserva el formato JCCM propio. Profundiza gestión de usuarios y monitorización en el específico 23 y medios y tecnologías inalámbricas en el específico 22.</p>
+</main>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>
