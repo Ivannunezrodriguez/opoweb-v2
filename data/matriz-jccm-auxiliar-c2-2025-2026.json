@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-27",
   "programaId": "jccm-2025-2026-auxiliar-c2",
   "fuentePrograma": "data/programa-jccm-auxiliar-c2-2025-2026.json",
   "criterio": "Los enlaces a manuales históricos son solo candidatos. Sin descomposición literal de incisos y cotejo normativo, no se acredita cobertura ni se reutilizan preguntas como verificadas.",
@@ -843,12 +843,16 @@
       "bloque": "Organización Administrativa",
       "epigrafeLiteral": "Conceptos básicos de Seguridad de la Información. La protección de datos: principios, derechos de los ciudadanos y ficheros de titularidad pública.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/seguridad-datos-comun.html",
+        "content/jccm-2026/proteccion-datos-publicos-auxiliar.html"
+      ]
     },
     {
       "numero": 8,
@@ -874,7 +878,10 @@
           "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a2-5"
         ],
         "casosSinPuntuacion": 6
-      }
+      },
+      "practicasRelacionadas": [
+        "content/jccm-2026/auxiliar-c2-planificacion-personal.html"
+      ]
     },
     {
       "numero": 9,
@@ -882,19 +889,23 @@
       "bloque": "Organización Administrativa",
       "epigrafeLiteral": "El presupuesto de la Junta de Comunidades de Castilla-La Mancha. La ejecución del presupuesto. Régimen jurídico y presupuestario de las subvenciones públicas en la Administración de la Junta de Comunidades de Castilla-La Mancha.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "pendiente": "Contrastar los incisos del programa y los ejercicios, incluidas las explicaciones, antes de acreditar cobertura.",
       "desarrolloFocal": {
         "fecha": "2026-12-14",
         "ruta": "content/jccm-2026/presupuesto-comun.html",
         "casosSinPuntuacion": 4,
         "comunes": 3,
         "limite": "Prórroga, fases, presupuesto bruto y una distinción de subvenciones; no acredita el régimen completo."
-      }
+      },
+      "practicasRelacionadas": [
+        "content/jccm-2026/presupuesto-comun.html",
+        "content/jccm-2026/subvenciones-auxiliar.html"
+      ]
     },
     {
       "numero": 10,
@@ -902,12 +913,15 @@
       "bloque": "Organización Administrativa",
       "epigrafeLiteral": "El Estatuto de Autonomía de Castilla-La Mancha. La organización territorial de Castilla-La Mancha. La Administración Local en Castilla-La Mancha. El Gobierno y la Administración Regional: estructura, organización y régimen jurídico de la Administración de la Junta de Comunidades de Castilla-La Mancha.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/estatuto-organizacion-comun.html"
+      ]
     },
     {
       "numero": 11,
@@ -915,12 +929,16 @@
       "bloque": "Organización Administrativa",
       "epigrafeLiteral": "La Comunidad Autónoma de Castilla-La Mancha: principales características históricas, geográficas, culturales y económicas de la región.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/region-auxiliar-t11.html",
+        "content/jccm-2026/region-auxiliar-ampliacion.html"
+      ]
     },
     {
       "numero": 12,
@@ -945,7 +963,10 @@
           "https://www.boe.es/buscar/act.php?id=BOE-A-2011-2708"
         ],
         "casosSinPuntuacion": 6
-      }
+      },
+      "practicasRelacionadas": [
+        "content/jccm-2026/igualdad-comun.html"
+      ]
     },
     {
       "numero": 13,
@@ -953,12 +974,16 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Informática básica: conceptos fundamentales sobre el hardware. Principales componentes físicos de un ordenador y sus periféricos. Especial referencia a microordenadores. Conceptos fundamentales de software. Sistemas de almacenamiento de datos. Sistemas operativos. Nociones básicas sobre seguridad informática.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/informatica-basica-administrativo.html",
+        "content/jccm-2026/informatica-basica-auxiliar.html"
+      ]
     },
     {
       "numero": 14,
@@ -966,12 +991,15 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Windows 11: fundamentos. Trabajo en el entorno gráfico de Windows 11: ventanas, iconos, menús contextuales, cuadros de diálogo y ayuda. El escritorio y sus elementos. El menú Inicio. Configuración básica de Windows 11.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/windows11-escritorio-administrativo.html"
+      ]
     },
     {
       "numero": 15,
@@ -979,12 +1007,15 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Explorador de archivos de Windows 11. Gestión de carpetas y archivos. Operaciones de búsqueda. Este equipo. Gestión de impresoras. Herramientas y utilidades básicas del sistema.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/windows11-explorador-administrativo.html"
+      ]
     },
     {
       "numero": 16,
@@ -992,12 +1023,15 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Procesadores de textos. Microsoft Word 2019: el entorno de trabajo. Creación y estructuración del documento. Trabajo con texto en el documento. Herramientas de escritura. Impresión del documento. Gestión de archivos.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/word2019-administrativo.html"
+      ]
     },
     {
       "numero": 17,
@@ -1005,12 +1039,16 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Composición del documento. Integración de distintos elementos. Combinar correspondencia. Esquemas. Inserción de elementos gráficos en el documento.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/word2019-auxiliar-t17.html",
+        "content/jccm-2026/word2019-composicion-auxiliar.html"
+      ]
     },
     {
       "numero": 18,
@@ -1018,12 +1056,16 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Personalización del entorno de trabajo. Opciones de configuración. Los menús de Word 2019 y sus funciones.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/office2019-configuracion-auxiliar.html#word-opciones",
+        "content/jccm-2026/word2019-entorno-auxiliar.html"
+      ]
     },
     {
       "numero": 19,
@@ -1031,12 +1073,15 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Hojas de cálculo. Microsoft Excel 2019: el entorno de trabajo. Libros, hojas y celdas. Introducción y edición de datos. Formatos. Configuración e impresión de la hoja de cálculo. Fórmulas y Funciones. Vínculos.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/excel2019-administrativo.html#excel2019-1"
+      ]
     },
     {
       "numero": 20,
@@ -1044,12 +1089,15 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Gráficos. Gestión y análisis de datos en Microsoft Excel 2019.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/excel2019-administrativo.html#excel2019-6"
+      ]
     },
     {
       "numero": 21,
@@ -1057,12 +1105,16 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Personalización del entorno de trabajo en Excel 2019. Opciones de configuración. Los menús de Excel 2019 y sus funciones.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/office2019-configuracion-auxiliar.html#excel-opciones",
+        "content/jccm-2026/excel2019-entorno-auxiliar.html"
+      ]
     },
     {
       "numero": 22,
@@ -1070,12 +1122,16 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Internet: conceptos elementales sobre protocolos y servicios en Internet. Microsoft Edge: navegación, favoritos, historial, búsqueda. Los menús en Microsoft Edge y sus funciones. Chrome: navegación, favoritos, historial, búsqueda. Los menús en Chrome y sus funciones.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Contrastar los incisos del programa y los ejercicios, incluidas las explicaciones, antes de acreditar cobertura.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/internet-navegadores-administrativo.html",
+        "content/jccm-2026/navegadores-auxiliar.html"
+      ]
     },
     {
       "numero": 23,
@@ -1083,12 +1139,16 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Correo Electrónico: conceptos elementales y funcionamiento. Microsoft Outlook 2019: el entorno de trabajo. Creación de mensajes. Enviar, recibir, responder y reenviar mensajes. Administración de mensajes. Reglas de mensaje. Libreta de direcciones. Gestión de la agenda.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Contrastar los incisos del programa y los ejercicios, incluidas las explicaciones, antes de acreditar cobertura.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/correo-colaboracion-administrativo.html#correo-1",
+        "content/jccm-2026/outlook2019-auxiliar.html"
+      ]
     },
     {
       "numero": 24,
@@ -1096,12 +1156,16 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "El entorno colaborativo. Onedrive: gestión de archivos, compartir archivos y carpetas, Onedrive para móviles. Microsoft TEAMS: comunicación por chat, videoconferencia, trabajo colaborativo en equipos.",
       "manualesCandidatos": [],
-      "estado": "SIN_CANDIDATO_IDENTIFICADO",
+      "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas."
+      "pendiente": "Contrastar los incisos del programa y los ejercicios, incluidas las explicaciones, antes de acreditar cobertura.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/correo-colaboracion-administrativo.html#correo-6",
+        "content/jccm-2026/colaboracion-auxiliar.html"
+      ]
     }
   ]
 }
