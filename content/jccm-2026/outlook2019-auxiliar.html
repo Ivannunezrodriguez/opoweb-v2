@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Outlook 2019 clásico · T23 Auxiliar C2 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main id="contenido"><nav aria-label="Estudio"><a href="index.html#jccm-auxiliar">JCCM · Auxiliar C2</a><a href="programas.html">Visor de programas</a><a href="correo-colaboracion-administrativo.html">Correo y colaboración: casos comunes</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Auxiliar C2 · Tema 23 · <strong>27/12/2026</strong></p><h1>Outlook 2019 clásico para Windows: entorno y gestión del correo</h1>
+<p>Complemento focal del <a href="https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf">programa oficial corregido</a>. Practica protocolos, entorno, creación y recepción de mensajes, organización mediante carpetas y reglas, libreta de direcciones y calendario. Ya hay cinco casos de <a href="correo-colaboracion-administrativo.html">correo común</a> sobre SMTP/IMAP, responder/reenvío, CCO, mover mediante reglas y cita/reunión. No se repiten aquí. Referencias documentales Microsoft para Outlook clásico, no para el nuevo Outlook ni exclusivamente Microsoft 365; no se ha ejecutado la interfaz Office 2019 en escritorio. Los nombres de controles pueden variar con idioma, cuenta y configuración.</p>
+<h2>1. Protocolos y entorno</h2><p>SMTP transporta el correo saliente; IMAP sincroniza buzones y carpetas con el servidor. POP3 permite recuperar mensajes. No presupongas que POP3 siempre borra lo descargado: el comando DELE marca el mensaje para su eliminación y el estado UPDATE al finalizar correctamente con QUIT aplica las eliminaciones conforme al protocolo. El cliente puede configurarse para dejar copias en servidor. <a href="https://www.rfc-editor.org/info/rfc1939/">RFC 1939</a>.</p>
+<div class="table-wrap" role="region" aria-label="Entorno de Outlook clásico" tabindex="0"><table><thead><tr><th scope="col">Zona</th><th scope="col">Función</th><th scope="col">Distinción</th></tr></thead><tbody>
+<tr><th scope="row">Panel de carpetas</th><td>Elegir buzón y carpeta</td><td>No es la lista de mensajes.</td></tr>
+<tr><th scope="row">Lista de mensajes</th><td>Elegir, ordenar y localizar elementos de la carpeta</td><td>Ordenar no mueve a otra carpeta.</td></tr>
+<tr><th scope="row">Panel de lectura</th><td>Vista previa del mensaje seleccionado</td><td>No abre necesariamente ventana independiente.</td></tr>
+<tr><th scope="row">Cinta</th><td>Comandos de Inicio, Enviar y recibir, Vista, entre otros</td><td>La vista y contexto determinan acciones disponibles.</td></tr>
+</tbody></table></div><p><a href="https://support.microsoft.com/en-us/outlook/switch-between-outlook-folders">Cambiar de carpeta</a> · <a href="https://support.microsoft.com/en-us/outlook/mail/change-how-the-message-list-is-displayed-in-outlook">Vista de lista</a>.</p>
+<h2>2. Redacción, envío y recepción</h2><p>Asunto identifica el contenido; cuerpo contiene el texto; adjuntar un archivo incorpora el fichero seleccionado, no solo su nombre escrito. Borradores conserva mensajes todavía en preparación. Bandeja de salida contiene mensajes pendientes de envío; Elementos enviados conserva copias enviadas según configuración. No presupongas recepción por destinatario a partir de Elementos enviados. F9 inicia envío y recepción para los grupos configurados que participan en esa operación. El modo Trabajar sin conexión es una opción de Outlook, no una prueba de avería de Internet; una desconexión de red también impide enviar/recibir.</p>
+<p><a href="https://support.microsoft.com/en-us/outlook/mail/create-an-email-message-in-outlook">Crear mensaje</a> · <a href="https://support.microsoft.com/en-us/outlook/change-send-and-receive-settings-when-working-offline-in-classic-outlook">Configurar grupos envío/recepción</a> · <a href="https://support.microsoft.com/en-us/outlook/outlook-email-stuck">Mensajes retenidos en salida</a>.</p>
+<h2>3. Gestión de mensajes y reglas</h2>
+<div class="table-wrap" role="region" aria-label="Gestión de mensajes y reglas" tabindex="0"><table><thead><tr><th scope="col">Acción</th><th scope="col">Efecto</th><th scope="col">No confundir con</th></tr></thead><tbody>
+<tr><th scope="row">Marcar no leído</th><td>Cambia el estado de lectura</td><td>No reenvía ni vuelve a descargar.</td></tr>
+<tr><th scope="row">Marca de seguimiento</th><td>Señala un mensaje que requiere atención</td><td>No equivale a importancia marcada por remitente.</td></tr>
+<tr><th scope="row">Archivar</th><td>Mueve a carpeta Archivo, según cuenta</td><td>No es eliminar ni Autoarchivar a un fichero de datos.</td></tr>
+<tr><th scope="row">Regla</th><td>Condiciones, acciones y posibles excepciones</td><td>Aplicarla a mensajes existentes requiere ejecución explícita.</td></tr>
+</tbody></table></div>
+<p>En Outlook clásico se pueden administrar reglas y alertas, seleccionar reglas y carpeta en Ejecutar reglas ahora. La acción reproducir sonido depende de Outlook cliente en ejecución; no toda regla se ejecuta en servidor con el programa cerrado. Algunas reglas de Exchange con condiciones y acciones del servidor sí se ejecutan sin cliente. No asumas ese comportamiento para todas las cuentas.</p><p><a href="https://support.microsoft.com/en-us/outlook/mark-a-message-as-read-or-unread-in-outlook">Marcar leído/no leído</a> · <a href="https://support.microsoft.com/en-us/outlook/mail/archive-in-outlook-for-windows">Archivar en Outlook Windows</a> · <a href="https://support.microsoft.com/en-us/outlook/mail/manage-email-messages-by-using-rules-in-outlook">Administrar reglas</a> · <a href="https://support.microsoft.com/en-us/outlook/mail/edit-or-fix-a-broken-rule-in-outlook">Reglas cliente y servidor</a>.</p>
+<h2>4. Contactos, libreta y calendario</h2><p>Una carpeta de contactos de Outlook puede mostrarse como libreta de direcciones: en Personas/Contactos, propiedades de carpeta, pestaña Libreta de direcciones de Outlook, activar que se muestre como libreta de correo cuando esté disponible. La libreta permite seleccionar destinatarios; contacto es un registro de una persona u organización, no necesariamente una cuenta de correo configurada en Outlook. Un grupo de contactos agrupa destinatarios, no otorga por sí solo permisos sobre carpetas.</p>
+<p>La periodicidad define repetición de una cita o reunión, mientras que el aviso o recordatorio señala cuándo alertar antes. Si eres organizador de una reunión, al cambiar información que afecta a los asistentes envía actualización; al cancelarla notifica cancelación, no basta borrar una copia local. <a href="https://support.microsoft.com/en-us/outlook/create-an-address-book-in-classic-outlook">Libreta de direcciones de Outlook clásico</a> · <a href="https://support.microsoft.com/en-us/outlook/get-started-with-the-outlook-calendar">Calendario de Outlook clásico</a>.</p>
+<h2 id="ficha">Ficha rápida: ocho claves</h2><ol><li>POP3 recupera mensajes, no obliga a borrar siempre.</li><li>Panel de carpetas, lista y lectura cumplen funciones distintas.</li><li>Borrador sin terminar no es salida pendiente.</li><li>F9 según grupos de envío/recepción; no repara conexión.</li><li>Archivar conserva, no borra; no es Autoarchivar.</li><li>Regla: condición, acción, excepción; ejecución sobre correo existente explícita.</li><li>Libreta permite elegir destinatarios desde contactos configurados.</li><li>Periodicidad y recordatorio son diferentes; enviar cambios de reunión.</li></ol>
+<h2 id="test">Test de 12 preguntas</h2><p>Repaso sin penalización en esta ficha. En la oposición cada error descuenta un cuarto. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript><section id="preguntas" aria-label="Preguntas del tema 23">
+<fieldset id="JCCM-AUX-T23-OUT-001" data-key="2"><legend>1. Al descargar correo mediante POP3, ¿qué afirmación es correcta?</legend>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-001" value="0"> A. POP3 sincroniza todas las carpetas y etiquetas como IMAP</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-001" value="1"> B. POP3 es el protocolo para entregar mensajes salientes al servidor SMTP</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-001" value="2"> C. La recuperación no implica obligatoriamente borrar; depende de las órdenes de eliminación y cierre correcto de la sesión</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-001" value="3"> D. RETR borra siempre el mensaje al entregarlo</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>POP3 no ofrece la sincronización de carpetas propia de IMAP.</li><li>SMTP es el protocolo de transferencia saliente.</li><li>RFC 1939 separa RETR, DELE y UPDATE tras QUIT.</li><li>RETR recupera el mensaje; no equivale a DELE.</li></ol><p>¡Foco Examen!: Recuperar no equivale a eliminar.</p><a href="https://www.rfc-editor.org/info/rfc1939/">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T23-OUT-002" data-key="0"><legend>2. Quieres cambiar de Bandeja de entrada a una carpeta de expedientes sin abrir ningún mensaje. ¿Qué zona utilizarías?</legend>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-002" value="0"> A. Panel de carpetas</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-002" value="1"> B. Campo Asunto</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-002" value="2"> C. Panel de lectura</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-002" value="3"> D. Cuadro de redacción</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Permite navegar entre carpetas y buzones.</li><li>Identifica el tema de un mensaje.</li><li>Muestra el contenido seleccionado.</li><li>Sirve para escribir un mensaje.</li></ol><p>¡Foco Examen!: Carpetas son navegación, lectura es vista previa.</p><a href="https://support.microsoft.com/en-us/outlook/switch-between-outlook-folders">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T23-OUT-003" data-key="3"><legend>3. Has escrito parte de un correo y lo guardas para terminar mañana, sin pulsar Enviar. ¿Dónde lo buscarías normalmente?</legend>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-003" value="0"> A. Bandeja de salida</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-003" value="1"> B. Elementos enviados</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-003" value="2"> C. Elementos eliminados</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-003" value="3"> D. Borradores</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Contiene mensajes pendientes de envío una vez ordenado enviar.</li><li>El correo todavía no se ha enviado.</li><li>Guardar no es eliminar.</li><li>El mensaje aún no se ha enviado ni puesto en cola.</li></ol><p>¡Foco Examen!: Diferencia entre preparación y envío pendiente.</p><a href="https://support.microsoft.com/en-us/outlook/mail/create-an-email-message-in-outlook">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T23-OUT-004" data-key="1"><legend>4. Un correo con un adjunto grande permanece en Bandeja de salida tras pulsar Enviar. ¿Qué interpretación es correcta?</legend>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-004" value="0"> A. Está archivado para liberar espacio</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-004" value="1"> B. Está pendiente de envío; comprobar conexión y problemas de tamaño</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-004" value="2"> C. Se ha marcado como leído automáticamente en el buzón ajeno</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-004" value="3"> D. Ya lo recibió con certeza el destinatario</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No corresponde a la carpeta Archivo.</li><li>Outlook puede retener mensajes sin conexión o con problemas de adjuntos.</li><li>No determina estado de lectura del destinatario.</li><li>La bandeja de salida no acredita entrega.</li></ol><p>¡Foco Examen!: Pulsar Enviar no acredita entrega.</p><a href="https://support.microsoft.com/en-us/outlook/outlook-email-stuck">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T23-OUT-005" data-key="1"><legend>5. En Outlook clásico tienes varios grupos de envío y recepción; uno está excluido de la operación F9. ¿Qué afirmación es correcta?</legend>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-005" value="0"> A. F9 elimina los borradores y descarga todo otra vez</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-005" value="1"> B. F9 ejecuta los grupos incluidos según configuración; no fuerza el grupo excluido</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-005" value="2"> C. F9 restablece obligatoriamente todas las cuentas</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-005" value="3"> D. F9 cambia la contraseña de los servidores</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No borra borradores.</li><li>Los grupos pueden configurarse individualmente para incluirlos en F9.</li><li>No es restablecimiento de cuentas.</li><li>No cambia credenciales.</li></ol><p>¡Foco Examen!: Configuración de grupos frente a sincronización universal.</p><a href="https://support.microsoft.com/en-us/outlook/change-send-and-receive-settings-when-working-offline-in-classic-outlook">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T23-OUT-006" data-key="3"><legend>6. Outlook indica Trabajar sin conexión, pero el navegador accede a Internet. ¿Cuál es la primera comprobación pertinente?</legend>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-006" value="0"> A. Cambiar inmediatamente la contraseña de todos los usuarios</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-006" value="1"> B. Eliminar el perfil de correo</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-006" value="2"> C. Vaciar Elementos enviados</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-006" value="3"> D. Comprobar si el modo sin conexión de Outlook está activado y desactivarlo si procede</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>No hay evidencia de un problema de contraseña.</li><li>Eliminar perfil es innecesario para comprobar el modo.</li><li>No resuelve el estado de conexión.</li><li>El modo es una configuración del cliente y no equivale a caída de Internet.</li></ol><p>¡Foco Examen!: Estado del cliente y conectividad de red son distintos.</p><a href="https://support.microsoft.com/en-us/outlook/change-send-and-receive-settings-when-working-offline-in-classic-outlook">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T23-OUT-007" data-key="0"><legend>7. En una cuenta Exchange quieres retirar mensajes de la Bandeja de entrada sin perderlos y encontrarlos más tarde en Archivo. ¿Qué acción corresponde?</legend>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-007" value="0"> A. Archivar</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-007" value="1"> B. Marcar como no leído</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-007" value="2"> C. Cambiar la importancia del mensaje</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-007" value="3"> D. Eliminar y vaciar papelera</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Archivar mueve a Archivo y conserva el mensaje.</li><li>Solo cambia estado de lectura.</li><li>No mueve a Archivo.</li><li>Vaciar eliminados puede destruir la copia.</li></ol><p>¡Foco Examen!: Archivar no es borrar ni Autoarchivar.</p><a href="https://support.microsoft.com/en-us/outlook/mail/archive-in-outlook-for-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T23-OUT-008" data-key="2"><legend>8. Una solicitud sigue pendiente aunque ya has leído su correo. ¿Qué acción ayuda a identificar que requiere seguimiento sin fingir que está sin leer?</legend>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-008" value="0"> A. Mover el correo a Elementos enviados</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-008" value="1"> B. Marcar todos los mensajes del buzón no leídos</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-008" value="2"> C. Aplicar una marca de seguimiento</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-008" value="3"> D. Cambiar la dirección del remitente</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Haría confusa la organización.</li><li>Estado de lectura no representa necesariamente pendiente.</li><li>La marca de seguimiento señala una tarea pendiente.</li><li>No puede ni necesita cambiar remitente.</li></ol><p>¡Foco Examen!: Seguimiento es distinto de lectura y prioridad del remitente.</p><a href="https://support.microsoft.com/en-us/accessibility/outlook/keyboard-shortcuts-for-outlook">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T23-OUT-009" data-key="3"><legend>9. Creaste una regla con condición, acción y excepción, pero los mensajes anteriores siguen en la carpeta. ¿Qué haces para aplicarla explícitamente a los existentes?</legend>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-009" value="0"> A. Recrear todos los contactos</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-009" value="1"> B. Esperar que una nueva regla cambie necesariamente el pasado</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-009" value="2"> C. Configurar POP3 para borrar todos los mensajes</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-009" value="3"> D. Ejecutar reglas ahora seleccionando la regla y la carpeta correspondiente</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Los contactos son otro componente.</li><li>El comportamiento sobre existentes requiere una ejecución explícita.</li><li>Borrar no ejecuta la condición ni la excepción.</li><li>Outlook clásico permite aplicar reglas a mensajes ya existentes.</li></ol><p>¡Foco Examen!: Reglas futuras frente a ejecución manual.</p><a href="https://support.microsoft.com/en-us/outlook/mail/manage-email-messages-by-using-rules-in-outlook">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T23-OUT-010" data-key="2"><legend>10. Una regla de Exchange en Outlook clásico debe reproducir un sonido al recibir un mensaje. ¿Funcionará como regla puramente de servidor con Outlook cerrado?</legend>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-010" value="0"> A. Sí; porque el archivo de sonido se envía al destinatario</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-010" value="1"> B. No; Outlook no admite reglas de sonido</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-010" value="2"> C. No; la acción de sonido requiere el cliente Outlook en ejecución con la cuenta</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-010" value="3"> D. Sí; toda regla se ejecuta exclusivamente en servidor</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>El sonido es local y no forma parte del correo.</li><li>La acción existe en Outlook clásico.</li><li>Microsoft usa sonido como ejemplo de regla exclusiva del cliente.</li><li>Hay reglas del cliente y del servidor.</li></ol><p>¡Foco Examen!: Regla dependiente del cliente vs regla servidor.</p><a href="https://support.microsoft.com/en-us/outlook/mail/edit-or-fix-a-broken-rule-in-outlook">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T23-OUT-011" data-key="0"><legend>11. Una carpeta de contactos propia no figura en el selector de destinatarios de Outlook clásico. ¿Qué opción comprobarías si está disponible?</legend>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-011" value="0"> A. Propiedades de la carpeta y mostrarla como libreta de direcciones de correo</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-011" value="1"> B. Activar la periodicidad de los contactos</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-011" value="2"> C. Poner todos los contactos en Bandeja de salida</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-011" value="3"> D. Cambiar el protocolo SMTP a POP3</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>La pestaña Libreta de direcciones de Outlook permite exponer esa carpeta.</li><li>Periodicidad se aplica al calendario.</li><li>Contactos y mensajes son tipos de elemento distintos.</li><li>No es una configuración de transporte.</li></ol><p>¡Foco Examen!: Carpeta contactos y libreta visible no son idénticas.</p><a href="https://support.microsoft.com/en-us/outlook/create-an-address-book-in-classic-outlook">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T23-OUT-012" data-key="1"><legend>12. Organizas una reunión semanal cada lunes y quieres un aviso 15 minutos antes de cada sesión. ¿Qué configuración distingue ambos propósitos?</legend>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-012" value="0"> A. Recordatorio semanal y categoría de 15 minutos</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-012" value="1"> B. Periodicidad semanal y recordatorio de 15 minutos</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-012" value="2"> C. Una cita única de 15 minutos sin aviso</label>
+<label><input type="radio" name="JCCM-AUX-T23-OUT-012" value="3"> D. Enviar un correo cada lunes sin incluir calendario</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Categoría no programa alertas previas.</li><li>La periodicidad repite el evento y el recordatorio avisa antes.</li><li>No repite ni avisa.</li><li>No configura una serie en calendario.</li></ol><p>¡Foco Examen!: Repetición del evento no es antelación del aviso.</p><a href="https://support.microsoft.com/en-us/outlook/get-started-with-the-outlook-calendar">Fuente de consulta</a></details></fieldset>
+</section><div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" tabindex="-1"></p>
+<h2 id="caso">Supuesto de repaso: 15 minutos</h2><p>En una unidad administrativa ficticia se trabaja con Outlook clásico 2019. Hay correo pendiente de envío tras desconectar el cliente, una carpeta de contactos de proveedores no visible como libreta, una regla de avisos de expedientes con excepciones y una reunión mensual que debe cambiar de hora. Resuelve cuatro actuaciones sin modificar un buzón real.</p>
+<ol><li>Localiza los pendientes de envío, comprueba el estado del cliente y explica cómo iniciar envío y recepción.</li><li>Explica cómo aplicar la regla también al correo previo, respetando sus excepciones, y qué pasa si reproduce un sonido.</li><li>Explica cómo mostrar la carpeta de contactos en la libreta de correo.</li><li>Configura conceptualmente la repetición mensual y el aviso; ¿cómo comunicas un cambio de hora a los asistentes?</li></ol><p>Cuatro decisiones, un punto por respuesta razonada. No es puntuación oficial.</p>
+<details><summary>1. Envío</summary><p>Bandeja de salida; comprobar modo Trabajar sin conexión y red; reactivar conexión y F9 para grupos incluidos. Verificar que se envía, sin afirmar recepción del destinatario. Punto si distingues estado y operación.</p></details>
+<details><summary>2. Reglas</summary><p>Archivo → Administrar reglas y alertas → Ejecutar reglas ahora; elegir regla y carpeta, conservar condiciones y excepciones. El sonido necesita Outlook cliente activo. Punto si explicas ambas cuestiones.</p></details>
+<details><summary>3. Libreta</summary><p>Personas/Contactos, propiedades de la carpeta, pestaña Libreta de direcciones de Outlook, activar mostrar como libreta de correo cuando esté disponible. No cambiar el protocolo. Punto si distingues carpeta y libreta.</p></details>
+<details><summary>4. Calendario</summary><p>Periodicidad mensual y recordatorio con antelación deseada; abrir la serie o una aparición según alcance del cambio, ajustar hora y enviar actualización a asistentes. Punto si distingues periodicidad, recordatorio y actualización.</p></details>
+</main><script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>
