@@ -467,7 +467,9 @@
             "content/jccm-2026/proteccion-datos-publicos-auxiliar.html",
             "content/jccm-2026/word2019-composicion-auxiliar.html",
             "content/jccm-2026/word2019-entorno-auxiliar.html",
-            "content/jccm-2026/excel2019-entorno-auxiliar.html"
+            "content/jccm-2026/excel2019-entorno-auxiliar.html",
+            "content/jccm-2026/region-auxiliar-ampliacion.html",
+            "content/jccm-2026/informatica-basica-auxiliar.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -574,7 +576,8 @@
             "27/12/2026 · Integrados los M01 de Informática y Administrativo C1 de DOT #8116479944. Motor único, 109 preguntas por modelo, 190 minutos, reservas y corrección al entregar. 70 fuentes y dependencias idénticas en main y site, 218 posiciones verificadas y 3387 combinaciones de puntuación. QA de DOT local. Pendiente comprobar Pages.",
             "27/12/2026 · Auxiliar C2 M01 integrado con 50 preguntas de organización, 50 de ofimática y 5 reservas. 24 temas, 140 minutos y corrección conjunta sobre 75. Prueba local en DOM simulado de los tres M01 con carga, entrega y reinicio. Verificadas 5151 combinaciones de puntuación C2 y sustitución de dos anuladas.",
             "27/12/2026 · Auxiliar C2 T8, #8117052553. Planificación, plantilla, oferta, registro y RPT. Programa corregido 09/12, TREBEP arts. 69–71 y 74, Ley 4/2011 arts. 16–20 y 23, cita 19.1 cotejada literalmente. Guía, ficha, 12 preguntas con 48 opciones explicadas, trampas y referencias, supuesto de 15 minutos con rúbrica, enlace a seis casos previos. PASS validador de programas, visor completo y filtrado en tres itinerarios, seis recorridos y 91 combinaciones de corrección y reinicio en DOM simulado. Sin acreditar el tema completo.",
-            "27/12/2026 · Auxiliar C2 T7, T17, T18 y T21. Reserva #8122684896. Originales de Dot #8118809802 con ajuste #8118821737, #8122162627, #8119844338 y #8120896968 cotejados con programa corregido 09/12, BOE, AEPD y Microsoft. Precisado art. 77.3 LOPDGDD y fuente Mayús+F9. Cuatro fichas, 48 preguntas con 192 razones y cuatro supuestos. PASS claves y correspondencia tras permuta T7, anclas, visor 24/36/37 y filtros, cálculos, 364 combinaciones en DOM simulado. Visor 97 epígrafes sin acreditar cobertura. QA publicada de los tres M01 por Dot #8117569335, sin cambios en sus fuentes."
+            "27/12/2026 · Auxiliar C2 T7, T17, T18 y T21. Reserva #8122684896. Originales de Dot #8118809802 con ajuste #8118821737, #8122162627, #8119844338 y #8120896968 cotejados con programa corregido 09/12, BOE, AEPD y Microsoft. Precisado art. 77.3 LOPDGDD y fuente Mayús+F9. Cuatro fichas, 48 preguntas con 192 razones y cuatro supuestos. PASS claves y correspondencia tras permuta T7, anclas, visor 24/36/37 y filtros, cálculos, 364 combinaciones en DOM simulado. Visor 97 epígrafes sin acreditar cobertura. QA publicada de los tres M01 por Dot #8117569335, sin cambios en sus fuentes.",
+            "27/12/2026 · Auxiliar C2 T11 y T13 ampliados con 24 preguntas, 96 explicaciones y dos supuestos. Etiquetas accesibles diferenciadas para los dos avisos de T8. Índice y visor conservan los casos anteriores. DOT confirmó entrega y reinicio de los tres M01 en Pages y comprobó T7/8/17/18/21 (#8123444830)."
           ],
           "remainingSubsteps": [
             "T03: comprobar los textos nuevos tras publicación y terminar el cotejo exhaustivo de los apartados del programa (79 preguntas existentes, no 60). No repetir la prueba funcional si la lógica no cambia.",
@@ -588,7 +591,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Verificar T7, T8, T17, T18 y T21 en Pages tras publicación agrupada, índice y visor, teclado y móvil. Contrastar T18 P5–7 y 11 en Word 2019, Excel 2019 en escritorio y enlaces institucionales del RAT autonómico. Continuar cotejo de incisos sin duplicar M01. La Puebla prioritaria ante acto o defecto. Casarrubios histórico.",
+          "nextAction": "Revisar incisos pendientes y contrastar T18 P5–7 y 11 en Word 2019, Excel 2019 en escritorio y enlaces institucionales del RAT autonómico. Preservar fuentes de M01. La Puebla prioritaria ante acto o defecto. Casarrubios histórico.",
           "priority": "ALTA"
         },
         {
@@ -11963,6 +11966,23 @@
         "content/jccm-2026/programas.html"
       ],
       "limit": "Sin homologar ni acreditar cobertura íntegra."
+    },
+    {
+      "id": "LOG-20261227-JCCM-AUX-T11-T13",
+      "at": "2026-12-27",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "27/12/2026 · Auxiliar C2 T11 y T13 ampliados con 24 preguntas, 96 explicaciones y dos supuestos. Etiquetas accesibles diferenciadas para los dos avisos de T8. Índice y visor conservan los casos anteriores. DOT confirmó entrega y reinicio de los tres M01 en Pages y comprobó T7/8/17/18/21 (#8123444830).",
+      "evidence": [
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/auxiliar-c2-planificacion-personal.html",
+        "content/jccm-2026/region-auxiliar-ampliacion.html",
+        "content/jccm-2026/informatica-basica-auxiliar.html"
+      ],
+      "limit": "Sin homologar ni acreditar cobertura íntegra."
     }
   ],
   "decisions": [
@@ -12427,5 +12447,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-27T14:34:48.000Z"
+  "updatedAtUtc": "2026-12-27T18:03:36.000Z"
 }
