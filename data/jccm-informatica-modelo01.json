@@ -1,0 +1,1776 @@
+{
+  "schemaVersion": 1,
+  "id": "JCCM-INF-M01",
+  "estado": "CANDIDATO_SIMULACRO_CON_INTERFAZ",
+  "programa": "data/programa-jccm-informatica-c1-2025-2026.json",
+  "fuenteFormato": "https://docm.jccm.es/docm/verArchivoHtml.do?ruta=2026%2F12%2F14%2Fhtml%2F2026_8747.html&tipo=rutaDocm",
+  "minutos": 190,
+  "layout": {
+    "teoria": {
+      "ordinarias": 80,
+      "reservas": 5,
+      "maximo": 40
+    },
+    "casos": {
+      "cantidad": 2,
+      "ordinarias": 10,
+      "reservas": 2,
+      "maximo": 35
+    }
+  },
+  "nota": "Modelo de entrenamiento no oficial, distribución editorial propia; no acredita cobertura íntegra del programa. Cinco variantes de respuesta múltiple a partir de casos comunes. claveOrigen y ordenOpciones comprueban transformación. Corregir solo después de entregar. Fuentes canónicas, no volver a importar textos al banco.",
+  "fuentes": {
+    "content/jccm-2026/union-europea-comun.html": "7337bbd97441670f47be3380f02bc247b1cf8baf",
+    "content/toledo-especialista-tic-c1/tema-01/preguntas.json": "8d796449efbce30df962668ac9f5591ae0d4a147",
+    "content/jccm-2026/estatuto-organizacion-comun.html": "411d14a8ef0bd60c10593ffb63fd6209827f2c45",
+    "content/toledo-especialista-tic-c1/tema-04/preguntas.json": "12aee39939accb0a50826ab82b23b8a971edc098",
+    "content/diputacion-toledo/tema-08/preguntas.json": "3bd9704d58a6f2de6036acef92f08fbb7700a16d",
+    "content/diputacion-toledo/tema-16/preguntas.json": "d68a4dcdf6fd0700458df0af7c1ed6f9bcac49d6",
+    "content/la-puebla/tema-06/preguntas.json": "a5315b70e9e01cec292ff461c5be3f6ccf562256",
+    "content/toledo-especialista-tic-c1/tema-06/preguntas.json": "26de88e5b138744d58369633babd4fcdd33c1c0b",
+    "content/jccm-2026/presupuesto-comun.html": "680b92ba8748bd126937fbbd463ce7202ee1601c",
+    "content/toledo-especialista-tic-c1/tema-07/preguntas.json": "e1ce616e80d88284bf635b6dac2df2fda9c676db",
+    "content/jccm-2026/tema-06-preguntas.json": "aebbce9407dce850dbe77ef25e73e4546906a1a1",
+    "content/jccm-2026/participacion-informatica.html": "474691812dfe09a01c6e7d8a7663c1cdb96d8da6",
+    "content/toledo-especialista-tic-c1/tema-09/preguntas.json": "e068e6b4de42bd819ebd6569f90234babdeacdf0",
+    "content/toledo-especialista-tic-c1/tema-11/preguntas.json": "5decb64db5a75188d493c95401b0f4817eece945",
+    "content/jccm-2026/informatica-c1-fundamentos.html": "b6dcf4d2cdab2876ae03952f23f03b251d092f56",
+    "content/jccm-2026/informatica-c1-arquitectura.html": "467063023b3f00ce1255bebe845532ecd43b8aba",
+    "content/jccm-2026/informatica-c1-perifericos.html": "5b9ce7565c882416b44370f5ce4d05dd6cdc38f9",
+    "content/jccm-2026/informatica-c1-soporte-pc.html": "cc72ae92a394a82b92dde880c8b6cb28a29b6d03",
+    "content/jccm-2026/informatica-c1-organizacion-datos.html": "bddb8f6b9c2f55999c85631cd860c22214dcb284",
+    "content/jccm-2026/informatica-c1-sistemas-operativos.html": "b3e81db9b321fb8f51b41be42b31a294d6f6ad24",
+    "content/jccm-2026/informatica-c1-programacion.html": "7936dc3bc24d81e7a0cccef23b714cc756e30600",
+    "content/jccm-2026/informatica-c1-aplicaciones-web.html": "4bf6ced42e6c2b67102702a28f4f534ef847f9ae",
+    "content/jccm-2026/informatica-c1-aplicaciones-moviles.html": "8ba4e785dfc7d9395f4cc60e5ac12781014c7234",
+    "content/jccm-2026/informatica-c1-arquitectura-cloud.html": "d4797d0bea52ca8af488bdc388b0afc045224c79",
+    "content/jccm-2026/informatica-c1-lenguajes-spring.html": "4d55bab29ed635834d0d5adfea669a738f8ead96",
+    "content/jccm-2026/informatica-c1-accesibilidad.html": "ddd915b9c0d67225f70b0104ee7d2cbab07be7b5",
+    "content/jccm-2026/informatica-c1-desarrollo-agil.html": "fb88b3477b213bd8712318319a3c10f823ec6892",
+    "content/jccm-2026/informatica-c1-rest-pruebas.html": "2a73d961d4bb6f2cad0e38b77df912fa60e16171",
+    "content/jccm-2026/informatica-c1-diseno-datos.html": "d62009ba3c884c236a438c1a399213fd6d2bced6",
+    "content/jccm-2026/informatica-c1-administracion-bd.html": "375aa75f9f55e994528899b4e1c7ae875d48acea",
+    "content/jccm-2026/informatica-c1-sql.html": "662fd6389a003a70ce6fb7c82f92638524ab1cee",
+    "content/jccm-2026/informatica-c1-acceso-datos.html": "f2508eea9b964a3096e203a27f27f749370d2c5b",
+    "content/jccm-2026/informatica-c1-continuidad.html": "808a779d5fdcbdc9feba25e8d62e36f17bd29064",
+    "content/jccm-2026/informatica-c1-salvaguardia.html": "0bc850dfec06660a52fa67deba3a449c5b217c95",
+    "content/jccm-2026/informatica-c1-redes-lan.html": "59fe6118bac74efe7c96ef2c92436c31ebf5c265",
+    "content/jccm-2026/informatica-c1-comunicaciones.html": "1c082d99ceb421852d29c94fc91d16c444b52522",
+    "content/jccm-2026/informatica-c1-gestion-lan.html": "2c1fb0e5d5a7d983b6ffef51750e4ea573d663fe",
+    "content/jccm-2026/informatica-c1-seguridad-redes.html": "078f221444acbd1c5b0cabe2b9e1d162b492bf2e",
+    "content/jccm-2026/informatica-c1-osi-tcpip.html": "d536b862f456362d3b63d9926453c5f08ad95caf",
+    "content/jccm-2026/informatica-c1-internet-servicios.html": "6aff8a7d3fd3013eaf2cd2636f5a1d2d845690c3",
+    "content/jccm-2026/informatica-c1-normativa-seguridad.html": "7ef74a634697f590b4432e93a5a3e37bfa7faded",
+    "content/jccm-2026/informatica-c1-supuesto-01.html": "9ba5620412b05ea6ca293320994aaa7c00ed2b60",
+    "content/jccm-2026/informatica-c1-supuesto-02.html": "258f82b9699e0878f9c4feed02fb270d9f5cb47d"
+  },
+  "teoria": [
+    {
+      "tema": 7,
+      "origen": "content/jccm-2026/presupuesto-comun.html",
+      "id": "caso-4",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué debe haberse remitido a las Cortes antes del 1 de octubre del año anterior al ejercicio presupuestario?",
+      "opciones": [
+        "El proyecto de Ley de Presupuestos Generales y documentación del art. 41",
+        "La Cuenta General del propio ejercicio aún no iniciado",
+        "El presupuesto ya aprobado como ley por las Cortes",
+        "La liquidación de todos los gastos corrientes del ejercicio futuro"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a42",
+      "posicion": 1,
+      "ordenOpciones": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 27,
+      "origen": "content/jccm-2026/informatica-c1-sql.html",
+      "id": "JCCM-INF-S17-001",
+      "tipo": "fieldset",
+      "posicion": 2,
+      "ordenOpciones": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 25,
+      "origen": "content/jccm-2026/informatica-c1-diseno-datos.html",
+      "id": "JCCM-INF-S15-003",
+      "tipo": "fieldset",
+      "posicion": 3,
+      "ordenOpciones": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 18,
+      "origen": "content/jccm-2026/informatica-c1-aplicaciones-web.html",
+      "id": "JCCM-INF-S08-004",
+      "tipo": "fieldset",
+      "posicion": 4,
+      "ordenOpciones": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 20,
+      "origen": "content/jccm-2026/informatica-c1-arquitectura-cloud.html",
+      "id": "JCCM-INF-S10-001",
+      "tipo": "fieldset",
+      "posicion": 5,
+      "ordenOpciones": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 8,
+      "origen": "content/toledo-especialista-tic-c1/tema-07/preguntas.json",
+      "id": "TOL-TIC-T07-002",
+      "tipo": "json",
+      "posicion": 6,
+      "ordenOpciones": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 26,
+      "origen": "content/jccm-2026/informatica-c1-administracion-bd.html",
+      "id": "JCCM-INF-S16-004",
+      "tipo": "fieldset",
+      "posicion": 7,
+      "ordenOpciones": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 17,
+      "origen": "content/jccm-2026/informatica-c1-programacion.html",
+      "id": "JCCM-INF-S07-001",
+      "tipo": "fieldset",
+      "posicion": 8,
+      "ordenOpciones": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 24,
+      "origen": "content/jccm-2026/informatica-c1-rest-pruebas.html",
+      "id": "JCCM-INF-S14-002",
+      "tipo": "fieldset",
+      "posicion": 9,
+      "ordenOpciones": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 29,
+      "origen": "content/jccm-2026/informatica-c1-continuidad.html",
+      "id": "JCCM-INF-S19-002",
+      "tipo": "fieldset",
+      "posicion": 10,
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 2,
+      "origen": "content/toledo-especialista-tic-c1/tema-01/preguntas.json",
+      "id": "TOL-TIC-T01-002",
+      "tipo": "json",
+      "posicion": 11,
+      "ordenOpciones": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 3,
+      "origen": "content/jccm-2026/estatuto-organizacion-comun.html",
+      "id": "t03-c1-4",
+      "tipo": "adaptacion",
+      "enunciado": "Un gabinete de una consejería recibe un expediente para resolver. ¿Qué permite su naturaleza según el artículo 30.1 de la Ley 11/2003?",
+      "opciones": [
+        "Dictar resoluciones si tienen poca cuantía",
+        "Ejercer potestad sancionadora por defecto",
+        "Asesorar sin asumir las atribuciones del órgano administrativo",
+        "Sustituir automáticamente a la dirección general"
+      ],
+      "correcta": 2,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-1974#a30",
+      "posicion": 12,
+      "ordenOpciones": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 1,
+      "origen": "content/jccm-2026/union-europea-comun.html",
+      "id": "ue-8",
+      "tipo": "articulo",
+      "posicion": 13,
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 1,
+      "origen": "content/jccm-2026/union-europea-comun.html",
+      "id": "ue-1",
+      "tipo": "articulo",
+      "posicion": 14,
+      "ordenOpciones": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 31,
+      "origen": "content/jccm-2026/informatica-c1-redes-lan.html",
+      "id": "JCCM-INF-S21-002",
+      "tipo": "fieldset",
+      "posicion": 15,
+      "ordenOpciones": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 4,
+      "origen": "content/toledo-especialista-tic-c1/tema-04/preguntas.json",
+      "id": "TOL-TIC-T04-011",
+      "tipo": "json",
+      "posicion": 16,
+      "ordenOpciones": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 11,
+      "origen": "content/jccm-2026/informatica-c1-fundamentos.html",
+      "id": "JCCM-INF-S01-003",
+      "tipo": "fieldset",
+      "posicion": 17,
+      "ordenOpciones": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 26,
+      "origen": "content/jccm-2026/informatica-c1-administracion-bd.html",
+      "id": "JCCM-INF-S16-002",
+      "tipo": "fieldset",
+      "posicion": 18,
+      "ordenOpciones": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 10,
+      "origen": "content/toledo-especialista-tic-c1/tema-09/preguntas.json",
+      "id": "TOL-TIC-T09-005",
+      "tipo": "json",
+      "posicion": 19,
+      "ordenOpciones": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 30,
+      "origen": "content/jccm-2026/informatica-c1-salvaguardia.html",
+      "id": "JCCM-INF-S20-001",
+      "tipo": "fieldset",
+      "posicion": 20,
+      "ordenOpciones": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 5,
+      "origen": "content/diputacion-toledo/tema-16/preguntas.json",
+      "id": "DIP-T16-004",
+      "tipo": "json",
+      "posicion": 21,
+      "ordenOpciones": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 25,
+      "origen": "content/jccm-2026/informatica-c1-diseno-datos.html",
+      "id": "JCCM-INF-S15-001",
+      "tipo": "fieldset",
+      "posicion": 22,
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 10,
+      "origen": "content/toledo-especialista-tic-c1/tema-09/preguntas.json",
+      "id": "TOL-TIC-T09-001",
+      "tipo": "json",
+      "posicion": 23,
+      "ordenOpciones": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 28,
+      "origen": "content/jccm-2026/informatica-c1-acceso-datos.html",
+      "id": "JCCM-INF-S18-003",
+      "tipo": "fieldset",
+      "posicion": 24,
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 10,
+      "origen": "content/toledo-especialista-tic-c1/tema-11/preguntas.json",
+      "id": "TOL-TIC-T11-003",
+      "tipo": "json",
+      "posicion": 25,
+      "ordenOpciones": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 18,
+      "origen": "content/jccm-2026/informatica-c1-aplicaciones-web.html",
+      "id": "JCCM-INF-S08-001",
+      "tipo": "fieldset",
+      "posicion": 26,
+      "ordenOpciones": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 15,
+      "origen": "content/jccm-2026/informatica-c1-organizacion-datos.html",
+      "id": "JCCM-INF-S05-002",
+      "tipo": "fieldset",
+      "posicion": 27,
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 34,
+      "origen": "content/jccm-2026/informatica-c1-seguridad-redes.html",
+      "id": "JCCM-INF-S24-003",
+      "tipo": "fieldset",
+      "posicion": 28,
+      "ordenOpciones": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 8,
+      "origen": "content/toledo-especialista-tic-c1/tema-07/preguntas.json",
+      "id": "TOL-TIC-T07-009",
+      "tipo": "json",
+      "posicion": 29,
+      "ordenOpciones": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 32,
+      "origen": "content/jccm-2026/informatica-c1-comunicaciones.html",
+      "id": "JCCM-INF-S22-001",
+      "tipo": "fieldset",
+      "posicion": 30,
+      "ordenOpciones": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 36,
+      "origen": "content/jccm-2026/informatica-c1-internet-servicios.html",
+      "id": "JCCM-INF-S26-002",
+      "tipo": "fieldset",
+      "posicion": 31,
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 16,
+      "origen": "content/jccm-2026/informatica-c1-sistemas-operativos.html",
+      "id": "JCCM-INF-S06-002",
+      "tipo": "fieldset",
+      "posicion": 32,
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 2,
+      "origen": "content/toledo-especialista-tic-c1/tema-01/preguntas.json",
+      "id": "TOL-TIC-T01-011",
+      "tipo": "json",
+      "posicion": 33,
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 16,
+      "origen": "content/jccm-2026/informatica-c1-sistemas-operativos.html",
+      "id": "JCCM-INF-S06-004",
+      "tipo": "fieldset",
+      "posicion": 34,
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 23,
+      "origen": "content/jccm-2026/informatica-c1-desarrollo-agil.html",
+      "id": "JCCM-INF-S13-001",
+      "tipo": "fieldset",
+      "posicion": 35,
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 22,
+      "origen": "content/jccm-2026/informatica-c1-accesibilidad.html",
+      "id": "JCCM-INF-S12-002",
+      "tipo": "fieldset",
+      "posicion": 36,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 6,
+      "origen": "content/la-puebla/tema-06/preguntas.json",
+      "id": "LP-T06-001",
+      "tipo": "json",
+      "posicion": 37,
+      "ordenOpciones": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 27,
+      "origen": "content/jccm-2026/informatica-c1-sql.html",
+      "id": "JCCM-INF-S17-002",
+      "tipo": "fieldset",
+      "posicion": 38,
+      "ordenOpciones": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 9,
+      "origen": "content/jccm-2026/tema-06-preguntas.json",
+      "id": "JCCM-C2-T06-01",
+      "tipo": "json",
+      "posicion": 39,
+      "ordenOpciones": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 21,
+      "origen": "content/jccm-2026/informatica-c1-lenguajes-spring.html",
+      "id": "JCCM-INF-S11-001",
+      "tipo": "fieldset",
+      "posicion": 40,
+      "ordenOpciones": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 37,
+      "origen": "content/jccm-2026/informatica-c1-normativa-seguridad.html",
+      "id": "JCCM-INF-S27-001",
+      "tipo": "fieldset",
+      "posicion": 41,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 19,
+      "origen": "content/jccm-2026/informatica-c1-aplicaciones-moviles.html",
+      "id": "JCCM-INF-S09-003",
+      "tipo": "fieldset",
+      "posicion": 42,
+      "ordenOpciones": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 28,
+      "origen": "content/jccm-2026/informatica-c1-acceso-datos.html",
+      "id": "JCCM-INF-S18-001",
+      "tipo": "fieldset",
+      "posicion": 43,
+      "ordenOpciones": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 34,
+      "origen": "content/jccm-2026/informatica-c1-seguridad-redes.html",
+      "id": "JCCM-INF-S24-004",
+      "tipo": "fieldset",
+      "posicion": 44,
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 7,
+      "origen": "content/jccm-2026/presupuesto-comun.html",
+      "id": "caso-1",
+      "tipo": "adaptacion",
+      "enunciado": "Al inicio del ejercicio no se ha aprobado la Ley de Presupuestos de Castilla-La Mancha. ¿Qué régimen establece el artículo 43?",
+      "opciones": [
+        "Todos los créditos desaparecen de inmediato",
+        "Se aplica un anticipo único de tesorería en sustitución del presupuesto",
+        "Se prorrogan sin excepción todos los créditos definitivos anteriores",
+        "Se prorrogan automáticamente los presupuestos iniciales anteriores, con los límites del artículo"
+      ],
+      "correcta": 3,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a43",
+      "posicion": 45,
+      "ordenOpciones": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 35,
+      "origen": "content/jccm-2026/informatica-c1-osi-tcpip.html",
+      "id": "JCCM-INF-S25-004",
+      "tipo": "fieldset",
+      "posicion": 46,
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 20,
+      "origen": "content/jccm-2026/informatica-c1-arquitectura-cloud.html",
+      "id": "JCCM-INF-S10-004",
+      "tipo": "fieldset",
+      "posicion": 47,
+      "ordenOpciones": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 1,
+      "origen": "content/jccm-2026/union-europea-comun.html",
+      "id": "ue-5",
+      "tipo": "articulo",
+      "posicion": 48,
+      "ordenOpciones": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 29,
+      "origen": "content/jccm-2026/informatica-c1-continuidad.html",
+      "id": "JCCM-INF-S19-004",
+      "tipo": "fieldset",
+      "posicion": 49,
+      "ordenOpciones": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 9,
+      "origen": "content/jccm-2026/participacion-informatica.html",
+      "id": "caso-2",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué regla sobre ámbito de la Ley 8/2019 distingue la Junta y las entidades locales?",
+      "opciones": [
+        "Las entidades locales quedan sometidas siempre a todos los procedimientos autonómicos",
+        "Se aplica a la Administración autonómica y sus organismos autónomos; las entidades locales se rigen por la legislación local y pueden incorporar sus principios",
+        "Solo se aplica a entidades locales",
+        "Se aplica exclusivamente a organizaciones empresariales"
+      ],
+      "correcta": 1,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-1654#a2",
+      "posicion": 50,
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 32,
+      "origen": "content/jccm-2026/informatica-c1-comunicaciones.html",
+      "id": "JCCM-INF-S22-003",
+      "tipo": "fieldset",
+      "posicion": 51,
+      "ordenOpciones": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 3,
+      "origen": "content/jccm-2026/estatuto-organizacion-comun.html",
+      "id": "t03-c1-3",
+      "tipo": "adaptacion",
+      "enunciado": "Tras no conseguir mayoría absoluta en la primera votación de investidura, ¿qué ocurre con la misma candidatura?",
+      "opciones": [
+        "Nueva votación 24 horas después; mayoría absoluta",
+        "Nueva votación 48 horas después; mayoría simple",
+        "Disolución inmediata de las Cortes",
+        "Nueva votación siete días después; mayoría de tres quintos"
+      ],
+      "correcta": 1,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-20820#acatorce",
+      "posicion": 52,
+      "ordenOpciones": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 33,
+      "origen": "content/jccm-2026/informatica-c1-gestion-lan.html",
+      "id": "JCCM-INF-S23-003",
+      "tipo": "fieldset",
+      "posicion": 53,
+      "ordenOpciones": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 13,
+      "origen": "content/jccm-2026/informatica-c1-perifericos.html",
+      "id": "JCCM-INF-S03-003",
+      "tipo": "fieldset",
+      "posicion": 54,
+      "ordenOpciones": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 2,
+      "origen": "content/toledo-especialista-tic-c1/tema-01/preguntas.json",
+      "id": "TOL-TIC-T01-007",
+      "tipo": "json",
+      "posicion": 55,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 4,
+      "origen": "content/diputacion-toledo/tema-08/preguntas.json",
+      "id": "DIP-T08-007",
+      "tipo": "json",
+      "posicion": 56,
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 31,
+      "origen": "content/jccm-2026/informatica-c1-redes-lan.html",
+      "id": "JCCM-INF-S21-001",
+      "tipo": "fieldset",
+      "posicion": 57,
+      "ordenOpciones": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 36,
+      "origen": "content/jccm-2026/informatica-c1-internet-servicios.html",
+      "id": "JCCM-INF-S26-003",
+      "tipo": "fieldset",
+      "posicion": 58,
+      "ordenOpciones": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 30,
+      "origen": "content/jccm-2026/informatica-c1-salvaguardia.html",
+      "id": "JCCM-INF-S20-004",
+      "tipo": "fieldset",
+      "posicion": 59,
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 9,
+      "origen": "content/jccm-2026/tema-06-preguntas.json",
+      "id": "JCCM-C2-T06-14",
+      "tipo": "json",
+      "posicion": 60,
+      "ordenOpciones": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 11,
+      "origen": "content/jccm-2026/informatica-c1-fundamentos.html",
+      "id": "JCCM-INF-S01-001",
+      "tipo": "fieldset",
+      "posicion": 61,
+      "ordenOpciones": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 33,
+      "origen": "content/jccm-2026/informatica-c1-gestion-lan.html",
+      "id": "JCCM-INF-S23-001",
+      "tipo": "fieldset",
+      "posicion": 62,
+      "ordenOpciones": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 19,
+      "origen": "content/jccm-2026/informatica-c1-aplicaciones-moviles.html",
+      "id": "JCCM-INF-S09-001",
+      "tipo": "fieldset",
+      "posicion": 63,
+      "ordenOpciones": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 14,
+      "origen": "content/jccm-2026/informatica-c1-soporte-pc.html",
+      "id": "JCCM-INF-S04-004",
+      "tipo": "fieldset",
+      "posicion": 64,
+      "ordenOpciones": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 6,
+      "origen": "content/la-puebla/tema-06/preguntas.json",
+      "id": "LP-T06-010",
+      "tipo": "json",
+      "posicion": 65,
+      "ordenOpciones": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 22,
+      "origen": "content/jccm-2026/informatica-c1-accesibilidad.html",
+      "id": "JCCM-INF-S12-003",
+      "tipo": "fieldset",
+      "posicion": 66,
+      "ordenOpciones": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 12,
+      "origen": "content/jccm-2026/informatica-c1-arquitectura.html",
+      "id": "JCCM-INF-S02-003",
+      "tipo": "fieldset",
+      "posicion": 67,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 23,
+      "origen": "content/jccm-2026/informatica-c1-desarrollo-agil.html",
+      "id": "JCCM-INF-S13-002",
+      "tipo": "fieldset",
+      "posicion": 68,
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 17,
+      "origen": "content/jccm-2026/informatica-c1-programacion.html",
+      "id": "JCCM-INF-S07-004",
+      "tipo": "fieldset",
+      "posicion": 69,
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 13,
+      "origen": "content/jccm-2026/informatica-c1-perifericos.html",
+      "id": "JCCM-INF-S03-002",
+      "tipo": "fieldset",
+      "posicion": 70,
+      "ordenOpciones": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 5,
+      "origen": "content/diputacion-toledo/tema-16/preguntas.json",
+      "id": "DIP-T16-018",
+      "tipo": "json",
+      "posicion": 71,
+      "ordenOpciones": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 14,
+      "origen": "content/jccm-2026/informatica-c1-soporte-pc.html",
+      "id": "JCCM-INF-S04-003",
+      "tipo": "fieldset",
+      "posicion": 72,
+      "ordenOpciones": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 24,
+      "origen": "content/jccm-2026/informatica-c1-rest-pruebas.html",
+      "id": "JCCM-INF-S14-001",
+      "tipo": "fieldset",
+      "posicion": 73,
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 15,
+      "origen": "content/jccm-2026/informatica-c1-organizacion-datos.html",
+      "id": "JCCM-INF-S05-004",
+      "tipo": "fieldset",
+      "posicion": 74,
+      "ordenOpciones": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 12,
+      "origen": "content/jccm-2026/informatica-c1-arquitectura.html",
+      "id": "JCCM-INF-S02-002",
+      "tipo": "fieldset",
+      "posicion": 75,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 37,
+      "origen": "content/jccm-2026/informatica-c1-normativa-seguridad.html",
+      "id": "JCCM-INF-S27-003",
+      "tipo": "fieldset",
+      "posicion": 76,
+      "ordenOpciones": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 21,
+      "origen": "content/jccm-2026/informatica-c1-lenguajes-spring.html",
+      "id": "JCCM-INF-S11-003",
+      "tipo": "fieldset",
+      "posicion": 77,
+      "ordenOpciones": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 35,
+      "origen": "content/jccm-2026/informatica-c1-osi-tcpip.html",
+      "id": "JCCM-INF-S25-001",
+      "tipo": "fieldset",
+      "posicion": 78,
+      "ordenOpciones": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 4,
+      "origen": "content/toledo-especialista-tic-c1/tema-04/preguntas.json",
+      "id": "TOL-TIC-T04-004",
+      "tipo": "json",
+      "posicion": 79,
+      "ordenOpciones": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 6,
+      "origen": "content/toledo-especialista-tic-c1/tema-06/preguntas.json",
+      "id": "TOL-TIC-T06-003",
+      "tipo": "json",
+      "posicion": 80,
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 11,
+      "origen": "content/jccm-2026/informatica-c1-fundamentos.html",
+      "id": "JCCM-INF-S01-004",
+      "tipo": "fieldset",
+      "posicion": 81,
+      "ordenOpciones": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "claveOrigen": 1,
+      "reserva": true
+    },
+    {
+      "tema": 15,
+      "origen": "content/jccm-2026/informatica-c1-organizacion-datos.html",
+      "id": "JCCM-INF-S05-001",
+      "tipo": "fieldset",
+      "posicion": 82,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "claveOrigen": 2,
+      "reserva": true
+    },
+    {
+      "tema": 19,
+      "origen": "content/jccm-2026/informatica-c1-aplicaciones-moviles.html",
+      "id": "JCCM-INF-S09-002",
+      "tipo": "fieldset",
+      "posicion": 83,
+      "ordenOpciones": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "claveOrigen": 0,
+      "reserva": true
+    },
+    {
+      "tema": 32,
+      "origen": "content/jccm-2026/informatica-c1-comunicaciones.html",
+      "id": "JCCM-INF-S22-004",
+      "tipo": "fieldset",
+      "posicion": 84,
+      "ordenOpciones": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "claveOrigen": 1,
+      "reserva": true
+    },
+    {
+      "tema": 37,
+      "origen": "content/jccm-2026/informatica-c1-normativa-seguridad.html",
+      "id": "JCCM-INF-S27-011",
+      "tipo": "fieldset",
+      "posicion": 85,
+      "ordenOpciones": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "claveOrigen": 0,
+      "reserva": true
+    }
+  ],
+  "casos": [
+    {
+      "enunciado": {
+        "origen": "content/jccm-2026/informatica-c1-supuesto-01.html",
+        "id": "enunciado"
+      },
+      "temas": [
+        25,
+        26,
+        27
+      ],
+      "preguntas": [
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-01.html",
+          "id": "pregunta-1",
+          "tipo": "caso",
+          "posicion": 1,
+          "ordenOpciones": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "claveOrigen": 2,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-01.html",
+          "id": "pregunta-2",
+          "tipo": "caso",
+          "posicion": 2,
+          "ordenOpciones": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "claveOrigen": 0,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-01.html",
+          "id": "pregunta-3",
+          "tipo": "caso",
+          "posicion": 3,
+          "ordenOpciones": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "claveOrigen": 3,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-01.html",
+          "id": "pregunta-4",
+          "tipo": "caso",
+          "posicion": 4,
+          "ordenOpciones": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "claveOrigen": 1,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-01.html",
+          "id": "pregunta-5",
+          "tipo": "caso",
+          "posicion": 5,
+          "ordenOpciones": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "claveOrigen": 2,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-01.html",
+          "id": "pregunta-6",
+          "tipo": "caso",
+          "posicion": 6,
+          "ordenOpciones": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "claveOrigen": 0,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-01.html",
+          "id": "pregunta-7",
+          "tipo": "caso",
+          "posicion": 7,
+          "ordenOpciones": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "claveOrigen": 3,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-01.html",
+          "id": "pregunta-8",
+          "tipo": "caso",
+          "posicion": 8,
+          "ordenOpciones": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "claveOrigen": 1,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-01.html",
+          "id": "pregunta-9",
+          "tipo": "caso",
+          "posicion": 9,
+          "ordenOpciones": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "claveOrigen": 2,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-01.html",
+          "id": "pregunta-10",
+          "tipo": "caso",
+          "posicion": 10,
+          "ordenOpciones": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "claveOrigen": 0,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-01.html",
+          "id": "pregunta-11",
+          "tipo": "caso",
+          "posicion": 11,
+          "ordenOpciones": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "claveOrigen": 3,
+          "reserva": true
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-01.html",
+          "id": "pregunta-12",
+          "tipo": "caso",
+          "posicion": 12,
+          "ordenOpciones": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "claveOrigen": 1,
+          "reserva": true
+        }
+      ]
+    },
+    {
+      "enunciado": {
+        "origen": "content/jccm-2026/informatica-c1-supuesto-02.html",
+        "id": "enunciado"
+      },
+      "temas": [
+        18,
+        36
+      ],
+      "preguntas": [
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-02.html",
+          "id": "pregunta-1",
+          "tipo": "caso",
+          "posicion": 1,
+          "ordenOpciones": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "claveOrigen": 1,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-02.html",
+          "id": "pregunta-2",
+          "tipo": "caso",
+          "posicion": 2,
+          "ordenOpciones": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "claveOrigen": 3,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-02.html",
+          "id": "pregunta-3",
+          "tipo": "caso",
+          "posicion": 3,
+          "ordenOpciones": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "claveOrigen": 0,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-02.html",
+          "id": "pregunta-4",
+          "tipo": "caso",
+          "posicion": 4,
+          "ordenOpciones": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "claveOrigen": 2,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-02.html",
+          "id": "pregunta-5",
+          "tipo": "caso",
+          "posicion": 5,
+          "ordenOpciones": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "claveOrigen": 0,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-02.html",
+          "id": "pregunta-6",
+          "tipo": "caso",
+          "posicion": 6,
+          "ordenOpciones": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "claveOrigen": 3,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-02.html",
+          "id": "pregunta-7",
+          "tipo": "caso",
+          "posicion": 7,
+          "ordenOpciones": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "claveOrigen": 1,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-02.html",
+          "id": "pregunta-8",
+          "tipo": "caso",
+          "posicion": 8,
+          "ordenOpciones": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "claveOrigen": 2,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-02.html",
+          "id": "pregunta-9",
+          "tipo": "caso",
+          "posicion": 9,
+          "ordenOpciones": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "claveOrigen": 0,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-02.html",
+          "id": "pregunta-10",
+          "tipo": "caso",
+          "posicion": 10,
+          "ordenOpciones": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "claveOrigen": 3,
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-02.html",
+          "id": "pregunta-11",
+          "tipo": "caso",
+          "posicion": 11,
+          "ordenOpciones": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "claveOrigen": 1,
+          "reserva": true
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/informatica-c1-supuesto-02.html",
+          "id": "pregunta-12",
+          "tipo": "caso",
+          "posicion": 12,
+          "ordenOpciones": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "claveOrigen": 2,
+          "reserva": true
+        }
+      ]
+    }
+  ]
+}

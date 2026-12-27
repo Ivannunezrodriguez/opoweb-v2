@@ -455,7 +455,14 @@
             "content/jccm-2026/informatica-c1-seguridad-redes.html",
             "content/jccm-2026/informatica-c1-osi-tcpip.html",
             "content/jccm-2026/informatica-c1-internet-servicios.html",
-            "content/jccm-2026/informatica-c1-normativa-seguridad.html"
+            "content/jccm-2026/informatica-c1-normativa-seguridad.html",
+            "assets/jccm-simulacro-motor.mjs",
+            "content/jccm-2026/simulacro-informatica-c1.html",
+            "content/jccm-2026/simulacro-administrativo-c1.html",
+            "data/jccm-informatica-modelo01.json",
+            "data/jccm-administrativo-modelo01.json",
+            "content/jccm-2026/simulacro-auxiliar-c2.html",
+            "data/jccm-auxiliar-modelo01.json"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -558,7 +565,9 @@
             "26/12/2026 · JCCM Informática C1 T27 (específico 17). PDF p. 2 y TIC T22 003/004/012 más 005/008/009/011 como contraste. Oracle, SQL Server, MySQL y SQL estándar. Ficha, laboratorio WHERE/HAVING, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. SQLite contrastado con las 9 combinaciones, consultas de recuento y empates. Selector y 91 combinaciones en DOM simulado. T28 idéntico en main privado y site público f2508eea.",
             "26/12/2026 · JCCM Informática C1 T29 (específico 19). PDF p. 2, ENS anexo II y 18 preguntas TIC T17/19/20/30. Seguridad física y lógica, registro de incidencias, mantenimiento y contingencia. Ficha, laboratorio de disponibilidad, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. 12 escenarios contrastados con fracciones en Python. Selector, enlaces y 91 combinaciones de corrección y reinicio en DOM simulado.",
             "26/12/2026 · JCCM Informática C1 T30 (específico 20). PDF p. 2, ENS, eIDAS reformado y Ley 39/2015. TIC T20 007–009 y 011. Salvaguardia, soportes, defensa de red y firma. Ficha, laboratorio, 12 preguntas nuevas, 48 alternativas explicadas y supuesto de 20 minutos. 30 restauraciones con GNU tar 1.35 coinciden con simulador. Selector y 91 combinaciones en DOM simulado.",
-            "27/12/2026 · Informática C1 T31–37, #8111489041 y #8112840874. 7 originales verificados contra programa 43644cbc, IEEE, ITU, RFC, BOE y AEPD. Enlace oficial actualizado, 84 trampas, 336 razones, corregido T32 P12, 7 supuestos con rúbrica. PASS programas, selector, 637 combinaciones en DOM simulado."
+            "27/12/2026 · Informática C1 T31–37, #8111489041 y #8112840874. 7 originales verificados contra programa 43644cbc, IEEE, ITU, RFC, BOE y AEPD. Enlace oficial actualizado, 84 trampas, 336 razones, corregido T32 P12, 7 supuestos con rúbrica. PASS programas, selector, 637 combinaciones en DOM simulado.",
+            "27/12/2026 · Integrados los M01 de Informática y Administrativo C1 de DOT #8116479944. Motor único, 109 preguntas por modelo, 190 minutos, reservas y corrección al entregar. 70 fuentes y dependencias idénticas en main y site, 218 posiciones verificadas y 3387 combinaciones de puntuación. QA de DOT local. Pendiente comprobar Pages.",
+            "27/12/2026 · Auxiliar C2 M01 integrado con 50 preguntas de organización, 50 de ofimática y 5 reservas. 24 temas, 140 minutos y corrección conjunta sobre 75. Prueba local en DOM simulado de los tres M01 con carga, entrega y reinicio. Verificadas 5151 combinaciones de puntuación C2 y sustitución de dos anuladas."
           ],
           "remainingSubsteps": [
             "T03: comprobar los textos nuevos tras publicación y terminar el cotejo exhaustivo de los apartados del programa (79 preguntas existentes, no 60). No repetir la prueba funcional si la lógica no cambia.",
@@ -572,7 +581,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Verificar Pages T14, T16–27 y T29–37, paridad, teclado, tablas y reinicio en móvil y escritorio. Reutilizar QA de Dot. Revisar #8112419712 y simulacro sin pistas, incisos y tres itinerarios antes de acreditar. Prioridad La Puebla ante acto o defecto. Casarrubios histórico.",
+          "nextAction": "Verificar tras publicación agrupada los tres modelos M01 en Pages desde índice y visor (teclado, móvil/escritorio, carga, entrega, reinicio). Revisar incisos sin duplicar QA de DOT. Prioridad La Puebla ante acto o defecto. Casarrubios histórico.",
           "priority": "ALTA"
         },
         {
@@ -11911,6 +11920,42 @@
         "data/programa-jccm-informatica-c1-2025-2026.json"
       ],
       "limit": "Pendiente de publicación y prueba real en navegador. Sin cambio de cobertura acreditada."
+    },
+    {
+      "id": "LOG-20261227-JCCM-M01-C1",
+      "at": "2026-12-27",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "27/12/2026 · Integrados los M01 de Informática y Administrativo C1 de DOT #8116479944. Motor único, 109 preguntas por modelo, 190 minutos, reservas y corrección al entregar. 70 fuentes y dependencias idénticas en main y site, 218 posiciones verificadas y 3387 combinaciones de puntuación. QA de DOT local. Pendiente comprobar Pages.",
+      "evidence": [
+        "assets/jccm-simulacro-motor.mjs",
+        "content/jccm-2026/simulacro-informatica-c1.html",
+        "content/jccm-2026/simulacro-administrativo-c1.html",
+        "data/jccm-informatica-modelo01.json",
+        "data/jccm-administrativo-modelo01.json",
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Sin homologar simulacros ni cobertura íntegra."
+    },
+    {
+      "id": "LOG-20261227-JCCM-M01-C2",
+      "at": "2026-12-27",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "27/12/2026 · Auxiliar C2 M01 integrado con 50 preguntas de organización, 50 de ofimática y 5 reservas. 24 temas, 140 minutos y corrección conjunta sobre 75. Prueba local en DOM simulado de los tres M01 con carga, entrega y reinicio. Verificadas 5151 combinaciones de puntuación C2 y sustitución de dos anuladas.",
+      "evidence": [
+        "assets/jccm-simulacro-motor.mjs",
+        "content/jccm-2026/simulacro-auxiliar-c2.html",
+        "data/jccm-auxiliar-modelo01.json",
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html"
+      ],
+      "limit": "Sin homologar ni acreditar cobertura íntegra."
     }
   ],
   "decisions": [
@@ -12375,5 +12420,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-27T05:31:20.000Z"
+  "updatedAtUtc": "2026-12-27T09:24:25.000Z"
 }

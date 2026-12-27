@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JCCM Administrativo C1 · Simulacro M01</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(920px,calc(100% - 1.5rem));margin:1rem auto 3rem}
+[hidden]{display:none!important}.exam-status{position:sticky;top:0;z-index:5;background:#fff;color:#17233a;border:2px solid #334155;border-radius:.5rem;padding:.65rem;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.exam-status p{margin:0}.exam-status select{max-width:100%;min-width:0;min-height:44px;font:inherit}.exam-jump{display:flex;flex-wrap:wrap;gap:.3rem;align-items:center;max-width:100%}.exam-status [role=timer]{font-variant-numeric:tabular-nums;font-weight:bold}
+.exam-nav{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}.exam-nav a,.exam-btn{background:#18345c;color:#fff;border:2px solid #18345c;border-radius:.35rem;padding:.65rem;text-decoration:none;min-height:44px;cursor:pointer;font:inherit}
+.exam-btn:disabled{background:#e2e8f0;color:#475569;border-color:#94a3b8;cursor:default}
+.exam-question{min-width:0;margin:1.2rem 0;padding:1rem;border:1px solid #64748b;border-radius:.5rem;scroll-margin-top:12rem;overflow-wrap:anywhere}
+.exam-question legend{font-weight:600;max-width:100%;padding:.3rem}
+.exam-option{display:flex;align-items:flex-start;gap:.65rem;padding:.65rem;border:1px solid #94a3b8;margin:.4rem 0;border-radius:.35rem;cursor:pointer;min-height:44px}
+.exam-option input{flex:none;margin:.3rem 0 0}.exam-option:has(input:checked){border:2px solid #18345c;background:#e6f0ff;color:#17233a}
+.exam-review{border-left:4px solid #334155;background:#f1f5f9;color:#17233a;padding:.7rem;margin-top:.7rem;overflow-wrap:anywhere}.exam-review summary{cursor:pointer;min-height:44px;padding:.5rem}
+.exam-review pre{white-space:pre-wrap;overflow-wrap:anywhere}.exam-score{font-weight:bold}.exam-section{scroll-margin-top:12rem}
+:focus-visible{outline:3px solid #b45309;outline-offset:3px}.exam-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}
+</style></head>
+<body><main id="contenido"><nav class="site-nav" aria-label="Navegación principal"><a href="index.html">Portada JCCM</a></nav>
+<h1>Simulacro Administrativo C1 · Modelo 01</h1>
+<p>Entrenamiento original con preguntas reutilizadas de los materiales de OpoWeb. No es un examen oficial ni acredita cobertura completa.</p>
+<section class="card" aria-labelledby="format-title"><h2 id="format-title">Formato y condiciones</h2>
+<p>190 minutos en total. 80 preguntas teóricas + 5 de reserva; dos supuestos de 10 preguntas + 2 reservas cada uno. Puedes recorrer los tres bloques libremente. Cada error resta un cuarto de un acierto. Los blancos no penalizan. Las reservas no puntúan si no hay anulaciones.</p>
+<p>La corrección se muestra únicamente tras entregar o agotarse el tiempo. Este entrenamiento no almacena ni envía tus respuestas; al recargar o salir se pierde el intento.</p>
+<a href="https://docm.jccm.es/docm/verArchivoHtml.do?ruta=2026%2F12%2F14%2Fhtml%2F2026_8747.html&amp;tipo=rutaDocm">Convocatoria oficial (DOCM)</a>
+<p id="load-status" role="status">Comprobando fuentes del modelo…</p>
+<button class="exam-btn" id="start" type="button" disabled>Empezar los 190 minutos</button>
+</section>
+<section id="exam" hidden aria-label="Cuestionario">
+<div class="exam-status"><p id="timer" role="timer" aria-label="Tiempo restante">03:10:00</p><p id="progress"></p><button class="exam-btn" id="submit" type="button">Entregar</button><div class="exam-jump"><label for="jump">Ir a pregunta</label><select id="jump"><option value="">Seleccionar pregunta</option></select></div></div>
+<nav class="exam-nav" aria-label="Bloques"><a href="#theory">Teoría</a><a href="#case1">Supuesto 1</a><a href="#case2">Supuesto 2</a><a href="#end">Final</a></nav>
+<div id="questions"></div><div id="end" class="exam-actions"><button class="exam-btn" id="submit-end" type="button">Entregar simulacro</button><a href="#theory">Volver a teoría</a></div>
+</section>
+<section id="result" class="card" tabindex="-1" hidden aria-labelledby="result-title"><h2 id="result-title">Resultado del entrenamiento</h2><div id="scores"></div><button class="exam-btn" id="restart" type="button">Preparar otro intento</button><p><a href="#theory">Revisar todas las correcciones</a></p></section>
+</main><script type="module" src="../../assets/jccm-simulacro-motor.mjs"></script></body></html>
