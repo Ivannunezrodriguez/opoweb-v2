@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excel 2019: entorno y opciones · T21 Auxiliar C2 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main id="contenido"><nav aria-label="Estudio"><a href="index.html#jccm-auxiliar">JCCM · Auxiliar C2</a><a href="programas.html">Visor de programas</a><a href="office2019-configuracion-auxiliar.html#excel-opciones">Dos casos previos</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Auxiliar C2 · Tema 21 · <strong>27/12/2026</strong></p><h1>Excel 2019: entorno, configuración y menús</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf">Programa oficial corregido</a> · Personalización del entorno de trabajo en Excel 2019. Opciones de configuración. Los menús de Excel 2019 y sus funciones. Nos limitamos al escritorio Windows de esa versión. Los nombres traducidos pueden variar ligeramente. Complementa los <a href="office2019-configuracion-auxiliar.html#excel-opciones">dos casos previos</a> (inmovilizar paneles y cálculo manual/F9), sin repetirlos; para datos, impresión y vínculos, consulta <a href="excel2019-administrativo.html">la guía común de Excel</a>. La personalización general de cinta y acceso rápido se explica también en <a href="office2019-configuracion-auxiliar.html#word-opciones">T18 Word</a>; las opciones específicas de Excel son el foco aquí.</p>
+<h2 id="menus">1. Reconocer menús y cinta de opciones</h2>
+<p>La cinta organiza comandos en pestañas y grupos; Archivo abre Backstage, donde se crean, abren, guardan, imprimen y protegen archivos y se accede a opciones. Los nombres de pestañas y grupos pueden variar con el idioma, los complementos y el tamaño de ventana. Una pestaña contextual aparece al seleccionar un objeto, por ejemplo una tabla o gráfico. Puedes añadir comandos a grupos personalizados, contraer la cinta o gestionar la barra de acceso rápido sin cambiar los valores de la hoja.</p>
+<div class="table-wrap" role="region" aria-label="Mapa de menús de Excel 2019" tabindex="0"><table><thead><tr><th scope="col">Pestaña</th><th scope="col">Ejemplos de funciones</th><th scope="col">Distinción de examen</th></tr></thead><tbody>
+<tr><th scope="row">Archivo</th><td>Información, abrir, guardar, opciones, imprimir.</td><td>Gestiona archivo y preferencias; no es la pestaña de edición de celdas.</td></tr>
+<tr><th scope="row">Inicio</th><td>Portapapeles, fuente, alineación, número, estilos, celdas, edición.</td><td>Formato de número altera presentación; no es validación.</td></tr>
+<tr><th scope="row">Insertar</th><td>Tabla, tabla dinámica, imágenes, gráficos, vínculos.</td><td>Crear gráfico no es definir una fórmula.</td></tr>
+<tr><th scope="row">Diseño de página</th><td>Márgenes, orientación, escala, área de impresión, líneas de cuadrícula de impresión.</td><td>Escala de impresión no equivale al zoom de pantalla.</td></tr>
+<tr><th scope="row">Fórmulas</th><td>Biblioteca de funciones, nombres definidos, auditoría, opciones de cálculo.</td><td>Mostrar fórmulas no recalcula ni convierte resultados en texto.</td></tr>
+<tr><th scope="row">Datos</th><td>Importar, ordenar, filtrar, validación, análisis de hipótesis.</td><td>Validación restringe entrada directa; formato solo modifica aspecto.</td></tr>
+<tr><th scope="row">Revisar</th><td>Ortografía, anotaciones, protección de hoja y estructura del libro.</td><td>Proteger hoja o estructura no equivale a cifrar archivo.</td></tr>
+<tr><th scope="row">Vista</th><td>Normal, diseño de página, saltos de página, mostrar, zoom, ventana e inmovilizar.</td><td>Ocultar líneas en pantalla no decide su impresión.</td></tr>
+<tr><th scope="row">Contextuales</th><td>Diseño de tabla, herramientas de gráfico y tabla dinámica según objeto.</td><td>Solo aparecen al seleccionar el objeto correspondiente.</td></tr>
+<tr><th scope="row">Programador</th><td>VBA, controles y macros si se habilita la pestaña.</td><td>Mostrar comandos no habilita automáticamente macros no confiables.</td></tr>
+</tbody></table></div><p><a href="https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel">Microsoft: comandos y navegación por la cinta en Excel</a> · <a href="https://support.microsoft.com/en-us/excel/protection-and-security-in-excel">niveles de protección</a>.</p>
+<h2 id="opciones">2. Archivo → Opciones: ámbitos y categorías</h2>
+<div class="table-wrap" role="region" aria-label="Opciones de Excel 2019" tabindex="0"><table><thead><tr><th scope="col">Categoría</th><th scope="col">Ejemplos</th><th scope="col">Qué no hace</th></tr></thead><tbody>
+<tr><th scope="row">General</th><td>Preferencias del entorno, fuente y número de hojas para libros nuevos.</td><td>No añade hojas a todos los libros existentes.</td></tr>
+<tr><th scope="row">Fórmulas</th><td>Cálculo, referencias F1C1/R1C1, comprobación de errores.</td><td>No es un formato de número.</td></tr>
+<tr><th scope="row">Revisión</th><td>Ortografía, diccionarios, Autocorrección.</td><td>No valida valores de una columna.</td></tr>
+<tr><th scope="row">Guardar</th><td>Formato predeterminado, ubicación y recuperación periódica.</td><td>No garantiza recuperar cada último cambio.</td></tr>
+<tr><th scope="row">Idioma</th><td>Visualización y corrección de Office.</td><td>No cambia por sí solo todos los separadores numéricos de Windows.</td></tr>
+<tr><th scope="row">Avanzadas</th><td>Dirección tras Intro, controlador de relleno, separadores, presentación por libro/hoja.</td><td>Desactivar arrastre no elimina datos existentes.</td></tr>
+<tr><th scope="row">Personalizar cinta / acceso rápido</th><td>Pestañas, grupos y comandos frecuentes.</td><td>No altera por sí mismo fórmulas ni datos.</td></tr>
+<tr><th scope="row">Complementos / Centro de confianza</th><td>Administración de extensiones y seguridad.</td><td>No se debe rebajar protección para practicar.</td></tr>
+</tbody></table></div>
+<p><a href="https://support.microsoft.com/en-us/office/foundations-experiences/office-options-the-general-tab">General</a> · <a href="https://support.microsoft.com/en-us/excel/change-formula-recalculation-iteration-or-precision-in-excel">Fórmulas</a> · <a href="https://support.microsoft.com/en-us/excel/advanced-options">Avanzadas</a> · <a href="https://support.microsoft.com/en-us/office/collab-files/recover-an-earlier-version-of-an-office-file">recuperar libros</a>.</p>
+<h2 id="distinciones">3. Distinguir ajustes que suelen confundirse</h2>
+<p><strong>Cálculo y fórmulas.</strong> Fórmulas → Cálculo permite elegir el modo automático, automático excepto tablas de datos de análisis de hipótesis o manual. Las tablas de datos aquí no son las tablas de Insertar. En escritorio el modo afecta a los libros abiertos. Mayús+F9 recalcula las fórmulas modificadas y dependientes de la hoja activa; F9 abarca hojas de todos los libros abiertos. Calcular hoja y Calcular ahora son los comandos correspondientes en Fórmulas. Ejecuta el atajo fuera de la edición de una celda. Mostrar fórmulas cambia si se ven expresiones o resultados, sin convertirlas en texto ni recalcularlas; el comando está en Fórmulas → Auditoría de fórmulas. Evita cambiar la precisión según lo mostrado: ese ajuste puede cambiar permanentemente los valores almacenados.</p>
+<p><strong>Referencias.</strong> A1 identifica columnas por letras y filas por números. F1C1 (R1C1 en inglés), activable en Archivo → Opciones → Fórmulas, usa números de fila y columna. La celda B3 se identifica como F3C2 o R3C2. Cambia la notación de referencias, no el contenido numérico ni la ubicación de las celdas.</p>
+<p><strong>Edición.</strong> Avanzadas → Opciones de edición permite decidir hacia qué celda se mueve la selección tras Intro y activar/desactivar el controlador de relleno y arrastre. El cambio no altera las fórmulas ya grabadas. Si se desactiva el controlador, es posible usar Inicio → Rellenar, según el trabajo. Excel sigue normalmente la configuración regional del sistema para separadores decimal y de miles; desmarcar Usar separadores del sistema permite especificarlos en Excel, sin cambiar el resto de Windows. Comprueba cuidadosamente números importados de otros entornos.</p>
+<p><strong>Validación y pegado.</strong> Datos → Validación de datos permite restringir entradas a intervalos o listas; el mensaje de error tipo Detener impide aceptar una entrada directa inválida. Otros tipos pueden permitir continuar. El pegado u otros métodos pueden eludir la validación; no es control de integridad absoluto. Inicio → Pegado especial → Valores copia resultados sin fórmulas ni formatos del origen; no cambia el cálculo del original si pegas en una copia.</p>
+<p><strong>Vista e impresión.</strong> La casilla de líneas de cuadrícula en Vista controla la pantalla. Diseño de página → Opciones de hoja → Líneas de cuadrícula → Imprimir controla su impresión, normalmente desactivada. No confundir con bordes aplicados explícitamente a celdas; el relleno de color también puede ocultar líneas. Zoom modifica la visualización; la escala de impresión se elige separadamente.</p>
+<p><strong>Protección y recuperación.</strong> Revisar → Proteger hoja aplica restricciones de edición según celdas bloqueadas y permisos seleccionados; Proteger libro restringe su estructura (añadir, quitar, mover, renombrar hojas). Ambas son distintas del cifrado del archivo para exigir contraseña al abrirlo. Autorrecuperación periódica no es garantía de conservar cada modificación ni equivale al Autoguardado continuo de Microsoft 365; guarda manualmente y conserva copias. No pruebes protecciones ni ajustes globales con datos reales.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> distingue presentación en pantalla, impresión, resultado calculado, dato almacenado y alcance de restricciones. Un mismo libro puede contener fórmulas y valores estáticos.</aside>
+<p>Fuentes Microsoft: <a href="https://support.microsoft.com/en-us/excel/change-formula-recalculation-iteration-or-precision-in-excel">recálculo y precisión</a> · <a href="https://support.microsoft.com/en-us/excel/get-started/overview-of-formulas-in-excel">referencias A1 y F1C1/R1C1</a> · <a href="https://support.microsoft.com/en-us/excel/change-the-character-used-to-separate-thousands-or-decimals">separadores</a> · <a href="https://support.microsoft.com/en-us/excel/fill-a-formula-down-into-adjacent-cells">relleno</a> · <a href="https://support.microsoft.com/en-gb/excel/show-and-print-formulas">mostrar fórmulas</a> · <a href="https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells">validación</a> · <a href="https://support.microsoft.com/en-us/excel/paste-options">pegado</a> · <a href="https://support.microsoft.com/en-us/excel/show-or-hide-gridlines-on-a-worksheet">cuadrícula en pantalla</a> · <a href="https://support.microsoft.com/en-gb/excel/print-gridlines-in-a-worksheet">cuadrícula al imprimir</a> · <a href="https://support.microsoft.com/en-gb/excel/zoom-in-or-out-of-a-document-presentation-or-worksheet">zoom</a> · <a href="https://support.microsoft.com/en-us/excel/protection-and-security-in-excel">protección</a> · <a href="https://support.microsoft.com/en-us/office/collab-files/what-is-autosave">Autoguardado</a>. Fuentes aplicables a escritorio; no damos por presentes funciones posteriores de Microsoft 365.</p>
+<h2 id="ficha">Ficha rápida: ocho claves</h2><ol>
+<li>General: valores predeterminados de libros nuevos; no reestructura los anteriores.</li>
+<li>Fórmulas: referencias y cálculo; Mayús+F9 hoja activa, F9 libros abiertos.</li>
+<li>Mostrar fórmulas no es sustituir fórmulas por valores.</li>
+<li>Avanzadas: dirección tras Intro, controlador de relleno y separadores.</li>
+<li>Validación: Datos; Detener impide entrada directa inválida, no garantiza pegados.</li>
+<li>Valores: resultado estático; no copia fórmula ni formato de origen.</li>
+<li>Vista controla apariencia en pantalla; Diseño de página, impresión.</li>
+<li>Hoja = edición; libro = estructura; cifrado = acceso al archivo.</li></ol>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales de repaso sin penalización en esta ficha. En la oposición, cada error descuenta un cuarto. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript><section id="preguntas" aria-label="Preguntas del tema 21">
+<fieldset id="JCCM-AUX-T21-ENT-001" data-key="1"><legend>1. Con Excel 2019 en escritorio, quieres recalcular las fórmulas modificadas y sus dependientes de la hoja activa, no de todos los libros. ¿Qué atajo usas fuera de la edición de una celda?</legend>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-001" value="0"> A. Ctrl + Alt + F9</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-001" value="1"> B. Mayús + F9</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-001" value="2"> C. Ctrl + Alt + Mayús + F9</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-001" value="3"> D. F9</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Recalcula todas las fórmulas de todos los libros abiertos.</li><li>Mayús+F9 limita el recálculo a la hoja activa.</li><li>Además comprueba dependencias y recalcula todo.</li><li>F9 abarca todos los libros abiertos.</li></ol><p>¡Foco Examen!: Hoja activa no equivale a todos los libros.</p><a href="https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel">Fuente Microsoft</a></details></fieldset>
+<fieldset id="JCCM-AUX-T21-ENT-002" data-key="3"><legend>2. En el libro quieres revisar las expresiones de todas las celdas con fórmula en lugar de sus resultados, sin sustituirlas. ¿Qué comando corresponde?</legend>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-002" value="0"> A. Fórmulas → Calcular ahora</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-002" value="1"> B. Inicio → Pegado especial → Valores</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-002" value="2"> C. Datos → Validación de datos</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-002" value="3"> D. Fórmulas → Mostrar fórmulas</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Recalcula, no alterna lo mostrado.</li><li>Crea datos estáticos al pegar; no muestra las expresiones.</li><li>Controla entradas permitidas.</li><li>Alterna la presentación de fórmulas y resultados.</li></ol><p>¡Foco Examen!: Visualizar no es modificar ni recalcular.</p><a href="https://support.microsoft.com/en-gb/excel/show-and-print-formulas">Fuente Microsoft</a></details></fieldset>
+<fieldset id="JCCM-AUX-T21-ENT-003" data-key="0"><legend>3. Has activado el estilo F1C1 (R1C1 en inglés) en Archivo → Opciones → Fórmulas. ¿Cómo identificas de forma absoluta la celda B3?</legend>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-003" value="0"> A. F3C2 (R3C2)</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-003" value="1"> B. F2C3 (R2C3)</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-003" value="2"> C. F3C1 (R3C1)</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-003" value="3"> D. F2C2 (R2C2)</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Fila 3, columna 2.</li><li>Invierte índices de fila y columna.</li><li>Se refiere a A3.</li><li>Se refiere a B2.</li></ol><p>¡Foco Examen!: Primero fila, después columna.</p><a href="https://support.microsoft.com/en-us/excel/get-started/overview-of-formulas-in-excel">Fuente Microsoft</a></details></fieldset>
+<fieldset id="JCCM-AUX-T21-ENT-004" data-key="2"><legend>4. En Excel quieres experimentar con otro separador decimal sin modificar la configuración regional de todo Windows. ¿Qué opción corresponde?</legend>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-004" value="0"> A. Aplicar formato Texto a todas las celdas</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-004" value="1"> B. Activar la precisión según se muestra</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-004" value="2"> C. Archivo → Opciones → Avanzadas; desmarcar Usar separadores del sistema y ajustar los separadores de Excel</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-004" value="3"> D. Cambiar el idioma de corrección de Office</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>El formato Texto no configura separadores de la aplicación.</li><li>Puede alterar valores almacenados y no resuelve el ajuste.</li><li>La opción permite separadores propios en Excel.</li><li>El idioma de revisión no es ese ajuste de edición.</li></ol><p>¡Foco Examen!: Separador de aplicación no es formato de celda.</p><a href="https://support.microsoft.com/en-us/excel/change-the-character-used-to-separate-thousands-or-decimals">Fuente Microsoft</a></details></fieldset>
+<fieldset id="JCCM-AUX-T21-ENT-005" data-key="3"><legend>5. Al introducir datos fila por fila deseas que Intro mueva la selección hacia la derecha. ¿Qué ajuste lo controla?</legend>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-005" value="0"> A. Inicio → Alineación a la derecha</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-005" value="1"> B. Datos → Ordenar de izquierda a derecha</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-005" value="2"> C. Vista → Inmovilizar paneles</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-005" value="3"> D. Archivo → Opciones → Avanzadas, dirección de movimiento tras Intro</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Alinear cambia cómo se muestra el contenido.</li><li>Ordenar reorganiza registros, no el cursor tras Intro.</li><li>Inmovilizar conserva áreas visibles, no controla Intro.</li><li>La dirección se define en las opciones de edición.</li></ol><p>¡Foco Examen!: Movimiento de selección no cambia datos.</p><a href="https://support.microsoft.com/en-us/excel/advanced-options">Fuente Microsoft</a></details></fieldset>
+<fieldset id="JCCM-AUX-T21-ENT-006" data-key="1"><legend>6. Se desactiva Habilitar controlador de relleno y arrastrar y colocar celdas. ¿Qué sucede con las fórmulas que ya estaban en la hoja?</legend>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-006" value="0"> A. Se convierten todas en resultados estáticos</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-006" value="1"> B. Permanecen; se desactiva ese método de arrastre y relleno</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-006" value="2"> C. Se borran las fórmulas copiadas con anterioridad</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-006" value="3"> D. Se activa automáticamente cálculo manual</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No equivale a pegar valores.</li><li>Es una preferencia de edición, no una operación de borrado.</li><li>No aplica retrospectivamente una eliminación.</li><li>Cálculo manual es otra opción.</li></ol><p>¡Foco Examen!: Desactivar herramienta no borra el trabajo realizado.</p><a href="https://support.microsoft.com/en-us/excel/fill-a-formula-down-into-adjacent-cells">Fuente Microsoft</a></details></fieldset>
+<fieldset id="JCCM-AUX-T21-ENT-007" data-key="1"><legend>7. Una celda de unidades debe aceptar solo números enteros entre 1 y 20. Quieres rechazar la escritura directa de 25. ¿Qué eliges?</legend>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-007" value="0"> A. Inicio → formato condicional para valores mayores que 20</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-007" value="1"> B. Datos → Validación de datos, Entero entre 1 y 20 y aviso Detener habilitado</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-007" value="2"> C. Datos → filtro menor o igual a 20</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-007" value="3"> D. Inicio → formato Número con cero decimales</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Resalta valores, no obliga a respetar el rango.</li><li>El criterio y alerta Detener impiden aceptar entrada directa inválida.</li><li>Filtra filas visibles; no impide entrada inválida.</li><li>Formatea, pero permite escribir 25.</li></ol><p>¡Foco Examen!: Validación no es un filtro ni formato; comprobar pegados aparte.</p><a href="https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells">Fuente Microsoft</a></details></fieldset>
+<fieldset id="JCCM-AUX-T21-ENT-008" data-key="0"><legend>8. En C2 tienes =A2*B2, con 4 y 12,5 en las celdas de origen. Quieres copiar únicamente el resultado a E2, sin formato ni vínculo con C2. ¿Qué usas?</legend>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-008" value="0"> A. Copiar C2 y pegar Valores en E2; queda el número 50</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-008" value="1"> B. Pegar únicamente formato en E2</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-008" value="2"> C. Pegar Fórmulas en E2</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-008" value="3"> D. Pegar vínculo en E2</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Copia el resultado numérico 50 sin fórmula.</li><li>No copia el valor calculado.</li><li>Conserva una expresión de cálculo, que incluso puede ajustar referencias.</li><li>Mantendría una dependencia con el origen.</li></ol><p>¡Foco Examen!: Pegar valores produce una copia estática.</p><a href="https://support.microsoft.com/en-us/excel/paste-options">Fuente Microsoft</a></details></fieldset>
+<fieldset id="JCCM-AUX-T21-ENT-009" data-key="2"><legend>9. Las celdas sin relleno se ven con cuadrícula en pantalla, pero no aparece en la vista previa de impresión. Quieres imprimirla sin crear bordes manuales. ¿Qué activas?</legend>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-009" value="0"> A. Vista → Líneas de cuadrícula, que ya estaba activada</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-009" value="1"> B. Inicio → Alineación centrada</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-009" value="2"> C. Diseño de página → Opciones de hoja → Líneas de cuadrícula → Imprimir</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-009" value="3"> D. Vista → Zoom 100 %</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>La casilla de visualización no controla impresión.</li><li>No afecta a las líneas.</li><li>La casilla Imprimir controla las líneas de la hoja en papel.</li><li>El zoom no decide qué se imprime.</li></ol><p>¡Foco Examen!: Pantalla e impresión usan controles separados.</p><a href="https://support.microsoft.com/en-gb/excel/print-gridlines-in-a-worksheet">Fuente Microsoft</a></details></fieldset>
+<fieldset id="JCCM-AUX-T21-ENT-010" data-key="3"><legend>10. Quieres impedir que un compañero renombre o añada hojas de un libro, sin confundirlo con cifrar el archivo. ¿Qué opción corresponde?</legend>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-010" value="0"> A. Vista → Inmovilizar paneles</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-010" value="1"> B. Archivo → cifrar con contraseña como única medida</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-010" value="2"> C. Revisar → Proteger hoja solamente</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-010" value="3"> D. Revisar → Proteger libro, estructura</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Solo afecta a la visualización al desplazarse.</li><li>Cifrar controla apertura; no sustituye restricciones de estructura una vez abierto.</li><li>Restringe acciones sobre celdas y contenidos de una hoja, no estructura del libro.</li><li>Protege la estructura del libro, incluida la gestión de hojas.</li></ol><p>¡Foco Examen!: Protección de estructura no impide por sí sola abrir el archivo.</p><a href="https://support.microsoft.com/en-us/excel/protection-and-security-in-excel">Fuente Microsoft</a></details></fieldset>
+<fieldset id="JCCM-AUX-T21-ENT-011" data-key="2"><legend>11. Quieres que los libros nuevos creados con el modelo predeterminado empiecen con tres hojas, sin agregar hojas a los existentes. ¿Dónde lo estableces?</legend>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-011" value="0"> A. Revisar → Proteger estructura</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-011" value="1"> B. Archivo → Opciones → Fórmulas, cálculo iterativo</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-011" value="2"> C. Archivo → Opciones → General, número de hojas de libros nuevos</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-011" value="3"> D. Inicio → Insertar hojas en el libro actual</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Restringe operaciones estructurales.</li><li>Controla repetición de recálculo, no número de hojas.</li><li>Es una preferencia de creación de libros nuevos.</li><li>Modifica el libro seleccionado, no el valor predeterminado.</li></ol><p>¡Foco Examen!: Distinguir ajuste de futuros libros y trabajo ya existente.</p><a href="https://support.microsoft.com/en-us/office/foundations-experiences/office-options-the-general-tab">Fuente Microsoft</a></details></fieldset>
+<fieldset id="JCCM-AUX-T21-ENT-012" data-key="0"><legend>12. Mientras revisas una hoja a 150 % de zoom quieres mantener la impresión a su escala previamente configurada. ¿Qué afirmación es correcta?</legend>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-012" value="0"> A. Cambiar el zoom de Vista no obliga a modificar la escala de impresión</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-012" value="1"> B. Un zoom del 150 % imprime necesariamente al 150 %</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-012" value="2"> C. Para conservar la escala es obligatorio proteger la hoja</label>
+<label><input type="radio" name="JCCM-AUX-T21-ENT-012" value="3"> D. La escala de impresión solo cambia si se guardan las fórmulas como valores</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Zoom controla el tamaño en pantalla; impresión tiene su configuración propia.</li><li>Confunde dos controles independientes.</li><li>Proteger hoja no ajusta escala.</li><li>El tipo de contenido no controla ese ajuste.</li></ol><p>¡Foco Examen!: Zoom de pantalla no es escala de papel.</p><a href="https://support.microsoft.com/en-gb/excel/zoom-in-or-out-of-a-document-presentation-or-worksheet">Fuente Microsoft</a></details></fieldset>
+</section><div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" tabindex="-1"></p>
+<h2 id="caso">Supuesto de repaso: 15 minutos</h2>
+<p>Trabaja con una copia ficticia de Excel 2019. Si no tienes el programa, responde en papel antes de abrir soluciones. OpoWeb no ejecuta Excel ni simula toda su interfaz. No uses datos reales ni cambies la seguridad del equipo.</p>
+<p>En hoja Material vas a anotar cuatro unidades de carpeta a 12,5 euros cada una y seis paquetes a 3,25 euros. Columnas A: Unidades; B: Precio; C: Importe. Fila 2: 4, 12,5, =A2*B2; fila 3: 6, 3,25, =A3*B3; C4: =SUMA(C2:C3). En otra hoja habrá un resumen independiente.</p>
+<ol><li>En A2:A3 se admiten enteros de 1 a 20; introduce 25 con el teclado para comprobar el aviso y cancela el intento.</li><li>Muestra todas las fórmulas y luego los resultados. Anota C2, C3 y C4.</li><li>Copia solo el resultado de C4 al resumen; cambia A2 a 5 y comprueba el importe nuevo con cálculo automático. No alteres el resumen estático.</li><li>Amplía la vista a 150 %, conserva la escala de impresión y revisa cómo imprimir las líneas de cuadrícula. Indica qué protección evitaría renombrar hojas.</li></ol>
+<p>Autoevaluación: un punto por cada decisión justificada. No es puntuación oficial.</p>
+<details><summary>1. Entrada válida</summary><p>Datos → Validación, entero entre 1 y 20, alerta Detener habilitada. La escritura directa 25 debe rechazarse. Comprueba por separado datos pegados o ya existentes. Punto si mantienes 4 y 6.</p></details>
+<details><summary>2. Fórmulas e importes</summary><p>Fórmulas → Mostrar fórmulas y volver al estado anterior. C2 = 50; C3 = 19,5; C4 = 69,5. Punto si no conviertes fórmulas en texto y calculas los tres resultados.</p></details>
+<details><summary>3. Copia estática</summary><p>Pegar Valores en el resumen da 69,5 sin fórmula. Al cambiar A2 a 5, C2 = 62,5 y C4 = 82; la copia estática sigue en 69,5. Punto si distingues resultado vivo y copia; con modo manual, recalcula antes de comparar.</p></details>
+<details><summary>4. Vista y estructura</summary><p>Vista → Zoom 150 %, escala de impresión independiente; Diseño de página → Opciones de hoja → Líneas de cuadrícula: Imprimir; comprueba vista previa. Revisar → Proteger libro, estructura, no cifrado de apertura. Punto si distingues tres ámbitos.</p></details>
+</main><script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

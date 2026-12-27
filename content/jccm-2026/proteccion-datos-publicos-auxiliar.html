@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ficheros públicos · T7 Auxiliar C2 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main id="contenido"><nav aria-label="Estudio"><a href="index.html#jccm-auxiliar">JCCM · Auxiliar C2</a><a href="programas.html">Visor de programas</a><a href="seguridad-datos-comun.html">Repaso común de seguridad y derechos</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Auxiliar C2 · Tema 7 · Refuerzo del inciso de ficheros de titularidad pública · <strong>27/12/2026</strong></p>
+<h1>Protección de datos en ficheros y tratamientos públicos</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf">Programa oficial corregido</a> · Conceptos básicos de Seguridad de la Información. La protección de datos: principios, derechos de los ciudadanos y ficheros de titularidad pública. Esta guía completa el inciso específico de C2. Para no duplicar materia, empieza por las <a href="seguridad-datos-comun.html">siete distinciones comunes</a> y, si necesitas ampliar seguridad, consulta el <a href="informatica-c1-normativa-seguridad.html#ens">repaso ENS</a>. No es una acreditación de todos los incisos ni un simulacro oficial.</p>
+<h2 id="vigencia">1. Del fichero inscrito a la actividad de tratamiento</h2>
+<p>En temarios antiguos, «fichero de titularidad pública» remitía al art. 20 de la LO 15/1999: la creación, modificación o supresión exigía una disposición general publicada en el diario oficial correspondiente. Es una respuesta histórica, no una obligación general vigente. La LO 3/2018 derogó esa ley (disposición derogatoria única, con las salvedades expresamente previstas) y el RGPD se aplica desde el 25/05/2018. La AEPD confirma que desde esa fecha ya no se exige inscribir ficheros en su registro. No confundir la desaparición de la inscripción con ausencia de obligaciones.</p>
+<p>El RGPD define fichero como conjunto estructurado de datos personales consultable mediante criterios determinados, aunque esté descentralizado o distribuido. Su régimen abarca tratamientos automatizados, total o parcialmente, y tratamientos manuales de datos incluidos o destinados a un fichero (arts. 2 y 4.6). No depende de que el soporte sea un papel, una base de datos o un servicio contratado.</p>
+<div class="table-wrap" role="region" aria-label="Régimen histórico y vigente" tabindex="0"><table><thead><tr><th scope="col">Figura</th><th scope="col">Regla</th><th scope="col">No confundir con</th></tr></thead><tbody>
+<tr><th scope="row">LO 15/1999 art. 20</th><td>Disposición general de creación, cambio o supresión, publicada en diario oficial.</td><td>Régimen histórico derogado, no regla general RGPD.</td></tr>
+<tr><th scope="row">RGPD art. 30</th><td>Registro de actividades de tratamiento (RAT), por escrito, incluido formato electrónico; disponible para autoridad de control.</td><td>Inscripción de cada fichero ante AEPD.</td></tr>
+<tr><th scope="row">LO 3/2018 art. 31.2</th><td>Inventario público electrónico para sujetos del art. 77.1, con datos del art. 30 RGPD y base jurídica.</td><td>Publicar filas con datos de personas afectadas.</td></tr>
+<tr><th scope="row">Ley 19/2013 art. 6 bis</th><td>Obligación de publicidad del inventario en conexión con art. 31.2.</td><td>Derecho de acceso a cualquier expediente sin límites.</td></tr></tbody></table></div>
+<p><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1999-23750">LO 15/1999 (histórica)</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673">LO 3/2018 consolidada</a> · <a href="https://www.aepd.es/preguntas-frecuentes/2-tus-obligaciones-como-responsable-del-tratamiento/2-aplicacion-de-la-normativa/FAQ-0205-sobre-la-obligatoriedad-de-la-inscripcion-de-ficheros">AEPD: fin de la inscripción de ficheros</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887">Ley 19/2013</a>.</p>
+<h2 id="rat">2. RAT público e inventario de la Junta</h2>
+<p>El registro del responsable incluye identificación y contacto del responsable, corresponsable, representante y DPD cuando proceda; fines; categorías de interesados y datos; destinatarios; transferencias internacionales y, cuando corresponda, garantías; si es posible, previsión de supresión y descripción general de medidas de seguridad. El registro del encargado (RGPD 30.2) se refiere a categorías de actuaciones por cuenta de cada responsable; no es copiar sin más el del responsable. Ambos deben facilitarlo a la autoridad de control cuando esta lo solicite.</p>
+<p>Menos de 250 trabajadores no supone exención automática: el art. 30.5 deja de exceptuar si existe riesgo para las personas, el tratamiento no es ocasional o incluye categorías especiales o datos de condenas e infracciones penales. Una oficina pequeña que tramita expedientes ordinariamente no se ampara en el tamaño para omitir el RAT.</p>
+<p>En la Administración autonómica se añade la publicidad electrónica de las actividades y su base jurídica. Por ejemplo, el inventario de una actividad de gestión de ayudas describe el tratamiento y su base jurídica. No se publican las fichas individuales de quienes solicitan la ayuda. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-3">Art. 31.2 LOPDGDD</a>.</p>
+<p>Si ya existe DPD, el responsable o encargado debe comunicarle incorporaciones, modificaciones o exclusiones del registro (art. 31.1 LOPDGDD). El DPD supervisa y asesora, no decide por defecto fines y medios. La autoridad pública debe designarlo salvo los tribunales en ejercicio de su función judicial (RGPD 37.1.a); pueden compartir un DPD varias autoridades u organismos teniendo en cuenta estructura y tamaño (37.3). Los nombramientos y ceses se comunican a la autoridad de control en diez días (art. 34.3 LOPDGDD).</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> El art. 30 del RGPD es el RAT; el art. 31 de la LOPDGDD añade reglas españolas. No memorizar el art. 30 de la ley orgánica como si fuera el registro.</aside>
+<h2 id="responsables">3. Tratamientos públicos, encargados y conservación</h2>
+<p>Mapea primero finalidades y base jurídica: obligación legal o misión de interés público/poderes públicos son bases propias (RGPD 6.1.c/e y 6.3; LOPDGDD 8). El consentimiento no se exige universalmente. La base de interés legítimo de art. 6.1.f no resulta aplicable a autoridades públicas cuando actúan en el ejercicio de sus funciones; no extender esa frase a todo supuesto imaginable. Para categorías especiales hay que comprobar una condición adicional del art. 9.2.</p>
+<p>El responsable determina fines y medios; el encargado trata por su cuenta y siguiendo instrucciones, con contrato u otro acto jurídico que contenga art. 28.3 RGPD. El acceso necesario y conforme a las normas por parte del encargado no se considera comunicación de datos (LOPDGDD 33.1). En sector público pueden atribuirse funciones de encargado a un órgano mediante norma reguladora que incluya el contenido de art. 28.3 (33.5). Si usa datos para una finalidad propia, se convierte en responsable de ese tratamiento.</p>
+<p>Al concluir el servicio, se destruyen, devuelven o entregan al nuevo encargado conforme a la decisión del responsable. Si una norma obliga a conservarlos, no se destruyen: se devuelven al responsable, que garantiza la conservación durante esa obligación. El encargado puede mantener datos bloqueados para posibles responsabilidades de su relación (art. 33.3/4).</p>
+<p>El bloqueo español del art. 32 opera cuando procede rectificar o suprimir: reserva e impide usos ordinarios, incluida la visualización; acceso excepcional de autoridades competentes para exigir responsabilidades durante su prescripción y después destrucción. Si el sistema no permite bloquear o adaptarlo cuesta un esfuerzo desproporcionado, se prevé copia segura con evidencia de autenticidad, fecha y ausencia de manipulación. La autoridad puede establecer excepciones tasadas. No confundir bloqueo con limitación del art. 18 RGPD ni con un permiso para reutilizar.</p>
+<p>En registros de personal del sector público, DA 12 LOPDGDD: base en ejercicio de poderes públicos (RGPD 6.1.e), pueden tratar datos de condenas, infracciones y sanciones únicamente en lo estrictamente necesario; y los datos limitados pueden tratarse cuando sea necesario para procedimientos de personal en las condiciones de la disposición. No equivale a acceso indiscriminado a historiales.</p>
+<h2 id="publicacion">4. Publicación de actos frente a notificación por anuncios</h2>
+<p>La DA 7 LOPDGDD distingue los dos supuestos. Solo si la publicación del acto es necesaria se aplica su regla identificativa; no decide por sí misma qué acto debe publicarse.</p>
+<div class="table-wrap" role="region" aria-label="Identificación según DA séptima" tabindex="0"><table><thead><tr><th scope="col">Supuesto</th><th scope="col">Identificación prescrita</th><th scope="col">Límite</th></tr></thead><tbody>
+<tr><th scope="row">Publicación de acto con datos personales</th><td>Nombre y apellidos + cuatro cifras numéricas aleatorias del documento; alternar cifras si hay varios afectados.</td><td>No publicar conjuntamente nombre/apellidos y número íntegro.</td></tr>
+<tr><th scope="row">Notificación mediante anuncios (por ejemplo, LPAC art. 44)</th><td>Solo número completo del DNI, NIE, pasaporte o equivalente.</td><td>No añadir nombre y apellidos.</td></tr>
+<tr><th scope="row">Sin ninguno de esos documentos</th><td>Únicamente nombre y apellidos.</td><td>Aplicable a ambos supuestos; especial atención a los protocolos de protección.</td></tr>
+</tbody></table></div>
+<p>Ni el inventario RAT ni la publicidad activa convierten todo expediente en público. Para acceso a información pública con datos personales, se aplican los límites de la normativa de transparencia y de protección de datos (DA 2 LOPDGDD; Ley 19/2013 arts. 5.3 y 15). El acceso de quien solicita sus propios datos es otra figura (RGPD 15). La DA 7.2 prevé protocolos seguros para víctimas de violencia de género.</p>
+<h2 id="control">5. Seguridad, supervisión y especialidad de autoridades públicas</h2>
+<p>La DA 1 LOPDGDD exige a los responsables del art. 77.1 aplicar las medidas del ENS que correspondan a esos tratamientos, atendiendo al riesgo (RGPD 32); si un tercero actúa por concesión, encomienda o contrato, las medidas se corresponden con la Administración de origen y se ajustan al ENS. El marco actual es <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191">RD 311/2022</a>. Se trata de seguridad proporcional al riesgo y responsabilidad, no de un trámite universal de registro previo ni de la vieja clasificación de ficheros en tres niveles.</p>
+<p>Ejemplo de incidente: envío de datos a destinatario no autorizado. Comunicar internamente y contener; documentar toda violación. Si concurre el requisito del art. 33 RGPD, el responsable notifica a la autoridad de control sin dilación y, cuando sea posible, en 72 horas desde conocimiento, salvo que sea improbable riesgo para derechos/libertades. Si es posterior, explica demora. El encargado avisa al responsable sin dilación; si alto riesgo se comunica a los afectados sin demora, salvo excepción del art. 34. No confundir el canal ENS con la obligación RGPD.</p>
+<p>El art. 77.1 incluye, entre otros, las Administraciones estatal, autonómica y local, organismos y entidades de derecho público dependientes, universidades públicas, fundaciones públicas y consorcios. La resolución del apartado 2 vigente, tras la modificación por Ley 11/2023 (10/05/2023), <strong>declara la infracción</strong> y establece, cuando proceda, medidas para cesar o corregir sus efectos, exceptuando la multa administrativa del art. 58.2.i RGPD; no equivale a inmunidad. No memorizar «apercibimiento» como tenor actual del antiguo art. 77.2. El apartado 3 obliga a la autoridad de protección de datos a proponer la iniciación de actuaciones disciplinarias cuando existan indicios suficientes para ello y prevé amonestación de autoridades/directivos si se acreditan los requisitos allí descritos. La AEPD publica separadamente sus resoluciones del art. 77.6; las autoridades autonómicas siguen su normativa de publicidad.</p>
+<p>Fuentes directas: <a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807">RGPD, arts. 2, 4, 5, 6, 9, 15, 28, 30, 32–39</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-3">LOPDGDD 31</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-4">32</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-5">33</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-6">34</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a7-9">77 (vigente)</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#da">DA 1</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#da-2">DA 2</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#da-7">DA 7</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#da-12">DA 12</a>.</p>
+<h2 id="ficha">Ficha rápida: ocho claves</h2><ol>
+<li>25/05/2018 → cesa inscripción de ficheros; sigue RAT.</li>
+<li>Art. 30 RGPD: estructura escrita/electrónica y acceso autoridad de control.</li>
+<li>Art. 31.2 LO: inventario accesible electrónicamente + base jurídica, nunca filas de ciudadanos.</li>
+<li>Art. 31.1: comunicar modificaciones al DPD si designado.</li>
+<li>Encargado: art. 28.3 RGPD, 33 LOPDGDD; no decide fines propios.</li>
+<li>Bloqueo art. 32 LO ≠ limitación art. 18 RGPD.</li>
+<li>DA 7: publicación nombre + 4 cifras; anuncio de notificación número íntegro sin nombre; si carece documento, nombre.</li>
+<li>Art. 77.2 vigente: declaración + medidas salvo multa; DA 1: ENS según riesgo.</li>
+</ol>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales de repaso sin penalización en esta ficha. En la oposición, cada error descuenta un cuarto. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript><section id="preguntas" aria-label="Preguntas del tema 7">
+<fieldset id="JCCM-AUX-T07-FP-001" data-key="1"><legend>1. Un manual de 2010 indica que todo fichero público debe inscribirse en la AEPD. ¿Qué regla general rige desde el 25 de mayo de 2018?</legend>
+<label><input type="radio" name="JCCM-AUX-T07-FP-001" value="0"> A. Se mantiene la inscripción y desaparece el inventario</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-001" value="1"> B. Desaparece la obligación de inscribir los ficheros, pero subsiste el registro de actividades</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-001" value="2"> C. Se inscribe solamente si el fichero contiene datos sensibles</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-001" value="3"> D. Se sustituye la inscripción por publicar íntegramente el fichero</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>La regla de inscripción anterior dejó de ser exigible con el RGPD.</li><li>La AEPD lo confirma: la responsabilidad demostrable y el RAT siguen aplicándose.</li><li>Las categorías especiales elevan requisitos, no recuperan esa inscripción.</li><li>La publicidad del inventario no publica registros personales.</li></ol><p>¡Foco Examen!: Distingue norma histórica y régimen vigente.</p><a href="https://www.aepd.es/preguntas-frecuentes/2-tus-obligaciones-como-responsable-del-tratamiento/2-aplicacion-de-la-normativa/FAQ-0205-sobre-la-obligatoriedad-de-la-inscripcion-de-ficheros">Fuente normativa o institucional</a></details></fieldset>
+<fieldset id="JCCM-AUX-T07-FP-002" data-key="3"><legend>2. Una consejería prepara su inventario público de actividades de tratamiento. ¿Qué información añade expresamente el art. 31.2 LOPDGDD a la del art. 30 RGPD?</legend>
+<label><input type="radio" name="JCCM-AUX-T07-FP-002" value="0"> A. La lista nominal de ciudadanos afectados</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-002" value="1"> B. Las contraseñas de acceso al sistema</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-002" value="2"> C. El importe de la tasa que paga cada interesado</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-002" value="3"> D. La base jurídica del tratamiento</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Se publican categorías, no identidades de todos los afectados.</li><li>Las credenciales no son información de inventario.</li><li>No la exige ese artículo.</li><li>La ley exige expresar la base legal además de la información del art. 30.</li></ol><p>¡Foco Examen!: RAT descriptivo, no publicación de expedientes.</p><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-3">Fuente normativa o institucional</a></details></fieldset>
+<fieldset id="JCCM-AUX-T07-FP-003" data-key="0"><legend>3. Una oficina con 20 trabajadores tramita a diario expedientes con datos personales. ¿Se exime del registro por tener menos de 250 empleados?</legend>
+<label><input type="radio" name="JCCM-AUX-T07-FP-003" value="0"> A. No por ese motivo, pues el tratamiento no es ocasional</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-003" value="1"> B. Sí, siempre que se trate de menos de 250 personas en plantilla</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-003" value="2"> C. Sí, si custodia los expedientes en papel</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-003" value="3"> D. Sí, salvo que haga una transferencia internacional</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El art. 30.5 no exceptúa cuando el tratamiento no es ocasional.</li><li>El umbral de plantilla no basta por sí solo.</li><li>El soporte manual estructurado no elimina la aplicación del RGPD.</li><li>No es el único supuesto que impide la excepción.</li></ol><p>¡Foco Examen!: El umbral de plantilla no es un permiso automático.</p><a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807">Fuente normativa o institucional</a></details></fieldset>
+<fieldset id="JCCM-AUX-T07-FP-004" data-key="2"><legend>4. Si el responsable de una actividad ya ha designado DPD, ¿qué debe hacer al modificar el contenido del registro?</legend>
+<label><input type="radio" name="JCCM-AUX-T07-FP-004" value="0"> A. Solicitar autorización previa al DPD para determinar la finalidad</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-004" value="1"> B. Comunicar el cambio exclusivamente al interesado</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-004" value="2"> C. Comunicar al DPD toda adición, modificación o exclusión</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-004" value="3"> D. Esperar a la revisión anual, sin comunicar cambios</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>El DPD no reemplaza al responsable y el artículo exige comunicación.</li><li>El deber específico se refiere al DPD.</li><li>Es la regla del art. 31.1.</li><li>No se limita a revisión anual.</li></ol><p>¡Foco Examen!: Comunicar al DPD no significa transferir responsabilidad.</p><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-3">Fuente normativa o institucional</a></details></fieldset>
+<fieldset id="JCCM-AUX-T07-FP-005" data-key="0"><legend>5. Un contratista procesa los datos necesarios por cuenta de la consejería y cumple el RGPD/LOPDGDD. ¿Cómo califica la ley ese acceso?</legend>
+<label><input type="radio" name="JCCM-AUX-T07-FP-005" value="0"> A. No se considera comunicación de datos en ese supuesto de encargo conforme</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-005" value="1"> B. Comunicación a tercero en cualquier caso</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-005" value="2"> C. Cesión que necesita siempre un consentimiento individual nuevo</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-005" value="3"> D. Datos anonimizados necesariamente</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El acceso necesario para prestar el servicio al responsable no se considera comunicación si cumple las normas.</li><li>El art. 33.1 precisamente distingue el acceso de encargado.</li><li>Un encargo válido no exige automáticamente recabar ese consentimiento.</li><li>El hecho de tratar por cuenta de otro no implica anonimización.</li></ol><p>¡Foco Examen!: Un contrato no ampara fines propios del encargado.</p><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-5">Fuente normativa o institucional</a></details></fieldset>
+<fieldset id="JCCM-AUX-T07-FP-006" data-key="1"><legend>6. Termina el servicio de un encargado y una norma obliga a conservar ciertos datos. ¿Qué procede según art. 33.3 LOPDGDD?</legend>
+<label><input type="radio" name="JCCM-AUX-T07-FP-006" value="0"> A. Destruir los datos siempre al vencer el contrato</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-006" value="1"> B. Devolverlos al responsable, que garantiza su conservación mientras persista la obligación</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-006" value="2"> C. Conservarlos indefinidamente en el encargado para cualquier uso</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-006" value="3"> D. Publicarlos antes de devolverlos</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Hay excepción expresa si obligación legal de conservar.</li><li>El art. 33.3 atribuye al responsable la conservación en ese caso.</li><li>La conservación no autoriza fines nuevos ni tiempo ilimitado.</li><li>No existe tal regla de publicidad.</li></ol><p>¡Foco Examen!: Distingue obligación legal y posible bloqueo para responsabilidades propias.</p><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-5">Fuente normativa o institucional</a></details></fieldset>
+<fieldset id="JCCM-AUX-T07-FP-007" data-key="3"><legend>7. Un dato rectificado queda bloqueado conforme al art. 32 LOPDGDD, sin excepción acordada. ¿Puede el personal usar la versión anterior como archivo de consulta habitual?</legend>
+<label><input type="radio" name="JCCM-AUX-T07-FP-007" value="0"> A. Sí, si utiliza el dato únicamente para estadísticas sin comprobar otra base</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-007" value="1"> B. Sí, si no modifica los valores</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-007" value="2"> C. Sí, mientras el usuario tenga permiso general sobre el expediente</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-007" value="3"> D. No; se reserva para exigir posibles responsabilidades en las condiciones legales</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Un fin distinto no está autorizado por el mero bloqueo.</li><li>Consultar también es tratamiento.</li><li>Permiso técnico no equivale a habilitación jurídica.</li><li>El bloqueo impide el tratamiento y la visualización ordinarios; excepción tasada y temporal.</li></ol><p>¡Foco Examen!: Bloqueo no es una carpeta de consulta normal.</p><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3-4">Fuente normativa o institucional</a></details></fieldset>
+<fieldset id="JCCM-AUX-T07-FP-008" data-key="2"><legend>8. Debe publicarse necesariamente un acto administrativo con datos personales; todos los afectados disponen de documento identificativo. ¿Qué pauta identificativa establece DA 7 LOPDGDD?</legend>
+<label><input type="radio" name="JCCM-AUX-T07-FP-008" value="0"> A. Nombre y apellidos con número íntegro de DNI</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-008" value="1"> B. Solo el número completo, sin nombre, en toda publicación</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-008" value="2"> C. Nombre y apellidos más cuatro cifras numéricas aleatorias del documento, alternándolas si son varios</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-008" value="3"> D. Nombre y apellidos más la letra final del DNI en todos los documentos</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Se prohíbe esa combinación completa.</li><li>Corresponde a notificación mediante anuncios, no a esta publicación.</li><li>Es la pauta del primer párrafo de DA 7.1.</li><li>No es la selección exigida por el precepto.</li></ol><p>¡Foco Examen!: Publicación de acto no es notificación mediante anuncios.</p><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#da-7">Fuente normativa o institucional</a></details></fieldset>
+<fieldset id="JCCM-AUX-T07-FP-009" data-key="3"><legend>9. En una notificación mediante anuncio del art. 44 LPAC, la persona dispone de DNI. ¿Cómo se identifica según la DA 7 LOPDGDD?</legend>
+<label><input type="radio" name="JCCM-AUX-T07-FP-009" value="0"> A. Nombre y apellidos más el DNI completo</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-009" value="1"> B. Solo mediante nombre y apellidos aunque haya documento</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-009" value="2"> C. Nombre y apellidos más cuatro cifras aleatorias en todo caso</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-009" value="3"> D. Solo mediante el número completo del documento identificativo</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>La ley prohíbe publicar ambas cosas juntas.</li><li>Solo nombre/apellidos cuando se carece de los documentos mencionados.</li><li>Esa pauta corresponde a publicación necesaria de acto.</li><li>El segundo párrafo de DA 7.1 establece la identificación exclusiva por número completo.</li></ol><p>¡Foco Examen!: No traslades la regla de publicación al anuncio de notificación.</p><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#da-7">Fuente normativa o institucional</a></details></fieldset>
+<fieldset id="JCCM-AUX-T07-FP-010" data-key="2"><legend>10. Una autoridad de protección de datos declara una infracción imputable a una Administración del art. 77.1. Existen indicios suficientes de responsabilidad disciplinaria. ¿Qué actuación adicional prevé el art. 77.3 LOPDGDD?</legend>
+<label><input type="radio" name="JCCM-AUX-T07-FP-010" value="0"> A. Imponer directamente una sanción disciplinaria al empleado sin procedimiento</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-010" value="1"> B. Archivar toda eventual responsabilidad por tratarse de una Administración</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-010" value="2"> C. Proponer la iniciación de actuaciones disciplinarias; se aplica el régimen disciplinario o sancionador correspondiente</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-010" value="3"> D. Exigir siempre una multa administrativa al órgano jerárquico</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>La autoridad propone actuaciones; no sustituye al procedimiento de personal.</li><li>El régimen especial no excluye la responsabilidad disciplinaria.</li><li>Con indicios suficientes, el art. 77.3 exige proponer la iniciación de actuaciones disciplinarias. El verbo legal es «propondrá».</li><li>La multa administrativa está exceptuada por el art. 77.2 en este régimen.</li></ol><p>¡Foco Examen!: No confundir declaración de infracción (77.2) y propuesta disciplinaria (77.3).</p><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a7-9">Fuente normativa o institucional</a></details></fieldset>
+<fieldset id="JCCM-AUX-T07-FP-011" data-key="1"><legend>11. Según DA 12 LOPDGDD, ¿sobre qué base se entienden realizados los tratamientos de registros de personal del sector público?</legend>
+<label><input type="radio" name="JCCM-AUX-T07-FP-011" value="0"> A. Consentimiento renovado de cada empleado como única base</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-011" value="1"> B. Ejercicio de poderes públicos (art. 6.1.e RGPD)</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-011" value="2"> C. Interés legítimo privado del superior jerárquico</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-011" value="3"> D. Solo el contrato de trabajo de cada persona, incluso funcionarios</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No es la única ni la base que dispone DA 12.</li><li>La disposición identifica expresamente esa base.</li><li>El responsable ejerce poderes públicos; no es interés privado del superior.</li><li>La regla incluye registros de personal público, no solo contratos laborales.</li></ol><p>¡Foco Examen!: Poder público no autoriza datos innecesarios.</p><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#da-12">Fuente normativa o institucional</a></details></fieldset>
+<fieldset id="JCCM-AUX-T07-FP-012" data-key="0"><legend>12. Una entidad del art. 77.1 trata datos personales en un servicio público. ¿Qué exige la DA 1 LOPDGDD respecto de seguridad?</legend>
+<label><input type="radio" name="JCCM-AUX-T07-FP-012" value="0"> A. Aplicar las medidas ENS que correspondan, adaptadas al riesgo de protección de datos</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-012" value="1"> B. Inscribir el fichero con nivel bajo, medio o alto en AEPD</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-012" value="2"> C. Solo cumplir una política de contraseñas, sin analizar riesgos</label>
+<label><input type="radio" name="JCCM-AUX-T07-FP-012" value="3"> D. Sustituir todas las obligaciones RGPD por una certificación ENS</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>La DA 1 conecta ENS y art. 32 RGPD.</li><li>No existe la inscripción general anterior; no mezclar niveles históricos.</li><li>La seguridad exige medidas proporcionadas al riesgo.</li><li>ENS no sustituye licitud, derechos ni restantes obligaciones RGPD.</li></ol><p>¡Foco Examen!: Seguridad ENS y protección de datos son complementarias.</p><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#da">Fuente normativa o institucional</a></details></fieldset>
+</section><div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" tabindex="-1"></p>
+<h2 id="caso">Supuesto de repaso: 15 minutos</h2>
+<p>Una consejería inicia un tratamiento regular de expedientes de ayudas. Tiene un encargado informático, un DPD designado y treinta empleados en la unidad. Debe actualizar el inventario público, publicar un acto que legalmente exige identificación, notificar otro por anuncio y gestionar el envío erróneo de un documento con datos personales. Son supuestos ficticios; no uses nombres, DNI ni documentos reales.</p>
+<p>Redacta cuatro decisiones en tus notas. Cada decisión bien razonada vale un punto de autoevaluación; no es baremo oficial ni simulacro.</p>
+<details><summary>1. Registro y DPD</summary><p>Incluir actividad por ser regular; art. 30.5 no elimina el deber por plantilla. Inventario público con finalidad, categorías, base legal y demás información del art. 30, sin publicar datos concretos; comunicar el cambio al DPD.</p><p>Punto si diferencias los dos registros y comunicas al DPD.</p></details>
+<details><summary>2. Encargo y seguridad</summary><p>Verificar acto jurídico de encargo art. 28.3 RGPD, instrucciones, garantías y medidas ENS correspondientes; el encargado no usa datos para fines propios. Si hay obligación legal de conservación al finalizar, devolución al responsable.</p><p>Punto si distingues responsable, encargado y medidas.</p></details>
+<details><summary>3. Publicación frente a notificación</summary><p>Con documento identificativo: publicación necesaria, nombre y apellidos más cuatro cifras aleatorias, con alternancia en pluralidad; anuncio de notificación, solo número completo. Sin documento, solo nombre y apellidos; nunca se combina nombre con número completo.</p><p>Punto si distingues ambos procedimientos.</p></details>
+<details><summary>4. Incidente</summary><p>Contener, comunicar al responsable/DPD por cauces internos y documentar. El responsable evalúa el riesgo: cuando proceda, notifica a autoridad sin dilación y si es posible en 72 horas desde conocimiento; posible aviso al afectado si alto riesgo. No confunde con el canal ENS ni con inscripción de ficheros.</p><p>Punto si justificas la evaluación y el plazo, no la difusión de información real.</p></details>
+</main><script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>
