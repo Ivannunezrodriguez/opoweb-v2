@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Informática básica y microordenadores · T13 Auxiliar C2 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main id="contenido"><nav aria-label="Estudio"><a href="index.html#jccm-auxiliar">JCCM · Auxiliar C2</a><a href="programas.html">Visor de programas</a><a href="informatica-basica-administrativo.html">Ocho casos comunes</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Auxiliar C2 · Tema 13 · <strong>27/12/2026</strong></p><h1>Informática básica y microordenadores</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf">Programa oficial corregido</a>: hardware, componentes físicos y periféricos, especial referencia a microordenadores, software, sistemas de almacenamiento, sistemas operativos y seguridad informática. Esta guía complementa <a href="informatica-basica-administrativo.html">los ocho casos comunes de oficina</a>. No replica el detalle técnico del itinerario Informática C1. Para requisitos de instalación de Windows 11 y ampliación de hardware, consulta <a href="informatica-c1-soporte-pc.html">soporte de PC</a>.</p>
+<h2 id="micro">1. Microordenador, microprocesador y componentes</h2>
+<p>Un microordenador es un ordenador cuyo procesamiento central se basa en un microprocesador; en el uso habitual del temario, los ordenadores personales de sobremesa y portátiles son ejemplos. El microprocesador es un componente que ejecuta instrucciones, no todo el equipo. Un sistema en chip (SoC) puede integrar núcleos de CPU, GPU, controladores e interfaces en un circuito. No implica que toda la memoria o el almacenamiento del equipo estén dentro del chip. Un microcontrolador reúne procesamiento, memoria y periféricos de control, habitualmente para funciones específicas de un dispositivo.</p>
+<div class="table-wrap" role="region" aria-label="Elementos del microordenador" tabindex="0"><table><thead><tr><th scope="col">Elemento</th><th scope="col">Función</th><th scope="col">No confundir con</th></tr></thead><tbody>
+<tr><th scope="row">Placa base</th><td>Conexiones entre procesador, memoria, interfaces y otros componentes.</td><td>La CPU no sustituye al conjunto de la placa.</td></tr>
+<tr><th scope="row">CPU</th><td>Ejecuta instrucciones; unidad de control, operaciones aritméticas y lógicas y registros.</td><td>Almacenamiento de documentos.</td></tr>
+<tr><th scope="row">GPU</th><td>Procesamiento gráfico, integrada o discreta.</td><td>El monitor presenta imágenes; no es la GPU.</td></tr>
+<tr><th scope="row">RAM</th><td>Memoria de trabajo habitual, volátil.</td><td>SSD que conserva archivos sin alimentación.</td></tr>
+<tr><th scope="row">Fuente y refrigeración</th><td>Alimentación eléctrica y evacuación del calor.</td><td>No aumentan por sí mismas capacidad de disco.</td></tr>
+</tbody></table></div>
+<p>Periféricos: teclado, ratón, micrófono y escáner introducen datos; altavoces, monitor convencional e impresora los presentan. Una pantalla táctil realiza ambas funciones; una multifunción incorpora entrada si digitaliza y salida si imprime; una tarjeta de red transmite y recibe. Clasifica según la operación y el dispositivo completo, no por el nombre del puerto.</p>
+<p><a href="https://www.ibm.com/think/topics/hardware">IBM: componentes físicos</a> · <a href="https://www.ibm.com/think/topics/microprocessor">microprocesadores</a> · <a href="https://www.arm.com/glossary/soc-development">Arm: SoC</a> · <a href="https://www.ibm.com/think/topics/microcontroller">microcontroladores</a>.</p>
+<h2 id="almacenamiento">2. Memoria y almacenamiento: tecnología, unidades y formato</h2>
+<p>Un bit representa dos estados y un byte son ocho bits. Unidades decimales (SI): kB = 1.000 B, MB = 1.000.000 B, GB = 1.000.000.000 B. Unidades binarias IEC: KiB = 1.024 B, MiB = 1.048.576 B, GiB = 1.073.741.824 B. Una capacidad de 64 GB decimales equivale aproximadamente a 59,6 GiB; esa diferencia no es una pérdida física. Una velocidad de 100 Mbit/s equivale a 12,5 MB/s teóricos: divide entre ocho antes de estimar el tiempo; el rendimiento real puede ser menor.</p>
+<div class="table-wrap" role="region" aria-label="Memorias y soportes" tabindex="0"><table><thead><tr><th scope="col">Tecnología</th><th scope="col">Persistencia y uso</th><th scope="col">Ejemplo o matiz</th></tr></thead><tbody>
+<tr><th scope="row">RAM convencional</th><td>Volátil, instrucciones y datos en uso.</td><td>DRAM del equipo; caché rápida próxima a CPU.</td></tr>
+<tr><th scope="row">ROM y flash</th><td>No volátiles; la ROM clásica es de solo lectura, la flash puede borrarse y reprogramarse.</td><td>NOR para código en muchos equipos; NAND para SSD y tarjetas.</td></tr>
+<tr><th scope="row">Magnético</th><td>Persistente; magnetización del soporte.</td><td>HDD y cinta, acceso distinto; no equivalen a flash.</td></tr>
+<tr><th scope="row">Óptico</th><td>Lectura mediante luz; variantes grabables y regrabables.</td><td>CD, DVD, Blu-ray.</td></tr>
+<tr><th scope="row">Servicio remoto</th><td>Acceso por red a datos almacenados en sistemas de terceros o propios.</td><td>Nube no designa un soporte físico del PC.</td></tr>
+</tbody></table></div>
+<p>El sistema de archivos organiza los datos de un volumen. Una memoria USB puede usar sistemas distintos: FAT32, exFAT, NTFS. FAT32 limita un archivo individual a 2<sup>32</sup> − 1 bytes, justo por debajo de 4 GiB; tener más espacio libre no elimina ese límite. NTFS admite permisos de acceso del sistema de archivos; exFAT permite archivos de mayor tamaño que FAT32, pero no ofrece los mismos controles NTFS. Antes de cambiar el formato, comprueba compatibilidad, política institucional y copia autorizada: formatear puede hacer inaccesibles los datos existentes. No confundir formato, soporte y conexión.</p>
+<p><a href="https://pml.nist.gov/cuu/Units/binary.html">NIST/IEC: prefijos binarios</a> · <a href="https://www.micron.com/products/storage/nand-flash/choosing-the-right-nand">Micron: NAND</a> · <a href="https://www.micron.com/products/storage/nor-flash">NOR</a> · <a href="https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-fsa/4e3695bd-7574-4f24-a223-b4679c065b63">Microsoft: comportamiento FAT32</a> · <a href="https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison">comparación de sistemas de archivos</a>.</p>
+<h2 id="software">3. Software, arranque y sistema operativo</h2>
+<p>El firmware son instrucciones de bajo nivel almacenadas en el propio dispositivo, normalmente en memoria no volátil; el firmware del PC (BIOS clásico o UEFI) inicia el equipo y prepara la carga del sistema. El sistema operativo gestiona recursos, procesos, memoria, dispositivos, archivos, permisos e interacción. Un controlador es software que hace posible la comunicación entre el sistema y un dispositivo. Una aplicación resuelve una tarea del usuario; los datos son la información que se procesa. Actualizar firmware no es instalar Word.</p>
+<p>Un programa guardado en un archivo no equivale a un proceso en ejecución. En Windows, un proceso reúne recursos y un espacio de direcciones; tiene al menos un hilo, unidad que el sistema puede planificar para ejecutar instrucciones. Un proceso puede tener varios hilos. En modo usuario una aplicación no accede directamente a las direcciones reservadas al núcleo; el núcleo opera con privilegios más amplios. La cuenta administrativa tampoco equivale por sí misma a ejecutar código en modo núcleo.</p>
+<p><a href="https://learn.microsoft.com/windows-hardware/manufacture/desktop/uefi-firmware">Microsoft: firmware UEFI</a> · <a href="https://learn.microsoft.com/en-us/windows/desktop/ProcThread/about-processes-and-threads">procesos e hilos</a> · <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/user-mode-and-kernel-mode">modo usuario y núcleo</a>. Consulta <a href="informatica-basica-administrativo.html">casos comunes de controladores, permisos y recuperación</a> para practicar sin repetirlos.</p>
+<h2 id="seguridad">4. Seguridad básica en el puesto de trabajo</h2>
+<p>Ante una memoria extraíble de origen desconocido, no conectarla al equipo de producción; comunicarla según protocolo y usar solo soportes autorizados. En caso de síntomas de ransomware (archivos modificados o inaccesibles y petición de rescate), no continuar sincronizando ni copiar archivos afectados indiscriminadamente. Avisar al responsable técnico, seguir el protocolo de aislamiento y preservar la evidencia; restaurar únicamente copias limpias verificadas conforme al plan aprobado. Actualizaciones, permisos mínimos, autenticación, antivirus y copias son medidas complementarias, no garantías absolutas.</p>
+<p><a href="https://www.incibe.es/sites/default/files/contenidos/politicas/documentos/2024/Alm._dispositivos_extraibles_Pol%C3%ADtica_de_seguridad_2024.pdf">INCIBE: almacenamiento extraíble</a> · <a href="https://www.incibe.es/sites/default/files/2025-12/PrimerosAuxiliosDigitales10Pasos_infografia_INCIBE.pdf">INCIBE: primeros auxilios digitales</a>. Repaso de confidencialidad, integridad, disponibilidad, phishing y copias en <a href="informatica-basica-administrativo.html">los cuatro casos de protección existentes</a>.</p>
+<h2 id="ficha">Ficha rápida: ocho claves</h2><ol><li>Microordenador es equipo; microprocesador, componente; SoC integra bloques funcionales.</li><li>Placa base comunica; CPU procesa; GPU calcula gráficos; pantalla muestra.</li><li>Pantalla táctil y multifunción pueden ser entrada y salida.</li><li>1 B = 8 bit; 1 GB = 10<sup>9</sup> B; 1 GiB = 2<sup>30</sup> B.</li><li>RAM habitual volátil; flash reprogramable no volátil; disco óptico distinto del magnético.</li><li>FAT32: un archivo inferior a 4 GiB aunque el volumen sea mayor.</li><li>UEFI precede al SO; proceso agrupa recursos; hilo ejecuta.</li><li>Soporte no autorizado: no conectar; incidente: aviso y recuperación limpia según protocolo.</li></ol>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales de repaso sin penalización en esta ficha. En la oposición, cada error descuenta un cuarto. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript><section id="preguntas" aria-label="Preguntas del tema 13">
+<fieldset id="JCCM-AUX-T13-MIC-001" data-key="3"><legend>1. ¿Qué diferencia caracteriza a un microordenador de propósito general respecto a un microprocesador?</legend>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-001" value="0"> A. Ambos términos designan exclusivamente la placa base</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-001" value="1"> B. El microordenador es únicamente la memoria del procesador</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-001" value="2"> C. El microprocesador incluye necesariamente pantalla y teclado</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-001" value="3"> D. El microordenador es un sistema completo basado en procesamiento por microprocesador; el microprocesador es un componente</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>La placa base conecta componentes; no equivale a ninguno de los dos conceptos.</li><li>La memoria es otro elemento del sistema.</li><li>Un procesador no es un equipo completo con periféricos.</li><li>Se distingue el conjunto funcional de su componente de procesamiento.</li></ol><p>¡Foco Examen!: Distinguir sistema completo de circuito de procesamiento.</p><a href="https://www.ibm.com/think/topics/microprocessor">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T13-MIC-002" data-key="1"><legend>2. Un portátil incorpora un SoC que integra CPU, GPU y controladores. ¿Qué permite concluir?</legend>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-002" value="0"> A. El monitor pasa a ser parte de la CPU</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-002" value="1"> B. Integra varios bloques de procesamiento y comunicación en un chip, sin garantizar que todo el almacenamiento esté incluido</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-002" value="2"> C. El equipo no necesita memoria de trabajo</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-002" value="3"> D. Todo SoC incluye necesariamente el SSD completo</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>El bloque gráfico y la pantalla son elementos funcionalmente distintos.</li><li>La integración puede variar según el diseño.</li><li>La RAM sigue siendo necesaria para los datos en uso.</li><li>No todos los SoC integran almacenamiento masivo.</li></ol><p>¡Foco Examen!: Integración no significa que todo el ordenador esté en un solo chip.</p><a href="https://www.arm.com/glossary/soc-development">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T13-MIC-003" data-key="0"><legend>3. Una placa controla automáticamente un dispositivo sencillo y reúne núcleo de procesamiento, memoria de programa y puertos de entrada/salida en un circuito. ¿Qué componente encaja mejor?</legend>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-003" value="0"> A. Microcontrolador</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-003" value="1"> B. Pantalla táctil sin control lógico</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-003" value="2"> C. Disco óptico</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-003" value="3"> D. Fuente de alimentación</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El microcontrolador reúne recursos para ejecutar funciones de control.</li><li>La pantalla es principalmente una interfaz; por sí sola no describe ese circuito.</li><li>Un disco óptico es soporte de almacenamiento.</li><li>La fuente distribuye energía.</li></ol><p>¡Foco Examen!: Microcontrolador: procesamiento, memoria y E/S para tareas de control.</p><a href="https://www.ibm.com/think/topics/microcontroller">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T13-MIC-004" data-key="2"><legend>4. ¿Qué función corresponde principalmente a la placa base?</legend>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-004" value="0"> A. Conservar los expedientes como único soporte persistente</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-004" value="1"> B. Transformar cada pulsación en un documento impreso</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-004" value="2"> C. Proporcionar las conexiones mediante las que se comunican procesador, memoria y otros componentes</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-004" value="3"> D. Renderizar por sí sola todas las imágenes de las aplicaciones</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Los archivos se almacenan en unidades o servicios, no en la placa por definición.</li><li>La impresión es función del sistema y la impresora.</li><li>La placa establece las interconexiones físicas y eléctricas.</li><li>El procesamiento gráfico corresponde a la GPU u otros procesadores.</li></ol><p>¡Foco Examen!: Placa conecta, procesadores calculan, soportes almacenan.</p><a href="https://www.ibm.com/think/topics/hardware">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T13-MIC-005" data-key="1"><legend>5. Un equipo multifunción digitaliza solicitudes en papel e imprime justificantes. En esas dos operaciones, ¿cómo se clasifica?</legend>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-005" value="0"> A. Solo almacenamiento, al conectar por USB</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-005" value="1"> B. Entrada en la digitalización y salida en la impresión</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-005" value="2"> C. Salida en las dos operaciones</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-005" value="3"> D. Entrada en las dos operaciones</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>La conexión no determina la función.</li><li>Los datos entran desde el papel y salen al imprimir.</li><li>Digitalizar incorpora información al equipo.</li><li>Imprimir entrega información al usuario en papel.</li></ol><p>¡Foco Examen!: Clasificar según el sentido de los datos.</p><a href="https://www.ibm.com/think/topics/hardware">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T13-MIC-006" data-key="3"><legend>6. Una unidad anuncia 64 GB decimales. ¿Cuál es su equivalencia aproximada en GiB, antes de considerar formato y reservas?</legend>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-006" value="0"> A. 64 GiB exactamente</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-006" value="1"> B. 68,7 GiB</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-006" value="2"> C. 8 GiB</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-006" value="3"> D. 59,6 GiB</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>GB y GiB son unidades distintas.</li><li>Es el sentido inverso de la conversión aproximada.</li><li>Dividir entre ocho convertiría bits a bytes, no GB a GiB.</li><li>64.000.000.000 / 1.073.741.824 = 59,6046.</li></ol><p>¡Foco Examen!: Comparar cantidades en bytes, no solo el número de la etiqueta.</p><a href="https://pml.nist.gov/cuu/Units/binary.html">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T13-MIC-007" data-key="2"><legend>7. Una conexión entrega idealmente 100 Mbit/s. ¿Cuánto tardaría como mínimo teórico en transferir 250 MB decimales, ignorando sobrecarga?</legend>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-007" value="0"> A. 80 segundos</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-007" value="1"> B. 200 segundos</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-007" value="2"> C. 20 segundos</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-007" value="3"> D. 2,5 segundos</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No corresponde a la conversión y tamaño planteados.</li><li>Multiplica mal por el factor de ocho.</li><li>100 Mbit/s son 12,5 MB/s; 250 / 12,5 = 20.</li><li>Divide MB entre Mbit sin convertir.</li></ol><p>¡Foco Examen!: Velocidad en bits; volumen en bytes; indicar ideal.</p><a href="https://pml.nist.gov/cuu/Units/binary.html">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T13-MIC-008" data-key="0"><legend>8. ¿Qué afirmación distingue la memoria flash de la ROM clásica de solo lectura?</legend>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-008" value="0"> A. La flash conserva datos sin alimentación y puede borrarse y reprogramarse</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-008" value="1"> B. La flash solo permite almacenar datos magnéticamente</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-008" value="2"> C. La flash necesita alimentación continua para conservar datos</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-008" value="3"> D. La ROM clásica debe reescribirse en cada arranque</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Flash es memoria electrónica no volátil reprogramable.</li><li>No utiliza el principio magnético del HDD.</li><li>La volatilidad caracteriza a la RAM convencional, no a flash.</li><li>Solo lectura significa que no exige reescritura en cada inicio.</li></ol><p>¡Foco Examen!: No volátil no significa necesariamente inalterable.</p><a href="https://www.micron.com/products/storage/nand-flash/choosing-the-right-nand">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T13-MIC-009" data-key="2"><legend>9. Una memoria con FAT32 tiene 20 GiB libres. ¿Por qué no admite un único archivo de 5 GiB?</legend>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-009" value="0"> A. Cualquier soporte FAT32 admite como máximo 4 GiB de capacidad total</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-009" value="1"> B. El fichero excede necesariamente el tamaño de cualquier SSD</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-009" value="2"> C. Supera el tamaño máximo de un archivo FAT32, con independencia del espacio libre</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-009" value="3"> D. Todos los sistemas de archivos Windows tienen ese mismo límite</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>El volumen puede superar 4 GiB; confundimos archivo y volumen.</li><li>No es una limitación física del SSD.</li><li>El límite individual es 2^32 − 1 bytes.</li><li>NTFS y exFAT permiten archivos mayores.</li></ol><p>¡Foco Examen!: No formatear sin copia y autorización; comprobar sistema de archivos.</p><a href="https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-fsa/4e3695bd-7574-4f24-a223-b4679c065b63">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T13-MIC-010" data-key="0"><legend>10. Al encender un PC, ¿qué componente interviene antes de cargar el sistema operativo?</legend>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-010" value="0"> A. Firmware de arranque BIOS o UEFI</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-010" value="1"> B. El archivo PDF de la carpeta Documentos</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-010" value="2"> C. El controlador de una impresora instalado por el usuario como primera etapa de arranque</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-010" value="3"> D. El procesador de textos abierto en la última sesión</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El firmware prepara el arranque y transfiere el control al cargador del SO.</li><li>El PDF es un dato, no firmware.</li><li>Un controlador ordinario de impresora no inicia el arranque del sistema.</li><li>Word es una aplicación que se ejecuta tras el SO.</li></ol><p>¡Foco Examen!: Firmware precede a la carga del sistema operativo.</p><a href="https://learn.microsoft.com/windows-hardware/manufacture/desktop/uefi-firmware">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T13-MIC-011" data-key="3"><legend>11. ¿Cuál expresa correctamente la relación proceso-hilo en Windows?</legend>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-011" value="0"> A. Un proceso puede ejecutarse sin ningún hilo</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-011" value="1"> B. Un hilo contiene siempre varios procesos completos</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-011" value="2"> C. Un programa almacenado en el disco es siempre un proceso activo</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-011" value="3"> D. El proceso aporta recursos y espacio de direcciones; al menos un hilo ejecutable pertenece a él</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Un proceso tiene al menos un hilo de ejecución.</li><li>La relación de pertenencia se invierte.</li><li>El programa puede estar guardado sin ejecutarse.</li><li>El sistema planifica hilos dentro del contexto de procesos.</li></ol><p>¡Foco Examen!: Programa almacenado, proceso activo e hilo no son sinónimos.</p><a href="https://learn.microsoft.com/en-us/windows/desktop/ProcThread/about-processes-and-threads">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T13-MIC-012" data-key="1"><legend>12. Una memoria USB de origen desconocido aparece en la mesa y contiene una etiqueta de un proveedor. ¿Qué actuación es adecuada?</legend>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-012" value="0"> A. Conectarla porque el nombre impreso acredita autenticidad</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-012" value="1"> B. No conectarla al puesto de producción y comunicar el hallazgo según protocolo</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-012" value="2"> C. Conectarla después de desactivar las protecciones para evitar avisos</label>
+<label><input type="radio" name="JCCM-AUX-T13-MIC-012" value="3"> D. Copiar de inmediato todos sus archivos a una carpeta sincronizada</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>La etiqueta no verifica su origen.</li><li>Un soporte desconocido puede estar manipulado o contener malware. Se sigue el canal institucional.</li><li>Desactivar protección aumenta el riesgo.</li><li>Podría extender archivos maliciosos a otros sistemas.</li></ol><p>¡Foco Examen!: Identidad del soporte no verificada: no conectarlo.</p><a href="https://www.incibe.es/sites/default/files/contenidos/politicas/documentos/2024/Alm._dispositivos_extraibles_Pol%C3%ADtica_de_seguridad_2024.pdf">Fuente de consulta</a></details></fieldset>
+</section><div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" tabindex="-1"></p>
+<h2 id="caso">Supuesto de repaso: 15 minutos</h2><p>Se recibe un portátil con SoC integrado, una pantalla táctil y una memoria extraíble autorizada de 32 GB, actualmente FAT32. Un volcado de 5 GiB debe trasladarse por un procedimiento aprobado. Después aparece otra memoria sin identificación. Decide antes de abrir las cuatro comprobaciones.</p>
+<ol><li>Distingue el equipo completo, el SoC y la pantalla táctil, e identifica los sentidos de información de esta.</li><li>Convierte 32 GB en GiB aproximados y determina si es posible copiar un archivo de 5 GiB a FAT32 aunque quede espacio.</li><li>Ordena firmware, carga del sistema operativo y ejecución del programa, indicando qué es un hilo.</li><li>Explica qué harías con la memoria desconocida y ante un aviso de archivos cifrados inesperadamente.</li></ol><p>Cuatro decisiones, un punto por cada respuesta razonada. No es puntuación oficial.</p>
+<details><summary>1. Componentes</summary><p>El portátil es microordenador completo; SoC integra bloques de procesamiento e interfaces. La pantalla táctil presenta información y recibe pulsaciones. Punto si distingues los tres.</p></details>
+<details><summary>2. Capacidad y formato</summary><p>32.000.000.000 / 1.073.741.824 ≈ 29,8 GiB. FAT32 admite archivo individual máximo 2^32 − 1 bytes: 5 GiB = 5.368.709.120 B, imposible en un solo fichero FAT32. Solicitar soporte o procedimiento compatible aprobado, con copia antes de formatear y respetando permisos. Punto si conviertes y distingues límite de archivo.</p></details>
+<details><summary>3. Arranque</summary><p>Firmware inicia hardware y cargador; se carga el SO; después puede ejecutarse la aplicación como proceso con al menos un hilo planificable. Punto si ordenas y distingues hilo.</p></details>
+<details><summary>4. Seguridad</summary><p>No conectar USB desconocida; comunicar hallazgo. Si hay indicios de ransomware, avisar y seguir protocolo de aislamiento, preservar evidencias, no sincronizar ni restaurar indiscriminadamente; recuperación de copias limpias verificadas por responsables. Punto si das medidas proporcionadas.</p></details>
+</main><script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>
