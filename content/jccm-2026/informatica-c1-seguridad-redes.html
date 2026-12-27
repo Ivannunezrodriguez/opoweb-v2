@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seguridad de redes y acceso remoto · T34 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 34 · Parte específica 24 · <strong>27/12/2026</strong></p>
+<h1>Seguridad perimetral, VPN, puesto y control remoto</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_0.pdf#page=2">Programa oficial, parte específica 24</a> · Seguridad y protección en redes de comunicaciones. Seguridad perimetral. Acceso remoto seguro a redes. Redes privadas virtuales (VPN). Seguridad en el puesto del usuario. Control remoto.</p>
+<p>Un técnico autorizado debe resolver a distancia un problema del gestor de expedientes. Necesita autenticarse, ver solo el puesto asignado y registrar su actuación. El acceso útil no exige abrir todos los equipos de la red ni compartir contraseñas.</p>
+<h2 id="objetivos">1. Protección de las comunicaciones</h2>
+<p>La confidencialidad limita la divulgación a entidades autorizadas, la integridad evita o permite detectar cambios no autorizados, la disponibilidad mantiene el servicio cuando se necesita, la autenticidad verifica la identidad u origen y la trazabilidad permite atribuir actuaciones. Son objetivos complementarios. Un canal cifrado no evita por sí solo errores de permisos o un equipo comprometido.</p>
+<p>La defensa en profundidad combina controles de identidad, red, dispositivo, aplicación y operación. Se identifican activos, amenazas, vulnerabilidades, impacto y probabilidad; se seleccionan medidas proporcionales y se prueban. El principio de mínimo privilegio limita quién puede usar cada recurso; la mínima funcionalidad reduce servicios innecesarios.</p>
+<h2 id="perimetro">2. Seguridad perimetral y segmentación</h2>
+<div class="table-wrap" role="region" aria-label="Controles de seguridad de red" tabindex="0"><table><thead><tr><th scope="col">Control</th><th scope="col">Función defensiva</th><th scope="col">Límite</th></tr></thead><tbody>
+<tr><th scope="row">Cortafuegos</th><td>Permitir o denegar comunicaciones según política; uno con estado sigue contextos de conexión.</td><td>Un flujo permitido no es necesariamente una operación autorizada por la aplicación.</td></tr>
+<tr><th scope="row">DMZ</th><td>Zona separada para servicios expuestos y control de flujos entre zonas.</td><td>No es una excepción a las reglas ni acceso libre a bases de datos internas.</td></tr>
+<tr><th scope="row">WAF</th><td>Filtrado de peticiones web según reglas de aplicación.</td><td>No sustituye desarrollo seguro, actualizaciones ni comprobación de permisos.</td></tr>
+<tr><th scope="row">IDS / IPS</th><td>IDS detecta y alerta; IPS en línea puede impedir tráfico según política.</td><td>La cobertura y los falsos positivos requieren revisión.</td></tr>
+<tr><th scope="row">Proxy</th><td>Intermediación de clientes (directo) o servicios publicados (inverso).</td><td>Su posición no implica cifrado de todos los tramos.</td></tr>
+<tr><th scope="row">NAC y segmentación</th><td>Control de admisión por identidad/dispositivo y alcance entre segmentos.</td><td>Una VLAN sola no demuestra autorización ni aislamiento efectivo.</td></tr></tbody></table></div>
+<p>Diseña reglas desde necesidades de negocio: origen, destino, servicio y sentido explícitos; deniega lo que no se justifique, registra decisiones relevantes y revisa caducidad. En el anexo II del ENS, <strong>mp.com.1</strong> exige protección perimetral en las tres categorías y autorización previa de los flujos que la cruzan. <strong>mp.com.4</strong> trata la segregación de flujos; su aplicación depende de la categoría (no aplica BÁSICA, MEDIA y ALTA con refuerzos según tabla). No se reduce toda la seguridad a un único cortafuegos.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> NAT cambia direcciones; eso no equivale por sí mismo a una política de seguridad, cifrado o autorización de usuarios.</aside>
+<h2 id="vpn">3. Acceso remoto y redes privadas virtuales</h2>
+<p>Una VPN enlaza lógicamente equipos o redes sobre otra infraestructura. Un túnel no implica automáticamente cifrado: el diseño seguro debe elegir mecanismos criptográficos adecuados, autenticar extremos y limitar rutas y servicios. La VPN de acceso remoto conecta un usuario/dispositivo; la VPN entre sedes conecta redes mediante sus pasarelas. El acceso al expediente continúa requiriendo autorización de aplicación.</p>
+<div class="table-wrap" role="region" aria-label="Modalidades de acceso seguro" tabindex="0"><table><thead><tr><th scope="col">Modalidad</th><th scope="col">Uso típico</th><th scope="col">Comprobación</th></tr></thead><tbody>
+<tr><th scope="row">IPsec</th><td>Protección a nivel IP. Modo túnel encapsula el paquete IP original; transporte protege el contenido según protocolo sin añadir una cabecera IP externa de túnel.</td><td>Extremos, asociaciones de seguridad, algoritmos y selectores. IKEv2 negocia asociaciones y material de claves.</td></tr>
+<tr><th scope="row">VPN basada en TLS</th><td>Usa TLS para proteger comunicación con la pasarela; según producto puede dar acceso a aplicaciones o túneles de mayor alcance.</td><td>Validación de certificado y nombre, sesión, versión y alcance autorizado. No aceptar certificados inválidos.</td></tr>
+<tr><th scope="row">Túnel completo</th><td>Tráfico previsto encaminado por la pasarela corporativa, normalmente también destino general a Internet.</td><td>Control central, capacidad, DNS y rutas efectivas.</td></tr>
+<tr><th scope="row">Túnel dividido</th><td>Solo destinos/prefijos definidos viajan por VPN; resto usa conexión habitual.</td><td>La excepción debe responder a política y riesgo; no se presupone que todo tráfico quede protegido por VPN.</td></tr>
+<tr><th scope="row">Escritorio / aplicación remota</th><td>Se presenta la interfaz de una máquina o aplicación ejecutada en otro equipo, frente a proporcionar conectividad general.</td><td>Identidad, mínimo privilegio, redirecciones de ficheros/portapapeles, autorización y registro.</td></tr></tbody></table></div>
+<p>IPsec distingue AH (autenticidad/integridad sin confidencialidad) y ESP (puede proporcionar confidencialidad e integridad/autenticación según configuración). IKEv2 negocia autenticación y asociaciones; no es el mecanismo que transporta los datos de usuario cifrados. No memorices una supuesta suite universal: elige algoritmos y parámetros vigentes para el entorno aplicable.</p>
+<p>El ENS <strong>mp.com.2.1</strong> contempla VPN cifradas para comunicaciones que salen del dominio de seguridad, dentro de la medida de confidencialidad; <strong>op.acc.6 R8</strong> prescribe doble factor para acceso desde o a través de zonas no controladas. <strong>R9</strong> exige autorización, cifrado, registro de auditoría y, si el uso no es constante, deshabilitación fuera de necesidad; remite además a la ITS de interconexión. R8 y R9 forman parte de la medida en niveles BAJO, MEDIO y ALTO de las dimensiones indicadas. Verifica los refuerzos y el perfil aplicable, no solo el nombre de la tecnología.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Contraseña más PIN son dos secretos de conocimiento, no necesariamente dos factores independientes. Un segundo factor debe aportar una categoría distinta según mecanismo y política.</aside>
+<h2 id="puesto">4. Seguridad en el puesto de usuario</h2>
+<ul><li><strong>Configuración segura:</strong> sistema y software soportados, instalación autorizada, actualizaciones evaluadas, cortafuegos y protección del puesto. EDR aporta visibilidad y respuesta en el dispositivo; no garantiza detectar todo.</li><li><strong>Identidad y datos:</strong> cuenta individual ordinaria, privilegios administrativos separados, bloqueo de sesión, cifrado de almacenamiento cuando corresponda, copias verificadas y acceso a expedientes limitado.</li><li><strong>Higiene:</strong> comprueba remitentes y canales antes de actuar, no reutilices secretos, no apruebes solicitudes MFA inesperadas, no instales herramientas de ayuda de origen desconocido. Informa de incidentes por canal oficial.</li><li><strong>Dispositivo portátil:</strong> inventario y responsable, control físico, comunicación de pérdida, alcance mínimo y autorización previa para conexión desde redes no controladas. El ENS <strong>mp.eq.3</strong> contiene estos requisitos en todas las categorías; refuerzos R1/R2 para ALTA, R1 contempla la condición de confidencialidad MEDIO indicada en su texto.</li></ul>
+<p><strong>mp.eq.2</strong> se aplica por autenticidad en nivel MEDIO; en ALTO añade R1 (cierre posterior de sesiones). Diferencia el bloqueo local con reautenticación de la terminación de sesiones tras un plazo mayor; no inventes un tiempo universal.</p>
+<h2 id="remoto">5. Control remoto y soporte</h2>
+<p>El escritorio remoto (por ejemplo RDP), la administración por terminal (por ejemplo SSH), la asistencia con pantalla compartida y la gestión remota de dispositivos son herramientas distintas. Se usan exclusivamente bajo autorización, con canal protegido y limitación de alcance; no debe exponerse directamente la gestión administrativa a Internet cuando la política exige una pasarela protegida.</p>
+<ol><li>Registra incidencia, equipo, identidad del solicitante y tarea autorizada. Verifica el canal de comunicación y la identidad del técnico.</li><li>Selecciona herramienta aprobada, acceso temporal y privilegios mínimos. Si procede, solicita presencia o consentimiento del usuario conforme al procedimiento, sin asumir que una solicitud informal autoriza acceso amplio.</li><li>Controla transferencias, redirecciones y ejecución según necesidad. Documenta cambios y conserva registros de auditoría con acceso y retención controlados.</li><li>Comprueba restauración del servicio; cierra sesión, retira permisos temporales y deshabilita el acceso ocasional cuando termine. Si aparece una anomalía, escala a gestión de incidentes sin borrar evidencias.</li></ol>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Una herramienta de soporte aprobada puede ser utilizada indebidamente; la autorización se refiere a identidad, dispositivo, finalidad, ámbito y tiempo, no solo al nombre del programa.</aside>
+<h2 id="ficha">Ficha rápida</h2><p>Perímetro → flujos autorizados; DMZ → zona separada; NAT ≠ seguridad completa; IPsec túnel → paquete encapsulado; IKEv2 → asociaciones; TLS → canal/endpoints; VPN ≠ permisos universales; R8 → doble factor fuera de zona controlada; R9 → acceso autorizado/cifrado/registrado y ocasional desactivado; mp.eq.2 → bloqueo y, en ALTO, cierre posterior; soporte → alcance temporal y trazabilidad.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S24-001" data-key="0"><legend>1. La conexión a una aplicación está cifrada, pero un usuario autenticado puede leer expedientes que no le corresponden. ¿Qué debe corregirse?</legend>
+<label><input type="radio" name="JCCM-INF-S24-001" value="0"> A. La autorización de acceso a los expedientes</label>
+<label><input type="radio" name="JCCM-INF-S24-001" value="1"> B. Solo el nombre del certificado TLS</label>
+<label><input type="radio" name="JCCM-INF-S24-001" value="2"> C. El tamaño de la pantalla</label>
+<label><input type="radio" name="JCCM-INF-S24-001" value="3"> D. Únicamente la velocidad del enlace</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El canal no sustituye al control de permisos sobre recursos.</li><li>No resuelve un permiso excesivo.</li><li>No altera el derecho de acceso.</li><li>El problema no es de caudal.</li></ol><p><strong>Trampa de examen.</strong> Autenticar identifica al usuario. Autorizar determina sus permisos.</p><a href="#objetivos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S24-002" data-key="2"><legend>2. Según mp.com.1 del ENS, ¿qué condición afecta a los flujos que atraviesan el perímetro?</legend>
+<label><input type="radio" name="JCCM-INF-S24-002" value="0"> A. Pueden autorizarse retrospectivamente de manera ordinaria</label>
+<label><input type="radio" name="JCCM-INF-S24-002" value="1"> B. Están siempre permitidos si usan HTTPS</label>
+<label><input type="radio" name="JCCM-INF-S24-002" value="2"> C. Requieren autorización previa</label>
+<label><input type="radio" name="JCCM-INF-S24-002" value="3"> D. Solo se controlan en categoría ALTA</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>La medida exige autorización anterior al flujo.</li><li>El protocolo no equivale a aprobación.</li><li>Así se establece para el perímetro seguro.</li><li>La medida se aplica a las tres categorías.</li></ol><p><strong>Trampa de examen.</strong> El registro posterior no reemplaza la autorización previa.</p><a href="#perimetro">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S24-003" data-key="1"><legend>3. Una sede web pública se despliega en una DMZ. ¿Qué diseño es más coherente con la seguridad perimetral?</legend>
+<label><input type="radio" name="JCCM-INF-S24-003" value="0"> A. Permitir cualquier acceso desde DMZ a la red interna</label>
+<label><input type="radio" name="JCCM-INF-S24-003" value="1"> B. Autorizar solo comunicaciones justificadas entre zonas</label>
+<label><input type="radio" name="JCCM-INF-S24-003" value="2"> C. Eliminar controles en el lado interno</label>
+<label><input type="radio" name="JCCM-INF-S24-003" value="3"> D. Atribuir por defecto privilegios administrativos a usuarios web</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No respeta separación ni alcance mínimo.</li><li>La DMZ conserva controles y reglas entre zonas.</li><li>La ubicación no elimina riesgos.</li><li>Confunde acceso público y administración.</li></ol><p><strong>Trampa de examen.</strong> Publicar un servicio no obliga a exponer la red interna.</p><a href="#perimetro">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S24-004" data-key="3"><legend>4. ¿Qué distingue el modo túnel de IPsec respecto al modo transporte?</legend>
+<label><input type="radio" name="JCCM-INF-S24-004" value="0"> A. Solo funciona con aplicaciones web</label>
+<label><input type="radio" name="JCCM-INF-S24-004" value="1"> B. No puede proteger paquetes IP</label>
+<label><input type="radio" name="JCCM-INF-S24-004" value="2"> C. Garantiza permiso sobre todos los recursos</label>
+<label><input type="radio" name="JCCM-INF-S24-004" value="3"> D. Encapsula el paquete IP original con una cabecera IP externa</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>IPsec opera a nivel IP.</li><li>El paquete IP es precisamente el objeto encapsulado en túnel.</li><li>No concede permisos de aplicación.</li><li>Es la característica del modo túnel.</li></ol><p><strong>Trampa de examen.</strong> Comprueba qué cabecera viaja dentro del túnel.</p><a href="#vpn">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S24-005" data-key="1"><legend>5. ¿Cuál es la función principal de IKEv2 al usar IPsec?</legend>
+<label><input type="radio" name="JCCM-INF-S24-005" value="0"> A. Asignar permisos NTFS a documentos</label>
+<label><input type="radio" name="JCCM-INF-S24-005" value="1"> B. Negociar asociaciones de seguridad y claves con autenticación</label>
+<label><input type="radio" name="JCCM-INF-S24-005" value="2"> C. Reemplazar la copia de seguridad</label>
+<label><input type="radio" name="JCCM-INF-S24-005" value="3"> D. Ser el servicio de escritorio remoto</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Son permisos de archivo.</li><li>Establece y mantiene asociaciones criptográficas.</li><li>Tiene finalidad distinta.</li><li>No proporciona interfaz de escritorio.</li></ol><p><strong>Trampa de examen.</strong> Negociar asociaciones y transportar datos son tareas distintas.</p><a href="#vpn">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S24-006" data-key="0"><legend>6. En un túnel dividido, solo los prefijos corporativos definidos se encaminan por VPN. ¿Qué afirmación es correcta?</legend>
+<label><input type="radio" name="JCCM-INF-S24-006" value="0"> A. No se puede presumir que todo el tráfico de Internet pase por la pasarela corporativa</label>
+<label><input type="radio" name="JCCM-INF-S24-006" value="1"> B. Todo tráfico necesariamente pasa por el túnel</label>
+<label><input type="radio" name="JCCM-INF-S24-006" value="2"> C. La VPN concede acceso a cualquier expediente</label>
+<label><input type="radio" name="JCCM-INF-S24-006" value="3"> D. El cifrado de disco deja de ser relevante</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>La ruta de otros destinos utiliza la configuración habitual.</li><li>Contradice la premisa de rutas selectivas.</li><li>Autorización de recursos es independiente.</li><li>Protección local y de tránsito son distintas.</li></ol><p><strong>Trampa de examen.</strong> Revisa qué destinos incluye la política de rutas.</p><a href="#vpn">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S24-007" data-key="3"><legend>7. En el ENS op.acc.6 R8, el acceso desde o a través de zonas no controladas requiere, según el supuesto previsto, ¿qué medida?</legend>
+<label><input type="radio" name="JCCM-INF-S24-007" value="0"> A. Solo nombre de usuario</label>
+<label><input type="radio" name="JCCM-INF-S24-007" value="1"> B. Dos contraseñas del mismo tipo como dos factores distintos</label>
+<label><input type="radio" name="JCCM-INF-S24-007" value="2"> C. Acceso sin autenticar desde Internet</label>
+<label><input type="radio" name="JCCM-INF-S24-007" value="3"> D. Doble factor conforme a R2, R3 o R4</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Identificación sin prueba no basta.</li><li>No aportan categorías diferentes de factor por sí solas.</li><li>Contradice la exigencia.</li><li>Es la regla del refuerzo R8.</li></ol><p><strong>Trampa de examen.</strong> Importa la zona desde la que se accede o por la que se transita.</p><a href="#vpn">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S24-008" data-key="2"><legend>8. El acceso remoto de soporte de un sistema sujeto al ENS es ocasional. Terminada la intervención, ¿qué prevé el refuerzo R9 en relación con su disponibilidad?</legend>
+<label><input type="radio" name="JCCM-INF-S24-008" value="0"> A. Mantenerlo habilitado indefinidamente</label>
+<label><input type="radio" name="JCCM-INF-S24-008" value="1"> B. Eliminar todos los registros de conexión</label>
+<label><input type="radio" name="JCCM-INF-S24-008" value="2"> C. Dejarlo inhabilitado hasta que vuelva a ser necesario</label>
+<label><input type="radio" name="JCCM-INF-S24-008" value="3"> D. Compartir una credencial entre técnicos</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>El uso no constante requiere limitar su habilitación.</li><li>R9 exige registros de auditoría.</li><li>Se activa únicamente cuando sea necesario si no se usa constantemente.</li><li>No garantiza identidad ni mínimo privilegio.</li></ol><p><strong>Trampa de examen.</strong> Terminar una sesión y deshabilitar el acceso ocasional son acciones distintas.</p><a href="#vpn">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S24-009" data-key="0"><legend>9. En mp.eq.2 del ENS, para autenticidad ALTA, ¿qué añade R1 respecto al bloqueo por inactividad?</legend>
+<label><input type="radio" name="JCCM-INF-S24-009" value="0"> A. Cancelar las sesiones abiertas desde el puesto al transcurrir un plazo posterior al bloqueo</label>
+<label><input type="radio" name="JCCM-INF-S24-009" value="1"> B. Fijar universalmente cinco minutos exactos</label>
+<label><input type="radio" name="JCCM-INF-S24-009" value="2"> C. Suprimir la reautenticación tras bloqueo</label>
+<label><input type="radio" name="JCCM-INF-S24-009" value="3"> D. Publicar las credenciales de recuperación</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>R1 contempla cierre de sesiones después de un tiempo superior.</li><li>El texto no impone ese minuto universal.</li><li>El bloqueo requiere nueva autenticación.</li><li>Contradice la protección de credenciales.</li></ol><p><strong>Trampa de examen.</strong> El segundo umbral añade una actuación al bloqueo inicial.</p><a href="#puesto">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S24-010" data-key="3"><legend>10. Una persona recibe una solicitud MFA inesperada que no corresponde a una conexión que inició. ¿Qué actuación es apropiada?</legend>
+<label><input type="radio" name="JCCM-INF-S24-010" value="0"> A. Aprobarla para que deje de aparecer</label>
+<label><input type="radio" name="JCCM-INF-S24-010" value="1"> B. Enviar su contraseña al remitente</label>
+<label><input type="radio" name="JCCM-INF-S24-010" value="2"> C. Deshabilitar toda la protección del puesto</label>
+<label><input type="radio" name="JCCM-INF-S24-010" value="3"> D. Rechazar la solicitud e informar por el canal oficial</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Podría autorizar una sesión ajena.</li><li>Expondría la credencial.</li><li>Aumenta riesgo sin solucionar el incidente.</li><li>Protege acceso y activa el procedimiento de incidente.</li></ol><p><strong>Trampa de examen.</strong> Una solicitud inesperada no acredita que hayas iniciado sesión.</p><a href="#puesto">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S24-011" data-key="2"><legend>11. El técnico tiene permiso temporal para reparar la impresora de un puesto. ¿Qué alcance es más adecuado?</legend>
+<label><input type="radio" name="JCCM-INF-S24-011" value="0"> A. Acceso permanente a todos los puestos</label>
+<label><input type="radio" name="JCCM-INF-S24-011" value="1"> B. Copiar todos los archivos del usuario</label>
+<label><input type="radio" name="JCCM-INF-S24-011" value="2"> C. Sesión autorizada y privilegios mínimos sobre el equipo/tarea asignados</label>
+<label><input type="radio" name="JCCM-INF-S24-011" value="3"> D. Modificar los roles del directorio sin necesidad</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Excede alcance y duración.</li><li>No es necesario y afecta a privacidad.</li><li>Cumple finalidad, ámbito y tiempo concedidos.</li><li>Sería una ampliación no autorizada.</li></ol><p><strong>Trampa de examen.</strong> El permiso para una tarea tiene límites de objeto y tiempo.</p><a href="#remoto">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S24-012" data-key="1"><legend>12. Tras una asistencia remota detectas cambios inesperados y sospechas de un incidente. ¿Qué hacer?</legend>
+<label><input type="radio" name="JCCM-INF-S24-012" value="0"> A. Borrar los registros para restablecer el sistema</label>
+<label><input type="radio" name="JCCM-INF-S24-012" value="1"> B. Conservar evidencia, informar al equipo de incidentes y seguir el procedimiento</label>
+<label><input type="radio" name="JCCM-INF-S24-012" value="2"> C. Continuar actuaciones fuera del alcance sin informar</label>
+<label><input type="radio" name="JCCM-INF-S24-012" value="3"> D. Publicar una captura con datos personales</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Elimina trazabilidad útil.</li><li>Permite investigación y contención autorizadas.</li><li>Desborda el alcance y puede complicar análisis.</li><li>Expone información innecesariamente.</li></ol><p><strong>Trampa de examen.</strong> Restaurar sin preservar evidencia puede impedir el diagnóstico.</p><a href="#remoto">Repasar este apartado</a></details></fieldset>
+</section><div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" tabindex="-1"></p>
+<h2 id="caso">Supuesto práctico: asistencia a un puesto de registro</h2>
+<p>Un organismo sujeto al ENS permite asistencia puntual. La política autoriza al técnico entrar desde Internet al puesto P7 mediante plataforma administrada y VPN, con doble factor y conexión cifrada. Solo debe diagnosticar un cliente de impresión, sin acceder a expedientes. Se propone dejar la herramienta siempre activa y compartir una cuenta de soporte. La política de red establece que la VPN de soporte solo permite acceso a los recursos definidos.</p>
+<ol><li>Separa protección perimetral, VPN y autorización del puesto y aplicación.</li><li>Indica qué condiciones de R8 y R9 son relevantes para el acceso puntual desde Internet.</li><li>Valora compartir una cuenta y dejar activa la herramienta después del trabajo.</li><li>Define una comprobación final y tratamiento de registros sin acceder a expedientes ni copiarlos.</li></ol>
+<details><summary>Solución y pauta (1 punto por apartado)</summary><ol><li>Flujos previamente autorizados en perímetro; VPN protege comunicación, no concede todos los permisos. Limitar a P7/servicio y tarea, y no abrir red interna ni expediente.</li><li>R8: doble factor conforme a mecanismos previstos. R9: autorización, tráfico cifrado, registros de auditoría, ITS aplicable y deshabilitación del acceso ocasional cuando no haga falta.</li><li>Cuenta individual y privilegio mínimo con duración limitada. No compartir credenciales ni dejar acceso puntual habilitado indefinidamente. Presencia/consentimiento según procedimiento.</li><li>Probar impresión con documento sintético, confirmar servicio, cerrar sesión, retirar privilegio temporal y deshabilitar acceso; conservar registro de identidad, equipo, tiempo y cambios conforme a política, sin datos de expedientes.</li></ol><p>Nota orientativa de 0 a 4, no baremo oficial.</p></details>
+<h2>Fuentes y reutilización</h2><ul><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191">RD 311/2022, ENS</a>, anexo II op.acc.6 R8/R9, mp.com.1/2/4, mp.eq.2/3 y op.exp.2; texto consolidado al corte editorial.</li><li><a href="https://www.rfc-editor.org/info/rfc4301/">RFC 4301</a>, arquitectura IPsec y modos; <a href="https://www.rfc-editor.org/info/rfc7296/">RFC 7296</a>, IKEv2.</li><li><a href="https://www.cisa.gov/sites/default/files/2023-06/guide_to_securing_remote_access_software.pdf">CISA, guía de defensa de herramientas de acceso remoto</a>, selección y uso autorizado, protección y registro.</li></ul>
+<p>Repaso adicional sin duplicar banco: <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-35">TIC Toledo T35</a> 006/008 y <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-39">T39</a> 001–008. Diez preguntas existentes; conserva el formato específico JCCM.</p>
+</main>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

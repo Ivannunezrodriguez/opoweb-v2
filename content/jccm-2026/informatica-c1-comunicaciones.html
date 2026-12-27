@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comunicaciones y medios · T32 Informática C1 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main><nav aria-label="Estudio"><a href="index.html#jccm-informatica">JCCM · Informática C1</a><a href="programas.html#diagnostico-informatica">Visor de programas</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Informática C1 · Tema 32 · Parte específica 22 · <strong>26/12/2026</strong></p>
+<h1>Comunicaciones: medios, modos, equipos y tecnologías móviles</h1>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_0.pdf#page=2">Programa oficial, parte específica 22</a> · Comunicaciones. Medios de transmisión. Modos de comunicación. Equipos terminales y equipos de interconexión y conmutación. Comunicaciones móviles e inalámbricas.</p>
+<p>Una oficina móvil debe enviar actas, capturar lecturas de sensores y conectar con la sede central. La misma información puede viajar por fibra, cobre o radio. Hay que elegir el medio y el modo teniendo en cuenta el alcance, el ruido, el caudal y el servicio.</p>
+<h2 id="comunicacion">1. Elementos y magnitudes de la comunicación</h2>
+<p>El emisor codifica información, la transmite mediante una señal por el canal y el receptor la interpreta conforme al protocolo. El ruido y la atenuación pueden degradar la señal. La modulación modifica propiedades de una portadora (por ejemplo amplitud, frecuencia o fase) para representar información; no es lo mismo que comprimir o cifrar datos.</p>
+<ul><li><strong>Ancho de banda:</strong> en señales, intervalo de frecuencias en Hz; por extensión en redes se usa capacidad de transferencia en bit/s. Conviene distinguir las unidades.</li><li><strong>Caudal:</strong> cantidad de datos realmente transferida por unidad de tiempo; caudal útil excluye sobrecarga y retransmisiones.</li><li><strong>Latencia:</strong> demora por propagación, transmisión, colas y procesamiento. El jitter es la variación del retardo.</li><li><strong>Baudio:</strong> símbolos por segundo. En una modulación ideal con cuatro símbolos equiprobables que representan dos bits cada uno, 1.000 símbolos/s representan 2.000 bit/s antes de codificación y sobrecarga.</li></ul>
+<h2 id="medios">2. Medios guiados y no guiados</h2>
+<div class="table-wrap" role="region" aria-label="Comparación de medios" tabindex="0"><table><thead><tr><th scope="col">Medio</th><th scope="col">Señal y ventajas</th><th scope="col">Condicionantes</th></tr></thead><tbody>
+<tr><th scope="row">Par trenzado</th><td>Señal eléctrica sobre pares; solución común en oficinas. El trenzado ayuda a reducir acoplamientos.</td><td>Longitud, categoría, diafonía, temperatura, conectores y entorno.</td></tr>
+<tr><th scope="row">Coaxial</th><td>Conductor central y pantalla; distribución RF y acceso por cable.</td><td>Impedancia, conectores, atenuación y distribución compartida según sistema.</td></tr>
+<tr><th scope="row">Fibra multimodo</th><td>Señal óptica con varios modos de propagación; enlaces habituales de edificio/centro de datos.</td><td>Dispersión modal y compatibilidad del transceptor, fibra y conectores.</td></tr>
+<tr><th scope="row">Fibra monomodo</th><td>Propagación fundamental; facilita enlaces ópticos de mayor alcance.</td><td>Presupuesto óptico, longitud, dispersión, limpieza y transceptores compatibles.</td></tr>
+<tr><th scope="row">Radio terrestre</th><td>Ondas electromagnéticas por el espacio; Wi-Fi, móvil y microondas.</td><td>Espectro, obstáculos, interferencias, cobertura y límites regulatorios.</td></tr>
+<tr><th scope="row">Satélite</th><td>Comunicación por radio con estación espacial, útil en zonas remotas.</td><td>Órbita y trayecto afectan latencia; cobertura y visibilidad según servicio.</td></tr></tbody></table></div>
+<p>En fibra no circula una señal eléctrica por el núcleo: es inmune a las interferencias electromagnéticas en el trayecto óptico. No implica alcance ilimitado ni resistencia a curvaturas o daños. Un enlace óptico se diseña calculando pérdidas de fibra, empalmes y conectores, más margen, frente al presupuesto del emisor/receptor.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> Un enlace de 2 km con 0,4 dB/km y 1,2 dB de pérdidas adicionales suma 2 dB. Si el presupuesto disponible es 5 dB, el margen teórico es 3 dB antes de otras reservas; no sustituye a la certificación.</aside>
+<h2 id="modos">3. Modos de comunicación y conmutación</h2>
+<div class="table-wrap" role="region" aria-label="Modos de comunicación" tabindex="0"><table><thead><tr><th scope="col">Modo</th><th scope="col">Descripción</th><th scope="col">Ejemplo didáctico</th></tr></thead><tbody>
+<tr><th scope="row">Simplex</th><td>Solo un sentido de transmisión.</td><td>Difusión radiofónica sin canal de retorno en ese servicio.</td></tr>
+<tr><th scope="row">Semidúplex</th><td>Ambos sentidos, pero no simultáneamente.</td><td>Walkie-talkie con turnos de pulsar para hablar.</td></tr>
+<tr><th scope="row">Dúplex completo</th><td>Ambos sentidos al mismo tiempo.</td><td>Ethernet conmutada full-duplex.</td></tr>
+<tr><th scope="row">Serie / paralelo</th><td>Bits sucesivos por canal frente a varios simultáneos por líneas.</td><td>Serie no equivale por ello a menor velocidad total.</td></tr>
+<tr><th scope="row">Síncrona / asíncrona</th><td>Sincronización común o recuperada frente a delimitación de unidades independientes.</td><td>Una UART asíncrona usa bits de inicio y parada.</td></tr></tbody></table></div>
+<p>El direccionamiento también es independiente: unicast a un destinatario, multicast a un grupo y broadcast al dominio que lo admite. La multiplexación comparte recursos mediante tiempo (TDM), frecuencias (FDM) o longitudes de onda (WDM); no confundirla con los sentidos de transmisión.</p>
+<p>En conmutación de circuitos se establece un recurso/camino dedicado para una comunicación. En conmutación de paquetes se dividen datos en unidades que comparten enlaces y pueden experimentar colas. En una red IP el encaminamiento decide el siguiente salto; no garantiza que todos los paquetes sigan el mismo recorrido ni que lleguen en orden.</p>
+<h2 id="equipos">4. Equipos terminales, interconexión y conmutación</h2>
+<ul><li><strong>ETD/DTE:</strong> equipo terminal que origina o recibe datos, por ejemplo un ordenador. <strong>ETCD/DCE</strong> adapta la conexión al medio o servicio; en interfaces históricas, puede aportar sincronismo.</li><li><strong>Módem:</strong> modula y demodula señales para el medio correspondiente. Una ONT termina una red óptica pasiva en el lado del abonado; no debe confundirse con un router aunque ambos se integren en una caja.</li><li><strong>Transceptor:</strong> transmite y recibe por un medio; módulos SFP compatibles adaptan interfaces a cobre o fibra. No todos los SFP y fibras son intercambiables.</li><li><strong>Repetidor:</strong> regenera señal. <strong>Switch:</strong> conmuta tramas, habitualmente según MAC/VLAN. <strong>Router:</strong> encamina paquetes IP. <strong>Pasarela:</strong> término que depende del contexto; puede traducir protocolos o conectar servicios diferentes.</li><li><strong>Punto de acceso:</strong> proporciona acceso WLAN a clientes. <strong>Estación base:</strong> interfaz radio de una red celular, coordinada con la red de acceso y el núcleo.</li></ul>
+<p>Un equipo doméstico o de oficina puede integrar módem/ONT, router, switch y AP; identifica la función concreta antes de escoger la respuesta de examen.</p>
+<h2 id="movil">5. Redes móviles e inalámbricas</h2>
+<p>En telefonía celular la zona de servicio se divide en celdas que usan recursos radio coordinados. El terminal se asocia a la red, se autentica y puede cambiar de celda mediante <em>handover</em>. El núcleo de red gestiona servicios y movilidad. Un operador puede ofrecer varias tecnologías en la misma ubicación.</p>
+<ul><li><strong>2G:</strong> GSM y evolución GPRS/EDGE para datos. <strong>3G:</strong> UMTS/HSPA, banda ancha móvil de generaciones anteriores. Son tecnologías históricas; no se presupone que una red concreta siga operativa.</li><li><strong>4G:</strong> familia de banda ancha LTE/LTE-Advanced; IMT-Advanced corresponde a la definición UIT de cuarta generación. <strong>5G:</strong> IMT-2020, radio NR y evoluciones. En despliegue no autónomo (NSA) puede apoyarse en infraestructura 4G; en autónomo (SA) utiliza acceso y núcleo 5G sin requerir esa red 4G subyacente.</li><li><strong>Wi-Fi:</strong> IEEE 802.11 para WLAN. Infraestructura con AP o modos directos según tecnología. 2,4/5/6 GHz son bandas posibles según generación, equipo y regulación; no todos los clientes soportan todas.</li><li><strong>Bluetooth:</strong> radio de corto alcance para periféricos y otros servicios. Classic y Low Energy (LE) tienen perfiles y características distintas; LE está orientado a eficiencia energética y también permite casos de audio compatibles.</li><li><strong>NFC:</strong> comunicación de proximidad a distancia muy corta, por ejemplo lectura de etiquetas o identificación/contactless; no reemplaza una WLAN de oficina.</li></ul>
+<p>En Wi-Fi, los equipos comparten el medio y deben evitar o gestionar contenciones; no se debe asumir una capacidad útil igual a la velocidad PHY indicada por un dispositivo. Planifica cobertura y canales según medición, autenticación (por ejemplo WPA2/WPA3 según equipos y política), aislamiento de invitados y actualización. Una red celular de respaldo exige comprobar cobertura, capacidad, contrato y conmutación real; no garantiza disponibilidad ilimitada.</p>
+<aside>⚠️ <strong>¡Foco Examen!:</strong> 5G celular no significa Wi-Fi de 5 GHz. Son tecnologías y nomenclaturas diferentes. Una conexión radio asociada tampoco demuestra que la aplicación pueda comunicarse.</aside>
+<h2 id="ficha">Ficha rápida</h2><p>Simplex → un sentido; half-duplex → turnos; full-duplex → simultáneo; baudio → símbolos/s; bit/s → bits/s; WDM → longitudes de onda; ONT → acceso óptico; switch → tramas; router → paquetes; handover → cambio de celda; NSA → puede apoyarse en 4G; BLE → eficiencia y perfiles compatibles.</p>
+<h2 id="test">Test de 12 preguntas</h2><p>Ejercicios originales sin penalización. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript>
+<section id="preguntas" aria-label="Preguntas de práctica">
+<fieldset id="JCCM-INF-S22-001" data-key="2"><legend>1. En una modulación ideal sin codificación ni sobrecarga, cada símbolo representa 3 bits y se envían 2.000 símbolos/s. ¿Cuál es la tasa binaria?</legend>
+<label><input type="radio" name="JCCM-INF-S22-001" value="0"> A. 2.000 bit/s</label>
+<label><input type="radio" name="JCCM-INF-S22-001" value="1"> B. 3.000 bit/s</label>
+<label><input type="radio" name="JCCM-INF-S22-001" value="2"> C. 6.000 bit/s</label>
+<label><input type="radio" name="JCCM-INF-S22-001" value="3"> D. 6.000 byte/s</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Es la tasa de símbolos.</li><li>No multiplica por la tasa de símbolos.</li><li>2.000 × 3 = 6.000 bit/s.</li><li>Confunde bits con bytes.</li></ol><p><strong>Trampa de examen.</strong> Un símbolo puede transportar varios bits.</p><a href="#comunicacion">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S22-002" data-key="0"><legend>2. Al medir llamadas de voz, el retardo de llegada de paquetes cambia de unos a otros. ¿Qué magnitud describe específicamente esa variación?</legend>
+<label><input type="radio" name="JCCM-INF-S22-002" value="0"> A. Jitter</label>
+<label><input type="radio" name="JCCM-INF-S22-002" value="1"> B. Capacidad del enlace</label>
+<label><input type="radio" name="JCCM-INF-S22-002" value="2"> C. Potencia nominal</label>
+<label><input type="radio" name="JCCM-INF-S22-002" value="3"> D. Longitud de onda</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Es la variación del retardo entre paquetes.</li><li>Mide tasa máxima o disponible, no variabilidad temporal.</li><li>No describe variación de demora.</li><li>Caracteriza una señal periódica.</li></ol><p><strong>Trampa de examen.</strong> Mide la variación del retardo, no solo su media.</p><a href="#comunicacion">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S22-003" data-key="3"><legend>3. Se necesita un enlace por una canalización con fuerte interferencia electromagnética. ¿Qué medio no transporta señal eléctrica en su trayecto transmisor?</legend>
+<label><input type="radio" name="JCCM-INF-S22-003" value="0"> A. Par trenzado sin pantalla</label>
+<label><input type="radio" name="JCCM-INF-S22-003" value="1"> B. Cable coaxial</label>
+<label><input type="radio" name="JCCM-INF-S22-003" value="2"> C. Par trenzado apantallado</label>
+<label><input type="radio" name="JCCM-INF-S22-003" value="3"> D. Fibra óptica</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Usa señales eléctricas balanceadas.</li><li>Sigue transmitiendo señal electromagnética guiada por conductores.</li><li>La pantalla reduce interferencias, pero la señal es eléctrica.</li><li>Transporta luz por la fibra.</li></ol><p><strong>Trampa de examen.</strong> La inmunidad a interferencias electromagnéticas depende del medio.</p><a href="#medios">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S22-004" data-key="1"><legend>4. Un enlace óptico tiene presupuesto 8 dB, pérdidas de fibra 3 dB y de conectores/empalmes 2 dB. Sin otras pérdidas ni reservas, ¿qué margen queda?</legend>
+<label><input type="radio" name="JCCM-INF-S22-004" value="0"> A. 5 dB</label>
+<label><input type="radio" name="JCCM-INF-S22-004" value="1"> B. 3 dB</label>
+<label><input type="radio" name="JCCM-INF-S22-004" value="2"> C. 8 dB</label>
+<label><input type="radio" name="JCCM-INF-S22-004" value="3"> D. 13 dB</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Son las pérdidas totales.</li><li>8 − (3+2) = 3 dB.</li><li>Es el presupuesto inicial.</li><li>Suma pérdidas al presupuesto en vez de restarlas.</li></ol><p><strong>Trampa de examen.</strong> Resta todas las pérdidas al presupuesto disponible.</p><a href="#medios">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S22-005" data-key="0"><legend>5. Dos operadores de radio pueden hablar y escuchar por el mismo canal, pero deben alternar turnos. ¿Qué modo describe ese servicio?</legend>
+<label><input type="radio" name="JCCM-INF-S22-005" value="0"> A. Semidúplex</label>
+<label><input type="radio" name="JCCM-INF-S22-005" value="1"> B. Simplex</label>
+<label><input type="radio" name="JCCM-INF-S22-005" value="2"> C. Dúplex completo</label>
+<label><input type="radio" name="JCCM-INF-S22-005" value="3"> D. Paralelo</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Es comunicación bidireccional no simultánea.</li><li>Solo admite un sentido.</li><li>Admite simultaneidad de ambos sentidos.</li><li>Describe varias líneas o bits, no turnos.</li></ol><p><strong>Trampa de examen.</strong> Compartir ambos sentidos no implica simultaneidad.</p><a href="#modos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S22-006" data-key="2"><legend>6. Un enlace óptico transmite varios canales por una fibra usando diferentes longitudes de onda. ¿Cómo se llama el reparto?</legend>
+<label><input type="radio" name="JCCM-INF-S22-006" value="0"> A. TDM</label>
+<label><input type="radio" name="JCCM-INF-S22-006" value="1"> B. Modulación de amplitud exclusivamente</label>
+<label><input type="radio" name="JCCM-INF-S22-006" value="2"> C. WDM</label>
+<label><input type="radio" name="JCCM-INF-S22-006" value="3"> D. Semidúplex</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Reparte intervalos temporales.</li><li>No describe separación por longitud de onda.</li><li>Multiplexación por división de longitud de onda.</li><li>Describe los sentidos de comunicación.</li></ol><p><strong>Trampa de examen.</strong> Las longitudes de onda son el criterio de separación.</p><a href="#modos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S22-007" data-key="1"><legend>7. En una red los datos se dividen en unidades que comparten enlaces y pueden sufrir colas. ¿Qué modelo es?</legend>
+<label><input type="radio" name="JCCM-INF-S22-007" value="0"> A. Circuito dedicado durante toda la sesión</label>
+<label><input type="radio" name="JCCM-INF-S22-007" value="1"> B. Conmutación de paquetes</label>
+<label><input type="radio" name="JCCM-INF-S22-007" value="2"> C. Simplex</label>
+<label><input type="radio" name="JCCM-INF-S22-007" value="3"> D. Comunicación sin protocolo</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Reserva camino/recurso para la comunicación.</li><li>Unidades discretas comparten capacidad.</li><li>No indica cómo se asigna el recurso.</li><li>Los paquetes requieren reglas para ser tratados.</li></ol><p><strong>Trampa de examen.</strong> Dividir en paquetes no reserva un circuito extremo a extremo.</p><a href="#modos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S22-008" data-key="3"><legend>8. ¿Qué equipo termina en el lado del abonado una red óptica pasiva?</legend>
+<label><input type="radio" name="JCCM-INF-S22-008" value="0"> A. Hub</label>
+<label><input type="radio" name="JCCM-INF-S22-008" value="1"> B. Servidor DHCP</label>
+<label><input type="radio" name="JCCM-INF-S22-008" value="2"> C. Punto de acceso WLAN</label>
+<label><input type="radio" name="JCCM-INF-S22-008" value="3"> D. ONT</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Repite señales de su red local.</li><li>Distribuye configuración IP.</li><li>Proporciona enlace radio WLAN.</li><li>Es el terminal de acceso óptico.</li></ol><p><strong>Trampa de examen.</strong> Distingue el extremo del abonado del extremo del operador.</p><a href="#equipos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S22-009" data-key="2"><legend>9. Una oficina conecta dos redes IP a través de un equipo que consulta rutas para decidir el siguiente salto. ¿Cuál es esa función?</legend>
+<label><input type="radio" name="JCCM-INF-S22-009" value="0"> A. Modulación de portadora exclusivamente</label>
+<label><input type="radio" name="JCCM-INF-S22-009" value="1"> B. Conmutación por MAC exclusivamente</label>
+<label><input type="radio" name="JCCM-INF-S22-009" value="2"> C. Encaminamiento IP</label>
+<label><input type="radio" name="JCCM-INF-S22-009" value="3"> D. Terminación de fibra pasiva</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Adapta señal, no decide ruta IP.</li><li>Conmuta tramas de capa 2.</li><li>Selecciona el siguiente salto en la red.</li><li>No implica una tabla de rutas.</li></ol><p><strong>Trampa de examen.</strong> El criterio es si hay que atravesar redes distintas.</p><a href="#equipos">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S22-010" data-key="1"><legend>10. El terminal móvil cambia de celda para continuar un servicio en movimiento. ¿Cómo se denomina ese procedimiento?</legend>
+<label><input type="radio" name="JCCM-INF-S22-010" value="0"> A. Broadcast</label>
+<label><input type="radio" name="JCCM-INF-S22-010" value="1"> B. Handover</label>
+<label><input type="radio" name="JCCM-INF-S22-010" value="2"> C. WDM</label>
+<label><input type="radio" name="JCCM-INF-S22-010" value="3"> D. Baudio</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Es difusión según dominio.</li><li>Transfiere servicio o conexión a otra celda conforme al sistema.</li><li>Multiplexa por longitud de onda.</li><li>Unidad de símbolos por segundo.</li></ol><p><strong>Trampa de examen.</strong> El cambio de celda no exige cambiar de operador.</p><a href="#movil">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S22-011" data-key="3"><legend>11. En la distinción básica entre 5G SA y NSA, ¿qué caracteriza al modelo autónomo?</legend>
+<label><input type="radio" name="JCCM-INF-S22-011" value="0"> A. Necesita siempre un núcleo 4G para prestar servicio</label>
+<label><input type="radio" name="JCCM-INF-S22-011" value="1"> B. Es una WLAN de 5 GHz</label>
+<label><input type="radio" name="JCCM-INF-S22-011" value="2"> C. Es una red sin autenticación</label>
+<label><input type="radio" name="JCCM-INF-S22-011" value="3"> D. Acceso y núcleo 5G sin depender de una red 4G subyacente</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Describe la dependencia que SA evita.</li><li>Confunde generación celular con frecuencia Wi-Fi.</li><li>Las tecnologías móviles incluyen mecanismos de autenticación.</li><li>SA dispone de arquitectura 5G de acceso y núcleo.</li></ol><p><strong>Trampa de examen.</strong> La arquitectura del núcleo diferencia SA de NSA.</p><a href="#movil">Repasar este apartado</a></details></fieldset>
+<fieldset id="JCCM-INF-S22-012" data-key="0"><legend>12. Se desean sensores de batería que envíen periódicamente pequeñas lecturas a un receptor próximo. ¿Qué tecnología de la lista está específicamente orientada a comunicación radio eficiente de corto alcance?</legend>
+<label><input type="radio" name="JCCM-INF-S22-012" value="0"> A. Bluetooth LE</label>
+<label><input type="radio" name="JCCM-INF-S22-012" value="1"> B. Fibra monomodo</label>
+<label><input type="radio" name="JCCM-INF-S22-012" value="2"> C. Coaxial de TV</label>
+<label><input type="radio" name="JCCM-INF-S22-012" value="3"> D. Satélite geoestacionario</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>LE se diseñó para casos de bajo consumo, según configuración.</li><li>La fibra monomodo guía luz por un filamento óptico y exige una conexión física.</li><li>El coaxial conduce la señal por conductores metálicos y requiere cableado hasta el receptor.</li><li>No es una radio local de proximidad.</li></ol><p><strong>Trampa de examen.</strong> El consumo importa tanto como el alcance.</p><a href="#movil">Repasar este apartado</a></details></fieldset>
+</section><div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" tabindex="-1"></p>
+<h2 id="caso">Supuesto práctico: atención municipal itinerante</h2>
+<p>Una unidad móvil necesita subir 180 MB de documentos por un enlace de respaldo cuyo caudal útil medido y constante para este ejercicio es 12 Mbit/s de subida. Usa MB decimales (1 MB = 1.000.000 bytes). En la sede fija hay un enlace óptico de 3 km con 0,35 dB/km de atenuación y 1,45 dB de otras pérdidas. El presupuesto óptico disponible es 6 dB antes de otras reservas. En el puesto se conectan tabletas por WLAN y sensores cercanos que envían valores pequeños con batería.</p>
+<ol><li>Calcula el tiempo ideal de subida en segundos y minutos. Razona si es una garantía contractual.</li><li>Calcula pérdida total y margen óptico teórico.</li><li>Selecciona tecnología local para tabletas y sensores; explica por qué no basta con observar el nivel de señal.</li><li>Explica qué verificar para migrar temporalmente a respaldo celular sin asumir que todos los equipos soportan 5G SA.</li></ol>
+<details><summary>Solución y pauta (1 punto por apartado)</summary><ol><li>180 MB × 8 = 1.440 Mbit; 1.440/12 = 120 s, dos minutos. Solo es válido con el caudal útil constante supuesto, no garantiza tiempo real con variaciones.</li><li>3 × 0,35 + 1,45 = 2,50 dB de pérdidas. Margen 6 − 2,50 = 3,50 dB antes de otras reservas; comprobar diseño y medidas.</li><li>WLAN mediante AP para tabletas y Bluetooth LE compatible para sensores; señal recibida no prueba autenticación, permisos, asignación IP, calidad de enlace o funcionamiento de aplicación.</li><li>Comprobar compatibilidad de operador/tarifa, terminal y bandas, cobertura y caudal de subida, rutas y conmutación de respaldo, autenticación y prueba de envío. SA no se deduce del indicador 5G; verificar arquitectura y disponibilidad del servicio.</li></ol><p>Nota orientativa de 0 a 4, no baremo oficial.</p></details>
+<h2>Fuentes y reutilización</h2><ul><li><a href="https://www.itu.int/rec/T-REC-G.652">UIT-T G.652</a>, fibra monomodo; <a href="https://www.itu.int/epublications/publication/itu-t-g-652-2024-08-characteristics-of-a-single-mode-optical-fibre-and-cable">recomendación vigente de 2024</a>. Las pérdidas de los ejercicios son datos hipotéticos, no valores universales.</li><li><a href="https://www.itu.int/hub/2022/02/mobile-broadband-standards-imt-5g/">UIT, estándares IMT y diferencias SA/NSA</a>.</li><li><a href="https://www.ieee802.org/11/abt80211.html">IEEE 802.11</a> y <a href="https://www.ieee802.org/3/">IEEE 802.3</a>.</li><li><a href="https://www.bluetooth.com/learn-about-bluetooth/tech-overview/">Bluetooth SIG, opciones Classic y LE</a>.</li></ul>
+<p>Repaso adicional sin duplicar banco: <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-34">TIC Toledo T34</a>, pregunta 001; <a href="../../index.html#toledo-especialista-tic-c1-2026/tema-35">TIC Toledo T35</a>, 001 y 010. Tres preguntas existentes referenciadas; el formato de Toledo no se traslada al JCCM. Repasa asimismo el tema 31 de topologías y cableado en el itinerario cuando quede publicado.</p>
+</main>
+<script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>
