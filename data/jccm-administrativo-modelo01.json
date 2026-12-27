@@ -1,0 +1,2220 @@
+{
+  "schemaVersion": 1,
+  "id": "JCCM-ADM-M01",
+  "estado": "CANDIDATO_SIMULACRO_CON_INTERFAZ",
+  "programa": "data/programa-jccm-administrativo-c1-2025-2026.json",
+  "fuenteFormato": "https://docm.jccm.es/docm/verArchivoHtml.do?ruta=2026%2F12%2F14%2Fhtml%2F2026_8747.html&tipo=rutaDocm",
+  "minutos": 190,
+  "layout": {
+    "teoria": {
+      "ordinarias": 80,
+      "reservas": 5,
+      "maximo": 40
+    },
+    "casos": {
+      "cantidad": 2,
+      "ordinarias": 10,
+      "reservas": 2,
+      "maximo": 35
+    }
+  },
+  "nota": "Modelo de entrenamiento no oficial, distribución editorial propia; no acredita cobertura íntegra. Reutiliza el tronco común y variantes de elección múltiple basadas en casos focales. El supuesto 1 se resuelve por posición y huella exacta, pues carece de IDs. Corregir solo después de entregar. Fuentes canónicas, no volver a importar textos al banco.",
+  "fuentes": {
+    "content/diputacion-toledo/tema-16/preguntas.json": "d68a4dcdf6fd0700458df0af7c1ed6f9bcac49d6",
+    "content/jccm-2026/procedimiento-administrativo.html": "2696b2ad71c2cd4fe06262b7f372e79bf5342505",
+    "content/la-puebla/tema-06/preguntas.json": "a5315b70e9e01cec292ff461c5be3f6ccf562256",
+    "content/jccm-2026/situaciones-disciplina-administrativo.html": "3fd3113076cc8044c6a53ee45165ad8e2e49ee28",
+    "content/jccm-2026/tema-03-preguntas.json": "9904bfbbfa84170cb0cb501d1132665c885e0a9f",
+    "content/diputacion-toledo/tema-08/preguntas.json": "3bd9704d58a6f2de6036acef92f08fbb7700a16d",
+    "content/jccm-2026/subvenciones-administrativo.html": "66af9016e88d842e14d4e648903c40c74024f6aa",
+    "content/toledo-especialista-tic-c1/tema-11/preguntas.json": "5decb64db5a75188d493c95401b0f4817eece945",
+    "content/toledo-especialista-tic-c1/tema-09/preguntas.json": "e068e6b4de42bd819ebd6569f90234babdeacdf0",
+    "content/jccm-2026/union-europea-comun.html": "7337bbd97441670f47be3380f02bc247b1cf8baf",
+    "content/jccm-2026/estatuto-organizacion-comun.html": "411d14a8ef0bd60c10593ffb63fd6209827f2c45",
+    "content/jccm-2026/prestaciones-administrativo.html": "63bd38f593273f95f92a362945ab15b2e8b1f0be",
+    "content/jccm-2026/prerrogativas-revision-administrativo.html": "34401987dd58ca1fad3642c46c6bff87c5f5d69a",
+    "content/jccm-2026/importes-garantias-administrativo.html": "f79305d29533ba1b23de05c6604ec52985d52bed",
+    "content/jccm-2026/informatica-basica-administrativo.html": "49d42ab409a65b4dfb937bad14512e2138a36486",
+    "content/jccm-2026/territorio-administrativo.html": "44ccd3c444ce3e55b684c84e1a769edfa0b757ed",
+    "content/jccm-2026/word2019-administrativo.html": "957a846d3b2f44f2b11438ecf10ec76377adf23c",
+    "content/jccm-2026/internet-navegadores-administrativo.html": "ecf268d342ee0d3ffffa88d2de6615973ce5a989",
+    "content/toledo-especialista-tic-c1/tema-07/preguntas.json": "e1ce616e80d88284bf635b6dac2df2fda9c676db",
+    "content/jccm-2026/windows11-escritorio-administrativo.html": "145381cf448e9b7cca00f818b1acd716b71d8f54",
+    "content/jccm-2026/seguridad-social-administrativo.html": "99357756d5a6d5bfbe0dd4adbf2e6c707b49347f",
+    "content/toledo-especialista-tic-c1/tema-06/preguntas.json": "26de88e5b138744d58369633babd4fcdd33c1c0b",
+    "content/toledo-especialista-tic-c1/tema-04/preguntas.json": "12aee39939accb0a50826ab82b23b8a971edc098",
+    "content/jccm-2026/modificaciones-presupuesto-administrativo.html": "8f4ac4e9454d2839be0cf8feafa51cf1c579cf49",
+    "content/jccm-2026/derechos-deberes-administrativo.html": "06359308d1db82b58d2766ad2e1ee8ebaef1edcf",
+    "content/jccm-2026/correo-colaboracion-administrativo.html": "9486c525fd7f727e7dd1149a2703b042173c57cc",
+    "content/jccm-2026/participacion-informatica.html": "474691812dfe09a01c6e7d8a7663c1cdb96d8da6",
+    "content/jccm-2026/tema-06-preguntas.json": "aebbce9407dce850dbe77ef25e73e4546906a1a1",
+    "content/jccm-2026/windows11-explorador-administrativo.html": "f19245f1635d89e4f24d14c2beadbfedfcd0a73c",
+    "content/jccm-2026/presupuesto-comun.html": "680b92ba8748bd126937fbbd463ce7202ee1601c",
+    "content/jccm-2026/retribuciones-administrativo.html": "d700c055fc63112c3343862f740040f60383c976",
+    "content/jccm-2026/revision-impugnacion-administrativo.html": "b23422a0cd1a322587a541357a19a6ba9dfe8be6",
+    "content/jccm-2026/ejecucion-gasto-administrativo.html": "3f5ea5fbafc4498c5a883b15059618c1bcc65674",
+    "content/jccm-2026/tema-04-preguntas.json": "bee8caf59f59d3846366d45fa3e655cfa82645f4",
+    "content/jccm-2026/contrato-convenio-administrativo.html": "c5f821bb9eb169e1a80b174429918e39c073c139",
+    "content/jccm-2026/excel2019-administrativo.html": "0cb447f2aa14f54d3cb8b479a5c40e18b1096d06",
+    "content/jccm-2026/tema-05-preguntas.json": "d0d4ccc7ee93b8bb802551afc6438e293d5c2aef",
+    "content/toledo-especialista-tic-c1/tema-01/preguntas.json": "8d796449efbce30df962668ac9f5591ae0d4a147",
+    "content/jccm-2026/administrativo-c1-supuesto-01.html": "b59f9e37691fbff44a3bc632d92e544df3dfda42",
+    "content/jccm-2026/administrativo-c1-supuesto-02.html": "f254a21f8c6cf0831a152760af5591c0cc5a0c8a"
+  },
+  "teoria": [
+    {
+      "tema": 5,
+      "origen": "content/diputacion-toledo/tema-16/preguntas.json",
+      "id": "DIP-T16-018",
+      "tipo": "json",
+      "posicion": 1,
+      "ordenOpciones": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 15,
+      "origen": "content/jccm-2026/procedimiento-administrativo.html",
+      "id": "procedimiento-1",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué duración debe tener el período ordinario de prueba de un expediente, conforme al art. 77.2 de la Ley 39/2015?",
+      "opciones": [
+        "Entre 10 y 30 días",
+        "Entre 5 y 10 días",
+        "Entre 15 y 45 días",
+        "Exactamente 7 días"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a77",
+      "claveOrigen": 0,
+      "posicion": 2,
+      "ordenOpciones": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 6,
+      "origen": "content/la-puebla/tema-06/preguntas.json",
+      "id": "LP-T06-001",
+      "tipo": "json",
+      "posicion": 3,
+      "ordenOpciones": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 21,
+      "origen": "content/jccm-2026/situaciones-disciplina-administrativo.html",
+      "id": "disciplina-4",
+      "tipo": "adaptacion",
+      "enunciado": "Según la Ley 4/2011 de Castilla-La Mancha, ¿en qué plazos prescriben respectivamente una falta disciplinaria leve y la sanción impuesta por ella?",
+      "opciones": [
+        "Seis meses y un año",
+        "Un año y seis meses",
+        "Dos años y dos años",
+        "Tres años y un año"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-53",
+      "claveOrigen": 0,
+      "posicion": 4,
+      "ordenOpciones": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 12,
+      "origen": "content/jccm-2026/tema-03-preguntas.json",
+      "id": "JCCM-C2-T03-48",
+      "tipo": "json",
+      "claveOrigen": 3,
+      "posicion": 5,
+      "ordenOpciones": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 4,
+      "origen": "content/diputacion-toledo/tema-08/preguntas.json",
+      "id": "DIP-T08-007",
+      "tipo": "json",
+      "posicion": 6,
+      "ordenOpciones": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 28,
+      "origen": "content/jccm-2026/subvenciones-administrativo.html",
+      "id": "subvencion-2",
+      "tipo": "adaptacion",
+      "enunciado": "En una ayuda cuya naturaleza impide cerrar un plazo común y ordenar por criterio distinto de entrada, ¿qué régimen puede prever la base si se justifica?",
+      "opciones": [
+        "Concurrencia simplificada, conforme llegan solicitudes y hasta agotar crédito",
+        "Concesión directa automática sin criterios fijados",
+        "Concurrencia competitiva obligatoriamente ordenada por sorteo",
+        "Concesión por estricto orden de entrada sin previsión en las bases"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a75",
+      "claveOrigen": 0,
+      "posicion": 7,
+      "ordenOpciones": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 10,
+      "origen": "content/toledo-especialista-tic-c1/tema-11/preguntas.json",
+      "id": "TOL-TIC-T11-003",
+      "tipo": "json",
+      "posicion": 8,
+      "ordenOpciones": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 10,
+      "origen": "content/toledo-especialista-tic-c1/tema-09/preguntas.json",
+      "id": "TOL-TIC-T09-005",
+      "tipo": "json",
+      "posicion": 9,
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 1,
+      "origen": "content/jccm-2026/union-europea-comun.html",
+      "id": "ue-1",
+      "tipo": "articulo",
+      "posicion": 10,
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 3,
+      "origen": "content/jccm-2026/estatuto-organizacion-comun.html",
+      "id": "t03-c1-4",
+      "tipo": "adaptacion",
+      "enunciado": "Un gabinete de una consejería recibe un expediente para resolver. ¿Qué permite su naturaleza según el artículo 30.1 de la Ley 11/2003?",
+      "opciones": [
+        "Dictar resoluciones si tienen poca cuantía",
+        "Ejercer potestad sancionadora por defecto",
+        "Asesorar sin asumir las atribuciones del órgano administrativo",
+        "Sustituir automáticamente a la dirección general"
+      ],
+      "correcta": 2,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-1974#a30",
+      "posicion": 11,
+      "ordenOpciones": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 25,
+      "origen": "content/jccm-2026/prestaciones-administrativo.html",
+      "id": "prestaciones-2",
+      "tipo": "adaptacion",
+      "enunciado": "En una incapacidad temporal ordinaria por enfermedad común, con alta y sin situaciones especiales, ¿qué mínimo de cotización se exige?",
+      "opciones": [
+        "180 días dentro de los cinco años inmediatamente anteriores al hecho causante",
+        "90 días en el año anterior",
+        "179 días dentro de los cinco años anteriores",
+        "365 días durante los diez años anteriores"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a172",
+      "claveOrigen": 0,
+      "posicion": 12,
+      "ordenOpciones": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 19,
+      "origen": "content/jccm-2026/prerrogativas-revision-administrativo.html",
+      "id": "revision-precios-2",
+      "tipo": "adaptacion",
+      "enunciado": "El contratista se opone a la interpretación de un contrato administrativo propuesta por el órgano de contratación. ¿Qué trámite adicional requiere este supuesto?",
+      "opciones": [
+        "Dictamen del Consejo de Estado u órgano consultivo autonómico equivalente, además de audiencia",
+        "Únicamente la audiencia y un informe interno, sin dictamen consultivo",
+        "Dictamen del Consejo de Estado solo si hay conformidad del contratista",
+        "Autorización previa de un juzgado contencioso-administrativo"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-103",
+      "claveOrigen": 0,
+      "posicion": 13,
+      "ordenOpciones": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 18,
+      "origen": "content/jccm-2026/importes-garantias-administrativo.html",
+      "id": "importe-6",
+      "tipo": "adaptacion",
+      "enunciado": "En una concesión de servicios, ¿cómo se determina la garantía definitiva?",
+      "opciones": [
+        "La fija el órgano de contratación en el pliego según naturaleza, importancia y duración",
+        "Siempre 5 % del precio ofertado",
+        "Siempre 3 % del valor estimado",
+        "La decide unilateralmente el concesionario"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-19",
+      "claveOrigen": 0,
+      "posicion": 14,
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 30,
+      "origen": "content/jccm-2026/informatica-basica-administrativo.html",
+      "id": "informatica-basica-1",
+      "tipo": "adaptacion",
+      "enunciado": "Si se diagnostica falta de memoria de trabajo mientras el SSD dispone de espacio, ¿qué diferencia es relevante?",
+      "opciones": [
+        "La RAM sostiene temporalmente los datos en uso; el SSD conserva archivos al apagar",
+        "El SSD es volátil y la RAM conserva archivos al apagar",
+        "RAM y SSD son siempre intercambiables como memoria de trabajo",
+        "Liberar gigabytes en disco equivale a instalar más RAM"
+      ],
+      "correcta": 0,
+      "norma": "https://www.ibm.com/think/topics/primary-storage",
+      "claveOrigen": 0,
+      "posicion": 15,
+      "ordenOpciones": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 1,
+      "origen": "content/jccm-2026/union-europea-comun.html",
+      "id": "ue-5",
+      "tipo": "articulo",
+      "posicion": 16,
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 25,
+      "origen": "content/jccm-2026/prestaciones-administrativo.html",
+      "id": "prestaciones-1",
+      "tipo": "adaptacion",
+      "enunciado": "Una persona sufre accidente de trabajo sin que su empresa haya tramitado el alta. ¿Queda desprotegida por ese solo incumplimiento?",
+      "opciones": [
+        "No, a efectos de accidente de trabajo opera el alta de pleno derecho",
+        "Sí, el alta previa es imprescindible sin excepciones",
+        "Sí, debe esperar a que la empresa rectifique para solicitar protección",
+        "Sí, salvo que haya cotizado personalmente durante cinco años"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a166",
+      "claveOrigen": 0,
+      "posicion": 17,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 29,
+      "origen": "content/jccm-2026/territorio-administrativo.html",
+      "id": "territorio-7",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué competencia atribuye el Estatuto de Castilla-La Mancha en materia de régimen local?",
+      "opciones": [
+        "Desarrollo legislativo y ejecución, en el marco de la legislación básica estatal",
+        "Competencia exclusiva sin sujeción a legislación básica",
+        "Solo ejecución sin desarrollo legislativo en ningún caso",
+        "Competencia reservada a las Diputaciones sin intervención autonómica"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-20820#atreintaydos",
+      "claveOrigen": 0,
+      "posicion": 18,
+      "ordenOpciones": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 6,
+      "origen": "content/la-puebla/tema-06/preguntas.json",
+      "id": "LP-T06-010",
+      "tipo": "json",
+      "posicion": 19,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 33,
+      "origen": "content/jccm-2026/word2019-administrativo.html",
+      "id": "word2019-2",
+      "tipo": "adaptacion",
+      "enunciado": "En Word 2019 necesitas sustituir un término, pero también aparece dentro de otras palabras y citas literales que deben conservarse. ¿Qué procedimiento es más adecuado?",
+      "opciones": [
+        "Usar Reemplazar con opciones pertinentes y revisar cada coincidencia",
+        "Activar Solo palabras completas y reemplazar todas sin revisar citas",
+        "Activar Coincidir mayúsculas y minúsculas y reemplazar todo aunque haya citas idénticas",
+        "Buscar el término, contar coincidencias y ejecutar Reemplazar todos sin distinguir contenidos"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/word/training/find-and-replace-text-in-word",
+      "claveOrigen": 0,
+      "posicion": 20,
+      "ordenOpciones": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 19,
+      "origen": "content/jccm-2026/prerrogativas-revision-administrativo.html",
+      "id": "revision-precios-4",
+      "tipo": "adaptacion",
+      "enunciado": "En la revisión periódica y predeterminada de precios, ¿puede sustituirse la fórmula del pliego durante la vigencia del contrato si aumenta un coste?",
+      "opciones": [
+        "No; la fórmula permanece fija durante su vigencia",
+        "Sí, a petición unilateral del contratista",
+        "Sí, cada vez que cambia cualquier componente",
+        "Sí, siempre que se adopte por acuerdo informal"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-15",
+      "claveOrigen": 0,
+      "posicion": 21,
+      "ordenOpciones": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 1,
+      "origen": "content/jccm-2026/union-europea-comun.html",
+      "id": "ue-8",
+      "tipo": "articulo",
+      "posicion": 22,
+      "ordenOpciones": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 35,
+      "origen": "content/jccm-2026/internet-navegadores-administrativo.html",
+      "id": "internet-1",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué diferencia existe entre DNS y HTTP?",
+      "opciones": [
+        "DNS resuelve datos asociados a nombres; HTTP define peticiones y respuestas web",
+        "DNS cifra el tráfico de la web; HTTP traduce nombres a direcciones",
+        "HTTP resuelve nombres de dominio; DNS transporta el contenido de cada página",
+        "DNS autentica por sí solo al servidor web; HTTP asigna direcciones IP"
+      ],
+      "correcta": 0,
+      "norma": "https://www.rfc-editor.org/info/rfc1034/",
+      "claveOrigen": 0,
+      "posicion": 23,
+      "ordenOpciones": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 8,
+      "origen": "content/toledo-especialista-tic-c1/tema-07/preguntas.json",
+      "id": "TOL-TIC-T07-002",
+      "tipo": "json",
+      "posicion": 24,
+      "ordenOpciones": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 28,
+      "origen": "content/jccm-2026/subvenciones-administrativo.html",
+      "id": "subvencion-7",
+      "tipo": "adaptacion",
+      "enunciado": "Una subvención está concedida y justificada, pero la entidad sigue siendo deudora por resolución de procedencia de reintegro. ¿Puede abonarse ya?",
+      "opciones": [
+        "No mientras subsista esa deuda",
+        "Sí, la justificación elimina el requisito",
+        "Sí, aunque persista la deuda, por la mera concesión",
+        "Sí, siempre que haya pedido otra subvención"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a77",
+      "claveOrigen": 0,
+      "posicion": 25,
+      "ordenOpciones": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 31,
+      "origen": "content/jccm-2026/windows11-escritorio-administrativo.html",
+      "id": "windows11-1",
+      "tipo": "adaptacion",
+      "enunciado": "En Windows 11, con diseños de acoplamiento habilitados, ¿qué atajo muestra los diseños para organizar ventanas?",
+      "opciones": [
+        "Windows + Z",
+        "Windows + L",
+        "Ctrl + Z",
+        "Alt + F4"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/windows/experience/snap-your-windows",
+      "claveOrigen": 0,
+      "posicion": 26,
+      "ordenOpciones": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 14,
+      "origen": "content/jccm-2026/tema-03-preguntas.json",
+      "id": "JCCM-C2-T03-56",
+      "tipo": "json",
+      "claveOrigen": 3,
+      "posicion": 27,
+      "ordenOpciones": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 11,
+      "origen": "content/jccm-2026/tema-03-preguntas.json",
+      "id": "JCCM-C2-T03-17",
+      "tipo": "json",
+      "claveOrigen": 0,
+      "posicion": 28,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 33,
+      "origen": "content/jccm-2026/word2019-administrativo.html",
+      "id": "word2019-3",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué control de Word 2019 permite mostrar espacios, tabulaciones y finales de párrafo sin insertar caracteres?",
+      "opciones": [
+        "Botón ¶ de Inicio, grupo Párrafo",
+        "Botón de Mostrar regla en Vista",
+        "Control de interlineado del grupo Párrafo",
+        "Botón de revelar campos de combinación de correspondencia"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/word/show-or-hide-tab-marks-in-word",
+      "claveOrigen": 0,
+      "posicion": 29,
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 18,
+      "origen": "content/jccm-2026/importes-garantias-administrativo.html",
+      "id": "importe-4",
+      "tipo": "adaptacion",
+      "enunciado": "En un contrato ordinario sin lotes, ¿cuándo y con qué límite puede exigirse garantía provisional?",
+      "opciones": [
+        "Excepcionalmente, motivada por interés público, hasta el 3 % del presupuesto base sin IVA",
+        "Obligatoriamente, 5 % del precio final con IVA",
+        "Siempre por rutina, 3 % del valor estimado con IVA",
+        "Solo en concesiones y sin límite legal"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-18",
+      "claveOrigen": 0,
+      "posicion": 30,
+      "ordenOpciones": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 24,
+      "origen": "content/jccm-2026/seguridad-social-administrativo.html",
+      "id": "seguridad-social-7",
+      "tipo": "adaptacion",
+      "enunciado": "Una funcionaria de nuevo ingreso en 2025 pertenece a un cuerpo incluido en MUFACE. ¿Qué relación existe entre mutualismo y su pensión?",
+      "opciones": [
+        "Puede estar en MUFACE y tener pensión en el Régimen General",
+        "MUFACE implica siempre pensión de Clases Pasivas",
+        "Pertenecer a MUFACE impide cotizar al Régimen General para pensión",
+        "El nuevo ingreso desde 2011 determina siempre Clases Pasivas"
+      ],
+      "correcta": 0,
+      "norma": "https://muface.es/mutualistas/quienes-pueden-serlo",
+      "claveOrigen": 0,
+      "posicion": 31,
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 29,
+      "origen": "content/jccm-2026/territorio-administrativo.html",
+      "id": "territorio-2",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué norma se requiere para alterar los límites entre dos provincias de Castilla-La Mancha?",
+      "opciones": [
+        "Ley orgánica aprobada por las Cortes Generales",
+        "Ley ordinaria de las Cortes regionales",
+        "Decreto del Consejo de Gobierno regional",
+        "Orden de las dos Diputaciones"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-20820#atreinta",
+      "claveOrigen": 0,
+      "posicion": 32,
+      "ordenOpciones": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 14,
+      "origen": "content/jccm-2026/tema-03-preguntas.json",
+      "id": "JCCM-C2-T03-13",
+      "tipo": "json",
+      "claveOrigen": 0,
+      "posicion": 33,
+      "ordenOpciones": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 6,
+      "origen": "content/toledo-especialista-tic-c1/tema-06/preguntas.json",
+      "id": "TOL-TIC-T06-003",
+      "tipo": "json",
+      "posicion": 34,
+      "ordenOpciones": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 30,
+      "origen": "content/jccm-2026/informatica-basica-administrativo.html",
+      "id": "informatica-basica-2",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué es el controlador necesario para que el sistema operativo se comunique con un escáner?",
+      "opciones": [
+        "Software de comunicación con el dispositivo",
+        "Firmware que necesariamente se instala en la memoria interna del escáner",
+        "Un perfil de color que sustituye al controlador del dispositivo",
+        "Una aplicación de escaneo que siempre basta sin controlador compatible"
+      ],
+      "correcta": 0,
+      "norma": "https://www.ibm.com/think/topics/hardware",
+      "claveOrigen": 0,
+      "posicion": 35,
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 24,
+      "origen": "content/jccm-2026/seguridad-social-administrativo.html",
+      "id": "seguridad-social-1",
+      "tipo": "adaptacion",
+      "enunciado": "Una persona ya afiliada al sistema de Seguridad Social cambia de empresa. ¿Qué ocurre con la afiliación?",
+      "opciones": [
+        "Es única para todo el sistema y para toda la vida; las altas y bajas son distintas",
+        "Se genera una afiliación por cada empresa",
+        "Se renueva cada año natural",
+        "Se obtiene una afiliación diferente en cada régimen de la Seguridad Social"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a15",
+      "claveOrigen": 0,
+      "posicion": 36,
+      "ordenOpciones": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 10,
+      "origen": "content/toledo-especialista-tic-c1/tema-09/preguntas.json",
+      "id": "TOL-TIC-T09-001",
+      "tipo": "json",
+      "posicion": 37,
+      "ordenOpciones": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 4,
+      "origen": "content/toledo-especialista-tic-c1/tema-04/preguntas.json",
+      "id": "TOL-TIC-T04-011",
+      "tipo": "json",
+      "posicion": 38,
+      "ordenOpciones": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 4,
+      "origen": "content/toledo-especialista-tic-c1/tema-04/preguntas.json",
+      "id": "TOL-TIC-T04-004",
+      "tipo": "json",
+      "posicion": 39,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 26,
+      "origen": "content/jccm-2026/modificaciones-presupuesto-administrativo.html",
+      "id": "presupuesto-2",
+      "tipo": "adaptacion",
+      "enunciado": "Para un gasto específico e inaplazable, ¿qué distingue al crédito extraordinario del suplemento?",
+      "opciones": [
+        "El extraordinario cubre inexistencia de crédito; el suplemento insuficiencia de crédito no ampliable",
+        "Ambos sirven exclusivamente para crédito inexistente",
+        "El suplemento cubre inexistencia y el extraordinario insuficiencia",
+        "El extraordinario se usa solo para gastos aplazables"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a50",
+      "claveOrigen": 0,
+      "posicion": 40,
+      "ordenOpciones": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 20,
+      "origen": "content/jccm-2026/derechos-deberes-administrativo.html",
+      "id": "derechos-1",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué protege la inamovilidad reconocida a una funcionaria de carrera?",
+      "opciones": [
+        "La condición de funcionaria de carrera",
+        "La permanencia incondicional en el mismo puesto",
+        "La imposibilidad de cambiar de unidad por cualquier causa",
+        "El derecho a un complemento específico invariable"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a14",
+      "claveOrigen": 0,
+      "posicion": 41,
+      "ordenOpciones": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 36,
+      "origen": "content/jccm-2026/correo-colaboracion-administrativo.html",
+      "id": "correo-4",
+      "tipo": "adaptacion",
+      "enunciado": "En Outlook 2019 clásico quieres mover automáticamente los mensajes de una unidad a su carpeta. ¿Qué función configura una condición y acción de movimiento?",
+      "opciones": [
+        "Reglas y alertas",
+        "Buscar coincidencias",
+        "Crear una cita",
+        "Cambiar el zoom del mensaje"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/outlook/mail/manage-email-messages-by-using-rules-in-outlook",
+      "claveOrigen": 0,
+      "posicion": 42,
+      "ordenOpciones": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 35,
+      "origen": "content/jccm-2026/internet-navegadores-administrativo.html",
+      "id": "internet-4",
+      "tipo": "adaptacion",
+      "enunciado": "En Chrome, si solo borras el historial de navegación, ¿qué ocurre con los marcadores?",
+      "opciones": [
+        "No desaparecen por esa operación",
+        "Se eliminan necesariamente los marcadores de las páginas incluidas en el intervalo",
+        "Se mantienen solo si también se borra la caché",
+        "Se borran de todos los dispositivos incluso si no se seleccionan datos de marcadores"
+      ],
+      "correcta": 0,
+      "norma": "https://support.google.com/chrome/answer/95589?hl=es",
+      "claveOrigen": 0,
+      "posicion": 43,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 9,
+      "origen": "content/jccm-2026/participacion-informatica.html",
+      "id": "caso-2",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué regla sobre ámbito de la Ley 8/2019 distingue la Junta y las entidades locales?",
+      "opciones": [
+        "Las entidades locales quedan sometidas siempre a todos los procedimientos autonómicos",
+        "Se aplica a la Administración autonómica y sus organismos autónomos; las entidades locales se rigen por la legislación local y pueden incorporar sus principios",
+        "Solo se aplica a entidades locales",
+        "Se aplica exclusivamente a organizaciones empresariales"
+      ],
+      "correcta": 1,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-1654#a2",
+      "posicion": 44,
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 5,
+      "origen": "content/diputacion-toledo/tema-16/preguntas.json",
+      "id": "DIP-T16-004",
+      "tipo": "json",
+      "posicion": 45,
+      "ordenOpciones": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 9,
+      "origen": "content/jccm-2026/tema-06-preguntas.json",
+      "id": "JCCM-C2-T06-01",
+      "tipo": "json",
+      "posicion": 46,
+      "ordenOpciones": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 32,
+      "origen": "content/jccm-2026/windows11-explorador-administrativo.html",
+      "id": "explorador-1",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué combinación abre el Explorador de archivos en Windows 11?",
+      "opciones": [
+        "Windows + E",
+        "Windows + Z",
+        "Ctrl + E",
+        "Alt + F4"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows",
+      "claveOrigen": 0,
+      "posicion": 47,
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 7,
+      "origen": "content/jccm-2026/presupuesto-comun.html",
+      "id": "caso-4",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué debe haberse remitido a las Cortes antes del 1 de octubre del año anterior al ejercicio presupuestario?",
+      "opciones": [
+        "El proyecto de Ley de Presupuestos Generales y documentación del art. 41",
+        "La Cuenta General del propio ejercicio aún no iniciado",
+        "El presupuesto ya aprobado como ley por las Cortes",
+        "La liquidación de todos los gastos corrientes del ejercicio futuro"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a42",
+      "posicion": 48,
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 15,
+      "origen": "content/jccm-2026/procedimiento-administrativo.html",
+      "id": "procedimiento-3",
+      "tipo": "adaptacion",
+      "enunciado": "En un procedimiento ordinario se incorpora un informe desfavorable con hechos ajenos a los alegados por el solicitante. ¿Puede omitirse la audiencia por haber recibido ya su solicitud?",
+      "opciones": [
+        "No por ese motivo; se han incorporado hechos ajenos a los aportados",
+        "Sí, siempre que el informe sea desfavorable",
+        "Sí, la presentación de una solicitud sustituye a la audiencia",
+        "Sí, si el instructor estima que la resolución será desestimatoria"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a82",
+      "claveOrigen": 0,
+      "posicion": 49,
+      "ordenOpciones": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 22,
+      "origen": "content/jccm-2026/retribuciones-administrativo.html",
+      "id": "retribuciones-3",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué condición exige la Ley 4/2011 para el incentivo por objetivos?",
+      "opciones": [
+        "Sistema objetivo de evaluación del desempeño aprobado previamente; no es una percepción fija",
+        "Pago fijo sin sistema de evaluación",
+        "Importe idéntico para toda la plantilla",
+        "Devengo automático solo por antigüedad"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a8-7",
+      "claveOrigen": 0,
+      "posicion": 50,
+      "ordenOpciones": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 8,
+      "origen": "content/toledo-especialista-tic-c1/tema-07/preguntas.json",
+      "id": "TOL-TIC-T07-009",
+      "tipo": "json",
+      "posicion": 51,
+      "ordenOpciones": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 32,
+      "origen": "content/jccm-2026/windows11-explorador-administrativo.html",
+      "id": "explorador-3",
+      "tipo": "adaptacion",
+      "enunciado": "Quieres conservar el archivo original y crear otro ejemplar en la carpeta de revisión. ¿Qué secuencia de teclado usas?",
+      "opciones": [
+        "Ctrl + C y Ctrl + V en destino",
+        "Ctrl + X y Ctrl + V en destino",
+        "Ctrl + Z y Ctrl + S en destino",
+        "Alt + Tab y Supr en destino"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
+      "claveOrigen": 0,
+      "posicion": 52,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 16,
+      "origen": "content/jccm-2026/revision-impugnacion-administrativo.html",
+      "id": "rev-3",
+      "tipo": "adaptacion",
+      "enunciado": "Un acto favorable de concesión es anulable. En la vía de lesividad, ¿qué debe hacer la Administración antes de obtener su anulación?",
+      "opciones": [
+        "Oír a los interesados, declarar lesividad e impugnar ante la jurisdicción contencioso-administrativa",
+        "Declarar lesividad y anularlo directamente sin vía judicial",
+        "Declarar nulidad por revisión de oficio sin dictamen",
+        "Revocar automáticamente la concesión mediante rectificación de errores"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a107",
+      "claveOrigen": 0,
+      "posicion": 53,
+      "ordenOpciones": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 27,
+      "origen": "content/jccm-2026/ejecucion-gasto-administrativo.html",
+      "id": "gasto-5",
+      "tipo": "adaptacion",
+      "enunciado": "Se acredita la entrega y se reconoce la obligación. ¿Qué documento expide el órgano gestor y qué implica?",
+      "opciones": [
+        "O; lleva implícita la propuesta de pago, no el pago material",
+        "D; acredita la transferencia bancaria",
+        "A; implica el pago material",
+        "AD; acredita la recepción efectiva por el acreedor"
+      ],
+      "correcta": 0,
+      "norma": "https://intervencion.castillalamancha.es/files/documentos/legislacion/instruccion_de_operatoria_contable._version_consolidada.pdf",
+      "claveOrigen": 0,
+      "posicion": 54,
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 11,
+      "origen": "content/jccm-2026/tema-04-preguntas.json",
+      "id": "JCCM-C2-T04-21",
+      "tipo": "json",
+      "claveOrigen": 1,
+      "posicion": 55,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 23,
+      "origen": "content/jccm-2026/contrato-convenio-administrativo.html",
+      "id": "contrato-4",
+      "tipo": "adaptacion",
+      "enunciado": "Un trabajo estacional se repite como parte estable de la actividad. ¿Cuál es la modalidad ordinaria adecuada?",
+      "opciones": [
+        "Fijo-discontinuo, de naturaleza indefinida",
+        "Temporal de producción por el mero carácter estacional",
+        "Contrato indefinido ordinario a jornada completa obligatorio en todo caso",
+        "Contrato de sustitución sin persona sustituida"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a16",
+      "claveOrigen": 0,
+      "posicion": 56,
+      "ordenOpciones": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 20,
+      "origen": "content/jccm-2026/derechos-deberes-administrativo.html",
+      "id": "derechos-3",
+      "tipo": "adaptacion",
+      "enunciado": "¿Cómo clasifica el TREBEP el derecho a la negociación colectiva?",
+      "opciones": [
+        "Derecho individual ejercido colectivamente",
+        "Derecho individual de ejercicio exclusivamente personal",
+        "Derecho reservado exclusivamente a funcionarios interinos",
+        "Facultad discrecional de la Administración sin derecho del empleado"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a15",
+      "claveOrigen": 0,
+      "posicion": 57,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 36,
+      "origen": "content/jccm-2026/correo-colaboracion-administrativo.html",
+      "id": "correo-6",
+      "tipo": "adaptacion",
+      "enunciado": "En OneDrive de trabajo, quieres compartir desde el móvil un archivo con una persona concreta y solo lectura, si la política lo permite. ¿Qué permiso eliges?",
+      "opciones": [
+        "Personas específicas y permiso de visualización",
+        "Cualquier persona con edición",
+        "Enlace público con edición",
+        "Subirlo a OneDrive sin compartirlo"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive",
+      "claveOrigen": 0,
+      "posicion": 58,
+      "ordenOpciones": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 34,
+      "origen": "content/jccm-2026/excel2019-administrativo.html",
+      "id": "excel2019-1",
+      "tipo": "adaptacion",
+      "enunciado": "En Excel 2019 debe conservarse el identificador de texto 00127. ¿Qué conviene hacer antes de introducirlo?",
+      "opciones": [
+        "Aplicar formato Texto a la celda",
+        "Introducir 127 y aplicar formato Moneda",
+        "Introducir 127 con formato personalizado 00000 como identificador de texto",
+        "Aplicar formato General y confiar en que conservará todos los ceros iniciales"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/excel/get-started/available-number-formats-in-excel",
+      "claveOrigen": 0,
+      "posicion": 59,
+      "ordenOpciones": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 7,
+      "origen": "content/jccm-2026/presupuesto-comun.html",
+      "id": "caso-1",
+      "tipo": "adaptacion",
+      "enunciado": "Al inicio del ejercicio no se ha aprobado la Ley de Presupuestos de Castilla-La Mancha. ¿Qué régimen establece el artículo 43?",
+      "opciones": [
+        "Todos los créditos desaparecen de inmediato",
+        "Se aplica un anticipo único de tesorería en sustitución del presupuesto",
+        "Se prorrogan sin excepción todos los créditos definitivos anteriores",
+        "Se prorrogan automáticamente los presupuestos iniciales anteriores, con los límites del artículo"
+      ],
+      "correcta": 3,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a43",
+      "posicion": 60,
+      "ordenOpciones": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 23,
+      "origen": "content/jccm-2026/contrato-convenio-administrativo.html",
+      "id": "contrato-5",
+      "tipo": "adaptacion",
+      "enunciado": "Una trabajadora temporal de un organismo autónomo dependiente de la Junta, no afectada por exclusión expresa, ¿queda fuera del IX Convenio solo por la duración del contrato?",
+      "opciones": [
+        "No, el ámbito incluye al personal laboral con independencia de la duración",
+        "Sí, el convenio solo incluye relaciones laborales fijas",
+        "Sí, los organismos autónomos están siempre excluidos",
+        "Sí, se aplica exclusivamente al personal funcionario"
+      ],
+      "correcta": 0,
+      "norma": "https://docm.jccm.es/docm/verArchivoHtml.do?ruta=2026%2F07%2F31%2Fhtml%2F2026_5749.html&tipo=rutaDocm",
+      "claveOrigen": 0,
+      "posicion": 61,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 13,
+      "origen": "content/jccm-2026/tema-03-preguntas.json",
+      "id": "JCCM-C2-T03-27",
+      "tipo": "json",
+      "claveOrigen": 2,
+      "posicion": 62,
+      "ordenOpciones": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 21,
+      "origen": "content/jccm-2026/situaciones-disciplina-administrativo.html",
+      "id": "disciplina-1",
+      "tipo": "adaptacion",
+      "enunciado": "Una funcionaria de carrera de la Junta lleva un año de servicios. Su pareja de hecho trabaja como laboral fija en un puesto definitivo de un ayuntamiento de otra localidad. ¿Es obstáculo por sí solo el año de servicios para excedencia por agrupación familiar?",
+      "opciones": [
+        "No, esa excedencia no exige aquel mínimo de servicios efectivos",
+        "Sí, exige cinco años de servicios efectivos",
+        "Sí, exige dos años de servicios efectivos",
+        "Sí, solo puede solicitarla tras diez años de servicio"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-35",
+      "claveOrigen": 0,
+      "posicion": 63,
+      "ordenOpciones": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 27,
+      "origen": "content/jccm-2026/ejecucion-gasto-administrativo.html",
+      "id": "gasto-2",
+      "tipo": "adaptacion",
+      "enunciado": "En la Junta de Castilla-La Mancha, ¿quién ejerce la función de ordenador general de pagos?",
+      "opciones": [
+        "Titular del órgano directivo competente en tesorería, bajo autoridad superior de la consejería competente en hacienda",
+        "El centro gestor que reconoce cada obligación",
+        "El titular de cualquier unidad contable",
+        "La persona titular de la intervención delegada del centro gestor"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a62",
+      "claveOrigen": 0,
+      "posicion": 64,
+      "ordenOpciones": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 9,
+      "origen": "content/jccm-2026/tema-06-preguntas.json",
+      "id": "JCCM-C2-T06-14",
+      "tipo": "json",
+      "posicion": 65,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 12,
+      "origen": "content/jccm-2026/tema-05-preguntas.json",
+      "id": "JCCM-C2-T05-45",
+      "tipo": "json",
+      "claveOrigen": 3,
+      "posicion": 66,
+      "ordenOpciones": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 16,
+      "origen": "content/jccm-2026/revision-impugnacion-administrativo.html",
+      "id": "rev-1",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué dictamen se requiere para declarar nulo de pleno derecho, en revisión de oficio, un acto firme incurso en causa de nulidad?",
+      "opciones": [
+        "Favorable del Consejo de Estado u órgano consultivo autonómico equivalente si existe",
+        "Favorable del órgano autor del acto únicamente",
+        "Del instructor, aunque sea desfavorable",
+        "Del órgano de contratación de la Administración"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a106",
+      "claveOrigen": 0,
+      "posicion": 67,
+      "ordenOpciones": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 36,
+      "origen": "content/jccm-2026/correo-colaboracion-administrativo.html",
+      "id": "correo-7",
+      "tipo": "adaptacion",
+      "enunciado": "En Teams, ¿dónde se guardan los archivos de un canal y los que adjuntas desde tu dispositivo a un chat, respectivamente?",
+      "opciones": [
+        "SharePoint y OneDrive, con los accesos del contexto correspondiente",
+        "OneDrive y SharePoint, en ese orden",
+        "Los archivos de canal siempre se guardan en la carpeta privada del autor; los del chat en SharePoint",
+        "Ambos se guardan únicamente en OneDrive sin compartirlos con el contexto correspondiente"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/teams/platform/what-is-microsoft-teams",
+      "claveOrigen": 0,
+      "posicion": 68,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 2,
+      "origen": "content/toledo-especialista-tic-c1/tema-01/preguntas.json",
+      "id": "TOL-TIC-T01-002",
+      "tipo": "json",
+      "posicion": 69,
+      "ordenOpciones": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 13,
+      "origen": "content/jccm-2026/tema-03-preguntas.json",
+      "id": "JCCM-C2-T03-31",
+      "tipo": "json",
+      "claveOrigen": 2,
+      "posicion": 70,
+      "ordenOpciones": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 17,
+      "origen": "content/jccm-2026/tema-03-preguntas.json",
+      "id": "JCCM-C2-T03-35",
+      "tipo": "json",
+      "claveOrigen": 2,
+      "posicion": 71,
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 23,
+      "origen": "content/jccm-2026/contrato-convenio-administrativo.html",
+      "id": "contrato-2",
+      "tipo": "adaptacion",
+      "enunciado": "Un contrato de trabajo dice solo «refuerzo» y fija seis meses. ¿Basta la duración para justificar la temporalidad?",
+      "opciones": [
+        "No; se presume indefinido y debe concretarse causa y conexión con duración",
+        "Sí; seis meses siempre justifican temporalidad",
+        "Sí; basta que ambas partes lo firmen",
+        "Sí; el empresario no necesita indicar ninguna causa"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a15",
+      "claveOrigen": 0,
+      "posicion": 72,
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 22,
+      "origen": "content/jccm-2026/retribuciones-administrativo.html",
+      "id": "retribuciones-1",
+      "tipo": "adaptacion",
+      "enunciado": "Una funcionaria cobra sueldo, un trienio y complemento específico. ¿Qué conceptos son retribuciones básicas?",
+      "opciones": [
+        "Sueldo y trienio",
+        "Sueldo y complemento específico",
+        "Trienio y complemento específico",
+        "Los tres conceptos"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a8-6",
+      "claveOrigen": 0,
+      "posicion": 73,
+      "ordenOpciones": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 17,
+      "origen": "content/jccm-2026/tema-03-preguntas.json",
+      "id": "JCCM-C2-T03-11",
+      "tipo": "json",
+      "claveOrigen": 2,
+      "posicion": 74,
+      "ordenOpciones": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 34,
+      "origen": "content/jccm-2026/excel2019-administrativo.html",
+      "id": "excel2019-4",
+      "tipo": "adaptacion",
+      "enunciado": "En Excel 2019, ¿qué fórmula referencia la celda D10 de la hoja Enero 2026 del mismo libro?",
+      "opciones": [
+        "='Enero 2026'!D10",
+        "=Enero 2026:D10",
+        "=D10!Enero 2026",
+        "=Enero 2026,D10"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/excel/create-or-change-a-cell-reference",
+      "claveOrigen": 0,
+      "posicion": 75,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 26,
+      "origen": "content/jccm-2026/modificaciones-presupuesto-administrativo.html",
+      "id": "presupuesto-1",
+      "tipo": "adaptacion",
+      "enunciado": "Si el crédito inicial a nivel de vinculación es 100.000 € y rigen los límites ordinarios de gasto plurianual de Castilla-La Mancha, ¿cuáles son los límites de los cuatro ejercicios posteriores, respectivamente?",
+      "opciones": [
+        "70.000, 60.000, 50.000 y 50.000 €",
+        "70.000, 42.000, 21.000 y 10.500 €",
+        "100.000, 70.000, 60.000 y 50.000 €",
+        "50.000, 50.000, 50.000 y 50.000 €"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a48",
+      "claveOrigen": 0,
+      "posicion": 76,
+      "ordenOpciones": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 2,
+      "origen": "content/toledo-especialista-tic-c1/tema-01/preguntas.json",
+      "id": "TOL-TIC-T01-011",
+      "tipo": "json",
+      "posicion": 77,
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 3,
+      "origen": "content/jccm-2026/estatuto-organizacion-comun.html",
+      "id": "t03-c1-3",
+      "tipo": "adaptacion",
+      "enunciado": "Tras no conseguir mayoría absoluta en la primera votación de investidura, ¿qué ocurre con la misma candidatura?",
+      "opciones": [
+        "Nueva votación 24 horas después; mayoría absoluta",
+        "Nueva votación 48 horas después; mayoría simple",
+        "Disolución inmediata de las Cortes",
+        "Nueva votación siete días después; mayoría de tres quintos"
+      ],
+      "correcta": 1,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-20820#acatorce",
+      "posicion": 78,
+      "ordenOpciones": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 2,
+      "origen": "content/toledo-especialista-tic-c1/tema-01/preguntas.json",
+      "id": "TOL-TIC-T01-007",
+      "tipo": "json",
+      "posicion": 79,
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 31,
+      "origen": "content/jccm-2026/windows11-escritorio-administrativo.html",
+      "id": "windows11-2",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué atajo abre la Vista de tareas para crear o elegir escritorios virtuales en Windows 11?",
+      "opciones": [
+        "Windows + Tab",
+        "Alt + F4",
+        "Ctrl + Tab",
+        "Windows + E"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/windows/experience/how-to-multitask-in-windows",
+      "claveOrigen": 0,
+      "posicion": 80,
+      "ordenOpciones": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 34,
+      "origen": "content/jccm-2026/excel2019-administrativo.html",
+      "id": "excel2019-3",
+      "tipo": "adaptacion",
+      "enunciado": "En Excel 2019 quieres imprimir A1:D18 sin borrar las notas de otras celdas. ¿Qué opción utilizas?",
+      "opciones": [
+        "Establecer área de impresión en Diseño de página",
+        "Establecer los títulos de impresión en A1:D18",
+        "Ajustar únicamente la escala de impresión al 100 %",
+        "Insertar saltos de página sin fijar el área de origen"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/excel/set-or-clear-a-print-area-on-a-worksheet",
+      "claveOrigen": 0,
+      "posicion": 81,
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "reserva": true
+    },
+    {
+      "tema": 13,
+      "origen": "content/jccm-2026/tema-03-preguntas.json",
+      "id": "JCCM-C2-T03-32",
+      "tipo": "json",
+      "claveOrigen": 3,
+      "posicion": 82,
+      "ordenOpciones": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "reserva": true
+    },
+    {
+      "tema": 27,
+      "origen": "content/jccm-2026/ejecucion-gasto-administrativo.html",
+      "id": "gasto-7",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué acredita la comunicación de la entidad financiera confirmando que ha realizado la transferencia?",
+      "opciones": [
+        "El pago material",
+        "La mera autorización del gasto",
+        "La mera disposición del gasto",
+        "La apertura de un crédito extraordinario"
+      ],
+      "correcta": 0,
+      "norma": "https://intervencion.castillalamancha.es/files/documentos/legislacion/instruccion_de_operatoria_contable._version_consolidada.pdf",
+      "claveOrigen": 0,
+      "posicion": 83,
+      "ordenOpciones": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "reserva": true
+    },
+    {
+      "tema": 35,
+      "origen": "content/jccm-2026/internet-navegadores-administrativo.html",
+      "id": "internet-3",
+      "tipo": "adaptacion",
+      "enunciado": "En Edge y Chrome para Windows, ¿qué combinaciones abren el historial y permiten guardar la pestaña actual, respectivamente?",
+      "opciones": [
+        "Ctrl + H y Ctrl + D",
+        "Ctrl + D y Ctrl + H",
+        "Ctrl + P y Ctrl + S",
+        "Alt + F4 y Ctrl + Z"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/edge/keyboard-shortcuts-in-microsoft-edge",
+      "claveOrigen": 0,
+      "posicion": 84,
+      "ordenOpciones": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "reserva": true
+    },
+    {
+      "tema": 24,
+      "origen": "content/jccm-2026/seguridad-social-administrativo.html",
+      "id": "seguridad-social-5",
+      "tipo": "adaptacion",
+      "enunciado": "En el sistema de liquidación directa, ¿qué entidad determina la cotización por persona trabajadora si se solicita liquidación y constan los datos necesarios?",
+      "opciones": [
+        "Tesorería General de la Seguridad Social",
+        "Instituto Nacional de Seguridad Social",
+        "Mutualidad General de Funcionarios Civiles del Estado",
+        "La entidad bancaria que recibe el pago"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a22",
+      "claveOrigen": 0,
+      "posicion": 85,
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "reserva": true
+    }
+  ],
+  "casos": [
+    {
+      "enunciado": {
+        "origen": "content/jccm-2026/administrativo-c1-supuesto-01.html",
+        "id": "expediente-ficticio",
+        "tipo": "primer-panel"
+      },
+      "temas": [
+        4,
+        12,
+        15,
+        16
+      ],
+      "preguntas": [
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-01.html",
+          "id": "pregunta-1",
+          "tipo": "caso-indice",
+          "indice": 1,
+          "claveOrigen": 1,
+          "posicion": 1,
+          "ordenOpciones": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-01.html",
+          "id": "pregunta-2",
+          "tipo": "caso-indice",
+          "indice": 2,
+          "claveOrigen": 3,
+          "posicion": 2,
+          "ordenOpciones": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-01.html",
+          "id": "pregunta-3",
+          "tipo": "caso-indice",
+          "indice": 3,
+          "claveOrigen": 0,
+          "posicion": 3,
+          "ordenOpciones": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-01.html",
+          "id": "pregunta-4",
+          "tipo": "caso-indice",
+          "indice": 4,
+          "claveOrigen": 2,
+          "posicion": 4,
+          "ordenOpciones": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-01.html",
+          "id": "pregunta-5",
+          "tipo": "caso-indice",
+          "indice": 5,
+          "claveOrigen": 0,
+          "posicion": 5,
+          "ordenOpciones": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-01.html",
+          "id": "pregunta-6",
+          "tipo": "caso-indice",
+          "indice": 6,
+          "claveOrigen": 1,
+          "posicion": 6,
+          "ordenOpciones": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-01.html",
+          "id": "pregunta-7",
+          "tipo": "caso-indice",
+          "indice": 7,
+          "claveOrigen": 3,
+          "posicion": 7,
+          "ordenOpciones": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-01.html",
+          "id": "pregunta-8",
+          "tipo": "caso-indice",
+          "indice": 8,
+          "claveOrigen": 2,
+          "posicion": 8,
+          "ordenOpciones": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-01.html",
+          "id": "pregunta-9",
+          "tipo": "caso-indice",
+          "indice": 9,
+          "claveOrigen": 1,
+          "posicion": 9,
+          "ordenOpciones": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-01.html",
+          "id": "pregunta-10",
+          "tipo": "caso-indice",
+          "indice": 10,
+          "claveOrigen": 3,
+          "posicion": 10,
+          "ordenOpciones": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-01.html",
+          "id": "pregunta-11",
+          "tipo": "caso-indice",
+          "indice": 11,
+          "claveOrigen": 0,
+          "posicion": 11,
+          "ordenOpciones": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "reserva": true
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-01.html",
+          "id": "pregunta-12",
+          "tipo": "caso-indice",
+          "indice": 12,
+          "claveOrigen": 2,
+          "posicion": 12,
+          "ordenOpciones": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "reserva": true
+        }
+      ]
+    },
+    {
+      "enunciado": {
+        "origen": "content/jccm-2026/administrativo-c1-supuesto-02.html",
+        "id": "enunciado"
+      },
+      "temas": [
+        5,
+        18,
+        19
+      ],
+      "preguntas": [
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-02.html",
+          "id": "pregunta-1",
+          "tipo": "caso",
+          "claveOrigen": 0,
+          "posicion": 1,
+          "ordenOpciones": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-02.html",
+          "id": "pregunta-2",
+          "tipo": "caso",
+          "claveOrigen": 2,
+          "posicion": 2,
+          "ordenOpciones": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-02.html",
+          "id": "pregunta-3",
+          "tipo": "caso",
+          "claveOrigen": 1,
+          "posicion": 3,
+          "ordenOpciones": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-02.html",
+          "id": "pregunta-4",
+          "tipo": "caso",
+          "claveOrigen": 3,
+          "posicion": 4,
+          "ordenOpciones": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-02.html",
+          "id": "pregunta-5",
+          "tipo": "caso",
+          "claveOrigen": 1,
+          "posicion": 5,
+          "ordenOpciones": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-02.html",
+          "id": "pregunta-6",
+          "tipo": "caso",
+          "claveOrigen": 0,
+          "posicion": 6,
+          "ordenOpciones": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-02.html",
+          "id": "pregunta-7",
+          "tipo": "caso",
+          "claveOrigen": 3,
+          "posicion": 7,
+          "ordenOpciones": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-02.html",
+          "id": "pregunta-8",
+          "tipo": "caso",
+          "claveOrigen": 1,
+          "posicion": 8,
+          "ordenOpciones": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-02.html",
+          "id": "pregunta-9",
+          "tipo": "caso",
+          "claveOrigen": 2,
+          "posicion": 9,
+          "ordenOpciones": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-02.html",
+          "id": "pregunta-10",
+          "tipo": "caso",
+          "claveOrigen": 0,
+          "posicion": 10,
+          "ordenOpciones": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "reserva": false
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-02.html",
+          "id": "pregunta-11",
+          "tipo": "caso",
+          "claveOrigen": 3,
+          "posicion": 11,
+          "ordenOpciones": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "reserva": true
+        },
+        {
+          "tema": null,
+          "origen": "content/jccm-2026/administrativo-c1-supuesto-02.html",
+          "id": "pregunta-12",
+          "tipo": "caso",
+          "claveOrigen": 2,
+          "posicion": 12,
+          "ordenOpciones": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "reserva": true
+        }
+      ]
+    }
+  ]
+}

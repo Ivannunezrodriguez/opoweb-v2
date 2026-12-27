@@ -1,0 +1,2299 @@
+{
+  "schemaVersion": 1,
+  "id": "JCCM-AUX-M01",
+  "estado": "CANDIDATO_SIMULACRO_CON_INTERFAZ",
+  "programa": "data/programa-jccm-auxiliar-c2-2025-2026.json",
+  "fuenteFormato": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026%2F12%2F14%2Fpdf%2F2026_8747.pdf&tipo=rutaDocm#page=30",
+  "minutos": 140,
+  "layout": {
+    "teoria": {
+      "ordinarias": 100,
+      "reservas": 5,
+      "maximo": 75,
+      "organizacion": 50,
+      "ofimatica": 50
+    }
+  },
+  "nota": "Modelo original de entrenamiento. Los temas están representados sin acreditar la cobertura de cada inciso. Las reservas se comparten entre los dos bloques.",
+  "fuentes": {
+    "content/jccm-2026/region-auxiliar-t11.html": "bbc752ba0d4dcbb80c4ac525ce764832ddb900e5",
+    "content/jccm-2026/tema-03-preguntas.json": "9904bfbbfa84170cb0cb501d1132665c885e0a9f",
+    "content/jccm-2026/seguridad-datos-comun.html": "af996476acc2def9cd4a620f4f95eac628c1dddc",
+    "content/la-puebla/tema-08/preguntas.json": "9e7e7ec6b56c40fdba967ff55f38fa102f78f18c",
+    "content/la-puebla/tema-01/preguntas.json": "a5e0611219319546e383be7563b5b8cbed1f4e97",
+    "content/la-puebla/tema-02/preguntas.json": "3dc0e3e5f7d658e4e5791a5b6de5aa4070e67ade",
+    "content/jccm-2026/tema-05-preguntas.json": "d0d4ccc7ee93b8bb802551afc6438e293d5c2aef",
+    "content/jccm-2026/territorio-administrativo.html": "44ccd3c444ce3e55b684c84e1a769edfa0b757ed",
+    "content/jccm-2026/situaciones-disciplina-administrativo.html": "3fd3113076cc8044c6a53ee45165ad8e2e49ee28",
+    "content/jccm-2026/tema-06-preguntas.json": "aebbce9407dce850dbe77ef25e73e4546906a1a1",
+    "content/jccm-2026/derechos-deberes-administrativo.html": "06359308d1db82b58d2766ad2e1ee8ebaef1edcf",
+    "content/jccm-2026/presupuesto-comun.html": "680b92ba8748bd126937fbbd463ce7202ee1601c",
+    "content/jccm-2026/subvenciones-administrativo.html": "66af9016e88d842e14d4e648903c40c74024f6aa",
+    "content/jccm-2026/tema-04-preguntas.json": "bee8caf59f59d3846366d45fa3e655cfa82645f4",
+    "content/jccm-2026/estatuto-organizacion-comun.html": "411d14a8ef0bd60c10593ffb63fd6209827f2c45",
+    "content/jccm-2026/ejecucion-gasto-administrativo.html": "3f5ea5fbafc4498c5a883b15059618c1bcc65674",
+    "content/jccm-2026/retribuciones-administrativo.html": "d700c055fc63112c3343862f740040f60383c976",
+    "content/jccm-2026/word2019-auxiliar-t17.html": "21cd164a5b6f121b9bbf1235f14ee7aaf0920f3b",
+    "content/jccm-2026/excel2019-administrativo.html": "0cb447f2aa14f54d3cb8b479a5c40e18b1096d06",
+    "content/jccm-2026/windows11-explorador-administrativo.html": "f19245f1635d89e4f24d14c2beadbfedfcd0a73c",
+    "content/jccm-2026/office2019-configuracion-auxiliar.html": "371a71edf51c70bf5f362dd0aa4f558ed2b844e4",
+    "content/jccm-2026/windows11-escritorio-administrativo.html": "145381cf448e9b7cca00f818b1acd716b71d8f54",
+    "content/jccm-2026/correo-colaboracion-administrativo.html": "9486c525fd7f727e7dd1149a2703b042173c57cc",
+    "content/jccm-2026/internet-navegadores-administrativo.html": "ecf268d342ee0d3ffffa88d2de6615973ce5a989",
+    "content/jccm-2026/informatica-basica-administrativo.html": "49d42ab409a65b4dfb937bad14512e2138a36486",
+    "content/jccm-2026/word2019-administrativo.html": "957a846d3b2f44f2b11438ecf10ec76377adf23c"
+  },
+  "teoria": [
+    {
+      "tema": 11,
+      "origen": "content/jccm-2026/region-auxiliar-t11.html",
+      "id": "region-cultura",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué ciudad histórica de Castilla-La Mancha fue inscrita antes en la Lista del Patrimonio Mundial de la UNESCO, Toledo o Cuenca?",
+      "opciones": [
+        "Toledo, en 1986",
+        "Cuenca, en 1986",
+        "Las dos en 1996",
+        "Cuenca, en 1978"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://whc.unesco.org/en/list/379",
+      "ordenOpciones": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "posicion": 1,
+      "reserva": false
+    },
+    {
+      "tema": 3,
+      "origen": "content/jccm-2026/tema-03-preguntas.json",
+      "id": "JCCM-C2-T03-23",
+      "tipo": "json",
+      "claveOrigen": 2,
+      "ordenOpciones": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "posicion": 2,
+      "reserva": false
+    },
+    {
+      "tema": 7,
+      "origen": "content/jccm-2026/seguridad-datos-comun.html",
+      "id": "t10-c1-1",
+      "tipo": "adaptacion",
+      "enunciado": "Un registro se modifica por error y otro queda expuesto a un tercero sin permiso. ¿Qué propiedades se ven afectadas, respectivamente?",
+      "opciones": [
+        "Integridad y confidencialidad",
+        "Disponibilidad e integridad",
+        "Confidencialidad y disponibilidad",
+        "Autenticidad y disponibilidad"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#ai",
+      "ordenOpciones": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "posicion": 3,
+      "reserva": false
+    },
+    {
+      "tema": 12,
+      "origen": "content/la-puebla/tema-08/preguntas.json",
+      "id": "LP-T08-001",
+      "tipo": "json",
+      "claveOrigen": 0,
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "posicion": 4,
+      "reserva": false
+    },
+    {
+      "tema": 7,
+      "origen": "content/jccm-2026/seguridad-datos-comun.html",
+      "id": "t10-c1-6",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué derecho permite restringir el uso de los datos mientras se verifica la exactitud impugnada por el interesado?",
+      "opciones": [
+        "Limitación del tratamiento",
+        "Portabilidad",
+        "Supresión automática",
+        "Olvido en buscadores"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "ordenOpciones": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "posicion": 5,
+      "reserva": false
+    },
+    {
+      "tema": 11,
+      "origen": "content/jccm-2026/region-auxiliar-t11.html",
+      "id": "region-economia",
+      "tipo": "adaptacion",
+      "enunciado": "Para calcular el peso de la industria en el VAB regional de un año, ¿qué magnitudes comparas?",
+      "opciones": [
+        "VAB industrial y VAB regional del mismo año a precios corrientes",
+        "Empleo industrial y población total",
+        "Producción industrial y exportaciones del año anterior",
+        "Variación de precios y número de empresas"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://www.ine.es/jaxiT3/Tabla.htm?L=0&t=80148",
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "posicion": 6,
+      "reserva": false
+    },
+    {
+      "tema": 1,
+      "origen": "content/la-puebla/tema-01/preguntas.json",
+      "id": "LP-T01-009",
+      "tipo": "json",
+      "claveOrigen": 2,
+      "ordenOpciones": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "posicion": 7,
+      "reserva": false
+    },
+    {
+      "tema": 2,
+      "origen": "content/la-puebla/tema-02/preguntas.json",
+      "id": "LP-T02-012",
+      "tipo": "json",
+      "claveOrigen": 3,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "posicion": 8,
+      "reserva": false
+    },
+    {
+      "tema": 2,
+      "origen": "content/la-puebla/tema-02/preguntas.json",
+      "id": "LP-T02-001",
+      "tipo": "json",
+      "claveOrigen": 2,
+      "ordenOpciones": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "posicion": 9,
+      "reserva": false
+    },
+    {
+      "tema": 5,
+      "origen": "content/jccm-2026/tema-05-preguntas.json",
+      "id": "JCCM-C2-T05-03",
+      "tipo": "json",
+      "claveOrigen": 0,
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "posicion": 10,
+      "reserva": false
+    },
+    {
+      "tema": 10,
+      "origen": "content/jccm-2026/territorio-administrativo.html",
+      "id": "territorio-7",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué competencia atribuye el Estatuto de Castilla-La Mancha en materia de régimen local?",
+      "opciones": [
+        "Desarrollo legislativo y ejecución, en el marco de la legislación básica estatal",
+        "Competencia exclusiva sin sujeción a legislación básica",
+        "Solo ejecución sin desarrollo legislativo en ningún caso",
+        "Competencia reservada a las Diputaciones sin intervención autonómica"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-20820#atreintaydos",
+      "claveOrigen": 0,
+      "posicion": 11,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 8,
+      "origen": "content/jccm-2026/situaciones-disciplina-administrativo.html",
+      "id": "disciplina-1",
+      "tipo": "adaptacion",
+      "enunciado": "Una funcionaria de carrera de la Junta lleva un año de servicios. Su pareja de hecho trabaja como laboral fija en un puesto definitivo de un ayuntamiento de otra localidad. ¿Es obstáculo por sí solo el año de servicios para excedencia por agrupación familiar?",
+      "opciones": [
+        "No, esa excedencia no exige aquel mínimo de servicios efectivos",
+        "Sí, exige cinco años de servicios efectivos",
+        "Sí, exige dos años de servicios efectivos",
+        "Sí, solo puede solicitarla tras diez años de servicio"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-35",
+      "claveOrigen": 0,
+      "posicion": 12,
+      "ordenOpciones": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 8,
+      "origen": "content/jccm-2026/situaciones-disciplina-administrativo.html",
+      "id": "disciplina-4",
+      "tipo": "adaptacion",
+      "enunciado": "Según la Ley 4/2011 de Castilla-La Mancha, ¿en qué plazos prescriben respectivamente una falta disciplinaria leve y la sanción impuesta por ella?",
+      "opciones": [
+        "Seis meses y un año",
+        "Un año y seis meses",
+        "Dos años y dos años",
+        "Tres años y un año"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a1-53",
+      "claveOrigen": 0,
+      "posicion": 13,
+      "ordenOpciones": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 6,
+      "origen": "content/jccm-2026/tema-06-preguntas.json",
+      "id": "JCCM-C2-T06-23",
+      "tipo": "json",
+      "claveOrigen": 0,
+      "ordenOpciones": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "posicion": 14,
+      "reserva": false
+    },
+    {
+      "tema": 1,
+      "origen": "content/la-puebla/tema-01/preguntas.json",
+      "id": "LP-T01-001",
+      "tipo": "json",
+      "claveOrigen": 0,
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "posicion": 15,
+      "reserva": false
+    },
+    {
+      "tema": 12,
+      "origen": "content/la-puebla/tema-08/preguntas.json",
+      "id": "LP-T08-012",
+      "tipo": "json",
+      "claveOrigen": 0,
+      "ordenOpciones": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "posicion": 16,
+      "reserva": false
+    },
+    {
+      "tema": 8,
+      "origen": "content/jccm-2026/derechos-deberes-administrativo.html",
+      "id": "derechos-1",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué protege la inamovilidad reconocida a una funcionaria de carrera?",
+      "opciones": [
+        "La condición de funcionaria de carrera",
+        "La permanencia incondicional en el mismo puesto",
+        "La imposibilidad de cambiar de unidad por cualquier causa",
+        "El derecho a un complemento específico invariable"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a14",
+      "claveOrigen": 0,
+      "posicion": 17,
+      "ordenOpciones": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 9,
+      "origen": "content/jccm-2026/presupuesto-comun.html",
+      "id": "caso-1",
+      "tipo": "adaptacion",
+      "enunciado": "Al inicio del ejercicio no se ha aprobado la Ley de Presupuestos de Castilla-La Mancha. ¿Qué régimen establece el artículo 43?",
+      "opciones": [
+        "Todos los créditos desaparecen de inmediato",
+        "Se aplica un anticipo único de tesorería en sustitución del presupuesto",
+        "Se prorrogan sin excepción todos los créditos definitivos anteriores",
+        "Se prorrogan automáticamente los presupuestos iniciales anteriores, con los límites del artículo"
+      ],
+      "correcta": 3,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a43",
+      "posicion": 18,
+      "ordenOpciones": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "claveOrigen": 3,
+      "reserva": false
+    },
+    {
+      "tema": 5,
+      "origen": "content/jccm-2026/tema-05-preguntas.json",
+      "id": "JCCM-C2-T05-12",
+      "tipo": "json",
+      "claveOrigen": 2,
+      "ordenOpciones": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "posicion": 19,
+      "reserva": false
+    },
+    {
+      "tema": 9,
+      "origen": "content/jccm-2026/presupuesto-comun.html",
+      "id": "caso-4",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué debe haberse remitido a las Cortes antes del 1 de octubre del año anterior al ejercicio presupuestario?",
+      "opciones": [
+        "El proyecto de Ley de Presupuestos Generales y documentación del art. 41",
+        "La Cuenta General del propio ejercicio aún no iniciado",
+        "El presupuesto ya aprobado como ley por las Cortes",
+        "La liquidación de todos los gastos corrientes del ejercicio futuro"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a42",
+      "posicion": 20,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "claveOrigen": 0,
+      "reserva": false
+    },
+    {
+      "tema": 1,
+      "origen": "content/la-puebla/tema-01/preguntas.json",
+      "id": "LP-T01-005",
+      "tipo": "json",
+      "claveOrigen": 3,
+      "ordenOpciones": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "posicion": 21,
+      "reserva": false
+    },
+    {
+      "tema": 12,
+      "origen": "content/la-puebla/tema-08/preguntas.json",
+      "id": "LP-T08-003",
+      "tipo": "json",
+      "claveOrigen": 3,
+      "ordenOpciones": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "posicion": 22,
+      "reserva": false
+    },
+    {
+      "tema": 3,
+      "origen": "content/jccm-2026/tema-03-preguntas.json",
+      "id": "JCCM-C2-T03-01",
+      "tipo": "json",
+      "claveOrigen": 1,
+      "ordenOpciones": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "posicion": 23,
+      "reserva": false
+    },
+    {
+      "tema": 5,
+      "origen": "content/jccm-2026/tema-05-preguntas.json",
+      "id": "JCCM-C2-T05-34",
+      "tipo": "json",
+      "claveOrigen": 0,
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "posicion": 24,
+      "reserva": false
+    },
+    {
+      "tema": 2,
+      "origen": "content/la-puebla/tema-02/preguntas.json",
+      "id": "LP-T02-005",
+      "tipo": "json",
+      "claveOrigen": 0,
+      "ordenOpciones": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "posicion": 25,
+      "reserva": false
+    },
+    {
+      "tema": 9,
+      "origen": "content/jccm-2026/subvenciones-administrativo.html",
+      "id": "subvencion-7",
+      "tipo": "adaptacion",
+      "enunciado": "Una subvención está concedida y justificada, pero la entidad sigue siendo deudora por resolución de procedencia de reintegro. ¿Puede abonarse ya?",
+      "opciones": [
+        "No mientras subsista esa deuda",
+        "Sí, la justificación elimina el requisito",
+        "Sí, aunque persista la deuda, por la mera concesión",
+        "Sí, siempre que haya pedido otra subvención"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a77",
+      "claveOrigen": 0,
+      "posicion": 26,
+      "ordenOpciones": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 4,
+      "origen": "content/jccm-2026/tema-04-preguntas.json",
+      "id": "JCCM-C2-T04-01",
+      "tipo": "json",
+      "claveOrigen": 2,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "posicion": 27,
+      "reserva": false
+    },
+    {
+      "tema": 10,
+      "origen": "content/jccm-2026/estatuto-organizacion-comun.html",
+      "id": "t03-c1-4",
+      "tipo": "adaptacion",
+      "enunciado": "Un gabinete de una consejería recibe un expediente para resolver. ¿Qué permite su naturaleza según el artículo 30.1 de la Ley 11/2003?",
+      "opciones": [
+        "Dictar resoluciones si tienen poca cuantía",
+        "Ejercer potestad sancionadora por defecto",
+        "Asesorar sin asumir las atribuciones del órgano administrativo",
+        "Sustituir automáticamente a la dirección general"
+      ],
+      "correcta": 2,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-1974#a30",
+      "posicion": 28,
+      "ordenOpciones": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "claveOrigen": 2,
+      "reserva": false
+    },
+    {
+      "tema": 12,
+      "origen": "content/la-puebla/tema-08/preguntas.json",
+      "id": "LP-T08-002",
+      "tipo": "json",
+      "claveOrigen": 2,
+      "ordenOpciones": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "posicion": 29,
+      "reserva": false
+    },
+    {
+      "tema": 6,
+      "origen": "content/jccm-2026/tema-06-preguntas.json",
+      "id": "JCCM-C2-T06-44",
+      "tipo": "json",
+      "claveOrigen": 3,
+      "ordenOpciones": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "posicion": 30,
+      "reserva": false
+    },
+    {
+      "tema": 7,
+      "origen": "content/jccm-2026/seguridad-datos-comun.html",
+      "id": "t10-c1-4",
+      "tipo": "adaptacion",
+      "enunciado": "Una entidad debe tratar datos para cumplir una obligación legal aplicable. ¿Debe recabar además el consentimiento para legitimar ese mismo tratamiento?",
+      "opciones": [
+        "No, la obligación legal constituye una base propia",
+        "Sí, siempre por escrito",
+        "Sí, salvo si el fichero es público",
+        "Solo si se emplean medios electrónicos"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "posicion": 31,
+      "reserva": false
+    },
+    {
+      "tema": 3,
+      "origen": "content/jccm-2026/tema-03-preguntas.json",
+      "id": "JCCM-C2-T03-40",
+      "tipo": "json",
+      "claveOrigen": 3,
+      "ordenOpciones": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "posicion": 32,
+      "reserva": false
+    },
+    {
+      "tema": 11,
+      "origen": "content/jccm-2026/region-auxiliar-t11.html",
+      "id": "region-historia",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué secuencia histórica corresponde a Castilla-La Mancha?",
+      "opciones": [
+        "Régimen preautonómico en 1978 y Estatuto en 1982",
+        "Estatuto en 1978 y régimen preautonómico en 1982",
+        "Ambos en 1982",
+        "Régimen preautonómico en 1982 y Estatuto en 1986"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://www.boe.es/buscar/doc.php?id=BOE-A-1978-28392",
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "posicion": 33,
+      "reserva": false
+    },
+    {
+      "tema": 4,
+      "origen": "content/jccm-2026/tema-04-preguntas.json",
+      "id": "JCCM-C2-T04-12",
+      "tipo": "json",
+      "claveOrigen": 1,
+      "ordenOpciones": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "posicion": 34,
+      "reserva": false
+    },
+    {
+      "tema": 6,
+      "origen": "content/jccm-2026/tema-06-preguntas.json",
+      "id": "JCCM-C2-T06-06",
+      "tipo": "json",
+      "claveOrigen": 2,
+      "ordenOpciones": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "posicion": 35,
+      "reserva": false
+    },
+    {
+      "tema": 9,
+      "origen": "content/jccm-2026/ejecucion-gasto-administrativo.html",
+      "id": "gasto-2",
+      "tipo": "adaptacion",
+      "enunciado": "En la Junta de Castilla-La Mancha, ¿quién ejerce la función de ordenador general de pagos?",
+      "opciones": [
+        "Titular del órgano directivo competente en tesorería, bajo autoridad superior de la consejería competente en hacienda",
+        "El centro gestor que reconoce cada obligación",
+        "El titular de cualquier unidad contable",
+        "La persona titular de la intervención delegada del centro gestor"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a62",
+      "claveOrigen": 0,
+      "posicion": 36,
+      "ordenOpciones": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 4,
+      "origen": "content/jccm-2026/tema-04-preguntas.json",
+      "id": "JCCM-C2-T04-40",
+      "tipo": "json",
+      "claveOrigen": 3,
+      "ordenOpciones": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "posicion": 37,
+      "reserva": false
+    },
+    {
+      "tema": 5,
+      "origen": "content/jccm-2026/tema-05-preguntas.json",
+      "id": "JCCM-C2-T05-44",
+      "tipo": "json",
+      "claveOrigen": 2,
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "posicion": 38,
+      "reserva": false
+    },
+    {
+      "tema": 1,
+      "origen": "content/la-puebla/tema-01/preguntas.json",
+      "id": "LP-T01-010",
+      "tipo": "json",
+      "claveOrigen": 1,
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "posicion": 39,
+      "reserva": false
+    },
+    {
+      "tema": 2,
+      "origen": "content/la-puebla/tema-02/preguntas.json",
+      "id": "LP-T02-008",
+      "tipo": "json",
+      "claveOrigen": 1,
+      "ordenOpciones": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "posicion": 40,
+      "reserva": false
+    },
+    {
+      "tema": 8,
+      "origen": "content/jccm-2026/derechos-deberes-administrativo.html",
+      "id": "derechos-3",
+      "tipo": "adaptacion",
+      "enunciado": "¿Cómo clasifica el TREBEP el derecho a la negociación colectiva?",
+      "opciones": [
+        "Derecho individual ejercido colectivamente",
+        "Derecho individual de ejercicio exclusivamente personal",
+        "Derecho reservado exclusivamente a funcionarios interinos",
+        "Facultad discrecional de la Administración sin derecho del empleado"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a15",
+      "claveOrigen": 0,
+      "posicion": 41,
+      "ordenOpciones": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 9,
+      "origen": "content/jccm-2026/subvenciones-administrativo.html",
+      "id": "subvencion-2",
+      "tipo": "adaptacion",
+      "enunciado": "En una ayuda cuya naturaleza impide cerrar un plazo común y ordenar por criterio distinto de entrada, ¿qué régimen puede prever la base si se justifica?",
+      "opciones": [
+        "Concurrencia simplificada, conforme llegan solicitudes y hasta agotar crédito",
+        "Concesión directa automática sin criterios fijados",
+        "Concurrencia competitiva obligatoriamente ordenada por sorteo",
+        "Concesión por estricto orden de entrada sin previsión en las bases"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021#a75",
+      "claveOrigen": 0,
+      "posicion": 42,
+      "ordenOpciones": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 4,
+      "origen": "content/jccm-2026/tema-04-preguntas.json",
+      "id": "JCCM-C2-T04-05",
+      "tipo": "json",
+      "claveOrigen": 1,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "posicion": 43,
+      "reserva": false
+    },
+    {
+      "tema": 10,
+      "origen": "content/jccm-2026/estatuto-organizacion-comun.html",
+      "id": "t03-c1-3",
+      "tipo": "adaptacion",
+      "enunciado": "Tras no conseguir mayoría absoluta en la primera votación de investidura, ¿qué ocurre con la misma candidatura?",
+      "opciones": [
+        "Nueva votación 24 horas después; mayoría absoluta",
+        "Nueva votación 48 horas después; mayoría simple",
+        "Disolución inmediata de las Cortes",
+        "Nueva votación siete días después; mayoría de tres quintos"
+      ],
+      "correcta": 1,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-20820#acatorce",
+      "posicion": 44,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "claveOrigen": 1,
+      "reserva": false
+    },
+    {
+      "tema": 11,
+      "origen": "content/jccm-2026/region-auxiliar-t11.html",
+      "id": "region-geografia",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué descripción del relieve de Castilla-La Mancha es correcta?",
+      "opciones": [
+        "Comprende parte de la submeseta sur y también áreas montañosas",
+        "Se limita a la llanura manchega",
+        "Se sitúa íntegramente en la submeseta norte",
+        "Coincide con la depresión del Ebro"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://112.castillalamancha.es/sites/default/files/2025-07/PLATECAM%202025.pdf#page=26",
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "posicion": 45,
+      "reserva": false
+    },
+    {
+      "tema": 10,
+      "origen": "content/jccm-2026/territorio-administrativo.html",
+      "id": "territorio-2",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué norma se requiere para alterar los límites entre dos provincias de Castilla-La Mancha?",
+      "opciones": [
+        "Ley orgánica aprobada por las Cortes Generales",
+        "Ley ordinaria de las Cortes regionales",
+        "Decreto del Consejo de Gobierno regional",
+        "Orden de las dos Diputaciones"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-20820#atreinta",
+      "claveOrigen": 0,
+      "posicion": 46,
+      "ordenOpciones": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 7,
+      "origen": "content/jccm-2026/seguridad-datos-comun.html",
+      "id": "t10-c1-3",
+      "tipo": "adaptacion",
+      "enunciado": "Una sede recoge datos innecesarios para el trámite. ¿Qué principio se incumple específicamente?",
+      "opciones": [
+        "Minimización de datos",
+        "Limitación del plazo de conservación",
+        "Exactitud",
+        "Disponibilidad"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+      "ordenOpciones": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "posicion": 47,
+      "reserva": false
+    },
+    {
+      "tema": 2,
+      "origen": "content/la-puebla/tema-02/preguntas.json",
+      "id": "LP-T02-003",
+      "tipo": "json",
+      "claveOrigen": 2,
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "posicion": 48,
+      "reserva": false
+    },
+    {
+      "tema": 8,
+      "origen": "content/jccm-2026/retribuciones-administrativo.html",
+      "id": "retribuciones-3",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué condición exige la Ley 4/2011 para el incentivo por objetivos?",
+      "opciones": [
+        "Sistema objetivo de evaluación del desempeño aprobado previamente; no es una percepción fija",
+        "Pago fijo sin sistema de evaluación",
+        "Importe idéntico para toda la plantilla",
+        "Devengo automático solo por antigüedad"
+      ],
+      "correcta": 0,
+      "norma": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752#a8-7",
+      "claveOrigen": 0,
+      "posicion": 49,
+      "ordenOpciones": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 6,
+      "origen": "content/jccm-2026/tema-06-preguntas.json",
+      "id": "JCCM-C2-T06-01",
+      "tipo": "json",
+      "claveOrigen": 1,
+      "ordenOpciones": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "posicion": 50,
+      "reserva": false
+    },
+    {
+      "tema": 17,
+      "origen": "content/jccm-2026/word2019-auxiliar-t17.html",
+      "id": "c2-word17-3",
+      "tipo": "adaptacion",
+      "enunciado": "Para que el texto rodee el rectángulo de una imagen en Word, ¿qué ajuste eliges?",
+      "opciones": [
+        "Cuadrado",
+        "Detrás del texto",
+        "Delante del texto",
+        "En línea con el texto"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/word/wrap-text-and-move-pictures-in-word",
+      "ordenOpciones": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "posicion": 51,
+      "reserva": false
+    },
+    {
+      "tema": 19,
+      "origen": "content/jccm-2026/excel2019-administrativo.html",
+      "id": "excel2019-3",
+      "tipo": "adaptacion",
+      "enunciado": "En Excel 2019 quieres imprimir A1:D18 sin borrar las notas de otras celdas. ¿Qué opción utilizas?",
+      "opciones": [
+        "Establecer área de impresión en Diseño de página",
+        "Establecer los títulos de impresión en A1:D18",
+        "Ajustar únicamente la escala de impresión al 100 %",
+        "Insertar saltos de página sin fijar el área de origen"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/excel/set-or-clear-a-print-area-on-a-worksheet",
+      "claveOrigen": 0,
+      "posicion": 52,
+      "ordenOpciones": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 15,
+      "origen": "content/jccm-2026/windows11-explorador-administrativo.html",
+      "id": "explorador-6",
+      "tipo": "adaptacion",
+      "enunciado": "¿Dónde puedes comprobar qué documentos están pendientes de impresión en un dispositivo concreto?",
+      "opciones": [
+        "En su cola de impresión",
+        "En el historial de archivos recientes",
+        "En el portapapeles",
+        "En la Papelera de reciclaje"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-gb/windows/hardware/printer/view-a-printer-s-print-queue-in-windows",
+      "ordenOpciones": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "posicion": 53,
+      "reserva": false
+    },
+    {
+      "tema": 19,
+      "origen": "content/jccm-2026/excel2019-administrativo.html",
+      "id": "excel2019-4",
+      "tipo": "adaptacion",
+      "enunciado": "En Excel 2019, ¿qué fórmula referencia la celda D10 de la hoja Enero 2026 del mismo libro?",
+      "opciones": [
+        "='Enero 2026'!D10",
+        "=Enero 2026:D10",
+        "=D10!Enero 2026",
+        "=Enero 2026,D10"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/excel/create-or-change-a-cell-reference",
+      "claveOrigen": 0,
+      "posicion": 54,
+      "ordenOpciones": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 21,
+      "origen": "content/jccm-2026/office2019-configuracion-auxiliar.html",
+      "id": "excel-config-1",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué celda seleccionas antes de Inmovilizar paneles en Excel para mantener visibles la primera fila y la columna A?",
+      "opciones": [
+        "B2",
+        "A1",
+        "B1",
+        "A2"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/excel/get-started/freeze-panes-to-lock-rows-and-columns?nochrome=&shownav=false",
+      "ordenOpciones": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "posicion": 55,
+      "reserva": false
+    },
+    {
+      "tema": 19,
+      "origen": "content/jccm-2026/excel2019-administrativo.html",
+      "id": "excel2019-5",
+      "tipo": "adaptacion",
+      "enunciado": "Una fórmula de Excel enlaza otro libro que se ha movido. ¿Qué debes comprobar antes de sustituir la fórmula?",
+      "opciones": [
+        "La ruta del archivo de origen del vínculo",
+        "El color de la pestaña",
+        "La altura de la fila",
+        "La orientación de impresión"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/excel/create-workbook-links",
+      "ordenOpciones": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "posicion": 56,
+      "reserva": false
+    },
+    {
+      "tema": 14,
+      "origen": "content/jccm-2026/windows11-escritorio-administrativo.html",
+      "id": "windows11-3",
+      "tipo": "adaptacion",
+      "enunciado": "Si desanclas una aplicación del menú Inicio de Windows 11, ¿qué cambia directamente?",
+      "opciones": [
+        "Se retira de la zona de anclados",
+        "Se desinstala del equipo",
+        "Se borra su carpeta de datos",
+        "Se cierra la sesión del usuario"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-windows-start-menu",
+      "ordenOpciones": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "posicion": 57,
+      "reserva": false
+    },
+    {
+      "tema": 23,
+      "origen": "content/jccm-2026/correo-colaboracion-administrativo.html",
+      "id": "correo-2",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué acción de Outlook responde solo al remitente sin incorporar automáticamente al resto de destinatarios?",
+      "opciones": [
+        "Responder",
+        "Responder a todos",
+        "Reenviar",
+        "Crear una reunión"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/outlook/reply-to-or-forward-an-email-message",
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "posicion": 58,
+      "reserva": false
+    },
+    {
+      "tema": 22,
+      "origen": "content/jccm-2026/internet-navegadores-administrativo.html",
+      "id": "internet-3",
+      "tipo": "adaptacion",
+      "enunciado": "En Microsoft Edge, ¿qué lista permite guardar deliberadamente una página para volver a abrirla?",
+      "opciones": [
+        "Favoritos",
+        "Historial de descargas",
+        "Cookies",
+        "Archivos temporales"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/edge/keyboard-shortcuts-in-microsoft-edge",
+      "ordenOpciones": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "posicion": 59,
+      "reserva": false
+    },
+    {
+      "tema": 22,
+      "origen": "content/jccm-2026/internet-navegadores-administrativo.html",
+      "id": "internet-6",
+      "tipo": "adaptacion",
+      "enunciado": "Para cambiar el motor de búsqueda de la barra de direcciones de Edge, ¿qué ajuste debes localizar?",
+      "opciones": [
+        "Barra de direcciones y búsqueda",
+        "Administrar impresoras",
+        "Borrar historial al cerrar",
+        "Zoom del sitio"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/edge/change-your-default-search-engine-in-microsoft-edge",
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "posicion": 60,
+      "reserva": false
+    },
+    {
+      "tema": 22,
+      "origen": "content/jccm-2026/internet-navegadores-administrativo.html",
+      "id": "internet-4",
+      "tipo": "adaptacion",
+      "enunciado": "En Chrome, si solo borras el historial de navegación, ¿qué ocurre con los marcadores?",
+      "opciones": [
+        "No desaparecen por esa operación",
+        "Se eliminan necesariamente los marcadores de las páginas incluidas en el intervalo",
+        "Se mantienen solo si también se borra la caché",
+        "Se borran de todos los dispositivos incluso si no se seleccionan datos de marcadores"
+      ],
+      "correcta": 0,
+      "norma": "https://support.google.com/chrome/answer/95589?hl=es",
+      "claveOrigen": 0,
+      "posicion": 61,
+      "ordenOpciones": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 24,
+      "origen": "content/jccm-2026/correo-colaboracion-administrativo.html",
+      "id": "correo-6",
+      "tipo": "adaptacion",
+      "enunciado": "En OneDrive de trabajo, quieres compartir desde el móvil un archivo con una persona concreta y solo lectura, si la política lo permite. ¿Qué permiso eliges?",
+      "opciones": [
+        "Personas específicas y permiso de visualización",
+        "Cualquier persona con edición",
+        "Enlace público con edición",
+        "Subirlo a OneDrive sin compartirlo"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive",
+      "claveOrigen": 0,
+      "posicion": 62,
+      "ordenOpciones": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 15,
+      "origen": "content/jccm-2026/windows11-explorador-administrativo.html",
+      "id": "explorador-2",
+      "tipo": "adaptacion",
+      "enunciado": "¿Dónde inicias en el Explorador una búsqueda limitada a una carpeta y sus subcarpetas?",
+      "opciones": [
+        "En el cuadro de búsqueda tras abrir esa carpeta",
+        "En el cuadro de búsqueda de Este equipo",
+        "En Ejecutar sin indicar ruta",
+        "En la búsqueda del navegador"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/find-your-files-and-apps-in-windows",
+      "ordenOpciones": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "posicion": 63,
+      "reserva": false
+    },
+    {
+      "tema": 14,
+      "origen": "content/jccm-2026/windows11-escritorio-administrativo.html",
+      "id": "windows11-4",
+      "tipo": "adaptacion",
+      "enunciado": "Al desactivar Mostrar iconos del escritorio, ¿qué sucede con los archivos del escritorio?",
+      "opciones": [
+        "Siguen en su ubicación aunque sus iconos no se muestren",
+        "Pasan a la Papelera",
+        "Se trasladan a Descargas",
+        "Cambian a formato de acceso directo"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-desktop-icons-in-windows",
+      "ordenOpciones": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "posicion": 64,
+      "reserva": false
+    },
+    {
+      "tema": 22,
+      "origen": "content/jccm-2026/internet-navegadores-administrativo.html",
+      "id": "internet-2",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué indica HTTPS si el certificado del dominio es válido?",
+      "opciones": [
+        "La conexión con ese dominio está protegida en tránsito",
+        "El sitio pertenece necesariamente al organismo cuyo logotipo aparece",
+        "Todo archivo descargado está libre de errores",
+        "El contenido ha sido revisado por la Administración"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://datatracker.ietf.org/doc/html/rfc9110#section-4.2.2",
+      "ordenOpciones": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "posicion": 65,
+      "reserva": false
+    },
+    {
+      "tema": 13,
+      "origen": "content/jccm-2026/informatica-basica-administrativo.html",
+      "id": "informatica-basica-3",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué componente distingue un disco duro magnético convencional de un SSD?",
+      "opciones": [
+        "Platos giratorios y cabezales",
+        "Memoria flash sin partes móviles",
+        "Interfaz de conexión al equipo",
+        "Capacidad para almacenar datos sin alimentación"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://www.ibm.com/think/topics/hardware",
+      "ordenOpciones": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "posicion": 66,
+      "reserva": false
+    },
+    {
+      "tema": 16,
+      "origen": "content/jccm-2026/word2019-administrativo.html",
+      "id": "word2019-3",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué control de Word 2019 permite mostrar espacios, tabulaciones y finales de párrafo sin insertar caracteres?",
+      "opciones": [
+        "Botón ¶ de Inicio, grupo Párrafo",
+        "Botón de Mostrar regla en Vista",
+        "Control de interlineado del grupo Párrafo",
+        "Botón de revelar campos de combinación de correspondencia"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/word/show-or-hide-tab-marks-in-word",
+      "claveOrigen": 0,
+      "posicion": 67,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 16,
+      "origen": "content/jccm-2026/word2019-administrativo.html",
+      "id": "word2019-4",
+      "tipo": "adaptacion",
+      "enunciado": "Para imprimir únicamente las páginas 2 a 4 de un documento de Word 2019, ¿qué operación conviene?",
+      "opciones": [
+        "Indicar 2-4 en el intervalo de impresión",
+        "Cambiar la numeración inicial a 2",
+        "Reducir el zoom",
+        "Insertar tres saltos de página"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/word/basic-tasks-in-word",
+      "ordenOpciones": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "posicion": 68,
+      "reserva": false
+    },
+    {
+      "tema": 15,
+      "origen": "content/jccm-2026/windows11-explorador-administrativo.html",
+      "id": "explorador-1",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué combinación abre el Explorador de archivos en Windows 11?",
+      "opciones": [
+        "Windows + E",
+        "Windows + Z",
+        "Ctrl + E",
+        "Alt + F4"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows",
+      "claveOrigen": 0,
+      "posicion": 69,
+      "ordenOpciones": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 23,
+      "origen": "content/jccm-2026/correo-colaboracion-administrativo.html",
+      "id": "correo-1",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué protocolos corresponden, respectivamente, al envío de correo y al acceso sincronizado a mensajes del servidor?",
+      "opciones": [
+        "SMTP e IMAP",
+        "IMAP y SMTP",
+        "HTTP y DNS",
+        "FTP y SMTP"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://www.rfc-editor.org/info/rfc5321/",
+      "ordenOpciones": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "posicion": 70,
+      "reserva": false
+    },
+    {
+      "tema": 13,
+      "origen": "content/jccm-2026/informatica-basica-administrativo.html",
+      "id": "informatica-basica-8",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué objetivo cubre principalmente el cifrado de un soporte perdido si las claves permanecen protegidas?",
+      "opciones": [
+        "Confidencialidad del contenido",
+        "Recuperación física del soporte",
+        "Disponibilidad permanente",
+        "Eliminación de duplicados"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "seguridad-datos-comun.html#t10-c1-2",
+      "ordenOpciones": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "posicion": 71,
+      "reserva": false
+    },
+    {
+      "tema": 15,
+      "origen": "content/jccm-2026/windows11-explorador-administrativo.html",
+      "id": "explorador-4",
+      "tipo": "adaptacion",
+      "enunciado": "Si cambias únicamente la extensión de un archivo de .txt a .pdf, ¿qué ocurre?",
+      "opciones": [
+        "Cambia el nombre y puede cambiar la aplicación asociada, pero no se convierte el contenido",
+        "Se genera un PDF válido",
+        "El archivo se comprime",
+        "Se añade una firma digital"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows",
+      "ordenOpciones": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "posicion": 72,
+      "reserva": false
+    },
+    {
+      "tema": 14,
+      "origen": "content/jccm-2026/windows11-escritorio-administrativo.html",
+      "id": "windows11-1",
+      "tipo": "adaptacion",
+      "enunciado": "En Windows 11, con diseños de acoplamiento habilitados, ¿qué atajo muestra los diseños para organizar ventanas?",
+      "opciones": [
+        "Windows + Z",
+        "Windows + L",
+        "Ctrl + Z",
+        "Alt + F4"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/windows/experience/snap-your-windows",
+      "claveOrigen": 0,
+      "posicion": 73,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 13,
+      "origen": "content/jccm-2026/informatica-basica-administrativo.html",
+      "id": "informatica-basica-4",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué software coordina los recursos del equipo y aplica permisos sobre archivos?",
+      "opciones": [
+        "Sistema operativo",
+        "Hoja de cálculo",
+        "Controlador de impresión",
+        "Procesador de textos"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://www.ibm.com/think/topics/operating-systems",
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "posicion": 74,
+      "reserva": false
+    },
+    {
+      "tema": 23,
+      "origen": "content/jccm-2026/correo-colaboracion-administrativo.html",
+      "id": "correo-5",
+      "tipo": "adaptacion",
+      "enunciado": "En el calendario de Outlook, ¿qué creas para reservar tiempo propio sin enviar invitaciones?",
+      "opciones": [
+        "Una cita sin asistentes",
+        "Una reunión con asistentes",
+        "Una regla de entrada",
+        "Una lista de distribución"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/outlook/get-started-with-the-outlook-calendar",
+      "ordenOpciones": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "posicion": 75,
+      "reserva": false
+    },
+    {
+      "tema": 16,
+      "origen": "content/jccm-2026/word2019-administrativo.html",
+      "id": "word2019-5",
+      "tipo": "adaptacion",
+      "enunciado": "Debes entregar un PDF y conservar la versión editable de Word. ¿Qué haces?",
+      "opciones": [
+        "Mantener el DOCX y exportar una copia en PDF",
+        "Cambiar la extensión del DOCX a PDF",
+        "Guardar el texto sin formato y borrar el DOCX",
+        "Activar el control de cambios"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-gb/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps",
+      "ordenOpciones": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "posicion": 76,
+      "reserva": false
+    },
+    {
+      "tema": 24,
+      "origen": "content/jccm-2026/correo-colaboracion-administrativo.html",
+      "id": "correo-7",
+      "tipo": "adaptacion",
+      "enunciado": "En Teams, ¿dónde se guardan los archivos de un canal y los que adjuntas desde tu dispositivo a un chat, respectivamente?",
+      "opciones": [
+        "SharePoint y OneDrive, con los accesos del contexto correspondiente",
+        "OneDrive y SharePoint, en ese orden",
+        "Los archivos de canal siempre se guardan en la carpeta privada del autor; los del chat en SharePoint",
+        "Ambos se guardan únicamente en OneDrive sin compartirlos con el contexto correspondiente"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/teams/platform/what-is-microsoft-teams",
+      "claveOrigen": 0,
+      "posicion": 77,
+      "ordenOpciones": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 14,
+      "origen": "content/jccm-2026/windows11-escritorio-administrativo.html",
+      "id": "windows11-6",
+      "tipo": "adaptacion",
+      "enunciado": "En un cuadro de diálogo de Windows, ¿cómo retrocedes al control anterior en el orden de tabulación?",
+      "opciones": [
+        "Mayús + Tab",
+        "Alt + Tab",
+        "Ctrl + Esc",
+        "Windows + Tab"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
+      "ordenOpciones": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "posicion": 78,
+      "reserva": false
+    },
+    {
+      "tema": 19,
+      "origen": "content/jccm-2026/excel2019-administrativo.html",
+      "id": "excel2019-1",
+      "tipo": "adaptacion",
+      "enunciado": "En Excel 2019 debe conservarse el identificador de texto 00127. ¿Qué conviene hacer antes de introducirlo?",
+      "opciones": [
+        "Aplicar formato Texto a la celda",
+        "Introducir 127 y aplicar formato Moneda",
+        "Introducir 127 con formato personalizado 00000 como identificador de texto",
+        "Aplicar formato General y confiar en que conservará todos los ceros iniciales"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/excel/get-started/available-number-formats-in-excel",
+      "claveOrigen": 0,
+      "posicion": 79,
+      "ordenOpciones": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 18,
+      "origen": "content/jccm-2026/office2019-configuracion-auxiliar.html",
+      "id": "word-config-2",
+      "tipo": "adaptacion",
+      "enunciado": "¿Dónde añades un acceso permanente a la vista previa de impresión sin cambiar de pestaña?",
+      "opciones": [
+        "Barra de herramientas de acceso rápido",
+        "Panel de navegación",
+        "Barra de desplazamiento",
+        "Regla vertical"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/office/add-commands-to-the-quick-access-toolbar",
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "posicion": 80,
+      "reserva": false
+    },
+    {
+      "tema": 23,
+      "origen": "content/jccm-2026/correo-colaboracion-administrativo.html",
+      "id": "correo-4",
+      "tipo": "adaptacion",
+      "enunciado": "En Outlook 2019 clásico quieres mover automáticamente los mensajes de una unidad a su carpeta. ¿Qué función configura una condición y acción de movimiento?",
+      "opciones": [
+        "Reglas y alertas",
+        "Buscar coincidencias",
+        "Crear una cita",
+        "Cambiar el zoom del mensaje"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/outlook/mail/manage-email-messages-by-using-rules-in-outlook",
+      "claveOrigen": 0,
+      "posicion": 81,
+      "ordenOpciones": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 18,
+      "origen": "content/jccm-2026/office2019-configuracion-auxiliar.html",
+      "id": "word-config-1",
+      "tipo": "adaptacion",
+      "enunciado": "¿Dónde creas en Word 2019 una pestaña propia que reúna varios comandos?",
+      "opciones": [
+        "Archivo, Opciones, Personalizar cinta de opciones",
+        "Insertar, Elementos rápidos",
+        "Referencias, Insertar título",
+        "Diseño, Temas"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/word/customize-the-ribbon-in-word",
+      "ordenOpciones": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "posicion": 82,
+      "reserva": false
+    },
+    {
+      "tema": 21,
+      "origen": "content/jccm-2026/office2019-configuracion-auxiliar.html",
+      "id": "excel-config-2",
+      "tipo": "adaptacion",
+      "enunciado": "Con cálculo manual en Excel 2019, ¿qué tecla recalcula las fórmulas pendientes de los libros abiertos?",
+      "opciones": [
+        "F9",
+        "F2",
+        "F7",
+        "F12"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/excel/change-formula-recalculation-iteration-or-precision-in-excel",
+      "ordenOpciones": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "posicion": 83,
+      "reserva": false
+    },
+    {
+      "tema": 14,
+      "origen": "content/jccm-2026/windows11-escritorio-administrativo.html",
+      "id": "windows11-7",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué combinación abre directamente Configuración en Windows 11?",
+      "opciones": [
+        "Windows + I",
+        "Windows + E",
+        "Windows + L",
+        "Windows + R"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/support/get-help/about-get-help",
+      "ordenOpciones": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "posicion": 84,
+      "reserva": false
+    },
+    {
+      "tema": 17,
+      "origen": "content/jccm-2026/word2019-auxiliar-t17.html",
+      "id": "c2-word17-2",
+      "tipo": "adaptacion",
+      "enunciado": "La lista para combinar correspondencia incluye varias zonas. ¿Cómo generas cartas solo para la zona Norte?",
+      "opciones": [
+        "Filtrar por zona en Editar lista de destinatarios",
+        "Usar Buscar en el cuerpo de la carta",
+        "Insertar un salto de sección",
+        "Ordenar alfabéticamente el nombre sin filtrar"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/word/mail-merge-edit-recipients",
+      "ordenOpciones": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "posicion": 85,
+      "reserva": false
+    },
+    {
+      "tema": 17,
+      "origen": "content/jccm-2026/word2019-auxiliar-t17.html",
+      "id": "c2-word17-1",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué función combina un documento principal de Word y una lista de destinatarios para producir cartas personalizadas?",
+      "opciones": [
+        "Combinar correspondencia",
+        "Comparar documentos",
+        "Generar índice de ilustraciones",
+        "Control de cambios"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/word/mail-merge-using-an-excel-spreadsheet?ad=us&rs=en-us&ui=en-us",
+      "ordenOpciones": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "posicion": 86,
+      "reserva": false
+    },
+    {
+      "tema": 22,
+      "origen": "content/jccm-2026/internet-navegadores-administrativo.html",
+      "id": "internet-1",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué diferencia existe entre DNS y HTTP?",
+      "opciones": [
+        "DNS resuelve datos asociados a nombres; HTTP define peticiones y respuestas web",
+        "DNS cifra el tráfico de la web; HTTP traduce nombres a direcciones",
+        "HTTP resuelve nombres de dominio; DNS transporta el contenido de cada página",
+        "DNS autentica por sí solo al servidor web; HTTP asigna direcciones IP"
+      ],
+      "correcta": 0,
+      "norma": "https://www.rfc-editor.org/info/rfc1034/",
+      "claveOrigen": 0,
+      "posicion": 87,
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 14,
+      "origen": "content/jccm-2026/windows11-escritorio-administrativo.html",
+      "id": "windows11-2",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué atajo abre la Vista de tareas para crear o elegir escritorios virtuales en Windows 11?",
+      "opciones": [
+        "Windows + Tab",
+        "Alt + F4",
+        "Ctrl + Tab",
+        "Windows + E"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/windows/experience/how-to-multitask-in-windows",
+      "claveOrigen": 0,
+      "posicion": 88,
+      "ordenOpciones": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 20,
+      "origen": "content/jccm-2026/excel2019-administrativo.html",
+      "id": "excel2019-6",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué gráfico facilita comparar en una escala común los importes de cuatro áreas independientes?",
+      "opciones": [
+        "Columnas agrupadas",
+        "Dispersión con dos variables numéricas",
+        "Cotizaciones bursátiles",
+        "Superficie tridimensional"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/excel/present-your-data-in-a-column-chart",
+      "ordenOpciones": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "posicion": 89,
+      "reserva": false
+    },
+    {
+      "tema": 18,
+      "origen": "content/jccm-2026/office2019-configuracion-auxiliar.html",
+      "id": "word-config-3",
+      "tipo": "adaptacion",
+      "enunciado": "¿Dónde se desactiva la revisión ortográfica mientras se escribe en Word 2019?",
+      "opciones": [
+        "Archivo, Opciones, Revisión",
+        "Vista, Zoom",
+        "Diseño, Márgenes",
+        "Inicio, Párrafo"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/office/check-spelling-and-grammar-in-office",
+      "ordenOpciones": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "posicion": 90,
+      "reserva": false
+    },
+    {
+      "tema": 20,
+      "origen": "content/jccm-2026/excel2019-administrativo.html",
+      "id": "excel2019-2",
+      "tipo": "adaptacion",
+      "enunciado": "¿Cómo ordenas por importe conservando la correspondencia entre fecha, código e importe de cada fila?",
+      "opciones": [
+        "Ordenar la tabla completa por la columna Importe",
+        "Ordenar solo los importes sin ampliar la selección",
+        "Aplicar un formato de moneda",
+        "Inmovilizar la fila de títulos"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/excel/sort-data-in-a-range-or-table-in-excel",
+      "ordenOpciones": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "posicion": 91,
+      "reserva": false
+    },
+    {
+      "tema": 23,
+      "origen": "content/jccm-2026/correo-colaboracion-administrativo.html",
+      "id": "correo-3",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué campo oculta las direcciones de una lista de destinatarios a los demás receptores del mensaje?",
+      "opciones": [
+        "CCO",
+        "CC",
+        "Para",
+        "Asunto"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-gb/outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows",
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "posicion": 92,
+      "reserva": false
+    },
+    {
+      "tema": 16,
+      "origen": "content/jccm-2026/word2019-administrativo.html",
+      "id": "word2019-2",
+      "tipo": "adaptacion",
+      "enunciado": "En Word 2019 necesitas sustituir un término, pero también aparece dentro de otras palabras y citas literales que deben conservarse. ¿Qué procedimiento es más adecuado?",
+      "opciones": [
+        "Usar Reemplazar con opciones pertinentes y revisar cada coincidencia",
+        "Activar Solo palabras completas y reemplazar todas sin revisar citas",
+        "Activar Coincidir mayúsculas y minúsculas y reemplazar todo aunque haya citas idénticas",
+        "Buscar el término, contar coincidencias y ejecutar Reemplazar todos sin distinguir contenidos"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/word/training/find-and-replace-text-in-word",
+      "claveOrigen": 0,
+      "posicion": 93,
+      "ordenOpciones": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 13,
+      "origen": "content/jccm-2026/informatica-basica-administrativo.html",
+      "id": "informatica-basica-7",
+      "tipo": "adaptacion",
+      "enunciado": "¿Por qué sincronizar una carpeta entre dos equipos puede ser insuficiente para recuperar un archivo eliminado?",
+      "opciones": [
+        "El borrado puede propagarse a ambos equipos",
+        "La sincronización impide guardar carpetas",
+        "Los archivos sincronizados siempre son temporales",
+        "La copia remota es necesariamente de solo lectura"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://www.incibe.es/sites/default/files/docs/juego-el-domino-de-las-copias.pdf#page=7",
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "posicion": 94,
+      "reserva": false
+    },
+    {
+      "tema": 15,
+      "origen": "content/jccm-2026/windows11-explorador-administrativo.html",
+      "id": "explorador-5",
+      "tipo": "adaptacion",
+      "enunciado": "¿En qué sección de Configuración de Windows 11 se agrega una impresora?",
+      "opciones": [
+        "Bluetooth y dispositivos, Impresoras y escáneres",
+        "Personalización, Inicio",
+        "Sistema, Pantalla",
+        "Privacidad y seguridad, Cámara"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/windows/hardware/printer/add-or-install-a-printer-in-windows",
+      "ordenOpciones": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "posicion": 95,
+      "reserva": false
+    },
+    {
+      "tema": 13,
+      "origen": "content/jccm-2026/informatica-basica-administrativo.html",
+      "id": "informatica-basica-5",
+      "tipo": "adaptacion",
+      "enunciado": "Un correo inesperado pide abrir un adjunto para desbloquear tu cuenta. ¿Qué haces primero?",
+      "opciones": [
+        "Comprobar el aviso por un canal oficial independiente",
+        "Reenviar el adjunto a toda la unidad",
+        "Responder con la clave para confirmar la identidad",
+        "Abrir el adjunto si aparece el logotipo habitual"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://www.incibe.es/aprendeciberseguridad/phishing",
+      "ordenOpciones": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "posicion": 96,
+      "reserva": false
+    },
+    {
+      "tema": 13,
+      "origen": "content/jccm-2026/informatica-basica-administrativo.html",
+      "id": "informatica-basica-2",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué es el controlador necesario para que el sistema operativo se comunique con un escáner?",
+      "opciones": [
+        "Software de comunicación con el dispositivo",
+        "Firmware que necesariamente se instala en la memoria interna del escáner",
+        "Un perfil de color que sustituye al controlador del dispositivo",
+        "Una aplicación de escaneo que siempre basta sin controlador compatible"
+      ],
+      "correcta": 0,
+      "norma": "https://www.ibm.com/think/topics/hardware",
+      "claveOrigen": 0,
+      "posicion": 97,
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 13,
+      "origen": "content/jccm-2026/informatica-basica-administrativo.html",
+      "id": "informatica-basica-1",
+      "tipo": "adaptacion",
+      "enunciado": "Si se diagnostica falta de memoria de trabajo mientras el SSD dispone de espacio, ¿qué diferencia es relevante?",
+      "opciones": [
+        "La RAM sostiene temporalmente los datos en uso; el SSD conserva archivos al apagar",
+        "El SSD es volátil y la RAM conserva archivos al apagar",
+        "RAM y SSD son siempre intercambiables como memoria de trabajo",
+        "Liberar gigabytes en disco equivale a instalar más RAM"
+      ],
+      "correcta": 0,
+      "norma": "https://www.ibm.com/think/topics/primary-storage",
+      "claveOrigen": 0,
+      "posicion": 98,
+      "ordenOpciones": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 15,
+      "origen": "content/jccm-2026/windows11-explorador-administrativo.html",
+      "id": "explorador-3",
+      "tipo": "adaptacion",
+      "enunciado": "Quieres conservar el archivo original y crear otro ejemplar en la carpeta de revisión. ¿Qué secuencia de teclado usas?",
+      "opciones": [
+        "Ctrl + C y Ctrl + V en destino",
+        "Ctrl + X y Ctrl + V en destino",
+        "Ctrl + Z y Ctrl + S en destino",
+        "Alt + Tab y Supr en destino"
+      ],
+      "correcta": 0,
+      "norma": "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
+      "claveOrigen": 0,
+      "posicion": 99,
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "reserva": false
+    },
+    {
+      "tema": 16,
+      "origen": "content/jccm-2026/word2019-administrativo.html",
+      "id": "word2019-1",
+      "tipo": "adaptacion",
+      "enunciado": "Abres una plantilla de trabajo guardada como documento local y quieres editar una copia conservando intacto el original. ¿Qué haces antes de modificarlo?",
+      "opciones": [
+        "Guardar como con otro nombre",
+        "Guardar en la misma ruta y nombre",
+        "Cerrar y descartar",
+        "Activar Mostrar todo"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/word/basic-tasks-in-word",
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "posicion": 100,
+      "reserva": false
+    },
+    {
+      "tema": 1,
+      "origen": "content/la-puebla/tema-01/preguntas.json",
+      "id": "LP-T01-004",
+      "tipo": "json",
+      "claveOrigen": 0,
+      "ordenOpciones": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "posicion": 101,
+      "reserva": true
+    },
+    {
+      "tema": 15,
+      "origen": "content/jccm-2026/windows11-explorador-administrativo.html",
+      "id": "explorador-8",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué atajo inicia la selección de una zona de pantalla con Recortes en Windows 11?",
+      "opciones": [
+        "Windows + Mayús + S",
+        "Windows + S",
+        "Windows + P",
+        "Alt + Tab"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots",
+      "ordenOpciones": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "posicion": 102,
+      "reserva": true
+    },
+    {
+      "tema": 13,
+      "origen": "content/jccm-2026/informatica-basica-administrativo.html",
+      "id": "informatica-basica-6",
+      "tipo": "adaptacion",
+      "enunciado": "¿Qué protege directamente un segundo factor de autenticación?",
+      "opciones": [
+        "El inicio de sesión ante la pérdida de una contraseña",
+        "La temperatura del procesador",
+        "La recuperación de datos borrados",
+        "La alimentación del servidor"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://www.incibe.es/sites/default/files/2024-12/tips-para-evitar-riesgos-en-linea.pdf#page=1",
+      "ordenOpciones": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "posicion": 103,
+      "reserva": true
+    },
+    {
+      "tema": 3,
+      "origen": "content/jccm-2026/tema-03-preguntas.json",
+      "id": "JCCM-C2-T03-16",
+      "tipo": "json",
+      "claveOrigen": 3,
+      "ordenOpciones": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "posicion": 104,
+      "reserva": true
+    },
+    {
+      "tema": 22,
+      "origen": "content/jccm-2026/internet-navegadores-administrativo.html",
+      "id": "internet-5",
+      "tipo": "adaptacion",
+      "enunciado": "En Chrome desaparece la barra de marcadores. ¿Qué compruebas antes de concluir que se han borrado?",
+      "opciones": [
+        "Si la barra está oculta y los marcadores siguen en su menú",
+        "Si se ha vaciado la Papelera de Windows",
+        "Si se ha eliminado la impresora",
+        "Si ha cambiado la escala de la pantalla"
+      ],
+      "correcta": 0,
+      "claveOrigen": 0,
+      "norma": "https://support.google.com/chrome/answer/188842?hl=es",
+      "ordenOpciones": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "posicion": 105,
+      "reserva": true
+    }
+  ],
+  "casos": []
+}
