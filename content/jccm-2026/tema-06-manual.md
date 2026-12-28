@@ -247,6 +247,20 @@ La [Orden 97/2024, arts. 2–5, DOCM 114, pp. 19026–19027](https://archivos.ca
 - **Competencia:** como regla, la Administración titular del archivo inicia, tramita y resuelve. El art. 54 reserva a la Junta la falta de colaboración con el censo, determinados daños graves, la retención indebida por particulares o entidades privadas y el incumplimiento del deber de conservación (art. 51.1.a, 51.2.a y e, 51.3.b). La retención al cesar (51.2.b) no es esa excepción.
 - **Prescripción no es caducidad.** El art. 55.2 fija **seis meses** como máximo del procedimiento sancionador. Su remisión a la Ley 30/1992 es histórica: la caducidad y el archivo se estudian hoy con los arts. 25.1.b y 95.3 de la [Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a25). La caducidad no provoca por sí sola la prescripción; el expediente caducado no interrumpe el plazo de prescripción.
 
+### Valoración documental y eliminación en la Junta
+
+La [Resolución de **06/05/2026**, DOCM 89, 2026/3522](https://archivos.castillalamancha.es/sites/default/files/2026-05/Norma%20T%C3%A9cnica%20de%20Valoraci%C3%B3n.pdf) aprueba la norma técnica sobre asignación de metadatos de valoración. Se aplica desde el **14/05/2026**. Los apartados 3 y 6.2 se refieren a los documentos físicos o digitales dentro de su ámbito. Para entidades locales se debe comprobar el encaje en el artículo 2.2 del Decreto 26/2017.
+
+| Momento | Actuación |
+|---|---|
+| Solicitud | La **Secretaría de la Comisión Calificadora** recibe los informes y la reproducción digital de **al menos un expediente** representativo, salvo la excepción para valoración anticipada de procedimientos electrónicos. |
+| Valoración | La tabla recoge las conclusiones de la **Comisión Calificadora**. Tras la información pública, esta emite dictamen vinculante. |
+| Ejecución | La **persona titular del órgano responsable de incoar** ejecuta la eliminación autorizada conforme a dictamen y tabla. Levanta acta y remite certificación a la **Secretaría de la Comisión**. |
+
+> ⚠️ **¡Foco Examen!:** Solo se exceptúa la reproducción representativa en el supuesto indicado. Los informes siguen siendo necesarios. Comprueba las alertas de PROMETEO si un documento pertenece a distintas series.
+
+[Práctica de valoración y supuesto de expediente compartido](simplificacion-valoracion-auxiliar.html) · [Práctica de la Ley 19/2002](archivos-auxiliar.html).
+
 ## Fuentes y pendientes
 
 - Cotejo focal 06/12/2026: [Ley 4/2016](https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373), arts. 2.1.g, 4.1.c, 5.1.c, 6.1.a, 23.1.a y 24.1; [Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887), arts. 14.2 y 15.4.
@@ -254,4 +268,4 @@ La [Orden 97/2024, arts. 2–5, DOCM 114, pp. 19026–19027](https://archivos.ca
 - [Análisis de reformas](https://www.boe.es/buscar/doc.php?id=BOE-A-2017-1373): Ley 4/2024 derogó art. 10.2.e con efectos **30/08/2024**; Ley 1/2026 de **26/03/2026** modifica art. 61. La redacción del art. 61 se cotejó directamente con la ley modificadora publicada en el BOE.
 - [Ley 19/2002 consolidada](https://www.boe.es/eli/es-cm/l/2002/10/24/19/con/20250415), arts. 1–55 (cotejo de claves archivísticas y precisiones del manual el 28/12/2026), actualización **15/04/2025**. Las DA 2.ª–5.ª distinguen documentación imprescindible de servicios estatales transferidos (titularidad autonómica), fondos de la Junta depositados en históricos provinciales (ley autonómica), fondos estatales allí transferidos (normativa estatal) y depósito de fondos judiciales mediante convenio. La DA 1.ª fue derogada con efectos de 22/09/2011.
 
-Pendiente: cobertura de incisos no evaluados, desarrollo reglamentario y verificación de este lote en Pages. El banco y la ficha son de entrenamiento parcial: no acreditan todavía cobertura integral.
+Pendiente: cobertura de incisos no evaluados, resto del desarrollo reglamentario y revisión integral de vigencia. El banco y la ficha son de entrenamiento parcial: no acreditan todavía cobertura integral.

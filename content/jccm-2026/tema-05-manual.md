@@ -271,6 +271,18 @@ El título IV (arts. 20–34) regula entidades colaboradoras. El núcleo pertine
 
 Entrada en vigor: **06/08/2025**. La derogatoria única.2 conserva excepcionalmente la Ley 7/2013 y el Decreto 22/2015 para procedimientos sin regulación específica hasta revisar su silencio conforme a la DA primera. La modificación por Ley 1/2026, de **26 de marzo**, afecta a la disposición final novena.12, no a estos artículos. No se ha localizado decreto definitivo que desarrolle la Comisión del art. 5. Títulos IV–VI delimitados como complemento; no se atribuyen al programa más epígrafes que los literales.
 
+### Repaso de competencias y de la transición normativa
+
+| Órgano | Función que distingue el test |
+|---|---|
+| **Comisión para la simplificación, agilización y digitalización administrativa** | Promueve modelos y analiza necesidades de personal para valorar cambios organizativos. |
+| **Comité técnico** | Asiste a la Comisión. Su composición y funciones se fijan reglamentariamente. |
+| **Órgano competente en calidad de los servicios** | Actualiza el catálogo y realiza la auditoría en el **segundo semestre de cada año**. |
+
+> ⚠️ **¡Foco Examen!:** La [disposición derogatoria única.3 de la Ley 4/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-18966#dd) vincula el fin del régimen de los artículos 2 a 5 del Decreto 69/2012 a la aprobación del desarrollo de la Comisión. El [proyecto de decreto de calidad](https://transparencia.castillalamancha.es/actuacion/proyecto-de-decreto-por-el-que-se-establece-el-marco-general-para-la-calidad-de-los) no acredita por sí solo esa aprobación.
+
+[Practicar los artículos 5 a 7 de la Ley 4/2025 y resolver un supuesto de gestión documental](simplificacion-valoracion-auxiliar.html).
+
 ## Fuentes y alcance
 
 - [Publicación oficial y análisis de modificaciones](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-18966). [Ley 1/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23387).
