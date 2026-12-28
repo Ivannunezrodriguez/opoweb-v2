@@ -602,7 +602,8 @@
         "Subsistema de la Junta: coordinación, Comisión de Acceso y red de archivos (cotejo focal arts. 18–25)",
         "Otros subsistemas y procedimientos de transferencia y eliminación (cotejo focal arts. 26–31 y 45–49)",
         "Alcance, funciones, conservación y censo (cotejo focal arts. 1–4, 32–33, 43–44)",
-        "Régimen sancionador de archivos (cotejo focal arts. 50–55)"
+        "Régimen sancionador de archivos (cotejo focal arts. 50–55)",
+        "Archivos públicos y privados, dependencias, coordinación, Consejo de Archivos y límites de acceso (cotejo focal)"
       ],
       "normasYArticulosVerificados": [
         {
@@ -741,6 +742,20 @@
           "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
           "consulta": "2026-12-09",
           "alcance": "Caducidad en procedimientos sancionadores, se evita citar Ley 30/1992 como vigente."
+        },
+        {
+          "norma": "Ley 19/2002",
+          "articulos": [
+            "5",
+            "6",
+            "10",
+            "14",
+            "15",
+            "39"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-24540",
+          "consulta": "2026-12-28",
+          "alcance": "Dos preguntas por artículo y un supuesto de archivos."
         }
       ],
       "preguntasVerificadas": [
@@ -845,10 +860,13 @@
         "JCCM-C2-T06-99",
         "JCCM-C2-T06-100"
       ],
-      "pendiente": "100 preguntas revisadas por DOT, sin cambios de clave. Pendiente completar apartados sin ejercicio directo, entre ellos los artículos 5, 6, 10, 14, 15 y 39 de la Ley 19/2002, y revisar el desarrollo reglamentario.",
+      "pendiente": "100 preguntas del banco y 12 de práctica complementaria sobre los arts. 5, 6, 10, 14, 15 y 39 de la Ley 19/2002. Pendiente cotejar desarrollo reglamentario y cobertura de cada inciso.",
       "manualPropio": "content/jccm-2026/tema-06-manual.md",
       "fichaPropia": "content/jccm-2026/tema-06-ficha.md",
-      "bancoProvisional": "content/jccm-2026/tema-06-preguntas.json"
+      "bancoProvisional": "content/jccm-2026/tema-06-preguntas.json",
+      "practicasRelacionadas": [
+        "content/jccm-2026/archivos-auxiliar.html"
+      ]
     },
     {
       "numero": 7,
@@ -858,10 +876,152 @@
       "manualesCandidatos": [],
       "estado": "PENDIENTE_COTEJO_EDITORIAL",
       "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "incisosAuditados": [
+        "Conceptos básicos de Seguridad de la Información",
+        "Principios de protección de datos",
+        "Derechos de los ciudadanos",
+        "Ficheros de titularidad pública"
+      ],
+      "normasYArticulosVerificados": [
+        {
+          "norma": "Reglamento (UE) 2016/679",
+          "articulos": [
+            "5",
+            "6",
+            "12",
+            "14",
+            "19",
+            "21",
+            "22"
+          ],
+          "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+          "consulta": "2026-12-28",
+          "alcance": "Cotejo focal de las alternativas del mapa de repaso."
+        },
+        {
+          "norma": "Ley Orgánica 3/2018",
+          "articulos": [
+            "8",
+            "22.3",
+            "77"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+          "consulta": "2026-12-28",
+          "alcance": "Cotejo focal de las alternativas del mapa de repaso."
+        },
+        {
+          "norma": "Real Decreto 311/2022",
+          "articulos": [
+            "anexo I, apartado 2"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+          "consulta": "2026-12-28",
+          "alcance": "Cotejo focal de las alternativas del mapa de repaso."
+        }
+      ],
+      "preguntasVerificadas": [
+        "JCCM-AUX-T07-FP-001",
+        "JCCM-AUX-T07-FP-002",
+        "JCCM-AUX-T07-FP-003",
+        "JCCM-AUX-T07-FP-004",
+        "JCCM-AUX-T07-FP-005",
+        "JCCM-AUX-T07-FP-006",
+        "JCCM-AUX-T07-FP-007",
+        "JCCM-AUX-T07-FP-008",
+        "JCCM-AUX-T07-FP-009",
+        "JCCM-AUX-T07-FP-010",
+        "JCCM-AUX-T07-FP-011",
+        "JCCM-AUX-T07-FP-012",
+        "LP-T09-001",
+        "LP-T09-002",
+        "LP-T09-003",
+        "LP-T09-004",
+        "LP-T09-005",
+        "LP-T09-006",
+        "LP-T09-007",
+        "LP-T09-008",
+        "LP-T09-009",
+        "LP-T09-010",
+        "LP-T09-011",
+        "LP-T09-012",
+        "DT-C2-T10-001",
+        "DT-C2-T10-002",
+        "DT-C2-T10-003",
+        "DT-C2-T10-004",
+        "DT-C2-T10-005",
+        "DT-C2-T10-006",
+        "DT-C2-T10-007",
+        "DT-C2-T10-008",
+        "DT-C2-T10-009",
+        "DT-C2-T10-010",
+        "DT-C2-T10-011",
+        "DT-C2-T10-012",
+        "DT-C2-T10-013",
+        "DT-C2-T10-014",
+        "DT-C2-T10-015",
+        "DT-C2-T10-016",
+        "DT-C2-T10-017",
+        "DT-C2-T10-018",
+        "DT-C2-T10-019",
+        "DT-C2-T10-020",
+        "DIP-T28-001",
+        "DIP-T28-002",
+        "DIP-T28-003",
+        "DIP-T28-004",
+        "DIP-T28-005",
+        "DIP-T28-006",
+        "DIP-T28-007",
+        "DIP-T28-013",
+        "DIP-T28-014",
+        "DIP-T28-019",
+        "TOL-TIC-T09-001",
+        "TOL-TIC-T09-002",
+        "TOL-TIC-T09-003",
+        "TOL-TIC-T09-004",
+        "TOL-TIC-T09-005",
+        "TOL-TIC-T09-006",
+        "TOL-TIC-T09-007",
+        "TOL-TIC-T09-008",
+        "TOL-TIC-T09-009",
+        "TOL-TIC-T09-010",
+        "TOL-TIC-T09-011",
+        "TOL-TIC-T09-012",
+        "TOL-TIC-T11-001",
+        "TOL-TIC-T11-002",
+        "TOL-TIC-T11-003",
+        "TOL-TIC-T11-004",
+        "TOL-TIC-T11-005",
+        "TOL-TIC-T11-006",
+        "TOL-TIC-T11-007",
+        "TOL-TIC-T11-008",
+        "TOL-TIC-T11-009",
+        "TOL-TIC-T11-010",
+        "TOL-TIC-T11-011",
+        "TOL-TIC-T11-012",
+        "TOL-TIC-T39-001",
+        "TOL-TIC-T39-006",
+        "TOL-TIC-T39-008",
+        "TOL-TIC-T39-012",
+        "JCCM-INF-S27-001",
+        "JCCM-INF-S27-002",
+        "JCCM-INF-S27-003",
+        "JCCM-INF-S27-004",
+        "JCCM-INF-S27-005",
+        "JCCM-INF-S27-006",
+        "JCCM-INF-S27-007",
+        "JCCM-INF-S27-008",
+        "MAP-T07-01",
+        "MAP-T07-02",
+        "MAP-T07-03",
+        "MAP-T07-04",
+        "MAP-T07-05",
+        "MAP-T07-06",
+        "t10-c1-1",
+        "t10-c1-6",
+        "t10-c1-4",
+        "t10-c1-3"
+      ],
+      "pendiente": "Revisadas 400 alternativas en 100 preguntas y adaptaciones con solapamientos, además de siete casos comunes. Corregida la pregunta de licitud de Diputación C2. Pendiente completar ejercicios sobre conservación de datos, garantías y derechos.",
       "practicasRelacionadas": [
         "content/jccm-2026/seguridad-datos-comun.html",
         "content/jccm-2026/proteccion-datos-publicos-auxiliar.html",
