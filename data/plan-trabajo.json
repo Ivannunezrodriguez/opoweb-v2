@@ -499,7 +499,8 @@
             "content/jccm-2026/tema-07-mapa-cotejo.md",
             "content/diputacion-toledo-auxiliar-c2/tema-10/preguntas.json",
             "content/diputacion-toledo-auxiliar-c2/simulacros.json",
-            "content/jccm-2026/archivos-auxiliar.html"
+            "content/jccm-2026/archivos-auxiliar.html",
+            "content/jccm-2026/simplificacion-valoracion-auxiliar.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -616,7 +617,8 @@
             "28/12/2026 · Lote 885 publicado y comprobado. T1 CE arts. 81–96, 117–127 y 128–136 con 36 preguntas, 144 explicaciones y tres supuestos. T5 fuentes de Registro Único y Cl@ve. T6 manual y ficha de archivos y transparencia. Bancos T5 y T6 intactos y coincidentes con M01. Actions 52300868491 y Pages 52300947124 correctos. 14 archivos cotejados con site. 273 combinaciones locales de puntuación y reinicio. En Pages, tres accesos en índice y visor, 1 acierto, 1 error y 10 blancos por test, 12 explicaciones y bloqueo de 48 opciones, reinicio con teclado y sin desbordamiento de página a 390 px.",
             "28/12/2026 · Auxiliar C2 T1. La Corona (arts. 56–65 CE) e integración de Dot para organización territorial, Tribunal Constitucional y reforma (137–169 CE, #8152960445 y #8151332894). Reserva #8153676613. Cotejo con CE consolidada, reforma del art. 69.3 y LOTC. Tres fichas con caso y 36 preguntas, 144 alternativas explicadas. Validador de programas y visor completo y filtrado por cuerpo, 273 combinaciones de puntuación y 18 recorridos en DOM simulado. Matriz provisional. Pendiente comprobar publicación y navegación real.",
             "28/12/2026 · Lote 887 (35d37ac6, site f7c29512). T1 C2 con seis prácticas nuevas de principios y derechos, Corona, Cortes, Gobierno y Administración, organización territorial y Tribunal Constitucional y reforma. 72 preguntas con 288 explicaciones y seis supuestos. T7 con mapa, seis ejercicios y correcciones en La Puebla T9 y Diputación C2 T10. Sin cambio de claves. Corregida referencia de DIP-C2-SIM-005-R5 tras fallo 886. Radar distingue plazo general y seguimiento local. Verificados los 20 archivos contra site. Pages 52350427845 correcto. Nueve enlaces en el índice y prueba de corrección por teclado en las seis prácticas nuevas a ancho móvil, sin desbordamiento horizontal.",
-            "28/12/2026 · Auxiliar C2 T6. Doce preguntas originales con 48 explicaciones y supuesto sobre los artículos 5, 6, 10, 14, 15 y 39 de la Ley 19/2002, al margen del banco de 100. T7. Revisadas 400 alternativas en 100 referencias y adaptaciones con solapamientos. Se corrige la ambigüedad de DT-C2-T10-017 y DIP-C2-SIM-006-Q28 manteniendo la clave D. Pruebas locales de visor, seis simulacros y 330 copias superadas."
+            "28/12/2026 · Auxiliar C2 T6. Doce preguntas originales con 48 explicaciones y supuesto sobre los artículos 5, 6, 10, 14, 15 y 39 de la Ley 19/2002, al margen del banco de 100. T7. Revisadas 400 alternativas en 100 referencias y adaptaciones con solapamientos. Se corrige la ambigüedad de DT-C2-T10-017 y DIP-C2-SIM-006-Q28 manteniendo la clave D. Pruebas locales de visor, seis simulacros y 330 copias superadas.",
+            "28/12/2026 · Auxiliar C2 T5 y T6. Práctica de simplificación y valoración documental con cuatro preguntas sobre Comisión, comité técnico y catálogo y ocho sobre la norma técnica DOCM 2026/3522. 48 explicaciones y supuesto de expediente compartido. Actualizados ambos manuales, índice, visor y matriz. Verificadas las claves, reinicio y las tres combinaciones extremas de puntuación sin modificar los bancos ni los modelos M01."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -629,7 +631,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Completar cotejo de desarrollo reglamentario T5–6 y evaluación de conservación, garantías y derechos T7. T1: revisar incisos de los nueve bloques. Conservar fuentes M01. Pendiente T2–3 y Office 2019 en escritorio.",
+          "nextAction": "Revisar incisos T1 y derechos, conservación y garantías T7 según reservas. T5 comprobar aprobación efectiva de la normativa de la Comisión antes de dar por terminada la transición. T6 completar desarrollo del Decreto 26/2017. Sin duplicar materiales M01.",
           "priority": "ALTA"
         },
         {
@@ -12211,6 +12213,24 @@
         "data/programa-jccm-auxiliar-c2-2025-2026.json"
       ],
       "limit": "Práctica focal, sin acreditar cobertura integral. Las referencias adaptadas de T7 no son altas nuevas."
+    },
+    {
+      "id": "LOG-20261228-JCCM-SIMPLIFICACION-VALORACION",
+      "at": "2026-12-28",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "28/12/2026 · Auxiliar C2 T5 y T6. Práctica de simplificación y valoración documental con cuatro preguntas sobre Comisión, comité técnico y catálogo y ocho sobre la norma técnica DOCM 2026/3522. 48 explicaciones y supuesto de expediente compartido. Actualizados ambos manuales, índice, visor y matriz. Verificadas las claves, reinicio y las tres combinaciones extremas de puntuación sin modificar los bancos ni los modelos M01.",
+      "evidence": [
+        "content/jccm-2026/simplificacion-valoracion-auxiliar.html",
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/tema-05-manual.md",
+        "content/jccm-2026/tema-06-manual.md",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json"
+      ],
+      "limit": "Norma técnica de ámbito específico. No se presume aprobada la normativa de desarrollo de la Comisión a partir de un proyecto ni se acredita cobertura íntegra."
     }
   ],
   "decisions": [
@@ -12673,5 +12693,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-28T18:34:55.000Z"
+  "updatedAtUtc": "2026-12-28T18:44:23.000Z"
 }

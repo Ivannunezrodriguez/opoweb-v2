@@ -544,9 +544,23 @@
       "estado": "MAPEO_NORMATIVO_PARCIAL",
       "coberturaAcreditada": false,
       "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
+      "normasYArticulosVerificados": [
+        {
+          "norma": "Ley 4/2025",
+          "articulos": [
+            "5.4",
+            "5.5",
+            "6",
+            "7.3.e",
+            "disposición derogatoria única.3"
+          ],
+          "consulta": "2026-12-28",
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-18966",
+          "alcance": "Comisión, comité, auditoría, catálogo y regla transitoria."
+        }
+      ],
       "preguntasVerificadas": [],
-      "pendiente": "88 preguntas y cinco incisos desarrollados. Orden de quejas: 17 preguntas cotejadas con el PDF original de DOCM n.º 211 (20/12/2026); no implica vigencia integral. Decreto 69/2012: originales DOCM n.º 68, pp. 11684–11685, 11687 y 11691–11692, cotejados con 11 referencias (20/12/2026). Registro Único y Cl@ve: Q44, Q47, Q48 y Q49 cotejadas por DOT con DOCM 2013/12748 y 2017/14944 el 28/12/2026. Pendientes desarrollo reglamentario, vigencia de disposiciones posteriores y CI/Pages. No se cierran incisos.",
+      "pendiente": "88 preguntas y cinco incisos desarrollados. Orden de quejas: 17 preguntas cotejadas con el PDF original de DOCM n.º 211 (20/12/2026); no implica vigencia integral. Decreto 69/2012: originales DOCM n.º 68, pp. 11684–11685, 11687 y 11691–11692, cotejados con 11 referencias (20/12/2026). Registro Único y Cl@ve: Q44, Q47, Q48 y Q49 cotejadas por DOT con DOCM 2013/12748 y 2017/14944 el 28/12/2026. Cuatro ejercicios complementarios sobre Comisión y catálogo. Pendiente acreditar el desarrollo reglamentario de la Comisión y la vigencia integral.",
       "manualPropio": "content/jccm-2026/tema-05-manual.md",
       "fichaPropia": "content/jccm-2026/tema-05-ficha.md",
       "bancoProvisional": "content/jccm-2026/tema-05-preguntas.json",
@@ -584,6 +598,9 @@
           "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-18966",
           "consulta": "2026-12-03"
         }
+      ],
+      "practicasRelacionadas": [
+        "content/jccm-2026/simplificacion-valoracion-auxiliar.html"
       ]
     },
     {
@@ -756,6 +773,18 @@
           "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-24540",
           "consulta": "2026-12-28",
           "alcance": "Dos preguntas por artículo y un supuesto de archivos."
+        },
+        {
+          "norma": "Resolución de 06/05/2026, DOCM 2026/3522",
+          "articulos": [
+            "Segundo",
+            "3",
+            "6.2.1",
+            "6.2.2"
+          ],
+          "consulta": "2026-12-28",
+          "fuente": "https://archivos.castillalamancha.es/sites/default/files/2026-05/Norma%20T%C3%A9cnica%20de%20Valoraci%C3%B3n.pdf",
+          "alcance": "Metadatos de valoración, selección y eliminación."
         }
       ],
       "preguntasVerificadas": [
@@ -860,12 +889,13 @@
         "JCCM-C2-T06-99",
         "JCCM-C2-T06-100"
       ],
-      "pendiente": "100 preguntas del banco y 12 de práctica complementaria sobre los arts. 5, 6, 10, 14, 15 y 39 de la Ley 19/2002. Pendiente cotejar desarrollo reglamentario y cobertura de cada inciso.",
+      "pendiente": "100 preguntas del banco y 12 de práctica complementaria sobre los arts. 5, 6, 10, 14, 15 y 39 de la Ley 19/2002. Ocho ejercicios de valoración documental según DOCM 2026/3522. Falta cotejar el resto del desarrollo reglamentario y la cobertura por inciso.",
       "manualPropio": "content/jccm-2026/tema-06-manual.md",
       "fichaPropia": "content/jccm-2026/tema-06-ficha.md",
       "bancoProvisional": "content/jccm-2026/tema-06-preguntas.json",
       "practicasRelacionadas": [
-        "content/jccm-2026/archivos-auxiliar.html"
+        "content/jccm-2026/archivos-auxiliar.html",
+        "content/jccm-2026/simplificacion-valoracion-auxiliar.html"
       ]
     },
     {
