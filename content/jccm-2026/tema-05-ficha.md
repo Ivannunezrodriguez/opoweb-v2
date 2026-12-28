@@ -1,10 +1,12 @@
 # Ficha rápida · JCCM C2 · Tema 5
 
-Consulta inicial **03/12/2026**; arts. 17–19 de la Ley 4/2025 cotejados con el BOE el **19/12/2026**. Material parcial; contrastadas 11 referencias del Decreto 69/2012 y 17 de la Orden de quejas en sus originales del DOCM el **20/12/2026**. El cotejo del texto publicado no acredita vigencia integral ni el desarrollo reglamentario.
+Consulta inicial **03/12/2026**; arts. 17–19 de la Ley 4/2025 cotejados con el BOE el **19/12/2026**. Material parcial; contrastadas 11 referencias del Decreto 69/2012 y 17 de la Orden de quejas en sus originales del DOCM el **20/12/2026**. El 28/12/2026 se contrastaron además cuatro preguntas de Registro Único y Cl@ve en los [originales DOCM 2013/12748](https://docm.jccm.es/portaldocm/descargarArchivo.do?ruta=2013%2F10%2F24%2Fpdf%2F2013_12748.pdf&tipo=rutaDocm) y [2017/14944](https://docm.jccm.es/portaldocm/descargarArchivo.do?ruta=2017%2F12%2F19%2Fpdf%2F2017_14944.pdf&tipo=rutaDocm). El cotejo del texto publicado no acredita vigencia integral ni el desarrollo reglamentario.
 
 | Bloque | Memorizar |
 |---|---|
+| Ley 4/2016 arts. 13.1.b, 13.2 | Publicidad de cartas, cumplimiento, auditorías, plan anual, informe de Inspección y resultados de encuestas |
 | Ley 4/2016 art. 37 | Buena Administración: calidad, planificación, simplificación y evaluación objetiva |
+| Ley 4/2016 art. 42.2 | Consulta regular, periódica y anónima; **Administración titular** fija indicadores y periodicidad por centros directivos |
 | Ley 4/2016 art. 38 | Compromisos medibles, indicadores, participación, garantías y vigencia |
 | Aprobación de carta | **Titular del órgano gestor competente**; publicación en **DOCM** |
 | Decreto 69/2012 arts. 18–22, 44 | Externa: Inspección; autoevaluación: gestor; satisfacción **al menos anual**; informe del año anterior al **Consejo de Gobierno en primer trimestre** |
@@ -22,7 +24,7 @@ Consulta inicial **03/12/2026**; arts. 17–19 de la Ley 4/2025 cotejados con el
 | Art. 18 | Una figura, no ambas. Efectos desde la presentación, sujetos a control. Solo la comunicación puede presentarse tras el inicio si la legislación lo prevé expresamente |
 | Art. 19.3–4 | Resolución de no continuación tras audiencia; puede añadir restitución e impedir iniciar otro procedimiento con el mismo objeto por el tiempo que fije la ley, según las normas sectoriales |
 | Derogatoria única.2 | Ley 7/2013 y Decreto 22/2015 subsisten limitadamente hasta revisión del silencio |
-| Ley 4/2025 art. 8 | Buzón en sede; **consejería competente en calidad** |
+| Ley 4/2025 art. 8 | Buzón accesible en sede; **consejería competente en calidad**; aportaciones en materia de empresas a la **consejería competente en la materia** |
 | Ley 4/2025 derogatoria | Arts. 2–5 del Decreto 69/2012 se mantienen hasta aprobarse la normativa de desarrollo de la Comisión del art. 5; el proyecto no equivale a aprobación |
 | Decreto 69/2012 art. 8 | Decisión de elaborar carta: **titular del órgano gestor responsable** |
 | Decreto 69/2012 art. 10 | Revisión **anual**; validez máxima **dos años**; prórrogas **anuales** por resolución del **órgano aprobador** si no hay cambio sustancial |
@@ -34,7 +36,7 @@ Consulta inicial **03/12/2026**; arts. 17–19 de la Ley 4/2025 cotejados con el
 | Consultas informativas | Cuestiones generales, no expedientes concretos; respuesta al correo indicado |
 | Informe anual de quejas | **Inspección General de Servicios**, **primer trimestre** |
 | Orden art. 1.2 / IZY | Orden: funcionamiento del SESCAM y servicios con régimen específico; IZY: asistencia sanitaria SESCAM |
-| Ley 4/2025 art. 5 | Comisión adscrita a consejería de calidad; presidencia de su titular |
+| Ley 4/2025 art. 5 | Comisión adscrita a consejería de calidad; presidencia de su titular; comité técnico según reglamento |
 | Art. 35 Decreto 69/2012 | Registro Único, OIR, VUE, **012**, SIACI |
 | Art. 36 Decreto 69/2012 | Gestión y mantenimiento: **Inspección General de Servicios** |
 | Orden 07/10/2013 arts. 2–3 | Tres módulos; administración: **órgano competente en calidad** |

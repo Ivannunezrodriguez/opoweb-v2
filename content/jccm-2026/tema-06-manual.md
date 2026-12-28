@@ -1,6 +1,6 @@
 # Tema 6. Transparencia y archivos de Castilla-La Mancha
 
-Estado: desarrollo parcial. Consultas BOE: 03/12/2026 y 06/12/2026. Programa de referencia, no convocatoria definitiva.
+Estado: desarrollo parcial. Cotejo normativo: 28/12/2026. Epígrafe confirmado en el [programa oficial individualizado corregido de Auxiliar C2](https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf); no equivale por sí solo a cobertura íntegra.
 
 ## Programa literal
 La transparencia en la Administración de la Junta de Comunidades de Castilla- La Mancha: publicidad activa y derecho de acceso a la información pública. Régimen jurídico de los Archivos de Castilla-La Mancha.
@@ -9,8 +9,8 @@ La transparencia en la Administración de la Junta de Comunidades de Castilla- L
 
 - **Art. 2.1.g:** pedir y acceder es gratuito. Pueden establecerse exacciones no disuasorias para copias, soportes o cambio de formato.
 - **Art. 4:** distingue Junta, sector público y Universidad de Castilla-La Mancha, entre otros. En el ámbito local se aplica la legislación básica y lo que la ley regional declare expresamente aplicable.
-- **Art. 5.1.c:** ayudas o subvenciones públicas superiores a 60.000 € en un año, o al menos el 40 % de ingresos anuales, con mínimo de 5.000 € en esta segunda vía. No aplicar el umbral de subvenciones a los contratos del apartado d).
-- **Art. 6.1.a:** el adjudicatario suministra la información a la entidad vinculada previo requerimiento, en quince días; la obligación consta en el contrato. No confundir este suministro con una solicitud ciudadana de acceso.
+- **Art. 5.1.c:** ayudas o subvenciones públicas superiores a **60.000 €** en un año, o al menos el **40 %** de ingresos anuales, con mínimo de **5.000 €** en esta segunda vía. No aplicar el umbral de subvenciones a los contratos del apartado d): para entidades privadas contratistas, más de **100.000 €** anuales o al menos el **40 %** de ingresos anuales procedente de contratación pública; también se incluye el ejercicio de potestades administrativas o la gestión de servicios básicos respecto de esos servicios.
+- **Art. 6.1.a:** el adjudicatario suministra la información a la entidad vinculada previo requerimiento, en **quince días**; la obligación consta en el contrato. No confundir este suministro con una solicitud ciudadana de acceso. En la **Administración de la Junta de Comunidades de Castilla-La Mancha**, el art. 6.2 permite multas coercitivas tras apercibimiento y audiencia si se incumple el requerimiento: se reiteran cada **15 días** hasta el cumplimiento, máximo total del **5 %** del importe del instrumento o **3.000 €** si no fija cuantía.
 
 ## Publicidad activa (Ley 4/2016, arts. 7–22)
 Los sujetos del art. 4 difunden de oficio información relevante, veraz, objetiva, actualizada, comprensible y gratuita. Se priorizan medios electrónicos accesibles y formatos abiertos reutilizables; se respetan los límites de protección de datos. Las obligaciones son mínimas, no máximas. Se publica también información de interés ciudadano, especialmente la solicitada con mayor frecuencia. El **Consejo de Gobierno** puede ampliar reglamentariamente las obligaciones del Portal de Transparencia regional.
@@ -76,21 +76,22 @@ La información en elaboración o pendiente de publicación general constituye c
 | Solicitud repetitiva o abusiva | Repetición manifiesta o abuso incompatible con la finalidad de transparencia |
 | Inadmisión | Motivación y notificación en **1 mes** desde recepción por órgano resolutor |
 | Información insuficientemente identificada | **10 días** para concretar; desistimiento previa resolución si no se atiende |
-| Órgano sin información | Derivación en **15 días**, comunicando destino y contacto |
+| Órgano sin información | Si conoce a la entidad que la tiene, se le deriva la solicitud. Como alternativa, se deriva a la **oficina responsable de información pública**. Plazo de **15 días**, con comunicación de destino y contacto al solicitante (art. 32.2). |
+| Inadmisión por desconocer el órgano competente | Si el órgano carece de la información y desconoce al competente, la resolución motivada indicará a quién considera competente y remitirá la solicitud a quien disponga de la información. Notificación en **un mes como máximo** desde la recepción por el órgano competente para resolver (art. 31.1.d y 31.2). |
 | Terceros identificables afectados | **15 días** de alegaciones; no procede traslado si se acredita su conformidad |
 
-La concreción y audiencia de terceros suspenden el plazo de resolución en los términos del art. 32. Se informa al solicitante. Si otro órgano generó toda o la parte principal de la información, decide ese órgano.
+La concreción y audiencia de terceros suspenden el plazo de resolución en los términos del art. 32. Se informa al solicitante. El traslado a terceros indica los motivos de la solicitud, pero no tiene que revelar la identidad del solicitante (art. 32.4). Si otro órgano generó toda o la parte principal de la información, decide ese órgano.
 
 > ⚠️ **¡Foco Examen!:** Un informe preceptivo no es mero apoyo a efectos de inadmisión; una consulta informática ordinaria tampoco equivale a reelaboración.
 
 ### Resolución (art. 33)
 Para los sujetos del art. 4.1.a, notificación en **1 mes** desde recepción por el órgano competente; ampliación de **otro mes** por volumen o complejidad, previa notificación. Agota vía administrativa. Silencio desestimatorio. Deben motivarse las denegaciones, el acceso parcial o en modalidad distinta y los supuestos de acceso pese a oposición de tercero previstos legalmente. Reclamación ante el **Consejo Regional de Transparencia y Buen Gobierno**, conforme al art. 64.
 
-> ⚠️ **¡Foco Examen!:** El plazo ordinario no es de 30 días; es de un mes. La ampliación no es automática y el silencio no es positivo.
+> ⚠️ **¡Foco Examen!:** El plazo ordinario no es de 30 días; es de **un mes**. La ampliación no es automática y el silencio no es positivo.
 
 ### Ejercicio y asistencia (arts. 23–24)
 
-No hace falta acreditar interés legítimo para solicitar acceso. Las personas físicas y jurídicas pueden recibir asistencia y conocer, entre otros extremos, los costes de obtención y motivos de inadmisión, denegación o acceso parcial. Las entidades del art. 4.1 orientan sobre localización, órganos y procedimientos y prestan especial atención a quienes tengan dificultades de acceso o de uso de medios electrónicos.
+No hace falta acreditar interés legítimo para solicitar acceso. Las personas físicas y jurídicas pueden recibir asistencia y conocer, entre otros extremos, los costes de obtención y motivos de inadmisión, denegación o acceso parcial. El art. 23.2 exige buena fe, concreción de las solicitudes, respeto al funcionamiento normal del servicio y a las reglas de reutilización. Las entidades del art. 4.1 orientan sobre localización, órganos y procedimientos y prestan especial atención a quienes tengan dificultades de acceso o de uso de medios electrónicos.
 
 ### Límites y acceso parcial (art. 25)
 Se aplican los arts. 14 y 15 de la Ley 19/2013. Cuando sea posible, se facilita acceso parcial, identificando al solicitante la parte omitida.
@@ -131,7 +132,7 @@ La [modificación reglamentaria publicada el 05/12/2025](https://www.consejotran
 
 Si la denegación protege derechos o intereses de terceros, se les da audiencia antes de resolver la reclamación. Las resoluciones se publican tras notificación, disociando datos personales.
 
-> ⚠️ **¡Foco Examen!:** Un mes para reclamar y tres para resolver la reclamación; no confundir con el mes de resolución inicial. La reclamación no es obligatoria.
+> ⚠️ **¡Foco Examen!:** **Un mes** para reclamar y tres para resolver la reclamación; no confundir con el mes de resolución inicial. La reclamación no es obligatoria.
 
 ## Archivos de Castilla-La Mancha (Ley 19/2002, cotejo focal)
 Comprenden conjuntos documentales producidos o reunidos por administraciones y entidades públicas dependientes; también documentación de corporaciones de derecho público y particulares en el ejercicio de funciones públicas.
@@ -153,9 +154,9 @@ Comprenden conjuntos documentales producidos o reunidos por administraciones y e
 
 ### Personal, instalaciones y gestión (arts. 7–11)
 
-Una dependencia de oficina puede contar con personal administrativo o auxiliar; en las dependencias centrales, intermedias e históricas integradas se exige un archivero con titulación adecuada (art. 7.2). La construcción o reforma de una sede de una entidad del art. 5 debe reservar espacio adecuado al archivo (art. 8.5).
+El personal debe conservar y organizar los fondos, facilitar el acceso y el préstamo a productores, proteger los documentos restringidos y guardar el secreto debido por razón del cargo (art. 7.1). Una dependencia de oficina puede contar con personal administrativo o auxiliar; en las dependencias centrales, intermedias e históricas integradas se exige un archivero con titulación adecuada (art. 7.2). La construcción o reforma de una sede de una entidad del art. 5 debe reservar espacio adecuado al archivo (art. 8.5). El art. 8.4 permite declarar de utilidad pública a efectos expropiatorios terrenos y edificios para archivos públicos e incluso los colindantes si lo exige la seguridad o conservación.
 
-La contratación de la gestión, conservación y custodia exige informe previo del Consejo de Archivos. El titular público conserva la dirección y supervisión y no se delega el ejercicio de potestades públicas por esta vía (art. 9). Un archivo privado puede integrarse a iniciativa de su titular, con autorización de la Junta e informe previo del Consejo; pasa a regirse por los mismos derechos y deberes que los archivos públicos (art. 11).
+La contratación de la gestión, conservación y custodia exige informe previo del Consejo de Archivos. El titular público conserva la dirección y supervisión y no se delega el ejercicio de potestades públicas por esta vía (art. 9). Un archivo privado puede integrarse a iniciativa de su titular, con autorización de la Junta e informe previo del Consejo; pasa a regirse por los mismos derechos y deberes que los archivos públicos y tiene prioridad para ayudas y subvenciones de la Junta (art. 11).
 
 ### Sistema, órganos y doble soporte (arts. 12–17)
 
@@ -166,7 +167,7 @@ La ley configura un sistema regional integrado en el español. Distingue los sub
 | Consejo de Archivos | Consulta, cooperación y participación; informa los reglamentos de desarrollo y los planes previstos (art. 15). |
 | Comisión Calificadora | Valoración de series y dictamen sobre propuestas de eliminación de patrimonio documental (art. 16). |
 
-Desde el 16/04/2025, el art. 17 incluye tanto el archivo electrónico único como los archivos físicos del subsistema de la Junta en su Sistema de Gestión de Documentos, sin sacarlos del sistema regional. El sistema de gestión cubre documentos digitales y físicos; el archivo electrónico único no sustituye a los archivos en papel.
+Desde el 16/04/2025, el art. 17 incluye tanto el archivo electrónico único como los archivos físicos del subsistema de la Junta en su Sistema de Gestión de Documentos, sin sacarlos del sistema regional. El sistema de gestión cubre documentos digitales y físicos y garantiza autenticidad, integridad, seguridad, confidencialidad, calidad, conservación a largo plazo, recuperación, accesibilidad, consulta y trazabilidad. El art. 17.3 identifica órganos de la Junta, entidades públicas vinculadas o dependientes, empresas de capital público mayoritario de la Junta o sus entidades, fundaciones con patrono fundador Junta y corporaciones de derecho público respecto de competencias públicas delegadas. El archivo electrónico único no sustituye a los archivos en papel.
 
 ### Subsistema de la Junta: quién coordina y dónde se custodia (arts. 18–25)
 
@@ -202,8 +203,8 @@ La custodia permite acreditar actuaciones y derechos, comprobar legalidad y tran
 
 Este apartado explica el régimen específico de los archivos. No traslades automáticamente su autoridad competente, sus plazos de apertura documental o su régimen de recursos a una solicitud de transparencia.
 
-- **Quién y cómo (arts. 34–35):** las personas físicas y jurídicas pueden solicitar el acceso a la documentación, con los límites legales. La solicitud es escrita y se dirige al órgano del que depende el archivo; en la Junta resuelven, según el caso, el órgano directivo de la unidad del archivo de oficina, las secretarías generales o técnicas de la consejería para el central, y el órgano directivo del que dependa el Archivo de Castilla-La Mancha o el Histórico Provincial. Un mes desde entrada en el registro competente para resolver y notificar; silencio desestimatorio.
-- **Recursos (art. 36):** cabe el recurso administrativo que corresponda. En los recursos contra resoluciones de la Administración de la Junta se pide informe preceptivo a la Comisión de Acceso, con plazo de quince días para emitirlo. No hace falta pedirlo si se acuerda inadmisión motivada por recurso fuera de plazo o porque el documento no está en poder de la Junta.
+- **Quién y cómo (arts. 34–35):** las personas físicas y jurídicas pueden solicitar el acceso a la documentación, con los límites legales. La solicitud es escrita y se dirige al órgano del que depende el archivo; en la Junta resuelven, según el caso, el órgano directivo de la unidad del archivo de oficina, las secretarías generales o técnicas de la consejería para el central, y el órgano directivo del que dependa el Archivo de Castilla-La Mancha o el Histórico Provincial. **Un mes** desde entrada en el registro competente para resolver y notificar; silencio desestimatorio. Además, el art. 34.2 reconoce específicamente a las personas físicas la investigación cultural, histórica o científica y la consulta de documentos en archivos históricos, con los límites legales.
+- **Recursos (art. 36):** cabe el recurso administrativo que corresponda. En los recursos contra resoluciones de la Administración de la Junta se pide informe preceptivo a la Comisión de Acceso, con plazo de **quince días** para emitirlo. No hace falta pedirlo si se acuerda inadmisión motivada por recurso fuera de plazo o porque el documento no está en poder de la Junta. El informe se comunica al interesado con la resolución del recurso; los demás subsistemas pueden disponer de un órgano equivalente (art. 36.2–3).
 - **Copias, tasas y catálogos (arts. 37–39):** se puede limitar la reproducción por riesgo para la conservación o cuando el volumen impide el servicio ordinario; entonces hay que fijar un plazo o programa. La propiedad intelectual se rige por su legislación. Consulta directa e instrumentos de búsqueda gratuitos; la copia o certificación puede devengar tasa legal no disuasoria. Los instrumentos de identificación son de consulta pública.
 
 | Caso | Cómputo del art. 40 |
@@ -212,7 +213,7 @@ Este apartado explica el régimen específico de los archivos. No traslades auto
 | Funciones estatutarias del Presidente y del Consejo de Gobierno | 30 años desde la fecha documental. |
 | Datos personales contemplados en el art. 40.3 | 25 años desde el fallecimiento si se conoce su fecha; de no conocerse, 50 años desde la fecha documental. |
 
-El art. 41 obliga a valorar si se puede dar copia suprimiendo información confidencial. La autorización anticipada razonada de su apartado 2 se refiere solo a los plazos del art. 40.1 y 40.2. El art. 42 regula acceso por el propio afectado o con permiso expreso: si no consienten todos, no se facilita el documento íntegro por esta vía, sino la parte relativa a quien consintió. En los términos del art. 42.b, pueden consentir los herederos antes de que transcurran los plazos del art. 40.3.
+El art. 40.4 incluye en la protección de la intimidad juicios de valor que afecten al honor o imagen, e identificadores que vinculen a una persona con los datos del apartado 3. El art. 41 obliga a valorar si se puede dar copia suprimiendo información confidencial. La autorización anticipada razonada de su apartado 2 se refiere solo a los plazos del art. 40.1 y 40.2: de concederse, se aplica en iguales condiciones a solicitantes de idéntica información. El art. 42 regula acceso por el propio afectado o con permiso expreso: si no consienten todos, no se facilita el documento íntegro por esta vía, sino la parte relativa a quien consintió. En los términos del art. 42.b, pueden consentir los herederos antes de que transcurran los plazos del art. 40.3.
 
 ### Conservación y censo (arts. 43–44)
 
@@ -225,7 +226,7 @@ El art. 41 obliga a valorar si se puede dar copia suprimiendo información confi
 - **Transferir** cambia el archivo custodio y con él la responsabilidad de conservación; la entrega se documenta mediante relación escrita (art. 45). Los máximos de custodia antes de pasar a la fase siguiente son **5 años** en oficina, **15** en el central y **30** en el intermedio (art. 46.1).
 - **Inicio del cómputo:** en expedientes administrativos cuenta el acto que pone fin al procedimiento, no la fecha de apertura. Si el expediente es de información y carece de acto final, cuenta el primer documento. Para un fichero automatizado, el primer dato incorporado (art. 46.2–3).
 - **Excepciones:** el custodio motiva la ampliación por necesidades de eficacia y la aprueba la Comisión de Acceso correspondiente. Si se traspasan funciones, se entrega la documentación imprescindible para la gestión y se levanta acta. En caso de supresión, extinción o privatización, pasa al archivo público correspondiente la documentación no imprescindible para la gestión (art. 47).
-- **Eliminar** es un procedimiento especial, no un efecto automático del vencimiento de los plazos. Los responsables de archivos públicos pueden proponer la eliminación a la Comisión Calificadora cuando falte utilidad administrativa. Su dictamen es vinculante, pero la resolución corresponde al órgano competente y se publica en el DOCM. Tras la destrucción autorizada se expide certificado para la Secretaría de la Comisión. Si se ordena conservar permanentemente, el destino es el archivo histórico (arts. 48–49).
+- **Eliminar** es un procedimiento especial, no un efecto automático del vencimiento de los plazos: la documentación no puede destruirse mientras tenga valor administrativo, jurídico o histórico. Los responsables de archivos públicos pueden proponer la eliminación a la Comisión Calificadora cuando falte utilidad administrativa. Su dictamen es vinculante, pero la resolución corresponde al órgano competente y se publica en el DOCM. Tras la destrucción autorizada se expide certificado para la Secretaría de la Comisión. Si se ordena conservar permanentemente, el destino es el archivo histórico (arts. 48–49).
 
 ### Copia electrónica auténtica y sustitución del original en la Junta
 
@@ -251,6 +252,6 @@ La [Orden 97/2024, arts. 2–5, DOCM 114, pp. 19026–19027](https://archivos.ca
 - Cotejo focal 06/12/2026: [Ley 4/2016](https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373), arts. 2.1.g, 4.1.c, 5.1.c, 6.1.a, 23.1.a y 24.1; [Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887), arts. 14.2 y 15.4.
 - [Ley 4/2016 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2017-1373), arts. 7–22, 23.1.a y 29–33 (cotejo focal de arts. 25–28, 31–33 y 64 el 03/12/2026).
 - [Análisis de reformas](https://www.boe.es/buscar/doc.php?id=BOE-A-2017-1373): Ley 4/2024 derogó art. 10.2.e con efectos **30/08/2024**; Ley 1/2026 de **26/03/2026** modifica art. 61. La redacción del art. 61 se cotejó directamente con la ley modificadora publicada en el BOE.
-- [Ley 19/2002 consolidada](https://www.boe.es/eli/es-cm/l/2002/10/24/19/con/20250415), arts. 1–55 (cotejo focal por materias), actualización **15/04/2025**.
+- [Ley 19/2002 consolidada](https://www.boe.es/eli/es-cm/l/2002/10/24/19/con/20250415), arts. 1–55 (cotejo de claves archivísticas y precisiones del manual el 28/12/2026), actualización **15/04/2025**. Las DA 2.ª–5.ª distinguen documentación imprescindible de servicios estatales transferidos (titularidad autonómica), fondos de la Junta depositados en históricos provinciales (ley autonómica), fondos estatales allí transferidos (normativa estatal) y depósito de fondos judiciales mediante convenio. La DA 1.ª fue derogada con efectos de 22/09/2011.
 
-Pendiente: detalle y cotejo final de publicidad, procedimiento, conciliación final del banco de límites y vigencia aplicable, organización y conservación no cubiertas por el cotejo focal, y CI/Pages. El banco y la ficha son de entrenamiento parcial. No acredita cobertura integral.
+Pendiente: cobertura de incisos no evaluados, desarrollo reglamentario y verificación de este lote en Pages. El banco y la ficha son de entrenamiento parcial: no acreditan todavía cobertura integral.
