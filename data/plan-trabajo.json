@@ -485,7 +485,14 @@
             "content/jccm-2026/poder-judicial-auxiliar.html",
             "content/jccm-2026/tema-05-manual.md",
             "content/jccm-2026/tema-05-ficha.md",
-            "content/jccm-2026/leyes-tratados-auxiliar.html"
+            "content/jccm-2026/leyes-tratados-auxiliar.html",
+            "content/jccm-2026/tema-06-ficha.md",
+            "content/jccm-2026/economia-hacienda-auxiliar.html",
+            "content/jccm-2026/tema-06-preguntas.json",
+            "content/jccm-2026/tema-05-preguntas.json",
+            "content/jccm-2026/organizacion-territorial-ce-auxiliar.html",
+            "content/jccm-2026/tribunal-reforma-auxiliar.html",
+            "content/jccm-2026/corona-auxiliar.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -598,7 +605,9 @@
             "28/12/2026 · Auxiliar C2 T10, T12, T14–16, T19–20. Igualdad compartida con ambos C1 T8. Reserva #8140442616, siete originales Dot de #8132777037 a #8139692869 con huellas verificadas. Programa corregido, BOE y Microsoft. 84 preguntas con 336 razones y siete supuestos de 15 minutos. PASS validador de programas, matrices sin cambio de cobertura, enlaces y filtros de tres itinerarios, cálculos Excel y 637 combinaciones en DOM simulado. No acredita ejecución de Office 2019 ni publicación.",
             "28/12/2026 · Cierre del lote de siete prácticas T10, T12, T14–16 y T19–20 y de las correcciones T2–4. Actions 52265959566 y Pages 52266034280 correctos, 18/18 archivos coincidentes en site. En Brave, siete enlaces desde índice y visor, 7/7 pruebas de entrega y reinicio por teclado con 12 explicaciones y 48 opciones bloqueadas por ficha. Ancho de 390 px sin desbordamiento de página. Guía T2 enlaza al manual de actos de Diputación C1 T7 y muestra la ficha corregida del art. 43.2. T3 y T4, manuales y fichas publicados sin cambiar bancos. T4 conserva los enlaces de los 19 artículos del título III.",
             "28/12/2026 · Auxiliar C2 T1, título VI CE arts. 117–127. Reserva #8145937658 tras mapa #8140885285. Programa corregido y BOE-A-1978-31229, art. 120.3 literal. Guía, ficha, 12 preguntas con 48 razones, trampas y referencias y supuesto de 15 minutos. PASS validador de programas, visor de tres itinerarios completo y filtrado, seis recorridos y 91 combinaciones de corrección y reinicio en DOM simulado. Matriz sin acreditar cobertura total. Índice actualizado con referencia DOCM 2026/9181 de 28/12 sin nombres.",
-            "28/12/2026 · Auxiliar C2 T1 arts. 81–96 CE: guía, 12 preguntas, 48 explicaciones, ficha y supuesto de veto. Probadas 91 combinaciones de recuento y reinicio en DOM simulado. T5: se añaden los originales DOCM de Registro Único y Cl@ve cotejados por DOT #8146631382, publicidad de calidad y buzón de simplificación. Banco de 88 preguntas sin cambios. Pendiente publicación agrupada y QA web."
+            "28/12/2026 · Auxiliar C2 T1 arts. 81–96 CE: guía, 12 preguntas, 48 explicaciones, ficha y supuesto de veto. Probadas 91 combinaciones de recuento y reinicio en DOM simulado. T5: se añaden los originales DOCM de Registro Único y Cl@ve cotejados por DOT #8146631382, publicidad de calidad y buzón de simplificación. Banco de 88 preguntas sin cambios. Pendiente publicación agrupada y QA web.",
+            "28/12/2026 · Lote 885 publicado y comprobado. T1 CE arts. 81–96, 117–127 y 128–136 con 36 preguntas, 144 explicaciones y tres supuestos. T5 fuentes de Registro Único y Cl@ve. T6 manual y ficha de archivos y transparencia. Bancos T5 y T6 intactos y coincidentes con M01. Actions 52300868491 y Pages 52300947124 correctos. 14 archivos cotejados con site. 273 combinaciones locales de puntuación y reinicio. En Pages, tres accesos en índice y visor, 1 acierto, 1 error y 10 blancos por test, 12 explicaciones y bloqueo de 48 opciones, reinicio con teclado y sin desbordamiento de página a 390 px.",
+            "28/12/2026 · Auxiliar C2 T1. La Corona (arts. 56–65 CE) e integración de Dot para organización territorial, Tribunal Constitucional y reforma (137–169 CE, #8152960445 y #8151332894). Reserva #8153676613. Cotejo con CE consolidada, reforma del art. 69.3 y LOTC. Tres fichas con caso y 36 preguntas, 144 alternativas explicadas. Validador de programas y visor completo y filtrado por cuerpo, 273 combinaciones de puntuación y 18 recorridos en DOM simulado. Matriz provisional. Pendiente comprobar publicación y navegación real."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -611,7 +620,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Comprobar tras publicación ordinaria las prácticas T1 de leyes y Poder Judicial en Pages desde índice y visor, teclado y móvil, así como los enlaces de T5. Revisar arts. 56–80 y 97–116 sin duplicar bancos. DOT sigue T6. Pendientes T2–3 por apartados, vigencia de desarrollo T5 y Office 2019 en escritorio.",
+          "nextAction": "Verificar lote en Pages tras publicación ordinaria, teclado y móvil. Priorizar T1 arts. 66–80 y 97–116 según reservas. Revisar incisos sin ejercicio directo de Ley 19/2002 (5, 6, 10, 14, 15 y 39) y desarrollo reglamentario T5–6. Conservar fuentes M01. Pendiente cotejo por apartados T2–3 y Office 2019 en escritorio.",
           "priority": "ALTA"
         },
         {
@@ -12071,6 +12080,32 @@
         "content/jccm-2026/guia-temas-01-02.html"
       ],
       "limit": "Sin acreditar cobertura total ni vigencia integral del desarrollo reglamentario."
+    },
+    {
+      "id": "LOG-20261228-JCCM-AUX-885",
+      "at": "2026-12-28",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "28/12/2026 · Lote 885 publicado y comprobado. T1 CE arts. 81–96, 117–127 y 128–136 con 36 preguntas, 144 explicaciones y tres supuestos. T5 fuentes de Registro Único y Cl@ve. T6 manual y ficha de archivos y transparencia. Bancos T5 y T6 intactos y coincidentes con M01. Actions 52300868491 y Pages 52300947124 correctos. 14 archivos cotejados con site. 273 combinaciones locales de puntuación y reinicio. En Pages, tres accesos en índice y visor, 1 acierto, 1 error y 10 blancos por test, 12 explicaciones y bloqueo de 48 opciones, reinicio con teclado y sin desbordamiento de página a 390 px.",
+      "evidence": [
+        "content/jccm-2026/tema-06-manual.md",
+        "content/jccm-2026/tema-06-ficha.md",
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/guia-temas-01-02.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "content/jccm-2026/economia-hacienda-auxiliar.html",
+        "content/jccm-2026/tema-06-preguntas.json",
+        "content/jccm-2026/poder-judicial-auxiliar.html",
+        "content/jccm-2026/leyes-tratados-auxiliar.html",
+        "content/jccm-2026/tema-05-manual.md",
+        "content/jccm-2026/tema-05-ficha.md",
+        "data/jccm-auxiliar-modelo01.json",
+        "content/jccm-2026/tema-05-preguntas.json"
+      ],
+      "limit": "Cierre del lote, sin acreditar cobertura integral de los itinerarios."
     }
   ],
   "decisions": [
@@ -12535,5 +12570,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-28T10:17:59.000Z"
+  "updatedAtUtc": "2026-12-28T14:38:57.000Z"
 }

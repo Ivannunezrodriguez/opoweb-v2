@@ -31,7 +31,7 @@
 [**Cotejo exhaustivo T10: 20 preguntas y 80 alternativas del banco actualizado**](cotejo-integral-2026-11-04.md), con los nuevos artículos documentados:
 
 - [**RGPD art.12.3**](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807): respuesta a derechos en **1 mes desde recepción**, prórroga de **2 meses** con comunicación dentro del primero.
-- [**LOPDGDD art.22.3**](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a22): supresión general de imágenes **1 mes desde captación**, entrega excepcional a autoridad en **72 horas desde conocimiento de grabación**.
+- [**LOPDGDD art.22.3**](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a2-4): supresión general de imágenes **1 mes desde captación**, entrega excepcional a autoridad en **72 horas desde conocimiento de grabación**.
 - [**RGPD art.33.1**](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807): notificación de brecha a **autoridad de control** sin dilación y, de ser posible, en **72 horas desde conocimiento**, salvo improbabilidad de riesgo.
 - [**AEPD, preguntas frecuentes derechos**](https://www.aepd.es/preguntas-frecuentes/1-tus-derechos/2-tus-derechos-de-proteccion-de-datos) y [**AEPD, brechas**](https://www.aepd.es/derechos-y-deberes/cumple-tus-deberes/medidas-de-cumplimiento/brechas-de-datos-personales-notificacion).
 

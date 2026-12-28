@@ -22,7 +22,7 @@ document.querySelector('#theme-toggle')?.addEventListener('click',()=>setTheme(d
 let data={opportunities:[]}, entries=[], trackedCalls=[];
 const PERSONAL_KEY='opoweb-radar-local-tracking-v1';
 const TRACKING_OPTIONS=[
- ['','Sin indicar'],['SOLICITUD_REGISTRADA_PENDIENTE_ADMISION','Solicitud presentada'],
+ ['','Sin indicar'],['SOLICITUD_REGISTRADA_PENDIENTE_ADMISION','Solicitud presentada · pendiente de admisión'],
  ['ADMITIDO_PROVISIONALMENTE','Admitido provisionalmente'],
  ['ADMITIDO_DEFINITIVAMENTE','Admitido definitivamente'],
  ['PENDIENTE_INSCRIPCION','Inscripción pendiente'],
@@ -86,7 +86,7 @@ function ageDays(iso,asOf){
  return Number.isFinite(n)?Math.floor(n):Infinity;
 }
 function stateLabel(v){
- return {PLAZO_ABIERTO:'Plazo con fecha publicada',PLAZO_ABIERTO_ESTIMADO:'Inscripción abierta · cierre estimado',REVISAR:'Plazo sin comprobar',PREVISTA:'OEP, aún sin convocatoria',CERRADA:'Plazo cerrado',CIERRE_PROBABLE:'Cierre probable · comprobar',SEGUIMIENTO:'Seguimiento / no es nueva oferta'}[v]||'Estado pendiente';
+ return {PLAZO_ABIERTO:'Plazo general de solicitudes · fecha publicada',PLAZO_ABIERTO_ESTIMADO:'Plazo general de solicitudes abierto · cierre estimado',REVISAR:'Plazo sin comprobar',PREVISTA:'OEP, aún sin convocatoria',CERRADA:'Plazo cerrado',CIERRE_PROBABLE:'Cierre probable · comprobar',SEGUIMIENTO:'Seguimiento / no es nueva oferta'}[v]||'Estado pendiente';
 }
 function matchView(o){
  const asOf=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'});
@@ -197,8 +197,8 @@ function card(o){
  const tracked=o.trackedCall?trackingState(o.trackedCall):null;
  const publicationDay=/^\d{4}-\d{2}-\d{2}$/.test(o.publishedAt||'')?o.publishedAt:null;
  const oldUnconfirmed=!o.deadlineIso&&publicationDay&&ageDays(publicationDay,new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'}))>30;
- const trackingTag=tracked?'<span class="radar-tag radar-tracking '+esc(tracked.className)+'">'+esc(tracked.label)+'</span>':'';
- const trackControl=o.matchedCallId?'<label class="radar-local-control">Mi estado en esta convocatoria <select data-radar-track="'+esc(o.matchedCallId)+'" aria-label="Estado personal en '+esc(o.organism)+'">'+TRACKING_OPTIONS.map(([value,label])=>'<option value="'+esc(value)+'"'+(localTracking[o.matchedCallId]===value?' selected':'')+'>'+esc(label)+'</option>').join('')+'</select></label>':'';
+ const trackingTag=tracked?'<span class="radar-tag radar-tracking '+esc(tracked.className)+'">'+esc('Tu seguimiento (este navegador): '+(o.trackedCall.estadoUsuario==='SOLICITUD_REGISTRADA_PENDIENTE_ADMISION'?'Solicitud presentada · pendiente de admisión':tracked.label))+'</span>':'';
+ const trackControl=o.matchedCallId?'<label class="radar-local-control">Tu seguimiento (este navegador) <select data-radar-track="'+esc(o.matchedCallId)+'" aria-label="Tu seguimiento en este navegador: '+esc(o.organism)+'">'+TRACKING_OPTIONS.map(([value,label])=>'<option value="'+esc(value)+'"'+(localTracking[o.matchedCallId]===value?' selected':'')+'>'+esc(label)+'</option>').join('')+'</select></label>':'';
  const oldTag=oldUnconfirmed?'<span class="radar-tag review">Más de 30 días · revisar cierre</span>':'';
  const evidence=assessOpportunityEvidence(o);
  const originBadge=evidence.label;
@@ -364,12 +364,12 @@ function render(){
  '<section class="panel"><div class="radar-controls">',
  '<label><span>Buscar puesto, localidad u organismo</span><input id="rq" type="search" value="'+esc(filters.q)+'" placeholder="Auxiliar, administrativo, Getafe, Toledo…"></label>',
  '<label><span>Ver</span><select id="rv"><option value="MIS_PROCESOS">Mis procesos (inscrito, pendiente o en seguimiento)</option><option value="CADUCADAS">Plazos cerrados / por revisar</option><option value="RECIENTES">Puestos recientes (30 días)</option><option value="OPORTUNIDADES">Oportunidades sin plazo vencido</option><option value="OEP_FUTURAS">OEP futuras · sin inscripción</option><option value="INCOMPLETAS">Anuncios pendientes de verificar</option><option value="SEGUIMIENTO">Actas y listas (ocultas)</option><option value="DESCARTADAS">Descartadas ('+dismissedCount+')</option><option value="TODAS">Todos los registros no descartados</option></select></label>',
- '<label><span>Plazo / estado</span><select id="rs"><option value="TODAS">Todos</option><option value="PLAZO_ABIERTO">Plazo con fecha publicada</option><option value="PLAZO_ABIERTO_ESTIMADO">Inscripción abierta · cierre estimado</option><option value="REVISAR">Plazo sin verificar</option><option value="PREVISTA">OEP sin convocatoria</option><option value="CERRADA">Plazo cerrado</option><option value="CIERRE_PROBABLE">Cierre probable (discrepancia)</option></select></label>',
+ '<label><span>Plazo general / estado público</span><select id="rs"><option value="TODAS">Todos</option><option value="PLAZO_ABIERTO">Plazo general con fecha publicada</option><option value="PLAZO_ABIERTO_ESTIMADO">Plazo general abierto · cierre estimado</option><option value="REVISAR">Plazo sin verificar</option><option value="PREVISTA">OEP sin convocatoria</option><option value="CERRADA">Plazo cerrado</option><option value="CIERRE_PROBABLE">Cierre probable (discrepancia)</option></select></label>',
  '<label><span>Zona</span><select id="rz"><option value="TODAS">Todas</option><option value="TOLEDO">Provincia de Toledo</option><option value="MADRID_SUR">Sur de Madrid</option></select></label>',
  '<label><span>Tipo</span><select id="rk"><option value="TODAS">Cualquiera</option><option value="Oposición / proceso selectivo">Oposición / proceso selectivo</option><option value="Bolsa">Bolsas de empleo</option><option value="Interinidad">Interinidad</option><option value="Sustitución">Sustitución</option><option value="Temporal">Otra contratación temporal</option><option value="Laboral fijo">Laboral fijo</option><option value="Funcionario de carrera">Funcionario de carrera</option><option value="Oferta de empleo (sin convocatoria)">OEP sin convocatoria</option></select></label>',
  '<label><span>Número de plazas</span><select id="rp"><option value="TODAS">Todas las cantidades</option><option value="UNA">Exactamente 1 plaza</option><option value="2">2 o más plazas</option><option value="3">3 o más plazas</option><option value="5">5 o más plazas</option><option value="10">10 o más plazas</option><option value="SIN_DATO">Plazas sin verificar</option></select></label>',
  '<label><span>Ordenar por</span><select id="ro"><option value="RELEVANCIA">Relevancia para el opositor</option><option value="CIERRE">Fecha de cierre más próxima</option><option value="PLAZAS">Mayor número de plazas</option><option value="PUBLICACION">Publicación oficial más reciente</option><option value="DETECCION">Última detección</option></select></label>',
- '</div>'+employmentControls()+'<p class="radar-note">Los estados de «Mis procesos» se guardan <strong>solo en este navegador</strong>; no se sincronizan entre dispositivos. Si faltan el plazo, grupo o titulación, Radar <strong>no los ha comprobado</strong>. No se confirma compatibilidad con DAM sin leer los requisitos.</p></section>',
+ '</div>'+employmentControls()+'<p class="radar-note">El plazo general corresponde a la convocatoria, no acredita tu inscripción. Los estados de «Mis procesos» se guardan <strong>solo en este navegador</strong>; no se sincronizan entre dispositivos. «Sin indicar» no significa que no hayas presentado una solicitud. Si faltan el plazo, grupo o titulación, Radar <strong>no los ha comprobado</strong>. No se confirma compatibilidad con DAM sin leer los requisitos.</p></section>',
  '<div class="radar-actions"><button type="button" class="btn secondary" id="radar-dismissed-view">'+(filters.view==='DESCARTADAS'?'Volver a oportunidades':'Ver descartadas ('+dismissedCount+')')+'</button></div>',
  '<p class="radar-note" role="status">'+esc(dismissalMessage||'Las ofertas descartadas se ocultan en las demás vistas y se guardan en este navegador. No se eliminan del Radar ni se modifican los avisos por correo.')+'</p>',
  '<div class="radar-results-summary"><strong>'+list.length+'</strong> registros coinciden; se muestran '+Math.min(shown,list.length)+'.</div>',
