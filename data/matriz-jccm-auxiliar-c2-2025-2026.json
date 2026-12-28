@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "programaId": "jccm-2025-2026-auxiliar-c2",
   "fuentePrograma": "data/programa-jccm-auxiliar-c2-2025-2026.json",
   "criterio": "Los enlaces a manuales históricos son solo candidatos. Sin descomposición literal de incisos y cotejo normativo, no se acredita cobertura ni se reutilizan preguntas como verificadas.",
@@ -78,7 +78,9 @@
       "manualesCandidatos": [
         "content/la-puebla/tema-02/manual.md",
         "content/la-puebla/tema-03/manual.md",
-        "content/la-puebla/tema-04/manual.md"
+        "content/la-puebla/tema-04/manual.md",
+        "content/diputacion-toledo/tema-07/manual.md",
+        "content/toledo-especialista-tic-c1/tema-04/manual.md"
       ],
       "estado": "MAPEO_NORMATIVO_PARCIAL",
       "coberturaAcreditada": false,
@@ -920,7 +922,8 @@
       "preguntasVerificadas": [],
       "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
       "practicasRelacionadas": [
-        "content/jccm-2026/estatuto-organizacion-comun.html"
+        "content/jccm-2026/estatuto-organizacion-comun.html",
+        "content/jccm-2026/organizacion-local-regional-auxiliar.html"
       ]
     },
     {
@@ -965,7 +968,8 @@
         "casosSinPuntuacion": 6
       },
       "practicasRelacionadas": [
-        "content/jccm-2026/igualdad-comun.html"
+        "content/jccm-2026/igualdad-comun.html",
+        "content/jccm-2026/politicas-igualdad-comun.html"
       ]
     },
     {
@@ -998,7 +1002,8 @@
       "preguntasVerificadas": [],
       "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
       "practicasRelacionadas": [
-        "content/jccm-2026/windows11-escritorio-administrativo.html"
+        "content/jccm-2026/windows11-escritorio-administrativo.html",
+        "content/jccm-2026/windows11-entorno-auxiliar.html"
       ]
     },
     {
@@ -1014,7 +1019,8 @@
       "preguntasVerificadas": [],
       "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
       "practicasRelacionadas": [
-        "content/jccm-2026/windows11-explorador-administrativo.html"
+        "content/jccm-2026/windows11-explorador-administrativo.html",
+        "content/jccm-2026/windows11-explorador-auxiliar.html"
       ]
     },
     {
@@ -1030,7 +1036,8 @@
       "preguntasVerificadas": [],
       "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
       "practicasRelacionadas": [
-        "content/jccm-2026/word2019-administrativo.html"
+        "content/jccm-2026/word2019-administrativo.html",
+        "content/jccm-2026/word2019-edicion-auxiliar.html"
       ]
     },
     {
@@ -1080,7 +1087,8 @@
       "preguntasVerificadas": [],
       "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
       "practicasRelacionadas": [
-        "content/jccm-2026/excel2019-administrativo.html#excel2019-1"
+        "content/jccm-2026/excel2019-administrativo.html#excel2019-1",
+        "content/jccm-2026/excel2019-calculo-auxiliar.html"
       ]
     },
     {
@@ -1096,7 +1104,8 @@
       "preguntasVerificadas": [],
       "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
       "practicasRelacionadas": [
-        "content/jccm-2026/excel2019-administrativo.html#excel2019-6"
+        "content/jccm-2026/excel2019-administrativo.html#excel2019-6",
+        "content/jccm-2026/excel2019-analisis-auxiliar.html"
       ]
     },
     {

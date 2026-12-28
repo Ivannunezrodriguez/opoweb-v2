@@ -99,7 +99,7 @@ Cotejo BOE **02/12/2026**.
 | 43 | Firma del titular del órgano o empleado; por seguridad pública, posible identificación únicamente profesional. |
 | 44.2 | Misma Administración: ella determina condiciones y garantías. |
 | 44.3 | Distintas Administraciones: convenio. Seguridad y protección de datos siempre (44.4). |
-| 45 | Para interoperabilidad, posible superposición de sello, no obligación general. |
+| 45 | Puede determinarse el uso de firma electrónica reconocida o cualificada y avanzada basada en certificados electrónicos reconocidos o cualificados de firma electrónica (45.1); para interoperabilidad, posible superposición de sello (45.2), no obligación general. |
 | 46 | Archivo electrónico salvo imposibilidad; formato alternativo si conserva identidad e integridad. |
 | 46 bis | UE: censo, padrones, población, datos fiscales propios/cedidos y usuarios SNS. Transferencias excepcionales por adecuación de Comisión Europea u obligaciones internacionales de España. |
 
@@ -113,8 +113,8 @@ Cotejo BOE **02/12/2026**.
 |---|---|
 | 47 | Fin común, efectos jurídicos; excluir protocolos sin compromisos exigibles y prestaciones contractuales. |
 | 48 | No cede titularidad competencial; consentimiento perfecciona; inscripción estatal **5 días hábiles**, publicación BOE **10 días hábiles**, desde formalización. |
-| 49 | Modificación: unanimidad si no hay régimen expreso. Vigencia **4 años** salvo norma superior en duración; prórroga unánime previa de hasta **4 años adicionales**. |
-| 50 | Memoria justificativa; informes y autorización estatales **7 días hábiles** desde solicitud; incorporar antes de perfeccionar si preceptivos. |
+| 49 | Modificación: unanimidad si no hay régimen expreso. Vigencia **4 años** salvo previsión normativa de plazo mayor (el art. 49.h no especifica rango); prórroga unánime previa de hasta **4 años adicionales**. |
+| 50 | Memoria justificativa; informes y autorización estatales **7 días hábiles** desde solicitud; incorporar antes de perfeccionar si preceptivos. Si hay exención de autorización, también de informe territorial, salvo infraestructuras AGE o consorcios del art. 123 en los convenios interadministrativos del 50.2.c. |
 | 51 | Extinción por cumplimiento o resolución; vencimiento sin prórroga, unanimidad, incumplimiento, nulidad judicial u otra causa. |
 | [52](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a52) | Si lo ejecutado cuesta menos que los fondos recibidos, devuelve quien recibió el exceso. Si cuesta más, abonan las demás partes hasta su compromiso. El mes, cuando proceda, parte de la aprobación de la liquidación. |
 | 53 | Compromisos superiores a **600.000 €**: remisión electrónica en **3 meses** desde suscripción al Tribunal de Cuentas u órgano autonómico equivalente. |

@@ -368,7 +368,7 @@ En ambos casos se exige seguridad del entorno y protección de datos (44.4).
 
 ### Artículo 45. Interoperabilidad de firma
 
-Las Administraciones pueden determinar qué trámites e informes emplean las firmas previstas en el apartado 1. Para facilitar la comprobación automática de documentos remitidos a otros órganos o Administraciones, cuando se empleen sistemas distintos de los basados en certificado reconocido o cualificado, se puede añadir un sello electrónico basado en uno de esos certificados.
+Las Administraciones pueden determinar los trámites e informes que utilicen «firma electrónica reconocida o cualificada y avanzada basada en certificados electrónicos reconocidos o cualificados de firma electrónica» (art. 45.1). Para facilitar la comprobación automática de documentos remitidos a otros órganos o Administraciones, cuando se empleen sistemas distintos de los basados en certificado reconocido o cualificado, se puede añadir un sello electrónico basado en uno de esos certificados.
 
 > ⚠️ **¡Foco Examen!:** Superponer el sello del art. 45.2 es una posibilidad, no una obligación general.
 
@@ -450,9 +450,9 @@ En el ámbito estatal, la redacción del art. 50.2 exige además:
 | Otros informes preceptivos | **7 días hábiles** |
 | Autorización previa del **Ministerio de Hacienda y Función Pública**, denominación literal del precepto, para firma, modificación, prórroga y resolución por mutuo acuerdo | **7 días hábiles** |
 
-Vencido el plazo continúa la tramitación, pero los informes y la autorización preceptivos deben incorporarse antes del perfeccionamiento. El informe del **Ministerio de Política Territorial** conserva carácter preceptivo, aun si existe excepción de autorización, en los supuestos interadministrativos indicados en el art. 50.2.c: cesión/adquisición de titularidad de infraestructuras por la AGE y creación de consorcios del art. 123. Las denominaciones ministeriales son las del texto legal, no una afirmación del organigrama actual.
+Vencido el plazo continúa la tramitación, pero los informes y la autorización preceptivos deben incorporarse antes del perfeccionamiento. Si el convenio está exento de autorización previa, también queda exento del informe del **Ministerio de Política Territorial**, salvo los convenios entre AGE (o sus entidades públicas vinculadas o dependientes) y comunidades autónomas, entidades locales o sus entidades públicas vinculadas o dependientes cuyo objeto sea la cesión/adquisición de titularidad de infraestructuras por la AGE o la creación de consorcios del art. 123. En estos dos supuestos el informe sigue siendo preceptivo (art. 50.2.c). Las denominaciones ministeriales son las del texto legal, no una afirmación del organigrama actual.
 
-En los convenios plurianuales del art. 50.2.d, las anualidades futuras estatales dependen del crédito presupuestario correspondiente. El ministerio citado en el art. 50.2.e remite al **Senado** los convenios interadministrativos suscritos con las comunidades autónomas.
+En convenios plurianuales entre Administraciones, cuando el Estado financia actuaciones que ejecutará exclusivamente otra Administración y el propio Estado asume compromisos frente a terceros dentro de sus competencias, sus aportaciones de anualidades futuras dependen del crédito presupuestario correspondiente (art. 50.2.d). El ministerio citado en el art. 50.2.e remite al **Senado** los convenios interadministrativos suscritos con las comunidades autónomas.
 
 > ⚠️ **¡Foco Examen!:** Superar 7 días hábiles permite continuar la tramitación, pero no prescindir de un informe o autorización preceptivos antes de perfeccionar el convenio.
 
@@ -464,7 +464,7 @@ Por cumplimiento del objeto o causa de resolución: vencimiento sin prórroga, a
 
 ### Artículo 52. Liquidación
 
-Cumplimiento o resolución conducen a liquidación. En convenios financieros, el [art. 52.2](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a52) distingue dos supuestos:
+Cumplimiento o resolución conducen a liquidación. Un convenio con compromisos financieros se considera cumplido si su objeto se ha ejecutado en los términos acordados y satisface a las partes dentro de sus competencias. El [art. 52.2](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a52) distingue dos supuestos:
 
 - **Lo ejecutado cuesta menos que los fondos recibidos:** quien los recibió devuelve a cada parte su exceso. Si no reintegra a tiempo, debe pagar el interés de demora.
 - **Lo ejecutado cuesta más que los fondos recibidos:** las demás partes abonan su parte de la diferencia, sin que ninguna supere su aportación comprometida.

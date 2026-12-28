@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explorador y utilidades Windows 11 · T15 Auxiliar C2 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main id="contenido"><nav aria-label="Estudio"><a href="index.html#jccm-auxiliar">JCCM · Auxiliar C2</a><a href="programas.html">Visor de programas</a><a href="windows11-explorador-administrativo.html">8 casos comunes</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Auxiliar C2 · Tema 15 · <strong>28/12/2026</strong></p><h1>Windows 11: gestión de archivos, búsqueda, impresoras y utilidades</h1>
+<p><strong>Epígrafe oficial.</strong> Explorador de archivos de Windows 11. Gestión de carpetas y archivos. Operaciones de búsqueda. Este equipo. Gestión de impresoras. Herramientas y utilidades básicas del sistema.</p>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf">Programa oficial corregido</a>. Complementa los <a href="windows11-explorador-administrativo.html">ocho casos comunes</a> sin sustituir sus claves: apertura, alcance de búsqueda, copia/movimiento, extensiones, alta y cola de impresora, Administrador de tareas y Recortes. Este repaso se basa en documentación Microsoft de Windows 11; nombres de menús, disponibilidad y rutas pueden variar según compilación, hardware y directivas, sin prueba en un equipo Windows en esta revisión.</p>
+<h2 id="archivos">1. Selección, carpetas y archivos</h2><p>En la lista de elementos, Ctrl con clic permite elegir elementos no contiguos; Mayús con clic en el extremo selecciona un intervalo. Ctrl+A selecciona los elementos de la vista activa. F2 permite renombrar un elemento seleccionado. Ctrl+Mayús+N crea una carpeta en la ubicación activa, siempre que se pueda escribir. Alt+Intro abre las propiedades del elemento; revisa ubicación, tamaño y atributos antes de actuar. Cambiar la vista no altera los archivos.</p>
+<div class="table-wrap" role="region" aria-label="Operaciones y efectos sobre archivos" tabindex="0"><table><thead><tr><th scope="col">Operación</th><th scope="col">Resultado</th><th scope="col">Confusión habitual</th></tr></thead><tbody>
+<tr><th scope="row">F2</th><td>Renombrar el elemento seleccionado.</td><td>No crea una copia; no es F5 (actualizar la vista).</td></tr>
+<tr><th scope="row">Ctrl+Mayús+N</th><td>Nueva carpeta en la ubicación activa.</td><td>Ctrl+N abre otra ventana del Explorador.</td></tr>
+<tr><th scope="row">Alt+arrastrar</th><td>Crea un acceso directo al archivo en el destino.</td><td>El acceso directo ordinario no es una segunda copia del contenido; borrarlo no borra el original.</td></tr>
+<tr><th scope="row">Supr</th><td>Puede trasladar un archivo local a la Papelera según unidad, tamaño y configuración.</td><td>En unidades de red, dispositivos externos y nube no asumir la misma recuperación.</td></tr>
+<tr><th scope="row">Mayús+Supr</th><td>Borra sin pasar por la Papelera.</td><td>No equivale a borrado seguro e irrecuperable por toda técnica.</td></tr>
+<tr><th scope="row">ZIP</th><td>Empaqueta varios archivos; Extraer todo crea los elementos extraídos en un destino.</td><td>No convierte los formatos internos ni sustituye una copia de seguridad independiente.</td></tr>
+</tbody></table></div>
+<p>Si un fichero local está efectivamente en la Papelera, selecciónalo y usa Restaurar; volverá a su ubicación anterior si puede restaurarse. No vacíes la Papelera antes de revisar su contenido. El ZIP integrado de Windows permite comprimir y extraer archivos; ciertos formatos adicionales dependen de la versión, no los presupongas. Evita abrir o extraer paquetes de origen desconocido. Comprimir no garantiza cifrado ni privacidad.</p>
+<p><a href="https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows">Atajos</a> · <a href="https://support.microsoft.com/en-us/office/collab-files/delete-a-file">Selección y eliminación</a> · <a href="https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows">Explorador</a> · <a href="https://support.microsoft.com/en-us/onedrive/restore-your-onedrive-files">Restaurar desde la Papelera</a> · <a href="https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/zip-and-unzip-files">ZIP</a>.</p>
+<h2 id="buscar">2. Este equipo, vistas y búsqueda</h2><p>Este equipo muestra unidades y permite comprobar su capacidad libre sin borrar nada. La vista Detalles permite comparar nombre, tamaño, tipo o fecha de modificación, y ordenar por columnas. Agrupar reúne visualmente elementos por un criterio; no los traslada físicamente. Mostrar elementos ocultos cambia la visibilidad de archivos con ese atributo; no da permisos adicionales ni implica mostrar automáticamente todos los archivos protegidos del sistema. No modificar estos últimos para estudiar.</p>
+<p>La búsqueda indexada acelera resultados mediante un catálogo de propiedades y, en tipos configurados, contenido. El modo clásico incluye por defecto ciertas bibliotecas personales y escritorio; el mejorado cubre más ubicaciones y puede requerir más recursos. Ajustar el índice no elimina ni duplica los documentos. Si no aparece un resultado, revisa primero ámbito de búsqueda, nombre, filtros, tipo y estado de indexación; la ausencia de resultado no demuestra borrado. Busca por extensión o tipo desde la carpeta prevista; para nombres usa comodines como el asterisco, sin confundir el filtro de búsqueda con cambiar extensiones.</p>
+<p><a href="https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-explore-and-navigate-file-explorer-in-windows">Ordenación y navegación</a> · <a href="https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows">Vistas y ocultos</a> · <a href="https://support.microsoft.com/en-us/windows/experience/performance-optimization/search-indexing-in-windows">Índice de búsqueda</a> · <a href="https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows">Espacio libre</a>.</p>
+<h2 id="utilidades">3. Impresoras y herramientas básicas</h2>
+<div class="table-wrap" role="region" aria-label="Herramientas de impresión y mantenimiento" tabindex="0"><table><thead><tr><th scope="col">Necesidad</th><th scope="col">Herramienta</th><th scope="col">Precaución</th></tr></thead><tbody>
+<tr><th scope="row">Elegir impresora habitual fija</th><td>Configuración, Bluetooth y dispositivos, Impresoras y escáneres; desactivar gestión automática antes de establecer predeterminada manual.</td><td>Windows puede elegir la última usada si gestiona automáticamente; la aplicación puede permitir otra.</td></tr>
+<tr><th scope="row">Documentos bloqueados</th><td>Comprobar el dispositivo y su cola; el servicio Cola de impresión gestiona los trabajos.</td><td>No reiniciar servicios ni cancelar trabajos ajenos sin autorización.</td></tr>
+<tr><th scope="row">Comprobar espacio</th><td>Este equipo o Configuración, Sistema, Almacenamiento.</td><td>Distinto de memoria RAM disponible.</td></tr>
+<tr><th scope="row">Liberar espacio</th><td>Sensor de almacenamiento y categorías de temporales según configuración.</td><td>Revisar reglas de Descargas y Papelera antes de activar borrado automático.</td></tr>
+<tr><th scope="row">Recuperar texto copiado anteriormente</th><td>Win+V, si historial del portapapeles habilitado y contenido compatible.</td><td>No es un historial de todos los archivos; puede contener información sensible.</td></tr>
+</tbody></table></div>
+<p>Sensor de almacenamiento gestiona espacio, no memoria RAM ni protección antivirus. La eliminación de Descargas y Papelera depende de reglas que deben revisarse. El historial de portapapeles es opcional, con límites y tipos compatibles (texto, HTML y mapa de bits); la sincronización es una configuración aparte. No actives sincronización de datos de expedientes sin autorización. Ante una impresora compartida, identifica el trabajo propio y consulta a soporte si el servicio falla. La disponibilidad de pausar y reanudar trabajos desde la interfaz depende de versión, estado y permisos.</p>
+<p><a href="https://support.microsoft.com/en-us/windows/hardware/printer/set-a-default-printer-in-windows">Impresora predeterminada</a> · <a href="https://support.microsoft.com/en-us/windows/hardware/printer/fix-print-spooler-service-not-running-errors-in-windows">Cola de impresión</a> · <a href="https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense">Sensor de almacenamiento</a> · <a href="https://support.microsoft.com/en-us/windows/apps/using-the-clipboard">Portapapeles</a>.</p>
+<h2 id="ficha">Ficha rápida: ocho claves</h2><ol><li>Ctrl+clic alterna elementos separados; Mayús+clic selecciona intervalo.</li><li>F2 renombra; Ctrl+Mayús+N crea carpeta; Alt+Intro abre propiedades.</li><li>Acceso directo no es copia física; borrar el acceso no elimina su destino.</li><li>Restaurar Papelera si el fichero está dentro; Mayús+Supr la evita.</li><li>ZIP empaqueta; extraer obtiene archivos; no equivale a cifrar.</li><li>Detalles, ordenación y ocultos son cambios de vista; índice acelera búsquedas.</li><li>Predeterminada fija: desactivar gestión automática de Windows antes de elegirla.</li><li>Este equipo comprueba capacidad; Sensor libera almacenamiento; Win+V historial compatible habilitado.</li></ol>
+<h2 id="test">Test de 12 preguntas</h2><p>Preguntas originales de repaso sin penalización en esta ficha. En la oposición, cada error descuenta un cuarto. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript><section id="preguntas" aria-label="Preguntas del tema 15">
+<fieldset id="JCCM-AUX-T15-EXP-001" data-key="3"><legend>1. En una vista con diez archivos necesitas seleccionar únicamente el segundo, quinto y noveno mediante clic. ¿Qué tecla mantienes pulsada al elegirlos?</legend>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-001" value="0"> A. Alt</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-001" value="1"> B. Windows</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-001" value="2"> C. Mayús</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-001" value="3"> D. Ctrl</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Alt no es el modificador de multiselección discontinua.</li><li>La tecla Windows no cumple esa función.</li><li>Mayús con clic en extremos selecciona el intervalo.</li><li>Ctrl permite seleccionar elementos separados sin seleccionar todo el intervalo.</li></ol><p>¡Foco Examen!: Ctrl separados; Mayús intervalo.</p><a href="https://support.microsoft.com/en-us/office/collab-files/delete-a-file">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T15-EXP-002" data-key="0"><legend>2. Con un único archivo seleccionado quieres cambiar su nombre, conservando el contenido y sin cambiar su extensión. ¿Qué tecla inicia esa operación?</legend>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-002" value="0"> A. F2</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-002" value="1"> B. F6</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-002" value="2"> C. F5</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-002" value="3"> D. F1</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>F2 inicia el cambio de nombre del seleccionado.</li><li>F6 desplaza el foco entre elementos de la interfaz.</li><li>F5 actualiza; no inicia renombrado.</li><li>F1 suele abrir ayuda.</li></ol><p>¡Foco Examen!: Renombrar no equivale a copiar o convertir.</p><a href="https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T15-EXP-003" data-key="1"><legend>3. Dentro de una carpeta local con permiso de escritura, ¿qué combinación crea directamente una carpeta nueva en la ubicación activa?</legend>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-003" value="0"> A. Ctrl+N</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-003" value="1"> B. Ctrl+Mayús+N</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-003" value="2"> C. Ctrl+Mayús+Esc</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-003" value="3"> D. Alt+Intro</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Abre otra ventana del Explorador.</li><li>Atajo de creación de carpeta en el Explorador.</li><li>Abre el Administrador de tareas.</li><li>Abre propiedades del elemento.</li></ol><p>¡Foco Examen!: No confundir nueva ventana con nueva carpeta.</p><a href="https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T15-EXP-004" data-key="2"><legend>4. Has creado un acceso directo ordinario a Informe.pdf. El original existe en otra carpeta. Si borras únicamente el acceso directo, ¿qué ocurre con el original?</legend>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-004" value="0"> A. Se mueve a la carpeta del acceso directo</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-004" value="1"> B. Se convierte en una copia ZIP</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-004" value="2"> C. Permanece en su ubicación</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-004" value="3"> D. Se elimina junto con el acceso directo</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No se efectúa ningún traslado del original.</li><li>No interviene ninguna operación de compresión.</li><li>El acceso es una referencia independiente al original.</li><li>Borrar la referencia no es borrar el destino.</li></ol><p>¡Foco Examen!: Acceso directo y archivo referenciado son elementos distintos.</p><a href="https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T15-EXP-005" data-key="1"><legend>5. Un archivo local borrado por error está visible en la Papelera, su ubicación original existe y puedes escribir en ella. ¿Qué operación lo devuelve a esa ubicación?</legend>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-005" value="0"> A. Desactivar el indexado</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-005" value="1"> B. Restaurar el archivo desde la Papelera</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-005" value="2"> C. Vaciar la Papelera</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-005" value="3"> D. Cambiar el icono de la Papelera</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Indexar no restaura los archivos borrados.</li><li>Restaurar devuelve el archivo a su carpeta original en este supuesto.</li><li>Vaciar elimina los elementos de la Papelera.</li><li>El icono no afecta al contenido.</li></ol><p>¡Foco Examen!: Restaurar solo si el elemento sigue recuperable.</p><a href="https://support.microsoft.com/en-us/onedrive/restore-your-onedrive-files">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T15-EXP-006" data-key="3"><legend>6. En una unidad local, ¿qué atajo de eliminación de un archivo seleccionado evita trasladarlo a la Papelera?</legend>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-006" value="0"> A. Ctrl+Mayús+N</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-006" value="1"> B. Alt+Intro</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-006" value="2"> C. Ctrl+F</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-006" value="3"> D. Mayús+Supr</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Crea carpeta.</li><li>Abre propiedades.</li><li>Inicia búsqueda; no borra.</li><li>Mayús+Supr evita el paso por la Papelera; no es una garantía de borrado seguro.</li></ol><p>¡Foco Examen!: Evitar Papelera no significa destruir físicamente los datos.</p><a href="https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T15-EXP-007" data-key="2"><legend>7. Recibes un ZIP válido con tres documentos y quieres editarlos como archivos normales en otra carpeta autorizada. ¿Qué operación es la apropiada?</legend>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-007" value="0"> A. Activar la vista Detalles</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-007" value="1"> B. Crear un acceso directo al ZIP</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-007" value="2"> C. Extraer su contenido en la carpeta elegida</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-007" value="3"> D. Renombrar .zip a .docx</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Detalles afecta a la presentación.</li><li>El acceso directo sigue apuntando al paquete.</li><li>Extraer materializa los archivos contenidos en el destino.</li><li>Cambiar extensión no transforma el archivo.</li></ol><p>¡Foco Examen!: Comprimir y extraer conservan los formatos de los archivos internos.</p><a href="https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/zip-and-unzip-files">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T15-EXP-008" data-key="0"><legend>8. Necesitas observar archivos con atributo oculto en una carpeta para la que ya tienes acceso, sin cambiar permisos. ¿Qué ajuste de vista utilizas?</legend>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-008" value="0"> A. Mostrar elementos ocultos</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-008" value="1"> B. Cambiar tipo de archivo</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-008" value="2"> C. Cambiar propietario del disco</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-008" value="3"> D. Desactivar el antivirus</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Muestra esos elementos sin modificar sus atributos o accesos.</li><li>No requiere cambiar extensión ni formato.</li><li>No necesita transferir propiedad.</li><li>No es necesario ni seguro desactivar protección.</li></ol><p>¡Foco Examen!: Visible no significa autorizado; protegidos del sistema son otra opción.</p><a href="https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T15-EXP-009" data-key="2"><legend>9. En una vista Detalles ordenas los archivos por fecha de modificación. ¿Qué efecto produce esa ordenación?</legend>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-009" value="0"> A. Modifica físicamente la fecha de todos los archivos</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-009" value="1"> B. Mueve los antiguos a otra unidad</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-009" value="2"> C. Cambia su presentación en la lista, no su ubicación ni su contenido</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-009" value="3"> D. Elimina las versiones anteriores</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No modifica los metadatos de los archivos por ordenarlos.</li><li>No efectúa un traslado.</li><li>Ordenar cambia el orden visible según el criterio elegido.</li><li>No es una operación de limpieza.</li></ol><p>¡Foco Examen!: Ordenar no mueve ni modifica.</p><a href="https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-explore-and-navigate-file-explorer-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T15-EXP-010" data-key="0"><legend>10. La búsqueda de archivos de un equipo tarda más de lo esperado. ¿Cuál es la función del índice de búsqueda de Windows?</legend>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-010" value="0"> A. Mantener información sobre archivos para acelerar búsquedas</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-010" value="1"> B. Borrar automáticamente documentos antiguos</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-010" value="2"> C. Conceder permisos para buscar en carpetas restringidas</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-010" value="3"> D. Crear una copia independiente completa de todos los archivos</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El catálogo de propiedades y contenido configurado agiliza búsquedas.</li><li>La limpieza es función distinta.</li><li>No concede permisos nuevos.</li><li>El índice no constituye una copia de seguridad.</li></ol><p>¡Foco Examen!: Índice no es copia ni autorización.</p><a href="https://support.microsoft.com/en-us/windows/experience/performance-optimization/search-indexing-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T15-EXP-011" data-key="3"><legend>11. Windows cambia automáticamente la impresora predeterminada y necesitas elegir una fija manualmente. ¿Qué debes hacer primero?</legend>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-011" value="0"> A. Cambiar la extensión de los documentos</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-011" value="1"> B. Eliminar las otras impresoras sin comprobarlas</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-011" value="2"> C. Vaciar la Papelera</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-011" value="3"> D. Desactivar la gestión automática de la impresora predeterminada por Windows</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>El formato de documento no controla esta configuración.</li><li>No se necesita eliminar los otros dispositivos.</li><li>La Papelera es ajena a la selección de impresora.</li><li>La selección manual requiere desactivar esa gestión automática.</li></ol><p>¡Foco Examen!: Predeterminada fija y gestión automática son opciones distintas.</p><a href="https://support.microsoft.com/en-us/windows/hardware/printer/set-a-default-printer-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T15-EXP-012" data-key="1"><legend>12. El disco del equipo tiene poco espacio. Antes de activar la eliminación automática mediante Sensor de almacenamiento, ¿qué conviene comprobar?</legend>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-012" value="0"> A. Solo el porcentaje de uso de CPU</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-012" value="1"> B. Las reglas de eliminación de Descargas y Papelera y qué elementos deben conservarse</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-012" value="2"> C. Únicamente la impresora predeterminada</label>
+<label><input type="radio" name="JCCM-AUX-T15-EXP-012" value="3"> D. El tamaño de la fuente del escritorio</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>CPU no indica qué archivos se eliminarán.</li><li>Las reglas pueden afectar a archivos que aún hacen falta; revisarlas evita pérdidas.</li><li>La impresora no determina las reglas de limpieza.</li><li>El tamaño de texto no controla la gestión del espacio.</li></ol><p>¡Foco Examen!: Liberar almacenamiento no equivale a ampliar RAM; revisar antes de borrar.</p><a href="https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense">Fuente de consulta</a></details></fieldset>
+</section><div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" tabindex="-1"></p>
+<h2 id="caso">Supuesto de repaso: 15 minutos</h2><p>En un puesto municipal de prácticas hay diez ficheros ficticios y un ZIP autorizado de modelos. Se pide seleccionar los números 2, 5 y 9, crear una carpeta de revisión, recuperar un fichero local de la Papelera y establecer una impresora habitual. El disco tiene poco espacio y se quiere evitar perder documentos de Descargas. No uses expedientes reales.</p>
+<ol><li>Indica cómo seleccionas los tres ficheros separados y creas una nueva carpeta donde tienes permisos.</li><li>Explica cómo extraes el ZIP y qué diferencia hay entre un acceso directo y una copia.</li><li>El fichero sigue visible en la Papelera. ¿Cómo lo devuelves a su origen? ¿Qué atajo evitaría la Papelera?</li><li>Indica cómo eliges impresora fija y cómo comprobarías el espacio y las reglas de limpieza antes de actuar.</li></ol><p>Cuatro decisiones, un punto por respuesta razonada. No es puntuación oficial.</p>
+<details><summary>1. Selección y carpeta</summary><p>Ctrl+clic en los tres elementos separados; Ctrl+Mayús+N dentro de la ubicación activa con autorización. No usar Mayús para seleccionar el intervalo entero. Punto si distingues ambas acciones.</p></details>
+<details><summary>2. ZIP y acceso</summary><p>Extraer todo en el destino autorizado; revisar los archivos obtenidos. Un acceso directo referencia otro elemento sin duplicar sus datos; una copia genera otro ejemplar. Punto si no confundes extraer con renombrar la extensión.</p></details>
+<details><summary>3. Recuperación</summary><p>Restaurar el fichero seleccionado de la Papelera a su ubicación original si es posible. Mayús+Supr evita la Papelera; no garantiza borrado físico seguro. Punto si explicas ambas operaciones y su distinta recuperabilidad.</p></details>
+<details><summary>4. Impresión y disco</summary><p>Configuración de impresoras: desactivar gestión automática de predeterminada y seleccionar la impresora fija. Este equipo muestra espacio de unidades; Almacenamiento permite revisar categorías. Antes de activar Sensor, comprobar reglas de Descargas y Papelera, conservar archivos necesarios y no afectar trabajos ajenos. Punto si describes selección manual y revisión antes de limpiar.</p></details></main><script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

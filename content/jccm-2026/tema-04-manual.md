@@ -20,7 +20,7 @@ Respetar competencias ajenas, ponderar intereses públicos, facilitar informaci�
 
 ## 142. Técnicas de colaboración
 
-Intercambio de documentación y pruebas; integración segura de carpetas ciudadanas; Plataforma Digital de Colaboración y plataformas comunes de datos; sistemas integrados de información actualizada; asistencia y auxilio; otras técnicas legales.
+Intercambio de documentación y pruebas; integración segura de carpetas ciudadanas con acceso a contenidos, notificaciones y funcionalidades con independencia del punto de acceso utilizado, preservando integridad y confidencialidad; Plataforma Digital de Colaboración para dar soporte electrónico a conferencias sectoriales y demás órganos de cooperación, y plataformas comunes de datos; sistemas de información completos, actualizados y permanentes en todo el territorio nacional; asistencia y auxilio; otras técnicas legales.
 
 > ⚠️ **¡Foco Examen!:** La reforma de 2022 incorporó expresamente carpetas ciudadanas y plataforma digital.
 
@@ -68,7 +68,7 @@ Bilaterales o multilaterales, generales o especiales. Si participa la AGE, la in
 
 ## 148. Funciones sectoriales
 
-Consulta, decisión y coordinación. Información sobre proyectos normativos que afecten competencias ajenas o cuando lo exija norma sectorial; planes de cooperación; intercambio de actuaciones previstas e información estadística; organización interna; criterios objetivos y distribución territorial de créditos al inicio del ejercicio.
+Consulta, decisión y coordinación. Información sobre anteproyectos de ley y proyectos reglamentarios que afecten directamente a competencias ajenas o cuando lo exija norma sectorial, en pleno o a través de la comisión o grupo al que se haya encomendado; planes de cooperación; intercambio de actuaciones previstas e información estadística; organización interna; criterios objetivos y distribución territorial de créditos al inicio del ejercicio.
 
 > ⚠️ **¡Foco Examen!:** No se limita a emitir informes.
 
@@ -92,7 +92,7 @@ Designación por el **presidente**. Prepara reuniones, asiste con voz sin voto, 
 
 ## 151. Decisiones
 
-Voto por representación administrativa. Acuerdos obligatorios y exigibles para quienes quedan vinculados; disidentes quedan fuera hasta adherirse, excepto coordinación estatal legalmente habilitada, que obliga a todos. Planes conjuntos multilaterales AGE–comunidades autónomas: tienen naturaleza de acuerdo y se publican en el **BOE**. Deben concretar objetivos comunes, actuaciones de cada Administración, medios humanos y materiales, compromisos financieros, duración y mecanismos de seguimiento, evaluación y modificación. Recomendaciones orientan la actuación, salvo disidentes no adheridos; quien se aparte debe motivarlo e incorporar la justificación al expediente.
+Voto por representación administrativa. Acuerdos certificados en acta y directamente exigibles por vía contencioso-administrativa; quedan excluidas las Administraciones que votaron en contra hasta su adhesión posterior. Si la AGE ejerce coordinación conforme al reparto competencial, vinculan a todas las integrantes, cualquiera que sea su voto, y se incorporan los votos particulares formulados. Planes conjuntos multilaterales AGE–comunidades autónomas: tienen naturaleza de acuerdo y se publican en el **BOE**. Deben concretar objetivos comunes, actuaciones de cada Administración, medios humanos y materiales, compromisos financieros, duración y mecanismos de seguimiento, evaluación y modificación. Recomendaciones orientan la actuación, salvo disidentes no adheridos; quien se aparte debe motivarlo e incorporar la justificación al expediente.
 
 > ⚠️ **¡Foco Examen!:** Acuerdo y recomendación tienen efectos distintos.
 
@@ -100,7 +100,7 @@ Voto por representación administrativa. Acuerdos obligatorios y exigibles para 
 
 ## 152. Comisiones Sectoriales y grupos
 
-Comisión de apoyo general presidida por **secretario de Estado u órgano superior estatal designado por el ministro**; un representante por comunidad y ciudad autónoma; secretaría de funcionario ministerial. Prepara reuniones, sigue acuerdos y evalúa grupos. Grupos técnicos permanentes o temporales integrados por directores generales, subdirectores o equivalentes; dirección estatal. Expertos invitados; participación de organizaciones representativas solicitada por director con **voto favorable de la mayoría**. Sesiones remotas si reglamento lo prevé.
+Comisión de apoyo general presidida por **secretario de Estado u órgano superior estatal designado por el ministro**; un representante por comunidad y ciudad autónoma; secretaría de funcionario ministerial. Prepara reuniones, sigue acuerdos y evalúa grupos. Grupos técnicos permanentes o temporales integrados por directores generales, subdirectores o equivalentes; dirección estatal. Expertos invitados; participación de organizaciones representativas solicitada por director con **voto favorable de la mayoría**. Las comisiones sectoriales y los grupos de trabajo pueden reunirse a distancia si lo prevé el reglamento interno de la Conferencia: deben garantizar comunicación entre participantes y unidad de acto; el acuerdo se considera adoptado donde esté la presidencia.
 
 > ⚠️ **¡Foco Examen!:** No confundir secretaría de Comisión con la de Conferencia.
 
@@ -140,7 +140,7 @@ ENI: criterios de seguridad, conservación y normalización para interoperabilid
 
 ## 157. Reutilización
 
-Disponibilidad a solicitud de aplicaciones cuyos derechos intelectuales posea la Administración, salvo información especialmente protegida por norma. Costes pactables. Fuentes abiertas posibles por transparencia o incorporación ciudadana. Consulta previa a adquisición, desarrollo y mantenimiento durante ciclo de vida si seguridad e interoperabilidad permiten. Solución reutilizable total o parcial obligatoria salvo justificación de eficiencia (art. 7 LO 2/2012).
+Disponibilidad a solicitud de aplicaciones cuyos derechos intelectuales posea la Administración, salvo información especialmente protegida por norma. Coste de adquisición o fabricación repercutible por acuerdo entre cedente y cesionaria. Fuentes abiertas posibles por transparencia o incorporación ciudadana. Antes de adquirir, desarrollar o mantener una aplicación durante su ciclo de vida, con medios propios o contrato, consultar el directorio general de aplicaciones de la AGE (integra las disponibles de las demás Administraciones), si seguridad e interoperabilidad permiten. Solución reutilizable total o parcial obligatoria salvo justificación de eficiencia (art. 7 LO 2/2012).
 
 > ⚠️ **¡Foco Examen!:** Reutilizar no implica gratuidad ni código abierto obligatorio.
 
@@ -168,7 +168,7 @@ Directorios actualizados conforme ENI, interoperables con directorio general. La
 
 | Decisión | Vinculación |
 |---|---|
-| Acuerdo sectorial ordinario | Obligatorio, excepto voto en contra mientras no se adhiera |
+| Acuerdo sectorial ordinario | Obligatorio y exigible, excepto voto en contra mientras no se adhiera |
 | Acuerdo sectorial de coordinación estatal legalmente habilitada | Todas las Administraciones integrantes |
 | Recomendación sectorial | Orientación; apartamiento motivado en expediente |
 | Acuerdo bilateral | Obligatorio si se prevé expresamente |

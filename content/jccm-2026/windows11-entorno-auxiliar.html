@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Windows 11 y configuración · T14 Auxiliar C2 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main id="contenido"><nav aria-label="Estudio"><a href="index.html#jccm-auxiliar">JCCM · Auxiliar C2</a><a href="programas.html">Programas oficiales</a><a href="windows11-escritorio-administrativo.html">Entorno gráfico: siete casos comunes</a><a href="windows11-explorador-administrativo.html">Archivos e impresoras</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Auxiliar C2 · Tema 14 · <strong>28/12/2026</strong></p><h1>Windows 11: ventanas, escritorio y configuración básica</h1>
+<p><strong>Epígrafe oficial.</strong> Windows 11: fundamentos. Trabajo en el entorno gráfico de Windows 11: ventanas, iconos, menús contextuales, cuadros de diálogo y ayuda. El escritorio y sus elementos. El menú Inicio. Configuración básica de Windows 11.</p>
+<p>Complemento del <a href="https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf">programa oficial corregido</a>. Practica solo aspectos no tratados en los <a href="windows11-escritorio-administrativo.html">siete ejercicios comunes existentes</a> (Snap, Alt+Tab, Vista de tareas, anclados de Inicio, iconos del escritorio, menú contextual de archivo, Tab y Configuración/Ayuda). Se mantienen sin cambios. No confundir con el T15 Explorador e impresoras. Referencias Microsoft para Windows 11 de escritorio; nombres y opciones pueden cambiar por compilación, idioma, hardware y políticas del equipo. No se ha ejecutado Windows 11 real en este contraste, sino la práctica web y sus referencias documentales.</p>
+<h2>1. Ventanas, iconos y menús</h2><p>Una ventana de aplicación permite trabajar con un documento o programa; puede tener barra de título, controles de tamaño, cierre y contenido. Minimizar oculta la ventana sin cerrarla; maximizar usa el área disponible; restaurar recupera el tamaño anterior; cerrar puede finalizar la ventana o el programa y solicitar guardar. El estado y opciones concretas dependen de la aplicación. El menú de ventana no equivale al contextual de un archivo. En cuadros de diálogo, lee si estás confirmando opciones, descartando o aplicando cambios; algunos controles guardan inmediatamente y no todos admiten Aplicar.</p>
+<div class="table-wrap" role="region" aria-label="Atajos de ventanas y entorno gráfico" tabindex="0"><table><thead><tr><th scope="col">Atajo</th><th scope="col">Función</th><th scope="col">No confundir con</th></tr></thead><tbody>
+<tr><th scope="row">Alt + Espacio</th><td>Menú de la ventana activa.</td><td>Menú contextual del archivo seleccionado.</td></tr>
+<tr><th scope="row">Win + ↑</th><td>Maximizar ventana activa.</td><td>No es cerrar ni minimizar.</td></tr>
+<tr><th scope="row">Win + Mayús + ↓</th><td>Restaurar ventana acoplada o maximizada.</td><td>Win + ↓ minimiza o cambia estado según contexto.</td></tr>
+<tr><th scope="row">Alt + F4</th><td>Cerrar ventana activa.</td><td>No usar para apartarla temporalmente.</td></tr>
+<tr><th scope="row">Win + D</th><td>Mostrar u ocultar escritorio.</td><td>No finaliza tareas ni guarda documentos.</td></tr>
+<tr><th scope="row">Win + A / Win + N</th><td>Configuración rápida / centro de notificaciones y calendario.</td><td>No son el mismo panel.</td></tr>
+<tr><th scope="row">Win + S / Win + X</th><td>Búsqueda / menú de vínculos rápidos (igual que clic derecho en Inicio).</td><td>No es el Explorador de archivos.</td></tr>
+<tr><th scope="row">Win + L / Win + P</th><td>Bloquear / opciones de proyección.</td><td>No cierra sesión ni cambia resolución.</td></tr>
+</tbody></table></div><p><a href="https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows">Atajos oficiales de Windows</a>.</p>
+<h2>2. Escritorio, Inicio y barra de tareas</h2><p>La barra de tareas incluye acceso a Inicio, aplicaciones ancladas y abiertas, búsqueda y zona del sistema. Anclar a barra de tareas añade un acceso persistente; no inicia siempre el programa cuando arranca Windows y desanclar no desinstala. Clic secundario sobre icono de aplicación puede mostrar opciones y lista de accesos recientes según la aplicación. Los iconos del área del sistema informan de red, volumen, batería si procede y otras funciones; no todos estarán visibles ni presentes en todos los equipos. Inicio permite abrir aplicaciones y buscar; menú de vínculos rápidos Win+X es otra forma de acceder a herramientas administrativas.</p>
+<p>Win+A abre los controles rápidos, como volumen o red cuando estén disponibles. Win+N abre avisos y calendario; No molestar reduce interrupciones, según reglas y prioridades, sin desinstalar aplicaciones ni detener sus notificaciones subyacentes: muchas quedan accesibles desde el centro. Configuración de notificaciones permite ajustar cada aplicación. Consulta ayuda integrada desde Inicio; evita aceptar asistencia remota de desconocidos.</p>
+<p><a href="https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-taskbar-in-windows">Barra de tareas</a> · <a href="https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows">Notificaciones y No molestar</a> · <a href="https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-explore-and-navigate-the-windows-desktop">Navegación por el escritorio</a>.</p>
+<h2>3. Configuración básica: dónde buscar el ajuste</h2>
+<div class="table-wrap" role="region" aria-label="Áreas de configuración básica" tabindex="0"><table><thead><tr><th scope="col">Área</th><th scope="col">Ejemplo</th><th scope="col">Distinción práctica</th></tr></thead><tbody>
+<tr><th scope="row">Sistema · Pantalla</th><td>Escala, resolución, orientación, monitores.</td><td>Escala cambia tamaño aparente de apps y texto; resolución cambia píxeles.</td></tr>
+<tr><th scope="row">Accesibilidad</th><td>Tamaño del texto, Lupa, contraste.</td><td>Tamaño de texto no es cambiar la resolución.</td></tr>
+<tr><th scope="row">Personalización</th><td>Fondo, temas, Inicio, barra de tareas.</td><td>Aspecto y acceso, no contenido de archivo.</td></tr>
+<tr><th scope="row">Aplicaciones</th><td>Aplicaciones predeterminadas.</td><td>Asociación .pdf o protocolo, no conversión ni desinstalación.</td></tr>
+<tr><th scope="row">Hora e idioma</th><td>Idioma/región y distribuciones de teclado.</td><td>Distribución de entrada no obliga a cambiar idioma de interfaz.</td></tr>
+<tr><th scope="row">Sistema · Energía</th><td>Suspensión, apagado de pantalla, batería.</td><td>Suspender no equivale a cerrar sesión.</td></tr>
+</tbody></table></div>
+<p>Si conectas una pantalla externa, selecciona el monitor que deseas configurar. Win+P abre opciones de presentación: duplicar muestra lo mismo; extender crea un área de trabajo adicional. No todas las opciones de pantalla se aplican instantáneamente. Para leer texto pequeño, aumentar solo Tamaño de texto afecta al texto compatible; aumentar Escala amplía otros elementos; Lupa amplía temporalmente una zona o la pantalla. Evita reducir resolución como primera opción si deseas conservar nitidez. Si hay varias distribuciones de entrada instaladas, Win+Espacio alterna entre ellas sin exigir cambio de idioma de visualización. Para abrir siempre un tipo de archivo con otra aplicación, Configuración → Aplicaciones → Aplicaciones predeterminadas permite asociarlo con ella; no convierte el archivo ni elimina otros visores.</p>
+<p><a href="https://support.microsoft.com/en-us/accessibility/windows/understand-and-explore-windows-settings">Configuración de Windows</a> · <a href="https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows">Pantalla, escala y resolución</a> · <a href="https://support.microsoft.com/en-us/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows">Varios monitores</a> · <a href="https://support.microsoft.com/en-us/windows/experience/change-the-size-of-text-in-windows">Tamaño de texto</a> · <a href="https://support.microsoft.com/en-us/windows/hardware/input-devices/manage-the-language-and-keyboard-input-layout-settings-in-windows">Distribución de teclado</a> · <a href="https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows">Aplicaciones predeterminadas</a>.</p>
+<h2>4. Bloquear, cerrar sesión, suspender e hibernar</h2>
+<p>Bloquear con Win+L protege el acceso a la sesión sin cerrarla: el siguiente acceso requiere autenticar según configuración. Cerrar sesión termina la sesión de usuario y cierra sus aplicaciones; guarda los documentos antes. Suspensión reduce consumo y permite reanudar; hibernación guarda el estado y usa menos energía que suspensión, con retorno habitualmente más lento. Su disponibilidad depende de hardware y configuración. Apagado y reinicio no son métodos de guardar trabajo en curso: guarda siempre antes. No puntuar si apagar equivale siempre a reinicio completo, pues depende del inicio rápido y configuración.</p><p><a href="https://support.microsoft.com/en-us/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc">Microsoft: suspensión, hibernación y apagado</a> · <a href="https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows">Bloquear y accesos de teclado</a>.</p>
+<h2 id="ficha">Ficha rápida: ocho claves</h2><ol><li>Minimizar conserva ventana; cerrar puede terminarla.</li><li>Alt+Espacio menú ventana; Win+D escritorio reversible.</li><li>Barra de tareas: anclado no equivale a ejecución automática.</li><li>Win+A ajustes rápidos; Win+N avisos y calendario.</li><li>Win+X accesos rápidos, no menú contextual de fichero.</li><li>Escala, resolución y tamaño de texto son distintos.</li><li>Predeterminadas asocian tipos de archivo; teclado cambia entrada.</li><li>Win+L bloquea; hibernar consume menos que suspender, si está disponible.</li></ol>
+<h2 id="test">Test de 12 preguntas</h2><p>Repaso sin penalización en esta ficha. En la oposición cada error descuenta un cuarto. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript><section id="preguntas" aria-label="Preguntas del tema 14">
+<fieldset id="JCCM-AUX-T14-WIN-001" data-key="2"><legend>1. Con una aplicación de escritorio activa quieres acceder a su menú de ventana sin utilizar el ratón. ¿Qué atajo documenta Windows?</legend>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-001" value="0"> A. Alt + F4</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-001" value="1"> B. Win + N</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-001" value="2"> C. Alt + Espacio</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-001" value="3"> D. Win + S</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Cierra la ventana activa.</li><li>Abre centro de notificaciones y calendario.</li><li>Abre el menú de la ventana activa.</li><li>Abre la búsqueda.</li></ol><p>¡Foco Examen!: Menú de ventana no es menú contextual de un archivo.</p><a href="https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T14-WIN-002" data-key="0"><legend>2. Una ventana normal de escritorio ocupa toda el área disponible porque está maximizada. Quieres devolverla a su tamaño anterior usando el botón de la barra de título que alterna maximizar/restaurar. ¿Qué acción corresponde?</legend>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-002" value="0"> A. Restaurar</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-002" value="1"> B. Minimizar</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-002" value="2"> C. Cerrar</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-002" value="3"> D. Volver a instalar</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Restaurar cambia el tamaño de la ventana maximizada.</li><li>Minimizar la aparta de la vista.</li><li>Cerrar termina la ventana.</li><li>Instalar no afecta a su tamaño.</li></ol><p>¡Foco Examen!: Restaurar tamaño anterior no es minimizar ni cerrar.</p><a href="https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T14-WIN-003" data-key="1"><legend>3. Hay tres documentos abiertos; quieres consultar algo visible en el escritorio y después volver a mostrar las ventanas sin cerrar ninguna. ¿Qué atajo permite alternar esa vista?</legend>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-003" value="0"> A. Alt + F4</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-003" value="1"> B. Win + D</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-003" value="2"> C. Win + L</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-003" value="3"> D. Win + P</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Solicita cerrar la ventana activa.</li><li>Alterna mostrar y ocultar escritorio sin cerrar las aplicaciones.</li><li>Bloquea el acceso a la sesión.</li><li>Abre opciones de proyección.</li></ol><p>¡Foco Examen!: Mostrar escritorio no es cerrar ni guardar documentos.</p><a href="https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T14-WIN-004" data-key="3"><legend>4. Anclas una aplicación instalada a la barra de tareas. ¿Qué efecto directo tiene?</legend>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-004" value="0"> A. Crea otra copia de todos sus archivos</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-004" value="1"> B. La convierte automáticamente en predeterminada para todos los tipos</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-004" value="2"> C. Hace que siempre se ejecute al iniciar Windows</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-004" value="3"> D. Añade un acceso a la aplicación desde la barra; no configura su arranque automático</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>No clona sus datos.</li><li>Asociaciones predeterminadas son otra configuración.</li><li>Las aplicaciones de inicio se gestionan aparte.</li><li>Anclar da acceso rápido y no configura inicio automático.</li></ol><p>¡Foco Examen!: Acceso rápido frente a arranque automático.</p><a href="https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-taskbar-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T14-WIN-005" data-key="0"><legend>5. Quieres cambiar rápidamente el volumen y luego consultar avisos recibidos. ¿Qué combinación de paneles corresponde a Windows 11?</legend>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-005" value="0"> A. Win + A para configuración rápida; Win + N para notificaciones y calendario</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-005" value="1"> B. Alt + F4 para ambos controles</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-005" value="2"> C. Win + N para volumen; Win + A exclusivamente para avisos</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-005" value="3"> D. Win + D para volumen y Win + L para avisos</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Abren áreas diferentes de la barra del sistema.</li><li>Cierra ventana activa.</li><li>Invierte las funciones.</li><li>Mostrar escritorio y bloqueo no hacen eso.</li></ol><p>¡Foco Examen!: Ajustes rápidos y centro de notificaciones son distintos.</p><a href="https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-explore-and-navigate-the-windows-desktop">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T14-WIN-006" data-key="2"><legend>6. Activaste No molestar durante una reunión. ¿Qué consecuencia es razonable según Windows?</legend>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-006" value="0"> A. Desinstala las aplicaciones que generan avisos</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-006" value="1"> B. Desactiva con seguridad todos los correos entrantes en el servidor</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-006" value="2"> C. Reduce las interrupciones de avisos según configuración; pueden seguir disponibles en el centro de notificaciones</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-006" value="3"> D. Elimina obligatoriamente todos los avisos previos</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>No modifica aplicaciones instaladas.</li><li>No es configuración del servidor de correo.</li><li>No molestar controla presentación y prioridades.</li><li>No obliga a borrar historial de avisos.</li></ol><p>¡Foco Examen!: Menos avisos emergentes no equivale a detener servicios.</p><a href="https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T14-WIN-007" data-key="3"><legend>7. Quieren que el texto del sistema se vea mayor sin cambiar la resolución ni aumentar en la misma medida imágenes y aplicaciones. ¿Qué ajuste elegirías primero?</legend>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-007" value="0"> A. Aplicaciones → Aplicaciones predeterminadas</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-007" value="1"> B. Personalización → Fondo de escritorio</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-007" value="2"> C. Sistema → Pantalla → Resolución inferior</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-007" value="3"> D. Accesibilidad → Tamaño del texto</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Cambia asociaciones, no tamaño.</li><li>Cambia fondo, no texto.</li><li>Cambiar resolución altera píxeles y puede reducir nitidez.</li><li>El control específico amplía texto compatible.</li></ol><p>¡Foco Examen!: Tamaño de texto frente a escala y resolución.</p><a href="https://support.microsoft.com/en-us/windows/experience/change-the-size-of-text-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T14-WIN-008" data-key="1"><legend>8. Conectas un segundo monitor y necesitas tener en uno un informe y en otro una aplicación de registro. ¿Qué modo de Win + P corresponde?</legend>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-008" value="0"> A. Solo segunda pantalla</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-008" value="1"> B. Extender</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-008" value="2"> C. Duplicar</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-008" value="3"> D. Solo pantalla de PC</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Usa la segunda pantalla en vez de ambas.</li><li>Extender amplía el espacio de trabajo a ambas pantallas.</li><li>Duplicar reproduce la misma imagen.</li><li>Usa una sola pantalla.</li></ol><p>¡Foco Examen!: Duplicar es mismo contenido; extender añade espacio.</p><a href="https://support.microsoft.com/en-us/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T14-WIN-009" data-key="2"><legend>9. Hay distribuciones de teclado española e inglesa instaladas; el símbolo que escribe una tecla cambió. ¿Cómo eliges la distribución correcta sin cambiar el idioma de la interfaz?</legend>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-009" value="0"> A. Cambiar toda la resolución del monitor</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-009" value="1"> B. Desinstalar el navegador</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-009" value="2"> C. Win + Espacio y seleccionar la distribución instalada</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-009" value="3"> D. Cerrar cada documento y modificar su extensión</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>La resolución no controla distribución.</li><li>El navegador no determina el teclado del sistema.</li><li>El atajo alterna entre opciones de entrada instaladas.</li><li>La extensión no configura entrada.</li></ol><p>¡Foco Examen!: Distribución de entrada no es idioma de visualización.</p><a href="https://support.microsoft.com/en-us/windows/hardware/input-devices/manage-the-language-and-keyboard-input-layout-settings-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T14-WIN-010" data-key="1"><legend>10. Quieres que al abrir un archivo .pdf se use habitualmente otro lector instalado. ¿Qué opción corresponde?</legend>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-010" value="0"> A. Aumentar escala de pantalla</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-010" value="1"> B. Configuración → Aplicaciones → Aplicaciones predeterminadas, elegir asociación .pdf</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-010" value="2"> C. Borrar todos los demás lectores obligatoriamente</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-010" value="3"> D. Cambiar .pdf por .docx en el nombre del archivo</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Escala no determina aplicación.</li><li>Las asociaciones seleccionan aplicación según tipo de archivo.</li><li>Puede haber varios lectores instalados.</li><li>Renombrar no convierte formato.</li></ol><p>¡Foco Examen!: Programa asociado no es formato de archivo.</p><a href="https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T14-WIN-011" data-key="3"><legend>11. Debes ausentarte de un puesto unos minutos y quieres proteger el acceso sin finalizar la sesión de trabajo. ¿Qué atajo está diseñado para ello?</legend>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-011" value="0"> A. Win + N</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-011" value="1"> B. Win + D</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-011" value="2"> C. Alt + F4</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-011" value="3"> D. Win + L</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Muestra avisos y calendario.</li><li>Mostrar escritorio deja la sesión accesible.</li><li>Cierra ventana activa.</li><li>Bloquea el equipo conservando la sesión.</li></ol><p>¡Foco Examen!: Bloqueo no equivale a cerrar sesión.</p><a href="https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T14-WIN-012" data-key="0"><legend>12. En un portátil que admite suspensión e hibernación, ¿qué diferencia general documenta Microsoft?</legend>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-012" value="0"> A. Hibernación utiliza menos energía que suspensión y suele tardar más en reanudar</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-012" value="1"> B. Hibernar siempre elimina todos los documentos guardados</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-012" value="2"> C. Suspensión y cierre de sesión tienen exactamente el mismo efecto</label>
+<label><input type="radio" name="JCCM-AUX-T14-WIN-012" value="3"> D. Todos los equipos ofrecen hibernación sin configuración</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>La hibernación conserva estado con menor consumo, reanudación típicamente más lenta.</li><li>No borra archivos guardados.</li><li>Suspensión conserva la sesión.</li><li>La disponibilidad depende del equipo y su configuración.</li></ol><p>¡Foco Examen!: Menor consumo y disponibilidad condicionada; guardar antes.</p><a href="https://support.microsoft.com/en-us/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc">Fuente de consulta</a></details></fieldset>
+</section><div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" tabindex="-1"></p>
+<h2 id="caso">Supuesto de repaso: 15 minutos</h2><p>En un puesto ficticio de una oficina con Windows 11 y dos pantallas, una aplicación está maximizada, el usuario quiere adaptar texto, asociar documentos PDF a un lector disponible y reducir interrupciones durante una reunión. Resuelve cuatro actuaciones sin cambiar el equipo real.</p>
+<ol><li>Devuelve la ventana al tamaño anterior y consulta el escritorio sin cerrar la aplicación. ¿Qué diferencia hay entre restaurar y minimizar?</li><li>Configura conceptualmente las pantallas para ver contenidos distintos y aumenta solo el tamaño de texto, sin bajar resolución.</li><li>Identifica dónde elegir otro lector PDF predeterminado y cómo corregir una distribución de teclado incorrecta ya instalada.</li><li>Consulta avisos, reduce interrupciones y protege el acceso cuando te ausentes sin cerrar sesión.</li></ol><p>Cuatro decisiones, un punto por respuesta razonada. No es puntuación oficial.</p>
+<details><summary>1. Ventanas</summary><p>Restaurar con control de título (o Win+Mayús+↓ si está maximizada); minimizar la oculta. Win+D alterna escritorio. No cerrar con Alt+F4. Punto si distingues tres acciones.</p></details>
+<details><summary>2. Pantalla</summary><p>Win+P → Extender; Configuración → Accesibilidad → Tamaño del texto. No confundir escala con resolución. Punto si distingues proyección y accesibilidad.</p></details>
+<details><summary>3. Aplicaciones y entrada</summary><p>Configuración → Aplicaciones → Aplicaciones predeterminadas, tipo .pdf; Win+Espacio para distribución instalada. No renombrar extensión. Punto si identificas ambos ajustes.</p></details>
+<details><summary>4. Protección y avisos</summary><p>Win+N centro de notificaciones; No molestar según configuración para reducir avisos emergentes; Win+L bloquear conservando sesión. Punto si distingues avisos y bloqueo.</p></details>
+</main><script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>
