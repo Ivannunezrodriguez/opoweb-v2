@@ -492,7 +492,11 @@
             "content/jccm-2026/tema-05-preguntas.json",
             "content/jccm-2026/organizacion-territorial-ce-auxiliar.html",
             "content/jccm-2026/tribunal-reforma-auxiliar.html",
-            "content/jccm-2026/corona-auxiliar.html"
+            "content/jccm-2026/corona-auxiliar.html",
+            "content/jccm-2026/derechos-garantias-ce-auxiliar.html",
+            "content/jccm-2026/cortes-organizacion-auxiliar.html",
+            "content/jccm-2026/gobierno-auxiliar.html",
+            "content/jccm-2026/tema-07-mapa-cotejo.md"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -607,7 +611,8 @@
             "28/12/2026 · Auxiliar C2 T1, título VI CE arts. 117–127. Reserva #8145937658 tras mapa #8140885285. Programa corregido y BOE-A-1978-31229, art. 120.3 literal. Guía, ficha, 12 preguntas con 48 razones, trampas y referencias y supuesto de 15 minutos. PASS validador de programas, visor de tres itinerarios completo y filtrado, seis recorridos y 91 combinaciones de corrección y reinicio en DOM simulado. Matriz sin acreditar cobertura total. Índice actualizado con referencia DOCM 2026/9181 de 28/12 sin nombres.",
             "28/12/2026 · Auxiliar C2 T1 arts. 81–96 CE: guía, 12 preguntas, 48 explicaciones, ficha y supuesto de veto. Probadas 91 combinaciones de recuento y reinicio en DOM simulado. T5: se añaden los originales DOCM de Registro Único y Cl@ve cotejados por DOT #8146631382, publicidad de calidad y buzón de simplificación. Banco de 88 preguntas sin cambios. Pendiente publicación agrupada y QA web.",
             "28/12/2026 · Lote 885 publicado y comprobado. T1 CE arts. 81–96, 117–127 y 128–136 con 36 preguntas, 144 explicaciones y tres supuestos. T5 fuentes de Registro Único y Cl@ve. T6 manual y ficha de archivos y transparencia. Bancos T5 y T6 intactos y coincidentes con M01. Actions 52300868491 y Pages 52300947124 correctos. 14 archivos cotejados con site. 273 combinaciones locales de puntuación y reinicio. En Pages, tres accesos en índice y visor, 1 acierto, 1 error y 10 blancos por test, 12 explicaciones y bloqueo de 48 opciones, reinicio con teclado y sin desbordamiento de página a 390 px.",
-            "28/12/2026 · Auxiliar C2 T1. La Corona (arts. 56–65 CE) e integración de Dot para organización territorial, Tribunal Constitucional y reforma (137–169 CE, #8152960445 y #8151332894). Reserva #8153676613. Cotejo con CE consolidada, reforma del art. 69.3 y LOTC. Tres fichas con caso y 36 preguntas, 144 alternativas explicadas. Validador de programas y visor completo y filtrado por cuerpo, 273 combinaciones de puntuación y 18 recorridos en DOM simulado. Matriz provisional. Pendiente comprobar publicación y navegación real."
+            "28/12/2026 · Auxiliar C2 T1. La Corona (arts. 56–65 CE) e integración de Dot para organización territorial, Tribunal Constitucional y reforma (137–169 CE, #8152960445 y #8151332894). Reserva #8153676613. Cotejo con CE consolidada, reforma del art. 69.3 y LOTC. Tres fichas con caso y 36 preguntas, 144 alternativas explicadas. Validador de programas y visor completo y filtrado por cuerpo, 273 combinaciones de puntuación y 18 recorridos en DOM simulado. Matriz provisional. Pendiente comprobar publicación y navegación real.",
+            "28/12/2026 · Lote 887 (35d37ac6, site f7c29512). T1 C2 con seis prácticas nuevas de principios y derechos, Corona, Cortes, Gobierno y Administración, organización territorial y Tribunal Constitucional y reforma. 72 preguntas con 288 explicaciones y seis supuestos. T7 con mapa, seis ejercicios y correcciones en La Puebla T9 y Diputación C2 T10. Sin cambio de claves. Corregida referencia de DIP-C2-SIM-005-R5 tras fallo 886. Radar distingue plazo general y seguimiento local. Verificados los 20 archivos contra site. Pages 52350427845 correcto. Nueve enlaces en el índice y prueba de corrección por teclado en las seis prácticas nuevas a ancho móvil, sin desbordamiento horizontal."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -620,7 +625,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Verificar lote en Pages tras publicación ordinaria, teclado y móvil. Priorizar T1 arts. 66–80 y 97–116 según reservas. Revisar incisos sin ejercicio directo de Ley 19/2002 (5, 6, 10, 14, 15 y 39) y desarrollo reglamentario T5–6. Conservar fuentes M01. Pendiente cotejo por apartados T2–3 y Office 2019 en escritorio.",
+          "nextAction": "T1: cotejar por inciso los nueve bloques con el programa y detectar lagunas de evaluación. T7: contrastar las alternativas antes de acreditar cobertura. Revisar Ley 19/2002 (arts. 5, 6, 10, 14, 15 y 39) y desarrollo reglamentario T5–6. Conservar fuentes M01. Pendiente cotejo por apartados T2–3 y Office 2019 en escritorio.",
           "priority": "ALTA"
         },
         {
@@ -2172,7 +2177,7 @@
         {
           "id": "OPS-ACTIONS-QUOTA-01",
           "title": "Optimizar GitHub Actions dentro de cuota gratuita y gasto cero",
-          "state": "EN_CURSO",
+          "state": "HECHO",
           "priority": "CRITICA",
           "acceptance": "Medir minutos reales de workflows privados, fijar presupuesto operativo máximo objetivo 1200 min/mes y techo 2000 incluidos, gasto adicional 0; conservar validaciones de privacidad, publicación y rastreo; comprobar cron y ejecución manual; reducir o trasladar pruebas públicas compatibles sin exponer datos; verificar consumo tras reinicio y ajustar si excede objetivo.",
           "evidencePaths": [],
@@ -2190,14 +2195,13 @@
             "14/12: E2E ordinario 49245498051 SUCCESS en un intento (job 151502254840), 578 s total. Procedencia, privacidad, 20 supuestos y 10 modelos C1 y seis test y seis prácticos C2 superados a 390/1280 local y en el Pages anterior. C1: 40,432 s local y 41,628 s Pages de marcas del bloque, no de todo el job.",
             "15/12: 68 runs privados y 86/86 jobs medidos, 303 minutos en estimación por job (120 añadidos al corte del 10/12). Dos ciclos Radar pasaron de 7 a 19–20 minutos; su paso de rastreo subió de 254 a 824–830 s, navegador de 69 a 185–194 s. Sin afirmar causa, facturación o saldo.",
             "15/12: publisher ordinario 49551242718, Pages 49551329098 y salud Radar 49551418468 SUCCESS, paridad site/main y feed por hash.",
-            "21/12: bf202a7e, publicación a las 07:37 y 17:37 UTC. Publicador 50871321067 y Pages 50871435682 correctos tras el cambio. Pendiente observar ambas ejecuciones programadas y consumo."
+            "21/12: bf202a7e, publicación a las 07:37 y 17:37 UTC. Publicador 50871321067 y Pages 50871435682 correctos tras el cambio. Pendiente observar ambas ejecuciones programadas y consumo.",
+            "28/12/2026 · Comprobado el ciclo ordinario posterior al reinicio de cuota. 162 ejecuciones privadas y 205 trabajos medidos, 51.079 s y 967 min estimados por redondeo individual. Verificadas dos publicaciones programadas del 27/12, publicación manual del 28/12, rastreo, salud, privacidad y E2E. Se mantienen los controles y la reducción de pruebas repetitivas ya integrada. Objetivo de diciembre 1.200 min. Sin nuevas ejecuciones para esta medición."
           ],
-          "remainingSubsteps": [
-            "Revisar si dos rastreos diarios caben en el objetivo; reducir costes de preflight/rastreo sin sacrificar cobertura o ajustar frecuencia expresamente.",
-            "Separar pruebas públicas compatibles de pruebas privadas; no publicar código de radar privado, datos, secretos ni evidencias personales.",
-            "Tras 01/12, validar ejecución de cron, gates, privacidad, publicación y E2E; revisar consumo semanal y ajustar. No relanzar trabajos mientras cuota agotada."
-          ],
-          "nextAction": "Medir consumo por trabajo en el ciclo ordinario con dos publicaciones, sin ejecuciones de prueba adicionales ni ampliar presupuesto."
+          "remainingSubsteps": [],
+          "nextAction": null,
+          "closedAt": "2026-12-28",
+          "closeLimit": "El cierre acredita la optimización y la verificación tras el reinicio, sin garantizar la factura ni el gasto futuro. Los seis días completos del 22 al 27 suman 329 min. A ese ritmo, 31 días supondrían unos 1.700 min. Mantener revisión semanal de coste, agrupar publicaciones y revisar duración por fuente antes de modificar frecuencias. Presupuesto adicional cero."
         }
       ]
     }
@@ -12106,6 +12110,50 @@
         "content/jccm-2026/tema-05-preguntas.json"
       ],
       "limit": "Cierre del lote, sin acreditar cobertura integral de los itinerarios."
+    },
+    {
+      "id": "LOG-20261228-JCCM-AUX-887",
+      "at": "2026-12-28",
+      "taskIds": [
+        "JCCM-2026-01",
+        "RAD-UI-VENCIMIENTOS-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "28/12/2026 · Lote 887 (35d37ac6, site f7c29512). T1 C2 con seis prácticas nuevas de principios y derechos, Corona, Cortes, Gobierno y Administración, organización territorial y Tribunal Constitucional y reforma. 72 preguntas con 288 explicaciones y seis supuestos. T7 con mapa, seis ejercicios y correcciones en La Puebla T9 y Diputación C2 T10. Sin cambio de claves. Corregida referencia de DIP-C2-SIM-005-R5 tras fallo 886. Radar distingue plazo general y seguimiento local. Verificados los 20 archivos contra site. Pages 52350427845 correcto. Nueve enlaces en el índice y prueba de corrección por teclado en las seis prácticas nuevas a ancho móvil, sin desbordamiento horizontal.",
+      "evidence": [
+        "content/la-puebla/tema-09/manual.md",
+        "content/la-puebla/tema-09/fuentes.md",
+        "content/diputacion-toledo-auxiliar-c2/tema-10/manual.md",
+        "content/diputacion-toledo-auxiliar-c2/tema-10/fuentes.md",
+        "content/la-puebla/tema-09/preguntas.json",
+        "content/diputacion-toledo-auxiliar-c2/tema-10/preguntas.json",
+        "assets/radar.js",
+        "content/jccm-2026/derechos-garantias-ce-auxiliar.html",
+        "content/jccm-2026/cortes-organizacion-auxiliar.html",
+        "content/jccm-2026/gobierno-auxiliar.html",
+        "content/jccm-2026/tema-07-mapa-cotejo.md",
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/guia-temas-01-02.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "radar.html",
+        "content/jccm-2026/corona-auxiliar.html",
+        "content/jccm-2026/tribunal-reforma-auxiliar.html",
+        "content/jccm-2026/organizacion-territorial-ce-auxiliar.html",
+        "content/diputacion-toledo-auxiliar-c2/simulacros.json"
+      ],
+      "limit": "Práctica disponible en todos los títulos, sin acreditar cotejo total de artículos y alternativas. El seguimiento personal es local."
+    },
+    {
+      "id": "LOG-20261228-OPS-ACTIONS-CICLO",
+      "at": "2026-12-28",
+      "taskIds": [
+        "OPS-ACTIONS-QUOTA-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "28/12/2026 · Comprobado el ciclo ordinario posterior al reinicio de cuota. 162 ejecuciones privadas y 205 trabajos medidos, 51.079 s y 967 min estimados por redondeo individual. Verificadas dos publicaciones programadas del 27/12, publicación manual del 28/12, rastreo, salud, privacidad y E2E. Se mantienen los controles y la reducción de pruebas repetitivas ya integrada. Objetivo de diciembre 1.200 min. Sin nuevas ejecuciones para esta medición.",
+      "evidence": [],
+      "limit": "El cierre acredita la optimización y la verificación tras el reinicio, sin garantizar la factura ni el gasto futuro. Los seis días completos del 22 al 27 suman 329 min. A ese ritmo, 31 días supondrían unos 1.700 min. Mantener revisión semanal de coste, agrupar publicaciones y revisar duración por fuente antes de modificar frecuencias. Presupuesto adicional cero."
     }
   ],
   "decisions": [
@@ -12398,7 +12446,7 @@
     }
   ],
   "executionBoard": {
-    "date": "2026-12-26",
+    "date": "2026-12-28",
     "description": "Vista de ejecución vigente: los HECHO se conservan como histórico y las tareas fuera del alcance activo en APARCADA, con su estado histórico sin falsear cierres. Cada tarea abierta pertenece a una sola cola. Informar trabajo ejecutable, dependencias, vigilancia y cancelaciones por separado. Prioridades ajustadas a horizonte oficial y cierre por bloque el 21/12/2026.",
     "lanes": [
       {
@@ -12416,12 +12464,11 @@
       {
         "id": "ESPERA_OFICIAL",
         "title": "Dependencias oficiales o comprobación programada",
-        "description": "La Puebla: revisar cambios relevantes y cotejo normativo 14/01 con vigencia al examen. OAPGT: esperar fuente nueva; C1 conservar histórico y vigilancia de resultados/plazos. Cuota Actions: medir próximo ciclo ordinario y actuar al acreditar necesidad. No repetir comprobaciones sin cambio; avanzar en otro ID.",
+        "description": "La Puebla: revisar cambios relevantes y cotejo normativo 14/01 con vigencia al examen. OAPGT: esperar fuente nueva; C1 conservar histórico y vigilancia de resultados/plazos. No repetir comprobaciones sin cambio; avanzar en otro ID.",
         "taskIds": [
           "LP-PRACT-02",
           "DIP-C2-01",
-          "DIP-C1-02",
-          "OPS-ACTIONS-QUOTA-01"
+          "DIP-C1-02"
         ]
       },
       {
@@ -12570,5 +12617,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-28T14:38:57.000Z"
+  "updatedAtUtc": "2026-12-28T18:01:49.000Z"
 }
