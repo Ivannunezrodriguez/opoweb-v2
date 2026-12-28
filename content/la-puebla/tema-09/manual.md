@@ -56,7 +56,7 @@ La trazabilidad individual de los artículos 1–97 y 53 bis está en `articulos
 
 **Obligación legal y poderes públicos.** Para un Ayuntamiento, muchos tratamientos se basan en obligación legal o misión de interés público: padrón, tributos, personal, contratación, subvenciones y procedimientos. No debe pedirse consentimiento cuando la base correcta es una competencia legal.
 
-**Categorías especiales.** Ideología, afiliación sindical, religión, creencias, origen racial o étnico, salud, biometría, genética y vida u orientación sexual tienen protección reforzada. El consentimiento no legitima por sí solo listas cuya finalidad principal sea identificar determinadas categorías ideológicas o similares.
+**Categorías especiales.** Ideología, afiliación sindical, religión, creencias, origen racial o étnico, salud, datos biométricos dirigidos a identificar de manera unívoca a una persona física, genética y vida u orientación sexual tienen protección reforzada. El consentimiento no legitima por sí solo listas cuya finalidad principal sea identificar determinadas categorías ideológicas o similares.
 
 **Datos penales.** Solo se tratan con cobertura normativa y por sujetos legalmente habilitados.
 
@@ -73,7 +73,7 @@ Puede ofrecerse una primera capa con:
 - posibilidad de ejercer derechos;
 - elaboración de perfiles, cuando proceda.
 
-Debe facilitarse acceso sencillo a la información completa. Si los datos no se obtuvieron del interesado, se añaden categorías y procedencia.
+Debe facilitarse acceso sencillo a la información completa. Si los datos no se obtuvieron del interesado, se añaden categorías y procedencia. En ese caso, el art. 14.3 RGPD exige informar en plazo razonable y como máximo un mes desde obtención; si se usan para comunicar con el interesado, a más tardar en la primera comunicación, y si se prevé comunicarlos a otro destinatario, a más tardar en la primera comunicación de datos. Se aplican las excepciones del art. 14.5.
 
 ## 6. Artículos 12–18 · derechos
 
@@ -83,10 +83,11 @@ El ejercicio es gratuito, salvo solicitudes manifiestamente infundadas o excesiv
 - **Rectificación:** corregir datos inexactos.
 - **Supresión:** eliminar cuando concurre causa legal; no es un derecho absoluto.
 - **Limitación:** conservar los datos, pero restringir su uso.
-- **Portabilidad:** recibir o transmitir datos cuando el tratamiento automatizado se base en consentimiento o contrato. No suele operar frente al ejercicio de potestades públicas.
-- **Oposición:** detener tratamientos basados en interés público o interés legítimo cuando prevalezca la situación particular; en marketing directo es especialmente intensa.
+- **Portabilidad:** recibir los datos facilitados por el interesado en formato estructurado, de uso común y lectura mecánica, y transmitirlos, cuando el tratamiento automatizado se base en consentimiento o contrato. No se aplica al tratamiento necesario para una misión de interés público o el ejercicio de poderes públicos conferidos al responsable (RGPD 20.3).
+- **Oposición (RGPD 21):** en tratamientos basados en el art. 6.1.e/f, cabe oponerse por motivos de la situación particular; el responsable cesa, salvo que acredite motivos legítimos imperiosos prevalentes o necesidad para formular, ejercer o defender reclamaciones. Para mercadotecnia directa, la oposición obliga a cesar ese fin, incluida la elaboración de perfiles vinculada.
+- **Decisiones individuales automatizadas (RGPD 22):** derecho a no quedar sujeto a una decisión únicamente automatizada con efectos jurídicos o afectación significativa similar. Excepciones: necesidad contractual, autorización legal con salvaguardas o consentimiento explícito; en casos contractual y consentimiento, como mínimo intervención humana, expresión del punto de vista e impugnación.
 
-Plazo general RGPD: **un mes**, ampliable otros dos por complejidad o número de solicitudes, informando dentro del primer mes.
+Plazo general RGPD: **un mes desde recepción**, ampliable otros dos por complejidad o número de solicitudes, informando dentro del primer mes y motivando la prórroga. Si no se da curso a la solicitud, dentro del mismo mes se indican razones y posibilidad de reclamación ante autoridad de control y acciones judiciales (art. 12.4). El responsable soporta la carga de demostrar que una solicitud es manifiestamente infundada o excesiva (12.5).
 
 ---
 
@@ -221,7 +222,7 @@ Ejemplos graves:
 - no designar DPD cuando es obligatorio;
 - incumplir notificación de brechas.
 
-En Administraciones públicas, la regla del artículo 77 no es la multa ordinaria: la autoridad declara la infracción, ordena medidas correctoras, puede proponer actuaciones disciplinarias y publica la resolución.
+En las entidades del [artículo 77.1 LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a7-9), la autoridad declara la infracción y establece, en su caso, medidas para cesar la conducta o corregir sus efectos, con excepción de la multa del art. 58.2.i RGPD (77.2). Si existen indicios suficientes, **propondrá** la iniciación de actuaciones disciplinarias (77.3). El art. 77.6 exige a la AEPD publicar separadamente sus resoluciones; las autoridades autonómicas se rigen a ese efecto por su normativa específica.
 
 **Trampa:** ausencia de multa ordinaria no significa ausencia de responsabilidad.
 
@@ -385,7 +386,7 @@ Auditados los **ocho bloques**, la **LOPDGDD arts. 1–97 y 53 bis**, las reglas
 
 ## Control focal preexamen T9 — **07/11/2026**
 
-[**Repaso comparado T9–T12: 8 microcasos resueltos**](../REPASO_FOCAL_T09_T12_20261107.md), dos dedicados a **LOPDGDD y RGPD**. El [**art. 22.3 LOPDGDD**](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a22) exige supresión de imágenes ordinarias en **máximo un mes desde captación**; si se conservan como prueba de actos contra integridad de personas, bienes o instalaciones, se ponen a disposición de la **autoridad competente en 72 horas desde el conocimiento de la grabación**. Por separado, el [**RGPD 33.1**](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) regula la notificación de **brechas** en **72 horas desde conocimiento**, si es posible y salvo riesgo improbable. **RGPD 12.3**: derechos en **1 mes** con posible ampliación **otros 2**; **LOPDGDD 34.3**: comunicar designación/cese de **DPD** en **10 días**.
+[**Repaso comparado T9–T12: 8 microcasos resueltos**](../REPASO_FOCAL_T09_T12_20261107.md), dos dedicados a **LOPDGDD y RGPD**. El [**art. 22.3 LOPDGDD**](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a2-4) exige supresión de imágenes ordinarias en **máximo un mes desde captación**; si se conservan como prueba de actos contra integridad de personas, bienes o instalaciones, se ponen a disposición de la **autoridad competente en 72 horas desde el conocimiento de la grabación**. Por separado, el [**RGPD 33.1**](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) regula la notificación de **brechas** en **72 horas desde conocimiento**, si es posible y salvo riesgo improbable. **RGPD 12.3**: derechos en **1 mes** con posible ampliación **otros 2**; **LOPDGDD 34.3**: comunicar designación/cese de **DPD** en **10 días**.
 
 En este control se han **precisado las 12 referencias oficiales del banco**, sin cambiar preguntas ni claves históricas **APROBADO_USUARIO**. El control de referencias no acredita prueba E2E, WCAG/PWA ni auditoría jurídica integral nueva.
 
