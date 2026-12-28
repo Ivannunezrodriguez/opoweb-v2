@@ -480,7 +480,12 @@
             "content/jccm-2026/windows11-explorador-auxiliar.html",
             "content/jccm-2026/word2019-edicion-auxiliar.html",
             "content/jccm-2026/excel2019-calculo-auxiliar.html",
-            "content/jccm-2026/excel2019-analisis-auxiliar.html"
+            "content/jccm-2026/excel2019-analisis-auxiliar.html",
+            "content/diputacion-toledo/tema-07/ficha-rapida.json",
+            "content/jccm-2026/poder-judicial-auxiliar.html",
+            "content/jccm-2026/tema-05-manual.md",
+            "content/jccm-2026/tema-05-ficha.md",
+            "content/jccm-2026/leyes-tratados-auxiliar.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -590,21 +595,23 @@
             "27/12/2026 · Auxiliar C2 T7, T17, T18 y T21. Reserva #8122684896. Originales de Dot #8118809802 con ajuste #8118821737, #8122162627, #8119844338 y #8120896968 cotejados con programa corregido 09/12, BOE, AEPD y Microsoft. Precisado art. 77.3 LOPDGDD y fuente Mayús+F9. Cuatro fichas, 48 preguntas con 192 razones y cuatro supuestos. PASS claves y correspondencia tras permuta T7, anclas, visor 24/36/37 y filtros, cálculos, 364 combinaciones en DOM simulado. Visor 97 epígrafes sin acreditar cobertura. QA publicada de los tres M01 por Dot #8117569335, sin cambios en sus fuentes.",
             "27/12/2026 · Auxiliar C2 T11 y T13 ampliados con 24 preguntas, 96 explicaciones y dos supuestos. Etiquetas accesibles diferenciadas para los dos avisos de T8. Índice y visor conservan los casos anteriores. DOT confirmó entrega y reinicio de los tres M01 en Pages y comprobó T7/8/17/18/21 (#8123444830).",
             "27/12/2026 · Auxiliar C2 T9 subvenciones, T22 Edge y Chrome, T23 Outlook clásico y T24 OneDrive y Teams. Cuatro prácticas de 12 preguntas con explicación por opción y supuesto. Visor y matriz distinguen prácticas relacionadas de manuales y cobertura acreditada. Se conservan los casos comunes y los modelos M01.",
-            "28/12/2026 · Auxiliar C2 T10, T12, T14–16, T19–20. Igualdad compartida con ambos C1 T8. Reserva #8140442616, siete originales Dot de #8132777037 a #8139692869 con huellas verificadas. Programa corregido, BOE y Microsoft. 84 preguntas con 336 razones y siete supuestos de 15 minutos. PASS validador de programas, matrices sin cambio de cobertura, enlaces y filtros de tres itinerarios, cálculos Excel y 637 combinaciones en DOM simulado. No acredita ejecución de Office 2019 ni publicación."
+            "28/12/2026 · Auxiliar C2 T10, T12, T14–16, T19–20. Igualdad compartida con ambos C1 T8. Reserva #8140442616, siete originales Dot de #8132777037 a #8139692869 con huellas verificadas. Programa corregido, BOE y Microsoft. 84 preguntas con 336 razones y siete supuestos de 15 minutos. PASS validador de programas, matrices sin cambio de cobertura, enlaces y filtros de tres itinerarios, cálculos Excel y 637 combinaciones en DOM simulado. No acredita ejecución de Office 2019 ni publicación.",
+            "28/12/2026 · Cierre del lote de siete prácticas T10, T12, T14–16 y T19–20 y de las correcciones T2–4. Actions 52265959566 y Pages 52266034280 correctos, 18/18 archivos coincidentes en site. En Brave, siete enlaces desde índice y visor, 7/7 pruebas de entrega y reinicio por teclado con 12 explicaciones y 48 opciones bloqueadas por ficha. Ancho de 390 px sin desbordamiento de página. Guía T2 enlaza al manual de actos de Diputación C1 T7 y muestra la ficha corregida del art. 43.2. T3 y T4, manuales y fichas publicados sin cambiar bancos. T4 conserva los enlaces de los 19 artículos del título III.",
+            "28/12/2026 · Auxiliar C2 T1, título VI CE arts. 117–127. Reserva #8145937658 tras mapa #8140885285. Programa corregido y BOE-A-1978-31229, art. 120.3 literal. Guía, ficha, 12 preguntas con 48 razones, trampas y referencias y supuesto de 15 minutos. PASS validador de programas, visor de tres itinerarios completo y filtrado, seis recorridos y 91 combinaciones de corrección y reinicio en DOM simulado. Matriz sin acreditar cobertura total. Índice actualizado con referencia DOCM 2026/9181 de 28/12 sin nombres.",
+            "28/12/2026 · Auxiliar C2 T1 arts. 81–96 CE: guía, 12 preguntas, 48 explicaciones, ficha y supuesto de veto. Probadas 91 combinaciones de recuento y reinicio en DOM simulado. T5: se añaden los originales DOCM de Registro Único y Cl@ve cotejados por DOT #8146631382, publicidad de calidad y buzón de simplificación. Banco de 88 preguntas sin cambios. Pendiente publicación agrupada y QA web."
           ],
           "remainingSubsteps": [
-            "T03: comprobar los textos nuevos tras publicación y terminar el cotejo exhaustivo de los apartados del programa (79 preguntas existentes, no 60). No repetir la prueba funcional si la lógica no cambia.",
-            "Verificar solo que se publican los avisos actualizados y enlaces oficiales del T04. No repetir el E2E del mismo banco y lógica sin cambios.",
+            "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
             "C2 JCCM: T01 Constitución y T02 Ley 39/2015, reutilizar contenido verificado por inciso, crear manual, ficha y banco propio o referencia trazable.",
             "C2 JCCM: T05–T12 en orden del programa oficial de referencia; completar cada tema antes de iniciar el siguiente.",
             "C2 JCCM: T13–T24 ofimática según programa literal y versiones exigidas; verificar atajos y funciones.",
-            "C2 JCCM: simulacros trazables, repaso inteligente, publicación y E2E; ajustar formato al publicarse convocatoria definitiva.",
+            "C2 JCCM: revisar repaso inteligente y mantener los simulacros M01 verificados si cambian las fuentes o el formato.",
             "SESCAM: localizar programa oficial aplicable; conservar histórico 2023/24 claramente diferenciado, no asignar porcentaje sin denominador; reutilizar núcleo común como entrenamiento no oficial; completar temas y simulacros cuando acreditado.",
             "Informática C1: mapear 10 temas comunes y 27 específicos; completar manual/ficha/banco por tema y pruebas, después simulacros y E2E.",
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Comprobar el lote en Pages desde índice y visor con teclado y móvil. Contrastar Office 2019 en escritorio, especialmente T20 P1–4. Cotejar incisos de Auxiliar T1–6 según reservas de #53. Preservar M01. La Puebla prioritaria ante acto o defecto. Casarrubios histórico.",
+          "nextAction": "Comprobar tras publicación ordinaria las prácticas T1 de leyes y Poder Judicial en Pages desde índice y visor, teclado y móvil, así como los enlaces de T5. Revisar arts. 56–80 y 97–116 sin duplicar bancos. DOT sigue T6. Pendientes T2–3 por apartados, vigencia de desarrollo T5 y Office 2019 en escritorio.",
           "priority": "ALTA"
         },
         {
@@ -12015,6 +12022,55 @@
         "content/jccm-2026/colaboracion-auxiliar.html"
       ],
       "limit": "Sin homologar ni acreditar cobertura íntegra."
+    },
+    {
+      "id": "LOG-20261228-JCCM-CIERRE-884",
+      "at": "2026-12-28",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "28/12/2026 · Cierre del lote de siete prácticas T10, T12, T14–16 y T19–20 y de las correcciones T2–4. Actions 52265959566 y Pages 52266034280 correctos, 18/18 archivos coincidentes en site. En Brave, siete enlaces desde índice y visor, 7/7 pruebas de entrega y reinicio por teclado con 12 explicaciones y 48 opciones bloqueadas por ficha. Ancho de 390 px sin desbordamiento de página. Guía T2 enlaza al manual de actos de Diputación C1 T7 y muestra la ficha corregida del art. 43.2. T3 y T4, manuales y fichas publicados sin cambiar bancos. T4 conserva los enlaces de los 19 artículos del título III.",
+      "evidence": [
+        "content/jccm-2026/excel2019-analisis-auxiliar.html",
+        "content/jccm-2026/excel2019-calculo-auxiliar.html",
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/organizacion-local-regional-auxiliar.html",
+        "content/jccm-2026/politicas-igualdad-comun.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/windows11-entorno-auxiliar.html",
+        "content/jccm-2026/windows11-explorador-auxiliar.html",
+        "content/jccm-2026/word2019-edicion-auxiliar.html",
+        "data/matriz-jccm-administrativo-c1-2025-2026.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "data/matriz-jccm-informatica-c1-2025-2026.json",
+        "content/jccm-2026/guia-temas-01-02.html",
+        "content/diputacion-toledo/tema-07/ficha-rapida.json",
+        "content/jccm-2026/tema-03-manual.md",
+        "content/jccm-2026/tema-03-ficha.md",
+        "content/jccm-2026/tema-04-manual.md",
+        "content/jccm-2026/tema-04-ficha.md"
+      ],
+      "limit": "Cierre de publicación y correcciones. No acredita todos los incisos ni pruebas en Office 2019 de escritorio."
+    },
+    {
+      "id": "LOG-20261228-JCCM-AUX-T01-LEYES-T05",
+      "at": "2026-12-28",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "28/12/2026 · Auxiliar C2 T1 arts. 81–96 CE: guía, 12 preguntas, 48 explicaciones, ficha y supuesto de veto. Probadas 91 combinaciones de recuento y reinicio en DOM simulado. T5: se añaden los originales DOCM de Registro Único y Cl@ve cotejados por DOT #8146631382, publicidad de calidad y buzón de simplificación. Banco de 88 preguntas sin cambios. Pendiente publicación agrupada y QA web.",
+      "evidence": [
+        "content/jccm-2026/tema-05-manual.md",
+        "content/jccm-2026/tema-05-ficha.md",
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/leyes-tratados-auxiliar.html",
+        "content/jccm-2026/programas.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "content/jccm-2026/guia-temas-01-02.html"
+      ],
+      "limit": "Sin acreditar cobertura total ni vigencia integral del desarrollo reglamentario."
     }
   ],
   "decisions": [
@@ -12479,5 +12535,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-28T05:39:01.000Z"
+  "updatedAtUtc": "2026-12-28T10:17:59.000Z"
 }
