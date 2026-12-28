@@ -877,14 +877,15 @@
           "title": "Hemeroteca de exámenes reales y pool transversal de preguntas oficiales",
           "state": "EN_CURSO",
           "acceptance": "Primera entrega usable: localizar al menos tres cuestionarios reales de dos organismos distintos, incluyendo reutilización del examen La Puebla existente sin duplicarlo, y al menos una nueva pareja cuestionario/plantilla oficial. Catálogo con organismo, puesto/subgrupo, convocatoria, fecha, ejercicio, URL oficial, versión, procedencia y condiciones de reutilización. Importador normalizado e idempotente para preguntas/opciones, claves definitivas/provisionales/no acreditadas, reservas y anulaciones; conservar texto original, número y versión, tema y referencias al corte normativo. No incorporar preguntas con clave dudosa, anulada o desactualizada al pool activo salvo etiqueta y modo histórico no puntuable; mantener simulacro histórico fiel a la plantilla aplicable. Detectar duplicados exactos y proponer equivalencias semánticas para revisión sin perder procedencia. Integrar filtro por tema/organismo/año y modo solo preguntas oficiales en práctica existente; distinguir preguntas propias y adaptadas. Verificar conteos, deduplicación, corrección, navegación móvil/escritorio y publicación filtrada mediante CI agrupada. No copiar material de terceros sin permiso; enlazar cuando no haya reutilización autorizada.",
-          "nextAction": "Tras publicación ordinaria comprobar en Pages las dos filas Madrid TIC, cuatro enlaces, filtros Madrid/2026/informática, combinación incompatible y reinicio; confirmar que el catálogo privado no se sirve y TIC conserva caché v5. Luego solo exámenes/plantillas oficiales pertinentes para convocatorias activas cercanas, respetando procedencia y permisos; no duplicar bancos ni importar ítems no cotejados.",
+          "nextAction": "Conectar el filtro por tema y el modo de preguntas oficiales con recursos históricos ya autorizados, sin mezclar preguntas propias y sin incorporar elementos sin cotejo. Comprobar navegación y puntuación en móvil y escritorio antes del cierre.",
           "evidencePaths": [
             "data/plan-trabajo.json",
             "content/la-puebla/simulacros.json",
             "practice.html",
             "assets/historical-jccm-c2-2025.js",
             "content/jccm-c2-examen-2025.html",
-            "content/jccm-2026/programas.html"
+            "content/jccm-2026/programas.html",
+            "assets/exam-archive-filters.mjs"
           ],
           "completedSubsteps": [
             "02/12: usuario aporta captura oficial de Toledo con pestañas acceso libre, promoción interna, bolsas y repositorio de exámenes; consulta pública confirma pestaña y UCLM confirma repositorio PTGAS por OEP y escala. Aún no se ha importado ningún cuestionario.",
@@ -903,7 +904,8 @@
             "14/12: Indexadas las tres plantillas definitivas oficiales del proceso histórico de Casarrubios, BOE-A-2025-21489; sin cuadernillos ni importación. Primero anula 22 y usa R1; tercero corrige pregunta 2 del supuesto 2. Se mantiene separado de las bases de diciembre de 2026.",
             "14/12: tres parejas cuadernillo/plantilla definitiva ordinaria de JCCM, OEP 2023–2024. Cotejados seis PDF, fechas, turno y recuentos; se registran solo enlaces, diferencias de formato y sustituciones, sin copiar claves o enunciados. Node pasa y rechaza provisional.",
             "15/12/2026: Examen real Diputación C1 OPE 2026, primer ejercicio: 14 páginas transcritas, 50 ordinarias + 5 reservas, 220 alternativas, numeración original y clasificación temática orientativa. Validación estructural en memoria: 55 IDs únicos, 55 enunciados/opciones no repetidos dentro del examen, cuatro opciones cada uno y 14 páginas representadas. Sin hoja personal, clave oficial, revisión jurídica completa, segundo cotejo literal ni permiso de publicación; se conserva privado y no puntuable.",
-            "25/12/2026 · Integrados los dos registros de solo enlace de Madrid TIC C1 (27/06/2026, 90 y 30 preguntas), con cuatro enlaces a cuadernillos y plantillas definitivas y filtro de organismo/año/puesto. Entrega Dot #8027367687, destino combinado #8055311080: los blobs de practice.html y catálogo coinciden exactamente con los prevalidados. Verificación independiente: 11 registros anteriores idénticos, 13 totales, ambos nuevos SOLO_ENLACE con activePoolAllowed false, catálogo publicationAllowed false, dos filas públicas y cuatro enlaces, sin modificar línea de caché TIC v5. No se copia ni activa ninguna pregunta o clave. Dot verificó previamente el funcionamiento en Chromium local 390/1280 y exportación candidata #8059192416; el lote integrado necesita publicación ordinaria y comprobación en Pages."
+            "25/12/2026 · Integrados los dos registros de solo enlace de Madrid TIC C1 (27/06/2026, 90 y 30 preguntas), con cuatro enlaces a cuadernillos y plantillas definitivas y filtro de organismo/año/puesto. Entrega Dot #8027367687, destino combinado #8055311080: los blobs de practice.html y catálogo coinciden exactamente con los prevalidados. Verificación independiente: 11 registros anteriores idénticos, 13 totales, ambos nuevos SOLO_ENLACE con activePoolAllowed false, catálogo publicationAllowed false, dos filas públicas y cuatro enlaces, sin modificar línea de caché TIC v5. No se copia ni activa ninguna pregunta o clave. Dot verificó previamente el funcionamiento en Chromium local 390/1280 y exportación candidata #8059192416; el lote integrado necesita publicación ordinaria y comprobación en Pages.",
+            "28/12/2026 · Hemeroteca en Pages verificada en Brave. De 10 recursos, Madrid / 2026 / Informática devuelve 2 filas con cuatro enlaces distintos de cuadernillo y plantilla. El cambio a Auxiliar devuelve cero y Quitar filtros restaura 10. En site f9776a6a se conserva TIC v5 y se excluye el catálogo privado. Se han añadido sugerencias por términos equivalentes y similitud de opciones entre ejercicios con procedencia y avisos de negación o plazo. 12 pruebas del importador superadas con casos sintéticos."
           ]
         },
         {
@@ -12154,6 +12156,20 @@
       "summary": "28/12/2026 · Comprobado el ciclo ordinario posterior al reinicio de cuota. 162 ejecuciones privadas y 205 trabajos medidos, 51.079 s y 967 min estimados por redondeo individual. Verificadas dos publicaciones programadas del 27/12, publicación manual del 28/12, rastreo, salud, privacidad y E2E. Se mantienen los controles y la reducción de pruebas repetitivas ya integrada. Objetivo de diciembre 1.200 min. Sin nuevas ejecuciones para esta medición.",
       "evidence": [],
       "limit": "El cierre acredita la optimización y la verificación tras el reinicio, sin garantizar la factura ni el gasto futuro. Los seis días completos del 22 al 27 suman 329 min. A ese ritmo, 31 días supondrían unos 1.700 min. Mantener revisión semanal de coste, agrupar publicaciones y revisar duración por fuente antes de modificar frecuencias. Presupuesto adicional cero."
+    },
+    {
+      "id": "LOG-20261228-HEMEROTECA-REVISION",
+      "at": "2026-12-28",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "28/12/2026 · Hemeroteca en Pages verificada en Brave. De 10 recursos, Madrid / 2026 / Informática devuelve 2 filas con cuatro enlaces distintos de cuadernillo y plantilla. El cambio a Auxiliar devuelve cero y Quitar filtros restaura 10. En site f9776a6a se conserva TIC v5 y se excluye el catálogo privado. Se han añadido sugerencias por términos equivalentes y similitud de opciones entre ejercicios con procedencia y avisos de negación o plazo. 12 pruebas del importador superadas con casos sintéticos.",
+      "evidence": [
+        "practice.html",
+        "assets/exam-archive-filters.mjs"
+      ],
+      "limit": "El detector solo propone revisión. No valida vigencia ni autoriza copiar o puntuar. Comprobados enlaces en el DOM, sin revisar de nuevo el contenido de los cuatro PDF."
     }
   ],
   "decisions": [
@@ -12617,5 +12633,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-28T18:01:49.000Z"
+  "updatedAtUtc": "2026-12-28T18:17:11.000Z"
 }
