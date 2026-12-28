@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Análisis Excel 2019 · T20 Auxiliar C2 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main id="contenido"><nav aria-label="Estudio"><a href="index.html#jccm-auxiliar">JCCM · Auxiliar C2</a><a href="programas.html">Visor de programas</a><a href="excel2019-administrativo.html">Casos comunes de Excel</a><a href="excel2019-entorno-auxiliar.html">T21 Configuración</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Auxiliar C2 · Tema 20 · <strong>28/12/2026</strong></p><h1>Excel 2019: gráficos, gestión y análisis de datos</h1>
+<p><strong>Epígrafe oficial.</strong> Gráficos. Gestión y análisis de datos en Microsoft Excel 2019.</p>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf">Programa oficial corregido</a>. Complemento a los <a href="excel2019-administrativo.html">casos comunes de ordenación de registros y gráfico de columnas</a>, sin sustituir sus claves congeladas ni repetir filtros de configuración T21. Ejemplos y funciones de Excel de escritorio 2019, no dependientes de Microsoft 365; documentación Microsoft cotejada, no prueba empírica en Windows/Excel 2019. Sintaxis española con ; como separador de argumentos en la configuración habitual.</p>
+<h2 id="graficos">1. Elegir un gráfico según el objetivo</h2><p>Un gráfico representa valores y categorías. Antes de insertar, fija qué se quiere comparar, selecciona datos y encabezados correctos, excluye totales duplicados, identifica series, ejes, unidades, títulos y leyenda. El rango de origen determina los datos representados. Un gráfico de columnas agrupadas compara magnitudes en una escala común; el caso común ya lo practica. Otros tipos responden a preguntas distintas.</p>
+<div class="table-wrap" role="region" aria-label="Tipos de gráfico y finalidad del análisis" tabindex="0"><table><thead><tr><th scope="col">Tipo</th><th scope="col">Cuándo usarlo</th><th scope="col">Confusión a evitar</th></tr></thead><tbody>
+<tr><th scope="row">Líneas</th><td>Evolución de una o varias series en categorías ordenadas o fechas (por ejemplo meses).</td><td>El eje de categorías de un gráfico de líneas no es un eje numérico XY.</td></tr>
+<tr><th scope="row">Dispersión (XY)</th><td>Pares numéricos con distancias reales entre los valores de X e Y.</td><td>Una línea con categorías equidistantes no representa por sí sola la separación numérica real.</td></tr>
+<tr><th scope="row">Circular</th><td>Participación de categorías no negativas de una única serie respecto de un total positivo.</td><td>No sirve para comparar bien múltiples series ni representar valores negativos como partes de un total.</td></tr>
+<tr><th scope="row">Columnas apiladas</th><td>Comparar contribuciones y totales absolutos de categorías.</td><td>No normaliza necesariamente cada categoría a 100 %.</td></tr>
+<tr><th scope="row">Columnas 100 % apiladas</th><td>Comparar proporciones internas de varios grupos con totales positivos.</td><td>Oculta diferencias en el total absoluto; mostrarlo aparte si es relevante.</td></tr>
+<tr><th scope="row">Combinado</th><td>Representar distintas series con tipos distintos, y si procede eje secundario.</td><td>Identificar unidades y escalas; no inducir una comparación engañosa.</td></tr>
+</tbody></table></div>
+<p>En un gráfico estándar compatible, Cambiar fila/columna intercambia la interpretación de la matriz como series y categorías, sin transponer celdas del origen. Seleccionar datos permite comprobar o modificar referencias de la serie. Cambiar título, leyenda o formato de eje modifica presentación, no los datos de la hoja. En el gráfico dinámico, la orientación se controla desde la tabla dinámica y sus campos, no se presupone el mismo comando. Para X numéricas muy desiguales (1, 5, 50), dispersión es la elección habitual.</p>
+<p><a href="https://support.microsoft.com/en-us/excel/available-chart-types-in-office">Tipos de gráfico</a> · <a href="https://support.microsoft.com/en-us/excel/present-your-data-in-a-scatter-chart-or-a-line-chart">Dispersión y líneas</a> · <a href="https://support.microsoft.com/en-us/excel/present-your-data-in-a-column-chart">Columnas (2019)</a> · <a href="https://support.microsoft.com/en-us/excel/change-how-rows-and-columns-of-data-are-plotted-in-a-chart">Cambiar fila/columna</a> · <a href="https://support.microsoft.com/en-us/excel/overview-of-pivottables-and-pivotcharts">Gráficos dinámicos</a>.</p>
+<h2 id="datos">2. Organizar, filtrar y resumir</h2><p>Prepara una fila de encabezados claros, un registro por fila, una variable por columna y tipos coherentes. Ordenar cambia el orden; filtrar solo cambia qué filas se ven. Un filtro por varias columnas exige que las filas visibles satisfagan los criterios activos. Borrar filtro permite volver a mostrar las filas ocultas por ese filtro sin recuperar registros de una papelera. Reaplica el filtro cuando cambien los datos, si procede.</p>
+<p>Una tabla de Excel tiene nombre y encabezados, añade controles de filtro y permite referencias estructuradas y fila de totales. No es lo mismo que aplicar bordes o rellenar colores a un rango. Puedes redimensionar la tabla en su pestaña de diseño para ajustar el rango; añadir datos de forma contigua puede ampliarla automáticamente según configuración, por lo que comprueba el alcance. Una tabla usada como origen de una dinámica permite incluir nuevos registros al actualizar, si realmente quedaron dentro de la tabla.</p>
+<div class="table-wrap" role="region" aria-label="Diferencias entre herramientas de gestión de datos" tabindex="0"><table><thead><tr><th scope="col">Acción</th><th scope="col">Efecto</th><th scope="col">Precaución</th></tr></thead><tbody>
+<tr><th scope="row">Filtro</th><td>Oculta temporalmente filas que no cumplen.</td><td>No elimina datos ni garantiza anonimización al compartir.</td></tr>
+<tr><th scope="row">Quitar duplicados</th><td>Elimina repeticiones según columnas elegidas como clave, conservando la primera aparición.</td><td>Elimina la fila completa dentro del rango seleccionado; actuar sobre copia autorizada y revisar claves.</td></tr>
+<tr><th scope="row">Formato condicional</th><td>Puede destacar duplicados o valores que cumplen reglas.</td><td>Destacar no elimina ni modifica los valores.</td></tr>
+<tr><th scope="row">SUBTOTALES(9;rango)</th><td>Suma filas no excluidas por filtro; incluye ocultas manualmente.</td><td>Rango vertical; no equivale a SUMA de visibles.</td></tr>
+<tr><th scope="row">SUBTOTALES(109;rango)</th><td>Suma excluyendo tanto filtradas como ocultas manualmente.</td><td>Los códigos 9 y 109 suman; cambia el tratamiento de ocultación manual.</td></tr>
+<tr><th scope="row">Datos → Subtotales</th><td>Inserta fórmulas y esquema por cambios de grupo en una lista ordenada.</td><td>No confundir comando con función; el comando no opera directamente sobre una tabla estructurada.</td></tr>
+</tbody></table></div>
+<p>Ejemplo vertical de importes 10, 20, 30 y 40: 20 oculto manualmente y 30 excluido por filtro, los otros dos visibles. SUMA total =100; SUBTOTALES(9;...) =70; SUBTOTALES(109;...) =50. Ambas variantes omiten filas filtradas; los subtotales anidados se omiten para evitar duplicaciones. Distingue eliminar duplicados de filtrar únicos: si la clave es Código + Fecha, seleccionar ambas columnas y no importe evita considerar dos fechas del mismo código como una sola. No deduplicar datos reales sin conocer la relación entre registros.</p>
+<p><a href="https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel">Filtros</a> · <a href="https://support.microsoft.com/en-us/excel/resize-a-table-by-adding-or-removing-rows-and-columns-in-excel">Redimensionar tabla (2019)</a> · <a href="https://support.microsoft.com/en-us/excel/get-started/total-the-data-in-an-excel-table">Fila de totales (2019)</a> · <a href="https://support.microsoft.com/en-us/excel/get-started/filter-for-unique-values-or-remove-duplicate-values">Duplicados (2019)</a> · <a href="https://support.microsoft.com/es-es/excel/functions/subtotal-function">SUBTOTALES (2019)</a> · <a href="https://support.microsoft.com/en-us/excel/insert-subtotals-in-a-list-of-data-in-a-worksheet">Comando Subtotales (2019)</a>.</p>
+<h2 id="dinamicas">3. Tablas dinámicas</h2><p>Una tabla dinámica resume datos de origen y reorganiza las dimensiones del análisis sin modificar cada registro. Selecciona una tabla o rango con encabezados en una única fila, usa Insertar, Tabla dinámica, indica la ubicación, y coloca los campos en las áreas adecuadas. Filas presenta etiquetas verticales; Columnas, etiquetas horizontales; Valores, agregaciones; Filtros permite limitar el informe. Para totales por departamento y mes: Departamento en Filas, Mes en Columnas e Importe en Valores resumido por Suma. Si interesa cantidad de registros, usa Recuento cuando el campo elegido representa efectivamente cada registro.</p>
+<p>En orígenes ordinarios de hoja (no OLAP), los campos numéricos suelen agregarse por Suma, los de texto o no numéricos por Recuento. Si esperabas sumar y ves Recuento, verifica que los importes son números (no cadenas), corrige el origen y selecciona la función de resumen adecuada. Mostrar valores como porcentaje del total general es distinto de cambiar la función de agregación. La tabla dinámica no es una consulta que se recalcula siempre igual que una fórmula: en Excel 2019 actualiza tras cambiar el origen, y si es un rango fijo comprueba que las nuevas filas estén en él. No atribuir a 2019 la actualización automática de ediciones posteriores. Un gráfico dinámico se basa en los campos del informe. Antes de compartir, recuerda que el libro puede conservar datos de origen/caché aunque el informe parezca agregado.</p>
+<p><a href="https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data">Crear tabla dinámica</a> · <a href="https://support.microsoft.com/en-au/excel/get-started/use-the-field-list-to-arrange-fields-in-a-pivottable">Lista de campos (2019)</a> · <a href="https://support.microsoft.com/en-us/excel/sum-values-in-a-pivottable">Función de resumen (2019)</a> · <a href="https://support.microsoft.com/en-us/excel/refresh-pivottable-data">Actualizar (2019)</a> · <a href="https://support.microsoft.com/en-us/excel/overview-of-pivottables-and-pivotcharts">Tabla y gráfico dinámicos</a>.</p>
+<h2 id="ficha">Ficha rápida: ocho claves</h2><ol><li>Líneas: evolución de series ordenadas; XY: pares numéricos con ejes de valores.</li><li>Circular: una serie, partes de un total positivo; 100 % apilado: proporciones por grupo.</li><li>Cambiar fila/columna modifica interpretación del gráfico, no las celdas.</li><li>Filtrar oculta; Quitar duplicados elimina filas según clave elegida.</li><li>SUBTOTALES 9 y 109 excluyen filtradas; 109 excluye también ocultas a mano.</li><li>Una tabla estructurada tiene rango y campos; revisar expansión cuando se agregan datos.</li><li>Dinámica: Filas, Columnas, Valores, Filtros; revisar Suma/Recuento y tipo numérico.</li><li>Actualizar tras cambios y verificar origen; resumen visual no implica anonimización.</li></ol>
+<h2 id="test">Test de 12 preguntas</h2><p>Preguntas originales de repaso sin penalización en esta ficha. En la oposición, cada error descuenta un cuarto. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript><section id="preguntas" aria-label="Preguntas del tema 20">
+<fieldset id="JCCM-AUX-T20-EXCEL-001" data-key="0"><legend>1. Quieres ver la evolución mensual de dos departamentos durante enero-diciembre, con meses como categorías ordenadas y dos series continuas. ¿Qué gráfico está especialmente indicado?</legend>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-001" value="0"> A. Líneas</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-001" value="1"> B. Columnas 100 % apiladas para proporciones</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-001" value="2"> C. Histograma de distribución de una variable</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-001" value="3"> D. Circular de una sola serie</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Líneas representa la evolución de ambas series según categorías ordenadas.</li><li>Representaría participación relativa, no los cambios absolutos de ambas.</li><li>Histograma agrupa frecuencias por intervalos, otro objetivo.</li><li>Circular no permite esa comparación temporal de dos series.</li></ol><p>¡Foco Examen!: Evolución temporal ordenada frente a distribución o composición.</p><a href="https://support.microsoft.com/en-us/excel/available-chart-types-in-office">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T20-EXCEL-002" data-key="2"><legend>2. Tienes pares (X,Y) con X=1, 5 y 50. Necesitas que la distancia horizontal entre puntos refleje las diferencias numéricas de X. ¿Qué gráfico sirve?</legend>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-002" value="0"> A. Líneas con eje de categorías textuales equidistantes</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-002" value="1"> B. Columnas con eje de categorías textuales</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-002" value="2"> C. Dispersión (XY)</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-002" value="3"> D. Circular</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Categorías equidistantes no respetan esa distancia.</li><li>Con categorías textuales no representa la distancia 1–5 frente a 5–50 proporcionalmente.</li><li>Dispersión usa dos ejes de valores, incluido el horizontal numérico.</li><li>Circular muestra partes de un total.</li></ol><p>¡Foco Examen!: Dispersión usa coordenadas numéricas X e Y.</p><a href="https://support.microsoft.com/en-us/excel/present-your-data-in-a-scatter-chart-or-a-line-chart">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T20-EXCEL-003" data-key="1"><legend>3. Una única serie contiene tres importes no negativos que suman el presupuesto total. Quieres mostrar qué parte del total corresponde a cada categoría. ¿Qué gráfico encaja?</legend>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-003" value="0"> A. Dispersión XY</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-003" value="1"> B. Circular</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-003" value="2"> C. Histograma de intervalos</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-003" value="3"> D. Líneas por meses inexistentes</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>XY relaciona dos variables numéricas.</li><li>Circular representa proporciones de una serie respecto de un total positivo.</li><li>Histograma muestra frecuencias de una distribución.</li><li>Líneas no es la representación natural de partes de un total sin orden temporal.</li></ol><p>¡Foco Examen!: Circular una serie, proporciones; no mezclar totales con sus partes.</p><a href="https://support.microsoft.com/en-us/excel/available-chart-types-in-office">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T20-EXCEL-004" data-key="3"><legend>4. Comparas la participación porcentual de gastos A y B en varios departamentos. Cada departamento tiene distinto total positivo y quieres que cada columna llegue a 100 %. ¿Qué tipo?</legend>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-004" value="0"> A. Columnas apiladas de valores absolutos</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-004" value="1"> B. Dispersión XY</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-004" value="2"> C. Columnas agrupadas con importes brutos</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-004" value="3"> D. Columnas 100 % apiladas</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Conserva el total absoluto variable.</li><li>No muestra columnas cuya suma es 100 %.</li><li>Compara magnitudes brutas, no normaliza cada grupo.</li><li>Normaliza las contribuciones de cada departamento sobre su propio total.</li></ol><p>¡Foco Examen!: Normalizar porcentajes muestra composición, no magnitud total.</p><a href="https://support.microsoft.com/en-us/excel/available-chart-types-in-office">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T20-EXCEL-005" data-key="2"><legend>5. En un gráfico de columnas convencional compatible, los meses aparecen como series pero quieres que sean categorías y que los departamentos sean las series. ¿Qué comando cambia la interpretación sin alterar las celdas?</legend>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-005" value="0"> A. Eliminar el eje vertical</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-005" value="1"> B. Transponer todo el rango sobre los datos originales</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-005" value="2"> C. Cambiar fila/columna</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-005" value="3"> D. Quitar duplicados de la hoja</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Quitar el eje no intercambia dimensiones.</li><li>Modificaría la matriz de origen y no es necesario.</li><li>Intercambia interpretación de filas y columnas como series/categorías del gráfico.</li><li>Quitar duplicados eliminaría registros, no organiza series.</li></ol><p>¡Foco Examen!: Cambiar fila/columna del gráfico no transpone la hoja.</p><a href="https://support.microsoft.com/en-us/excel/change-how-rows-and-columns-of-data-are-plotted-in-a-chart">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T20-EXCEL-006" data-key="0"><legend>6. Aplicas un filtro de estado = En trámite en un registro. ¿Qué sucede a los registros de otro estado?</legend>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-006" value="0"> A. Quedan ocultos por el filtro y pueden volver a mostrarse al borrarlo</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-006" value="1"> B. Se eliminan físicamente del libro</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-006" value="2"> C. Se trasladan a un archivo nuevo</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-006" value="3"> D. Se convierten en texto vacío</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>El filtro limita las filas visibles sin borrar las demás.</li><li>No es eliminación de registros.</li><li>No mueve filas a otro archivo.</li><li>No cambia valores de las celdas.</li></ol><p>¡Foco Examen!: Filtrar no elimina ni protege datos ocultos.</p><a href="https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T20-EXCEL-007" data-key="3"><legend>7. B2:B5 contiene 10,20,30,40; fila 3 oculta manualmente y fila 4 excluida por filtro. Sin subtotales anidados, ¿qué devuelven SUBTOTALES(9;B2:B5) y SUBTOTALES(109;B2:B5)?</legend>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-007" value="0"> A. 50 y 70</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-007" value="1"> B. 100 y 50</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-007" value="2"> C. 100 y 70</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-007" value="3"> D. 70 y 50</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Invierte códigos.</li><li>9 no incluye la fila filtrada.</li><li>9 también excluye filas filtradas; 109 no debe incluir 20.</li><li>9 incluye la fila manual 20 y excluye 30; 109 excluye ambas.</li></ol><p>¡Foco Examen!: Ambas excluyen filtradas; 109 también las ocultas manualmente.</p><a href="https://support.microsoft.com/es-es/excel/functions/subtotal-function">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T20-EXCEL-008" data-key="1"><legend>8. Añadiste filas al registro debajo de una tabla estructurada de Excel, pero no se incorporaron a ella. ¿Cómo incluyes los datos sin recrear los originales?</legend>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-008" value="0"> A. Quitar encabezados y convertir a PDF</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-008" value="1"> B. Redimensionar la tabla para abarcar las nuevas filas</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-008" value="2"> C. Aplicar solo color a las nuevas filas</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-008" value="3"> D. Cambiar zoom de la hoja</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>PDF no mantiene la tabla estructurada editable.</li><li>Ajustar el rango de la tabla incorpora las filas delimitadas.</li><li>Formato visual no garantiza ampliar la estructura.</li><li>Zoom no cambia rango.</li></ol><p>¡Foco Examen!: Tabla estructurada tiene rango explícito; comprobar expansión.</p><a href="https://support.microsoft.com/en-us/excel/resize-a-table-by-adding-or-removing-rows-and-columns-in-excel">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T20-EXCEL-009" data-key="0"><legend>9. En una copia autorizada hay columnas Código, Fecha e Importe. Se quiere quitar duplicados por coincidencia simultánea de Código y Fecha, con independencia del importe. ¿Qué columnas marcas en Quitar duplicados?</legend>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-009" value="0"> A. Código y Fecha, dentro del rango de registros completo</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-009" value="1"> B. Solo Código</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-009" value="2"> C. Solo Importe</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-009" value="3"> D. Código, Fecha e Importe siempre</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Ambas columnas constituyen la clave conjunta, se conservan los primeros registros según ella.</li><li>Eliminaría distintas fechas del mismo código.</li><li>Importes iguales no identifican una repetición.</li><li>Añadir Importe impide detectar filas con misma clave y distinto importe.</li></ol><p>¡Foco Examen!: Columnas marcadas forman clave; se elimina la fila en el rango, no solo el valor.</p><a href="https://support.microsoft.com/en-us/excel/get-started/filter-for-unique-values-or-remove-duplicate-values">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T20-EXCEL-010" data-key="3"><legend>10. Al crear una tabla dinámica ordinaria, quieres departamentos en etiquetas verticales, meses en cabecera horizontal y suma de euros en cada cruce. ¿Dónde sitúas esos campos?</legend>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-010" value="0"> A. Departamento en Filtros y todos los demás en Filas</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-010" value="1"> B. Todos los campos en Valores como Recuento</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-010" value="2"> C. Importe en Filas, Departamento en Valores, Mes en Filtros</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-010" value="3"> D. Departamento en Filas, Mes en Columnas, Importe en Valores con Suma</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>No dispone Mes en columnas ni Importe como suma de valores.</li><li>Recuento no suma euros ni forma las etiquetas requeridas.</li><li>No genera la matriz Departamento por Mes con suma.</li><li>Filas y columnas forman dimensiones; Valores contiene agregación de importes.</li></ol><p>¡Foco Examen!: Filas/Columnas etiquetas, Valores agregación, Filtros restringe informe.</p><a href="https://support.microsoft.com/en-au/excel/get-started/use-the-field-list-to-arrange-fields-in-a-pivottable">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T20-EXCEL-011" data-key="1"><legend>11. Una tabla dinámica ordinaria muestra Recuento de Importe cuando esperabas sumar dinero; varios importes del origen están guardados como texto. ¿Qué procede?</legend>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-011" value="0"> A. Modificar zoom hasta que se vea el símbolo €</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-011" value="1"> B. Comprobar y convertir correctamente esos importes a números, actualizar y elegir Suma como resumen</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-011" value="2"> C. Cambiar solamente el título Recuento a Suma sin cambiar la función</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-011" value="3"> D. Eliminar todas las filas no numéricas sin revisión</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Zoom no cambia tipo ni cálculo.</li><li>Corrige tipo del dato y agregación; refresca informe.</li><li>Cambiar nombre no altera el cálculo.</li><li>Puede perder registros válidos; primero corregir y verificar.</li></ol><p>¡Foco Examen!: Recuento vs suma; revisar tipos del origen y función real.</p><a href="https://support.microsoft.com/en-us/excel/sum-values-in-a-pivottable">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T20-EXCEL-012" data-key="2"><legend>12. Una tabla dinámica de Excel 2019 tiene como origen una tabla estructurada a la que ya se ha incorporado una nueva fila. Quieres que el informe refleje el nuevo registro. ¿Qué haces?</legend>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-012" value="0"> A. Cambiar únicamente el color del informe</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-012" value="1"> B. Pulsar F2 sobre el título sin editar los datos</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-012" value="2"> C. Actualizar la tabla dinámica y comprobar el nuevo total</label>
+<label><input type="radio" name="JCCM-AUX-T20-EXCEL-012" value="3"> D. Suponer que siempre se actualiza al instante como una fórmula de celda</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Color no actualiza la caché.</li><li>F2 edita una celda, no refresca el origen.</li><li>Actualizar recoge datos nuevos del origen; verificar incorporación y total.</li><li>No asumir actualización automática de la dinámica en 2019.</li></ol><p>¡Foco Examen!: Origen correctamente ampliado más actualización; comprobar resultados.</p><a href="https://support.microsoft.com/en-us/excel/refresh-pivottable-data">Fuente de consulta</a></details></fieldset>
+</section><div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" tabindex="-1"></p>
+<p><strong>Alcance de las fuentes.</strong> Las fichas de Microsoft sobre tipos de gráfico y dispersión explican los criterios de las preguntas 1–4. Sus listas actuales de versiones no mencionan Excel 2019. Queda pendiente comprobar la interfaz en esa edición.</p>
+<h2 id="caso">Supuesto de repaso: 15 minutos</h2><p>Un registro ficticio de gastos contiene seis filas, sin totales mezclados con registros. Cada fila es una operación distinta.</p>
+<div class="table-wrap" role="region" aria-label="Datos ficticios para analizar" tabindex="0"><table><thead><tr><th scope="col">Id</th><th scope="col">Departamento</th><th scope="col">Mes</th><th scope="col">Importe</th></tr></thead><tbody><tr><th scope="row">1</th><td>A</td><td>Enero</td><td>10</td></tr><tr><th scope="row">2</th><td>B</td><td>Enero</td><td>20</td></tr><tr><th scope="row">3</th><td>A</td><td>Febrero</td><td>30</td></tr><tr><th scope="row">4</th><td>B</td><td>Febrero</td><td>40</td></tr><tr><th scope="row">5</th><td>A</td><td>Enero</td><td>5</td></tr><tr><th scope="row">6</th><td>B</td><td>Febrero</td><td>10</td></tr></tbody></table></div>
+<ol><li>Construye mentalmente la dinámica de suma por Departamento (Filas) y Mes (Columnas), con total general.</li><li>Selecciona el tipo de gráfico para comparar cómo se reparte el gasto de cada mes entre departamentos, normalizado a 100 %. Calcula la proporción de A en enero.</li><li>Si filtras solo A, ¿qué total devuelve SUBTOTALES(109;...) para los importes? ¿Se borran las operaciones de B?</li><li>Se añade una séptima fila, id 7, A, Febrero, 15, dentro de la tabla origen. ¿Cómo actualizas la dinámica y cuáles son el nuevo A de febrero y total general?</li></ol><p>Cuatro decisiones, un punto por respuesta razonada. No es puntuación oficial.</p>
+<details><summary>1. Resumen</summary><p>A Enero 15, Febrero 30, total 45. B Enero 20, Febrero 50, total 70. Enero 35, Febrero 80, total general 115. Punto si obtienes los valores por cruce y total.</p></details>
+<details><summary>2. Composición</summary><p>Columnas 100 % apiladas con meses como categorías y departamentos como series. A en enero 15/35=42,86 % aproximadamente. No sumar la fila de total como otra serie. Punto si eliges gráfico y porcentaje.</p></details>
+<details><summary>3. Filtro</summary><p>SUBTOTALES(109;...) =45, excluye B por filtro, sin eliminar sus registros. Borrar criterio devuelve visibilidad. Punto si distingues visibilidad y datos.</p></details>
+<details><summary>4. Actualizar</summary><p>Verificar fila 7 en tabla origen y actualizar tabla dinámica. A Febrero pasa a 45, total A a 60, total general a 130. Punto si mencionas actualización y calculas ambos resultados.</p></details></main><script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>

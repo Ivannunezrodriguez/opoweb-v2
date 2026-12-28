@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hoja de cálculo Excel 2019 · T19 Auxiliar C2 · JCCM · OpoWeb</title>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+main{width:min(94%,52rem);margin:1rem auto 4rem;line-height:1.55;overflow-wrap:anywhere}
+nav,.controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2,legend{line-height:1.3}
+fieldset,aside,details{margin:1.3rem 0;padding:1rem;border:1px solid currentColor;border-radius:.65rem;min-width:0}
+legend,summary{font-weight:bold;max-width:100%}summary,button,label{cursor:pointer}
+label{display:block;padding:.6rem 0}button{padding:.7rem 1rem;font:inherit;border:1px solid currentColor;border-radius:.5rem;color:inherit;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid currentColor;outline-offset:3px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:1px solid currentColor;padding:.45rem;vertical-align:top;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.96em}
+[hidden]{display:none!important}
+@media print{nav,button,.controls,details,#resultado{display:none!important}fieldset,tr{break-inside:avoid}main{width:auto}.table-wrap{overflow:visible;border:0}.table-wrap table{min-width:0}#test,#caso{break-before:page}}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.table-wrap table{min-width:34rem}
+@media print{.table-wrap table{min-width:0}}
+</style></head>
+<body><main id="contenido"><nav aria-label="Estudio"><a href="index.html#jccm-auxiliar">JCCM · Auxiliar C2</a><a href="programas.html">Visor de programas</a><a href="excel2019-administrativo.html">6 casos comunes</a><a href="excel2019-entorno-auxiliar.html">T21 Configuración</a><a href="#ficha">Ficha</a><a href="#test">Test</a><a href="#caso">Supuesto</a></nav>
+<p>JCCM · Auxiliar C2 · Tema 19 · <strong>28/12/2026</strong></p><h1>Excel 2019: libros, datos, cálculos, formatos y vínculos</h1>
+<p><strong>Epígrafe oficial.</strong> Hojas de cálculo. Microsoft Excel 2019: el entorno de trabajo. Libros, hojas y celdas. Introducción y edición de datos. Formatos. Configuración e impresión de la hoja de cálculo. Fórmulas y Funciones. Vínculos.</p>
+<p><a href="https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf">Programa oficial corregido</a>. Complementa los <a href="excel2019-administrativo.html">casos comunes de identificadores, impresión, referencias externas y análisis</a> y el <a href="excel2019-entorno-auxiliar.html">T21 configuración</a>. Ejemplos para Excel 2019 de escritorio en español, estilo A1 y sistema decimal de coma con punto y coma como separador de argumentos; otros ajustes regionales pueden cambiar la sintaxis mostrada. No introducir funciones propias de versiones posteriores como BUSCARX. Contraste documental en fuentes Microsoft, no ejecución empírica en Excel 2019.</p>
+<h2 id="edicion">1. Libros, celdas y edición</h2><p>Un libro contiene hojas; una hoja de cálculo está formada por filas, columnas y celdas. A1 identifica columna A, fila 1; A1:C4 es un rectángulo de 12 celdas, incluyendo extremos. El cuadro de nombres permite localizar una referencia y la barra de fórmulas muestra el contenido de la celda activa. Una celda admite texto, valores numéricos (incluidas fechas y horas según su representación) y fórmulas; una fórmula comienza normalmente por = y puede operar con referencias, constantes y funciones. Al renombrar o mover hojas, revisa las fórmulas dependientes; una hoja oculta no está eliminada. No agrupar hojas sin comprobar el alcance de la edición.</p>
+<p>F2 permite editar el contenido existente en vez de escribir encima; si se deshabilita edición directa en celdas, se edita en la barra de fórmulas. Esc cancela la edición pendiente antes de confirmar. Borrar contenido conserva la celda y su formato; eliminar celdas puede desplazar otras o suprimir filas/columnas, alterando referencias. Eliminar un valor no es eliminar la posición de la celda.</p>
+<p><a href="https://support.microsoft.com/en-us/excel/edit-cell-contents">Edición (2019)</a> · <a href="https://support.microsoft.com/en-us/excel/clear-cells-of-contents-or-formats">Borrar o eliminar (2019)</a> · <a href="https://support.microsoft.com/en-us/excel/get-started/overview-of-formulas-in-excel">Fórmulas y referencias</a>.</p>
+<h2 id="formatos">2. Formato visible y valor de cálculo</h2><p>El formato numérico controla cómo se muestra el valor: moneda, porcentaje, número, fecha u otros. En una celda con 0,25 ya almacenado, el formato de porcentaje muestra 25 % sin modificar ese número. Si el valor ya almacenado es 25, se mostrará 2500 %. Los decimales mostrados no equivalen a redondear el valor que usan fórmulas (con la configuración ordinaria, sin activar precisión como se muestra). REDONDEAR devuelve un resultado numérico redondeado: por ejemplo, <code>=REDONDEAR(12,346;2)</code> devuelve 12,35. Excel usa representación interna de precisión finita; no confundir formato, función y la opción avanzada que puede alterar valores de forma permanente.</p>
+<p><a href="https://support.microsoft.com/en-us/excel/get-started/available-number-formats-in-excel">Formatos (2019)</a> · <a href="https://support.microsoft.com/en-us/excel/format-numbers-as-percentages-in-excel">Porcentajes (2019)</a> · <a href="https://support.microsoft.com/es-es/excel/functions/round-function">REDONDEAR (2019)</a>.</p>
+<h2 id="formulas">3. Referencias, operadores y funciones</h2><p>Copiar una fórmula a otra posición adapta sus referencias relativas. En A1, el signo $ delante de la columna o fila fija esa parte al copiar. Por ejemplo, si C3 contiene <code>=$A3*C$2</code> y se copia a D4, se obtiene <code>=$A4*D$2</code>. No confundir copiar con mover; F4 en contexto de edición de referencias permite cambiar tipo de referencia según configuración.</p>
+<div class="table-wrap" role="region" aria-label="Referencias de celdas al copiar fórmulas" tabindex="0"><table><thead><tr><th scope="col">Referencia de origen</th><th scope="col">Qué queda fijo</th><th scope="col">Copia +1 columna y +1 fila</th></tr></thead><tbody>
+<tr><th scope="row">A1</th><td>Nada.</td><td>B2</td></tr>
+<tr><th scope="row">$A$1</th><td>Columna A y fila 1.</td><td>$A$1</td></tr>
+<tr><th scope="row">$A1</th><td>Solo columna A.</td><td>$A2</td></tr>
+<tr><th scope="row">A$1</th><td>Solo fila 1.</td><td>B$1</td></tr>
+</tbody></table></div>
+<p>En operaciones aritméticas ordinarias, los paréntesis fuerzan prioridad, la multiplicación/división precede a suma/resta y los operadores de igual prioridad se evalúan de izquierda a derecha. <code>=10+2*3</code> da 16 y <code>=(10+2)*3</code> da 36. Excel tiene reglas adicionales para negación, porcentaje, exponentes, concatenación y comparaciones; no extrapoles únicamente la regla matemática escolar a expresiones complejas. Las funciones permiten operar sobre rangos, controlar condiciones y obtener estadísticas.</p>
+<div class="table-wrap" role="region" aria-label="Funciones de cálculo de Excel 2019" tabindex="0"><table><thead><tr><th scope="col">Función</th><th scope="col">Resultado</th><th scope="col">Precaución</th></tr></thead><tbody>
+<tr><th scope="row">SUMA / PROMEDIO</th><td>Suma / media aritmética de números.</td><td>En rangos, PROMEDIO incluye ceros e ignora celdas realmente vacías y textos; no ignora errores.</td></tr>
+<tr><th scope="row">CONTAR / CONTARA</th><td>Cantidad de elementos numéricos / celdas no vacías.</td><td>CONTARA incluye texto y fórmulas con resultado de cadena vacía; no confundir con CONTAR.BLANCO.</td></tr>
+<tr><th scope="row">MAX / MIN</th><td>Mayor / menor número del conjunto.</td><td>No confundir máximo valor con número de registros.</td></tr>
+<tr><th scope="row">SI / Y / O</th><td>Elige resultado según condición; Y exige todas, O una o más.</td><td>Expresar rangos y comparaciones correctas, comprobar casos límite.</td></tr>
+<tr><th scope="row">REDONDEAR</th><td>Resultado redondeado al número indicado de decimales, o posiciones a la izquierda según argumento.</td><td>No es ocultar decimales con formato.</td></tr>
+</tbody></table></div>
+<p>Ejemplo: si B2=8 y C2=4, <code>=SI(Y(B2&gt;=5;C2&gt;=5);"Apto";"Revisar")</code> devuelve Revisar, ya que las dos condiciones no se cumplen. Usa la función SI.ERROR solo cuando sepas qué error puede producirse y qué significa el resultado alternativo, no para silenciar datos defectuosos. Un error #¡REF! indica referencia no válida (por ejemplo, celda eliminada que una fórmula referenciaba explícitamente); #¡DIV/0! indica división entre cero o denominador vacío tomado como cero; ##### puede indicar ancho insuficiente o valor de fecha/hora negativo, no necesariamente fórmula incorrecta.</p>
+<p><a href="https://support.microsoft.com/en-us/excel/formula-tips-and-tricks">Tipos de referencia (2019)</a> · <a href="https://support.microsoft.com/en-us/excel/the-order-in-which-excel-performs-operations-in-formulas">Prioridad (2019)</a> · <a href="https://support.microsoft.com/es-es/excel/functions/average-function">PROMEDIO (2019)</a> · <a href="https://support.microsoft.com/es-es/excel/functions/count-function">CONTAR (2019)</a> · <a href="https://support.microsoft.com/es-es/excel/functions/counta-function">CONTARA (2019)</a> · <a href="https://support.microsoft.com/es-es/excel/using-if-with-and-or-and-not-functions-in-excel">SI, Y, O (2019)</a> · <a href="https://support.microsoft.com/en-us/excel/how-to-correct-a-ref-error">#¡REF! (2019)</a> · <a href="https://support.microsoft.com/en-us/excel/detect-formula-errors-in-excel">Otros errores</a>.</p>
+<h2 id="impresion">4. Hojas, impresión y vínculos</h2><p>La referencia 3D permite calcular el mismo rango de hojas contiguas del mismo libro. En <code>=SUMA(Enero:Marzo!B2)</code> se incluyen todas las hojas entre las pestañas Enero y Marzo, ambas inclusive; si Febrero está entre ellas, se incluye. Añadir una hoja intermedia puede cambiar el total: comprueba orden y nombres. No es lo mismo que vincular otro archivo. Antes de actualizar vínculos externos verifica origen y confianza; conserva el caso común de Editar vínculos en Excel 2019.</p>
+<p>Área de impresión selecciona las celdas que se imprimirán. Imprimir títulos permite repetir filas superiores (por ejemplo <code>$1:$1</code>) o columnas a la izquierda en cada página; Inmovilizar paneles en pantalla no lo sustituye. Configura página/papel/escala y revisa vista previa; no necesitas copiar manualmente los encabezados en cada página. Si Imprimir títulos está deshabilitado, sal de edición y de grupos de hojas, comprueba selección y disponibilidad de impresora. No modificar datos para ajustar una impresión.</p>
+<p><a href="https://support.microsoft.com/en-au/excel/create-a-3-d-reference-to-the-same-cell-range-on-multiple-worksheets">Referencia 3D (2019)</a> · <a href="https://support.microsoft.com/en-au/excel/repeat-specific-rows-or-columns-on-every-printed-page">Repetir títulos (2019)</a> · <a href="excel2019-administrativo.html">Casos comunes de área, hoja y vínculo externo</a>.</p>
+<h2 id="ficha">Ficha rápida: ocho claves</h2><ol><li>F2 edita; Esc cancela edición no confirmada; borrar no desplaza celdas.</li><li>Formato porcentaje de 0,25 muestra 25 %; formato no cambia valor ordinario.</li><li>REDONDEAR devuelve número redondeado; mostrar menos decimales no basta.</li><li>$ fija columna o fila al copiar; los paréntesis establecen prioridad.</li><li>PROMEDIO cuenta ceros, no vacías; CONTAR números, CONTARA no vacías.</li><li>SI con Y exige todas las condiciones; con O basta una.</li><li>#¡REF! referencia no válida y #¡DIV/0! divisor cero; comprobar causas.</li><li>3D incluye hojas intermedias; repetir títulos de impresión no es inmovilizar.</li></ol>
+<h2 id="test">Test de 12 preguntas</h2><p>Preguntas originales de repaso sin penalización en esta ficha. En la oposición, cada error descuenta un cuarto. Marca o deja en blanco y corrige. Las respuestas son locales de sesión y se pierden al recargar.</p><noscript>Sin JavaScript, abre la explicación para corregirte manualmente.</noscript><section id="preguntas" aria-label="Preguntas del tema 19">
+<fieldset id="JCCM-AUX-T19-EXCEL-001" data-key="2"><legend>1. Con Excel 2019 de escritorio, una celda contiene una fórmula y quieres editarla sin sustituirla al empezar a escribir. ¿Qué tecla inicia la edición de la celda activa?</legend>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-001" value="0"> A. F5</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-001" value="1"> B. Supr</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-001" value="2"> C. F2</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-001" value="3"> D. F1</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 1" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>F5 abre Ir a, no edita contenido.</li><li>Supr fuera de edición borra contenido.</li><li>F2 entra en edición del contenido existente.</li><li>F1 corresponde a ayuda.</li></ol><p>¡Foco Examen!: F2 edita, Esc cancela edición pendiente.</p><a href="https://support.microsoft.com/en-us/excel/edit-cell-contents">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T19-EXCEL-002" data-key="0"><legend>2. Una celda tiene formato de moneda y un valor incorrecto. Quieres quitar solo el valor, mantener el formato y que no se desplacen otras celdas. ¿Qué comando utilizas?</legend>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-002" value="0"> A. Borrar contenido</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-002" value="1"> B. Eliminar fila completa</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-002" value="2"> C. Eliminar celda desplazando las de debajo</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-002" value="3"> D. Borrar formatos</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 2" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Borrar contenido conserva ubicación y formato.</li><li>Eliminar fila altera otras celdas y referencias.</li><li>Eliminar y desplazar cambia estructura.</li><li>Borrar formatos conserva contenido, justo lo contrario.</li></ol><p>¡Foco Examen!: Borrar contenido no elimina la celda.</p><a href="https://support.microsoft.com/en-us/excel/clear-cells-of-contents-or-formats">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T19-EXCEL-003" data-key="3"><legend>3. A1 contiene ya el valor numérico 0,25. Aplicas formato Porcentaje sin decimales. ¿Cuál es la presentación?</legend>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-003" value="0"> A. 0,25 %</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-003" value="1"> B. 250 %</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-003" value="2"> C. 2500 %</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-003" value="3"> D. 25 %</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 3" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Esto correspondería a un valor mucho menor.</li><li>250 % corresponde a 2,5.</li><li>2500 % corresponde a 25.</li><li>0,25 equivale a veinticinco centésimas; se muestra como porcentaje.</li></ol><p>¡Foco Examen!: Formato porcentaje convierte la presentación, no el valor almacenado.</p><a href="https://support.microsoft.com/en-us/excel/format-numbers-as-percentages-in-excel">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T19-EXCEL-004" data-key="1"><legend>4. A1 contiene 12,346 y tiene formato de dos decimales. Con precisión ordinaria del libro, ¿qué diferencia hay entre ese formato y =REDONDEAR(A1;2) en otra celda?</legend>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-004" value="0"> A. REDONDEAR únicamente cambia la fuente</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-004" value="1"> B. El formato muestra 12,35 pero A1 conserva 12,346; REDONDEAR devuelve 12,35 como resultado numérico</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-004" value="2"> C. El formato cambia A1 a texto y REDONDEAR a fecha</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-004" value="3"> D. Ambos modifican necesariamente el valor de A1 a 12,35</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 4" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>No es una función estética.</li><li>Formato modifica presentación; función calcula un valor.</li><li>Ninguna de esas conversiones es consecuencia del formato descrito.</li><li>El formato ordinario no modifica el valor y la fórmula en otra celda tampoco altera A1.</li></ol><p>¡Foco Examen!: Formato decimal no equivale a REDONDEAR.</p><a href="https://support.microsoft.com/es-es/excel/functions/round-function">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T19-EXCEL-005" data-key="1"><legend>5. En C3 hay =$A3*C$2. Copias esa fórmula a D4 en el mismo libro. ¿Qué expresión resulta?</legend>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-005" value="0"> A. =A4*D2</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-005" value="1"> B. =$A4*D$2</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-005" value="2"> C. =$B4*D$3</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-005" value="3"> D. =$A3*C$2</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 5" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Se omiten los signos que fijan columna y fila.</li><li>Se conserva columna A y fila 2; las partes relativas avanzan una posición.</li><li>Cambian las partes fijadas incorrectamente.</li><li>Solo ambas referencias enteramente absolutas permanecerían idénticas.</li></ol><p>¡Foco Examen!: Fijar cada parte por separado; copiar no es mover.</p><a href="https://support.microsoft.com/en-us/excel/formula-tips-and-tricks">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T19-EXCEL-006" data-key="2"><legend>6. ¿Qué resultado devuelve =10+2*3 según la prioridad ordinaria de Excel 2019?</legend>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-006" value="0"> A. 36</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-006" value="1"> B. 60</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-006" value="2"> C. 16</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-006" value="3"> D. 15</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 6" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>36 corresponde a =(10+2)*3.</li><li>No se multiplican los tres números.</li><li>Primero 2*3=6, después 10+6=16.</li><li>No hay división ni resta que produzca 15.</li></ol><p>¡Foco Examen!: Paréntesis para alterar prioridad.</p><a href="https://support.microsoft.com/en-us/excel/the-order-in-which-excel-performs-operations-in-formulas">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T19-EXCEL-007" data-key="0"><legend>7. B2:B5 contiene 12, cero, una celda realmente vacía y 6. ¿Qué devuelve =PROMEDIO(B2:B5)?</legend>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-007" value="0"> A. 6</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-007" value="1"> B. 9</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-007" value="2"> C. 18</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-007" value="3"> D. 4,5</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 7" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>Suma 18 entre tres valores numéricos, incluido cero.</li><li>Excluye indebidamente cero.</li><li>Es la suma, no media.</li><li>Esto divide entre cuatro contando indebidamente la celda vacía.</li></ol><p>¡Foco Examen!: Cero sí, celda vacía no.</p><a href="https://support.microsoft.com/es-es/excel/functions/average-function">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T19-EXCEL-008" data-key="3"><legend>8. En A1:A5 hay 5, 0, texto Pendiente, una celda realmente vacía y una fórmula =&quot;&quot; cuyo resultado es texto vacío. ¿Qué devuelven CONTAR(A1:A5) y CONTARA(A1:A5), respectivamente?</legend>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-008" value="0"> A. 4 y 5</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-008" value="1"> B. 1 y 3</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-008" value="2"> C. 2 y 3</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-008" value="3"> D. 2 y 4</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 8" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>CONTAR no incluye texto; CONTARA excluye la celda realmente vacía.</li><li>Cero es un número y la fórmula cuenta para CONTARA.</li><li>Olvida que la fórmula de texto vacío no es celda realmente vacía.</li><li>CONTAR incluye los dos números; CONTARA incluye también texto y fórmula de texto vacío.</li></ol><p>¡Foco Examen!: CONTARA cuenta una fórmula que devuelve cadena vacía.</p><a href="https://support.microsoft.com/es-es/excel/functions/counta-function">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T19-EXCEL-009" data-key="2"><legend>9. En B2 hay 8 y en C2 hay 4. ¿Qué muestra =SI(Y(B2&gt;=5;C2&gt;=5);&quot;Apto&quot;;&quot;Revisar&quot;)?</legend>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-009" value="0"> A. Apto</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-009" value="1"> B. VERDADERO</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-009" value="2"> C. Revisar</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-009" value="3"> D. 8</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 9" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>C</strong></p><ol type="A"><li>Solo una condición es verdadera.</li><li>La función SI devuelve el texto indicado, no el valor lógico de Y.</li><li>Y exige ambas condiciones; C2 no alcanza 5, por tanto se elige Revisar.</li><li>La fórmula no devuelve B2.</li></ol><p>¡Foco Examen!: Y todas, O alguna; SI elige rama según evaluación.</p><a href="https://support.microsoft.com/es-es/excel/using-if-with-and-or-and-not-functions-in-excel">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T19-EXCEL-010" data-key="1"><legend>10. D2 contiene una fórmula =B2+C2 y se elimina completamente la columna C sin querer. Su referencia directa a C2 se vuelve no válida. ¿Qué error es característico de esa referencia?</legend>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-010" value="0"> A. #¿NOMBRE?</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-010" value="1"> B. #¡REF!</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-010" value="2"> C. ##### por ancho insuficiente</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-010" value="3"> D. #¡DIV/0!</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 10" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>B</strong></p><ol type="A"><li>Indica que Excel no reconoce nombre o texto de fórmula.</li><li>Indica una referencia de celda inválida.</li><li>Es un problema de presentación posible, no el error de referencia.</li><li>Corresponde a dividir entre cero, no al caso indicado.</li></ol><p>¡Foco Examen!: Corregir la referencia o deshacer si procede, no ocultar el error.</p><a href="https://support.microsoft.com/en-us/excel/how-to-correct-a-ref-error">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T19-EXCEL-011" data-key="3"><legend>11. Una hoja tiene encabezados en fila 1 y ocupa cinco páginas al imprimir. Quieres que la fila 1 aparezca arriba de cada página impresa sin duplicar datos. ¿Qué opción usas?</legend>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-011" value="0"> A. Desactivar Mostrar cuadrícula</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-011" value="1"> B. Inmovilizar paneles solamente</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-011" value="2"> C. Repetir manualmente la fila tras cada 20 registros</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-011" value="3"> D. Imprimir títulos, filas a repetir en extremo superior: $1:$1</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 11" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>D</strong></p><ol type="A"><li>Mostrar cuadrícula no repite encabezados.</li><li>Inmovilizar afecta la visualización, no los títulos impresos.</li><li>Duplicar datos altera la hoja y depende de paginación.</li><li>Imprimir títulos repite la fila en cada página según paginación.</li></ol><p>¡Foco Examen!: Imprimir títulos no es área de impresión ni inmovilización.</p><a href="https://support.microsoft.com/en-au/excel/repeat-specific-rows-or-columns-on-every-printed-page">Fuente de consulta</a></details></fieldset>
+<fieldset id="JCCM-AUX-T19-EXCEL-012" data-key="0"><legend>12. Un libro tiene las hojas Enero, Febrero y Marzo, contiguas en ese orden, con B2=12, 8 y 15 respectivamente. En otra hoja escribes =SUMA(Enero:Marzo!B2). ¿Cuál es el resultado?</legend>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-012" value="0"> A. 35</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-012" value="1"> B. 27</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-012" value="2"> C. 12</label>
+<label><input type="radio" name="JCCM-AUX-T19-EXCEL-012" value="3"> D. 15</label>
+<button type="button" aria-label="Dejar en blanco la pregunta 12" hidden>Dejar en blanco</button><details><summary>Ver explicación</summary><p>Correcta <strong>A</strong></p><ol type="A"><li>La referencia 3D suma B2 de todas las hojas entre los extremos:12+8+15=35.</li><li>27 omite la hoja Febrero.</li><li>Solo sería el valor de Enero.</li><li>Solo sería el valor de Marzo.</li></ol><p>¡Foco Examen!: Referencia 3D incluye hojas intermedias; revisar orden de pestañas.</p><a href="https://support.microsoft.com/en-au/excel/create-a-3-d-reference-to-the-same-cell-range-on-multiple-worksheets">Fuente de consulta</a></details></fieldset>
+</section><div class="controls"><button id="corregir" type="button">Corregir test</button><button id="repetir" type="button" hidden>Repetir test</button></div><p id="resultado" role="status" tabindex="-1"></p>
+<h2 id="caso">Supuesto de repaso: 15 minutos</h2><p>Un registro ficticio de cinco actividades, sin datos personales. B2:B6 contiene 20, 0, celda vacía, 10 y 5. C2=0,125 y C3=12,346. En otra zona C9 tiene =&#36;A9*C&#36;8 y copias a D10. La hoja impresa ocupa cuatro páginas con rótulos en fila 1. Usa Excel 2019 en español o resuelve a mano.</p>
+<ol><li>Calcula SUMA, PROMEDIO, CONTAR y CONTARA de B2:B6.</li><li>¿Qué mostraría C2 con formato porcentaje de un decimal? ¿Qué devuelve REDONDEAR(C3;2) y qué diferencia hay con formato?</li><li>Escribe la fórmula resultante de copiar C9 a D10, respetando las referencias mixtas.</li><li>Repite los rótulos al imprimir sin duplicarlos; explica cómo borrar un importe incorrecto manteniendo el formato de la celda.</li></ol><p>Cuatro decisiones, un punto por respuesta razonada. No es puntuación oficial.</p>
+<details><summary>1. Estadísticas</summary><p>SUMA=35, PROMEDIO=8,75 (35/4), CONTAR=4, CONTARA=4. Cero es un dato y la celda realmente vacía no cuenta. Punto si obtienes los cuatro valores.</p></details>
+<details><summary>2. Valores y formatos</summary><p>C2 se muestra 12,5 %; valor sigue 0,125. REDONDEAR(C3;2) devuelve 12,35, mientras el formato de dos decimales muestra esa cifra conservando 12,346 con precisión ordinaria. Punto si haces ambos cálculos y distingues formato.</p></details>
+<details><summary>3. Copia</summary><p><code>=&#36;A10*D&#36;8</code>. Columna A y fila 8 fijas; fila relativa avanza de 9 a 10 y columna C a D. Punto si conservas signos y posiciones correctas.</p></details>
+<details><summary>4. Impresión y borrado</summary><p>Imprimir títulos, filas a repetir arriba $1:$1, verificar vista previa. Borrar contenido en celda elegida conserva formato y posición, no desplazar ni eliminar fila. Punto si explicas ambos.</p></details></main><script>
+const cards = [...document.querySelectorAll('#preguntas fieldset')];
+const check = document.getElementById('corregir');
+const reset = document.getElementById('repetir');
+const result = document.getElementById('resultado');
+function prepare() {
+  cards.forEach(card => {
+    const details = card.querySelector('details');
+    details.hidden = true;
+    details.open = false;
+    card.querySelectorAll('input').forEach(input => {
+      input.checked = false;
+      input.disabled = false;
+    });
+    const blank = card.querySelector('button');
+    blank.hidden = false;
+    blank.onclick = () => {
+      card.querySelectorAll('input').forEach(input => input.checked = false);
+      card.querySelector('input').focus();
+    };
+  });
+  result.textContent = '';
+  reset.hidden = true;
+  check.hidden = false;
+}
+check.onclick = () => {
+  let hits = 0, misses = 0;
+  cards.forEach((card, i) => {
+    const choice = card.querySelector('input:checked');
+    let verdict = 'En blanco';
+    if (choice && choice.value === card.dataset.key) {
+      hits++;
+      verdict = 'Acierto';
+    } else if (choice) {
+      misses++;
+      verdict = 'Error';
+    }
+    const detail = card.querySelector('details');
+    detail.querySelector('summary').textContent = 'Pregunta ' + (i + 1) + ' · ' + verdict + ' · Ver explicación';
+    detail.hidden = false;
+    card.querySelectorAll('input').forEach(input => input.disabled = true);
+    card.querySelector('button').hidden = true;
+  });
+  check.hidden = true;
+  reset.hidden = false;
+  result.textContent = 'Aciertos ' + hits + ' · Errores ' + misses + ' · En blanco ' + (cards.length - hits - misses) + '. Revisa las explicaciones bajo cada pregunta.';
+  result.focus();
+};
+reset.onclick = () => {
+  prepare();
+  cards[0].querySelector('input').focus();
+};
+prepare();
+</script></body></html>
