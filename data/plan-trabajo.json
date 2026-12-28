@@ -496,7 +496,10 @@
             "content/jccm-2026/derechos-garantias-ce-auxiliar.html",
             "content/jccm-2026/cortes-organizacion-auxiliar.html",
             "content/jccm-2026/gobierno-auxiliar.html",
-            "content/jccm-2026/tema-07-mapa-cotejo.md"
+            "content/jccm-2026/tema-07-mapa-cotejo.md",
+            "content/diputacion-toledo-auxiliar-c2/tema-10/preguntas.json",
+            "content/diputacion-toledo-auxiliar-c2/simulacros.json",
+            "content/jccm-2026/archivos-auxiliar.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -612,7 +615,8 @@
             "28/12/2026 · Auxiliar C2 T1 arts. 81–96 CE: guía, 12 preguntas, 48 explicaciones, ficha y supuesto de veto. Probadas 91 combinaciones de recuento y reinicio en DOM simulado. T5: se añaden los originales DOCM de Registro Único y Cl@ve cotejados por DOT #8146631382, publicidad de calidad y buzón de simplificación. Banco de 88 preguntas sin cambios. Pendiente publicación agrupada y QA web.",
             "28/12/2026 · Lote 885 publicado y comprobado. T1 CE arts. 81–96, 117–127 y 128–136 con 36 preguntas, 144 explicaciones y tres supuestos. T5 fuentes de Registro Único y Cl@ve. T6 manual y ficha de archivos y transparencia. Bancos T5 y T6 intactos y coincidentes con M01. Actions 52300868491 y Pages 52300947124 correctos. 14 archivos cotejados con site. 273 combinaciones locales de puntuación y reinicio. En Pages, tres accesos en índice y visor, 1 acierto, 1 error y 10 blancos por test, 12 explicaciones y bloqueo de 48 opciones, reinicio con teclado y sin desbordamiento de página a 390 px.",
             "28/12/2026 · Auxiliar C2 T1. La Corona (arts. 56–65 CE) e integración de Dot para organización territorial, Tribunal Constitucional y reforma (137–169 CE, #8152960445 y #8151332894). Reserva #8153676613. Cotejo con CE consolidada, reforma del art. 69.3 y LOTC. Tres fichas con caso y 36 preguntas, 144 alternativas explicadas. Validador de programas y visor completo y filtrado por cuerpo, 273 combinaciones de puntuación y 18 recorridos en DOM simulado. Matriz provisional. Pendiente comprobar publicación y navegación real.",
-            "28/12/2026 · Lote 887 (35d37ac6, site f7c29512). T1 C2 con seis prácticas nuevas de principios y derechos, Corona, Cortes, Gobierno y Administración, organización territorial y Tribunal Constitucional y reforma. 72 preguntas con 288 explicaciones y seis supuestos. T7 con mapa, seis ejercicios y correcciones en La Puebla T9 y Diputación C2 T10. Sin cambio de claves. Corregida referencia de DIP-C2-SIM-005-R5 tras fallo 886. Radar distingue plazo general y seguimiento local. Verificados los 20 archivos contra site. Pages 52350427845 correcto. Nueve enlaces en el índice y prueba de corrección por teclado en las seis prácticas nuevas a ancho móvil, sin desbordamiento horizontal."
+            "28/12/2026 · Lote 887 (35d37ac6, site f7c29512). T1 C2 con seis prácticas nuevas de principios y derechos, Corona, Cortes, Gobierno y Administración, organización territorial y Tribunal Constitucional y reforma. 72 preguntas con 288 explicaciones y seis supuestos. T7 con mapa, seis ejercicios y correcciones en La Puebla T9 y Diputación C2 T10. Sin cambio de claves. Corregida referencia de DIP-C2-SIM-005-R5 tras fallo 886. Radar distingue plazo general y seguimiento local. Verificados los 20 archivos contra site. Pages 52350427845 correcto. Nueve enlaces en el índice y prueba de corrección por teclado en las seis prácticas nuevas a ancho móvil, sin desbordamiento horizontal.",
+            "28/12/2026 · Auxiliar C2 T6. Doce preguntas originales con 48 explicaciones y supuesto sobre los artículos 5, 6, 10, 14, 15 y 39 de la Ley 19/2002, al margen del banco de 100. T7. Revisadas 400 alternativas en 100 referencias y adaptaciones con solapamientos. Se corrige la ambigüedad de DT-C2-T10-017 y DIP-C2-SIM-006-Q28 manteniendo la clave D. Pruebas locales de visor, seis simulacros y 330 copias superadas."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -625,7 +629,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "T1: cotejar por inciso los nueve bloques con el programa y detectar lagunas de evaluación. T7: contrastar las alternativas antes de acreditar cobertura. Revisar Ley 19/2002 (arts. 5, 6, 10, 14, 15 y 39) y desarrollo reglamentario T5–6. Conservar fuentes M01. Pendiente cotejo por apartados T2–3 y Office 2019 en escritorio.",
+          "nextAction": "Completar cotejo de desarrollo reglamentario T5–6 y evaluación de conservación, garantías y derechos T7. T1: revisar incisos de los nueve bloques. Conservar fuentes M01. Pendiente T2–3 y Office 2019 en escritorio.",
           "priority": "ALTA"
         },
         {
@@ -875,9 +879,9 @@
         {
           "id": "STUDY-EXAM-ARCHIVE-01",
           "title": "Hemeroteca de exámenes reales y pool transversal de preguntas oficiales",
-          "state": "EN_CURSO",
+          "state": "HECHO",
           "acceptance": "Primera entrega usable: localizar al menos tres cuestionarios reales de dos organismos distintos, incluyendo reutilización del examen La Puebla existente sin duplicarlo, y al menos una nueva pareja cuestionario/plantilla oficial. Catálogo con organismo, puesto/subgrupo, convocatoria, fecha, ejercicio, URL oficial, versión, procedencia y condiciones de reutilización. Importador normalizado e idempotente para preguntas/opciones, claves definitivas/provisionales/no acreditadas, reservas y anulaciones; conservar texto original, número y versión, tema y referencias al corte normativo. No incorporar preguntas con clave dudosa, anulada o desactualizada al pool activo salvo etiqueta y modo histórico no puntuable; mantener simulacro histórico fiel a la plantilla aplicable. Detectar duplicados exactos y proponer equivalencias semánticas para revisión sin perder procedencia. Integrar filtro por tema/organismo/año y modo solo preguntas oficiales en práctica existente; distinguir preguntas propias y adaptadas. Verificar conteos, deduplicación, corrección, navegación móvil/escritorio y publicación filtrada mediante CI agrupada. No copiar material de terceros sin permiso; enlazar cuando no haya reutilización autorizada.",
-          "nextAction": "Conectar el filtro por tema y el modo de preguntas oficiales con recursos históricos ya autorizados, sin mezclar preguntas propias y sin incorporar elementos sin cotejo. Comprobar navegación y puntuación en móvil y escritorio antes del cierre.",
+          "nextAction": null,
           "evidencePaths": [
             "data/plan-trabajo.json",
             "content/la-puebla/simulacros.json",
@@ -885,7 +889,8 @@
             "assets/historical-jccm-c2-2025.js",
             "content/jccm-c2-examen-2025.html",
             "content/jccm-2026/programas.html",
-            "assets/exam-archive-filters.mjs"
+            "assets/exam-archive-filters.mjs",
+            "content/la-puebla/examen-real-2026.html"
           ],
           "completedSubsteps": [
             "02/12: usuario aporta captura oficial de Toledo con pestañas acceso libre, promoción interna, bolsas y repositorio de exámenes; consulta pública confirma pestaña y UCLM confirma repositorio PTGAS por OEP y escala. Aún no se ha importado ningún cuestionario.",
@@ -905,8 +910,11 @@
             "14/12: tres parejas cuadernillo/plantilla definitiva ordinaria de JCCM, OEP 2023–2024. Cotejados seis PDF, fechas, turno y recuentos; se registran solo enlaces, diferencias de formato y sustituciones, sin copiar claves o enunciados. Node pasa y rechaza provisional.",
             "15/12/2026: Examen real Diputación C1 OPE 2026, primer ejercicio: 14 páginas transcritas, 50 ordinarias + 5 reservas, 220 alternativas, numeración original y clasificación temática orientativa. Validación estructural en memoria: 55 IDs únicos, 55 enunciados/opciones no repetidos dentro del examen, cuatro opciones cada uno y 14 páginas representadas. Sin hoja personal, clave oficial, revisión jurídica completa, segundo cotejo literal ni permiso de publicación; se conserva privado y no puntuable.",
             "25/12/2026 · Integrados los dos registros de solo enlace de Madrid TIC C1 (27/06/2026, 90 y 30 preguntas), con cuatro enlaces a cuadernillos y plantillas definitivas y filtro de organismo/año/puesto. Entrega Dot #8027367687, destino combinado #8055311080: los blobs de practice.html y catálogo coinciden exactamente con los prevalidados. Verificación independiente: 11 registros anteriores idénticos, 13 totales, ambos nuevos SOLO_ENLACE con activePoolAllowed false, catálogo publicationAllowed false, dos filas públicas y cuatro enlaces, sin modificar línea de caché TIC v5. No se copia ni activa ninguna pregunta o clave. Dot verificó previamente el funcionamiento en Chromium local 390/1280 y exportación candidata #8059192416; el lote integrado necesita publicación ordinaria y comprobación en Pages.",
-            "28/12/2026 · Hemeroteca en Pages verificada en Brave. De 10 recursos, Madrid / 2026 / Informática devuelve 2 filas con cuatro enlaces distintos de cuadernillo y plantilla. El cambio a Auxiliar devuelve cero y Quitar filtros restaura 10. En site f9776a6a se conserva TIC v5 y se excluye el catálogo privado. Se han añadido sugerencias por términos equivalentes y similitud de opciones entre ejercicios con procedencia y avisos de negación o plazo. 12 pruebas del importador superadas con casos sintéticos."
-          ]
+            "28/12/2026 · Hemeroteca en Pages verificada en Brave. De 10 recursos, Madrid / 2026 / Informática devuelve 2 filas con cuatro enlaces distintos de cuadernillo y plantilla. El cambio a Auxiliar devuelve cero y Quitar filtros restaura 10. En site f9776a6a se conserva TIC v5 y se excluye el catálogo privado. Se han añadido sugerencias por términos equivalentes y similitud de opciones entre ejercicios con procedencia y avisos de negación o plazo. 12 pruebas del importador superadas con casos sintéticos.",
+            "28/12/2026 · Primera entrega de hemeroteca verificada. Publicación 889 y Pages 52357963690, versión c542ea16. Catálogo de 13 registros, 10 recursos visibles. Filtros de organismo, año y puesto. Repaso solo oficial de La Puebla por 14 temas, 48 titulares y R1/R2 con plantilla definitiva, excluidas 18 y 34. Navegación, corrección, reintento y bloqueo durante simulacro probados en web, con prueba móvil a 390 px y escritorio. Trece pruebas del importador y cotejo de 675 preguntas de siete ejercicios con 640 selecciones históricas, cero duplicados exactos y diez pares candidatos. Se conserva el origen de cada pregunta."
+          ],
+          "closedAt": "2026-12-28",
+          "closeLimit": "Cierre de primera entrega. El repaso por tema se limita al examen reutilizable de La Puebla. El resto mantiene permisos de enlace o corrector. Sin alta en el banco vigente ni certificación de actualidad legal. Los diez pares se mantienen separados, incluidos cinco de Office 2019 frente a 365. Móvil simulado en Brave."
         },
         {
           "id": "LP-PRACT-02",
@@ -12170,6 +12178,39 @@
         "assets/exam-archive-filters.mjs"
       ],
       "limit": "El detector solo propone revisión. No valida vigencia ni autoriza copiar o puntuar. Comprobados enlaces en el DOM, sin revisar de nuevo el contenido de los cuatro PDF."
+    },
+    {
+      "id": "LOG-20261228-HEMEROTECA-889",
+      "at": "2026-12-28",
+      "taskIds": [
+        "STUDY-EXAM-ARCHIVE-01"
+      ],
+      "kind": "VERIFICADO",
+      "summary": "28/12/2026 · Primera entrega de hemeroteca verificada. Publicación 889 y Pages 52357963690, versión c542ea16. Catálogo de 13 registros, 10 recursos visibles. Filtros de organismo, año y puesto. Repaso solo oficial de La Puebla por 14 temas, 48 titulares y R1/R2 con plantilla definitiva, excluidas 18 y 34. Navegación, corrección, reintento y bloqueo durante simulacro probados en web, con prueba móvil a 390 px y escritorio. Trece pruebas del importador y cotejo de 675 preguntas de siete ejercicios con 640 selecciones históricas, cero duplicados exactos y diez pares candidatos. Se conserva el origen de cada pregunta.",
+      "evidence": [
+        "content/la-puebla/examen-real-2026.html",
+        "practice.html"
+      ],
+      "limit": "Cierre de primera entrega. El repaso por tema se limita al examen reutilizable de La Puebla. El resto mantiene permisos de enlace o corrector. Sin alta en el banco vigente ni certificación de actualidad legal. Los diez pares se mantienen separados, incluidos cinco de Office 2019 frente a 365. Móvil simulado en Brave."
+    },
+    {
+      "id": "LOG-20261228-JCCM-T6-T7-ARCHIVOS",
+      "at": "2026-12-28",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "kind": "PARCIAL",
+      "summary": "28/12/2026 · Auxiliar C2 T6. Doce preguntas originales con 48 explicaciones y supuesto sobre los artículos 5, 6, 10, 14, 15 y 39 de la Ley 19/2002, al margen del banco de 100. T7. Revisadas 400 alternativas en 100 referencias y adaptaciones con solapamientos. Se corrige la ambigüedad de DT-C2-T10-017 y DIP-C2-SIM-006-Q28 manteniendo la clave D. Pruebas locales de visor, seis simulacros y 330 copias superadas.",
+      "evidence": [
+        "content/diputacion-toledo-auxiliar-c2/tema-10/preguntas.json",
+        "content/diputacion-toledo-auxiliar-c2/simulacros.json",
+        "content/jccm-2026/archivos-auxiliar.html",
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "data/programa-jccm-auxiliar-c2-2025-2026.json"
+      ],
+      "limit": "Práctica focal, sin acreditar cobertura integral. Las referencias adaptadas de T7 no son altas nuevas."
     }
   ],
   "decisions": [
@@ -12490,10 +12531,9 @@
       {
         "id": "DESPUES",
         "title": "Preparación de fondo y mejoras acotadas",
-        "description": "JCCM activa a ritmo de fondo, objetivo interno septiembre 2027; previsión institucional último trimestre 2027, no calendario confirmado. Solo generación compartida o siguiente bloque completo cuando no desplace prioridad inmediata; conservar vigilancia e inscripción. Hemeroteca: solo exámenes oficiales pertinentes para las activas, no campañas genéricas. Mejoras funcionales solo por defecto real; bolsas dentro de Radar existente.",
+        "description": "JCCM activa a ritmo de fondo, objetivo interno septiembre 2027; previsión institucional último trimestre 2027, no calendario confirmado. Solo generación compartida o siguiente bloque completo cuando no desplace prioridad inmediata; conservar vigilancia e inscripción. Mejoras funcionales solo por defecto real; bolsas dentro de Radar existente.",
         "taskIds": [
           "JCCM-2026-01",
-          "STUDY-EXAM-ARCHIVE-01",
           "QA-SYMMETRY-01",
           "RAD-DIRECTORIO-BOLSAS-01"
         ]
@@ -12633,5 +12673,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-28T18:17:11.000Z"
+  "updatedAtUtc": "2026-12-28T18:34:55.000Z"
 }
