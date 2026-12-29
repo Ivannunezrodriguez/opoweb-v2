@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "policy": {
     "purpose": "Registro MAESTRO único, editable solo en repositorio privado opoweb-dev. opoweb-v2/data/plan-trabajo.json es copia filtrada y derivada para plan.html, nunca se edita directamente.",
     "states": [
@@ -500,7 +500,13 @@
             "content/diputacion-toledo-auxiliar-c2/tema-10/preguntas.json",
             "content/diputacion-toledo-auxiliar-c2/simulacros.json",
             "content/jccm-2026/archivos-auxiliar.html",
-            "content/jccm-2026/simplificacion-valoracion-auxiliar.html"
+            "content/jccm-2026/simplificacion-valoracion-auxiliar.html",
+            "content/diputacion-toledo/tema-17/preguntas.json",
+            "content/diputacion-toledo/tema-18/preguntas.json",
+            "content/jccm-2026/estructura-personal-auxiliar.html",
+            "content/jccm-2026/negociacion-empleo-publico-auxiliar.html",
+            "content/jccm-2026/permisos-teletrabajo-auxiliar.html",
+            "content/jccm-2026/presupuesto-ejecucion-auxiliar.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -618,7 +624,9 @@
             "28/12/2026 · Auxiliar C2 T1. La Corona (arts. 56–65 CE) e integración de Dot para organización territorial, Tribunal Constitucional y reforma (137–169 CE, #8152960445 y #8151332894). Reserva #8153676613. Cotejo con CE consolidada, reforma del art. 69.3 y LOTC. Tres fichas con caso y 36 preguntas, 144 alternativas explicadas. Validador de programas y visor completo y filtrado por cuerpo, 273 combinaciones de puntuación y 18 recorridos en DOM simulado. Matriz provisional. Pendiente comprobar publicación y navegación real.",
             "28/12/2026 · Lote 887 (35d37ac6, site f7c29512). T1 C2 con seis prácticas nuevas de principios y derechos, Corona, Cortes, Gobierno y Administración, organización territorial y Tribunal Constitucional y reforma. 72 preguntas con 288 explicaciones y seis supuestos. T7 con mapa, seis ejercicios y correcciones en La Puebla T9 y Diputación C2 T10. Sin cambio de claves. Corregida referencia de DIP-C2-SIM-005-R5 tras fallo 886. Radar distingue plazo general y seguimiento local. Verificados los 20 archivos contra site. Pages 52350427845 correcto. Nueve enlaces en el índice y prueba de corrección por teclado en las seis prácticas nuevas a ancho móvil, sin desbordamiento horizontal.",
             "28/12/2026 · Auxiliar C2 T6. Doce preguntas originales con 48 explicaciones y supuesto sobre los artículos 5, 6, 10, 14, 15 y 39 de la Ley 19/2002, al margen del banco de 100. T7. Revisadas 400 alternativas en 100 referencias y adaptaciones con solapamientos. Se corrige la ambigüedad de DT-C2-T10-017 y DIP-C2-SIM-006-Q28 manteniendo la clave D. Pruebas locales de visor, seis simulacros y 330 copias superadas.",
-            "28/12/2026 · Auxiliar C2 T5 y T6. Práctica de simplificación y valoración documental con cuatro preguntas sobre Comisión, comité técnico y catálogo y ocho sobre la norma técnica DOCM 2026/3522. 48 explicaciones y supuesto de expediente compartido. Actualizados ambos manuales, índice, visor y matriz. Verificadas las claves, reinicio y las tres combinaciones extremas de puntuación sin modificar los bancos ni los modelos M01."
+            "28/12/2026 · Auxiliar C2 T5 y T6. Práctica de simplificación y valoración documental con cuatro preguntas sobre Comisión, comité técnico y catálogo y ocho sobre la norma técnica DOCM 2026/3522. 48 explicaciones y supuesto de expediente compartido. Actualizados ambos manuales, índice, visor y matriz. Verificadas las claves, reinicio y las tres combinaciones extremas de puntuación sin modificar los bancos ni los modelos M01.",
+            "29/12/2026 · Auxiliar C2 T8. Integración parcial de #8175000036, reserva #8175435626. Tres prácticas de estructura, negociación y permisos, 32 preguntas con 128 explicaciones y tres supuestos. Añadida tabla de nacimiento y regla transitoria. TREBEP, RDL 42/2026, Ley 4/2011 y Ley 10/2026 art. 17. Corregidas 25 referencias de Diputación T17–18 sin alterar claves. Validador de programas, visor completo y filtrado, 227 combinaciones y 18 recorridos en DOM simulado. Pendientes publicación, teclado y móvil. T8 parcial. T9 pendiente de contraste DOCM 2025/7984 y 2026/9154 antes de integrar por separado.",
+            "29/12/2026 · T6 archivos y acceso con seis preguntas adicionales, T8 tabla de permisos navegable y T9 presupuesto, ejecución y subvenciones con entrada en vigor de 2027 separada."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -631,7 +639,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Revisar incisos T1 y derechos, conservación y garantías T7 según reservas. T5 comprobar aprobación efectiva de la normativa de la Comisión antes de dar por terminada la transición. T6 completar desarrollo del Decreto 26/2017. Sin duplicar materiales M01.",
+          "nextAction": "Revisar incisos T1, garantías y conservación T7 y transición T5. Completar incisos pendientes según el cotejo T9, sin duplicar M01.",
           "priority": "ALTA"
         },
         {
@@ -1577,7 +1585,8 @@
             "13/12 noche: run 49156342866, 209 fuentes únicas (51 READABLE / 144 PARTIAL / 14 ERROR), 1.148 anuncios y cero altas. Cero lecturas de bases elegibles; tres huellas PDF municipales acordes, métrica separada. 21 transiciones por ID, entre ellas Urda/Yuncler a ERROR y Nambroca/Gálvez a PARTIAL; nunca se da por recuperado el 404 SERMAS.",
             "14/12: ciclo 49411252070 SUCCESS, 1209 anuncios, 14 altas, 12/12 bases leídas y feed aún no público. Corregida lectura focal BOP 5735: el plazo procede de 4.1 (20 hábiles tras BOE), no de la mención previa de titulación. Prueba real PDF PASS con contraprueba. No se afirma apertura ni reintento de SERMAS.",
             "15/12: habilitada una relectura acotada del registro histórico BOP 5735 dentro del cupo ordinario; PDF oficial, control de versión y suite general PASS. Sin nueva medición real o fecha de apertura.",
-            "15/12: Yuncler web 500 y /info.0 sin contenido en consulta directa; tablón oficial /board 200 y fue analizado localmente. Ruta principal y caché ajustadas al tablón con mismo ID/cupo; no hay 0 ofertas inferidas de 0 candidatos, ni avisos de primera lectura. Urda /board respondió localmente; sin cambio. Falta siguiente ciclo habitual."
+            "15/12: Yuncler web 500 y /info.0 sin contenido en consulta directa; tablón oficial /board 200 y fue analizado localmente. Ruta principal y caché ajustadas al tablón con mismo ID/cupo; no hay 0 ofertas inferidas de 0 candidatos, ni avisos de primera lectura. Urda /board respondió localmente; sin cambio. Falta siguiente ciclo habitual.",
+            "29/12/2026 · Regresión UCLM y reintento acotado del RSS BOCM ante fallos de transporte verificados en pruebas locales."
           ],
           "remainingSubsteps": [
             "Clasificar 40 ERROR por timeout, DNS/SSL, HTTP, bloqueo, URL y parseo; separar caída temporal de fallo persistente.",
@@ -1599,7 +1608,8 @@
             "data/radar.json",
             "practice.html",
             "assets/practice.js",
-            "assets/radar-employment.mjs"
+            "assets/radar-employment.mjs",
+            "radar.html"
           ],
           "completedSubsteps": [
             "Filtros implementados",
@@ -1633,7 +1643,8 @@
             "13/12: auditada cobertura de expediente reproducible sobre 1.657 registros brutos, 1.628 tras excluir navegación. Dos tienen campo de evidencia, ninguno cumple las condiciones de la clave de notificación; cero grupos observables. Subcohortes: 241 recientes (1 con evidencia), 632 accionables por clasificador (1). Fixtures de turnos, IDs y URLs; diagnóstico agregado no altera selección, rastreo ni avisos.",
             "13/12: primera pareja oficial real BOE-A-2026-24345 y BOP 218, anuncio 5248, El Viso 2860/2026. Dos IDs históricos y una clave de aviso verificada localmente con ambos documentos íntegros. No se fusiona el feed; alias de aviso acotado y compatible con el registro previo por cualquiera de los dos IDs. El expediente anterior y casos ambiguos no se enlazan.",
             "13/12 noche: el feed exacto del run 49156342866 mantuvo ambos IDs de Olías como históricos (3+4) y clasificó plazas laborales fijas por oposición con bolsa temporal separada. La pareja El Viso conservó IDs y fuentes, con una clave común usable (2/1.628 registros, sin fusionar). Selector de candidatos: 0. Envíos desactivados.",
-            "15/12: feed de Pages idéntico al snapshot privado; ambas convocatorias de Olías conservan ID y antigüedad, y el filtro de vínculo distingue plaza fija de bolsa temporal en móvil/escritorio."
+            "15/12: feed de Pages idéntico al snapshot privado; ambas convocatorias de Olías conservan ID y antigüedad, y el filtro de vínculo distingue plaza fija de bolsa temporal en móvil/escritorio.",
+            "29/12/2026 · Filtros de ofertas y seguimiento local, etiquetas de inscripción y prueba de privacidad actualizados."
           ],
           "remainingSubsteps": [
             "Verificar la misma pareja BOE/BOP en el siguiente ciclo natural; ya hay cotejo documental y reproducción local sobre el feed real.",
@@ -12231,6 +12242,32 @@
         "data/matriz-jccm-auxiliar-c2-2025-2026.json"
       ],
       "limit": "Norma técnica de ámbito específico. No se presume aprobada la normativa de desarrollo de la Comisión a partir de un proyecto ni se acredita cobertura íntegra."
+    },
+    {
+      "id": "LOG-20261229-JCCM-RADAR",
+      "at": "2026-12-29",
+      "taskIds": [
+        "JCCM-2026-01",
+        "RAD-12",
+        "RAD-13"
+      ],
+      "kind": "PARCIAL",
+      "summary": "JCCM C2 temas 6, 8 y 9. Radar con filtros de empleo, seguimiento local, regresión UCLM y reintento BOCM. Pruebas locales de Radar, programas y visor superadas.",
+      "evidence": [
+        "assets/radar-quality.js",
+        "assets/radar.js",
+        "radar.html",
+        "content/jccm-2026/index.html",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/permisos-teletrabajo-auxiliar.html",
+        "content/jccm-2026/tema-06-manual.md",
+        "content/jccm-2026/tema-06-ficha.md",
+        "content/jccm-2026/simplificacion-valoracion-auxiliar.html",
+        "content/jccm-2026/subvenciones-auxiliar.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "content/jccm-2026/presupuesto-ejecucion-auxiliar.html"
+      ],
+      "limit": "Comprobar Pages, privacidad en Chromium y recuperación real de Madrid en un rastreo posterior. Sin cierre integral."
     }
   ],
   "decisions": [
@@ -12693,5 +12730,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-28T18:44:23.000Z"
+  "updatedAtUtc": "2026-12-29T09:28:54.000Z"
 }

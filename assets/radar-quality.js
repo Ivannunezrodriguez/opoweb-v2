@@ -12,6 +12,9 @@ const generic=/^(?:resoluci[oó]n|anuncio|convocatoria|oferta de empleo p[uú]bl
 function clean(s){return String(s??'').replace(/\s+/g,' ').trim()}
 function rawRole(title){
   const t=clean(title);
+  // BOE role paragraphs may use the official spelling Auxiliar-Administrativo/a.
+  // Match only the explicitly named compound after plaza(s) de/para; do not infer group or qualification.
+  if(/\bplazas?\s+(?:de|para)\s+auxiliar(?:es)?\s*[-–‑]\s*administrativ[oa]s?(?:\s*\/\s*[ao]s?)?(?=\s*(?:[,.;—]|$)|\s+(?:pertenecient[ea]s?|por|mediante|en\s+turno)\b)/i.test(t))return 'Auxiliar Administrativo';
   let match=t.match(/(?:\b(?:\d+|un[ao]?|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\s+)?plazas?\s+(?:de|para)\s+(.{2,110}?)(?=\s+(?:de la plantilla|de personal|por el sistema|con car[aá]cter|mediante|en turno|en acceso|a tiempo|por concurso|,|\.|;|—)|$)/i);
   if(match){
     const value=clean(match[1]).replace(/^(?:personal\s+(?:laboral|funcionario)\s+de\s+)/i,'').replace(/\s+(?:por\s+(?:turno|el|concurso)|en\s+turno|en\s+(?:Getafe|Toledo)|adscrit[oa]\s+al|del\s+Ayuntamiento).*$/i,'').trim();
@@ -85,9 +88,18 @@ export function normalizeOpportunity(o,asOf){
  // and explicit title; never infer a closure date or merge different pools.
  // https://www.comunidad.madrid/empleo/bolsas-unicas-permanentemente-abiertas
  const madridFirstBlock=o.source==='DIRECT'&&/^https:\/\/sede\.comunidad\.madrid\/oferta-empleo\/[a-z0-9-]+(?:\?[^#]*)?$/i.test(o.officialUrl||'')&&/^Bolsa de trabajo\b.*\bBloque I\s*$/i.test(title);
- const phaseFollowup=madridFirstBlock||followup.test(title)||amendNotice.test(title)||existingBagStatus.test(title)||/\b(?:composici[oó]n\s+de\s+(?:la\s+)?(?:ampliaci[oó]n\s+de\s+)?bolsa|bolsa\s+[uú]nica\s+provisional|exclusi[oó]n\s+temporal\s+o\s+alta\s+de\s+la\s+bolsa)\b/i.test(title);
+ const uclmFinalPool=o.source==='DIRECT'&&/^UCLM tablón(?:\s*·|$)/i.test(o.organism||'')&&/^https:\/\/www\.sede\.uclm\.es\/eAdmin\/Tablon\.do\?action=verAnuncio&id=[0-9a-f]{16}$/i.test(o.officialUrl||'')&&/\bbolsa de trabajo definitiva por campus\b/i.test(title)&&!/\b(?:convocatori[ao]s?|solicitud(?:es)?|inscripci[oó]n|apertura|ampliaci[oó]n)\b/i.test(title);
+ const phaseFollowup=uclmFinalPool||madridFirstBlock||followup.test(title)||amendNotice.test(title)||existingBagStatus.test(title)||/\b(?:composici[oó]n\s+de\s+(?:la\s+)?(?:ampliaci[oó]n\s+de\s+)?bolsa|bolsa\s+[uú]nica\s+provisional|exclusi[oó]n\s+temporal\s+o\s+alta\s+de\s+la\s+bolsa)\b/i.test(title);
  const role=clean(o.position)||rawRole(title);
  const knownRole=!!role && roleNames.test(role);
+ // Exact reviewed restrictions: preserve the historical entry but do not
+ // present a closed access route as a candidate for general recruitment.
+ const restrictedAccess=o.source==='BOE'&&o.id==='6313802c46276877fb24'&&
+  /^https:\/\/(?:www\.)?boe\.es\/diario_boe\/txt\.php\?id=BOE-A-2026-27058$/.test(o.officialUrl||'')&&/Ayuntamiento de Alcorc[oó]n/i.test(title)?
+  'Promoción interna según BOE-A-2026-27058; no acceso libre.':
+  o.source==='BOP Toledo'&&o.id==='8e77c185e0380180e1ea'&&
+  /^https:\/\/bop\.diputoledo\.es\/webEbop\/DocGet\?id=26125875(?:;|%3B)0&insert_number=5884&insert_year=2026$/i.test(o.officialUrl||'')&&/funcionarizaci[oó]n del personal laboral activo/i.test(title)?
+  'Funcionarización reservada al personal laboral fijo activo de Montesclaros (base tercera BOP 5884/2026).':null;
  const officialUrl=/^https:\/\//i.test(o.officialUrl||'')?o.officialUrl:null;
  // Discrepancias entre reglas documentadas bloquean la fecha automática hasta cotejo oficial.
  const deadlineConflict=Boolean(o.applicationRuleConflict||o.deadlineDisputed);
@@ -98,8 +110,12 @@ export function normalizeOpportunity(o,asOf){
  const offersMention=/\bOEP\b|oferta\s+de\s+empleo\s+p[uú]blico/i.test(title);
  const explicitCall=/\bconvocatori[ao]s?\s+(?:para\s+proveer|de\s+plazas|de\s+proceso|del\s+proceso)|\bse\s+convoca(?:n)?\b|\bconvocatoria\s+de\s+acceso\b/i.test(title);
  const isOffer=o.tipoPublicacion==='OFERTA_EMPLEO_PUBLICO_NO_CONVOCATORIA' || (offersMention&&!explicitCall);
+ // Valdemoro reports completed/archived recruitment in the official detail
+ // title AND slug. Keep its historical record without inventing a deadline.
+ // If an explicit current/future deadline conflicts, leave review unchanged.
+ const valdemoroTerminal=o.source==='DIRECT'&&/^https:\/\/www\.valdemoro\.es\/ope\/[a-z0-9-]+-(?:archivad[oa]|concluid[oa])\/?(?:\?[^#]*)?$/i.test(o.officialUrl||'')&&/\b(?:archivad[oa]|concluid[oa])\)?$/i.test(title)&&(!iso||iso<asOf)&&!deadlineConflict;
  const closed=!!iso && iso<asOf;
- const status=isOffer?'PREVISTA':phaseFollowup?'SEGUIMIENTO':closed?'CERRADA':iso?'PLAZO_ABIERTO':'REVISAR';
+ const status=valdemoroTerminal?'CERRADA':isOffer?'PREVISTA':phaseFollowup?'SEGUIMIENTO':closed?'CERRADA':iso?'PLAZO_ABIERTO':'REVISAR';
  const vacancies=vacancyConflict?null:((Number.isInteger(o.vacancies)&&o.vacancies>0)?o.vacancies:countVacancies(title));
  const qualification=clean(o.qualification);
  const knownQualification=qualification&&!qualificationDefault.test(qualification);
@@ -112,20 +128,22 @@ export function normalizeOpportunity(o,asOf){
  // An academic match is not an admission decision. A complete, manually
  // reviewed assessment must be tied to the actual qualification evidence
  // and all mandatory requirements, not to a job group or a stale flag.
- const compatibility=ineligible?'NO_CUMPLE':'REVISAR';
+ const compatibility=restrictedAccess||ineligible?'NO_CUMPLE':'REVISAR';
  const qualificationAssessment=ineligible?'NO_CUMPLE':knownQualification?'REVISAR':'SIN_ACREDITAR';
  const additionalAdmissionPending=Array.isArray(o.additionalRequirements)&&o.additionalRequirements.some(r=>r&&typeof r.literal==='string'&&r.literal.trim());
  const access=clean(o.access);
  const kind=isOffer?'Oferta de empleo (sin convocatoria)':/\b(?:bolsa|lista\s+de\s+espera)\b/i.test(title)?'Bolsa':/\bsustituci[oó]n(?:es)?\b|\bsuplencia(?:s)?\b/i.test(title)?'Sustitución':/\binterin(?:o|a|os|as|idad|idades)\b/i.test(title)?'Interinidad':/contrataci[oó]n\s+temporal|personal\s+laboral\s+temporal|contrato\s+temporal/i.test(title)?'Temporal':/personal\s+laboral\s+fijo|contrato\s+indefinido/i.test(title)?'Laboral fijo':/funcionari[oa]\s+de\s+carrera/i.test(title)?'Funcionario de carrera':/plazas?|convocatoria|bases/i.test(title)?'Oposición / proceso selectivo':'Por determinar';
- const actionable=!navigationOnly && !isOffer && !phaseFollowup && !ineligible && !deadlineConflict && !vacancyConflict && knownRole && !!officialUrl;
+ const actionable=!valdemoroTerminal && !navigationOnly && !isOffer && !phaseFollowup && !restrictedAccess && !ineligible && !deadlineConflict && !vacancyConflict && knownRole && !!officialUrl;
  return {
   ...o,title,navigationOnly,position:knownRole?role:null,organism:institution(o),
   location:municipality(o),vacancies,deadlineConflict,vacancyConflict,deadline:isOffer?null:(iso?o.deadline:null),
   deadlineIso:isOffer?null:iso,group,qualification:knownQualification?qualification:null,
   access:access&&!qualificationDefault.test(access)?access:null,
-  kind,state:ineligible?'NO_ACCESIBLE':(vacancyConflict&&!isOffer&&!phaseFollowup?'REVISAR':status),phaseFollowup,offerWithoutCall:isOffer,notAccessible:!!ineligible,actionable,knownQualification:!!knownQualification,
+  ...(restrictedAccess?{reason:restrictedAccess}:{}),
+  kind,state:valdemoroTerminal?'CERRADA':restrictedAccess||ineligible?'NO_ACCESIBLE':(vacancyConflict&&!isOffer&&!phaseFollowup?'REVISAR':status),phaseFollowup,offerWithoutCall:isOffer,notAccessible:!!(restrictedAccess||ineligible),actionable,knownQualification:!!knownQualification,
   completeness:(knownRole?1:0)+(vacancies!=null?1:0)+(iso?1:0)+(knownQualification?1:0)+(group!=='REVISAR'?1:0),
   informationPending:!knownRole||!iso||!knownQualification,
+  ...(valdemoroTerminal?{reason:'El detalle oficial municipal identifica el proceso como archivado o concluido. No abre un nuevo plazo.'}:{}),
   compatibility,qualificationAssessment,additionalAdmissionPending,
   officialUrl
  };

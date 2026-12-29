@@ -1071,7 +1071,7 @@
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Seis casos compartidos y fuentes focales ya contrastados. Quedan por completar los incisos y validar un banco propio; no cuenta como tema acreditado.",
+      "pendiente": "Cotejo focal de los tres incisos y 32 preguntas complementarias verificadas; 12 de planificación y materiales comunes conservados. Falta acreditar alcance integral del TREBEP y Ley 4/2011, incluidos apartados no evaluados y disposiciones. No cuenta como tema acreditado.",
       "desarrolloFocal": {
         "fecha": "2026-12-14",
         "alcance": "Clases de personal, vínculo, reservas, interinidad, dirección y RPT.",
@@ -1084,8 +1084,117 @@
         "casosSinPuntuacion": 6
       },
       "practicasRelacionadas": [
-        "content/jccm-2026/auxiliar-c2-planificacion-personal.html"
-      ]
+        "content/jccm-2026/auxiliar-c2-planificacion-personal.html",
+        "content/jccm-2026/negociacion-empleo-publico-auxiliar.html",
+        "content/jccm-2026/estructura-personal-auxiliar.html",
+        "content/jccm-2026/permisos-teletrabajo-auxiliar.html"
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-29",
+        "incisos": [
+          {
+            "inciso": "La organización del personal de la Administración de la Junta de Comunidades de Castilla-La Mancha",
+            "alcance": "Ley 4/2011 arts. 20–36, TREBEP 71–77, puesto/plaza, áreas/subáreas, RPT y complementarios, titulación y adscripción",
+            "ruta": "content/jccm-2026/estructura-personal-auxiliar.html"
+          },
+          {
+            "inciso": "El Texto Refundido de la Ley del Estatuto Básico del Empleado Público",
+            "alcance": "TREBEP 31–51 y 99–100; negociación, órganos, jornada, permisos, reforma RDL 42/2026 y transitoria",
+            "rutas": [
+              "content/jccm-2026/negociacion-empleo-publico-auxiliar.html",
+              "content/jccm-2026/permisos-teletrabajo-auxiliar.html"
+            ]
+          },
+          {
+            "inciso": "La Ley de Empleo Público de Castilla-La Mancha",
+            "alcance": "Ley 4/2011 arts. 20–36 y 146–163, incluida DA14.i según Ley 10/2026, reforma aún no consolidada; reutilización de materiales de La Puebla y Diputación, no todos los apartados",
+            "rutas": [
+              "content/jccm-2026/negociacion-empleo-publico-auxiliar.html",
+              "content/jccm-2026/estructura-personal-auxiliar.html",
+              "content/jccm-2026/permisos-teletrabajo-auxiliar.html"
+            ]
+          }
+        ],
+        "fuentes": [
+          {
+            "norma": "TREBEP",
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+            "actualizacion": "2026-11-25"
+          },
+          {
+            "norma": "Ley 4/2011",
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7752",
+            "actualizacionConsolidado": "2026-04-16"
+          },
+          {
+            "norma": "RDL 42/2026",
+            "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700"
+          },
+          {
+            "norma": "Ley 10/2026, art.17",
+            "url": "https://www.boe.es/ccaa/docm/2026/236/q42191-42240.pdf#page=39"
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/negociacion-empleo-publico-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T08-NEG-001",
+              "JCCM-AUX-T08-NEG-002",
+              "JCCM-AUX-T08-NEG-003",
+              "JCCM-AUX-T08-NEG-004",
+              "JCCM-AUX-T08-NEG-005",
+              "JCCM-AUX-T08-NEG-006",
+              "JCCM-AUX-T08-NEG-007",
+              "JCCM-AUX-T08-NEG-008",
+              "JCCM-AUX-T08-NEG-009",
+              "JCCM-AUX-T08-NEG-010",
+              "JCCM-AUX-T08-NEG-011",
+              "JCCM-AUX-T08-NEG-012"
+            ],
+            "alternativasExplicadas": 48,
+            "supuestos": 1,
+            "shaGit": "a4dc35f45fd941cbb6f36e8f865cf0a3d3e10d8f"
+          },
+          {
+            "ruta": "content/jccm-2026/estructura-personal-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T08-EST-001",
+              "JCCM-AUX-T08-EST-002",
+              "JCCM-AUX-T08-EST-003",
+              "JCCM-AUX-T08-EST-004",
+              "JCCM-AUX-T08-EST-005",
+              "JCCM-AUX-T08-EST-006",
+              "JCCM-AUX-T08-EST-007",
+              "JCCM-AUX-T08-EST-008"
+            ],
+            "alternativasExplicadas": 32,
+            "supuestos": 1,
+            "shaGit": "b6101266ef16f00db0f9b5cf605c06f80881ac34"
+          },
+          {
+            "ruta": "content/jccm-2026/permisos-teletrabajo-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T08-PER-001",
+              "JCCM-AUX-T08-PER-002",
+              "JCCM-AUX-T08-PER-003",
+              "JCCM-AUX-T08-PER-004",
+              "JCCM-AUX-T08-PER-005",
+              "JCCM-AUX-T08-PER-006",
+              "JCCM-AUX-T08-PER-007",
+              "JCCM-AUX-T08-PER-008",
+              "JCCM-AUX-T08-PER-009",
+              "JCCM-AUX-T08-PER-010",
+              "JCCM-AUX-T08-PER-011",
+              "JCCM-AUX-T08-PER-012"
+            ],
+            "alternativasExplicadas": 48,
+            "supuestos": 1,
+            "shaGit": "e170f3050c8a218a725f7fd43063c9c0fb7b9cf8"
+          }
+        ],
+        "alcance": "Parcial, no equivale a cobertura integral ni a nueva certificación del banco común."
+      }
     },
     {
       "numero": 9,
@@ -1098,7 +1207,7 @@
       "incisosAuditados": [],
       "normasYArticulosVerificados": [],
       "preguntasVerificadas": [],
-      "pendiente": "Contrastar los incisos del programa y los ejercicios, incluidas las explicaciones, antes de acreditar cobertura.",
+      "pendiente": "Tres incisos cotejados focalmente; 24 preguntas con 96 alternativas explicadas (12 presupuesto/ejecución y 12 subvenciones), dos supuestos y cuatro comprobaciones normativas sin puntuar. Material común conservado. Falta certificar alcance íntegro de los apartados, normativa anual y reglamentaria. No cuenta como tema acreditado.",
       "desarrolloFocal": {
         "fecha": "2026-12-14",
         "ruta": "content/jccm-2026/presupuesto-comun.html",
@@ -1108,8 +1217,95 @@
       },
       "practicasRelacionadas": [
         "content/jccm-2026/presupuesto-comun.html",
-        "content/jccm-2026/subvenciones-auxiliar.html"
-      ]
+        "content/jccm-2026/subvenciones-auxiliar.html",
+        "content/jccm-2026/presupuesto-ejecucion-auxiliar.html",
+        "content/jccm-2026/modificaciones-presupuesto-administrativo.html",
+        "content/jccm-2026/ejecucion-gasto-administrativo.html",
+        "content/jccm-2026/subvenciones-administrativo.html"
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-29",
+        "incisos": [
+          {
+            "inciso": "El presupuesto de la Junta de Comunidades de Castilla-La Mancha",
+            "alcance": "TRH 35–57, foco 35–44,46–49; normativa anual vigente según ejercicio; material común y modificaciones",
+            "rutas": [
+              "content/jccm-2026/presupuesto-ejecucion-auxiliar.html",
+              "content/jccm-2026/presupuesto-comun.html",
+              "content/jccm-2026/modificaciones-presupuesto-administrativo.html"
+            ]
+          },
+          {
+            "inciso": "La ejecución del presupuesto",
+            "alcance": "TRH 58–68, foco 65–68 y cierre; reglas generales, distinción nueva Ley 11/2026 desde 01/01/2027; casos anteriores",
+            "rutas": [
+              "content/jccm-2026/presupuesto-ejecucion-auxiliar.html",
+              "content/jccm-2026/ejecucion-gasto-administrativo.html"
+            ]
+          },
+          {
+            "inciso": "Régimen jurídico y presupuestario de las subvenciones públicas en la Administración de la Junta de Comunidades de Castilla-La Mancha",
+            "alcance": "TRH 69–81, Ley 38/2003, reglamento y Decreto 85/2025 original; overlay no puntuable y presupuesto 2027 de vigencia futura",
+            "rutas": [
+              "content/jccm-2026/subvenciones-auxiliar.html",
+              "content/jccm-2026/subvenciones-administrativo.html"
+            ]
+          }
+        ],
+        "fuentes": [
+          {
+            "norma": "TRH DL 1/2002",
+            "url": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021",
+            "actualizacionConsolidado": "2025-12-29"
+          },
+          {
+            "norma": "Ley 38/2003",
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977"
+          },
+          {
+            "norma": "Decreto 85/2025",
+            "url": "https://docm.jccm.es/portaldocm/descargarArchivo.do?ruta=2025%2F10%2F27%2Fpdf%2F2025_7984.pdf&tipo=rutaDocm",
+            "vigenteDesde": "2025-11-16"
+          },
+          {
+            "norma": "Ley 11/2026",
+            "url": "https://docm.jccm.es/portaldocm/descargarArchivo.do?ruta=2026%2F12%2F29%2Fpdf%2F2026_9154.pdf&tipo=rutaDocm",
+            "vigenteDesde": "2027-01-01"
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/presupuesto-ejecucion-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T09-PRE-001",
+              "JCCM-AUX-T09-PRE-002",
+              "JCCM-AUX-T09-PRE-003",
+              "JCCM-AUX-T09-PRE-004",
+              "JCCM-AUX-T09-PRE-005",
+              "JCCM-AUX-T09-PRE-006",
+              "JCCM-AUX-T09-PRE-007",
+              "JCCM-AUX-T09-PRE-008",
+              "JCCM-AUX-T09-PRE-009",
+              "JCCM-AUX-T09-PRE-010",
+              "JCCM-AUX-T09-PRE-011",
+              "JCCM-AUX-T09-PRE-012"
+            ],
+            "alternativasExplicadas": 48,
+            "supuestos": 1,
+            "shaGit": "379c6b8eb919f9dc810689a903d3ba129e998877"
+          },
+          {
+            "ruta": "content/jccm-2026/subvenciones-auxiliar.html",
+            "preguntas": [],
+            "preguntasExistentesCotejadas": 12,
+            "alternativasExplicadas": 48,
+            "supuestos": 1,
+            "comprobacionesSinPuntuacion": 4,
+            "shaGit": "e4a09b59e5564adc05c2e3a9cbd7a379df62c67e"
+          }
+        ],
+        "alcance": "Parcial, no equivale a cobertura integral ni nueva certificación del banco común."
+      }
     },
     {
       "numero": 10,
