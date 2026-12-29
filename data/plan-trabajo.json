@@ -506,7 +506,8 @@
             "content/jccm-2026/estructura-personal-auxiliar.html",
             "content/jccm-2026/negociacion-empleo-publico-auxiliar.html",
             "content/jccm-2026/permisos-teletrabajo-auxiliar.html",
-            "content/jccm-2026/presupuesto-ejecucion-auxiliar.html"
+            "content/jccm-2026/presupuesto-ejecucion-auxiliar.html",
+            "content/jccm-2026/garantias-datos-auxiliar.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -626,7 +627,8 @@
             "28/12/2026 · Auxiliar C2 T6. Doce preguntas originales con 48 explicaciones y supuesto sobre los artículos 5, 6, 10, 14, 15 y 39 de la Ley 19/2002, al margen del banco de 100. T7. Revisadas 400 alternativas en 100 referencias y adaptaciones con solapamientos. Se corrige la ambigüedad de DT-C2-T10-017 y DIP-C2-SIM-006-Q28 manteniendo la clave D. Pruebas locales de visor, seis simulacros y 330 copias superadas.",
             "28/12/2026 · Auxiliar C2 T5 y T6. Práctica de simplificación y valoración documental con cuatro preguntas sobre Comisión, comité técnico y catálogo y ocho sobre la norma técnica DOCM 2026/3522. 48 explicaciones y supuesto de expediente compartido. Actualizados ambos manuales, índice, visor y matriz. Verificadas las claves, reinicio y las tres combinaciones extremas de puntuación sin modificar los bancos ni los modelos M01.",
             "29/12/2026 · Auxiliar C2 T8. Integración parcial de #8175000036, reserva #8175435626. Tres prácticas de estructura, negociación y permisos, 32 preguntas con 128 explicaciones y tres supuestos. Añadida tabla de nacimiento y regla transitoria. TREBEP, RDL 42/2026, Ley 4/2011 y Ley 10/2026 art. 17. Corregidas 25 referencias de Diputación T17–18 sin alterar claves. Validador de programas, visor completo y filtrado, 227 combinaciones y 18 recorridos en DOM simulado. Pendientes publicación, teclado y móvil. T8 parcial. T9 pendiente de contraste DOCM 2025/7984 y 2026/9154 antes de integrar por separado.",
-            "29/12/2026 · T6 archivos y acceso con seis preguntas adicionales, T8 tabla de permisos navegable y T9 presupuesto, ejecución y subvenciones con entrada en vigor de 2027 separada."
+            "29/12/2026 · T6 archivos y acceso con seis preguntas adicionales, T8 tabla de permisos navegable y T9 presupuesto, ejecución y subvenciones con entrada en vigor de 2027 separada.",
+            "29/12/2026 · Auxiliar T7, reserva #8181045381. Tras comparar seis bancos y el mapa, práctica de acceso, limitación, videovigilancia y delegado de protección de datos, LO 3/2018 arts. 13, 16, 22, 36 y 37 (BOE consolidado 27/12/2025). Ficha, 12 preguntas con 48 explicaciones y supuesto de 15 minutos con rúbrica. Validador de programas, visor completo y filtrado, seis recorridos y 91 combinaciones en DOM simulado. Pendientes teclado y móvil en navegador real y publicación."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -639,7 +641,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Revisar incisos T1, garantías y conservación T7 y transición T5. Completar incisos pendientes según el cotejo T9, sin duplicar M01.",
+          "nextAction": "Revisar incisos T1 y transición T5. Verificar T7 en Pages y navegador y completar cotejo integral. Completar incisos pendientes según el cotejo T9, sin duplicar M01.",
           "priority": "ALTA"
         },
         {
@@ -12730,5 +12732,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-29T09:28:54.000Z"
+  "updatedAtUtc": "2026-12-29T09:35:35.000Z"
 }
