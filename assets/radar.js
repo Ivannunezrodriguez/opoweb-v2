@@ -1,4 +1,4 @@
-import {classifyRadarEntries,evaluateReviewedAdmission,groupReviewedToledoCards} from './radar-quality.js?v=2026.12.20.2';
+import {classifyRadarEntries,evaluateReviewedAdmission,groupReviewedToledoCards} from './radar-quality.js?v=2026.12.29.1';
 import {assessOpportunityEvidence} from './radar-provenance.js';
 import {matchTrackedCall,trackingState,decorateTracking} from './radar-tracking.js?v=3';
 import {orderRadar,deadlineAlert} from './radar-sort.js?v=1';
@@ -86,7 +86,7 @@ function ageDays(iso,asOf){
  return Number.isFinite(n)?Math.floor(n):Infinity;
 }
 function stateLabel(v){
- return {PLAZO_ABIERTO:'Plazo general de solicitudes · fecha publicada',PLAZO_ABIERTO_ESTIMADO:'Plazo general de solicitudes abierto · cierre estimado',REVISAR:'Plazo sin comprobar',PREVISTA:'OEP, aún sin convocatoria',CERRADA:'Plazo cerrado',CIERRE_PROBABLE:'Cierre probable · comprobar',SEGUIMIENTO:'Seguimiento / no es nueva oferta'}[v]||'Estado pendiente';
+ return {PLAZO_ABIERTO:'Plazo general de solicitudes · fecha publicada',PLAZO_ABIERTO_ESTIMADO:'Plazo general de solicitudes abierto · cierre estimado',REVISAR:'Plazo sin comprobar',PREVISTA:'OEP, aún sin convocatoria',CERRADA:'Plazo cerrado',CIERRE_PROBABLE:'Cierre probable · comprobar',SEGUIMIENTO:'Seguimiento / no es nueva oferta',NO_ACCESIBLE:'No accesible'}[v]||'Estado pendiente';
 }
 function matchView(o){
  const asOf=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'});
@@ -208,7 +208,8 @@ function card(o){
  const missingEvidence=evidence.requirementsMissing.length
    ?' · Pendiente: '+evidence.requirementsMissing.join(', ')
    :' · Datos principales encontrados, sin revisión jurídica integral';
- const confirmation=o.applicationRuleConflict
+ const accessRestricted=o.state==='NO_ACCESIBLE'&&o.qualificationAssessment!=='NO_CUMPLE';
+ const confirmation=accessRestricted?o.reason:o.applicationRuleConflict
    ? 'ALERTA DE DISCREPANCIA: las reglas de plazo extraídas de fuentes del mismo expediente no coinciden (días hábiles/naturales o publicación de inicio). Sin fecha de cierre confirmada hasta cotejo oficial.'
    : o.offerWithoutCall
    ? 'Oferta de empleo público: todavía no acredita convocatoria ni plazo de solicitudes. Consulta la resolución de convocatoria posterior.'
@@ -244,7 +245,7 @@ function card(o){
    (o.deadline?meta('Fecha límite de solicitudes',day(o.deadline)):o.trackingDeadline?.estimated?meta('Cierre estimado (no confirmado)',day(o.trackingDeadline.iso)):o.trackingDeadline?.disputed?meta('Fecha de cierre','Discrepancia entre fuentes: sin fecha confirmada'):'')+
    (o.applicationTerm?meta('Cómputo publicado',o.applicationTerm):'')+
    (o.access?meta('Forma de acceso',o.access):'')+
-   (o.qualification?meta('Titulación requerida',o.qualification):'')+meta('Evaluación académica',o.qualificationAssessment==='NO_CUMPLE'?'NO CUMPLE · titulación universitaria identificada':o.qualificationAssessment==='SIN_ACREDITAR'?'SIN ACREDITAR · falta titulación':'REVISAR · cotejar titulación y equivalencias')+meta('Requisitos adicionales',o.additionalAdmissionPending?'REVISAR · requisitos obligatorios detectados':'No identificados automáticamente · consultar bases')+meta('Compatibilidad global',o.compatibility==='NO_CUMPLE'?'NO CUMPLE · incompatibilidad académica identificada':'REVISAR · comprobar bases completas')+
+   (o.qualification?meta('Titulación requerida',o.qualification):'')+meta('Evaluación académica',o.qualificationAssessment==='NO_CUMPLE'?'NO CUMPLE · titulación universitaria identificada':o.qualificationAssessment==='SIN_ACREDITAR'?'SIN ACREDITAR · falta titulación':'REVISAR · cotejar titulación y equivalencias')+meta('Requisitos adicionales',o.additionalAdmissionPending?'REVISAR · requisitos obligatorios detectados':'No identificados automáticamente · consultar bases')+meta('Compatibilidad global',accessRestricted?'NO CUMPLE · acceso restringido por las bases':o.compatibility==='NO_CUMPLE'?'NO CUMPLE · incompatibilidad académica identificada':'REVISAR · comprobar bases completas')+
    (o.publishedAt?meta('Publicación de origen',day(o.publishedAt)):'')+meta('Detectado por Radar',day(o.firstSeen))+
   '</div>'+ 
   '<p class="radar-note">'+esc([!o.deadline?'Fecha límite sin acreditar':null,!o.qualification?'Titulación pendiente':null,o.group==='REVISAR'?'Grupo pendiente':null].filter(Boolean).join(' · ')||'Datos principales extraídos; revisar posibles rectificaciones oficiales.')+'</p>'+
