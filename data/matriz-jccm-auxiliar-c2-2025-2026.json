@@ -7,7 +7,7 @@
   "totales": {
     "epigrafes": 24,
     "conCandidatos": 6,
-    "coberturaAcreditada": 2
+    "coberturaAcreditada": 3
   },
   "temas": [
     {
@@ -1900,16 +1900,138 @@
       "bloque": "Organización Administrativa",
       "epigrafeLiteral": "La Comunidad Autónoma de Castilla-La Mancha: principales características históricas, geográficas, culturales y económicas de la región.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "incisosAuditados": [
+        "históricas",
+        "geográficas",
+        "culturales",
+        "económicas"
+      ],
+      "normasYArticulosVerificados": [
+        "Real Decreto-ley 32/1978 y Ley Orgánica 9/1982, art. 1",
+        "JCCM, Portal de Cultura, PLATECAM y Agencia del Agua. MITECO, parques nacionales",
+        "UNESCO, bienes 379, 781 y 1313 y elemento 01462. Ministerio de Cultura, el Quijote",
+        "INE, Contabilidad Regional 2025 (avance de 16/12/2026), tablas 80148 y 80149. CREM, desglose por ramas"
+      ],
+      "preguntasVerificadas": [
+        "JCCM-AUX-T11-REG-001",
+        "JCCM-AUX-T11-REG-002",
+        "JCCM-AUX-T11-REG-003",
+        "JCCM-AUX-T11-REG-004",
+        "JCCM-AUX-T11-REG-005",
+        "JCCM-AUX-T11-REG-006",
+        "JCCM-AUX-T11-REG-007",
+        "JCCM-AUX-T11-REG-008",
+        "JCCM-AUX-T11-REG-009",
+        "JCCM-AUX-T11-REG-010",
+        "JCCM-AUX-T11-REG-011",
+        "JCCM-AUX-T11-REG-012",
+        "JCCM-AUX-T11-REG-013",
+        "JCCM-AUX-T11-REG-014",
+        "JCCM-AUX-T11-REG-015",
+        "JCCM-AUX-T11-REG-016"
+      ],
+      "pendiente": null,
       "practicasRelacionadas": [
         "content/jccm-2026/region-auxiliar-t11.html",
         "content/jccm-2026/region-auxiliar-ampliacion.html"
-      ]
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/region-auxiliar-ampliacion.html"
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-30",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf",
+        "incisos": [
+          {
+            "texto": "históricas",
+            "rutas": [
+              "content/jccm-2026/region-auxiliar-ampliacion.html",
+              "content/jccm-2026/region-auxiliar-t11.html"
+            ],
+            "seccion": "historia",
+            "preguntas": [
+              "JCCM-AUX-T11-REG-001",
+              "JCCM-AUX-T11-REG-002",
+              "JCCM-AUX-T11-REG-003",
+              "JCCM-AUX-T11-REG-013"
+            ]
+          },
+          {
+            "texto": "geográficas",
+            "rutas": [
+              "content/jccm-2026/region-auxiliar-ampliacion.html",
+              "content/jccm-2026/region-auxiliar-t11.html"
+            ],
+            "seccion": "geografia",
+            "preguntas": [
+              "JCCM-AUX-T11-REG-004",
+              "JCCM-AUX-T11-REG-005",
+              "JCCM-AUX-T11-REG-006",
+              "JCCM-AUX-T11-REG-014"
+            ]
+          },
+          {
+            "texto": "culturales",
+            "rutas": [
+              "content/jccm-2026/region-auxiliar-ampliacion.html",
+              "content/jccm-2026/region-auxiliar-t11.html"
+            ],
+            "seccion": "cultura",
+            "preguntas": [
+              "JCCM-AUX-T11-REG-007",
+              "JCCM-AUX-T11-REG-008",
+              "JCCM-AUX-T11-REG-009",
+              "JCCM-AUX-T11-REG-015"
+            ]
+          },
+          {
+            "texto": "económicas",
+            "rutas": [
+              "content/jccm-2026/region-auxiliar-ampliacion.html",
+              "content/jccm-2026/region-auxiliar-t11.html"
+            ],
+            "seccion": "economia",
+            "preguntas": [
+              "JCCM-AUX-T11-REG-010",
+              "JCCM-AUX-T11-REG-011",
+              "JCCM-AUX-T11-REG-012",
+              "JCCM-AUX-T11-REG-016"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/region-auxiliar-ampliacion.html",
+            "preguntas": [
+              "JCCM-AUX-T11-REG-001",
+              "JCCM-AUX-T11-REG-002",
+              "JCCM-AUX-T11-REG-003",
+              "JCCM-AUX-T11-REG-004",
+              "JCCM-AUX-T11-REG-005",
+              "JCCM-AUX-T11-REG-006",
+              "JCCM-AUX-T11-REG-007",
+              "JCCM-AUX-T11-REG-008",
+              "JCCM-AUX-T11-REG-009",
+              "JCCM-AUX-T11-REG-010",
+              "JCCM-AUX-T11-REG-011",
+              "JCCM-AUX-T11-REG-012",
+              "JCCM-AUX-T11-REG-013",
+              "JCCM-AUX-T11-REG-014",
+              "JCCM-AUX-T11-REG-015",
+              "JCCM-AUX-T11-REG-016"
+            ],
+            "alternativasExplicadas": 64,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/region-auxiliar-t11.html",
+            "comprobacionesSinPuntuacion": 4
+          }
+        ],
+        "alcance": "Cuatro dimensiones del epígrafe, 16 preguntas y un supuesto de cuatro decisiones. Los datos económicos se refieren al avance de 2025. No se acredita el banco general."
+      }
     },
     {
       "numero": 12,

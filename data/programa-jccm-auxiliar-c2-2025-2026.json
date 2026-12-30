@@ -160,10 +160,16 @@
       "numeroEnBloque": 11,
       "bloque": "Organización Administrativa",
       "titulo": "La Comunidad Autónoma de Castilla-La Mancha: principales características históricas, geográficas, culturales y económicas de la región.",
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "manual": null,
-      "matriz": null,
-      "preguntas": null
+      "estado": "COBERTURA_AUDITADA",
+      "manual": "content/jccm-2026/region-auxiliar-ampliacion.html",
+      "matriz": "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+      "preguntas": null,
+      "manuales": [
+        "content/jccm-2026/region-auxiliar-ampliacion.html"
+      ],
+      "preguntasIntegradas": [
+        "content/jccm-2026/region-auxiliar-ampliacion.html#preguntas"
+      ]
     },
     {
       "numero": 12,
