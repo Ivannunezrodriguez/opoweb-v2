@@ -634,7 +634,8 @@
             "2026-12-30 · Auxiliar T9. Ocho casos razonados y cuadro de vinculación del ejercicio 2026. Ley 5/2025, arts. 9 y 10. Se mantiene la práctica puntuable y el motor de corrección.",
             "2026-12-30 · Auxiliar T9. Cotejados los arts. 9 y 10 de los presupuestos de 2026 y 2027. Cuatro casos sobre continuidad Next Generation EU, aplicaciones del mismo fondo e informe de Presupuestos.",
             "2026-12-30 · Auxiliar T9. Artículos 65–68 de la Ley de Hacienda regional cotejados con el BOE. Seis casos y tabla de anticipo y pago a justificar. Se precisa el límite individual y se distinguen los supuestos de extinción de derechos y la competencia de cierre.",
-            "2026-12-30 · Auxiliar T9. Prescripción de reintegros con los tres puntos de partida, causas de interrupción, distinción frente a caducidad y seis casos razonados."
+            "2026-12-30 · Auxiliar T9. Prescripción de reintegros con los tres puntos de partida, causas de interrupción, distinción frente a caducidad y seis casos razonados.",
+            "2026-12-30 · Auxiliar T9. Siete casos de subcontratación y cinco de gastos subvencionables. Diferencia entre importe de la actividad e importe de la ayuda, límites estrictos, ofertas, destino y tributos."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -647,7 +648,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Revisar el alcance de la subcontratación y la justificación de gastos en T9 contra programa y materiales compartidos. Evitar duplicar casos.",
+          "nextAction": "Revisar la justificación y comprobación de subvenciones frente a los artículos 30, 32 y 33 de la LGS y los artículos 39–43 del reglamento regional. Delimitar qué falta en T9 antes de generar más casos.",
           "priority": "ALTA"
         },
         {
@@ -12393,6 +12394,19 @@
       "evidence": [
         "content/jccm-2026/subvenciones-auxiliar.html"
       ]
+    },
+    {
+      "id": "LOG-20261230-JCCM-T9-GASTOS",
+      "at": "2026-12-30",
+      "kind": "PARCIAL",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "summary": "Auxiliar T9. Siete casos de subcontratación y cinco de gastos subvencionables. Diferencia entre importe de la actividad e importe de la ayuda, límites estrictos, ofertas, destino y tributos.",
+      "limit": "Cotejo de los supuestos trabajados. No certifica el resto de T9.",
+      "evidence": [
+        "content/jccm-2026/subvenciones-auxiliar.html"
+      ]
     }
   ],
   "decisions": [
@@ -12853,5 +12867,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-30T10:56:22.000Z"
+  "updatedAtUtc": "2026-12-30T11:04:50.000Z"
 }
