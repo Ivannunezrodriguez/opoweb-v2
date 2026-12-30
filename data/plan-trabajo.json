@@ -507,7 +507,8 @@
             "content/jccm-2026/negociacion-empleo-publico-auxiliar.html",
             "content/jccm-2026/permisos-teletrabajo-auxiliar.html",
             "content/jccm-2026/presupuesto-ejecucion-auxiliar.html",
-            "content/jccm-2026/garantias-datos-auxiliar.html"
+            "content/jccm-2026/garantias-datos-auxiliar.html",
+            "content/jccm-2026/territorio-administrativo.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -637,7 +638,8 @@
             "2026-12-30 · Auxiliar T9. Prescripción de reintegros con los tres puntos de partida, causas de interrupción, distinción frente a caducidad y seis casos razonados.",
             "2026-12-30 · Auxiliar T9. Siete casos de subcontratación y cinco de gastos subvencionables. Diferencia entre importe de la actividad e importe de la ayuda, límites estrictos, ofertas, destino y tributos.",
             "2026-12-30 · Auxiliar T9. Doce casos sobre justificación, comprobación y tasación pericial contradictoria. Tabla de plazos regionales y estatales, ejemplos con igualdad en cada límite del artículo 33.4.",
-            "2026-12-30 · Auxiliar C2 T9. Cerrado el cotejo de los tres incisos del programa. Seis recursos, 24 preguntas con 96 alternativas comprobadas, dos supuestos y cinco preguntas relacionadas en el modelo 01. Incorporadas las diferencias entre autorización e informe y las fases del gasto."
+            "2026-12-30 · Auxiliar C2 T9. Cerrado el cotejo de los tres incisos del programa. Seis recursos, 24 preguntas con 96 alternativas comprobadas, dos supuestos y cinco preguntas relacionadas en el modelo 01. Incorporadas las diferencias entre autorización e informe y las fases del gasto.",
+            "T10 Auxiliar C2. Seis casos de confianza, censura y reforma con referencias al Estatuto, arts. 20, 21 y 54. Enlazada la práctica territorial en la matriz."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -650,7 +652,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Revisar el tema 10 de Auxiliar C2, cruzando Estatuto, organización territorial, Administración local y estructura de la Junta con los materiales comunes y el programa oficial.",
+          "nextAction": "Cotejar los cuatro incisos con el PDF corregido y revisar en conjunto las 12 preguntas, el supuesto y las dos prácticas comunes. Ampliación disponible sobre confianza, censura y reforma (arts. 20, 21 y 54 del Estatuto, seis casos resueltos).",
           "priority": "ALTA"
         },
         {
@@ -1603,7 +1605,8 @@
             "15/12: habilitada una relectura acotada del registro histórico BOP 5735 dentro del cupo ordinario; PDF oficial, control de versión y suite general PASS. Sin nueva medición real o fecha de apertura.",
             "15/12: Yuncler web 500 y /info.0 sin contenido en consulta directa; tablón oficial /board 200 y fue analizado localmente. Ruta principal y caché ajustadas al tablón con mismo ID/cupo; no hay 0 ofertas inferidas de 0 candidatos, ni avisos de primera lectura. Urda /board respondió localmente; sin cambio. Falta siguiente ciclo habitual.",
             "29/12/2026 · Regresión UCLM y reintento acotado del RSS BOCM ante fallos de transporte verificados en pruebas locales.",
-            "2026-12-30 · Lectura del último ciclo de cinco ediciones de Madrid y cuatro de Castilla-La Mancha. Cuatro fichas con error 404 conservan revisión sin descarte ni aviso automático."
+            "2026-12-30 · Lectura del último ciclo de cinco ediciones de Madrid y cuatro de Castilla-La Mancha. Cuatro fichas con error 404 conservan revisión sin descarte ni aviso automático.",
+            "Ciclo 157. Filtrados por fuente y URL 16 avisos ajenos al empleo. La prueba sobre 1868 registros conserva 1852 y las dos novedades de Alcorcón y Pinto."
           ],
           "remainingSubsteps": [
             "Clasificar 40 ERROR por timeout, DNS/SSL, HTTP, bloqueo, URL y parseo; separar caída temporal de fallo persistente.",
@@ -1612,7 +1615,7 @@
             "Clasificar 123 PARTIAL por causa; mejorar extracción HTML/PDF, enlaces y texto cuando exista fuente oficial; no inventar datos.",
             "Validar muestra de expedientes y ofertas nuevas, sin confundir cobertura semanal con permanente; objetivo editorial: reducir errores y parciales con evidencia, no declarar cobertura total."
           ],
-          "nextAction": "Verificar el siguiente rastreo de las fuentes directas de Madrid y los fallos de Diputación sin confundir comprobación manual con lectura automatizada."
+          "nextAction": "Verificar en el siguiente ciclo natural la no reaparición de los 16 avisos y la evolución de las 203 incidencias de fuentes."
         },
         {
           "id": "RAD-13",
@@ -12439,6 +12442,32 @@
         "data/programa-jccm-auxiliar-c2-2025-2026.json",
         "data/matriz-jccm-auxiliar-c2-2025-2026.json"
       ]
+    },
+    {
+      "id": "LOG-20261230-JCCM-T10-ESTATUTO",
+      "at": "2026-12-30",
+      "kind": "PARCIAL",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "summary": "T10 Auxiliar C2. Seis casos de confianza, censura y reforma con referencias al Estatuto, arts. 20, 21 y 54. Enlazada la práctica territorial en la matriz.",
+      "limit": "Cotejar los cuatro incisos con el PDF corregido y revisar en conjunto las 12 preguntas, el supuesto y las dos prácticas comunes. Ampliación disponible sobre confianza, censura y reforma (arts. 20, 21 y 54 del Estatuto, seis casos resueltos).",
+      "evidence": [
+        "content/jccm-2026/organizacion-local-regional-auxiliar.html",
+        "content/jccm-2026/territorio-administrativo.html",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json"
+      ]
+    },
+    {
+      "id": "LOG-20261230-RAD12-157-FILTRO",
+      "at": "2026-12-30",
+      "kind": "PARCIAL",
+      "taskIds": [
+        "RAD-12"
+      ],
+      "summary": "Ciclo 157. Filtrados por fuente y URL 16 avisos ajenos al empleo. La prueba sobre 1868 registros conserva 1852 y las dos novedades de Alcorcón y Pinto.",
+      "limit": "Verificar en el siguiente ciclo natural la no reaparición de los 16 avisos y la evolución de las 203 incidencias de fuentes.",
+      "evidence": []
     }
   ],
   "decisions": [
@@ -12899,5 +12928,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-30T11:42:00.000Z"
+  "updatedAtUtc": "2026-12-30T13:59:18.000Z"
 }
