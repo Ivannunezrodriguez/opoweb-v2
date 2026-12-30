@@ -89,7 +89,18 @@ export function normalizeOpportunity(o,asOf){
  // https://www.comunidad.madrid/empleo/bolsas-unicas-permanentemente-abiertas
  const madridFirstBlock=o.source==='DIRECT'&&/^https:\/\/sede\.comunidad\.madrid\/oferta-empleo\/[a-z0-9-]+(?:\?[^#]*)?$/i.test(o.officialUrl||'')&&/^Bolsa de trabajo\b.*\bBloque I\s*$/i.test(title);
  const uclmFinalPool=o.source==='DIRECT'&&/^UCLM tablón(?:\s*·|$)/i.test(o.organism||'')&&/^https:\/\/www\.sede\.uclm\.es\/eAdmin\/Tablon\.do\?action=verAnuncio&id=[0-9a-f]{16}$/i.test(o.officialUrl||'')&&/\bbolsa de trabajo definitiva por campus\b/i.test(title)&&!/\b(?:convocatori[ao]s?|solicitud(?:es)?|inscripci[oó]n|apertura|ampliaci[oó]n)\b/i.test(title);
- const phaseFollowup=uclmFinalPool||madridFirstBlock||followup.test(title)||amendNotice.test(title)||existingBagStatus.test(title)||/\b(?:composici[oó]n\s+de\s+(?:la\s+)?(?:ampliaci[oó]n\s+de\s+)?bolsa|bolsa\s+[uú]nica\s+provisional|exclusi[oó]n\s+temporal\s+o\s+alta\s+de\s+la\s+bolsa)\b/i.test(title);
+ // Exact reviewed phase documents, not new applications. Keep the notice and
+ // suppress registration dates: a publication/exposure period is not a deadline.
+ const reviewedPhases=[
+  ['DIRECT','e9d1edc9ba962ccdeaf2','https://sede.comunidad.madrid/oferta-empleo/bupa-personal-auxiliar-servicios-b-i',/^Bolsa única permanentemente abierta Personal Auxiliar de Servicios Bloque I \(2021\)$/i,'E4717: primer bloque derivado de Orden 557/2021, exige 8 puntos en el primer ejercicio; acreditación cerrada el 12/08/2026, no nueva inscripción.'],
+  ['DIRECT','3ac260822a8221b12017','https://www.diputoledo.es/global/50/1155/7171/opcion',/constituci[oó]n bolsa/i,'Decreto 37970 de constitución de bolsa tras proceso selectivo; no nueva inscripción.'],
+  ['DIRECT','d2f9499a95810e1aa285','https://www.toledo.es/wp-content/uploads/2026/10/bolsa-informador-auxiliar-turistico.pdf',/Resoluci[oó]n n[ºo.]?\s*9762/i,'Relación de posición en bolsa ya constituida, firmada 12/11/2026; no nueva inscripción.'],
+  ['DIRECT','8791b326111a8da3cc39','https://sede.fuensalida.es/eAdmin/Tablon.do?action=verAnuncio&id=689D7B54B3FA4F47',/59\/2025 PROCESO SELECTIVO/i,'Resultado final y alegaciones del tercer ejercicio; exposición en tablón, no plazo de inscripción.'],
+  ['BOCM','cfbe9ff90459a10e2821','https://www.bocm.es/bocm-20261228-84',/Pinto.*Proceso selectivo/i,'Decreto 2026/11794: nueva designación de tribunal de Técnico/a Auxiliar de Emergencias; no nueva inscripción.']
+ ];
+ const reviewedPhase=reviewedPhases.find(([source,id,url,pattern])=>o.source===source&&o.id===id&&o.officialUrl===url&&pattern.test(title));
+ const reviewedMunicipalityConflict=o.source==='BOCM'&&o.id==='7e295814a5e36393e1db'&&o.officialUrl==='https://www.bocm.es/bocm-20261229-78'&&/San Mart[ií]n de la Vega/i.test(title);
+ const phaseFollowup=!!reviewedPhase||uclmFinalPool||madridFirstBlock||followup.test(title)||amendNotice.test(title)||existingBagStatus.test(title)||/\b(?:composici[oó]n\s+de\s+(?:la\s+)?(?:ampliaci[oó]n\s+de\s+)?bolsa|bolsa\s+[uú]nica\s+provisional|exclusi[oó]n\s+temporal\s+o\s+alta\s+de\s+la\s+bolsa)\b/i.test(title);
  const role=clean(o.position)||rawRole(title);
  const knownRole=!!role && roleNames.test(role);
  // Exact reviewed restrictions: preserve the historical entry but do not
@@ -105,26 +116,41 @@ export function normalizeOpportunity(o,asOf){
  const deadlineConflict=Boolean(o.applicationRuleConflict||o.deadlineDisputed);
  const vacancyConflict=Boolean(o.vacanciesDisputed||o.vacancyConflict);
  const iso=deadlineConflict?null:dateISO(o.deadline);
+ const reviewedDeadline=reviewedPhase||reviewedMunicipalityConflict?null:iso;
  // Una OEP anuncia plazas futuras: no abre solicitudes. Ni una fecha importada,
  // ni un estado heredado del feed pueden convertirla en plazo abierto.
  const offersMention=/\bOEP\b|oferta\s+de\s+empleo\s+p[uú]blico/i.test(title);
  const explicitCall=/\bconvocatori[ao]s?\s+(?:para\s+proveer|de\s+plazas|de\s+proceso|del\s+proceso)|\bse\s+convoca(?:n)?\b|\bconvocatoria\s+de\s+acceso\b/i.test(title);
- const isOffer=o.tipoPublicacion==='OFERTA_EMPLEO_PUBLICO_NO_CONVOCATORIA' || (offersMention&&!explicitCall);
+ const isOffer=!reviewedPhase&&(o.tipoPublicacion==='OFERTA_EMPLEO_PUBLICO_NO_CONVOCATORIA' || (offersMention&&!explicitCall));
  // Valdemoro reports completed/archived recruitment in the official detail
  // title AND slug. Keep its historical record without inventing a deadline.
  // If an explicit current/future deadline conflicts, leave review unchanged.
- const valdemoroTerminal=o.source==='DIRECT'&&/^https:\/\/www\.valdemoro\.es\/ope\/[a-z0-9-]+-(?:archivad[oa]|concluid[oa])\/?(?:\?[^#]*)?$/i.test(o.officialUrl||'')&&/\b(?:archivad[oa]|concluid[oa])\)?$/i.test(title)&&(!iso||iso<asOf)&&!deadlineConflict;
+ const valdemoroTerminal=o.source==='DIRECT'&&(/^https:\/\/www\.valdemoro\.es\/ope\/[a-z0-9-]+-(?:archivad[oa]|concluid[oa])\/?(?:\?[^#]*)?$/i.test(o.officialUrl||'')||(o.id==='15baae9f0ef50e18aa4a'&&o.officialUrl==='https://www.valdemoro.es/ope/una-plaza-de-recaudadora-interinoarchivado'))&&/\b(?:archivad[oa]|concluid[oa])\)?$/i.test(title)&&(!iso||iso<asOf)&&!deadlineConflict;
  const closed=!!iso && iso<asOf;
- const status=valdemoroTerminal?'CERRADA':isOffer?'PREVISTA':phaseFollowup?'SEGUIMIENTO':closed?'CERRADA':iso?'PLAZO_ABIERTO':'REVISAR';
+ const status=valdemoroTerminal?'CERRADA':reviewedMunicipalityConflict?'REVISAR':isOffer?'PREVISTA':phaseFollowup?'SEGUIMIENTO':closed?'CERRADA':iso?'PLAZO_ABIERTO':'REVISAR';
  const vacancies=vacancyConflict?null:((Number.isInteger(o.vacancies)&&o.vacancies>0)?o.vacancies:countVacancies(title));
- const qualification=clean(o.qualification);
+ // Exact official SERMAS pool requirements, independently read in the institutional
+ // information sheet (not the whole bases, and not a successful crawler attempt).
+ // Do not infer incompatibility from the C1/C2 group or from the word Técnico.
+ const madridReviewedQualifications=[
+  ['0877ac583ff1c962010b','ts-higiene-bucodental','Bolsa Única de empleo temporal de Técnico Superior en Higiene Bucodental. Inscripción y aportación de méritos','Técnico Superior de Higiene Bucodental','E4599'],
+  ['ffe326166ed43223a982','bolsa-sanidad-tecnico-superior-dietetica','Bolsa única de empleo temporal de Técnico Superior en Dietética y Nutrición. Inscripción y aportación de méritos','Título de Formación Profesional de Grado Superior en Dietética y Nutrición o titulación equivalente','E5850'],
+  ['511d9efbc81bde73613a','tecnico-emergencias-sanitarias','Bolsa única de empleo temporal de Técnico en Emergencias Sanitarias SUMMA 112. Inscripción y aportación de méritos','Formación Profesional de Grado Medio de Técnico en Emergencias Sanitarias','E3635'],
+  ['6e1aa20c15ec3df4b8d7','trabajador-social-2','Bolsa única de empleo temporal de Trabajador Social. Inscripción y aportación de méritos','Grado en Trabajo Social o Diplomado Universitario en Trabajo Social','E3679']
+ ];
+ const incomingQualification=clean(o.qualification);
+ const madridReviewed=o.source==='DIRECT'&&madridReviewedQualifications.find(([id,slug,expected,qualification])=>
+   o.id===id&&o.officialUrl==='https://sede.comunidad.madrid/oferta-empleo/'+slug&&title===expected&&
+   (!incomingQualification||qualificationDefault.test(incomingQualification)||incomingQualification===qualification)&&
+   (!o.qualificationEvidence||o.qualificationEvidence.qualification===qualification));
+ const qualification=madridReviewed?madridReviewed[3]:incomingQualification;
  const knownQualification=qualification&&!qualificationDefault.test(qualification);
  const group=/^(?:AP|B|C1|C2|A1|A2)$/.test(o.group||'')?o.group:(clean(o.organism).match(/(?:^|[·|,;])\s*(A1|A2|B|C1|C2|AP)(?=\s*(?:[·|,;]|$))/i)?.[1]||'REVISAR');
  const specificDegree=/^Grado\s+en\s+/i.test(qualification)&&!/\b(?:t[eé]cnic[oa]|formaci[oó]n\s+profesional|bachiller|ESO)\b/i.test(qualification);
  // El grupo es una señal de revisión, nunca prueba literal de un requisito.
  const explicitUniversity= /\b(?:t[ií]tulo\s+de\s+grado\s+universitario|licenciatura|diplomatura|doctorado|graduad[oa]\s+universitari[oa])\b/i.test(qualification)||specificDegree;
  const alternativeFP=/\b(?:o|alternativamente)\s+(?:(?:el|la|un|una)\s+)?(?:t[ií]tulo\s+de\s+)?(?:t[eé]cnic[oa](?:\s+superior)?|formaci[oó]n\s+profesional|bachiller|ESO|graduad[oa]\s+en\s+educaci[oó]n\s+secundaria)\b/i.test(qualification);
- const ineligible=knownQualification&&explicitUniversity&&!alternativeFP&&o.detailsStatus==='LEIDO';
+ const ineligible=(!!madridReviewed&&o.detailsStatus==='LEIDO')||(knownQualification&&explicitUniversity&&!alternativeFP&&o.detailsStatus==='LEIDO');
  // An academic match is not an admission decision. A complete, manually
  // reviewed assessment must be tied to the actual qualification evidence
  // and all mandatory requirements, not to a job group or a stale flag.
@@ -133,16 +159,19 @@ export function normalizeOpportunity(o,asOf){
  const additionalAdmissionPending=Array.isArray(o.additionalRequirements)&&o.additionalRequirements.some(r=>r&&typeof r.literal==='string'&&r.literal.trim());
  const access=clean(o.access);
  const kind=isOffer?'Oferta de empleo (sin convocatoria)':/\b(?:bolsa|lista\s+de\s+espera)\b/i.test(title)?'Bolsa':/\bsustituci[oó]n(?:es)?\b|\bsuplencia(?:s)?\b/i.test(title)?'Sustitución':/\binterin(?:o|a|os|as|idad|idades)\b/i.test(title)?'Interinidad':/contrataci[oó]n\s+temporal|personal\s+laboral\s+temporal|contrato\s+temporal/i.test(title)?'Temporal':/personal\s+laboral\s+fijo|contrato\s+indefinido/i.test(title)?'Laboral fijo':/funcionari[oa]\s+de\s+carrera/i.test(title)?'Funcionario de carrera':/plazas?|convocatoria|bases/i.test(title)?'Oposición / proceso selectivo':'Por determinar';
- const actionable=!valdemoroTerminal && !navigationOnly && !isOffer && !phaseFollowup && !restrictedAccess && !ineligible && !deadlineConflict && !vacancyConflict && knownRole && !!officialUrl;
+ const actionable=(!madridReviewed||o.detailsStatus==='LEIDO')&&!reviewedMunicipalityConflict&&!valdemoroTerminal && !navigationOnly && !isOffer && !phaseFollowup && !restrictedAccess && !ineligible && !deadlineConflict && !vacancyConflict && knownRole && !!officialUrl;
  return {
   ...o,title,navigationOnly,position:knownRole?role:null,organism:institution(o),
-  location:municipality(o),vacancies,deadlineConflict,vacancyConflict,deadline:isOffer?null:(iso?o.deadline:null),
-  deadlineIso:isOffer?null:iso,group,qualification:knownQualification?qualification:null,
+  location:reviewedMunicipalityConflict?'Municipio por comprobar (BOCM: encabezado y cuerpo discrepantes)':municipality(o),vacancies,deadlineConflict,vacancyConflict,deadline:isOffer||reviewedPhase||reviewedMunicipalityConflict?null:(iso?o.deadline:null),
+  deadlineIso:isOffer||reviewedPhase||reviewedMunicipalityConflict?null:iso,group,qualification:knownQualification?qualification:null,
   access:access&&!qualificationDefault.test(access)?access:null,
   ...(restrictedAccess?{reason:restrictedAccess}:{}),
-  kind,state:valdemoroTerminal?'CERRADA':restrictedAccess||ineligible?'NO_ACCESIBLE':(vacancyConflict&&!isOffer&&!phaseFollowup?'REVISAR':status),phaseFollowup,offerWithoutCall:isOffer,notAccessible:!!(restrictedAccess||ineligible),actionable,knownQualification:!!knownQualification,
-  completeness:(knownRole?1:0)+(vacancies!=null?1:0)+(iso?1:0)+(knownQualification?1:0)+(group!=='REVISAR'?1:0),
-  informationPending:!knownRole||!iso||!knownQualification,
+  ...(madridReviewed?{qualificationEvidence:{qualification,literal:qualification,sourceUrl:o.officialUrl,reviewedBase:'ficha SERMAS '+madridReviewed[4],checkedAt:'2026-12-30'}}:{}),
+  ...(reviewedPhase?{reason:reviewedPhase[4]}:{}),
+  ...(reviewedMunicipalityConflict?{reason:'BOCM 20261229-78: encabezado San Martín de la Vega, cuerpo y sede San Martín de Valdeiglesias; verificar municipio y bases antes de computar plazo.'}:{}),
+  kind:reviewedPhase?(['3ac260822a8221b12017','d2f9499a95810e1aa285','e9d1edc9ba962ccdeaf2'].includes(reviewedPhase[1])?'Bolsa':'Oposición / proceso selectivo'):kind,state:valdemoroTerminal?'CERRADA':restrictedAccess||ineligible?'NO_ACCESIBLE':(vacancyConflict&&!isOffer&&!phaseFollowup?'REVISAR':status),phaseFollowup,offerWithoutCall:isOffer,notAccessible:!!(restrictedAccess||ineligible),actionable,knownQualification:!!knownQualification,
+  completeness:(knownRole?1:0)+(vacancies!=null?1:0)+(reviewedDeadline?1:0)+(knownQualification?1:0)+(group!=='REVISAR'?1:0),
+  informationPending:!knownRole||!reviewedDeadline||!knownQualification,
   ...(valdemoroTerminal?{reason:'El detalle oficial municipal identifica el proceso como archivado o concluido. No abre un nuevo plazo.'}:{}),
   compatibility,qualificationAssessment,additionalAdmissionPending,
   officialUrl

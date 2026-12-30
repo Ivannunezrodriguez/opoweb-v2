@@ -20,10 +20,111 @@
       ],
       "estado": "MAPEO_NORMATIVO_PARCIAL",
       "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Hay prácticas de todos los títulos. Falta acreditar el cotejo de cada inciso y la cobertura de las preguntas.",
+      "incisosAuditados": [
+        "La Constitución Española de 1978."
+      ],
+      "normasYArticulosVerificados": [
+        {
+          "norma": "Constitución Española",
+          "articulos": [
+            "25",
+            "26",
+            "65",
+            "89",
+            "91",
+            "93",
+            "96",
+            "104",
+            "110",
+            "127",
+            "139",
+            "165"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "consulta": "2026-12-29",
+          "alcance": "Cotejo de 12 preguntas no puntuables ya integradas."
+        },
+        {
+          "norma": "Constitución Española",
+          "articulos": [
+            "3",
+            "6",
+            "7",
+            "8",
+            "15",
+            "16",
+            "19",
+            "24",
+            "27",
+            "28",
+            "33",
+            "37",
+            "45"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "consulta": "2026-12-29",
+          "alcance": "Cotejo de las 12 preguntas complementarias de preliminar y derechos."
+        },
+        {
+          "norma": "Constitución Española",
+          "articulos": [
+            "DA 1",
+            "DA 2",
+            "DA 3",
+            "DA 4",
+            "DT 1",
+            "DT 2",
+            "DT 3",
+            "DT 4",
+            "DT 5",
+            "DT 6",
+            "DT 7",
+            "DT 8",
+            "DT 9",
+            "DD",
+            "DF"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "consulta": "2026-12-29",
+          "alcance": "Ficha documental de las 15 disposiciones originales; las reglas transitorias históricas no se extrapolan."
+        },
+        {
+          "norma": "Ley Orgánica 11/1995",
+          "articulos": [
+            "artículo único"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25714#ap",
+          "consulta": "2026-12-29",
+          "alcance": "Contraste de la abolición de la pena de muerte con el art. 15 CE."
+        }
+      ],
+      "preguntasVerificadas": [
+        "ce-repaso-1",
+        "ce-repaso-2",
+        "ce-repaso-3",
+        "ce-repaso-4",
+        "ce-repaso-5",
+        "ce-repaso-6",
+        "ce-repaso-7",
+        "ce-repaso-8",
+        "ce-repaso-9",
+        "ce-repaso-10",
+        "ce-repaso-11",
+        "ce-repaso-12",
+        "JCCM-AUX-T01-GAP-013",
+        "JCCM-AUX-T01-GAP-014",
+        "JCCM-AUX-T01-GAP-015",
+        "JCCM-AUX-T01-GAP-016",
+        "JCCM-AUX-T01-GAP-017",
+        "JCCM-AUX-T01-GAP-018",
+        "JCCM-AUX-T01-GAP-019",
+        "JCCM-AUX-T01-GAP-020",
+        "JCCM-AUX-T01-GAP-021",
+        "JCCM-AUX-T01-GAP-022",
+        "JCCM-AUX-T01-GAP-023",
+        "JCCM-AUX-T01-GAP-024"
+      ],
+      "pendiente": "Epígrafe único cotejado por bloques: nueve prácticas existentes (108 preguntas y 9 supuestos), 24 preguntas no puntuables con 96 razones contrastadas y 15 disposiciones en guía. 169 anclas localizadas, no equivalen a certificar todos los apartados ni un banco integral. Pendiente comprobar publicación del lote y cerrar alcance editorial.",
       "guiaReutilizacion": "content/jccm-2026/guia-temas-01-02.html#tema-1",
       "mapaNormativoPreliminar": [
         {
@@ -95,10 +196,186 @@
       ],
       "estado": "MAPEO_NORMATIVO_PARCIAL",
       "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Veintiocho casos originales de disposiciones generales, notificaciones, plazos, iniciación y terminación (BOE arts. 1–2, 30–33, 40–44, 54–69 y 84–95), más 27 casos reutilizados en cinco incisos. Falta cotejo íntegro del tema y banco verificado.",
+      "incisosAuditados": [
+        "Disposiciones generales",
+        "Los interesados en el procedimiento administrativo",
+        "La actividad de las Administraciones Públicas",
+        "Los actos administrativos",
+        "El procedimiento administrativo común",
+        "La revisión de los actos en vía administrativa"
+      ],
+      "normasYArticulosVerificados": [
+        {
+          "norma": "Ley 39/2015",
+          "articulos": [
+            "1",
+            "2"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a1",
+          "consulta": "2026-12-29",
+          "alcance": "Seis decisiones de alcance, sujetos y reserva de ley."
+        },
+        {
+          "norma": "Ley 39/2015",
+          "articulos": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "14",
+            "DA 8"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a9",
+          "consulta": "2026-12-29",
+          "alcance": "Doce preguntas focales de identificación/firma y asistencia, sin repetir cuatro casos comunes."
+        },
+        {
+          "norma": "Ley 39/2015",
+          "articulos": [
+            "24",
+            "28",
+            "30",
+            "31",
+            "32",
+            "33"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24",
+          "consulta": "2026-12-29",
+          "alcance": "Cotejo de doble silencio, oposición documental, ciberincidente y plazos; manual reutilizado."
+        },
+        {
+          "norma": "Ley 39/2015",
+          "articulos": [
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "49",
+            "50",
+            "52"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a34",
+          "consulta": "2026-12-29",
+          "alcance": "Doce preguntas focales de forma, eficacia, publicación e invalidez, y cinco casos previos de notificación."
+        },
+        {
+          "norma": "Ley 29/1998",
+          "articulos": [
+            "44"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a44",
+          "consulta": "2026-12-29",
+          "alcance": "Requerimiento interadministrativo y eventual recurso, art. 39.5 LPAC."
+        },
+        {
+          "norma": "Ley 39/2015",
+          "articulos": [
+            "65",
+            "67",
+            "70",
+            "71",
+            "72",
+            "73",
+            "74",
+            "81",
+            "85",
+            "86",
+            "89",
+            "90",
+            "91",
+            "92",
+            "93",
+            "96",
+            "97",
+            "98",
+            "99",
+            "100",
+            "101",
+            "102",
+            "103",
+            "104",
+            "105"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a53",
+          "consulta": "2026-12-29",
+          "alcance": "Doce preguntas focales, especialidades contrastadas y teoría de ejecución de La Puebla T3."
+        },
+        {
+          "norma": "Ley 39/2015",
+          "articulos": [
+            "106",
+            "107",
+            "108",
+            "109",
+            "110",
+            "111",
+            "112",
+            "113",
+            "114",
+            "115",
+            "116",
+            "117",
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125",
+            "126"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a106",
+          "consulta": "2026-12-29",
+          "alcance": "Cotejo documental de las vías de revisión y recursos; reutilizar ocho decisiones y manual La Puebla T4. No implica pregunta específica por artículo."
+        }
+      ],
+      "preguntasVerificadas": [
+        "JCCM-AUX-T02-FIR-001",
+        "JCCM-AUX-T02-FIR-002",
+        "JCCM-AUX-T02-FIR-003",
+        "JCCM-AUX-T02-FIR-004",
+        "JCCM-AUX-T02-FIR-005",
+        "JCCM-AUX-T02-FIR-006",
+        "JCCM-AUX-T02-FIR-007",
+        "JCCM-AUX-T02-FIR-008",
+        "JCCM-AUX-T02-FIR-009",
+        "JCCM-AUX-T02-FIR-010",
+        "JCCM-AUX-T02-FIR-011",
+        "JCCM-AUX-T02-FIR-012",
+        "JCCM-AUX-T02-ACT-001",
+        "JCCM-AUX-T02-ACT-002",
+        "JCCM-AUX-T02-ACT-003",
+        "JCCM-AUX-T02-ACT-004",
+        "JCCM-AUX-T02-ACT-005",
+        "JCCM-AUX-T02-ACT-006",
+        "JCCM-AUX-T02-ACT-007",
+        "JCCM-AUX-T02-ACT-008",
+        "JCCM-AUX-T02-ACT-009",
+        "JCCM-AUX-T02-ACT-010",
+        "JCCM-AUX-T02-ACT-011",
+        "JCCM-AUX-T02-ACT-012",
+        "JCCM-AUX-T02-PRO-001",
+        "JCCM-AUX-T02-PRO-002",
+        "JCCM-AUX-T02-PRO-003",
+        "JCCM-AUX-T02-PRO-004",
+        "JCCM-AUX-T02-PRO-005",
+        "JCCM-AUX-T02-PRO-006",
+        "JCCM-AUX-T02-PRO-007",
+        "JCCM-AUX-T02-PRO-008",
+        "JCCM-AUX-T02-PRO-009",
+        "JCCM-AUX-T02-PRO-010",
+        "JCCM-AUX-T02-PRO-011",
+        "JCCM-AUX-T02-PRO-012"
+      ],
+      "pendiente": "Seis incisos con 126 anclas oficiales, 28 decisiones propias y 27 reutilizadas asignadas, más 36 preguntas no puntuables con 144 razones contrastadas (firma, actos y procedimiento). Revisión y ejecución tienen teoría y práctica reutilizable. Falta comprobar publicación del lote y acreditar cobertura exhaustiva de apartados; no constituye banco puntuable completo.",
       "guiaReutilizacion": "content/jccm-2026/guia-temas-01-02.html#tema-2",
       "mapaNormativoPreliminar": [
         {
@@ -947,6 +1224,19 @@
           "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
           "consulta": "2026-12-28",
           "alcance": "Cotejo focal de las alternativas del mapa de repaso."
+        },
+        {
+          "norma": "Ley Orgánica 3/2018",
+          "articulos": [
+            "13.1–4",
+            "16.2",
+            "22.2–3",
+            "36.3–4",
+            "37.1–2"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+          "consulta": "2026-12-29",
+          "alcance": "Cotejo de 12 preguntas GAR y sus 48 alternativas razonadas; ficha y supuesto de 15 minutos. Publicación verificada."
         }
       ],
       "preguntasVerificadas": [
@@ -1049,9 +1339,21 @@
         "t10-c1-1",
         "t10-c1-6",
         "t10-c1-4",
-        "t10-c1-3"
+        "t10-c1-3",
+        "JCCM-AUX-T07-GAR-001",
+        "JCCM-AUX-T07-GAR-002",
+        "JCCM-AUX-T07-GAR-003",
+        "JCCM-AUX-T07-GAR-004",
+        "JCCM-AUX-T07-GAR-005",
+        "JCCM-AUX-T07-GAR-006",
+        "JCCM-AUX-T07-GAR-007",
+        "JCCM-AUX-T07-GAR-008",
+        "JCCM-AUX-T07-GAR-009",
+        "JCCM-AUX-T07-GAR-010",
+        "JCCM-AUX-T07-GAR-011",
+        "JCCM-AUX-T07-GAR-012"
       ],
-      "pendiente": "Cotejo parcial. A los ejercicios del mapa se suman 12 preguntas y un supuesto de acceso, limitación, videovigilancia y garantías ante el DPD. Pendiente acreditar el conjunto de los incisos y comprobar publicación.",
+      "pendiente": "Cotejo parcial. 100 referencias previas y 12 preguntas GAR adicionales (48 razones), ficha y supuesto de acceso, limitación, videovigilancia y garantías ante el DPD, verificados en Pages. No equivale a cobertura integral. Pendientes los focos de archivo en interés público, supresión por reclamaciones, supuestos y levantamiento de limitación, y protección desde el diseño; reutilizar la explicación TIC T9-012 para comunicación pública de brechas. No duplicar videovigilancia ni reclamaciones DPD.",
       "practicasRelacionadas": [
         "content/jccm-2026/seguridad-datos-comun.html",
         "content/jccm-2026/proteccion-datos-publicos-auxiliar.html",
@@ -1229,7 +1531,7 @@
         "incisos": [
           {
             "inciso": "El presupuesto de la Junta de Comunidades de Castilla-La Mancha",
-            "alcance": "TRH 35–57, foco 35–44,46–49; normativa anual vigente según ejercicio; material común y modificaciones",
+            "alcance": "TRH 35–57, foco 35–44,46–49,54–55 y 57; normativa anual vigente según ejercicio; material común y modificaciones",
             "rutas": [
               "content/jccm-2026/presupuesto-ejecucion-auxiliar.html",
               "content/jccm-2026/presupuesto-comun.html",
@@ -1293,8 +1595,8 @@
             ],
             "alternativasExplicadas": 48,
             "supuestos": 1,
-            "comprobacionesSinPuntuacion": 14,
-            "shaGit": "af4fb6c49530e52cf34bcc77dd1fd9e724540549"
+            "comprobacionesSinPuntuacion": 20,
+            "shaGit": "f443b161e17a6aec2096a041008b5c028366649c"
           },
           {
             "ruta": "content/jccm-2026/subvenciones-auxiliar.html",
