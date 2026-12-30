@@ -192,10 +192,16 @@
       "numeroEnBloque": 13,
       "bloque": "Ofimática",
       "titulo": "Informática básica: conceptos fundamentales sobre el hardware. Principales componentes físicos de un ordenador y sus periféricos. Especial referencia a microordenadores. Conceptos fundamentales de software. Sistemas de almacenamiento de datos. Sistemas operativos. Nociones básicas sobre seguridad informática.",
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "manual": null,
-      "matriz": null,
-      "preguntas": null
+      "estado": "COBERTURA_AUDITADA",
+      "manual": "content/jccm-2026/informatica-basica-auxiliar.html",
+      "matriz": "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+      "preguntas": null,
+      "manuales": [
+        "content/jccm-2026/informatica-basica-auxiliar.html"
+      ],
+      "preguntasIntegradas": [
+        "content/jccm-2026/informatica-basica-auxiliar.html#preguntas"
+      ]
     },
     {
       "numero": 14,
