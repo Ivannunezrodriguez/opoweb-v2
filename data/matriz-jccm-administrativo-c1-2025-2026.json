@@ -3,7 +3,7 @@
   "actualizado": "2026-12-30",
   "programaId": "jccm-2025-2026-administrativo-c1",
   "fuentePrograma": "https://empleopublico.castillalamancha.es/system/files/2026-12/C1%20C%20Ejecutivo%20especialidad%20administrativa%20-%20corregido.pdf",
-  "criterio": "Cada cruce literal requiere cotejo de los dos apartados y de sus prácticas antes de acreditar cobertura.",
+  "criterio": "Cada tema se acredita tras cotejar su epígrafe, material y preguntas. Compartir recursos no acredita otros temas.",
   "temas": [
     {
       "numero": 1,
@@ -536,11 +536,152 @@
       "bloque": "Parte específica",
       "epigrafeLiteral": "Informática básica: conceptos fundamentales sobre hardware y software. Sistemas de almacenamiento de datos. Sistemas operativos. Conceptos básicos de ciberseguridad y protección de la información.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_COBERTURA",
-      "coberturaAcreditada": false,
-      "preguntasVerificadas": [],
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "preguntasVerificadas": [
+        "JCCM-AUX-T13-MIC-001",
+        "JCCM-AUX-T13-MIC-002",
+        "JCCM-AUX-T13-MIC-003",
+        "JCCM-AUX-T13-MIC-004",
+        "JCCM-AUX-T13-MIC-005",
+        "JCCM-AUX-T13-MIC-006",
+        "JCCM-AUX-T13-MIC-007",
+        "JCCM-AUX-T13-MIC-008",
+        "JCCM-AUX-T13-MIC-009",
+        "JCCM-AUX-T13-MIC-010",
+        "JCCM-AUX-T13-MIC-011",
+        "JCCM-AUX-T13-MIC-012",
+        "JCCM-AUX-T13-MIC-013",
+        "JCCM-AUX-T13-MIC-014",
+        "JCCM-AUX-T13-MIC-015",
+        "JCCM-AUX-T13-MIC-016",
+        "JCCM-AUX-T13-MIC-017",
+        "JCCM-AUX-T13-MIC-018",
+        "JCCM-AUX-T13-MIC-019",
+        "JCCM-AUX-T13-MIC-020"
+      ],
       "reutilizacion": null,
-      "pendiente": "Contrastar incisos, material y preguntas. Consultar el cruce de los tres itinerarios."
+      "pendiente": null,
+      "incisosAuditados": [
+        "Informática básica: conceptos fundamentales sobre hardware y software",
+        "Sistemas de almacenamiento de datos",
+        "Sistemas operativos",
+        "Conceptos básicos de ciberseguridad y protección de la información"
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/informatica-basica-auxiliar.html"
+      ],
+      "practicasRelacionadas": [
+        "content/jccm-2026/informatica-basica-administrativo.html",
+        "content/jccm-2026/informatica-basica-auxiliar.html"
+      ],
+      "normasYArticulosVerificados": [
+        "IBM y Arm · componentes de hardware, microprocesadores, microcontroladores y SoC",
+        "NIST e IEC · prefijos binarios. Micron · flash NAND y NOR",
+        "Microsoft Learn · sistemas de archivos, firmware, procesos, hilos y modos de ejecución",
+        "IBM · categorías de software y sistemas operativos",
+        "INCIBE · seguridad en medios extraíbles, phishing, recuperación y copias 3-2-1"
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-30",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-12/C1%20C%20Ejecutivo%20especialidad%20administrativa%20-%20corregido.pdf",
+        "incisos": [
+          {
+            "texto": "Informática básica: conceptos fundamentales sobre hardware y software",
+            "rutas": [
+              "content/jccm-2026/informatica-basica-auxiliar.html",
+              "content/jccm-2026/informatica-basica-administrativo.html"
+            ],
+            "seccion": "micro",
+            "preguntas": [
+              "JCCM-AUX-T13-MIC-001",
+              "JCCM-AUX-T13-MIC-002",
+              "JCCM-AUX-T13-MIC-003",
+              "JCCM-AUX-T13-MIC-004",
+              "JCCM-AUX-T13-MIC-005",
+              "JCCM-AUX-T13-MIC-013",
+              "JCCM-AUX-T13-MIC-014",
+              "JCCM-AUX-T13-MIC-015"
+            ]
+          },
+          {
+            "texto": "Sistemas de almacenamiento de datos",
+            "rutas": [
+              "content/jccm-2026/informatica-basica-auxiliar.html",
+              "content/jccm-2026/informatica-basica-administrativo.html"
+            ],
+            "seccion": "almacenamiento",
+            "preguntas": [
+              "JCCM-AUX-T13-MIC-006",
+              "JCCM-AUX-T13-MIC-007",
+              "JCCM-AUX-T13-MIC-008",
+              "JCCM-AUX-T13-MIC-009"
+            ]
+          },
+          {
+            "texto": "Sistemas operativos",
+            "rutas": [
+              "content/jccm-2026/informatica-basica-auxiliar.html",
+              "content/jccm-2026/informatica-basica-administrativo.html"
+            ],
+            "seccion": "software",
+            "preguntas": [
+              "JCCM-AUX-T13-MIC-010",
+              "JCCM-AUX-T13-MIC-011",
+              "JCCM-AUX-T13-MIC-016"
+            ]
+          },
+          {
+            "texto": "Conceptos básicos de ciberseguridad y protección de la información",
+            "rutas": [
+              "content/jccm-2026/informatica-basica-auxiliar.html",
+              "content/jccm-2026/informatica-basica-administrativo.html"
+            ],
+            "seccion": "seguridad",
+            "preguntas": [
+              "JCCM-AUX-T13-MIC-012",
+              "JCCM-AUX-T13-MIC-017",
+              "JCCM-AUX-T13-MIC-018",
+              "JCCM-AUX-T13-MIC-019",
+              "JCCM-AUX-T13-MIC-020"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/informatica-basica-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T13-MIC-001",
+              "JCCM-AUX-T13-MIC-002",
+              "JCCM-AUX-T13-MIC-003",
+              "JCCM-AUX-T13-MIC-004",
+              "JCCM-AUX-T13-MIC-005",
+              "JCCM-AUX-T13-MIC-006",
+              "JCCM-AUX-T13-MIC-007",
+              "JCCM-AUX-T13-MIC-008",
+              "JCCM-AUX-T13-MIC-009",
+              "JCCM-AUX-T13-MIC-010",
+              "JCCM-AUX-T13-MIC-011",
+              "JCCM-AUX-T13-MIC-012",
+              "JCCM-AUX-T13-MIC-013",
+              "JCCM-AUX-T13-MIC-014",
+              "JCCM-AUX-T13-MIC-015",
+              "JCCM-AUX-T13-MIC-016",
+              "JCCM-AUX-T13-MIC-017",
+              "JCCM-AUX-T13-MIC-018",
+              "JCCM-AUX-T13-MIC-019",
+              "JCCM-AUX-T13-MIC-020"
+            ],
+            "alternativasExplicadas": 80,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/informatica-basica-administrativo.html",
+            "comprobacionesSinPuntuacion": 8
+          }
+        ],
+        "alcance": "Dos epígrafes distintos con prácticas comunes. Los microordenadores y periféricos se desarrollan expresamente para C2. No se acredita la especialidad Informática C1."
+      }
     },
     {
       "numero": 31,
@@ -656,6 +797,6 @@
   "totales": {
     "epigrafes": 36,
     "conCandidatos": 0,
-    "coberturaAcreditada": 1
+    "coberturaAcreditada": 2
   }
 }
