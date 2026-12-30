@@ -2018,7 +2018,7 @@
         {
           "id": "QA-SYMMETRY-01",
           "title": "Homogeneizar experiencia y estructura de convocatorias",
-          "state": "PARCIAL",
+          "state": "HECHO",
           "priority": "MEDIA",
           "acceptance": "Matriz C01–C10 por cada convocatoria seleccionada con evidencias, navegación y componentes comunes, recursos propios o reutilización trazable, no aplica motivado, pruebas local/Pages y publicación filtrada. UC3M solo conservar sin reabrir. Alcance simplificado por decisión 18/12/2026: reutilizar comprobaciones C01–C10 válidas, validar cambios y dependencias reales en convocatorias activas y corregir regresiones, navegación, corrección, accesibilidad o riesgos jurídicos materiales. No exigir igualdad estética exhaustiva, repetir matrices de componentes compartidos ni añadir otro navegador sin un defecto o necesidad concreta.",
           "evidencePaths": [
@@ -2027,14 +2027,13 @@
             "index.html",
             "practice.html",
             "assets/practice.js",
-            "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/48954975759"
+            "https://github.com/Ivannunezrodriguez/opoweb-v2/actions/runs/48954975759",
+            "assets/app.js",
+            "assets/jccm-simulacro-motor.mjs",
+            "assets/jccm-rubrica-comun.mjs"
           ],
-          "remainingSubsteps": [
-            "Resolver lagunas funcionales verificadas mediante tareas existentes y componentes comunes.",
-            "Verificar los cambios relevantes de navegación, corrección, persistencia, accesibilidad, privacidad y publicación; reutilizar pruebas válidas.",
-            "Registrar excepciones y evidencias, sin exigir uniformidad visual exhaustiva."
-          ],
-          "nextAction": "Atender únicamente lagunas funcionales comprobadas de las convocatorias activas conforme a C01–C10, reutilizando pruebas existentes. Sin campañas de simetría visual ni pruebas adicionales por rutina.",
+          "remainingSubsteps": [],
+          "nextAction": null,
           "completedSubsteps": [
             "26/11: publicación 45859764282 y Pages 45859852618 SUCCESS, plan.html público incluye uniform-standard. Norma C01–C10 visible; no acredita adaptación de convocatorias.",
             "06/12: inventariados C01–C10 para las ocho convocatorias o itinerarios, distinguiendo verificación documental, pruebas locales, bloqueo y aparcamiento. Corregido C04: la navegación conserva la convocatoria al entrar a práctica; JCCM/SESCAM de referencia van a su ficha en lugar de abrir ejercicios de otra convocatoria. Ocho selecciones comprobadas en Chromium a 390 y 1280 px.",
@@ -2046,8 +2045,11 @@
             "13/12: completado el bloque de llamamiento C1 con la custodia de dispositivos según base 9.7, verificada sobre la copia filtrada a 390/1280 y ausente en C2. Contraprueba del aviso eliminado falla; pendiente Pages agrupada.",
             "13/12: C02 de C1, 40 manuales + 40 fichas y cinco recursos concuerdan con Pages. Defecto material reproducido: Temarios ofrecía un test puntuable de 23 ítems del T22 pese a mantenerse reservado en Practicar. Arreglado en origen: sin formulario, petición ni enlace, con aviso y material intactos. Chromium 390/1280, T1 y T40 intactos, exportador con contraprueba.",
             "13/12: C02 de Diputación C2, 20 manuales + 20 documentos de fuentes y programa coinciden con la rama servida. Temarios ofrecía 29 preguntas puntuables del T06 reservado en Practicar. Se activa el repaso documental sin formulario, petición ni enlace, con T05 y T07 intactos. Chromium 390/1280 y exportador con contraprueba; banco sin cambios.",
-            "13/12: publicador ordinario 49079861805 y Pages 49079896215. 43 recursos frente a árbol publicado; Chromium 390/1280 confirma llamamiento C1 con custodia y T22 C1/T06 C2 como repaso sin formulario ni enlace desde Temarios. No equivale a batería completa ni a certificación OAPGT."
-          ]
+            "13/12: publicador ordinario 49079861805 y Pages 49079896215. 43 recursos frente a árbol publicado; Chromium 390/1280 confirma llamamiento C1 con custodia y T22 C1/T06 C2 como repaso sin formulario ni enlace desde Temarios. No equivale a batería completa ni a certificación OAPGT.",
+            "30/12: Matriz funcional de nueve itinerarios. Acceso directo al simulacro de Auxiliar e Informática JCCM, plazo ordinario corregido, SESCAM separado y aviso vencido de Olías revisado. Navegación local superada y 109 referencias contrastadas en 76 archivos publicados."
+          ],
+          "closedAt": "2026-12-30",
+          "closeLimit": "Cierre funcional acotado. Continúan por separado los cotejos jurídicos, el corte de La Puebla y la cobertura de temarios."
         },
         {
           "id": "QA-PUBLISH-02",
@@ -12319,6 +12321,22 @@
         "content/la-puebla/tema-10/manual.md",
         "content/la-puebla/tema-11/bloque-02-aplazamiento-compensacion.md"
       ]
+    },
+    {
+      "id": "LOG-20261230-QA-C01-C10",
+      "at": "2026-12-30",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "QA-SYMMETRY-01"
+      ],
+      "summary": "Matriz funcional de nueve itinerarios. Acceso directo al simulacro de Auxiliar e Informática JCCM, plazo ordinario corregido, SESCAM separado y aviso vencido de Olías revisado. Navegación local superada y 109 referencias contrastadas en 76 archivos publicados.",
+      "limit": "Cierre funcional acotado. Continúan por separado los cotejos jurídicos, el corte de La Puebla y la cobertura de temarios.",
+      "evidence": [
+        "assets/app.js",
+        "index.html",
+        "assets/jccm-simulacro-motor.mjs",
+        "assets/jccm-rubrica-comun.mjs"
+      ]
     }
   ],
   "decisions": [
@@ -12641,7 +12659,6 @@
         "description": "JCCM activa a ritmo de fondo, objetivo interno septiembre 2027; previsión institucional último trimestre 2027, no calendario confirmado. Solo generación compartida o siguiente bloque completo cuando no desplace prioridad inmediata; conservar vigilancia e inscripción. Mejoras funcionales solo por defecto real; bolsas dentro de Radar existente.",
         "taskIds": [
           "JCCM-2026-01",
-          "QA-SYMMETRY-01",
           "RAD-DIRECTORIO-BOLSAS-01"
         ]
       },
@@ -12780,5 +12797,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-30T08:45:35.000Z"
+  "updatedAtUtc": "2026-12-30T08:58:11.000Z"
 }
