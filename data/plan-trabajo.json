@@ -632,7 +632,8 @@
             "29/12/2026 · Auxiliar C2 T9, reserva #8188722909. TRH arts. 35–39. Ocho casos de presupuesto y 32 explicaciones con ficha de imputación temporal. Test 12/48 y seis casos de gestión sin cambios. Enlaces internos, claves, seis recorridos y 91 combinaciones en DOM simulado. Falta comprobar publicación y teclado en pantalla estrecha. T5 sin evidencia nueva de aprobación del desarrollo reglamentario.",
             "2026-12-30 · 48 preguntas razonadas en la guía de temas 1 y 2, matriz de garantías del tema 7 y seis contrastes de modificaciones de crédito en el tema 9.",
             "2026-12-30 · Auxiliar T9. Ocho casos razonados y cuadro de vinculación del ejercicio 2026. Ley 5/2025, arts. 9 y 10. Se mantiene la práctica puntuable y el motor de corrección.",
-            "2026-12-30 · Auxiliar T9. Cotejados los arts. 9 y 10 de los presupuestos de 2026 y 2027. Cuatro casos sobre continuidad Next Generation EU, aplicaciones del mismo fondo e informe de Presupuestos."
+            "2026-12-30 · Auxiliar T9. Cotejados los arts. 9 y 10 de los presupuestos de 2026 y 2027. Cuatro casos sobre continuidad Next Generation EU, aplicaciones del mismo fondo e informe de Presupuestos.",
+            "2026-12-30 · Auxiliar T9. Artículos 65–68 de la Ley de Hacienda regional cotejados con el BOE. Seis casos y tabla de anticipo y pago a justificar. Se precisa el límite individual y se distinguen los supuestos de extinción de derechos y la competencia de cierre."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -645,7 +646,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Completar los incisos de ejecución del gasto de T9, localizando primero las lagunas de los artículos 65–68 frente a los seis casos ya publicados.",
+          "nextAction": "Revisar el cruce del tema 9 con los supuestos de subvenciones y localizar incisos sin práctica propia o reutilizable antes de ampliar el banco.",
           "priority": "ALTA"
         },
         {
@@ -12365,6 +12366,19 @@
       "evidence": [
         "content/jccm-2026/presupuesto-ejecucion-auxiliar.html"
       ]
+    },
+    {
+      "id": "LOG-20261230-JCCM-T9-65-68",
+      "at": "2026-12-30",
+      "kind": "PARCIAL",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "summary": "Auxiliar T9. Artículos 65–68 de la Ley de Hacienda regional cotejados con el BOE. Seis casos y tabla de anticipo y pago a justificar. Se precisa el límite individual y se distinguen los supuestos de extinción de derechos y la competencia de cierre.",
+      "limit": "Cierre del bloque 65–68, sin certificar íntegramente el tema o los tres itinerarios.",
+      "evidence": [
+        "content/jccm-2026/presupuesto-ejecucion-auxiliar.html"
+      ]
     }
   ],
   "decisions": [
@@ -12825,5 +12839,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-30T09:27:09.000Z"
+  "updatedAtUtc": "2026-12-30T10:46:38.000Z"
 }
