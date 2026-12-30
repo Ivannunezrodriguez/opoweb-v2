@@ -689,9 +689,30 @@
       "bloque": "Parte específica",
       "epigrafeLiteral": "Windows 11: fundamentos. Trabajo en el entorno gráfico de Windows 11: ventanas, iconos, menús contextuales, cuadros de diálogo y ayuda. El escritorio y sus elementos. El menú Inicio. Configuración básica de Windows 11.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_COBERTURA",
-      "coberturaAcreditada": false,
-      "preguntasVerificadas": [],
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "preguntasVerificadas": [
+        "JCCM-AUX-T14-WIN-001",
+        "JCCM-AUX-T14-WIN-002",
+        "JCCM-AUX-T14-WIN-003",
+        "JCCM-AUX-T14-WIN-004",
+        "JCCM-AUX-T14-WIN-005",
+        "JCCM-AUX-T14-WIN-006",
+        "JCCM-AUX-T14-WIN-007",
+        "JCCM-AUX-T14-WIN-008",
+        "JCCM-AUX-T14-WIN-009",
+        "JCCM-AUX-T14-WIN-010",
+        "JCCM-AUX-T14-WIN-011",
+        "JCCM-AUX-T14-WIN-012",
+        "JCCM-AUX-T14-WIN-013",
+        "JCCM-AUX-T14-WIN-014",
+        "JCCM-AUX-T14-WIN-015",
+        "JCCM-AUX-T14-WIN-016",
+        "JCCM-AUX-T14-WIN-017",
+        "JCCM-AUX-T14-WIN-018",
+        "JCCM-AUX-T14-WIN-019",
+        "JCCM-AUX-T14-WIN-020"
+      ],
       "reutilizacion": {
         "programa": "auxiliar-c2",
         "temas": [
@@ -699,7 +720,136 @@
         ],
         "tipo": "LITERAL"
       },
-      "pendiente": "Contrastar incisos, material y preguntas. Consultar el cruce de los tres itinerarios."
+      "pendiente": null,
+      "incisosAuditados": [
+        "Windows 11: fundamentos",
+        "Trabajo en el entorno gráfico de Windows 11: ventanas, iconos, menús contextuales, cuadros de diálogo y ayuda",
+        "El escritorio y sus elementos",
+        "El menú Inicio",
+        "Configuración básica de Windows 11"
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/windows11-entorno-auxiliar.html"
+      ],
+      "practicasRelacionadas": [
+        "content/jccm-2026/windows11-escritorio-administrativo.html",
+        "content/jccm-2026/windows11-entorno-auxiliar.html"
+      ],
+      "normasYArticulosVerificados": [
+        "Microsoft Support · Windows 11, métodos abreviados y cuadros de diálogo",
+        "Microsoft Support · escritorio, acoplamiento, multitarea, iconos, menú Inicio y barra de tareas",
+        "Microsoft Support · Configuración, accesibilidad, idioma, monitores, energía y aplicaciones predeterminadas"
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-30",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-12/C1%20C%20Ejecutivo%20especialidad%20administrativa%20-%20corregido.pdf",
+        "incisos": [
+          {
+            "texto": "Windows 11: fundamentos",
+            "rutas": [
+              "content/jccm-2026/windows11-entorno-auxiliar.html",
+              "content/jccm-2026/windows11-escritorio-administrativo.html"
+            ],
+            "seccion": "fundamentos",
+            "preguntas": [
+              "JCCM-AUX-T14-WIN-011",
+              "JCCM-AUX-T14-WIN-012"
+            ]
+          },
+          {
+            "texto": "Trabajo en el entorno gráfico de Windows 11: ventanas, iconos, menús contextuales, cuadros de diálogo y ayuda",
+            "rutas": [
+              "content/jccm-2026/windows11-entorno-auxiliar.html",
+              "content/jccm-2026/windows11-escritorio-administrativo.html"
+            ],
+            "seccion": "ventanas",
+            "preguntas": [
+              "JCCM-AUX-T14-WIN-001",
+              "JCCM-AUX-T14-WIN-002",
+              "JCCM-AUX-T14-WIN-015",
+              "JCCM-AUX-T14-WIN-016",
+              "JCCM-AUX-T14-WIN-019",
+              "JCCM-AUX-T14-WIN-020"
+            ]
+          },
+          {
+            "texto": "El escritorio y sus elementos",
+            "rutas": [
+              "content/jccm-2026/windows11-entorno-auxiliar.html",
+              "content/jccm-2026/windows11-escritorio-administrativo.html"
+            ],
+            "seccion": "escritorio",
+            "preguntas": [
+              "JCCM-AUX-T14-WIN-003",
+              "JCCM-AUX-T14-WIN-004",
+              "JCCM-AUX-T14-WIN-005",
+              "JCCM-AUX-T14-WIN-006",
+              "JCCM-AUX-T14-WIN-017",
+              "JCCM-AUX-T14-WIN-018"
+            ]
+          },
+          {
+            "texto": "El menú Inicio",
+            "rutas": [
+              "content/jccm-2026/windows11-entorno-auxiliar.html",
+              "content/jccm-2026/windows11-escritorio-administrativo.html"
+            ],
+            "seccion": "inicio",
+            "preguntas": [
+              "JCCM-AUX-T14-WIN-013",
+              "JCCM-AUX-T14-WIN-014"
+            ]
+          },
+          {
+            "texto": "Configuración básica de Windows 11",
+            "rutas": [
+              "content/jccm-2026/windows11-entorno-auxiliar.html",
+              "content/jccm-2026/windows11-escritorio-administrativo.html"
+            ],
+            "seccion": "ajustes",
+            "preguntas": [
+              "JCCM-AUX-T14-WIN-007",
+              "JCCM-AUX-T14-WIN-008",
+              "JCCM-AUX-T14-WIN-009",
+              "JCCM-AUX-T14-WIN-010"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/windows11-entorno-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T14-WIN-001",
+              "JCCM-AUX-T14-WIN-002",
+              "JCCM-AUX-T14-WIN-003",
+              "JCCM-AUX-T14-WIN-004",
+              "JCCM-AUX-T14-WIN-005",
+              "JCCM-AUX-T14-WIN-006",
+              "JCCM-AUX-T14-WIN-007",
+              "JCCM-AUX-T14-WIN-008",
+              "JCCM-AUX-T14-WIN-009",
+              "JCCM-AUX-T14-WIN-010",
+              "JCCM-AUX-T14-WIN-011",
+              "JCCM-AUX-T14-WIN-012",
+              "JCCM-AUX-T14-WIN-013",
+              "JCCM-AUX-T14-WIN-014",
+              "JCCM-AUX-T14-WIN-015",
+              "JCCM-AUX-T14-WIN-016",
+              "JCCM-AUX-T14-WIN-017",
+              "JCCM-AUX-T14-WIN-018",
+              "JCCM-AUX-T14-WIN-019",
+              "JCCM-AUX-T14-WIN-020"
+            ],
+            "alternativasExplicadas": 80,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/windows11-escritorio-administrativo.html",
+            "comprobacionesSinPuntuacion": 7
+          }
+        ],
+        "alcance": "Un epígrafe común a Auxiliar T14 y Administrativo T21 específico. Cotejo documental de Windows 11 y prueba del ejercicio web. Las opciones dependen de la versión y de las políticas del equipo."
+      }
     },
     {
       "numero": 32,
@@ -797,6 +947,6 @@
   "totales": {
     "epigrafes": 36,
     "conCandidatos": 0,
-    "coberturaAcreditada": 2
+    "coberturaAcreditada": 3
   }
 }
