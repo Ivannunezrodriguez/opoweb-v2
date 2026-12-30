@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-30",
   "programaId": "jccm-2025-2026-informatica-c1",
   "fuentePrograma": "data/programa-jccm-informatica-c1-2025-2026.json",
   "criterio": "Los enlaces a manuales históricos son solo candidatos. Sin descomposición literal de incisos y cotejo normativo, no se acredita cobertura ni se reutilizan preguntas como verificadas.",
   "totales": {
     "epigrafes": 37,
     "conCandidatos": 5,
-    "coberturaAcreditada": 0
+    "coberturaAcreditada": 1
   },
   "temas": [
     {
@@ -135,12 +135,40 @@
       "manualesCandidatos": [
         "content/la-puebla/tema-08/manual.md"
       ],
-      "estado": "CANDIDATO_SIN_COTEJO_DE_INcisos",
-      "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Seis casos focales compartidos cotejados con las dos leyes. Falta cobertura completa de políticas públicas y banco verificado.",
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "incisosAuditados": [
+        "La igualdad efectiva de mujeres y hombres",
+        "Políticas públicas de igualdad"
+      ],
+      "normasYArticulosVerificados": [
+        "LO 3/2007, arts. 3–15, 20, 33 y 51 y disposición adicional primera",
+        "Ley 12/2010 de Castilla-La Mancha, arts. 5–9, 11–15, 24, 31–33, 36, 38, 40–42, 57 y 59–62",
+        "LO 2/2024, disposición adicional primera"
+      ],
+      "preguntasVerificadas": [
+        "JCCM-COM-IGUAL-001",
+        "JCCM-COM-IGUAL-002",
+        "JCCM-COM-IGUAL-003",
+        "JCCM-COM-IGUAL-004",
+        "JCCM-COM-IGUAL-005",
+        "JCCM-COM-IGUAL-006",
+        "JCCM-COM-IGUAL-007",
+        "JCCM-COM-IGUAL-008",
+        "JCCM-COM-IGUAL-009",
+        "JCCM-COM-IGUAL-010",
+        "JCCM-COM-IGUAL-011",
+        "JCCM-COM-IGUAL-012",
+        "JCCM-COM-IGUAL-013",
+        "JCCM-COM-IGUAL-014",
+        "JCCM-COM-IGUAL-015",
+        "JCCM-COM-IGUAL-016",
+        "JCCM-COM-IGUAL-017",
+        "JCCM-COM-IGUAL-018",
+        "JCCM-COM-IGUAL-019",
+        "JCCM-COM-IGUAL-020"
+      ],
+      "pendiente": null,
       "desarrolloFocal": {
         "fecha": "2026-12-14",
         "alcance": "Tipos de discriminación, represalias, acción positiva e informes de impacto.",
@@ -152,8 +180,92 @@
         "casosSinPuntuacion": 6
       },
       "practicasRelacionadas": [
+        "content/jccm-2026/igualdad-comun.html",
         "content/jccm-2026/politicas-igualdad-comun.html"
-      ]
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/politicas-igualdad-comun.html"
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-30",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20Escala%20administrativa%20Inform%C3%A1tica_0.pdf",
+        "incisos": [
+          {
+            "texto": "La igualdad efectiva de mujeres y hombres",
+            "rutas": [
+              "content/jccm-2026/politicas-igualdad-comun.html",
+              "content/jccm-2026/igualdad-comun.html"
+            ],
+            "seccion": "trato",
+            "preguntas": [
+              "JCCM-COM-IGUAL-013",
+              "JCCM-COM-IGUAL-014",
+              "JCCM-COM-IGUAL-015",
+              "JCCM-COM-IGUAL-016",
+              "JCCM-COM-IGUAL-017",
+              "JCCM-COM-IGUAL-018",
+              "JCCM-COM-IGUAL-019",
+              "JCCM-COM-IGUAL-020"
+            ]
+          },
+          {
+            "texto": "Políticas públicas de igualdad",
+            "rutas": [
+              "content/jccm-2026/politicas-igualdad-comun.html",
+              "content/jccm-2026/igualdad-comun.html"
+            ],
+            "seccion": "politicas",
+            "preguntas": [
+              "JCCM-COM-IGUAL-001",
+              "JCCM-COM-IGUAL-002",
+              "JCCM-COM-IGUAL-003",
+              "JCCM-COM-IGUAL-004",
+              "JCCM-COM-IGUAL-005",
+              "JCCM-COM-IGUAL-006",
+              "JCCM-COM-IGUAL-007",
+              "JCCM-COM-IGUAL-008",
+              "JCCM-COM-IGUAL-009",
+              "JCCM-COM-IGUAL-010",
+              "JCCM-COM-IGUAL-011",
+              "JCCM-COM-IGUAL-012"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/politicas-igualdad-comun.html",
+            "preguntas": [
+              "JCCM-COM-IGUAL-001",
+              "JCCM-COM-IGUAL-002",
+              "JCCM-COM-IGUAL-003",
+              "JCCM-COM-IGUAL-004",
+              "JCCM-COM-IGUAL-005",
+              "JCCM-COM-IGUAL-006",
+              "JCCM-COM-IGUAL-007",
+              "JCCM-COM-IGUAL-008",
+              "JCCM-COM-IGUAL-009",
+              "JCCM-COM-IGUAL-010",
+              "JCCM-COM-IGUAL-011",
+              "JCCM-COM-IGUAL-012",
+              "JCCM-COM-IGUAL-013",
+              "JCCM-COM-IGUAL-014",
+              "JCCM-COM-IGUAL-015",
+              "JCCM-COM-IGUAL-016",
+              "JCCM-COM-IGUAL-017",
+              "JCCM-COM-IGUAL-018",
+              "JCCM-COM-IGUAL-019",
+              "JCCM-COM-IGUAL-020"
+            ],
+            "alternativasExplicadas": 80,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/igualdad-comun.html",
+            "comprobacionesSinPuntuacion": 6
+          }
+        ],
+        "alcance": "Un solo test común para Auxiliar T12 y ambos C1 T8. No incluye la certificación de los bancos de La Puebla ni de simulacros completos."
+      }
     },
     {
       "numero": 9,

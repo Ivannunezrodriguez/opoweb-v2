@@ -643,7 +643,8 @@
             "2026-12-30 · Auxiliar C2 T9. Cerrado el cotejo de los tres incisos del programa. Seis recursos, 24 preguntas con 96 alternativas comprobadas, dos supuestos y cinco preguntas relacionadas en el modelo 01. Incorporadas las diferencias entre autorización e informe y las fases del gasto.",
             "T10 Auxiliar C2. Seis casos de confianza, censura y reforma con referencias al Estatuto, arts. 20, 21 y 54. Enlazada la práctica territorial en la matriz.",
             "Auxiliar C2 T10. Cotejados los cuatro apartados del PDF corregido, 12 preguntas con 48 opciones explicadas y el supuesto. Añadidos los informes, plazos y mayorías del art. 43 de la Ley regional 3/1991. Dos temas acreditados de 24.",
-            "Auxiliar C2 T11. Cotejadas historia, geografía, cultura y economía, con 16 preguntas, 64 explicaciones, cuatro ejercicios previos y un supuesto. Etiquetas de fuentes corregidas y cálculo de respuestas netas. Tres temas acreditados de 24."
+            "Auxiliar C2 T11. Cotejadas historia, geografía, cultura y economía, con 16 preguntas, 64 explicaciones, cuatro ejercicios previos y un supuesto. Etiquetas de fuentes corregidas y cálculo de respuestas netas. Tres temas acreditados de 24.",
+            "Igualdad, Auxiliar T12 y tema común 8 de Administrativo e Informática. Dos apartados cotejados con el programa y tres leyes. Un solo test compartido de 20 preguntas y 80 opciones explicadas, seis casos y un supuesto. Auxiliar 4/24, Administrativo 1/36 e Informática 1/37."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -656,7 +657,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Revisar el tema 12 de Auxiliar C2, igualdad y políticas públicas, con los materiales comunes de C1 y el programa corregido.",
+          "nextAction": "Revisar el paso a Ofimática de Auxiliar C2 en el tema 13, con preguntas prácticas y fuentes del programa.",
           "priority": "ALTA"
         },
         {
@@ -12507,6 +12508,27 @@
         "data/programa-jccm-auxiliar-c2-2025-2026.json",
         "data/matriz-jccm-auxiliar-c2-2025-2026.json"
       ]
+    },
+    {
+      "id": "LOG-20261230-JCCM-T12-IGUALDAD",
+      "at": "2026-12-30",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "summary": "Igualdad, Auxiliar T12 y tema común 8 de Administrativo e Informática. Dos apartados cotejados con el programa y tres leyes. Un solo test compartido de 20 preguntas y 80 opciones explicadas, seis casos y un supuesto. Auxiliar 4/24, Administrativo 1/36 e Informática 1/37.",
+      "limit": "Una unidad editorial compartida. Los itinerarios completos permanecen en curso.",
+      "evidence": [
+        "content/jccm-2026/igualdad-comun.html",
+        "data/programa-jccm-auxiliar-c2-2025-2026.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "data/programa-jccm-administrativo-c1-2025-2026.json",
+        "data/matriz-jccm-administrativo-c1-2025-2026.json",
+        "data/programa-jccm-informatica-c1-2025-2026.json",
+        "data/matriz-jccm-informatica-c1-2025-2026.json",
+        "content/jccm-2026/politicas-igualdad-comun.html",
+        "content/jccm-2026/programas.html"
+      ]
     }
   ],
   "decisions": [
@@ -12967,5 +12989,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-30T17:24:42.000Z"
+  "updatedAtUtc": "2026-12-30T17:33:36.000Z"
 }

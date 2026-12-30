@@ -87,10 +87,16 @@
       "numeroEnBloque": 8,
       "bloque": "Parte común del Subgrupo C1",
       "titulo": "La igualdad efectiva de mujeres y hombres. Políticas públicas de igualdad.",
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "manual": null,
-      "matriz": null,
-      "preguntas": null
+      "estado": "COBERTURA_AUDITADA",
+      "manual": "content/jccm-2026/politicas-igualdad-comun.html",
+      "matriz": "data/matriz-jccm-administrativo-c1-2025-2026.json",
+      "preguntas": null,
+      "manuales": [
+        "content/jccm-2026/politicas-igualdad-comun.html"
+      ],
+      "preguntasIntegradas": [
+        "content/jccm-2026/politicas-igualdad-comun.html#preguntas"
+      ]
     },
     {
       "numero": 9,
