@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-30",
   "programaId": "jccm-2025-2026-auxiliar-c2",
   "fuentePrograma": "data/programa-jccm-auxiliar-c2-2025-2026.json",
   "criterio": "Los enlaces a manuales históricos son solo candidatos. Sin descomposición literal de incisos y cotejo normativo, no se acredita cobertura ni se reutilizan preguntas como verificadas.",
   "totales": {
     "epigrafes": 24,
     "conCandidatos": 6,
-    "coberturaAcreditada": 0
+    "coberturaAcreditada": 1
   },
   "temas": [
     {
@@ -1505,12 +1505,121 @@
       "bloque": "Organización Administrativa",
       "epigrafeLiteral": "El presupuesto de la Junta de Comunidades de Castilla-La Mancha. La ejecución del presupuesto. Régimen jurídico y presupuestario de las subvenciones públicas en la Administración de la Junta de Comunidades de Castilla-La Mancha.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Tres incisos cotejados focalmente; 24 preguntas con 96 alternativas explicadas (12 presupuesto/ejecución y 12 subvenciones), dos supuestos y 18 comprobaciones sin puntuar (8 de presupuesto, 6 de gestión del gasto y 4 de subvenciones). Material común conservado. Falta certificar alcance íntegro de los apartados, normativa anual y reglamentaria. No cuenta como tema acreditado.",
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "incisosAuditados": [
+        "El presupuesto de la Junta de Comunidades de Castilla-La Mancha",
+        "La ejecución del presupuesto",
+        "Régimen jurídico y presupuestario de las subvenciones públicas en la Administración de la Junta de Comunidades de Castilla-La Mancha"
+      ],
+      "normasYArticulosVerificados": [
+        {
+          "norma": "TRH DL 1/2002",
+          "fuente": "https://www.boe.es/buscar/act.php?id=DOCM-q-2002-90021",
+          "consulta": "2026-12-30",
+          "articulos": [
+            "35–57",
+            "58–68",
+            "69–81"
+          ]
+        },
+        {
+          "norma": "Ley 38/2003",
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977",
+          "consulta": "2026-12-30",
+          "articulos": [
+            "2",
+            "14",
+            "19",
+            "29–34",
+            "37",
+            "39"
+          ]
+        },
+        {
+          "norma": "Decreto 85/2025",
+          "fuente": "https://docm.jccm.es/portaldocm/descargarArchivo.do?ruta=2025%2F10%2F27%2Fpdf%2F2025_7984.pdf&tipo=rutaDocm",
+          "consulta": "2026-12-30",
+          "articulos": [
+            "6",
+            "13",
+            "14",
+            "23",
+            "33",
+            "37",
+            "45"
+          ]
+        },
+        {
+          "norma": "Ley 11/2026",
+          "fuente": "https://docm.jccm.es/portaldocm/descargarArchivo.do?ruta=2026%2F12%2F29%2Fpdf%2F2026_9154.pdf&tipo=rutaDocm",
+          "consulta": "2026-12-30",
+          "articulos": [
+            "9",
+            "10",
+            "21",
+            "22",
+            "DF 1",
+            "DF 3"
+          ]
+        },
+        {
+          "norma": "Ley 5/2025, arts. 9, 10, 21 y 22",
+          "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6979",
+          "consulta": "2026-12-30",
+          "articulos": [
+            "9",
+            "10",
+            "21",
+            "22"
+          ]
+        },
+        {
+          "norma": "Decreto 21/2008, arts. 38–43",
+          "fuente": "https://intervencion.castillalamancha.es/sites/default/files/documentos/legislacion/Reglamento%20Subvenciones.pdf#page=24",
+          "consulta": "2026-12-30",
+          "articulos": [
+            "38–43"
+          ]
+        },
+        {
+          "norma": "RD 887/2006",
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371",
+          "consulta": "2026-12-30",
+          "articulos": [
+            "68",
+            "70",
+            "83"
+          ]
+        }
+      ],
+      "preguntasVerificadas": [
+        "JCCM-AUX-T09-PRE-001",
+        "JCCM-AUX-T09-PRE-002",
+        "JCCM-AUX-T09-PRE-003",
+        "JCCM-AUX-T09-PRE-004",
+        "JCCM-AUX-T09-PRE-005",
+        "JCCM-AUX-T09-PRE-006",
+        "JCCM-AUX-T09-PRE-007",
+        "JCCM-AUX-T09-PRE-008",
+        "JCCM-AUX-T09-PRE-009",
+        "JCCM-AUX-T09-PRE-010",
+        "JCCM-AUX-T09-PRE-011",
+        "JCCM-AUX-T09-PRE-012",
+        "JCCM-AUX-T09-SUB-001",
+        "JCCM-AUX-T09-SUB-002",
+        "JCCM-AUX-T09-SUB-003",
+        "JCCM-AUX-T09-SUB-004",
+        "JCCM-AUX-T09-SUB-005",
+        "JCCM-AUX-T09-SUB-006",
+        "JCCM-AUX-T09-SUB-007",
+        "JCCM-AUX-T09-SUB-008",
+        "JCCM-AUX-T09-SUB-009",
+        "JCCM-AUX-T09-SUB-010",
+        "JCCM-AUX-T09-SUB-011",
+        "JCCM-AUX-T09-SUB-012"
+      ],
+      "pendiente": null,
       "desarrolloFocal": {
         "fecha": "2026-12-14",
         "ruta": "content/jccm-2026/presupuesto-comun.html",
@@ -1527,7 +1636,7 @@
         "content/jccm-2026/subvenciones-administrativo.html"
       ],
       "cotejoFocal": {
-        "fecha": "2026-12-29",
+        "fecha": "2026-12-30",
         "incisos": [
           {
             "inciso": "El presupuesto de la Junta de Comunidades de Castilla-La Mancha",
@@ -1540,7 +1649,7 @@
           },
           {
             "inciso": "La ejecución del presupuesto",
-            "alcance": "TRH 58–68, foco 58.2–3, 59, 60.3, 63–68 y cierre; reglas generales, distinción nueva Ley 11/2026 desde 01/01/2027; casos anteriores",
+            "alcance": "TRH 58–68, fases, órganos, autorización y ordenación, pagos, ingresos y cierre. Ley 5/2025 arts. 21 y 22. Vigencia de la Ley 11/2026 desde 01/01/2027.",
             "rutas": [
               "content/jccm-2026/presupuesto-ejecucion-auxiliar.html",
               "content/jccm-2026/ejecucion-gasto-administrativo.html"
@@ -1548,7 +1657,7 @@
           },
           {
             "inciso": "Régimen jurídico y presupuestario de las subvenciones públicas en la Administración de la Junta de Comunidades de Castilla-La Mancha",
-            "alcance": "TRH 69–81, Ley 38/2003, reglamento y Decreto 85/2025 original; overlay no puntuable y presupuesto 2027 de vigencia futura",
+            "alcance": "TRH 69–81, LGS, justificación, comprobación, tasación y reintegro. Distinción entre normas regionales y estatales y entre los ejercicios 2026 y 2027.",
             "rutas": [
               "content/jccm-2026/subvenciones-auxiliar.html",
               "content/jccm-2026/subvenciones-administrativo.html"
@@ -1574,6 +1683,18 @@
             "norma": "Ley 11/2026",
             "url": "https://docm.jccm.es/portaldocm/descargarArchivo.do?ruta=2026%2F12%2F29%2Fpdf%2F2026_9154.pdf&tipo=rutaDocm",
             "vigenteDesde": "2027-01-01"
+          },
+          {
+            "norma": "Ley 5/2025, arts. 9, 10, 21 y 22",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6979"
+          },
+          {
+            "norma": "Decreto 21/2008, arts. 38–43",
+            "url": "https://intervencion.castillalamancha.es/sites/default/files/documentos/legislacion/Reglamento%20Subvenciones.pdf#page=24"
+          },
+          {
+            "norma": "RD 887/2006",
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371"
           }
         ],
         "practicas": [
@@ -1595,21 +1716,83 @@
             ],
             "alternativasExplicadas": 48,
             "supuestos": 1,
-            "comprobacionesSinPuntuacion": 20,
-            "shaGit": "f443b161e17a6aec2096a041008b5c028366649c"
+            "comprobacionesSinPuntuacion": 38,
+            "shaGit": "a98d147093ba01fbe5122d8e296d289f00be0aa3",
+            "casosPorBloque": {
+              "fondos": 6,
+              "presupuesto": 8,
+              "modificaciones": 6,
+              "anual2026": 8,
+              "anual2027": 4,
+              "gestion": 6
+            },
+            "pasosDelSupuesto": 4
           },
           {
             "ruta": "content/jccm-2026/subvenciones-auxiliar.html",
-            "preguntas": [],
+            "preguntas": [
+              "JCCM-AUX-T09-SUB-001",
+              "JCCM-AUX-T09-SUB-002",
+              "JCCM-AUX-T09-SUB-003",
+              "JCCM-AUX-T09-SUB-004",
+              "JCCM-AUX-T09-SUB-005",
+              "JCCM-AUX-T09-SUB-006",
+              "JCCM-AUX-T09-SUB-007",
+              "JCCM-AUX-T09-SUB-008",
+              "JCCM-AUX-T09-SUB-009",
+              "JCCM-AUX-T09-SUB-010",
+              "JCCM-AUX-T09-SUB-011",
+              "JCCM-AUX-T09-SUB-012"
+            ],
             "preguntasExistentesCotejadas": 12,
             "alternativasExplicadas": 48,
             "supuestos": 1,
-            "comprobacionesSinPuntuacion": 4,
-            "shaGit": "e4a09b59e5564adc05c2e3a9cbd7a379df62c67e"
+            "comprobacionesSinPuntuacion": 34,
+            "shaGit": "468046849a57d93c4c9e78cc94b4192c6a18ffbb",
+            "casosPorBloque": {
+              "gastos": 12,
+              "justificacion": 12,
+              "prescripcion": 6,
+              "reformas": 4
+            },
+            "pasosDelSupuesto": 4
           }
         ],
-        "alcance": "Parcial, no equivale a cobertura integral ni nueva certificación del banco común."
-      }
+        "alcance": "Cobertura de los tres incisos de Auxiliar C2 en las seis rutas indicadas a 30/12/2026. La revisión de preguntas comprende las dos fichas propias y cinco preguntas identificadas de M01. No acredita otros cuerpos ni reformas posteriores.",
+        "simulacro": {
+          "ruta": "data/jccm-auxiliar-modelo01.json",
+          "posiciones": [
+            18,
+            20,
+            26,
+            36,
+            42
+          ]
+        },
+        "recursosCompartidos": [
+          {
+            "ruta": "content/jccm-2026/presupuesto-comun.html",
+            "shaGit": "680b92ba8748bd126937fbbd463ce7202ee1601c"
+          },
+          {
+            "ruta": "content/jccm-2026/modificaciones-presupuesto-administrativo.html",
+            "shaGit": "8f4ac4e9454d2839be0cf8feafa51cf1c579cf49"
+          },
+          {
+            "ruta": "content/jccm-2026/ejecucion-gasto-administrativo.html",
+            "shaGit": "3f5ea5fbafc4498c5a883b15059618c1bcc65674"
+          },
+          {
+            "ruta": "content/jccm-2026/subvenciones-administrativo.html",
+            "shaGit": "66af9016e88d842e14d4e648903c40c74024f6aa"
+          }
+        ]
+      },
+      "manualPropio": "content/jccm-2026/presupuesto-ejecucion-auxiliar.html",
+      "manualesPropios": [
+        "content/jccm-2026/presupuesto-ejecucion-auxiliar.html",
+        "content/jccm-2026/subvenciones-auxiliar.html"
+      ]
     },
     {
       "numero": 10,

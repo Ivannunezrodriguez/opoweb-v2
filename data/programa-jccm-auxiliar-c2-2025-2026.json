@@ -2,7 +2,7 @@
   "id": "jccm-2025-2026-auxiliar-c2",
   "version": "2026-11-20",
   "tipo": "PROGRAMA_OFICIAL_INDIVIDUALIZADO",
-  "estadoEditorial": "EPIGRAFES_EXTRAIDOS_PENDIENTES_DESARROLLO",
+  "estadoEditorial": "EPIGRAFES_EXTRAIDOS_DESARROLLO_PARCIAL",
   "convocatoria": {
     "nombre": "JCCM · Cuerpo Auxiliar C2 · turno libre 2025-2026",
     "fuentePrograma": {
@@ -12,7 +12,7 @@
         "Resolución 26/10/2026 (DOCM 30/10/2026, 2026/7825)",
         "Corrección de errores de la Resolución 26/10/2026 (DOCM 09/12/2026, 2026/8676), Cuerpo Auxiliar, Ofimática, tema 22."
       ],
-      "verificacion": "Epígrafes cotejados con el PDF oficial actual; pendiente el desarrollo editorial, el cotejo normativo de cada inciso y las bases de convocatoria.",
+      "verificacion": "Epígrafes cotejados con el PDF oficial. El estado de revisión y las evidencias de cada tema figuran en la matriz de Auxiliar C2.",
       "rectificacion": {
         "referencia": "2026/8676",
         "fecha": "2026-12-09",
@@ -126,10 +126,18 @@
       "numeroEnBloque": 9,
       "bloque": "Organización Administrativa",
       "titulo": "El presupuesto de la Junta de Comunidades de Castilla-La Mancha. La ejecución del presupuesto. Régimen jurídico y presupuestario de las subvenciones públicas en la Administración de la Junta de Comunidades de Castilla-La Mancha.",
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "manual": null,
-      "matriz": null,
-      "preguntas": null
+      "estado": "COBERTURA_AUDITADA",
+      "manual": "content/jccm-2026/presupuesto-ejecucion-auxiliar.html",
+      "matriz": "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+      "preguntas": null,
+      "manuales": [
+        "content/jccm-2026/presupuesto-ejecucion-auxiliar.html",
+        "content/jccm-2026/subvenciones-auxiliar.html"
+      ],
+      "preguntasIntegradas": [
+        "content/jccm-2026/presupuesto-ejecucion-auxiliar.html#preguntas",
+        "content/jccm-2026/subvenciones-auxiliar.html#preguntas"
+      ]
     },
     {
       "numero": 10,
