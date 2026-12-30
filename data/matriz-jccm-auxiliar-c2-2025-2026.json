@@ -7,7 +7,7 @@
   "totales": {
     "epigrafes": 24,
     "conCandidatos": 6,
-    "coberturaAcreditada": 1
+    "coberturaAcreditada": 2
   },
   "temas": [
     {
@@ -1800,17 +1800,99 @@
       "bloque": "Organización Administrativa",
       "epigrafeLiteral": "El Estatuto de Autonomía de Castilla-La Mancha. La organización territorial de Castilla-La Mancha. La Administración Local en Castilla-La Mancha. El Gobierno y la Administración Regional: estructura, organización y régimen jurídico de la Administración de la Junta de Comunidades de Castilla-La Mancha.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Cotejar los cuatro incisos con el PDF corregido y revisar en conjunto las 12 preguntas, el supuesto y las dos prácticas comunes. Ampliación disponible sobre confianza, censura y reforma (arts. 20, 21 y 54 del Estatuto, seis casos resueltos).",
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "incisosAuditados": [
+        "El Estatuto de Autonomía de Castilla-La Mancha",
+        "La organización territorial de Castilla-La Mancha",
+        "La Administración Local en Castilla-La Mancha",
+        "El Gobierno y la Administración Regional: estructura, organización y régimen jurídico de la Administración de la Junta de Comunidades de Castilla-La Mancha"
+      ],
+      "normasYArticulosVerificados": [
+        "LO 9/1982, arts. 2, 8–10, 13–14, 20–21, 29–32 y 54",
+        "Ley 7/1985, arts. 11, 13, 20, 25, 26, 36 y 44",
+        "Ley 3/1991 de Castilla-La Mancha, arts. 2, 3 y 43",
+        "Ley 11/2003 de Castilla-La Mancha, arts. 11, 25 y 26–38"
+      ],
+      "preguntasVerificadas": [
+        "JCCM-AUX-T10-ORG-001",
+        "JCCM-AUX-T10-ORG-002",
+        "JCCM-AUX-T10-ORG-003",
+        "JCCM-AUX-T10-ORG-004",
+        "JCCM-AUX-T10-ORG-005",
+        "JCCM-AUX-T10-ORG-006",
+        "JCCM-AUX-T10-ORG-007",
+        "JCCM-AUX-T10-ORG-008",
+        "JCCM-AUX-T10-ORG-009",
+        "JCCM-AUX-T10-ORG-010",
+        "JCCM-AUX-T10-ORG-011",
+        "JCCM-AUX-T10-ORG-012"
+      ],
+      "pendiente": null,
       "practicasRelacionadas": [
         "content/jccm-2026/estatuto-organizacion-comun.html",
         "content/jccm-2026/organizacion-local-regional-auxiliar.html",
         "content/jccm-2026/territorio-administrativo.html"
-      ]
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/organizacion-local-regional-auxiliar.html"
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-30",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf",
+        "incisos": [
+          {
+            "texto": "El Estatuto de Autonomía de Castilla-La Mancha",
+            "rutas": [
+              "content/jccm-2026/organizacion-local-regional-auxiliar.html",
+              "content/jccm-2026/estatuto-organizacion-comun.html"
+            ]
+          },
+          {
+            "texto": "La organización territorial de Castilla-La Mancha",
+            "rutas": [
+              "content/jccm-2026/organizacion-local-regional-auxiliar.html",
+              "content/jccm-2026/territorio-administrativo.html"
+            ]
+          },
+          {
+            "texto": "La Administración Local en Castilla-La Mancha",
+            "rutas": [
+              "content/jccm-2026/organizacion-local-regional-auxiliar.html"
+            ]
+          },
+          {
+            "texto": "El Gobierno y la Administración Regional: estructura, organización y régimen jurídico de la Administración de la Junta de Comunidades de Castilla-La Mancha",
+            "rutas": [
+              "content/jccm-2026/organizacion-local-regional-auxiliar.html",
+              "content/jccm-2026/estatuto-organizacion-comun.html"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/organizacion-local-regional-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T10-ORG-001",
+              "JCCM-AUX-T10-ORG-002",
+              "JCCM-AUX-T10-ORG-003",
+              "JCCM-AUX-T10-ORG-004",
+              "JCCM-AUX-T10-ORG-005",
+              "JCCM-AUX-T10-ORG-006",
+              "JCCM-AUX-T10-ORG-007",
+              "JCCM-AUX-T10-ORG-008",
+              "JCCM-AUX-T10-ORG-009",
+              "JCCM-AUX-T10-ORG-010",
+              "JCCM-AUX-T10-ORG-011",
+              "JCCM-AUX-T10-ORG-012"
+            ],
+            "alternativasExplicadas": 48,
+            "comprobacionesSinPuntuacion": 6,
+            "supuesto": "caso"
+          }
+        ],
+        "alcance": "Cuatro apartados del programa, dos apoyos compartidos y un supuesto de cuatro decisiones. El banco general y el modelo 01 no se acreditan con este cotejo."
+      }
     },
     {
       "numero": 11,
