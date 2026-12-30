@@ -741,10 +741,12 @@ Se pueden solicitar aplazamientos o fraccionamientos de deudas en **período vol
 | **c)** | Créditos contra la **masa** según legislación concursal en caso de concurso |
 | **d)** | Recuperación de **ayudas de Estado** regulada en la LGT |
 | **e)** | Derivada de resolución firme desestimatoria de recurso antes **suspendido** |
-| **f)** | Tributo legalmente **repercutido**, salvo justificación de que las cuotas repercutidas **no han sido efectivamente pagadas** |
+| **f)** | Tributo legalmente **repercutido**, salvo justificación de que las cuotas repercutidas **no han sido efectivamente pagadas**. **Desde el 01/01/2027**, también pagos a cuenta obligatorios del régimen de declaración anual del IVA. |
 | **g)** | Obligación de realizar **pagos fraccionados del Impuesto sobre Sociedades** |
 
-Las solicitudes relativas a esas deudas **serán inadmitidas** (**art. 65.2**). En el resto se aplica el régimen de garantías, dispensas y tramitación conforme a los **arts. 65 y 82** y normativa recaudatoria. La solicitud en **período voluntario** impide, en los términos y límites de **art. 65.5 y art. 161.2**, el inicio de período ejecutivo mientras se tramita, **pero no el devengo del interés de demora**. Una solicitud presentada en **período ejecutivo** no anula por sí misma el procedimiento de apremio.
+**Vigencia para examen:** la ampliación de la letra f) solo produce efectos desde el **1 de enero de 2027**, por el [art. 4 del RDL 43/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701), [convalidado el 22/12/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27040). No anticiparla a diciembre de 2026 ni confundirla con todos los pagos del IVA. La excepción por impago justificado de cuotas repercutidas no se extiende a los nuevos pagos a cuenta. Se mantienen las siete letras.
+
+Las solicitudes relativas a esas deudas **serán inadmitidas** (**art. 65.2**). Por remisión del **art. 60.2**, tampoco se admite el pago en especie de esas deudas. En el resto se aplica el régimen de garantías, dispensas y tramitación conforme a los **arts. 65 y 82** y normativa recaudatoria. La solicitud en **período voluntario** impide, en los términos y límites de **art. 65.5 y art. 161.2**, el inicio de período ejecutivo mientras se tramita, **pero no el devengo del interés de demora**. Una solicitud presentada en **período ejecutivo** no anula por sí misma el procedimiento de apremio.
 
 > ⚠️ **¡Foco Examen!:** **Retenciones y pagos a cuenta (art. 65.2.b)** y **pagos fraccionados del IS (65.2.g)** son supuestos distintos. **Solicitar aplazamiento en voluntaria** no significa **no pagar intereses** ni convierte en aplazable una deuda expresamente excluida.
 

@@ -1,9 +1,9 @@
-import {classifyRadarEntries,evaluateReviewedAdmission,groupReviewedToledoCards} from './radar-quality.js?v=2026.12.29.1';
+import {classifyRadarEntries,evaluateReviewedAdmission,groupReviewedToledoCards} from './radar-quality.js?v=2026.12.29.2';
 import {assessOpportunityEvidence} from './radar-provenance.js';
 import {matchTrackedCall,trackingState,decorateTracking} from './radar-tracking.js?v=3';
 import {orderRadar,deadlineAlert} from './radar-sort.js?v=1';
 
-import {employmentDefaults,employmentFields,employmentLabels,employmentOf,matchesEmployment} from './radar-employment.mjs?v=1';
+import {employmentDefaults,employmentFields,employmentLabels,employmentOf,matchesEmployment} from './radar-employment.mjs?v=2';
 
 const app=document.querySelector('#radar-app');
 const THEME_KEY='opoweb-theme';
@@ -127,7 +127,7 @@ function qualificationEvidenceMarkup(o){
  if(!r||typeof r.literal!=='string'||!r.literal.trim()||r.qualification!==o.qualification)return '';
  let link='';
  try{const url=new URL(r.sourceUrl);if(url.protocol==='https:'&&!url.username&&!url.password)link='<a href="'+esc(url.href)+'" target="_blank" rel="noopener noreferrer">Documento de procedencia</a>';}catch{}
- return '<details class="radar-source"><summary><strong>Procedencia de la titulación</strong></summary><p>'+esc(r.literal)+'</p><p>'+link+(r.reviewedBase==='2.c'?' · Cotejado con la base 2.c; comprobar el apartado íntegro y los demás requisitos.':' · Lectura automática parcial; comprobar el apartado íntegro y sus equivalencias.')+'</p></details>';
+ return '<details class="radar-source"><summary><strong>Procedencia de la titulación</strong></summary><p>'+esc(r.literal)+'</p><p>'+link+(r.reviewedBase==='2.c'?' · Cotejado con la base 2.c; comprobar el apartado íntegro y los demás requisitos.':/^ficha SERMAS E[0-9]+$/.test(r.reviewedBase||'')?' · Requisito cotejado en ficha oficial '+esc(r.reviewedBase.slice(13))+'; comprobar bases completas y equivalencias.':' · Lectura automática parcial; comprobar el apartado íntegro y sus equivalencias.')+'</p></details>';
 }
 function additionalRequirementsMarkup(o){
  const requirements=Array.isArray(o.additionalRequirements)?o.additionalRequirements:[];
@@ -209,6 +209,7 @@ function card(o){
    ?' · Pendiente: '+evidence.requirementsMissing.join(', ')
    :' · Datos principales encontrados, sin revisión jurídica integral';
  const accessRestricted=o.state==='NO_ACCESIBLE'&&o.qualificationAssessment!=='NO_CUMPLE';
+ const reviewedSpecificQualification=o.qualificationEvidence?.qualification===o.qualification&&/^ficha SERMAS E[0-9]+$/.test(o.qualificationEvidence?.reviewedBase||'');
  const confirmation=accessRestricted?o.reason:o.applicationRuleConflict
    ? 'ALERTA DE DISCREPANCIA: las reglas de plazo extraídas de fuentes del mismo expediente no coinciden (días hábiles/naturales o publicación de inicio). Sin fecha de cierre confirmada hasta cotejo oficial.'
    : o.offerWithoutCall
@@ -245,7 +246,7 @@ function card(o){
    (o.deadline?meta('Fecha límite de solicitudes',day(o.deadline)):o.trackingDeadline?.estimated?meta('Cierre estimado (no confirmado)',day(o.trackingDeadline.iso)):o.trackingDeadline?.disputed?meta('Fecha de cierre','Discrepancia entre fuentes: sin fecha confirmada'):'')+
    (o.applicationTerm?meta('Cómputo publicado',o.applicationTerm):'')+
    (o.access?meta('Forma de acceso',o.access):'')+
-   (o.qualification?meta('Titulación requerida',o.qualification):'')+meta('Evaluación académica',o.qualificationAssessment==='NO_CUMPLE'?'NO CUMPLE · titulación universitaria identificada':o.qualificationAssessment==='SIN_ACREDITAR'?'SIN ACREDITAR · falta titulación':'REVISAR · cotejar titulación y equivalencias')+meta('Requisitos adicionales',o.additionalAdmissionPending?'REVISAR · requisitos obligatorios detectados':'No identificados automáticamente · consultar bases')+meta('Compatibilidad global',accessRestricted?'NO CUMPLE · acceso restringido por las bases':o.compatibility==='NO_CUMPLE'?'NO CUMPLE · incompatibilidad académica identificada':'REVISAR · comprobar bases completas')+
+   (o.qualification?meta('Titulación requerida',o.qualification):'')+meta('Evaluación académica',o.qualificationAssessment==='NO_CUMPLE'?(reviewedSpecificQualification?'NO CUMPLE · titulación específica distinta del perfil DAM':'NO CUMPLE · titulación universitaria identificada'):o.qualificationAssessment==='SIN_ACREDITAR'?'SIN ACREDITAR · falta titulación':'REVISAR · cotejar titulación y equivalencias')+meta('Requisitos adicionales',o.additionalAdmissionPending?'REVISAR · requisitos obligatorios detectados':'No identificados automáticamente · consultar bases')+meta('Compatibilidad global',accessRestricted?'NO CUMPLE · acceso restringido por las bases':o.compatibility==='NO_CUMPLE'?'NO CUMPLE · incompatibilidad académica identificada':'REVISAR · comprobar bases completas')+
    (o.publishedAt?meta('Publicación de origen',day(o.publishedAt)):'')+meta('Detectado por Radar',day(o.firstSeen))+
   '</div>'+ 
   '<p class="radar-note">'+esc([!o.deadline?'Fecha límite sin acreditar':null,!o.qualification?'Titulación pendiente':null,o.group==='REVISAR'?'Grupo pendiente':null].filter(Boolean).join(' · ')||'Datos principales extraídos; revisar posibles rectificaciones oficiales.')+'</p>'+

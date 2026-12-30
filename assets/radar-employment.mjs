@@ -3,7 +3,7 @@ export const employmentLabels=Object.freeze({
  regime:Object.freeze({LABORAL:'Laboral',FUNCIONARIAL:'Funcionarial',ESTATUTARIO:'Estatutario',DESCONOCIDO:'Sin verificar'}),
  link:Object.freeze({CARRERA:'De carrera',FIJO:'Fijo',INTERINO:'Interino',TEMPORAL:'Temporal',INDEFINIDO_NO_FIJO:'Indefinido no fijo',DESCONOCIDO:'Sin verificar'}),
  modality:Object.freeze({PLAZA:'Plaza',PLAZA_Y_BOLSA:'Plaza y bolsa',BOLSA:'Solo bolsa',DESCONOCIDO:'Sin verificar'}),
- selectionSystem:Object.freeze({OPOSICION:'Oposición',CONCURSO_OPOSICION:'Concurso-oposición',CONCURSO:'Concurso',DESCONOCIDO:'Sin verificar'})
+ selectionSystem:Object.freeze({OPOSICION:'Oposición',CONCURSO_OPOSICION:'Concurso-oposición',CONCURSO:'Concurso',OTRO:'Otro sistema acreditado',DESCONOCIDO:'Sin verificar'})
 });
 export const employmentFields=Object.freeze({
  regime:'Régimen',link:'Vínculo principal',modality:'Modalidad',selectionSystem:'Sistema selectivo'

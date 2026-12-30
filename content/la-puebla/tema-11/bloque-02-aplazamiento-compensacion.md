@@ -13,6 +13,8 @@ No existe perdón de deuda. Se mantiene la obligación y, con carácter general,
 
 La regla general admite aplazamiento, pero la ley excluye determinadas deudas. Entre las exclusiones legales se encuentran ciertos pagos que deben efectuar retenedores u obligados a ingresar a cuenta y otros supuestos expresamente establecidos.
 
+**Precisión temporal (art. 65.2.f LGT):** hasta el 31/12/2026, la regla excluye las deudas de tributos de repercusión obligatoria, salvo que se justifique el impago efectivo de las cuotas repercutidas. Desde el **01/01/2027** quedan también excluidos los pagos a cuenta obligatorios del régimen de declaración anual del IVA, sin extenderles aquella excepción. [RDL 43/2026, art. 4](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701), [convalidado el 22/12/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27040). Las solicitudes para deudas inaplazables se inadmiten; art. 60.2 LGT excluye también su pago en especie.
+
 En examen debe evitarse afirmar que toda deuda tributaria es aplazable.
 
 ## 3. Solicitud en periodo voluntario

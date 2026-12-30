@@ -39,6 +39,13 @@
 
 Fuente primaria: [**Ley 58/2003, LGT consolidada, arts. 62 y 65**](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186). Para **art. 62.2** (voluntaria) distinguir **20 mes siguiente / 5 segundo mes siguiente** de **art. 62.5** (apremio) **20 mismo mes / 5 mes siguiente**; **art. 62.3**: **1 septiembre–20 noviembre**, susceptible de modificación por Administración tributaria con período **mínimo dos meses**. **Art. 65.2**: siete letras de deudas inaplazables, especialmente retenedores, repercutidos —con excepción legal— y pagos fraccionados del IS. Contraste **parcial**, se conserva aprobación editorial histórica.
 
+## Actualización temporal del art. 65.2.f LGT — 30/12/2026
+
+- Hasta el 31/12/2026, la letra f) mantiene la exclusión de tributos de repercusión obligatoria con la excepción por impago acreditado de las cuotas: [RDL 3/2016, art. 6.dos](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2016-11475).
+- Desde el **01/01/2027**, la exclusión se amplía a los pagos a cuenta obligatorios del régimen anual de declaración de IVA; no se elimina la excepción por cuotas repercutidas impagadas. [RDL 43/2026, art. 4 (BOE 25/11)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701), [convalidación de 22/12 (BOE 24/12)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27040) y [LGT, art. 65](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a65).
+- La inadmisión también alcanza al pago en especie de las deudas inaplazables por remisión del art. 60.2 LGT. No cambian los arts. 65.1 y 65.5 ni la clave del supuesto LP-P2-M01-B19 (deuda expresamente aplazable).
+- Cotejo focal, no revisión integral ni certificación anticipada del corte de examen del 15/01/2027.
+
 ## Control específico de delegación — 04/11/2026
 
 Fuente primaria: [TRLRHL, artículo 7.2, BOE consolidado 07/10/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a7).
