@@ -660,7 +660,8 @@
             "31/12/2026 · Word 2019 · Auxiliar T16 y Administrativo específico T23 cotejados con ambos programas corregidos, siete apartados, 20 preguntas compartidas, 80 explicaciones y un supuesto. Auxiliar 8/24 y Administrativo 5/36.",
             "31/12/2026 · Word 2019 Auxiliar T17. Cinco apartados, 20 preguntas, 80 explicaciones, tres casos y un supuesto. Auxiliar 9/24. Administrativo sigue 5/36 porque su T24 específico corresponde a Excel.",
             "31/12/2026 · Word 2019 Auxiliar T18. Tres apartados, 20 preguntas, 80 explicaciones, tres casos y un supuesto. Auxiliar 10/24. Word T16–T18 auditado.",
-            "31/12/2026 · Excel 2019 Auxiliar T19 y T20 y Administrativo T24 específico. Diez apartados, 40 preguntas compartidas, 160 explicaciones y dos supuestos. Auxiliar 12/24 y Administrativo 6/36."
+            "31/12/2026 · Excel 2019 Auxiliar T19 y T20 y Administrativo T24 específico. Diez apartados, 40 preguntas compartidas, 160 explicaciones y dos supuestos. Auxiliar 12/24 y Administrativo 6/36.",
+            "31/12/2026 · Excel 2019 Auxiliar T21. Tres apartados, 20 preguntas, 80 explicaciones, dos casos y un supuesto. Auxiliar 13/24. Excel T19–T21 auditado."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -673,7 +674,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Revisar el tema 21 de Auxiliar, configuración de Excel, con su epígrafe propio.",
+          "nextAction": "Revisar el tema 22 de Auxiliar y cotejarlo con el programa corregido de Administrativo.",
           "priority": "ALTA"
         },
         {
@@ -1628,7 +1629,8 @@
             "29/12/2026 · Regresión UCLM y reintento acotado del RSS BOCM ante fallos de transporte verificados en pruebas locales.",
             "2026-12-30 · Lectura del último ciclo de cinco ediciones de Madrid y cuatro de Castilla-La Mancha. Cuatro fichas con error 404 conservan revisión sin descarte ni aviso automático.",
             "Ciclo 157. Filtrados por fuente y URL 16 avisos ajenos al empleo. La prueba sobre 1868 registros conserva 1852 y las dos novedades de Alcorcón y Pinto.",
-            "31/12/2026 · #158 · 16 exclusiones anteriores confirmadas. Ensayo de exportación 1854 → 1853 al retirar solo el evento de Navalcán. Escalona pasa a seguimiento. Alcorcón y Pinto conservados. Griñón usa el tablón y separa dos exámenes por URL y título."
+            "31/12/2026 · #158 · 16 exclusiones anteriores confirmadas. Ensayo de exportación 1854 → 1853 al retirar solo el evento de Navalcán. Escalona pasa a seguimiento. Alcorcón y Pinto conservados. Griñón usa el tablón y separa dos exámenes por URL y título.",
+            "31/12/2026 · Griñón · Solo se excluye la subasta de solar BOCM-20261006-45. Se conserva la oferta de empleo BOCM-20261223-59."
           ],
           "remainingSubsteps": [
             "Clasificar 40 ERROR por timeout, DNS/SSL, HTTP, bloqueo, URL y parseo; separar caída temporal de fallo persistente.",
@@ -1637,7 +1639,7 @@
             "Clasificar 123 PARTIAL por causa; mejorar extracción HTML/PDF, enlaces y texto cuando exista fuente oficial; no inventar datos.",
             "Validar muestra de expedientes y ofertas nuevas, sin confundir cobertura semanal con permanente; objetivo editorial: reducir errores y parciales con evidencia, no declarar cobertura total."
           ],
-          "nextAction": "Comprobar el tablón de Griñón y las incidencias por fuente en el siguiente ciclo natural."
+          "nextAction": "Comprobar el siguiente ciclo natural y las incidencias de fuentes."
         },
         {
           "id": "RAD-13",
@@ -12691,6 +12693,34 @@
         "content/jccm-2026/excel2019-administrativo.html",
         "content/jccm-2026/programas.html"
       ]
+    },
+    {
+      "id": "LOG-20261231-JCCM-2026-01-LOTE-T21",
+      "at": "2026-12-31",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "summary": "Excel 2019 Auxiliar T21. Tres apartados, 20 preguntas, 80 explicaciones, dos casos y un supuesto. Auxiliar 13/24. Excel T19–T21 auditado.",
+      "limit": "Cotejo documental de Excel 2019. Sin prueba nativa de escritorio.",
+      "evidence": [
+        "data/programa-jccm-auxiliar-c2-2025-2026.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "content/jccm-2026/excel2019-entorno-auxiliar.html",
+        "content/jccm-2026/office2019-configuracion-auxiliar.html",
+        "content/jccm-2026/programas.html"
+      ]
+    },
+    {
+      "id": "LOG-20261231-RAD-12-LOTE-T21",
+      "at": "2026-12-31",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "RAD-12"
+      ],
+      "summary": "Griñón · Solo se excluye la subasta de solar BOCM-20261006-45. Se conserva la oferta de empleo BOCM-20261223-59.",
+      "limit": "Sin cambios de avisos en la prueba con registro sintético.",
+      "evidence": []
     }
   ],
   "decisions": [
@@ -13151,5 +13181,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-31T11:30:37.000Z"
+  "updatedAtUtc": "2026-12-31T12:34:26.000Z"
 }

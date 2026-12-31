@@ -7,7 +7,7 @@
   "totales": {
     "epigrafes": 24,
     "conCandidatos": 6,
-    "coberturaAcreditada": 12
+    "coberturaAcreditada": 13
   },
   "temas": [
     {
@@ -3491,16 +3491,137 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Personalización del entorno de trabajo en Excel 2019. Opciones de configuración. Los menús de Excel 2019 y sus funciones.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "incisosAuditados": [
+        "Personalización del entorno de trabajo en Excel 2019",
+        "Opciones de configuración",
+        "Los menús de Excel 2019 y sus funciones"
+      ],
+      "normasYArticulosVerificados": [
+        "Microsoft Support · Excel 2019 · Cinta de opciones, teclado, configuración avanzada y menús. Referencias en cada solución."
+      ],
+      "preguntasVerificadas": [
+        "JCCM-AUX-T21-ENT-001",
+        "JCCM-AUX-T21-ENT-002",
+        "JCCM-AUX-T21-ENT-003",
+        "JCCM-AUX-T21-ENT-004",
+        "JCCM-AUX-T21-ENT-005",
+        "JCCM-AUX-T21-ENT-006",
+        "JCCM-AUX-T21-ENT-007",
+        "JCCM-AUX-T21-ENT-008",
+        "JCCM-AUX-T21-ENT-009",
+        "JCCM-AUX-T21-ENT-010",
+        "JCCM-AUX-T21-ENT-011",
+        "JCCM-AUX-T21-ENT-012",
+        "JCCM-AUX-T21-ENT-013",
+        "JCCM-AUX-T21-ENT-014",
+        "JCCM-AUX-T21-ENT-015",
+        "JCCM-AUX-T21-ENT-016",
+        "JCCM-AUX-T21-ENT-017",
+        "JCCM-AUX-T21-ENT-018",
+        "JCCM-AUX-T21-ENT-019",
+        "JCCM-AUX-T21-ENT-020"
+      ],
+      "pendiente": null,
       "practicasRelacionadas": [
         "content/jccm-2026/office2019-configuracion-auxiliar.html#excel-opciones",
         "content/jccm-2026/excel2019-entorno-auxiliar.html"
-      ]
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/excel2019-entorno-auxiliar.html"
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-31",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf",
+        "incisos": [
+          {
+            "texto": "Personalización del entorno de trabajo en Excel 2019",
+            "rutas": [
+              "content/jccm-2026/excel2019-entorno-auxiliar.html",
+              "content/jccm-2026/office2019-configuracion-auxiliar.html"
+            ],
+            "seccion": "menus",
+            "preguntas": [
+              "JCCM-AUX-T21-ENT-012",
+              "JCCM-AUX-T21-ENT-013",
+              "JCCM-AUX-T21-ENT-014",
+              "JCCM-AUX-T21-ENT-015",
+              "JCCM-AUX-T21-ENT-016"
+            ]
+          },
+          {
+            "texto": "Opciones de configuración",
+            "rutas": [
+              "content/jccm-2026/excel2019-entorno-auxiliar.html",
+              "content/jccm-2026/office2019-configuracion-auxiliar.html"
+            ],
+            "seccion": "opciones",
+            "preguntas": [
+              "JCCM-AUX-T21-ENT-003",
+              "JCCM-AUX-T21-ENT-004",
+              "JCCM-AUX-T21-ENT-005",
+              "JCCM-AUX-T21-ENT-006",
+              "JCCM-AUX-T21-ENT-011",
+              "JCCM-AUX-T21-ENT-017",
+              "JCCM-AUX-T21-ENT-018"
+            ]
+          },
+          {
+            "texto": "Los menús de Excel 2019 y sus funciones",
+            "rutas": [
+              "content/jccm-2026/excel2019-entorno-auxiliar.html",
+              "content/jccm-2026/office2019-configuracion-auxiliar.html"
+            ],
+            "seccion": "menus",
+            "preguntas": [
+              "JCCM-AUX-T21-ENT-001",
+              "JCCM-AUX-T21-ENT-002",
+              "JCCM-AUX-T21-ENT-007",
+              "JCCM-AUX-T21-ENT-008",
+              "JCCM-AUX-T21-ENT-009",
+              "JCCM-AUX-T21-ENT-010",
+              "JCCM-AUX-T21-ENT-019",
+              "JCCM-AUX-T21-ENT-020"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/excel2019-entorno-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T21-ENT-001",
+              "JCCM-AUX-T21-ENT-002",
+              "JCCM-AUX-T21-ENT-003",
+              "JCCM-AUX-T21-ENT-004",
+              "JCCM-AUX-T21-ENT-005",
+              "JCCM-AUX-T21-ENT-006",
+              "JCCM-AUX-T21-ENT-007",
+              "JCCM-AUX-T21-ENT-008",
+              "JCCM-AUX-T21-ENT-009",
+              "JCCM-AUX-T21-ENT-010",
+              "JCCM-AUX-T21-ENT-011",
+              "JCCM-AUX-T21-ENT-012",
+              "JCCM-AUX-T21-ENT-013",
+              "JCCM-AUX-T21-ENT-014",
+              "JCCM-AUX-T21-ENT-015",
+              "JCCM-AUX-T21-ENT-016",
+              "JCCM-AUX-T21-ENT-017",
+              "JCCM-AUX-T21-ENT-018",
+              "JCCM-AUX-T21-ENT-019",
+              "JCCM-AUX-T21-ENT-020"
+            ],
+            "alternativasExplicadas": 80,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/office2019-configuracion-auxiliar.html",
+            "seccion": "excel-opciones",
+            "comprobacionesSinPuntuacion": 2
+          }
+        ],
+        "alcance": "Auxiliar C2 T21. Dos casos de Excel en la ficha compartida con Word."
+      }
     },
     {
       "numero": 22,
