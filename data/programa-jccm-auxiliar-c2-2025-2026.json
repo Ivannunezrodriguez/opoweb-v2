@@ -288,20 +288,32 @@
       "numeroEnBloque": 19,
       "bloque": "Ofimática",
       "titulo": "Hojas de cálculo. Microsoft Excel 2019: el entorno de trabajo. Libros, hojas y celdas. Introducción y edición de datos. Formatos. Configuración e impresión de la hoja de cálculo. Fórmulas y Funciones. Vínculos.",
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "manual": null,
-      "matriz": null,
-      "preguntas": null
+      "estado": "COBERTURA_AUDITADA",
+      "manual": "content/jccm-2026/excel2019-calculo-auxiliar.html",
+      "matriz": "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+      "preguntas": null,
+      "manuales": [
+        "content/jccm-2026/excel2019-calculo-auxiliar.html"
+      ],
+      "preguntasIntegradas": [
+        "content/jccm-2026/excel2019-calculo-auxiliar.html#preguntas"
+      ]
     },
     {
       "numero": 20,
       "numeroEnBloque": 20,
       "bloque": "Ofimática",
       "titulo": "Gráficos. Gestión y análisis de datos en Microsoft Excel 2019.",
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "manual": null,
-      "matriz": null,
-      "preguntas": null
+      "estado": "COBERTURA_AUDITADA",
+      "manual": "content/jccm-2026/excel2019-analisis-auxiliar.html",
+      "matriz": "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+      "preguntas": null,
+      "manuales": [
+        "content/jccm-2026/excel2019-analisis-auxiliar.html"
+      ],
+      "preguntasIntegradas": [
+        "content/jccm-2026/excel2019-analisis-auxiliar.html#preguntas"
+      ]
     },
     {
       "numero": 21,
