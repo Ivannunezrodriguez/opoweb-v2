@@ -93,7 +93,7 @@
       ],
       "verifiedAt": "2026-12-31",
       "firstSeen": "2026-12-31",
-      "isNew": true,
+      "isNew": false,
       "navigationOnly": false,
       "deadlineConflict": false,
       "vacancyConflict": false,
@@ -143,7 +143,7 @@
       ],
       "verifiedAt": "2026-12-31",
       "firstSeen": "2026-12-31",
-      "isNew": true,
+      "isNew": false,
       "navigationOnly": false,
       "deadlineConflict": false,
       "vacancyConflict": false,
@@ -206,7 +206,7 @@
       ],
       "verifiedAt": "2026-12-31",
       "firstSeen": "2026-12-31",
-      "isNew": true,
+      "isNew": false,
       "navigationOnly": false,
       "deadlineConflict": false,
       "vacancyConflict": false,
@@ -256,7 +256,7 @@
       ],
       "verifiedAt": "2026-12-31",
       "firstSeen": "2026-12-31",
-      "isNew": true,
+      "isNew": false,
       "navigationOnly": false,
       "deadlineConflict": false,
       "vacancyConflict": false,
@@ -306,7 +306,7 @@
       ],
       "verifiedAt": "2026-12-31",
       "firstSeen": "2026-12-31",
-      "isNew": true,
+      "isNew": false,
       "navigationOnly": false,
       "deadlineConflict": false,
       "vacancyConflict": false,
@@ -356,7 +356,7 @@
       ],
       "verifiedAt": "2026-12-31",
       "firstSeen": "2026-12-31",
-      "isNew": true,
+      "isNew": false,
       "navigationOnly": false,
       "deadlineConflict": false,
       "vacancyConflict": false,
@@ -419,7 +419,7 @@
       ],
       "verifiedAt": "2026-12-31",
       "firstSeen": "2026-12-31",
-      "isNew": true,
+      "isNew": false,
       "navigationOnly": false,
       "deadlineConflict": false,
       "vacancyConflict": false,
@@ -482,7 +482,7 @@
       ],
       "verifiedAt": "2026-12-31",
       "firstSeen": "2026-12-31",
-      "isNew": true,
+      "isNew": false,
       "navigationOnly": false,
       "deadlineConflict": false,
       "vacancyConflict": false,
@@ -513,6 +513,569 @@
       "expedienteEvidence": null,
       "detailSource": "Lectura automática PDF",
       "detailDocumentUrl": "https://bop.diputoledo.es/webEbop/DocGet?id=26125953;0&insert_number=5961&insert_year=2026",
+      "detailFallbackUsed": false,
+      "detailsStatus": "LEIDO"
+    },
+    {
+      "id": "880dc805c5c8e7a32c08",
+      "title": "Bolsa única de empleo temporal de Terapeuta Ocupacional. Inscripción y aportación de méritos",
+      "organism": "Madrid bolsas · Comunidad de Madrid: comprobar destino Madrid sur",
+      "location": "Sur de Madrid (centro por comprobar)",
+      "publishedAt": null,
+      "zone": "MADRID_SUR",
+      "group": "REVISAR",
+      "state": "REVISAR",
+      "compatibility": "REVISAR",
+      "reason": "Coincidencia en un anuncio oficial. Comprueba destino, acceso, titulación y plazo en las bases.",
+      "category": "Empleo público",
+      "position": null,
+      "vacancies": null,
+      "deadline": null,
+      "applicationTerm": null,
+      "access": null,
+      "qualification": null,
+      "source": "DIRECT",
+      "officialUrl": "https://sede.comunidad.madrid/oferta-empleo/terapeuta-ocupacional-2",
+      "sourceReferences": [
+        {
+          "source": "DIRECT",
+          "label": "Sede o web institucional",
+          "url": "https://sede.comunidad.madrid/oferta-empleo/terapeuta-ocupacional-2"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "isNew": true,
+      "navigationOnly": false,
+      "deadlineConflict": false,
+      "vacancyConflict": false,
+      "deadlineIso": null,
+      "kind": "Bolsa",
+      "phaseFollowup": false,
+      "offerWithoutCall": false,
+      "notAccessible": false,
+      "actionable": false,
+      "knownQualification": false,
+      "completeness": 0,
+      "informationPending": true,
+      "qualificationAssessment": "SIN_ACREDITAR",
+      "additionalAdmissionPending": false,
+      "detailsCheckedAt": "2026-12-31",
+      "enrichmentVersion": 3,
+      "ruleRefreshVersion": 1,
+      "evidenceRefreshVersion": 1,
+      "detailsStatus": "The operation was aborted due to timeout"
+    },
+    {
+      "id": "6ea6d48cb5ec043f0399",
+      "title": "Bolsa única de empleo temporal de Matrona. Inscripción y aportación de méritos",
+      "organism": "Madrid bolsas · Comunidad de Madrid: comprobar destino Madrid sur",
+      "location": "Sur de Madrid (centro por comprobar)",
+      "publishedAt": null,
+      "zone": "MADRID_SUR",
+      "group": "REVISAR",
+      "state": "REVISAR",
+      "compatibility": "REVISAR",
+      "reason": "Coincidencia en un anuncio oficial. Comprueba destino, acceso, titulación y plazo en las bases.",
+      "category": "Empleo público",
+      "position": null,
+      "vacancies": null,
+      "deadline": null,
+      "applicationTerm": null,
+      "access": null,
+      "qualification": null,
+      "source": "DIRECT",
+      "officialUrl": "https://sede.comunidad.madrid/oferta-empleo/matrona-2",
+      "sourceReferences": [
+        {
+          "source": "DIRECT",
+          "label": "Sede o web institucional",
+          "url": "https://sede.comunidad.madrid/oferta-empleo/matrona-2"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "isNew": true,
+      "navigationOnly": false,
+      "deadlineConflict": false,
+      "vacancyConflict": false,
+      "deadlineIso": null,
+      "kind": "Bolsa",
+      "phaseFollowup": false,
+      "offerWithoutCall": false,
+      "notAccessible": false,
+      "actionable": false,
+      "knownQualification": false,
+      "completeness": 0,
+      "informationPending": true,
+      "qualificationAssessment": "SIN_ACREDITAR",
+      "additionalAdmissionPending": false,
+      "detailsCheckedAt": "2026-12-31",
+      "enrichmentVersion": 3,
+      "ruleRefreshVersion": 1,
+      "evidenceRefreshVersion": 1,
+      "detailsStatus": "The operation was aborted due to timeout"
+    },
+    {
+      "id": "2e3fddfaa905cbd2a003",
+      "title": "Bolsa única de empleo temporal de Técnico Superior en Laboratorio. Inscripción y aportación de méritos",
+      "organism": "Madrid bolsas · Comunidad de Madrid: comprobar destino Madrid sur",
+      "location": "Sur de Madrid (centro por comprobar)",
+      "publishedAt": null,
+      "zone": "MADRID_SUR",
+      "group": "REVISAR",
+      "state": "REVISAR",
+      "compatibility": "REVISAR",
+      "reason": "Coincidencia en un anuncio oficial. Comprueba destino, acceso, titulación y plazo en las bases.",
+      "category": "Empleo público",
+      "position": "Técnico Superior en Laboratorio",
+      "vacancies": null,
+      "deadline": null,
+      "applicationTerm": null,
+      "access": null,
+      "qualification": null,
+      "source": "DIRECT",
+      "officialUrl": "https://sede.comunidad.madrid/oferta-empleo/tecnico-sup-especialista-laboratorio",
+      "sourceReferences": [
+        {
+          "source": "DIRECT",
+          "label": "Sede o web institucional",
+          "url": "https://sede.comunidad.madrid/oferta-empleo/tecnico-sup-especialista-laboratorio"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "isNew": true,
+      "navigationOnly": false,
+      "deadlineConflict": false,
+      "vacancyConflict": false,
+      "deadlineIso": null,
+      "kind": "Bolsa",
+      "phaseFollowup": false,
+      "offerWithoutCall": false,
+      "notAccessible": false,
+      "actionable": true,
+      "knownQualification": false,
+      "completeness": 1,
+      "informationPending": true,
+      "qualificationAssessment": "SIN_ACREDITAR",
+      "additionalAdmissionPending": false,
+      "detailsCheckedAt": "2026-12-31",
+      "enrichmentVersion": 3,
+      "ruleRefreshVersion": 1,
+      "evidenceRefreshVersion": 1,
+      "detailsStatus": "The operation was aborted due to timeout"
+    },
+    {
+      "id": "9f14cd504b2655c7c5c7",
+      "title": "Bolsa única de empleo temporal de Logopeda (2025). Inscripción y aportación de méritos",
+      "organism": "Madrid bolsas · Comunidad de Madrid: comprobar destino Madrid sur",
+      "location": "Sur de Madrid (centro por comprobar)",
+      "publishedAt": null,
+      "zone": "MADRID_SUR",
+      "group": "REVISAR",
+      "state": "REVISAR",
+      "compatibility": "REVISAR",
+      "reason": "Coincidencia en un anuncio oficial. Comprueba destino, acceso, titulación y plazo en las bases.",
+      "category": "Empleo público",
+      "position": null,
+      "vacancies": null,
+      "deadline": null,
+      "applicationTerm": null,
+      "access": null,
+      "qualification": null,
+      "source": "DIRECT",
+      "officialUrl": "https://sede.comunidad.madrid/oferta-empleo/sanidad-logopeda",
+      "sourceReferences": [
+        {
+          "source": "DIRECT",
+          "label": "Sede o web institucional",
+          "url": "https://sede.comunidad.madrid/oferta-empleo/sanidad-logopeda"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "isNew": true,
+      "navigationOnly": false,
+      "deadlineConflict": false,
+      "vacancyConflict": false,
+      "deadlineIso": null,
+      "kind": "Bolsa",
+      "phaseFollowup": false,
+      "offerWithoutCall": false,
+      "notAccessible": false,
+      "actionable": false,
+      "knownQualification": false,
+      "completeness": 0,
+      "informationPending": true,
+      "qualificationAssessment": "SIN_ACREDITAR",
+      "additionalAdmissionPending": false,
+      "detailsCheckedAt": "2026-12-31",
+      "enrichmentVersion": 3,
+      "ruleRefreshVersion": 1,
+      "evidenceRefreshVersion": 1,
+      "detailsStatus": "The operation was aborted due to timeout"
+    },
+    {
+      "id": "2ceb9c197b7070f6d0ce",
+      "title": "Bolsa única de empleo temporal de Técnico Superior en Documentación Sanitaria. Inscripción y aportación de méritos",
+      "organism": "Madrid bolsas · Comunidad de Madrid: comprobar destino Madrid sur",
+      "location": "Sur de Madrid (centro por comprobar)",
+      "publishedAt": null,
+      "zone": "MADRID_SUR",
+      "group": "REVISAR",
+      "state": "REVISAR",
+      "compatibility": "REVISAR",
+      "reason": "Coincidencia en un anuncio oficial. Comprueba destino, acceso, titulación y plazo en las bases.",
+      "category": "Empleo público",
+      "position": "Técnico Superior en Documentación Sanitaria",
+      "vacancies": null,
+      "deadline": null,
+      "applicationTerm": null,
+      "access": null,
+      "qualification": null,
+      "source": "DIRECT",
+      "officialUrl": "https://sede.comunidad.madrid/oferta-empleo/bolsa-unica-documentacion-sanitaria",
+      "sourceReferences": [
+        {
+          "source": "DIRECT",
+          "label": "Sede o web institucional",
+          "url": "https://sede.comunidad.madrid/oferta-empleo/bolsa-unica-documentacion-sanitaria"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "isNew": true,
+      "navigationOnly": false,
+      "deadlineConflict": false,
+      "vacancyConflict": false,
+      "deadlineIso": null,
+      "kind": "Bolsa",
+      "phaseFollowup": false,
+      "offerWithoutCall": false,
+      "notAccessible": false,
+      "actionable": true,
+      "knownQualification": false,
+      "completeness": 1,
+      "informationPending": true,
+      "qualificationAssessment": "SIN_ACREDITAR",
+      "additionalAdmissionPending": false,
+      "detailsCheckedAt": "2026-12-31",
+      "enrichmentVersion": 3,
+      "ruleRefreshVersion": 1,
+      "evidenceRefreshVersion": 1,
+      "detailsStatus": "The operation was aborted due to timeout"
+    },
+    {
+      "id": "5ea67039c801c7062d07",
+      "title": "Bolsa única de empleo temporal de Técnico Superior en Radioterapia. Inscripción y aportación de méritos",
+      "organism": "Madrid bolsas · Comunidad de Madrid: comprobar destino Madrid sur",
+      "location": "Sur de Madrid (centro por comprobar)",
+      "publishedAt": null,
+      "zone": "MADRID_SUR",
+      "group": "REVISAR",
+      "state": "REVISAR",
+      "compatibility": "REVISAR",
+      "reason": "Coincidencia en un anuncio oficial. Comprueba destino, acceso, titulación y plazo en las bases.",
+      "category": "Empleo público",
+      "position": "Técnico Superior en Radioterapia",
+      "vacancies": null,
+      "deadline": null,
+      "applicationTerm": null,
+      "access": null,
+      "qualification": null,
+      "source": "DIRECT",
+      "officialUrl": "https://sede.comunidad.madrid/oferta-empleo/tecnico-superior-radioterapia",
+      "sourceReferences": [
+        {
+          "source": "DIRECT",
+          "label": "Sede o web institucional",
+          "url": "https://sede.comunidad.madrid/oferta-empleo/tecnico-superior-radioterapia"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "isNew": true,
+      "navigationOnly": false,
+      "deadlineConflict": false,
+      "vacancyConflict": false,
+      "deadlineIso": null,
+      "kind": "Bolsa",
+      "phaseFollowup": false,
+      "offerWithoutCall": false,
+      "notAccessible": false,
+      "actionable": true,
+      "knownQualification": false,
+      "completeness": 1,
+      "informationPending": true,
+      "qualificationAssessment": "SIN_ACREDITAR",
+      "additionalAdmissionPending": false,
+      "detailsCheckedAt": "2026-12-31",
+      "enrichmentVersion": 3,
+      "ruleRefreshVersion": 1,
+      "evidenceRefreshVersion": 1,
+      "detailsStatus": "The operation was aborted due to timeout"
+    },
+    {
+      "id": "cbc9f0b73032712143df",
+      "title": "Bolsa única de empleo temporal de Técnico Superior en Anatomía Patológica. Inscripción y aportación de méritos",
+      "organism": "Madrid bolsas · Comunidad de Madrid: comprobar destino Madrid sur",
+      "location": "Sur de Madrid (centro por comprobar)",
+      "publishedAt": null,
+      "zone": "MADRID_SUR",
+      "group": "REVISAR",
+      "state": "REVISAR",
+      "compatibility": "REVISAR",
+      "reason": "Coincidencia en un anuncio oficial. Comprueba destino, acceso, titulación y plazo en las bases.",
+      "category": "Empleo público",
+      "position": "Técnico Superior en Anatomía Patológica",
+      "vacancies": null,
+      "deadline": null,
+      "applicationTerm": null,
+      "access": null,
+      "qualification": null,
+      "source": "DIRECT",
+      "officialUrl": "https://sede.comunidad.madrid/oferta-empleo/tecnico-superior-anatomia-patologica-1",
+      "sourceReferences": [
+        {
+          "source": "DIRECT",
+          "label": "Sede o web institucional",
+          "url": "https://sede.comunidad.madrid/oferta-empleo/tecnico-superior-anatomia-patologica-1"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "isNew": true,
+      "navigationOnly": false,
+      "deadlineConflict": false,
+      "vacancyConflict": false,
+      "deadlineIso": null,
+      "kind": "Bolsa",
+      "phaseFollowup": false,
+      "offerWithoutCall": false,
+      "notAccessible": false,
+      "actionable": true,
+      "knownQualification": false,
+      "completeness": 1,
+      "informationPending": true,
+      "qualificationAssessment": "SIN_ACREDITAR",
+      "additionalAdmissionPending": false,
+      "detailsCheckedAt": "2026-12-31",
+      "enrichmentVersion": 3,
+      "ruleRefreshVersion": 1,
+      "evidenceRefreshVersion": 1,
+      "detailsStatus": "The operation was aborted due to timeout"
+    },
+    {
+      "id": "108f0c7d3c327fe92f6a",
+      "title": "Bolsa única de empleo temporal de Especialista en Enfermería del Trabajo. Inscripción y aportación de méritos",
+      "organism": "Madrid bolsas · Comunidad de Madrid: comprobar destino Madrid sur",
+      "location": "Sur de Madrid (centro por comprobar)",
+      "publishedAt": null,
+      "zone": "MADRID_SUR",
+      "group": "REVISAR",
+      "state": "REVISAR",
+      "compatibility": "REVISAR",
+      "reason": "Coincidencia en un anuncio oficial. Comprueba destino, acceso, titulación y plazo en las bases.",
+      "category": "Empleo público",
+      "position": null,
+      "vacancies": null,
+      "deadline": null,
+      "applicationTerm": null,
+      "access": null,
+      "qualification": null,
+      "source": "DIRECT",
+      "officialUrl": "https://sede.comunidad.madrid/oferta-empleo/especialista-enfermeria-trabajo",
+      "sourceReferences": [
+        {
+          "source": "DIRECT",
+          "label": "Sede o web institucional",
+          "url": "https://sede.comunidad.madrid/oferta-empleo/especialista-enfermeria-trabajo"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "isNew": true,
+      "navigationOnly": false,
+      "deadlineConflict": false,
+      "vacancyConflict": false,
+      "deadlineIso": null,
+      "kind": "Bolsa",
+      "phaseFollowup": false,
+      "offerWithoutCall": false,
+      "notAccessible": false,
+      "actionable": false,
+      "knownQualification": false,
+      "completeness": 0,
+      "informationPending": true,
+      "qualificationAssessment": "SIN_ACREDITAR",
+      "additionalAdmissionPending": false,
+      "detailsCheckedAt": "2026-12-31",
+      "enrichmentVersion": 3,
+      "ruleRefreshVersion": 1,
+      "evidenceRefreshVersion": 1,
+      "detailsStatus": "The operation was aborted due to timeout"
+    },
+    {
+      "id": "061a71fc10c40094bc0b",
+      "title": "Bolsa única de empleo temporal de Enfermero/a Especialista en Enfermería Geriátrica. Inscripción y aportación de méritos",
+      "organism": "Madrid bolsas · Comunidad de Madrid: comprobar destino Madrid sur",
+      "location": "Sur de Madrid (centro por comprobar)",
+      "publishedAt": null,
+      "zone": "MADRID_SUR",
+      "group": "REVISAR",
+      "state": "REVISAR",
+      "compatibility": "REVISAR",
+      "reason": "Coincidencia en un anuncio oficial. Comprueba destino, acceso, titulación y plazo en las bases.",
+      "category": "Empleo público",
+      "position": null,
+      "vacancies": null,
+      "deadline": null,
+      "applicationTerm": null,
+      "access": null,
+      "qualification": null,
+      "source": "DIRECT",
+      "officialUrl": "https://sede.comunidad.madrid/oferta-empleo/enfermeroa-esp-enfermeria-geriatrica",
+      "sourceReferences": [
+        {
+          "source": "DIRECT",
+          "label": "Sede o web institucional",
+          "url": "https://sede.comunidad.madrid/oferta-empleo/enfermeroa-esp-enfermeria-geriatrica"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "isNew": true,
+      "navigationOnly": false,
+      "deadlineConflict": false,
+      "vacancyConflict": false,
+      "deadlineIso": null,
+      "kind": "Bolsa",
+      "phaseFollowup": false,
+      "offerWithoutCall": false,
+      "notAccessible": false,
+      "actionable": false,
+      "knownQualification": false,
+      "completeness": 0,
+      "informationPending": true,
+      "qualificationAssessment": "SIN_ACREDITAR",
+      "additionalAdmissionPending": false,
+      "detailsCheckedAt": "2026-12-31",
+      "enrichmentVersion": 3,
+      "ruleRefreshVersion": 1,
+      "evidenceRefreshVersion": 1,
+      "detailsStatus": "The operation was aborted due to timeout"
+    },
+    {
+      "id": "1664b4ded8856c6ac0eb",
+      "title": "Bolsa única de empleo temporal de Enfermero/a Especialista en Enfermería Pediátrica. Inscripción y aportación de méritos",
+      "organism": "Madrid bolsas · Comunidad de Madrid: comprobar destino Madrid sur",
+      "location": "Sur de Madrid (centro por comprobar)",
+      "publishedAt": null,
+      "zone": "MADRID_SUR",
+      "group": "REVISAR",
+      "state": "REVISAR",
+      "compatibility": "REVISAR",
+      "reason": "Coincidencia en un anuncio oficial. Comprueba destino, acceso, titulación y plazo en las bases.",
+      "category": "Empleo público",
+      "position": null,
+      "vacancies": null,
+      "deadline": null,
+      "applicationTerm": null,
+      "access": null,
+      "qualification": null,
+      "source": "DIRECT",
+      "officialUrl": "https://sede.comunidad.madrid/oferta-empleo/enfermeria-pediatrica",
+      "sourceReferences": [
+        {
+          "source": "DIRECT",
+          "label": "Sede o web institucional",
+          "url": "https://sede.comunidad.madrid/oferta-empleo/enfermeria-pediatrica"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "isNew": true,
+      "navigationOnly": false,
+      "deadlineConflict": false,
+      "vacancyConflict": false,
+      "deadlineIso": null,
+      "kind": "Bolsa",
+      "phaseFollowup": false,
+      "offerWithoutCall": false,
+      "notAccessible": false,
+      "actionable": false,
+      "knownQualification": false,
+      "completeness": 0,
+      "informationPending": true,
+      "qualificationAssessment": "SIN_ACREDITAR",
+      "additionalAdmissionPending": false,
+      "detailsCheckedAt": "2026-12-31",
+      "enrichmentVersion": 3,
+      "ruleRefreshVersion": 1,
+      "evidenceRefreshVersion": 1,
+      "detailsStatus": "The operation was aborted due to timeout"
+    },
+    {
+      "id": "2ef23f57715fe94adf24",
+      "title": "CAMPANADAS 2027 EN LA PLAZA Publicado hoy a las 19:10 Festejos Como es tradición os esperamos en la plaza a las 00:00 horas para dar la bienvenida al 2027. Brindaremos con cava para recibir el nuevo año. Os esperamos con vuestras doce uvas de la suerte. Desde la Corporación Municipal os deseamos un Feliz Año cargado de ilusión y buenos deseos.",
+      "organism": "PARRILLAS · PARRILLAS (Toledo)",
+      "location": "PARRILLAS (Toledo)",
+      "publishedAt": null,
+      "zone": "TOLEDO",
+      "group": "REVISAR",
+      "state": "REVISAR",
+      "compatibility": "REVISAR",
+      "reason": "Coincidencia en un anuncio oficial. Comprueba destino, acceso, titulación y plazo en las bases.",
+      "category": "Empleo público",
+      "position": null,
+      "vacancies": null,
+      "deadline": null,
+      "applicationTerm": null,
+      "access": null,
+      "qualification": null,
+      "source": "DIRECT",
+      "officialUrl": "https://www.bandomovil.com/parrillas/1709022/0",
+      "sourceReferences": [
+        {
+          "source": "DIRECT",
+          "label": "Sede o web institucional",
+          "url": "https://www.bandomovil.com/parrillas/1709022/0"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "isNew": true,
+      "navigationOnly": false,
+      "deadlineConflict": false,
+      "vacancyConflict": false,
+      "deadlineIso": null,
+      "kind": "Oposición / proceso selectivo",
+      "phaseFollowup": false,
+      "offerWithoutCall": false,
+      "notAccessible": false,
+      "actionable": false,
+      "knownQualification": false,
+      "completeness": 0,
+      "informationPending": true,
+      "qualificationAssessment": "SIN_ACREDITAR",
+      "additionalAdmissionPending": false,
+      "detailsCheckedAt": "2026-12-31",
+      "enrichmentVersion": 3,
+      "ruleRefreshVersion": 1,
+      "evidenceRefreshVersion": 1,
+      "applicationRuleConflict": false,
+      "applicationRuleConflicts": null,
+      "deadlineDisputed": false,
+      "vacanciesDisputed": false,
+      "deadlineObservations": null,
+      "vacancyObservations": null,
+      "applicationRule": null,
+      "qualificationEvidence": null,
+      "additionalRequirements": [],
+      "expedienteEvidence": null,
+      "detailSource": "Lectura automática HTML",
+      "detailDocumentUrl": "https://www.bandomovil.com/parrillas/1709022/0",
       "detailFallbackUsed": false,
       "detailsStatus": "LEIDO"
     },
@@ -85417,21 +85980,21 @@
     {
       "source": "DIRECT",
       "ok": true,
-      "checkedAt": "2026-12-31T13:11:17.616Z",
+      "checkedAt": "2026-12-31T21:27:59.674Z",
       "scope": "Sedes configuradas y directorio provincial; cobertura desigual y posibles bloqueos",
       "coverage": null
     },
     {
       "source": "BOE",
       "ok": true,
-      "checkedAt": "2026-12-31T13:11:17.616Z",
+      "checkedAt": "2026-12-31T21:27:59.674Z",
       "scope": "Sumarios de los últimos siete días",
       "coverage": null
     },
     {
       "source": "BOCM",
       "ok": true,
-      "checkedAt": "2026-12-31T13:11:17.616Z",
+      "checkedAt": "2026-12-31T21:27:59.674Z",
       "scope": "Sumarios XML de los últimos siete días localizados desde RSS oficial (algunos días pueden faltar)",
       "coverage": {
         "windowDays": 7,
@@ -85454,14 +86017,14 @@
     {
       "source": "BOP Toledo",
       "ok": true,
-      "checkedAt": "2026-12-31T13:11:17.616Z",
+      "checkedAt": "2026-12-31T21:27:59.674Z",
       "scope": "Sumarios de los últimos siete días",
       "coverage": null
     },
     {
       "source": "DOCM",
       "ok": true,
-      "checkedAt": "2026-12-31T13:11:17.616Z",
+      "checkedAt": "2026-12-31T21:27:59.674Z",
       "scope": "Sumarios de los últimos siete días por fecha oficial (sin número en días no publicados)",
       "coverage": {
         "windowDays": 7,
@@ -85493,7 +86056,7 @@
     {
       "source": "PAG",
       "ok": true,
-      "checkedAt": "2026-12-31T13:11:17.616Z",
+      "checkedAt": "2026-12-31T21:27:59.674Z",
       "scope": "Exportación de convocatorias con plazo indicado en la fuente",
       "coverage": null
     }
@@ -85663,6 +86226,25 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "Getafe · bolsas de empleo",
+      "id": "98bbed75221ab9ccc52ec820",
+      "url": "https://sede.getafe.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO_BOLSA",
+      "status": "PARTIAL",
+      "pagesRead": 4,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 1,
+      "errors": [
+        {
+          "url": "https://sede.getafe.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO_BOLSA",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": true,
+      "fallbackRead": true,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "Parla",
       "id": "a0db7ffbac721751",
       "url": "https://sede.ayuntamientoparla.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&DETALLE=6269000116277475407756&PAGE_CODE=CATALOGO",
@@ -85673,25 +86255,6 @@
       "errors": [
         {
           "url": "https://sede.dgt.gob.es/es/multas/consulta-del-tablon-edictal-de-sanciones/",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "Leganés",
-      "id": "48c29ca74373f308",
-      "url": "https://www.leganes.org/bolsas-vigentes",
-      "status": "PARTIAL",
-      "pagesRead": 4,
-      "candidateLinks": 73,
-      "unvisitedListingLinks": 6,
-      "errors": [
-        {
-          "url": "https://sede.leganes.org/sta/CarpetaPublic/Public?APP_CODE=STA&PAGE_CODE=PTS2_HOME",
           "error": "<urlopen error timed out>"
         }
       ],
@@ -85715,25 +86278,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "Getafe · bolsas de empleo",
-      "id": "98bbed75221ab9ccc52ec820",
-      "url": "https://sede.getafe.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO_BOLSA",
-      "status": "PARTIAL",
-      "pagesRead": 4,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 1,
-      "errors": [
-        {
-          "url": "https://sede.getafe.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO_BOLSA",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": true,
-      "fallbackRead": true,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "SESCAM extraordinarias",
       "id": "63110f68fb2bb436",
       "url": "https://sanidad.castillalamancha.es/profesionales/atencion-al-profesional/bolsas-constituidas",
@@ -85742,6 +86286,25 @@
       "candidateLinks": 15,
       "unvisitedListingLinks": 0,
       "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "Leganés",
+      "id": "48c29ca74373f308",
+      "url": "https://www.leganes.org/bolsas-vigentes",
+      "status": "PARTIAL",
+      "pagesRead": 4,
+      "candidateLinks": 73,
+      "unvisitedListingLinks": 6,
+      "errors": [
+        {
+          "url": "https://sede.leganes.org/sta/CarpetaPublic/Public?APP_CODE=STA&PAGE_CODE=PTS2_HOME",
+          "error": "<urlopen error timed out>"
+        }
+      ],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -85772,7 +86335,7 @@
       "url": "https://sede.comunidad.madrid/bolsa-empleo",
       "status": "PARTIAL",
       "pagesRead": 1,
-      "candidateLinks": 9,
+      "candidateLinks": 10,
       "unvisitedListingLinks": 0,
       "errors": [
         {
@@ -85840,29 +86403,6 @@
       "browserRenderedPages": 1
     },
     {
-      "source": "Griñón",
-      "id": "4a67f86554c9e29f",
-      "url": "https://grinon.sedelectronica.es/board",
-      "status": "ERROR",
-      "pagesRead": 0,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://grinon.sedelectronica.es/board",
-          "error": "<urlopen error timed out>"
-        },
-        {
-          "url": "https://grinon.es/",
-          "error": "HTTP Error 500: Internal Server Error"
-        }
-      ],
-      "fallbackAttempted": true,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "Madrid interinos",
       "id": "d27888ae72623b05",
       "url": "https://www.comunidad.madrid/empleo/oposiciones-administracion-servicios-comunidad-madrid",
@@ -85894,6 +86434,29 @@
       "browserRenderedPages": 1
     },
     {
+      "source": "Griñón",
+      "id": "4a67f86554c9e29f",
+      "url": "https://grinon.sedelectronica.es/board",
+      "status": "ERROR",
+      "pagesRead": 0,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://grinon.sedelectronica.es/board",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://grinon.es/",
+          "error": "HTTP Error 500: Internal Server Error"
+        }
+      ],
+      "fallbackAttempted": true,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "JCCM bolsas",
       "id": "e279ead3259e2dc6",
       "url": "https://empleopublico.castillalamancha.es/bolsas/buscador-bolsas-trabajo",
@@ -85901,6 +86464,20 @@
       "pagesRead": 5,
       "candidateLinks": 28,
       "unvisitedListingLinks": 2,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "UC3M empleo",
+      "id": "70e85698cf5cb23d",
+      "url": "https://www.uc3m.es/empleo/pas",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 34,
+      "unvisitedListingLinks": 5,
       "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
@@ -85955,20 +86532,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "UC3M empleo",
-      "id": "70e85698cf5cb23d",
-      "url": "https://www.uc3m.es/empleo/pas",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 34,
-      "unvisitedListingLinks": 5,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "UCLM tablón",
       "id": "cb7f0ae6635ee861",
       "url": "https://www.sede.uclm.es/eAdmin/Tablon.do?action=verAnuncios",
@@ -85981,6 +86544,37 @@
       "fallbackRead": false,
       "baseline": false,
       "browserRenderedPages": 0
+    },
+    {
+      "source": "GEACAM",
+      "id": "6cb7fabf63938b15",
+      "url": "https://www.geacam.es/empleo/categorias/ofertas-de-empleo",
+      "status": "PARTIAL",
+      "pagesRead": 1,
+      "candidateLinks": 20,
+      "unvisitedListingLinks": 9,
+      "errors": [
+        {
+          "url": "https://www.geacam.es/empleo",
+          "error": "NO_READABLE_LINKS_OR_JAVASCRIPT"
+        },
+        {
+          "url": "https://www.geacam.es/empleo/categorias/bolsas-de-trabajo",
+          "error": "NO_READABLE_LINKS_OR_JAVASCRIPT"
+        },
+        {
+          "url": "https://www.geacam.es/empleo/categorias/ofertas-antiguas",
+          "error": "NO_READABLE_LINKS_OR_JAVASCRIPT"
+        },
+        {
+          "url": "https://www.geacam.es/empleo/categorias/PLATAFORMA-EMPLEO",
+          "error": "NO_READABLE_LINKS_OR_JAVASCRIPT"
+        }
+      ],
+      "fallbackAttempted": true,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 1
     },
     {
       "source": "URJC empleo",
@@ -86011,41 +86605,6 @@
         }
       ],
       "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "GEACAM",
-      "id": "6cb7fabf63938b15",
-      "url": "https://www.geacam.es/empleo/categorias/ofertas-de-empleo",
-      "status": "ERROR",
-      "pagesRead": 0,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://www.geacam.es/empleo/categorias/ofertas-de-empleo",
-          "error": "NO_READABLE_LINKS_OR_JAVASCRIPT"
-        },
-        {
-          "url": "https://www.geacam.es/empleo/categorias/bolsas-de-trabajo",
-          "error": "NO_READABLE_LINKS_OR_JAVASCRIPT"
-        },
-        {
-          "url": "https://www.geacam.es/publicaciones/BOLSA_EMPLEO_INFOCAM_PERSONAL_TECNICO_Y_NO_TECNICO_2026",
-          "error": "NO_READABLE_LINKS_OR_JAVASCRIPT"
-        },
-        {
-          "url": "https://www.geacam.es/empleo/categorias/bolsas-de-trabajo/bolsas-de-empleo-en-vigor",
-          "error": "NO_READABLE_LINKS_OR_JAVASCRIPT"
-        },
-        {
-          "url": "https://www.geacam.es/empleo",
-          "error": "NO_READABLE_LINKS_OR_JAVASCRIPT"
-        }
-      ],
-      "fallbackAttempted": true,
       "fallbackRead": false,
       "baseline": false,
       "browserRenderedPages": 0
@@ -86242,6 +86801,25 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "ALCOLEA DE TAJO",
+      "id": "2971cd0e6213097bc2506837",
+      "url": "https://www.alcoleadetajo.es/",
+      "status": "PARTIAL",
+      "pagesRead": 1,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://alcoleadetajo.sedelectronica.es/",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "Pinto",
       "id": "22b9e34b11962124",
       "url": "https://empleo.ayto-pinto.es/ofertas-de-empleo-publico",
@@ -86271,25 +86849,6 @@
       "fallbackRead": true,
       "baseline": false,
       "browserRenderedPages": 1
-    },
-    {
-      "source": "ALCOLEA DE TAJO",
-      "id": "2971cd0e6213097bc2506837",
-      "url": "https://www.alcoleadetajo.es/",
-      "status": "PARTIAL",
-      "pagesRead": 1,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://alcoleadetajo.sedelectronica.es/",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
     },
     {
       "source": "ARISGOTAS (*)",
@@ -86381,6 +86940,25 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "BARCIENCE",
+      "id": "f7d270899ab4532a68e78336",
+      "url": "http://barcience.com",
+      "status": "PARTIAL",
+      "pagesRead": 4,
+      "candidateLinks": 12,
+      "unvisitedListingLinks": 2,
+      "errors": [
+        {
+          "url": "https://barcience.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "ARGÉS",
       "id": "4254b7f5f054161acb0eec51",
       "url": "http://arges.es",
@@ -86410,25 +86988,6 @@
       "errors": [
         {
           "url": "https://arcicollar.sedelectronica.es/",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "BARCIENCE",
-      "id": "f7d270899ab4532a68e78336",
-      "url": "http://barcience.com",
-      "status": "PARTIAL",
-      "pagesRead": 4,
-      "candidateLinks": 12,
-      "unvisitedListingLinks": 2,
-      "errors": [
-        {
-          "url": "https://barcience.sedelectronica.es/info.0",
           "error": "<urlopen error timed out>"
         }
       ],
@@ -86625,20 +87184,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "CARRANQUE",
-      "id": "8587a45efb55564a8af40d15",
-      "url": "http://carranque.es",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 6,
-      "unvisitedListingLinks": 3,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "BURUJÓN",
       "id": "3ab85b990c2ba7a944e13525",
       "url": "http://burujon.es",
@@ -86677,6 +87222,20 @@
       ],
       "fallbackAttempted": true,
       "fallbackRead": true,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "CARRANQUE",
+      "id": "8587a45efb55564a8af40d15",
+      "url": "http://carranque.es",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 6,
+      "unvisitedListingLinks": 3,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
       "baseline": false,
       "browserRenderedPages": 0
     },
@@ -86733,6 +87292,20 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "CIRUELOS",
+      "id": "11f1e524138526ac9f082b7e",
+      "url": "http://ciruelos.es",
+      "status": "READABLE",
+      "pagesRead": 1,
+      "candidateLinks": 5,
+      "unvisitedListingLinks": 0,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "CASARRUBIOS DEL MONTE",
       "id": "a6f59d425fca3d95877aa606",
       "url": "http://casarrubiosdelmonte.es",
@@ -86746,20 +87319,6 @@
           "error": "<urlopen error timed out>"
         }
       ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "CIRUELOS",
-      "id": "11f1e524138526ac9f082b7e",
-      "url": "http://ciruelos.es",
-      "status": "READABLE",
-      "pagesRead": 1,
-      "candidateLinks": 5,
-      "unvisitedListingLinks": 0,
-      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -86911,6 +87470,25 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "COBISA",
+      "id": "61201741c9b5dcaabd9861e7",
+      "url": "http://cobisa.es",
+      "status": "PARTIAL",
+      "pagesRead": 1,
+      "candidateLinks": 2,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://cobisa.sedelectronica.es/info.1",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "ESPINOSO DEL REY",
       "id": "b101e905ad1eadec34393fa4",
       "url": "http://espinosodelrey.es",
@@ -86933,25 +87511,6 @@
       "candidateLinks": 28,
       "unvisitedListingLinks": 0,
       "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "COBISA",
-      "id": "61201741c9b5dcaabd9861e7",
-      "url": "http://cobisa.es",
-      "status": "PARTIAL",
-      "pagesRead": 1,
-      "candidateLinks": 2,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://cobisa.sedelectronica.es/info.1",
-          "error": "<urlopen error timed out>"
-        }
-      ],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -87252,20 +87811,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "LILLO",
-      "id": "5b1fa4a3e26d64f8edbb681b",
-      "url": "https://www.aytodelillo.es/areas-y-servicios/empleo-y-agencia-de-desarrollo-local/empleo/ofertas-de-empleo",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 46,
-      "unvisitedListingLinks": 3,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "HERRERUELA DE OROPESA",
       "id": "d782ba08fce937d1e09d7409",
       "url": "http://herrerueladeoropesa.org",
@@ -87283,6 +87828,20 @@
           "error": "<urlopen error timed out>"
         }
       ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "LILLO",
+      "id": "5b1fa4a3e26d64f8edbb681b",
+      "url": "https://www.aytodelillo.es/areas-y-servicios/empleo-y-agencia-de-desarrollo-local/empleo/ofertas-de-empleo",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 46,
+      "unvisitedListingLinks": 3,
+      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -87357,25 +87916,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "MAGÁN",
-      "id": "d57b597836cfc5a4b0492f0b",
-      "url": "http://magan.es",
-      "status": "PARTIAL",
-      "pagesRead": 1,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://magan.sedelectronica.es/",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "MALPICA DE TAJO",
       "id": "957a41e7c6143cf6abcff8ef",
       "url": "https://malpicadetajo.sedelectronica.es/info.0",
@@ -87386,6 +87926,25 @@
       "errors": [
         {
           "url": "https://malpicadetajo.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "MAGÁN",
+      "id": "d57b597836cfc5a4b0492f0b",
+      "url": "http://magan.es",
+      "status": "PARTIAL",
+      "pagesRead": 1,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://magan.sedelectronica.es/",
           "error": "<urlopen error timed out>"
         }
       ],
@@ -87699,25 +88258,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "NAVALUCILLOS, LOS",
-      "id": "2b8294a154cfe1078a57a9b2",
-      "url": "http://losnavalucillos.es",
-      "status": "PARTIAL",
-      "pagesRead": 4,
-      "candidateLinks": 2,
-      "unvisitedListingLinks": 3,
-      "errors": [
-        {
-          "url": "https://losnavalucillos.sedelectronica.es/board/9753e838-f59b-11de-b600-00237da12c6a/",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "ILLESCAS",
       "id": "1849b249e2738c4fdaf82fc5",
       "url": "https://illescas.es/ofertas_empleo_publico/",
@@ -87749,24 +88289,16 @@
       "browserRenderedPages": 1
     },
     {
-      "source": "MOCEJÓN",
-      "id": "7dcde3d2bde25c37af654dfb",
-      "url": "http://mocejon.es",
+      "source": "NAVALUCILLOS, LOS",
+      "id": "2b8294a154cfe1078a57a9b2",
+      "url": "http://losnavalucillos.es",
       "status": "PARTIAL",
-      "pagesRead": 2,
+      "pagesRead": 4,
       "candidateLinks": 2,
-      "unvisitedListingLinks": 1,
+      "unvisitedListingLinks": 3,
       "errors": [
         {
-          "url": "https://mocejon.sedelectronica.es/board",
-          "error": "<urlopen error timed out>"
-        },
-        {
-          "url": "https://mocejon.sedelectronica.es",
-          "error": "<urlopen error timed out>"
-        },
-        {
-          "url": "https://mocejon.sedelectronica.es/info.1",
+          "url": "https://losnavalucillos.sedelectronica.es/board/9753e838-f59b-11de-b600-00237da12c6a/",
           "error": "<urlopen error timed out>"
         }
       ],
@@ -87786,6 +88318,33 @@
       "errors": [
         {
           "url": "http://losnavalmorales.sedelectronica.es/",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "MOCEJÓN",
+      "id": "7dcde3d2bde25c37af654dfb",
+      "url": "http://mocejon.es",
+      "status": "PARTIAL",
+      "pagesRead": 2,
+      "candidateLinks": 2,
+      "unvisitedListingLinks": 1,
+      "errors": [
+        {
+          "url": "https://mocejon.sedelectronica.es/board",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://mocejon.sedelectronica.es",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://mocejon.sedelectronica.es/info.1",
           "error": "<urlopen error timed out>"
         }
       ],
@@ -88063,7 +88622,7 @@
       "url": "https://parrillas.sedelectronica.es/info.0",
       "status": "PARTIAL",
       "pagesRead": 1,
-      "candidateLinks": 9,
+      "candidateLinks": 10,
       "unvisitedListingLinks": 0,
       "errors": [
         {
@@ -88161,6 +88720,56 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "OCAÑA",
+      "id": "63b4e08090c55372026087a5",
+      "url": "http://ocana.es",
+      "status": "PARTIAL",
+      "pagesRead": 1,
+      "candidateLinks": 1,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://ocana.sedelectronica.es/board",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://ocana.sedelectronica.es/info.26",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://ocana.sedelectronica.es/info.4",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://ocana.sedelectronica.es/info.7",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "ROMERAL, EL",
+      "id": "3e755a109ba1653d286c1b8b",
+      "url": "https://elromeral.sedelectronica.es/info.0",
+      "status": "ERROR",
+      "pagesRead": 0,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://elromeral.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "PUEBLA DE MONTALBÁN, LA",
       "id": "151ed9f6271e491277dfe32c",
       "url": "https://lapueblademontalban.sedelectronica.es/info.0",
@@ -88194,56 +88803,6 @@
       "errors": [
         {
           "url": "http://lapueblanueva.sedelectronica.es/",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "ROMERAL, EL",
-      "id": "3e755a109ba1653d286c1b8b",
-      "url": "https://elromeral.sedelectronica.es/info.0",
-      "status": "ERROR",
-      "pagesRead": 0,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://elromeral.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "OCAÑA",
-      "id": "63b4e08090c55372026087a5",
-      "url": "http://ocana.es",
-      "status": "PARTIAL",
-      "pagesRead": 1,
-      "candidateLinks": 1,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://ocana.sedelectronica.es/board",
-          "error": "<urlopen error timed out>"
-        },
-        {
-          "url": "https://ocana.sedelectronica.es/info.26",
-          "error": "<urlopen error timed out>"
-        },
-        {
-          "url": "https://ocana.sedelectronica.es/info.4",
-          "error": "<urlopen error timed out>"
-        },
-        {
-          "url": "https://ocana.sedelectronica.es/info.7",
           "error": "<urlopen error timed out>"
         }
       ],
@@ -88323,6 +88882,25 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "RIELVES",
+      "id": "1dff1ccce836a2e1e057caaf",
+      "url": "http://aytorielves.es",
+      "status": "PARTIAL",
+      "pagesRead": 2,
+      "candidateLinks": 1,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "http://rielves.sedeelectronica.es",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "SAN ROMÁN DE LOS MONTES",
       "id": "e3c27376527f64f07116288d",
       "url": "http://sanromandelosmontes.org",
@@ -88361,25 +88939,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "RIELVES",
-      "id": "1dff1ccce836a2e1e057caaf",
-      "url": "http://aytorielves.es",
-      "status": "PARTIAL",
-      "pagesRead": 2,
-      "candidateLinks": 1,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "http://rielves.sedeelectronica.es",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "SANTA CRUZ DEL RETAMAR",
       "id": "5327167e56b049b905c6e0f4",
       "url": "http://santacruzdelretamar.es",
@@ -88393,20 +88952,6 @@
           "error": "<urlopen error timed out>"
         }
       ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "TEMBLEQUE",
-      "id": "d41ebbb14d74fc9d04d0ea0a",
-      "url": "http://www.ayuntamientodetembleque.es",
-      "status": "READABLE",
-      "pagesRead": 2,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -88432,19 +88977,14 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "SANTA OLALLA",
-      "id": "630c828a63dc4f6b41655899",
-      "url": "http://santaolalla.es",
-      "status": "PARTIAL",
-      "pagesRead": 4,
+      "source": "TEMBLEQUE",
+      "id": "d41ebbb14d74fc9d04d0ea0a",
+      "url": "http://www.ayuntamientodetembleque.es",
+      "status": "READABLE",
+      "pagesRead": 2,
       "candidateLinks": 0,
-      "unvisitedListingLinks": 1,
-      "errors": [
-        {
-          "url": "https://santaolalla.sedelectronica.es/",
-          "error": "<urlopen error timed out>"
-        }
-      ],
+      "unvisitedListingLinks": 0,
+      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -88459,6 +88999,25 @@
       "candidateLinks": 0,
       "unvisitedListingLinks": 0,
       "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "SANTA OLALLA",
+      "id": "630c828a63dc4f6b41655899",
+      "url": "http://santaolalla.es",
+      "status": "PARTIAL",
+      "pagesRead": 4,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 1,
+      "errors": [
+        {
+          "url": "https://santaolalla.sedelectronica.es/",
+          "error": "<urlopen error timed out>"
+        }
+      ],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -88550,6 +89109,25 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "SANTO DOMINGO CAUDILLA",
+      "id": "f680a8b9cc66202802f9da8f",
+      "url": "http://santodomingo-caudilla.es",
+      "status": "PARTIAL",
+      "pagesRead": 1,
+      "candidateLinks": 2,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "http://santodomingo-caudilla.sedelectronica.es",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "TORRICO",
       "id": "800766fe1431853493b2f717",
       "url": "http://eltorrico.com",
@@ -88588,19 +89166,14 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "SANTO DOMINGO CAUDILLA",
-      "id": "f680a8b9cc66202802f9da8f",
-      "url": "http://santodomingo-caudilla.es",
+      "source": "VILLAFRANCA DE LOS CABALLEROS",
+      "id": "d6d8c10955fd9e0d942af142",
+      "url": "https://www.villafrancadeloscaballeros.es/ayuntamiento/tabl%C3%B3n-de-anuncios",
       "status": "PARTIAL",
-      "pagesRead": 1,
-      "candidateLinks": 2,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "http://santodomingo-caudilla.sedelectronica.es",
-          "error": "<urlopen error timed out>"
-        }
-      ],
+      "pagesRead": 5,
+      "candidateLinks": 6,
+      "unvisitedListingLinks": 3,
+      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -88614,20 +89187,6 @@
       "pagesRead": 5,
       "candidateLinks": 27,
       "unvisitedListingLinks": 2,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "VILLAFRANCA DE LOS CABALLEROS",
-      "id": "d6d8c10955fd9e0d942af142",
-      "url": "https://www.villafrancadeloscaballeros.es/ayuntamiento/tabl%C3%B3n-de-anuncios",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 6,
-      "unvisitedListingLinks": 3,
       "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
@@ -88737,6 +89296,25 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "VILLAMIEL DE TOLEDO",
+      "id": "6c908d114135c5c2ebf7bcee",
+      "url": "http://villamieldetoledo.com",
+      "status": "PARTIAL",
+      "pagesRead": 3,
+      "candidateLinks": 2,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://villamieldetoledo.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "VILLAMINAYA",
       "id": "2f5bf971d79b88e01a18caf4",
       "url": "http://villaminaya.es",
@@ -88756,19 +89334,14 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "VILLAMIEL DE TOLEDO",
-      "id": "6c908d114135c5c2ebf7bcee",
-      "url": "http://villamieldetoledo.com",
-      "status": "PARTIAL",
-      "pagesRead": 3,
-      "candidateLinks": 2,
+      "source": "VILLATOBAS",
+      "id": "2e63125dda90b94f98650bb8",
+      "url": "http://villatobas.es",
+      "status": "READABLE",
+      "pagesRead": 1,
+      "candidateLinks": 0,
       "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://villamieldetoledo.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        }
-      ],
+      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -88794,13 +89367,13 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "VILLATOBAS",
-      "id": "2e63125dda90b94f98650bb8",
-      "url": "http://villatobas.es",
-      "status": "READABLE",
-      "pagesRead": 1,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
+      "source": "VILLASEQUILLA",
+      "id": "351c100a93d85083b66c606f",
+      "url": "http://villasequilla.com",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 10,
+      "unvisitedListingLinks": 1,
       "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
@@ -88877,25 +89450,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "VILLASEQUILLA",
-      "id": "351c100a93d85083b66c606f",
-      "url": "http://villasequilla.com",
-      "status": "ERROR",
-      "pagesRead": 0,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "http://villasequilla.com",
-          "error": "<urlopen error [Errno 101] Network is unreachable>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "YELES",
       "id": "bbca515428231c11dfb0c4fd",
       "url": "http://www.yeles.es",
@@ -88906,48 +89460,6 @@
       "errors": [
         {
           "url": "https://yeles.sedelectronica.es/",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "San Martín de la Vega",
-      "id": "6c0562aafbd8cbbb",
-      "url": "https://empleo.ayto-smv.es/empleo-puacuteblico-oposiciones-concursos-bolsas-de-empleo/category/all",
-      "status": "PARTIAL",
-      "pagesRead": 2,
-      "candidateLinks": 35,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://empleo.ayto-smv.es/empleo-puacuteblico-oposiciones-concursos-bolsas-de-empleo/boletin-semanal-de-empleo-publico-semana-del-21102026-al-27102026",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "url": "https://empleo.ayto-smv.es/empleo-puacuteblico-oposiciones-concursos-bolsas-de-empleo/boletin-semanal-de-empleo-publico-semana-del-23-al-29-de-septiembre-de-2026",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "VILLANUEVA DE ALCARDETE",
-      "id": "1d6c2896d85d4f71562afb6c",
-      "url": "http://villanuevadealcardete.es",
-      "status": "PARTIAL",
-      "pagesRead": 4,
-      "candidateLinks": 29,
-      "unvisitedListingLinks": 5,
-      "errors": [
-        {
-          "url": "http://villanuevadealcardete.sedelectronica.es/info.0",
           "error": "<urlopen error timed out>"
         }
       ],
@@ -88976,6 +89488,39 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "San Martín de la Vega",
+      "id": "6c0562aafbd8cbbb",
+      "url": "https://empleo.ayto-smv.es/empleo-puacuteblico-oposiciones-concursos-bolsas-de-empleo/category/all",
+      "status": "READABLE",
+      "pagesRead": 4,
+      "candidateLinks": 55,
+      "unvisitedListingLinks": 0,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "VILLANUEVA DE ALCARDETE",
+      "id": "1d6c2896d85d4f71562afb6c",
+      "url": "http://villanuevadealcardete.es",
+      "status": "PARTIAL",
+      "pagesRead": 4,
+      "candidateLinks": 29,
+      "unvisitedListingLinks": 5,
+      "errors": [
+        {
+          "url": "http://villanuevadealcardete.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "Correos",
       "id": "a4d44477d6d2ab92",
       "url": "https://www.correos.com/personas-y-talento/",
@@ -88983,6 +89528,20 @@
       "pagesRead": 1,
       "candidateLinks": 0,
       "unvisitedListingLinks": 0,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "Renfe",
+      "id": "4b40e2de1e1827ba",
+      "url": "https://empleo.renfe.com/",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 9,
       "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
@@ -89003,20 +89562,6 @@
           "error": "<urlopen error timed out>"
         }
       ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "Renfe",
-      "id": "4b40e2de1e1827ba",
-      "url": "https://empleo.renfe.com/",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 9,
-      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -89084,14 +89629,19 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "Serranillos del Valle",
-      "id": "62f183f67e0c2fb3",
-      "url": "https://sede.serranillosdelvalle.es/eAdmin/InfoSede.do",
-      "status": "READABLE",
+      "source": "YUNCOS",
+      "id": "3673845a3541c92ebe1d13e9",
+      "url": "http://yuncos.es",
+      "status": "PARTIAL",
       "pagesRead": 3,
-      "candidateLinks": 10,
+      "candidateLinks": 73,
       "unvisitedListingLinks": 0,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://yuncos.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -89112,19 +89662,14 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "YUNCOS",
-      "id": "3673845a3541c92ebe1d13e9",
-      "url": "http://yuncos.es",
-      "status": "PARTIAL",
+      "source": "Serranillos del Valle",
+      "id": "62f183f67e0c2fb3",
+      "url": "https://sede.serranillosdelvalle.es/eAdmin/InfoSede.do",
+      "status": "READABLE",
       "pagesRead": 3,
-      "candidateLinks": 73,
+      "candidateLinks": 10,
       "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://yuncos.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        }
-      ],
+      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -89138,6 +89683,20 @@
       "pagesRead": 1,
       "candidateLinks": 3,
       "unvisitedListingLinks": 0,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "Arroyomolinos",
+      "id": "f13693b6ca274586",
+      "url": "https://www.ayto-arroyomolinos.org/ayuntamiento/concejalias/comunicacion-tecnologia-de-la-informacion-transparencia-y-protocolo/personal-y-formacion",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 70,
+      "unvisitedListingLinks": 1,
       "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
@@ -89163,39 +89722,6 @@
         },
         {
           "url": "https://villarrubiadesantiago.sedelectronica.es/",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "Arroyomolinos",
-      "id": "f13693b6ca274586",
-      "url": "https://www.ayto-arroyomolinos.org/ayuntamiento/concejalias/comunicacion-tecnologia-de-la-informacion-transparencia-y-protocolo/personal-y-formacion",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 70,
-      "unvisitedListingLinks": 1,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "Moraleja de Enmedio",
-      "id": "112f0cce73dd2caf",
-      "url": "https://ayto-moraleja.es/",
-      "status": "PARTIAL",
-      "pagesRead": 3,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://ayto-moraleja.sedelectronica.es/info.0",
           "error": "<urlopen error timed out>"
         }
       ],
@@ -89233,6 +89759,25 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "Moraleja de Enmedio",
+      "id": "112f0cce73dd2caf",
+      "url": "https://ayto-moraleja.es/",
+      "status": "PARTIAL",
+      "pagesRead": 3,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://ayto-moraleja.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "Infraestructuras del Agua CLM",
       "id": "iaclm-empleo",
       "url": "https://iaclm.es/empleo/",
@@ -89257,6 +89802,25 @@
       "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "Casarrubuelos",
+      "id": "90a57074e7465416",
+      "url": "https://casarrubuelos.sedelectronica.es/info.0",
+      "status": "PARTIAL",
+      "pagesRead": 2,
+      "candidateLinks": 37,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://casarrubuelos.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": true,
+      "fallbackRead": true,
       "baseline": false,
       "browserRenderedPages": 0
     },
@@ -89289,39 +89853,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "Casarrubuelos",
-      "id": "90a57074e7465416",
-      "url": "https://casarrubuelos.sedelectronica.es/info.0",
-      "status": "PARTIAL",
-      "pagesRead": 2,
-      "candidateLinks": 37,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://casarrubuelos.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": true,
-      "fallbackRead": true,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "INNOCAM empleo",
-      "id": "innocam-empleo",
-      "url": "https://innocam.castillalamancha.es/ofertas",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 44,
-      "unvisitedListingLinks": 3,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "Tragsa temporal",
       "id": "89975b0ec48601ec",
       "url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Paginas/ofertas-especificas.aspx",
@@ -89335,6 +89866,20 @@
           "error": "<urlopen error timed out>"
         }
       ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "INNOCAM empleo",
+      "id": "innocam-empleo",
+      "url": "https://innocam.castillalamancha.es/ofertas",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 44,
+      "unvisitedListingLinks": 3,
+      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -89407,106 +89952,112 @@
     }
   ],
   "enrichmentStatus": {
-    "attempted": 9,
+    "attempted": 11,
     "evidenceRefreshAttempted": 0,
-    "read": 4,
+    "read": 1,
     "withDetails": 0,
     "withCoreDetails": 0,
-    "failures": 5,
+    "failures": 10,
     "failureReasons": {
-      "CONEXION": 1,
-      "TIMEOUT": 4
+      "TIMEOUT": 10
     },
     "bySource": {
-      "BOP Toledo": {
-        "attempted": 3,
-        "read": 3,
-        "withDetails": 0,
-        "withCoreDetails": 0,
-        "failures": 0,
-        "failureReasons": {}
-      },
-      "BOCM": {
-        "attempted": 6,
+      "DIRECT": {
+        "attempted": 11,
         "read": 1,
         "withDetails": 0,
         "withCoreDetails": 0,
-        "failures": 5,
+        "failures": 10,
         "failureReasons": {
-          "CONEXION": 1,
-          "TIMEOUT": 4
+          "TIMEOUT": 10
         }
       }
     },
     "attempts": [
       {
-        "id": "049f76a536f0e373de42",
-        "source": "BOCM",
+        "id": "061a71fc10c40094bc0b",
+        "source": "DIRECT",
         "status": "TIMEOUT",
         "hasDetails": false,
         "hasCoreDetails": false,
         "reason": "LECTURA_ORDINARIA"
       },
       {
-        "id": "517eac9981806b8f2884",
-        "source": "BOP Toledo",
-        "status": "LEIDO",
-        "hasDetails": false,
-        "hasCoreDetails": false,
-        "reason": "LECTURA_ORDINARIA"
-      },
-      {
-        "id": "558b52398d1ca767c51f",
-        "source": "BOCM",
-        "status": "LEIDO",
-        "hasDetails": false,
-        "hasCoreDetails": false,
-        "reason": "LECTURA_ORDINARIA"
-      },
-      {
-        "id": "971667e5960828e59982",
-        "source": "BOCM",
+        "id": "108f0c7d3c327fe92f6a",
+        "source": "DIRECT",
         "status": "TIMEOUT",
         "hasDetails": false,
         "hasCoreDetails": false,
         "reason": "LECTURA_ORDINARIA"
       },
       {
-        "id": "984c6f5f664c190ff9f2",
-        "source": "BOCM",
+        "id": "1664b4ded8856c6ac0eb",
+        "source": "DIRECT",
         "status": "TIMEOUT",
         "hasDetails": false,
         "hasCoreDetails": false,
         "reason": "LECTURA_ORDINARIA"
       },
       {
-        "id": "c0b7f65e202e8fe6a055",
-        "source": "BOCM",
+        "id": "2ceb9c197b7070f6d0ce",
+        "source": "DIRECT",
         "status": "TIMEOUT",
         "hasDetails": false,
         "hasCoreDetails": false,
         "reason": "LECTURA_ORDINARIA"
       },
       {
-        "id": "c38d09f423af0d0ddae7",
-        "source": "BOCM",
-        "status": "CONEXION",
+        "id": "2e3fddfaa905cbd2a003",
+        "source": "DIRECT",
+        "status": "TIMEOUT",
         "hasDetails": false,
         "hasCoreDetails": false,
         "reason": "LECTURA_ORDINARIA"
       },
       {
-        "id": "d44d41947262655ad53c",
-        "source": "BOP Toledo",
+        "id": "2ef23f57715fe94adf24",
+        "source": "DIRECT",
         "status": "LEIDO",
         "hasDetails": false,
         "hasCoreDetails": false,
         "reason": "LECTURA_ORDINARIA"
       },
       {
-        "id": "f713061088c497a300ee",
-        "source": "BOP Toledo",
-        "status": "LEIDO",
+        "id": "5ea67039c801c7062d07",
+        "source": "DIRECT",
+        "status": "TIMEOUT",
+        "hasDetails": false,
+        "hasCoreDetails": false,
+        "reason": "LECTURA_ORDINARIA"
+      },
+      {
+        "id": "6ea6d48cb5ec043f0399",
+        "source": "DIRECT",
+        "status": "TIMEOUT",
+        "hasDetails": false,
+        "hasCoreDetails": false,
+        "reason": "LECTURA_ORDINARIA"
+      },
+      {
+        "id": "880dc805c5c8e7a32c08",
+        "source": "DIRECT",
+        "status": "TIMEOUT",
+        "hasDetails": false,
+        "hasCoreDetails": false,
+        "reason": "LECTURA_ORDINARIA"
+      },
+      {
+        "id": "9f14cd504b2655c7c5c7",
+        "source": "DIRECT",
+        "status": "TIMEOUT",
+        "hasDetails": false,
+        "hasCoreDetails": false,
+        "reason": "LECTURA_ORDINARIA"
+      },
+      {
+        "id": "cbc9f0b73032712143df",
+        "source": "DIRECT",
+        "status": "TIMEOUT",
         "hasDetails": false,
         "hasCoreDetails": false,
         "reason": "LECTURA_ORDINARIA"
@@ -89517,7 +90068,7 @@
   },
   "directCrawl": {
     "available": true,
-    "checkedAtUtc": "2026-12-31T13:25:42.045934+00:00",
+    "checkedAtUtc": "2026-12-31T21:42:36.509726+00:00",
     "configuredSources": 215,
     "uniqueSources": 209,
     "sharedSourceAliases": 6
