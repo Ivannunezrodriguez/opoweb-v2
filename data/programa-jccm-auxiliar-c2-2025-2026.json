@@ -272,10 +272,16 @@
       "numeroEnBloque": 18,
       "bloque": "Ofimática",
       "titulo": "Personalización del entorno de trabajo. Opciones de configuración. Los menús de Word 2019 y sus funciones.",
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "manual": null,
-      "matriz": null,
-      "preguntas": null
+      "estado": "COBERTURA_AUDITADA",
+      "manual": "content/jccm-2026/word2019-entorno-auxiliar.html",
+      "matriz": "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+      "preguntas": null,
+      "manuales": [
+        "content/jccm-2026/word2019-entorno-auxiliar.html"
+      ],
+      "preguntasIntegradas": [
+        "content/jccm-2026/word2019-entorno-auxiliar.html#preguntas"
+      ]
     },
     {
       "numero": 19,
