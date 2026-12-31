@@ -7,7 +7,7 @@
   "totales": {
     "epigrafes": 24,
     "conCandidatos": 6,
-    "coberturaAcreditada": 7
+    "coberturaAcreditada": 8
   },
   "temas": [
     {
@@ -2695,16 +2695,180 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Procesadores de textos. Microsoft Word 2019: el entorno de trabajo. Creación y estructuración del documento. Trabajo con texto en el documento. Herramientas de escritura. Impresión del documento. Gestión de archivos.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "incisosAuditados": [
+        "Procesadores de textos",
+        "Microsoft Word 2019: el entorno de trabajo",
+        "Creación y estructuración del documento",
+        "Trabajo con texto en el documento",
+        "Herramientas de escritura",
+        "Impresión del documento",
+        "Gestión de archivos"
+      ],
+      "normasYArticulosVerificados": [
+        "Microsoft Support · Word 2019 · Edición, estructura, revisión, impresión y formatos. Referencias en cada solución."
+      ],
+      "preguntasVerificadas": [
+        "JCCM-AUX-T16-WORD-001",
+        "JCCM-AUX-T16-WORD-002",
+        "JCCM-AUX-T16-WORD-003",
+        "JCCM-AUX-T16-WORD-004",
+        "JCCM-AUX-T16-WORD-005",
+        "JCCM-AUX-T16-WORD-006",
+        "JCCM-AUX-T16-WORD-007",
+        "JCCM-AUX-T16-WORD-008",
+        "JCCM-AUX-T16-WORD-009",
+        "JCCM-AUX-T16-WORD-010",
+        "JCCM-AUX-T16-WORD-011",
+        "JCCM-AUX-T16-WORD-012",
+        "JCCM-AUX-T16-WORD-013",
+        "JCCM-AUX-T16-WORD-014",
+        "JCCM-AUX-T16-WORD-015",
+        "JCCM-AUX-T16-WORD-016",
+        "JCCM-AUX-T16-WORD-017",
+        "JCCM-AUX-T16-WORD-018",
+        "JCCM-AUX-T16-WORD-019",
+        "JCCM-AUX-T16-WORD-020"
+      ],
+      "pendiente": null,
       "practicasRelacionadas": [
         "content/jccm-2026/word2019-administrativo.html",
         "content/jccm-2026/word2019-edicion-auxiliar.html"
-      ]
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/word2019-edicion-auxiliar.html"
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-31",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf",
+        "incisos": [
+          {
+            "texto": "Procesadores de textos",
+            "rutas": [
+              "content/jccm-2026/word2019-edicion-auxiliar.html",
+              "content/jccm-2026/word2019-administrativo.html"
+            ],
+            "seccion": "entorno",
+            "preguntas": [
+              "JCCM-AUX-T16-WORD-014"
+            ]
+          },
+          {
+            "texto": "Microsoft Word 2019: el entorno de trabajo",
+            "rutas": [
+              "content/jccm-2026/word2019-edicion-auxiliar.html",
+              "content/jccm-2026/word2019-administrativo.html"
+            ],
+            "seccion": "entorno",
+            "preguntas": [
+              "JCCM-AUX-T16-WORD-013",
+              "JCCM-AUX-T16-WORD-015"
+            ]
+          },
+          {
+            "texto": "Creación y estructuración del documento",
+            "rutas": [
+              "content/jccm-2026/word2019-edicion-auxiliar.html",
+              "content/jccm-2026/word2019-administrativo.html"
+            ],
+            "seccion": "editar",
+            "preguntas": [
+              "JCCM-AUX-T16-WORD-002",
+              "JCCM-AUX-T16-WORD-007",
+              "JCCM-AUX-T16-WORD-016"
+            ]
+          },
+          {
+            "texto": "Trabajo con texto en el documento",
+            "rutas": [
+              "content/jccm-2026/word2019-edicion-auxiliar.html",
+              "content/jccm-2026/word2019-administrativo.html"
+            ],
+            "seccion": "editar",
+            "preguntas": [
+              "JCCM-AUX-T16-WORD-001",
+              "JCCM-AUX-T16-WORD-003",
+              "JCCM-AUX-T16-WORD-004",
+              "JCCM-AUX-T16-WORD-005",
+              "JCCM-AUX-T16-WORD-006",
+              "JCCM-AUX-T16-WORD-017"
+            ]
+          },
+          {
+            "texto": "Herramientas de escritura",
+            "rutas": [
+              "content/jccm-2026/word2019-edicion-auxiliar.html",
+              "content/jccm-2026/word2019-administrativo.html"
+            ],
+            "seccion": "escritura",
+            "preguntas": [
+              "JCCM-AUX-T16-WORD-008",
+              "JCCM-AUX-T16-WORD-009",
+              "JCCM-AUX-T16-WORD-018"
+            ]
+          },
+          {
+            "texto": "Impresión del documento",
+            "rutas": [
+              "content/jccm-2026/word2019-edicion-auxiliar.html",
+              "content/jccm-2026/word2019-administrativo.html"
+            ],
+            "seccion": "entrega",
+            "preguntas": [
+              "JCCM-AUX-T16-WORD-010",
+              "JCCM-AUX-T16-WORD-019"
+            ]
+          },
+          {
+            "texto": "Gestión de archivos",
+            "rutas": [
+              "content/jccm-2026/word2019-edicion-auxiliar.html",
+              "content/jccm-2026/word2019-administrativo.html"
+            ],
+            "seccion": "entrega",
+            "preguntas": [
+              "JCCM-AUX-T16-WORD-011",
+              "JCCM-AUX-T16-WORD-012",
+              "JCCM-AUX-T16-WORD-020"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/word2019-edicion-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T16-WORD-001",
+              "JCCM-AUX-T16-WORD-002",
+              "JCCM-AUX-T16-WORD-003",
+              "JCCM-AUX-T16-WORD-004",
+              "JCCM-AUX-T16-WORD-005",
+              "JCCM-AUX-T16-WORD-006",
+              "JCCM-AUX-T16-WORD-007",
+              "JCCM-AUX-T16-WORD-008",
+              "JCCM-AUX-T16-WORD-009",
+              "JCCM-AUX-T16-WORD-010",
+              "JCCM-AUX-T16-WORD-011",
+              "JCCM-AUX-T16-WORD-012",
+              "JCCM-AUX-T16-WORD-013",
+              "JCCM-AUX-T16-WORD-014",
+              "JCCM-AUX-T16-WORD-015",
+              "JCCM-AUX-T16-WORD-016",
+              "JCCM-AUX-T16-WORD-017",
+              "JCCM-AUX-T16-WORD-018",
+              "JCCM-AUX-T16-WORD-019",
+              "JCCM-AUX-T16-WORD-020"
+            ],
+            "alternativasExplicadas": 80,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/word2019-administrativo.html",
+            "comprobacionesSinPuntuacion": 5
+          }
+        ],
+        "alcance": "Un epígrafe común a Auxiliar T16 y Administrativo T23 específico. Cotejo documental de Word 2019."
+      }
     },
     {
       "numero": 17,
