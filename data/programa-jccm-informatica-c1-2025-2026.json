@@ -49,10 +49,37 @@
       "numeroEnBloque": 2,
       "bloque": "Parte común del Subgrupo C1",
       "titulo": "La Constitución Española de 1978.",
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "manual": null,
-      "matriz": null,
-      "preguntas": null
+      "estado": "COBERTURA_AUDITADA",
+      "manual": "content/jccm-2026/constitucion-indice.html",
+      "matriz": "data/matriz-jccm-informatica-c1-2025-2026.json",
+      "preguntas": null,
+      "manuales": [
+        "content/jccm-2026/constitucion-indice.html",
+        "content/jccm-2026/derechos-garantias-ce-auxiliar.html",
+        "content/jccm-2026/corona-auxiliar.html",
+        "content/jccm-2026/cortes-organizacion-auxiliar.html",
+        "content/jccm-2026/leyes-tratados-auxiliar.html",
+        "content/jccm-2026/gobierno-auxiliar.html",
+        "content/jccm-2026/poder-judicial-auxiliar.html",
+        "content/jccm-2026/economia-hacienda-auxiliar.html",
+        "content/jccm-2026/organizacion-territorial-ce-auxiliar.html",
+        "content/jccm-2026/tribunal-reforma-auxiliar.html",
+        "content/jccm-2026/constitucion-comun.html",
+        "content/jccm-2026/guia-temas-01-02.html"
+      ],
+      "preguntasIntegradas": [
+        "content/jccm-2026/derechos-garantias-ce-auxiliar.html#preguntas",
+        "content/jccm-2026/corona-auxiliar.html#preguntas",
+        "content/jccm-2026/cortes-organizacion-auxiliar.html#preguntas",
+        "content/jccm-2026/leyes-tratados-auxiliar.html#preguntas",
+        "content/jccm-2026/gobierno-auxiliar.html#preguntas",
+        "content/jccm-2026/poder-judicial-auxiliar.html#preguntas",
+        "content/jccm-2026/economia-hacienda-auxiliar.html#preguntas",
+        "content/jccm-2026/organizacion-territorial-ce-auxiliar.html#preguntas",
+        "content/jccm-2026/tribunal-reforma-auxiliar.html#preguntas",
+        "content/jccm-2026/guia-temas-01-02.html#repaso-constitucion",
+        "content/jccm-2026/guia-temas-01-02.html#repaso-ce-preliminar"
+      ]
     },
     {
       "numero": 3,

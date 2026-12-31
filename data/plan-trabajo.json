@@ -517,7 +517,12 @@
             "content/jccm-2026/word2019-administrativo.html",
             "content/jccm-2026/word2019-auxiliar-t17.html",
             "content/jccm-2026/office2019-configuracion-auxiliar.html",
-            "content/jccm-2026/excel2019-administrativo.html"
+            "content/jccm-2026/excel2019-administrativo.html",
+            "content/jccm-2026/internet-navegadores-administrativo.html",
+            "content/jccm-2026/correo-colaboracion-administrativo.html",
+            "content/jccm-2026/constitucion-indice.html",
+            "content/jccm-2026/constitucion-comun.html",
+            "content/jccm-2026/ley39-actos-recursos-comun.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -661,7 +666,11 @@
             "31/12/2026 · Word 2019 Auxiliar T17. Cinco apartados, 20 preguntas, 80 explicaciones, tres casos y un supuesto. Auxiliar 9/24. Administrativo sigue 5/36 porque su T24 específico corresponde a Excel.",
             "31/12/2026 · Word 2019 Auxiliar T18. Tres apartados, 20 preguntas, 80 explicaciones, tres casos y un supuesto. Auxiliar 10/24. Word T16–T18 auditado.",
             "31/12/2026 · Excel 2019 Auxiliar T19 y T20 y Administrativo T24 específico. Diez apartados, 40 preguntas compartidas, 160 explicaciones y dos supuestos. Auxiliar 12/24 y Administrativo 6/36.",
-            "31/12/2026 · Excel 2019 Auxiliar T21. Tres apartados, 20 preguntas, 80 explicaciones, dos casos y un supuesto. Auxiliar 13/24. Excel T19–T21 auditado."
+            "31/12/2026 · Excel 2019 Auxiliar T21. Tres apartados, 20 preguntas, 80 explicaciones, dos casos y un supuesto. Auxiliar 13/24. Excel T19–T21 auditado.",
+            "31/12/2026 · Internet, Edge y Chrome. Auxiliar T22 y Administrativo específico T25, cinco incisos idénticos en el DOCM 235. Banco compartido de 20 preguntas (12 revisadas y 8 nuevas), 80 opciones explicadas, siete casos y un supuesto. Auxiliar 14/24 y Administrativo 7/36.",
+            "31/12/2026 · Auxiliar T23 y T24 y Administrativo específico T26. Correo, Outlook 2019, OneDrive y Teams. 11 apartados, 40 preguntas compartidas (24 revisadas y 16 nuevas), 160 opciones explicadas, dos supuestos y siete casos comunes. Auxiliar 16/24, Ofimática 12/12 y Administrativo 8/36.",
+            "31/12/2026 · Constitución compartida de Auxiliar T1 y C1 común T2. Índice de 169 artículos, plazos y mayorías. Se reutilizan 108 preguntas de test, 24 de repaso, nueve supuestos y ocho casos. Auxiliar 17/24, Administrativo 9/36 e Informática 2/37.",
+            "31/12/2026 · T4 común C1 Administrativo e Informática, reserva #8256845258. Cuatro apartados idénticos en los dos programas. Distinguido el alcance más amplio de Auxiliar T2. Se conservan seis casos y se añaden ficha, test de 12 preguntas con 48 explicaciones y supuesto de alzada con rúbrica. Ley 39/2015 consolidada BOE, arts. 35, 36, 39, 47, 51, 52, 71, 80, 95, 115, 117 y 121. Anclas, claves, 48 elecciones y 91 combinaciones con reinicio en DOM simulado. Sin incrementar acreditaciones."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -674,7 +683,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Revisar el tema 22 de Auxiliar y cotejarlo con el programa corregido de Administrativo.",
+          "nextAction": "Verificar T4 común C1 en Pages, teclado y móvil. Completar el cotejo por apartados distinguiendo el alcance de Auxiliar T2, sin repetir sus prácticas ni asumir equivalencia íntegra.",
           "priority": "ALTA"
         },
         {
@@ -12721,6 +12730,66 @@
       "summary": "Griñón · Solo se excluye la subasta de solar BOCM-20261006-45. Se conserva la oferta de empleo BOCM-20261223-59.",
       "limit": "Sin cambios de avisos en la prueba con registro sintético.",
       "evidence": []
+    },
+    {
+      "id": "LOG-20261231-JCCM-INTERNET-T22-T25",
+      "at": "2026-12-31",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "summary": "Internet, Edge y Chrome. Auxiliar T22 y Administrativo específico T25, cinco incisos idénticos en el DOCM 235. Banco compartido de 20 preguntas (12 revisadas y 8 nuevas), 80 opciones explicadas, siete casos y un supuesto. Auxiliar 14/24 y Administrativo 7/36.",
+      "limit": "Validación documental de Edge y Chrome para Windows. 231 combinaciones de puntuación y reinicio verificadas en DOM simulado. Pendiente prueba visual en navegador.",
+      "evidence": [
+        "content/jccm-2026/navegadores-auxiliar.html",
+        "content/jccm-2026/internet-navegadores-administrativo.html",
+        "content/jccm-2026/programas.html",
+        "data/programa-jccm-auxiliar-c2-2025-2026.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "data/programa-jccm-administrativo-c1-2025-2026.json",
+        "data/matriz-jccm-administrativo-c1-2025-2026.json"
+      ]
+    },
+    {
+      "id": "LOG-20261231-JCCM-CORREO-T23-T24-T26",
+      "at": "2026-12-31",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "summary": "Auxiliar T23 y T24 y Administrativo específico T26. Correo, Outlook 2019, OneDrive y Teams. 11 apartados, 40 preguntas compartidas (24 revisadas y 16 nuevas), 160 opciones explicadas, dos supuestos y siete casos comunes. Auxiliar 16/24, Ofimática 12/12 y Administrativo 8/36.",
+      "limit": "Cotejo documental de los PDF oficiales y de Microsoft. 462 combinaciones de recuento y reinicio en DOM simulado. Pendientes verificación visual y publicación.",
+      "evidence": [
+        "content/jccm-2026/outlook2019-auxiliar.html",
+        "content/jccm-2026/colaboracion-auxiliar.html",
+        "content/jccm-2026/correo-colaboracion-administrativo.html",
+        "content/jccm-2026/programas.html",
+        "data/programa-jccm-auxiliar-c2-2025-2026.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "data/programa-jccm-administrativo-c1-2025-2026.json",
+        "data/matriz-jccm-administrativo-c1-2025-2026.json"
+      ]
+    },
+    {
+      "id": "LOG-20261231-JCCM-CONSTITUCION-C2-C1",
+      "at": "2026-12-31",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "summary": "Constitución compartida de Auxiliar T1 y C1 común T2. Índice de 169 artículos, plazos y mayorías. Se reutilizan 108 preguntas de test, 24 de repaso, nueve supuestos y ocho casos. Auxiliar 17/24, Administrativo 9/36 e Informática 2/37.",
+      "limit": "Índice por artículos y cobertura por bloques. Las prácticas son compartidas. Verificadas las nueve fichas y la guía de repaso en site antes de integrar el índice. Buscador probado en DOM simulado. Pendientes publicación del índice y comprobación visual.",
+      "evidence": [
+        "content/jccm-2026/constitucion-indice.html",
+        "content/jccm-2026/constitucion-comun.html",
+        "content/jccm-2026/programas.html",
+        "data/programa-jccm-auxiliar-c2-2025-2026.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "data/programa-jccm-administrativo-c1-2025-2026.json",
+        "data/matriz-jccm-administrativo-c1-2025-2026.json",
+        "data/programa-jccm-informatica-c1-2025-2026.json",
+        "data/matriz-jccm-informatica-c1-2025-2026.json"
+      ]
     }
   ],
   "decisions": [
@@ -13181,5 +13250,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-31T12:34:26.000Z"
+  "updatedAtUtc": "2026-12-31T14:36:23.000Z"
 }
