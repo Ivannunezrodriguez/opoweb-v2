@@ -29,9 +29,142 @@
       "bloque": "Parte común del Subgrupo C1",
       "epigrafeLiteral": "La Constitución Española de 1978.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_COBERTURA",
-      "coberturaAcreditada": false,
-      "preguntasVerificadas": [],
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "preguntasVerificadas": [
+        "JCCM-AUX-T01-DER-001",
+        "JCCM-AUX-T01-DER-002",
+        "JCCM-AUX-T01-DER-003",
+        "JCCM-AUX-T01-DER-004",
+        "JCCM-AUX-T01-DER-005",
+        "JCCM-AUX-T01-DER-006",
+        "JCCM-AUX-T01-DER-007",
+        "JCCM-AUX-T01-DER-008",
+        "JCCM-AUX-T01-DER-009",
+        "JCCM-AUX-T01-DER-010",
+        "JCCM-AUX-T01-DER-011",
+        "JCCM-AUX-T01-DER-012",
+        "JCCM-AUX-T01-COR-001",
+        "JCCM-AUX-T01-COR-002",
+        "JCCM-AUX-T01-COR-003",
+        "JCCM-AUX-T01-COR-004",
+        "JCCM-AUX-T01-COR-005",
+        "JCCM-AUX-T01-COR-006",
+        "JCCM-AUX-T01-COR-007",
+        "JCCM-AUX-T01-COR-008",
+        "JCCM-AUX-T01-COR-009",
+        "JCCM-AUX-T01-COR-010",
+        "JCCM-AUX-T01-COR-011",
+        "JCCM-AUX-T01-COR-012",
+        "JCCM-AUX-T01-PAR-001",
+        "JCCM-AUX-T01-PAR-002",
+        "JCCM-AUX-T01-PAR-003",
+        "JCCM-AUX-T01-PAR-004",
+        "JCCM-AUX-T01-PAR-005",
+        "JCCM-AUX-T01-PAR-006",
+        "JCCM-AUX-T01-PAR-007",
+        "JCCM-AUX-T01-PAR-008",
+        "JCCM-AUX-T01-PAR-009",
+        "JCCM-AUX-T01-PAR-010",
+        "JCCM-AUX-T01-PAR-011",
+        "JCCM-AUX-T01-PAR-012",
+        "JCCM-AUX-T01-III-001",
+        "JCCM-AUX-T01-III-002",
+        "JCCM-AUX-T01-III-003",
+        "JCCM-AUX-T01-III-004",
+        "JCCM-AUX-T01-III-005",
+        "JCCM-AUX-T01-III-006",
+        "JCCM-AUX-T01-III-007",
+        "JCCM-AUX-T01-III-008",
+        "JCCM-AUX-T01-III-009",
+        "JCCM-AUX-T01-III-010",
+        "JCCM-AUX-T01-III-011",
+        "JCCM-AUX-T01-III-012",
+        "JCCM-AUX-T01-GOB-001",
+        "JCCM-AUX-T01-GOB-002",
+        "JCCM-AUX-T01-GOB-003",
+        "JCCM-AUX-T01-GOB-004",
+        "JCCM-AUX-T01-GOB-005",
+        "JCCM-AUX-T01-GOB-006",
+        "JCCM-AUX-T01-GOB-007",
+        "JCCM-AUX-T01-GOB-008",
+        "JCCM-AUX-T01-GOB-009",
+        "JCCM-AUX-T01-GOB-010",
+        "JCCM-AUX-T01-GOB-011",
+        "JCCM-AUX-T01-GOB-012",
+        "JCCM-AUX-T01-VI-001",
+        "JCCM-AUX-T01-VI-002",
+        "JCCM-AUX-T01-VI-003",
+        "JCCM-AUX-T01-VI-004",
+        "JCCM-AUX-T01-VI-005",
+        "JCCM-AUX-T01-VI-006",
+        "JCCM-AUX-T01-VI-007",
+        "JCCM-AUX-T01-VI-008",
+        "JCCM-AUX-T01-VI-009",
+        "JCCM-AUX-T01-VI-010",
+        "JCCM-AUX-T01-VI-011",
+        "JCCM-AUX-T01-VI-012",
+        "JCCM-AUX-T01-ECO-001",
+        "JCCM-AUX-T01-ECO-002",
+        "JCCM-AUX-T01-ECO-003",
+        "JCCM-AUX-T01-ECO-004",
+        "JCCM-AUX-T01-ECO-005",
+        "JCCM-AUX-T01-ECO-006",
+        "JCCM-AUX-T01-ECO-007",
+        "JCCM-AUX-T01-ECO-008",
+        "JCCM-AUX-T01-ECO-009",
+        "JCCM-AUX-T01-ECO-010",
+        "JCCM-AUX-T01-ECO-011",
+        "JCCM-AUX-T01-ECO-012",
+        "JCCM-AUX-T01-TERR-001",
+        "JCCM-AUX-T01-TERR-002",
+        "JCCM-AUX-T01-TERR-003",
+        "JCCM-AUX-T01-TERR-004",
+        "JCCM-AUX-T01-TERR-005",
+        "JCCM-AUX-T01-TERR-006",
+        "JCCM-AUX-T01-TERR-007",
+        "JCCM-AUX-T01-TERR-008",
+        "JCCM-AUX-T01-TERR-009",
+        "JCCM-AUX-T01-TERR-010",
+        "JCCM-AUX-T01-TERR-011",
+        "JCCM-AUX-T01-TERR-012",
+        "JCCM-AUX-T01-TCR-001",
+        "JCCM-AUX-T01-TCR-002",
+        "JCCM-AUX-T01-TCR-003",
+        "JCCM-AUX-T01-TCR-004",
+        "JCCM-AUX-T01-TCR-005",
+        "JCCM-AUX-T01-TCR-006",
+        "JCCM-AUX-T01-TCR-007",
+        "JCCM-AUX-T01-TCR-008",
+        "JCCM-AUX-T01-TCR-009",
+        "JCCM-AUX-T01-TCR-010",
+        "JCCM-AUX-T01-TCR-011",
+        "JCCM-AUX-T01-TCR-012",
+        "ce-repaso-1",
+        "ce-repaso-2",
+        "ce-repaso-3",
+        "ce-repaso-4",
+        "ce-repaso-5",
+        "ce-repaso-6",
+        "ce-repaso-7",
+        "ce-repaso-8",
+        "ce-repaso-9",
+        "ce-repaso-10",
+        "ce-repaso-11",
+        "ce-repaso-12",
+        "JCCM-AUX-T01-GAP-013",
+        "JCCM-AUX-T01-GAP-014",
+        "JCCM-AUX-T01-GAP-015",
+        "JCCM-AUX-T01-GAP-016",
+        "JCCM-AUX-T01-GAP-017",
+        "JCCM-AUX-T01-GAP-018",
+        "JCCM-AUX-T01-GAP-019",
+        "JCCM-AUX-T01-GAP-020",
+        "JCCM-AUX-T01-GAP-021",
+        "JCCM-AUX-T01-GAP-022",
+        "JCCM-AUX-T01-GAP-023",
+        "JCCM-AUX-T01-GAP-024"
+      ],
       "reutilizacion": {
         "programa": "informatica-c1",
         "temas": [
@@ -39,7 +172,484 @@
         ],
         "tipo": "LITERAL"
       },
-      "pendiente": "Contrastar incisos, material y preguntas. Consultar el cruce de los tres itinerarios."
+      "pendiente": null,
+      "incisosAuditados": [
+        "La Constitución Española de 1978."
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/constitucion-indice.html",
+        "content/jccm-2026/derechos-garantias-ce-auxiliar.html",
+        "content/jccm-2026/corona-auxiliar.html",
+        "content/jccm-2026/cortes-organizacion-auxiliar.html",
+        "content/jccm-2026/leyes-tratados-auxiliar.html",
+        "content/jccm-2026/gobierno-auxiliar.html",
+        "content/jccm-2026/poder-judicial-auxiliar.html",
+        "content/jccm-2026/economia-hacienda-auxiliar.html",
+        "content/jccm-2026/organizacion-territorial-ce-auxiliar.html",
+        "content/jccm-2026/tribunal-reforma-auxiliar.html",
+        "content/jccm-2026/constitucion-comun.html",
+        "content/jccm-2026/guia-temas-01-02.html"
+      ],
+      "practicasRelacionadas": [
+        "content/jccm-2026/derechos-garantias-ce-auxiliar.html",
+        "content/jccm-2026/corona-auxiliar.html",
+        "content/jccm-2026/cortes-organizacion-auxiliar.html",
+        "content/jccm-2026/leyes-tratados-auxiliar.html",
+        "content/jccm-2026/gobierno-auxiliar.html",
+        "content/jccm-2026/poder-judicial-auxiliar.html",
+        "content/jccm-2026/economia-hacienda-auxiliar.html",
+        "content/jccm-2026/organizacion-territorial-ce-auxiliar.html",
+        "content/jccm-2026/tribunal-reforma-auxiliar.html",
+        "content/jccm-2026/guia-temas-01-02.html",
+        "content/jccm-2026/constitucion-comun.html"
+      ],
+      "normasYArticulosVerificados": [
+        {
+          "norma": "Constitución Española",
+          "articulos": [
+            "25",
+            "26",
+            "65",
+            "89",
+            "91",
+            "93",
+            "96",
+            "104",
+            "110",
+            "127",
+            "139",
+            "165"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "consulta": "2026-12-29",
+          "alcance": "Cotejo de 12 preguntas no puntuables ya integradas."
+        },
+        {
+          "norma": "Constitución Española",
+          "articulos": [
+            "3",
+            "6",
+            "7",
+            "8",
+            "15",
+            "16",
+            "19",
+            "24",
+            "27",
+            "28",
+            "33",
+            "37",
+            "45"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "consulta": "2026-12-29",
+          "alcance": "Cotejo de las 12 preguntas complementarias de preliminar y derechos."
+        },
+        {
+          "norma": "Constitución Española",
+          "articulos": [
+            "DA 1",
+            "DA 2",
+            "DA 3",
+            "DA 4",
+            "DT 1",
+            "DT 2",
+            "DT 3",
+            "DT 4",
+            "DT 5",
+            "DT 6",
+            "DT 7",
+            "DT 8",
+            "DT 9",
+            "DD",
+            "DF"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "consulta": "2026-12-29",
+          "alcance": "Ficha documental de las 15 disposiciones originales; las reglas transitorias históricas no se extrapolan."
+        },
+        {
+          "norma": "Ley Orgánica 11/1995",
+          "articulos": [
+            "artículo único"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25714#ap",
+          "consulta": "2026-12-29",
+          "alcance": "Contraste de la abolición de la pena de muerte con el art. 15 CE."
+        },
+        {
+          "norma": "Constitución Española",
+          "articulos": [
+            "1–169"
+          ],
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "consulta": "2026-12-31",
+          "alcance": "Índice por artículos y repaso por títulos. Texto consolidado de 20/05/2026, incluida la eficacia diferida de las circunscripciones del art. 69.3."
+        }
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-31",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-11/C1%20C%20Ejecutivo%2C%20especialidad%20administrativa_3.pdf#page=1",
+        "incisos": [
+          {
+            "texto": "La Constitución Española de 1978.",
+            "seccion": "indice",
+            "rutas": [
+              "content/jccm-2026/constitucion-indice.html",
+              "content/jccm-2026/derechos-garantias-ce-auxiliar.html",
+              "content/jccm-2026/corona-auxiliar.html",
+              "content/jccm-2026/cortes-organizacion-auxiliar.html",
+              "content/jccm-2026/leyes-tratados-auxiliar.html",
+              "content/jccm-2026/gobierno-auxiliar.html",
+              "content/jccm-2026/poder-judicial-auxiliar.html",
+              "content/jccm-2026/economia-hacienda-auxiliar.html",
+              "content/jccm-2026/organizacion-territorial-ce-auxiliar.html",
+              "content/jccm-2026/tribunal-reforma-auxiliar.html",
+              "content/jccm-2026/constitucion-comun.html",
+              "content/jccm-2026/guia-temas-01-02.html"
+            ],
+            "preguntas": [
+              "JCCM-AUX-T01-DER-001",
+              "JCCM-AUX-T01-DER-002",
+              "JCCM-AUX-T01-DER-003",
+              "JCCM-AUX-T01-DER-004",
+              "JCCM-AUX-T01-DER-005",
+              "JCCM-AUX-T01-DER-006",
+              "JCCM-AUX-T01-DER-007",
+              "JCCM-AUX-T01-DER-008",
+              "JCCM-AUX-T01-DER-009",
+              "JCCM-AUX-T01-DER-010",
+              "JCCM-AUX-T01-DER-011",
+              "JCCM-AUX-T01-DER-012",
+              "JCCM-AUX-T01-COR-001",
+              "JCCM-AUX-T01-COR-002",
+              "JCCM-AUX-T01-COR-003",
+              "JCCM-AUX-T01-COR-004",
+              "JCCM-AUX-T01-COR-005",
+              "JCCM-AUX-T01-COR-006",
+              "JCCM-AUX-T01-COR-007",
+              "JCCM-AUX-T01-COR-008",
+              "JCCM-AUX-T01-COR-009",
+              "JCCM-AUX-T01-COR-010",
+              "JCCM-AUX-T01-COR-011",
+              "JCCM-AUX-T01-COR-012",
+              "JCCM-AUX-T01-PAR-001",
+              "JCCM-AUX-T01-PAR-002",
+              "JCCM-AUX-T01-PAR-003",
+              "JCCM-AUX-T01-PAR-004",
+              "JCCM-AUX-T01-PAR-005",
+              "JCCM-AUX-T01-PAR-006",
+              "JCCM-AUX-T01-PAR-007",
+              "JCCM-AUX-T01-PAR-008",
+              "JCCM-AUX-T01-PAR-009",
+              "JCCM-AUX-T01-PAR-010",
+              "JCCM-AUX-T01-PAR-011",
+              "JCCM-AUX-T01-PAR-012",
+              "JCCM-AUX-T01-III-001",
+              "JCCM-AUX-T01-III-002",
+              "JCCM-AUX-T01-III-003",
+              "JCCM-AUX-T01-III-004",
+              "JCCM-AUX-T01-III-005",
+              "JCCM-AUX-T01-III-006",
+              "JCCM-AUX-T01-III-007",
+              "JCCM-AUX-T01-III-008",
+              "JCCM-AUX-T01-III-009",
+              "JCCM-AUX-T01-III-010",
+              "JCCM-AUX-T01-III-011",
+              "JCCM-AUX-T01-III-012",
+              "JCCM-AUX-T01-GOB-001",
+              "JCCM-AUX-T01-GOB-002",
+              "JCCM-AUX-T01-GOB-003",
+              "JCCM-AUX-T01-GOB-004",
+              "JCCM-AUX-T01-GOB-005",
+              "JCCM-AUX-T01-GOB-006",
+              "JCCM-AUX-T01-GOB-007",
+              "JCCM-AUX-T01-GOB-008",
+              "JCCM-AUX-T01-GOB-009",
+              "JCCM-AUX-T01-GOB-010",
+              "JCCM-AUX-T01-GOB-011",
+              "JCCM-AUX-T01-GOB-012",
+              "JCCM-AUX-T01-VI-001",
+              "JCCM-AUX-T01-VI-002",
+              "JCCM-AUX-T01-VI-003",
+              "JCCM-AUX-T01-VI-004",
+              "JCCM-AUX-T01-VI-005",
+              "JCCM-AUX-T01-VI-006",
+              "JCCM-AUX-T01-VI-007",
+              "JCCM-AUX-T01-VI-008",
+              "JCCM-AUX-T01-VI-009",
+              "JCCM-AUX-T01-VI-010",
+              "JCCM-AUX-T01-VI-011",
+              "JCCM-AUX-T01-VI-012",
+              "JCCM-AUX-T01-ECO-001",
+              "JCCM-AUX-T01-ECO-002",
+              "JCCM-AUX-T01-ECO-003",
+              "JCCM-AUX-T01-ECO-004",
+              "JCCM-AUX-T01-ECO-005",
+              "JCCM-AUX-T01-ECO-006",
+              "JCCM-AUX-T01-ECO-007",
+              "JCCM-AUX-T01-ECO-008",
+              "JCCM-AUX-T01-ECO-009",
+              "JCCM-AUX-T01-ECO-010",
+              "JCCM-AUX-T01-ECO-011",
+              "JCCM-AUX-T01-ECO-012",
+              "JCCM-AUX-T01-TERR-001",
+              "JCCM-AUX-T01-TERR-002",
+              "JCCM-AUX-T01-TERR-003",
+              "JCCM-AUX-T01-TERR-004",
+              "JCCM-AUX-T01-TERR-005",
+              "JCCM-AUX-T01-TERR-006",
+              "JCCM-AUX-T01-TERR-007",
+              "JCCM-AUX-T01-TERR-008",
+              "JCCM-AUX-T01-TERR-009",
+              "JCCM-AUX-T01-TERR-010",
+              "JCCM-AUX-T01-TERR-011",
+              "JCCM-AUX-T01-TERR-012",
+              "JCCM-AUX-T01-TCR-001",
+              "JCCM-AUX-T01-TCR-002",
+              "JCCM-AUX-T01-TCR-003",
+              "JCCM-AUX-T01-TCR-004",
+              "JCCM-AUX-T01-TCR-005",
+              "JCCM-AUX-T01-TCR-006",
+              "JCCM-AUX-T01-TCR-007",
+              "JCCM-AUX-T01-TCR-008",
+              "JCCM-AUX-T01-TCR-009",
+              "JCCM-AUX-T01-TCR-010",
+              "JCCM-AUX-T01-TCR-011",
+              "JCCM-AUX-T01-TCR-012",
+              "ce-repaso-1",
+              "ce-repaso-2",
+              "ce-repaso-3",
+              "ce-repaso-4",
+              "ce-repaso-5",
+              "ce-repaso-6",
+              "ce-repaso-7",
+              "ce-repaso-8",
+              "ce-repaso-9",
+              "ce-repaso-10",
+              "ce-repaso-11",
+              "ce-repaso-12",
+              "JCCM-AUX-T01-GAP-013",
+              "JCCM-AUX-T01-GAP-014",
+              "JCCM-AUX-T01-GAP-015",
+              "JCCM-AUX-T01-GAP-016",
+              "JCCM-AUX-T01-GAP-017",
+              "JCCM-AUX-T01-GAP-018",
+              "JCCM-AUX-T01-GAP-019",
+              "JCCM-AUX-T01-GAP-020",
+              "JCCM-AUX-T01-GAP-021",
+              "JCCM-AUX-T01-GAP-022",
+              "JCCM-AUX-T01-GAP-023",
+              "JCCM-AUX-T01-GAP-024"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/derechos-garantias-ce-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T01-DER-001",
+              "JCCM-AUX-T01-DER-002",
+              "JCCM-AUX-T01-DER-003",
+              "JCCM-AUX-T01-DER-004",
+              "JCCM-AUX-T01-DER-005",
+              "JCCM-AUX-T01-DER-006",
+              "JCCM-AUX-T01-DER-007",
+              "JCCM-AUX-T01-DER-008",
+              "JCCM-AUX-T01-DER-009",
+              "JCCM-AUX-T01-DER-010",
+              "JCCM-AUX-T01-DER-011",
+              "JCCM-AUX-T01-DER-012"
+            ],
+            "alternativasExplicadas": 48,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/corona-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T01-COR-001",
+              "JCCM-AUX-T01-COR-002",
+              "JCCM-AUX-T01-COR-003",
+              "JCCM-AUX-T01-COR-004",
+              "JCCM-AUX-T01-COR-005",
+              "JCCM-AUX-T01-COR-006",
+              "JCCM-AUX-T01-COR-007",
+              "JCCM-AUX-T01-COR-008",
+              "JCCM-AUX-T01-COR-009",
+              "JCCM-AUX-T01-COR-010",
+              "JCCM-AUX-T01-COR-011",
+              "JCCM-AUX-T01-COR-012"
+            ],
+            "alternativasExplicadas": 48,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/cortes-organizacion-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T01-PAR-001",
+              "JCCM-AUX-T01-PAR-002",
+              "JCCM-AUX-T01-PAR-003",
+              "JCCM-AUX-T01-PAR-004",
+              "JCCM-AUX-T01-PAR-005",
+              "JCCM-AUX-T01-PAR-006",
+              "JCCM-AUX-T01-PAR-007",
+              "JCCM-AUX-T01-PAR-008",
+              "JCCM-AUX-T01-PAR-009",
+              "JCCM-AUX-T01-PAR-010",
+              "JCCM-AUX-T01-PAR-011",
+              "JCCM-AUX-T01-PAR-012"
+            ],
+            "alternativasExplicadas": 48,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/leyes-tratados-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T01-III-001",
+              "JCCM-AUX-T01-III-002",
+              "JCCM-AUX-T01-III-003",
+              "JCCM-AUX-T01-III-004",
+              "JCCM-AUX-T01-III-005",
+              "JCCM-AUX-T01-III-006",
+              "JCCM-AUX-T01-III-007",
+              "JCCM-AUX-T01-III-008",
+              "JCCM-AUX-T01-III-009",
+              "JCCM-AUX-T01-III-010",
+              "JCCM-AUX-T01-III-011",
+              "JCCM-AUX-T01-III-012"
+            ],
+            "alternativasExplicadas": 48,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/gobierno-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T01-GOB-001",
+              "JCCM-AUX-T01-GOB-002",
+              "JCCM-AUX-T01-GOB-003",
+              "JCCM-AUX-T01-GOB-004",
+              "JCCM-AUX-T01-GOB-005",
+              "JCCM-AUX-T01-GOB-006",
+              "JCCM-AUX-T01-GOB-007",
+              "JCCM-AUX-T01-GOB-008",
+              "JCCM-AUX-T01-GOB-009",
+              "JCCM-AUX-T01-GOB-010",
+              "JCCM-AUX-T01-GOB-011",
+              "JCCM-AUX-T01-GOB-012"
+            ],
+            "alternativasExplicadas": 48,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/poder-judicial-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T01-VI-001",
+              "JCCM-AUX-T01-VI-002",
+              "JCCM-AUX-T01-VI-003",
+              "JCCM-AUX-T01-VI-004",
+              "JCCM-AUX-T01-VI-005",
+              "JCCM-AUX-T01-VI-006",
+              "JCCM-AUX-T01-VI-007",
+              "JCCM-AUX-T01-VI-008",
+              "JCCM-AUX-T01-VI-009",
+              "JCCM-AUX-T01-VI-010",
+              "JCCM-AUX-T01-VI-011",
+              "JCCM-AUX-T01-VI-012"
+            ],
+            "alternativasExplicadas": 48,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/economia-hacienda-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T01-ECO-001",
+              "JCCM-AUX-T01-ECO-002",
+              "JCCM-AUX-T01-ECO-003",
+              "JCCM-AUX-T01-ECO-004",
+              "JCCM-AUX-T01-ECO-005",
+              "JCCM-AUX-T01-ECO-006",
+              "JCCM-AUX-T01-ECO-007",
+              "JCCM-AUX-T01-ECO-008",
+              "JCCM-AUX-T01-ECO-009",
+              "JCCM-AUX-T01-ECO-010",
+              "JCCM-AUX-T01-ECO-011",
+              "JCCM-AUX-T01-ECO-012"
+            ],
+            "alternativasExplicadas": 48,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/organizacion-territorial-ce-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T01-TERR-001",
+              "JCCM-AUX-T01-TERR-002",
+              "JCCM-AUX-T01-TERR-003",
+              "JCCM-AUX-T01-TERR-004",
+              "JCCM-AUX-T01-TERR-005",
+              "JCCM-AUX-T01-TERR-006",
+              "JCCM-AUX-T01-TERR-007",
+              "JCCM-AUX-T01-TERR-008",
+              "JCCM-AUX-T01-TERR-009",
+              "JCCM-AUX-T01-TERR-010",
+              "JCCM-AUX-T01-TERR-011",
+              "JCCM-AUX-T01-TERR-012"
+            ],
+            "alternativasExplicadas": 48,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/tribunal-reforma-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T01-TCR-001",
+              "JCCM-AUX-T01-TCR-002",
+              "JCCM-AUX-T01-TCR-003",
+              "JCCM-AUX-T01-TCR-004",
+              "JCCM-AUX-T01-TCR-005",
+              "JCCM-AUX-T01-TCR-006",
+              "JCCM-AUX-T01-TCR-007",
+              "JCCM-AUX-T01-TCR-008",
+              "JCCM-AUX-T01-TCR-009",
+              "JCCM-AUX-T01-TCR-010",
+              "JCCM-AUX-T01-TCR-011",
+              "JCCM-AUX-T01-TCR-012"
+            ],
+            "alternativasExplicadas": 48,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/guia-temas-01-02.html",
+            "preguntas": [
+              "ce-repaso-1",
+              "ce-repaso-2",
+              "ce-repaso-3",
+              "ce-repaso-4",
+              "ce-repaso-5",
+              "ce-repaso-6",
+              "ce-repaso-7",
+              "ce-repaso-8",
+              "ce-repaso-9",
+              "ce-repaso-10",
+              "ce-repaso-11",
+              "ce-repaso-12",
+              "JCCM-AUX-T01-GAP-013",
+              "JCCM-AUX-T01-GAP-014",
+              "JCCM-AUX-T01-GAP-015",
+              "JCCM-AUX-T01-GAP-016",
+              "JCCM-AUX-T01-GAP-017",
+              "JCCM-AUX-T01-GAP-018",
+              "JCCM-AUX-T01-GAP-019",
+              "JCCM-AUX-T01-GAP-020",
+              "JCCM-AUX-T01-GAP-021",
+              "JCCM-AUX-T01-GAP-022",
+              "JCCM-AUX-T01-GAP-023",
+              "JCCM-AUX-T01-GAP-024"
+            ],
+            "alternativasExplicadas": 96,
+            "puntuable": false
+          }
+        ],
+        "alcance": "Epígrafe único compartido. 108 preguntas de test y 24 de repaso, nueve supuestos y ocho casos de contraste. El índice resume artículos, sin atribuir un ejercicio a cada apartado."
+      }
     },
     {
       "numero": 3,
@@ -75,7 +685,10 @@
         ],
         "tipo": "LITERAL"
       },
-      "pendiente": "Contrastar incisos, material y preguntas. Consultar el cruce de los tres itinerarios."
+      "pendiente": "Los cuatro apartados del T4 común C1 coinciden en ambos programas registrados. Seis casos, test de 12 preguntas y supuesto. Pendiente cotejo integral por apartados y verificación publicada.",
+      "practicasRelacionadas": [
+        "content/jccm-2026/ley39-actos-recursos-comun.html"
+      ]
     },
     {
       "numero": 5,
@@ -1513,9 +2126,30 @@
       "bloque": "Parte específica",
       "epigrafeLiteral": "Internet: conceptos elementales sobre protocolos y servicios en Internet. Microsoft Edge: navegación, favoritos, historial, búsqueda. Los menús en Microsoft Edge y sus funciones. Chrome: navegación, favoritos, historial, búsqueda. Los menús en Chrome y sus funciones.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_COBERTURA",
-      "coberturaAcreditada": false,
-      "preguntasVerificadas": [],
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "preguntasVerificadas": [
+        "JCCM-AUX-T22-NAV-001",
+        "JCCM-AUX-T22-NAV-002",
+        "JCCM-AUX-T22-NAV-003",
+        "JCCM-AUX-T22-NAV-004",
+        "JCCM-AUX-T22-NAV-005",
+        "JCCM-AUX-T22-NAV-006",
+        "JCCM-AUX-T22-NAV-007",
+        "JCCM-AUX-T22-NAV-008",
+        "JCCM-AUX-T22-NAV-009",
+        "JCCM-AUX-T22-NAV-010",
+        "JCCM-AUX-T22-NAV-011",
+        "JCCM-AUX-T22-NAV-012",
+        "JCCM-AUX-T22-NAV-013",
+        "JCCM-AUX-T22-NAV-014",
+        "JCCM-AUX-T22-NAV-015",
+        "JCCM-AUX-T22-NAV-016",
+        "JCCM-AUX-T22-NAV-017",
+        "JCCM-AUX-T22-NAV-018",
+        "JCCM-AUX-T22-NAV-019",
+        "JCCM-AUX-T22-NAV-020"
+      ],
       "reutilizacion": {
         "programa": "auxiliar-c2",
         "temas": [
@@ -1523,7 +2157,136 @@
         ],
         "tipo": "LITERAL"
       },
-      "pendiente": "Contrastar incisos, material y preguntas. Consultar el cruce de los tres itinerarios."
+      "pendiente": null,
+      "incisosAuditados": [
+        "Internet: conceptos elementales sobre protocolos y servicios en Internet",
+        "Microsoft Edge: navegación, favoritos, historial, búsqueda",
+        "Los menús en Microsoft Edge y sus funciones",
+        "Chrome: navegación, favoritos, historial, búsqueda",
+        "Los menús en Chrome y sus funciones"
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/navegadores-auxiliar.html"
+      ],
+      "practicasRelacionadas": [
+        "content/jccm-2026/internet-navegadores-administrativo.html",
+        "content/jccm-2026/navegadores-auxiliar.html"
+      ],
+      "normasYArticulosVerificados": [
+        "DOCM 235 de 09/12/2026, 2026/8676, p. 2",
+        "RFC 1034, 3596, 3986, 9110, 9293, 768, 5321, 9051, 1939 y 959",
+        "Microsoft Support y Ayuda de Google Chrome. Enlaces en el manual y soluciones."
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-31",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-12/CORRECCIO%20DOCM.pdf#page=2",
+        "incisos": [
+          {
+            "texto": "Internet: conceptos elementales sobre protocolos y servicios en Internet",
+            "rutas": [
+              "content/jccm-2026/navegadores-auxiliar.html",
+              "content/jccm-2026/internet-navegadores-administrativo.html"
+            ],
+            "seccion": "protocolos",
+            "preguntas": [
+              "JCCM-AUX-T22-NAV-013",
+              "JCCM-AUX-T22-NAV-014",
+              "JCCM-AUX-T22-NAV-015",
+              "JCCM-AUX-T22-NAV-016"
+            ]
+          },
+          {
+            "texto": "Microsoft Edge: navegación, favoritos, historial, búsqueda",
+            "rutas": [
+              "content/jccm-2026/navegadores-auxiliar.html",
+              "content/jccm-2026/internet-navegadores-administrativo.html"
+            ],
+            "seccion": "edge",
+            "preguntas": [
+              "JCCM-AUX-T22-NAV-001",
+              "JCCM-AUX-T22-NAV-004",
+              "JCCM-AUX-T22-NAV-017",
+              "JCCM-AUX-T22-NAV-019"
+            ]
+          },
+          {
+            "texto": "Los menús en Microsoft Edge y sus funciones",
+            "rutas": [
+              "content/jccm-2026/navegadores-auxiliar.html",
+              "content/jccm-2026/internet-navegadores-administrativo.html"
+            ],
+            "seccion": "menus",
+            "preguntas": [
+              "JCCM-AUX-T22-NAV-006",
+              "JCCM-AUX-T22-NAV-009",
+              "JCCM-AUX-T22-NAV-010",
+              "JCCM-AUX-T22-NAV-011",
+              "JCCM-AUX-T22-NAV-012"
+            ]
+          },
+          {
+            "texto": "Chrome: navegación, favoritos, historial, búsqueda",
+            "rutas": [
+              "content/jccm-2026/navegadores-auxiliar.html",
+              "content/jccm-2026/internet-navegadores-administrativo.html"
+            ],
+            "seccion": "chrome",
+            "preguntas": [
+              "JCCM-AUX-T22-NAV-002",
+              "JCCM-AUX-T22-NAV-003",
+              "JCCM-AUX-T22-NAV-018"
+            ]
+          },
+          {
+            "texto": "Los menús en Chrome y sus funciones",
+            "rutas": [
+              "content/jccm-2026/navegadores-auxiliar.html",
+              "content/jccm-2026/internet-navegadores-administrativo.html"
+            ],
+            "seccion": "menus",
+            "preguntas": [
+              "JCCM-AUX-T22-NAV-005",
+              "JCCM-AUX-T22-NAV-007",
+              "JCCM-AUX-T22-NAV-008",
+              "JCCM-AUX-T22-NAV-020"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/navegadores-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T22-NAV-001",
+              "JCCM-AUX-T22-NAV-002",
+              "JCCM-AUX-T22-NAV-003",
+              "JCCM-AUX-T22-NAV-004",
+              "JCCM-AUX-T22-NAV-005",
+              "JCCM-AUX-T22-NAV-006",
+              "JCCM-AUX-T22-NAV-007",
+              "JCCM-AUX-T22-NAV-008",
+              "JCCM-AUX-T22-NAV-009",
+              "JCCM-AUX-T22-NAV-010",
+              "JCCM-AUX-T22-NAV-011",
+              "JCCM-AUX-T22-NAV-012",
+              "JCCM-AUX-T22-NAV-013",
+              "JCCM-AUX-T22-NAV-014",
+              "JCCM-AUX-T22-NAV-015",
+              "JCCM-AUX-T22-NAV-016",
+              "JCCM-AUX-T22-NAV-017",
+              "JCCM-AUX-T22-NAV-018",
+              "JCCM-AUX-T22-NAV-019",
+              "JCCM-AUX-T22-NAV-020"
+            ],
+            "alternativasExplicadas": 80,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/internet-navegadores-administrativo.html",
+            "comprobacionesSinPuntuacion": 7
+          }
+        ],
+        "alcance": "Internet en Windows. Banco común Auxiliar T22 y Administrativo específico T25. Cotejo documental de los navegadores."
+      }
     },
     {
       "numero": 36,
@@ -1531,9 +2294,50 @@
       "bloque": "Parte específica",
       "epigrafeLiteral": "Correo Electrónico: conceptos elementales y funcionamiento. Microsoft Outlook 2019: el entorno de trabajo. Creación de mensajes. Enviar, recibir, responder y reenviar mensajes. Administración de mensajes. Reglas de mensaje. Libreta de direcciones. Gestión de la agenda. El entorno colaborativo. OneDrive: gestión de archivos, compartir archivos y carpetas, OneDrive para móviles. Microsoft Teams: comunicación por chat, videoconferencia, trabajo colaborativo en equipos.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_COBERTURA",
-      "coberturaAcreditada": false,
-      "preguntasVerificadas": [],
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "preguntasVerificadas": [
+        "JCCM-AUX-T23-OUT-001",
+        "JCCM-AUX-T23-OUT-002",
+        "JCCM-AUX-T23-OUT-003",
+        "JCCM-AUX-T23-OUT-004",
+        "JCCM-AUX-T23-OUT-005",
+        "JCCM-AUX-T23-OUT-006",
+        "JCCM-AUX-T23-OUT-007",
+        "JCCM-AUX-T23-OUT-008",
+        "JCCM-AUX-T23-OUT-009",
+        "JCCM-AUX-T23-OUT-010",
+        "JCCM-AUX-T23-OUT-011",
+        "JCCM-AUX-T23-OUT-012",
+        "JCCM-AUX-T23-OUT-013",
+        "JCCM-AUX-T23-OUT-014",
+        "JCCM-AUX-T23-OUT-015",
+        "JCCM-AUX-T23-OUT-016",
+        "JCCM-AUX-T23-OUT-017",
+        "JCCM-AUX-T23-OUT-018",
+        "JCCM-AUX-T23-OUT-019",
+        "JCCM-AUX-T23-OUT-020",
+        "JCCM-AUX-T24-COL-001",
+        "JCCM-AUX-T24-COL-002",
+        "JCCM-AUX-T24-COL-003",
+        "JCCM-AUX-T24-COL-004",
+        "JCCM-AUX-T24-COL-005",
+        "JCCM-AUX-T24-COL-006",
+        "JCCM-AUX-T24-COL-007",
+        "JCCM-AUX-T24-COL-008",
+        "JCCM-AUX-T24-COL-009",
+        "JCCM-AUX-T24-COL-010",
+        "JCCM-AUX-T24-COL-011",
+        "JCCM-AUX-T24-COL-012",
+        "JCCM-AUX-T24-COL-013",
+        "JCCM-AUX-T24-COL-014",
+        "JCCM-AUX-T24-COL-015",
+        "JCCM-AUX-T24-COL-016",
+        "JCCM-AUX-T24-COL-017",
+        "JCCM-AUX-T24-COL-018",
+        "JCCM-AUX-T24-COL-019",
+        "JCCM-AUX-T24-COL-020"
+      ],
       "reutilizacion": {
         "programa": "auxiliar-c2",
         "temas": [
@@ -1542,12 +2346,252 @@
         ],
         "tipo": "LITERAL"
       },
-      "pendiente": "Contrastar incisos, material y preguntas. Consultar el cruce de los tres itinerarios."
+      "pendiente": null,
+      "incisosAuditados": [
+        "Correo Electrónico: conceptos elementales y funcionamiento",
+        "Microsoft Outlook 2019: el entorno de trabajo",
+        "Creación de mensajes",
+        "Enviar, recibir, responder y reenviar mensajes",
+        "Administración de mensajes",
+        "Reglas de mensaje",
+        "Libreta de direcciones",
+        "Gestión de la agenda",
+        "El entorno colaborativo",
+        "OneDrive: gestión de archivos, compartir archivos y carpetas, OneDrive para móviles",
+        "Microsoft Teams: comunicación por chat, videoconferencia, trabajo colaborativo en equipos"
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/outlook2019-auxiliar.html",
+        "content/jccm-2026/colaboracion-auxiliar.html"
+      ],
+      "practicasRelacionadas": [
+        "content/jccm-2026/outlook2019-auxiliar.html",
+        "content/jccm-2026/colaboracion-auxiliar.html",
+        "content/jccm-2026/correo-colaboracion-administrativo.html"
+      ],
+      "normasYArticulosVerificados": [
+        "https://empleopublico.castillalamancha.es/system/files/2026-11/1.%20Resolucion%2026_10_2026%20de%20TEMARIOS_1.pdf#page=45",
+        "Microsoft Support · Outlook clásico 2019 y RFC 1939",
+        "Microsoft Support · OneDrive y Teams para trabajo"
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-31",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-11/1.%20Resolucion%2026_10_2026%20de%20TEMARIOS_1.pdf#page=45",
+        "incisos": [
+          {
+            "texto": "Correo Electrónico: conceptos elementales y funcionamiento",
+            "rutas": [
+              "content/jccm-2026/outlook2019-auxiliar.html",
+              "content/jccm-2026/correo-colaboracion-administrativo.html"
+            ],
+            "seccion": "t23-1",
+            "preguntas": [
+              "JCCM-AUX-T23-OUT-001"
+            ]
+          },
+          {
+            "texto": "Microsoft Outlook 2019: el entorno de trabajo",
+            "rutas": [
+              "content/jccm-2026/outlook2019-auxiliar.html",
+              "content/jccm-2026/correo-colaboracion-administrativo.html"
+            ],
+            "seccion": "t23-1",
+            "preguntas": [
+              "JCCM-AUX-T23-OUT-002"
+            ]
+          },
+          {
+            "texto": "Creación de mensajes",
+            "rutas": [
+              "content/jccm-2026/outlook2019-auxiliar.html",
+              "content/jccm-2026/correo-colaboracion-administrativo.html"
+            ],
+            "seccion": "redactar",
+            "preguntas": [
+              "JCCM-AUX-T23-OUT-003",
+              "JCCM-AUX-T23-OUT-013",
+              "JCCM-AUX-T23-OUT-014"
+            ]
+          },
+          {
+            "texto": "Enviar, recibir, responder y reenviar mensajes",
+            "rutas": [
+              "content/jccm-2026/outlook2019-auxiliar.html",
+              "content/jccm-2026/correo-colaboracion-administrativo.html"
+            ],
+            "seccion": "responder",
+            "preguntas": [
+              "JCCM-AUX-T23-OUT-004",
+              "JCCM-AUX-T23-OUT-005",
+              "JCCM-AUX-T23-OUT-006",
+              "JCCM-AUX-T23-OUT-015",
+              "JCCM-AUX-T23-OUT-016",
+              "JCCM-AUX-T23-OUT-017"
+            ]
+          },
+          {
+            "texto": "Administración de mensajes",
+            "rutas": [
+              "content/jccm-2026/outlook2019-auxiliar.html",
+              "content/jccm-2026/correo-colaboracion-administrativo.html"
+            ],
+            "seccion": "t23-3",
+            "preguntas": [
+              "JCCM-AUX-T23-OUT-007",
+              "JCCM-AUX-T23-OUT-008"
+            ]
+          },
+          {
+            "texto": "Reglas de mensaje",
+            "rutas": [
+              "content/jccm-2026/outlook2019-auxiliar.html",
+              "content/jccm-2026/correo-colaboracion-administrativo.html"
+            ],
+            "seccion": "reglas",
+            "preguntas": [
+              "JCCM-AUX-T23-OUT-009",
+              "JCCM-AUX-T23-OUT-010"
+            ]
+          },
+          {
+            "texto": "Libreta de direcciones",
+            "rutas": [
+              "content/jccm-2026/outlook2019-auxiliar.html",
+              "content/jccm-2026/correo-colaboracion-administrativo.html"
+            ],
+            "seccion": "t23-4",
+            "preguntas": [
+              "JCCM-AUX-T23-OUT-011",
+              "JCCM-AUX-T23-OUT-020"
+            ]
+          },
+          {
+            "texto": "Gestión de la agenda",
+            "rutas": [
+              "content/jccm-2026/outlook2019-auxiliar.html",
+              "content/jccm-2026/correo-colaboracion-administrativo.html"
+            ],
+            "seccion": "agenda",
+            "preguntas": [
+              "JCCM-AUX-T23-OUT-012",
+              "JCCM-AUX-T23-OUT-018",
+              "JCCM-AUX-T23-OUT-019"
+            ]
+          },
+          {
+            "texto": "El entorno colaborativo",
+            "rutas": [
+              "content/jccm-2026/colaboracion-auxiliar.html",
+              "content/jccm-2026/correo-colaboracion-administrativo.html"
+            ],
+            "seccion": "entorno",
+            "preguntas": [
+              "JCCM-AUX-T24-COL-008",
+              "JCCM-AUX-T24-COL-017"
+            ]
+          },
+          {
+            "texto": "OneDrive: gestión de archivos, compartir archivos y carpetas, OneDrive para móviles",
+            "rutas": [
+              "content/jccm-2026/colaboracion-auxiliar.html",
+              "content/jccm-2026/correo-colaboracion-administrativo.html"
+            ],
+            "seccion": "t24-1",
+            "preguntas": [
+              "JCCM-AUX-T24-COL-001",
+              "JCCM-AUX-T24-COL-002",
+              "JCCM-AUX-T24-COL-003",
+              "JCCM-AUX-T24-COL-004",
+              "JCCM-AUX-T24-COL-005",
+              "JCCM-AUX-T24-COL-006",
+              "JCCM-AUX-T24-COL-007",
+              "JCCM-AUX-T24-COL-016",
+              "JCCM-AUX-T24-COL-019"
+            ]
+          },
+          {
+            "texto": "Microsoft Teams: comunicación por chat, videoconferencia, trabajo colaborativo en equipos",
+            "rutas": [
+              "content/jccm-2026/colaboracion-auxiliar.html",
+              "content/jccm-2026/correo-colaboracion-administrativo.html"
+            ],
+            "seccion": "t24-4",
+            "preguntas": [
+              "JCCM-AUX-T24-COL-009",
+              "JCCM-AUX-T24-COL-010",
+              "JCCM-AUX-T24-COL-011",
+              "JCCM-AUX-T24-COL-012",
+              "JCCM-AUX-T24-COL-013",
+              "JCCM-AUX-T24-COL-014",
+              "JCCM-AUX-T24-COL-015",
+              "JCCM-AUX-T24-COL-018",
+              "JCCM-AUX-T24-COL-020"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/outlook2019-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T23-OUT-001",
+              "JCCM-AUX-T23-OUT-002",
+              "JCCM-AUX-T23-OUT-003",
+              "JCCM-AUX-T23-OUT-004",
+              "JCCM-AUX-T23-OUT-005",
+              "JCCM-AUX-T23-OUT-006",
+              "JCCM-AUX-T23-OUT-007",
+              "JCCM-AUX-T23-OUT-008",
+              "JCCM-AUX-T23-OUT-009",
+              "JCCM-AUX-T23-OUT-010",
+              "JCCM-AUX-T23-OUT-011",
+              "JCCM-AUX-T23-OUT-012",
+              "JCCM-AUX-T23-OUT-013",
+              "JCCM-AUX-T23-OUT-014",
+              "JCCM-AUX-T23-OUT-015",
+              "JCCM-AUX-T23-OUT-016",
+              "JCCM-AUX-T23-OUT-017",
+              "JCCM-AUX-T23-OUT-018",
+              "JCCM-AUX-T23-OUT-019",
+              "JCCM-AUX-T23-OUT-020"
+            ],
+            "alternativasExplicadas": 80,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/colaboracion-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T24-COL-001",
+              "JCCM-AUX-T24-COL-002",
+              "JCCM-AUX-T24-COL-003",
+              "JCCM-AUX-T24-COL-004",
+              "JCCM-AUX-T24-COL-005",
+              "JCCM-AUX-T24-COL-006",
+              "JCCM-AUX-T24-COL-007",
+              "JCCM-AUX-T24-COL-008",
+              "JCCM-AUX-T24-COL-009",
+              "JCCM-AUX-T24-COL-010",
+              "JCCM-AUX-T24-COL-011",
+              "JCCM-AUX-T24-COL-012",
+              "JCCM-AUX-T24-COL-013",
+              "JCCM-AUX-T24-COL-014",
+              "JCCM-AUX-T24-COL-015",
+              "JCCM-AUX-T24-COL-016",
+              "JCCM-AUX-T24-COL-017",
+              "JCCM-AUX-T24-COL-018",
+              "JCCM-AUX-T24-COL-019",
+              "JCCM-AUX-T24-COL-020"
+            ],
+            "alternativasExplicadas": 80,
+            "supuesto": "caso"
+          }
+        ],
+        "alcance": "Cotejo documental. Prácticas compartidas con el tema 26 específico de Administrativo."
+      }
     }
   ],
   "totales": {
     "epigrafes": 36,
     "conCandidatos": 0,
-    "coberturaAcreditada": 6
+    "coberturaAcreditada": 9
   }
 }
