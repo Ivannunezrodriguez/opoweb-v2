@@ -7,7 +7,7 @@
   "totales": {
     "epigrafes": 24,
     "conCandidatos": 6,
-    "coberturaAcreditada": 8
+    "coberturaAcreditada": 9
   },
   "temas": [
     {
@@ -2876,16 +2876,158 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Composición del documento. Integración de distintos elementos. Combinar correspondencia. Esquemas. Inserción de elementos gráficos en el documento.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "incisosAuditados": [
+        "Composición del documento",
+        "Integración de distintos elementos",
+        "Combinar correspondencia",
+        "Esquemas",
+        "Inserción de elementos gráficos en el documento"
+      ],
+      "normasYArticulosVerificados": [
+        "Microsoft Support · Word 2019 · Secciones, objetos, tablas, reglas de combinación, esquemas e ilustraciones. Referencias en cada solución."
+      ],
+      "preguntasVerificadas": [
+        "JCCM-AUX-T17-COM-001",
+        "JCCM-AUX-T17-COM-002",
+        "JCCM-AUX-T17-COM-003",
+        "JCCM-AUX-T17-COM-004",
+        "JCCM-AUX-T17-COM-005",
+        "JCCM-AUX-T17-COM-006",
+        "JCCM-AUX-T17-COM-007",
+        "JCCM-AUX-T17-COM-008",
+        "JCCM-AUX-T17-COM-009",
+        "JCCM-AUX-T17-COM-010",
+        "JCCM-AUX-T17-COM-011",
+        "JCCM-AUX-T17-COM-012",
+        "JCCM-AUX-T17-COM-013",
+        "JCCM-AUX-T17-COM-014",
+        "JCCM-AUX-T17-COM-015",
+        "JCCM-AUX-T17-COM-016",
+        "JCCM-AUX-T17-COM-017",
+        "JCCM-AUX-T17-COM-018",
+        "JCCM-AUX-T17-COM-019",
+        "JCCM-AUX-T17-COM-020"
+      ],
+      "pendiente": null,
       "practicasRelacionadas": [
         "content/jccm-2026/word2019-auxiliar-t17.html",
         "content/jccm-2026/word2019-composicion-auxiliar.html"
-      ]
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/word2019-composicion-auxiliar.html"
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-31",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf",
+        "incisos": [
+          {
+            "texto": "Composición del documento",
+            "rutas": [
+              "content/jccm-2026/word2019-composicion-auxiliar.html",
+              "content/jccm-2026/word2019-auxiliar-t17.html"
+            ],
+            "seccion": "composicion",
+            "preguntas": [
+              "JCCM-AUX-T17-COM-001",
+              "JCCM-AUX-T17-COM-002",
+              "JCCM-AUX-T17-COM-003",
+              "JCCM-AUX-T17-COM-013"
+            ]
+          },
+          {
+            "texto": "Integración de distintos elementos",
+            "rutas": [
+              "content/jccm-2026/word2019-composicion-auxiliar.html",
+              "content/jccm-2026/word2019-auxiliar-t17.html"
+            ],
+            "seccion": "integracion",
+            "preguntas": [
+              "JCCM-AUX-T17-COM-004",
+              "JCCM-AUX-T17-COM-005",
+              "JCCM-AUX-T17-COM-014"
+            ]
+          },
+          {
+            "texto": "Combinar correspondencia",
+            "rutas": [
+              "content/jccm-2026/word2019-composicion-auxiliar.html",
+              "content/jccm-2026/word2019-auxiliar-t17.html"
+            ],
+            "seccion": "correspondencia",
+            "preguntas": [
+              "JCCM-AUX-T17-COM-011",
+              "JCCM-AUX-T17-COM-012",
+              "JCCM-AUX-T17-COM-018",
+              "JCCM-AUX-T17-COM-019",
+              "JCCM-AUX-T17-COM-020"
+            ]
+          },
+          {
+            "texto": "Esquemas",
+            "rutas": [
+              "content/jccm-2026/word2019-composicion-auxiliar.html",
+              "content/jccm-2026/word2019-auxiliar-t17.html"
+            ],
+            "seccion": "esquemas",
+            "preguntas": [
+              "JCCM-AUX-T17-COM-009",
+              "JCCM-AUX-T17-COM-010",
+              "JCCM-AUX-T17-COM-017"
+            ]
+          },
+          {
+            "texto": "Inserción de elementos gráficos en el documento",
+            "rutas": [
+              "content/jccm-2026/word2019-composicion-auxiliar.html",
+              "content/jccm-2026/word2019-auxiliar-t17.html"
+            ],
+            "seccion": "integracion",
+            "preguntas": [
+              "JCCM-AUX-T17-COM-006",
+              "JCCM-AUX-T17-COM-007",
+              "JCCM-AUX-T17-COM-008",
+              "JCCM-AUX-T17-COM-015",
+              "JCCM-AUX-T17-COM-016"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/word2019-composicion-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T17-COM-001",
+              "JCCM-AUX-T17-COM-002",
+              "JCCM-AUX-T17-COM-003",
+              "JCCM-AUX-T17-COM-004",
+              "JCCM-AUX-T17-COM-005",
+              "JCCM-AUX-T17-COM-006",
+              "JCCM-AUX-T17-COM-007",
+              "JCCM-AUX-T17-COM-008",
+              "JCCM-AUX-T17-COM-009",
+              "JCCM-AUX-T17-COM-010",
+              "JCCM-AUX-T17-COM-011",
+              "JCCM-AUX-T17-COM-012",
+              "JCCM-AUX-T17-COM-013",
+              "JCCM-AUX-T17-COM-014",
+              "JCCM-AUX-T17-COM-015",
+              "JCCM-AUX-T17-COM-016",
+              "JCCM-AUX-T17-COM-017",
+              "JCCM-AUX-T17-COM-018",
+              "JCCM-AUX-T17-COM-019",
+              "JCCM-AUX-T17-COM-020"
+            ],
+            "alternativasExplicadas": 80,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/word2019-auxiliar-t17.html",
+            "comprobacionesSinPuntuacion": 3
+          }
+        ],
+        "alcance": "Auxiliar C2 T17. El específico 24 de Administrativo corresponde a Excel."
+      }
     },
     {
       "numero": 18,

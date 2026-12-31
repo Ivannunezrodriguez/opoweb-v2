@@ -514,7 +514,8 @@
             "content/jccm-2026/informatica-basica-administrativo.html",
             "content/jccm-2026/windows11-escritorio-administrativo.html",
             "content/jccm-2026/windows11-explorador-administrativo.html",
-            "content/jccm-2026/word2019-administrativo.html"
+            "content/jccm-2026/word2019-administrativo.html",
+            "content/jccm-2026/word2019-auxiliar-t17.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -654,7 +655,8 @@
             "31/12/2026 · Auxiliar T15 y Administrativo específico T22 (global 32), reserva #8245295931. Seis incisos literales coincidentes en los dos programas JSON. Documentación de Microsoft y cuadro de decisiones sobre navegación, búsqueda, Este equipo, impresoras y herramientas. Ocho casos comunes y supuesto conservados. Test ampliado a 20 preguntas con 80 alternativas explicadas. Claves, enlaces internos, 80 elecciones individuales y 231 combinaciones con reinicio en DOM simulado. Sin ejecución nativa de Windows ni acreditación nueva.",
             "31/12/2026 · Auxiliar T15 y Administrativo específico T22 cotejados con los dos PDF corregidos. Seis apartados, un único test de 20 preguntas con 80 opciones explicadas, ocho casos y un supuesto. Auxiliar 7/24 y Administrativo 4/36.",
             "31/12/2026 · Word 2019 Auxiliar T16 y Administrativo específico T23 (global 33), reserva #8250217035. Siete incisos coincidentes en los programas JSON. Cuadro de decisiones y ocho preguntas adicionales sobre zoom, plantillas, navegación, secciones, búsqueda, diccionarios, impresión y formatos. Test común de 20 preguntas con 80 alternativas explicadas. Cotejo documental de Microsoft, enlaces nuevos, claves, 80 elecciones individuales y 231 combinaciones con reinicio en DOM simulado. Sin ejecución nativa de Word ni acreditación nueva.",
-            "31/12/2026 · Word 2019 · Auxiliar T16 y Administrativo específico T23 cotejados con ambos programas corregidos, siete apartados, 20 preguntas compartidas, 80 explicaciones y un supuesto. Auxiliar 8/24 y Administrativo 5/36."
+            "31/12/2026 · Word 2019 · Auxiliar T16 y Administrativo específico T23 cotejados con ambos programas corregidos, siete apartados, 20 preguntas compartidas, 80 explicaciones y un supuesto. Auxiliar 8/24 y Administrativo 5/36.",
+            "31/12/2026 · Word 2019 Auxiliar T17. Cinco apartados, 20 preguntas, 80 explicaciones, tres casos y un supuesto. Auxiliar 9/24. Administrativo sigue 5/36 porque su T24 específico corresponde a Excel."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -667,7 +669,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Revisar el tema 17 de Auxiliar y el específico 24 de Administrativo.",
+          "nextAction": "Revisar el tema 18 de Auxiliar (personalización de Word) por separado. Cotejar después Excel C2 T19 y C1 T24 específico, con sus diferencias.",
           "priority": "ALTA"
         },
         {
@@ -12631,6 +12633,23 @@
         "content/jccm-2026/word2019-edicion-auxiliar.html",
         "content/jccm-2026/programas.html"
       ]
+    },
+    {
+      "id": "LOG-20261231-JCCM-T17-COMPOSICION",
+      "at": "2026-12-31",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "summary": "31/12/2026 · Word 2019 Auxiliar T17. Cinco apartados, 20 preguntas, 80 explicaciones, tres casos y un supuesto. Auxiliar 9/24. Administrativo sigue 5/36 porque su T24 específico corresponde a Excel.",
+      "limit": "Cotejo documental de Word 2019. Sin prueba nativa de escritorio.",
+      "evidence": [
+        "data/programa-jccm-auxiliar-c2-2025-2026.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "content/jccm-2026/word2019-composicion-auxiliar.html",
+        "content/jccm-2026/word2019-auxiliar-t17.html",
+        "content/jccm-2026/programas.html"
+      ]
     }
   ],
   "decisions": [
@@ -13091,5 +13110,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-31T09:39:39.000Z"
+  "updatedAtUtc": "2026-12-31T10:09:08.000Z"
 }
