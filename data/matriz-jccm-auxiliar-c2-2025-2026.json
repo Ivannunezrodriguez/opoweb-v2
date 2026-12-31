@@ -7,7 +7,7 @@
   "totales": {
     "epigrafes": 24,
     "conCandidatos": 6,
-    "coberturaAcreditada": 9
+    "coberturaAcreditada": 10
   },
   "temas": [
     {
@@ -3035,16 +3035,137 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Personalización del entorno de trabajo. Opciones de configuración. Los menús de Word 2019 y sus funciones.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "incisosAuditados": [
+        "Personalización del entorno de trabajo",
+        "Opciones de configuración",
+        "Los menús de Word 2019 y sus funciones"
+      ],
+      "normasYArticulosVerificados": [
+        "Microsoft Support · Word 2019 · Cinta de opciones, teclado, barra de acceso rápido, opciones y pestañas. Referencias en cada solución."
+      ],
+      "preguntasVerificadas": [
+        "JCCM-AUX-T18-ENT-001",
+        "JCCM-AUX-T18-ENT-002",
+        "JCCM-AUX-T18-ENT-003",
+        "JCCM-AUX-T18-ENT-004",
+        "JCCM-AUX-T18-ENT-005",
+        "JCCM-AUX-T18-ENT-006",
+        "JCCM-AUX-T18-ENT-007",
+        "JCCM-AUX-T18-ENT-008",
+        "JCCM-AUX-T18-ENT-009",
+        "JCCM-AUX-T18-ENT-010",
+        "JCCM-AUX-T18-ENT-011",
+        "JCCM-AUX-T18-ENT-012",
+        "JCCM-AUX-T18-ENT-013",
+        "JCCM-AUX-T18-ENT-014",
+        "JCCM-AUX-T18-ENT-015",
+        "JCCM-AUX-T18-ENT-016",
+        "JCCM-AUX-T18-ENT-017",
+        "JCCM-AUX-T18-ENT-018",
+        "JCCM-AUX-T18-ENT-019",
+        "JCCM-AUX-T18-ENT-020"
+      ],
+      "pendiente": null,
       "practicasRelacionadas": [
         "content/jccm-2026/office2019-configuracion-auxiliar.html#word-opciones",
         "content/jccm-2026/word2019-entorno-auxiliar.html"
-      ]
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/word2019-entorno-auxiliar.html"
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-31",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf",
+        "incisos": [
+          {
+            "texto": "Personalización del entorno de trabajo",
+            "rutas": [
+              "content/jccm-2026/word2019-entorno-auxiliar.html",
+              "content/jccm-2026/office2019-configuracion-auxiliar.html"
+            ],
+            "seccion": "personalizacion",
+            "preguntas": [
+              "JCCM-AUX-T18-ENT-004",
+              "JCCM-AUX-T18-ENT-005",
+              "JCCM-AUX-T18-ENT-006",
+              "JCCM-AUX-T18-ENT-007",
+              "JCCM-AUX-T18-ENT-008",
+              "JCCM-AUX-T18-ENT-013",
+              "JCCM-AUX-T18-ENT-014",
+              "JCCM-AUX-T18-ENT-015"
+            ]
+          },
+          {
+            "texto": "Opciones de configuración",
+            "rutas": [
+              "content/jccm-2026/word2019-entorno-auxiliar.html",
+              "content/jccm-2026/office2019-configuracion-auxiliar.html"
+            ],
+            "seccion": "opciones",
+            "preguntas": [
+              "JCCM-AUX-T18-ENT-009",
+              "JCCM-AUX-T18-ENT-010",
+              "JCCM-AUX-T18-ENT-011",
+              "JCCM-AUX-T18-ENT-012",
+              "JCCM-AUX-T18-ENT-016",
+              "JCCM-AUX-T18-ENT-017"
+            ]
+          },
+          {
+            "texto": "Los menús de Word 2019 y sus funciones",
+            "rutas": [
+              "content/jccm-2026/word2019-entorno-auxiliar.html",
+              "content/jccm-2026/office2019-configuracion-auxiliar.html"
+            ],
+            "seccion": "menus",
+            "preguntas": [
+              "JCCM-AUX-T18-ENT-001",
+              "JCCM-AUX-T18-ENT-002",
+              "JCCM-AUX-T18-ENT-003",
+              "JCCM-AUX-T18-ENT-018",
+              "JCCM-AUX-T18-ENT-019",
+              "JCCM-AUX-T18-ENT-020"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/word2019-entorno-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T18-ENT-001",
+              "JCCM-AUX-T18-ENT-002",
+              "JCCM-AUX-T18-ENT-003",
+              "JCCM-AUX-T18-ENT-004",
+              "JCCM-AUX-T18-ENT-005",
+              "JCCM-AUX-T18-ENT-006",
+              "JCCM-AUX-T18-ENT-007",
+              "JCCM-AUX-T18-ENT-008",
+              "JCCM-AUX-T18-ENT-009",
+              "JCCM-AUX-T18-ENT-010",
+              "JCCM-AUX-T18-ENT-011",
+              "JCCM-AUX-T18-ENT-012",
+              "JCCM-AUX-T18-ENT-013",
+              "JCCM-AUX-T18-ENT-014",
+              "JCCM-AUX-T18-ENT-015",
+              "JCCM-AUX-T18-ENT-016",
+              "JCCM-AUX-T18-ENT-017",
+              "JCCM-AUX-T18-ENT-018",
+              "JCCM-AUX-T18-ENT-019",
+              "JCCM-AUX-T18-ENT-020"
+            ],
+            "alternativasExplicadas": 80,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/office2019-configuracion-auxiliar.html",
+            "seccion": "word-opciones",
+            "comprobacionesSinPuntuacion": 3
+          }
+        ],
+        "alcance": "Auxiliar C2 T18. Los casos de Excel del recurso compartido se reservan al tema 21."
+      }
     },
     {
       "numero": 19,
