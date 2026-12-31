@@ -345,10 +345,16 @@
       "numeroEnBloque": 22,
       "bloque": "Parte específica",
       "titulo": "Explorador de archivos de Windows 11. Gestión de carpetas y archivos. Operaciones de búsqueda. Este equipo. Gestión de impresoras. Herramientas y utilidades básicas del sistema.",
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "manual": null,
-      "matriz": null,
-      "preguntas": null
+      "estado": "COBERTURA_AUDITADA",
+      "manual": "content/jccm-2026/windows11-explorador-auxiliar.html",
+      "matriz": "data/matriz-jccm-administrativo-c1-2025-2026.json",
+      "preguntas": null,
+      "manuales": [
+        "content/jccm-2026/windows11-explorador-auxiliar.html"
+      ],
+      "preguntasIntegradas": [
+        "content/jccm-2026/windows11-explorador-auxiliar.html#preguntas"
+      ]
     },
     {
       "numero": 33,

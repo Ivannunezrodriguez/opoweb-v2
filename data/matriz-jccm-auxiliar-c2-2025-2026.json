@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "programaId": "jccm-2025-2026-auxiliar-c2",
   "fuentePrograma": "data/programa-jccm-auxiliar-c2-2025-2026.json",
   "criterio": "Los enlaces a manuales históricos son solo candidatos. Sin descomposición literal de incisos y cotejo normativo, no se acredita cobertura ni se reutilizan preguntas como verificadas.",
   "totales": {
     "epigrafes": 24,
     "conCandidatos": 6,
-    "coberturaAcreditada": 6
+    "coberturaAcreditada": 7
   },
   "temas": [
     {
@@ -2525,16 +2525,169 @@
       "bloque": "Ofimática",
       "epigrafeLiteral": "Explorador de archivos de Windows 11. Gestión de carpetas y archivos. Operaciones de búsqueda. Este equipo. Gestión de impresoras. Herramientas y utilidades básicas del sistema.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "coberturaAcreditada": false,
-      "incisosAuditados": [],
-      "normasYArticulosVerificados": [],
-      "preguntasVerificadas": [],
-      "pendiente": "Desglosar incisos literales; cotejar normas vigentes; evaluar material y construir preguntas.",
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "incisosAuditados": [
+        "Explorador de archivos de Windows 11",
+        "Gestión de carpetas y archivos",
+        "Operaciones de búsqueda",
+        "Este equipo",
+        "Gestión de impresoras",
+        "Herramientas y utilidades básicas del sistema"
+      ],
+      "normasYArticulosVerificados": [
+        "Microsoft Support · Windows 11 · Explorador, atajos, indización, impresoras, almacenamiento e Información del sistema. Referencias en cada solución."
+      ],
+      "preguntasVerificadas": [
+        "JCCM-AUX-T15-EXP-001",
+        "JCCM-AUX-T15-EXP-002",
+        "JCCM-AUX-T15-EXP-003",
+        "JCCM-AUX-T15-EXP-004",
+        "JCCM-AUX-T15-EXP-005",
+        "JCCM-AUX-T15-EXP-006",
+        "JCCM-AUX-T15-EXP-007",
+        "JCCM-AUX-T15-EXP-008",
+        "JCCM-AUX-T15-EXP-009",
+        "JCCM-AUX-T15-EXP-010",
+        "JCCM-AUX-T15-EXP-011",
+        "JCCM-AUX-T15-EXP-012",
+        "JCCM-AUX-T15-EXP-013",
+        "JCCM-AUX-T15-EXP-014",
+        "JCCM-AUX-T15-EXP-015",
+        "JCCM-AUX-T15-EXP-016",
+        "JCCM-AUX-T15-EXP-017",
+        "JCCM-AUX-T15-EXP-018",
+        "JCCM-AUX-T15-EXP-019",
+        "JCCM-AUX-T15-EXP-020"
+      ],
+      "pendiente": null,
       "practicasRelacionadas": [
         "content/jccm-2026/windows11-explorador-administrativo.html",
         "content/jccm-2026/windows11-explorador-auxiliar.html"
-      ]
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/windows11-explorador-auxiliar.html"
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-31",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf",
+        "incisos": [
+          {
+            "texto": "Explorador de archivos de Windows 11",
+            "rutas": [
+              "content/jccm-2026/windows11-explorador-auxiliar.html",
+              "content/jccm-2026/windows11-explorador-administrativo.html"
+            ],
+            "seccion": "rutas",
+            "preguntas": [
+              "JCCM-AUX-T15-EXP-008",
+              "JCCM-AUX-T15-EXP-009",
+              "JCCM-AUX-T15-EXP-013",
+              "JCCM-AUX-T15-EXP-014"
+            ]
+          },
+          {
+            "texto": "Gestión de carpetas y archivos",
+            "rutas": [
+              "content/jccm-2026/windows11-explorador-auxiliar.html",
+              "content/jccm-2026/windows11-explorador-administrativo.html"
+            ],
+            "seccion": "archivos",
+            "preguntas": [
+              "JCCM-AUX-T15-EXP-001",
+              "JCCM-AUX-T15-EXP-002",
+              "JCCM-AUX-T15-EXP-003",
+              "JCCM-AUX-T15-EXP-004",
+              "JCCM-AUX-T15-EXP-005",
+              "JCCM-AUX-T15-EXP-006",
+              "JCCM-AUX-T15-EXP-007"
+            ]
+          },
+          {
+            "texto": "Operaciones de búsqueda",
+            "rutas": [
+              "content/jccm-2026/windows11-explorador-auxiliar.html",
+              "content/jccm-2026/windows11-explorador-administrativo.html"
+            ],
+            "seccion": "buscar",
+            "preguntas": [
+              "JCCM-AUX-T15-EXP-010",
+              "JCCM-AUX-T15-EXP-015",
+              "JCCM-AUX-T15-EXP-016"
+            ]
+          },
+          {
+            "texto": "Este equipo",
+            "rutas": [
+              "content/jccm-2026/windows11-explorador-auxiliar.html",
+              "content/jccm-2026/windows11-explorador-administrativo.html"
+            ],
+            "seccion": "buscar",
+            "preguntas": [
+              "JCCM-AUX-T15-EXP-017"
+            ]
+          },
+          {
+            "texto": "Gestión de impresoras",
+            "rutas": [
+              "content/jccm-2026/windows11-explorador-auxiliar.html",
+              "content/jccm-2026/windows11-explorador-administrativo.html"
+            ],
+            "seccion": "utilidades",
+            "preguntas": [
+              "JCCM-AUX-T15-EXP-011",
+              "JCCM-AUX-T15-EXP-018",
+              "JCCM-AUX-T15-EXP-019"
+            ]
+          },
+          {
+            "texto": "Herramientas y utilidades básicas del sistema",
+            "rutas": [
+              "content/jccm-2026/windows11-explorador-auxiliar.html",
+              "content/jccm-2026/windows11-explorador-administrativo.html"
+            ],
+            "seccion": "utilidades",
+            "preguntas": [
+              "JCCM-AUX-T15-EXP-012",
+              "JCCM-AUX-T15-EXP-020"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/windows11-explorador-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T15-EXP-001",
+              "JCCM-AUX-T15-EXP-002",
+              "JCCM-AUX-T15-EXP-003",
+              "JCCM-AUX-T15-EXP-004",
+              "JCCM-AUX-T15-EXP-005",
+              "JCCM-AUX-T15-EXP-006",
+              "JCCM-AUX-T15-EXP-007",
+              "JCCM-AUX-T15-EXP-008",
+              "JCCM-AUX-T15-EXP-009",
+              "JCCM-AUX-T15-EXP-010",
+              "JCCM-AUX-T15-EXP-011",
+              "JCCM-AUX-T15-EXP-012",
+              "JCCM-AUX-T15-EXP-013",
+              "JCCM-AUX-T15-EXP-014",
+              "JCCM-AUX-T15-EXP-015",
+              "JCCM-AUX-T15-EXP-016",
+              "JCCM-AUX-T15-EXP-017",
+              "JCCM-AUX-T15-EXP-018",
+              "JCCM-AUX-T15-EXP-019",
+              "JCCM-AUX-T15-EXP-020"
+            ],
+            "alternativasExplicadas": 80,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/windows11-explorador-administrativo.html",
+            "comprobacionesSinPuntuacion": 8
+          }
+        ],
+        "alcance": "Un epígrafe común a Auxiliar T15 y Administrativo T22 específico. Cotejo documental de Windows 11."
+      }
     },
     {
       "numero": 16,
