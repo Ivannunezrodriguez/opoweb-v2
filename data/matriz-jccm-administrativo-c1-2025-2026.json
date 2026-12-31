@@ -1222,9 +1222,50 @@
       "bloque": "Parte específica",
       "epigrafeLiteral": "Hojas de cálculo. Microsoft Excel 2019: el entorno de trabajo. Libros, hojas y celdas. Introducción y edición de datos. Formatos. Configuración e impresión de la hoja de cálculo. Fórmulas y Funciones. Vínculos. Gráficos. Gestión y análisis de datos en Microsoft Excel 2019.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_COBERTURA",
-      "coberturaAcreditada": false,
-      "preguntasVerificadas": [],
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "preguntasVerificadas": [
+        "JCCM-AUX-T19-EXCEL-001",
+        "JCCM-AUX-T19-EXCEL-002",
+        "JCCM-AUX-T19-EXCEL-003",
+        "JCCM-AUX-T19-EXCEL-004",
+        "JCCM-AUX-T19-EXCEL-005",
+        "JCCM-AUX-T19-EXCEL-006",
+        "JCCM-AUX-T19-EXCEL-007",
+        "JCCM-AUX-T19-EXCEL-008",
+        "JCCM-AUX-T19-EXCEL-009",
+        "JCCM-AUX-T19-EXCEL-010",
+        "JCCM-AUX-T19-EXCEL-011",
+        "JCCM-AUX-T19-EXCEL-012",
+        "JCCM-AUX-T19-EXCEL-013",
+        "JCCM-AUX-T19-EXCEL-014",
+        "JCCM-AUX-T19-EXCEL-015",
+        "JCCM-AUX-T19-EXCEL-016",
+        "JCCM-AUX-T19-EXCEL-017",
+        "JCCM-AUX-T19-EXCEL-018",
+        "JCCM-AUX-T19-EXCEL-019",
+        "JCCM-AUX-T19-EXCEL-020",
+        "JCCM-AUX-T20-EXCEL-001",
+        "JCCM-AUX-T20-EXCEL-002",
+        "JCCM-AUX-T20-EXCEL-003",
+        "JCCM-AUX-T20-EXCEL-004",
+        "JCCM-AUX-T20-EXCEL-005",
+        "JCCM-AUX-T20-EXCEL-006",
+        "JCCM-AUX-T20-EXCEL-007",
+        "JCCM-AUX-T20-EXCEL-008",
+        "JCCM-AUX-T20-EXCEL-009",
+        "JCCM-AUX-T20-EXCEL-010",
+        "JCCM-AUX-T20-EXCEL-011",
+        "JCCM-AUX-T20-EXCEL-012",
+        "JCCM-AUX-T20-EXCEL-013",
+        "JCCM-AUX-T20-EXCEL-014",
+        "JCCM-AUX-T20-EXCEL-015",
+        "JCCM-AUX-T20-EXCEL-016",
+        "JCCM-AUX-T20-EXCEL-017",
+        "JCCM-AUX-T20-EXCEL-018",
+        "JCCM-AUX-T20-EXCEL-019",
+        "JCCM-AUX-T20-EXCEL-020"
+      ],
       "reutilizacion": {
         "programa": "auxiliar-c2",
         "temas": [
@@ -1233,7 +1274,238 @@
         ],
         "tipo": "LITERAL"
       },
-      "pendiente": "Contrastar incisos, material y preguntas. Consultar el cruce de los tres itinerarios."
+      "pendiente": null,
+      "incisosAuditados": [
+        "Hojas de cálculo",
+        "Microsoft Excel 2019: el entorno de trabajo",
+        "Libros, hojas y celdas",
+        "Introducción y edición de datos",
+        "Formatos",
+        "Configuración e impresión de la hoja de cálculo",
+        "Fórmulas y Funciones",
+        "Vínculos",
+        "Gráficos",
+        "Gestión y análisis de datos en Microsoft Excel 2019"
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/excel2019-calculo-auxiliar.html",
+        "content/jccm-2026/excel2019-analisis-auxiliar.html"
+      ],
+      "practicasRelacionadas": [
+        "content/jccm-2026/excel2019-administrativo.html",
+        "content/jccm-2026/excel2019-calculo-auxiliar.html",
+        "content/jccm-2026/excel2019-analisis-auxiliar.html"
+      ],
+      "normasYArticulosVerificados": [
+        "Microsoft Support · Excel 2019 · Referencias documentales junto a cada pregunta."
+      ],
+      "cotejoFocal": {
+        "fecha": "2026-12-31",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-12/C1%20C%20Ejecutivo%20especialidad%20administrativa%20-%20corregido.pdf",
+        "incisos": [
+          {
+            "texto": "Hojas de cálculo",
+            "rutas": [
+              "content/jccm-2026/excel2019-calculo-auxiliar.html",
+              "content/jccm-2026/excel2019-administrativo.html"
+            ],
+            "seccion": "edicion",
+            "preguntas": [
+              "JCCM-AUX-T19-EXCEL-013"
+            ]
+          },
+          {
+            "texto": "Microsoft Excel 2019: el entorno de trabajo",
+            "rutas": [
+              "content/jccm-2026/excel2019-calculo-auxiliar.html",
+              "content/jccm-2026/excel2019-administrativo.html"
+            ],
+            "seccion": "edicion",
+            "preguntas": [
+              "JCCM-AUX-T19-EXCEL-001"
+            ]
+          },
+          {
+            "texto": "Libros, hojas y celdas",
+            "rutas": [
+              "content/jccm-2026/excel2019-calculo-auxiliar.html",
+              "content/jccm-2026/excel2019-administrativo.html"
+            ],
+            "seccion": "edicion",
+            "preguntas": [
+              "JCCM-AUX-T19-EXCEL-012",
+              "JCCM-AUX-T19-EXCEL-014"
+            ]
+          },
+          {
+            "texto": "Introducción y edición de datos",
+            "rutas": [
+              "content/jccm-2026/excel2019-calculo-auxiliar.html",
+              "content/jccm-2026/excel2019-administrativo.html"
+            ],
+            "seccion": "edicion",
+            "preguntas": [
+              "JCCM-AUX-T19-EXCEL-002"
+            ]
+          },
+          {
+            "texto": "Formatos",
+            "rutas": [
+              "content/jccm-2026/excel2019-calculo-auxiliar.html",
+              "content/jccm-2026/excel2019-administrativo.html"
+            ],
+            "seccion": "formatos",
+            "preguntas": [
+              "JCCM-AUX-T19-EXCEL-003",
+              "JCCM-AUX-T19-EXCEL-004",
+              "JCCM-AUX-T19-EXCEL-020"
+            ]
+          },
+          {
+            "texto": "Configuración e impresión de la hoja de cálculo",
+            "rutas": [
+              "content/jccm-2026/excel2019-calculo-auxiliar.html",
+              "content/jccm-2026/excel2019-administrativo.html"
+            ],
+            "seccion": "impresion",
+            "preguntas": [
+              "JCCM-AUX-T19-EXCEL-011",
+              "JCCM-AUX-T19-EXCEL-017"
+            ]
+          },
+          {
+            "texto": "Fórmulas y Funciones",
+            "rutas": [
+              "content/jccm-2026/excel2019-calculo-auxiliar.html",
+              "content/jccm-2026/excel2019-administrativo.html"
+            ],
+            "seccion": "formulas",
+            "preguntas": [
+              "JCCM-AUX-T19-EXCEL-005",
+              "JCCM-AUX-T19-EXCEL-006",
+              "JCCM-AUX-T19-EXCEL-007",
+              "JCCM-AUX-T19-EXCEL-008",
+              "JCCM-AUX-T19-EXCEL-009",
+              "JCCM-AUX-T19-EXCEL-010",
+              "JCCM-AUX-T19-EXCEL-015",
+              "JCCM-AUX-T19-EXCEL-016",
+              "JCCM-AUX-T19-EXCEL-018"
+            ]
+          },
+          {
+            "texto": "Vínculos",
+            "rutas": [
+              "content/jccm-2026/excel2019-calculo-auxiliar.html",
+              "content/jccm-2026/excel2019-administrativo.html"
+            ],
+            "seccion": "impresion",
+            "preguntas": [
+              "JCCM-AUX-T19-EXCEL-019"
+            ]
+          },
+          {
+            "texto": "Gráficos",
+            "rutas": [
+              "content/jccm-2026/excel2019-analisis-auxiliar.html",
+              "content/jccm-2026/excel2019-administrativo.html"
+            ],
+            "seccion": "graficos",
+            "preguntas": [
+              "JCCM-AUX-T20-EXCEL-001",
+              "JCCM-AUX-T20-EXCEL-002",
+              "JCCM-AUX-T20-EXCEL-003",
+              "JCCM-AUX-T20-EXCEL-004",
+              "JCCM-AUX-T20-EXCEL-005",
+              "JCCM-AUX-T20-EXCEL-013",
+              "JCCM-AUX-T20-EXCEL-014",
+              "JCCM-AUX-T20-EXCEL-015"
+            ]
+          },
+          {
+            "texto": "Gestión y análisis de datos en Microsoft Excel 2019",
+            "rutas": [
+              "content/jccm-2026/excel2019-analisis-auxiliar.html",
+              "content/jccm-2026/excel2019-administrativo.html"
+            ],
+            "seccion": "datos",
+            "preguntas": [
+              "JCCM-AUX-T20-EXCEL-006",
+              "JCCM-AUX-T20-EXCEL-007",
+              "JCCM-AUX-T20-EXCEL-008",
+              "JCCM-AUX-T20-EXCEL-009",
+              "JCCM-AUX-T20-EXCEL-010",
+              "JCCM-AUX-T20-EXCEL-011",
+              "JCCM-AUX-T20-EXCEL-012",
+              "JCCM-AUX-T20-EXCEL-016",
+              "JCCM-AUX-T20-EXCEL-017",
+              "JCCM-AUX-T20-EXCEL-018",
+              "JCCM-AUX-T20-EXCEL-019",
+              "JCCM-AUX-T20-EXCEL-020"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/excel2019-calculo-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T19-EXCEL-001",
+              "JCCM-AUX-T19-EXCEL-002",
+              "JCCM-AUX-T19-EXCEL-003",
+              "JCCM-AUX-T19-EXCEL-004",
+              "JCCM-AUX-T19-EXCEL-005",
+              "JCCM-AUX-T19-EXCEL-006",
+              "JCCM-AUX-T19-EXCEL-007",
+              "JCCM-AUX-T19-EXCEL-008",
+              "JCCM-AUX-T19-EXCEL-009",
+              "JCCM-AUX-T19-EXCEL-010",
+              "JCCM-AUX-T19-EXCEL-011",
+              "JCCM-AUX-T19-EXCEL-012",
+              "JCCM-AUX-T19-EXCEL-013",
+              "JCCM-AUX-T19-EXCEL-014",
+              "JCCM-AUX-T19-EXCEL-015",
+              "JCCM-AUX-T19-EXCEL-016",
+              "JCCM-AUX-T19-EXCEL-017",
+              "JCCM-AUX-T19-EXCEL-018",
+              "JCCM-AUX-T19-EXCEL-019",
+              "JCCM-AUX-T19-EXCEL-020"
+            ],
+            "alternativasExplicadas": 80,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/excel2019-analisis-auxiliar.html",
+            "preguntas": [
+              "JCCM-AUX-T20-EXCEL-001",
+              "JCCM-AUX-T20-EXCEL-002",
+              "JCCM-AUX-T20-EXCEL-003",
+              "JCCM-AUX-T20-EXCEL-004",
+              "JCCM-AUX-T20-EXCEL-005",
+              "JCCM-AUX-T20-EXCEL-006",
+              "JCCM-AUX-T20-EXCEL-007",
+              "JCCM-AUX-T20-EXCEL-008",
+              "JCCM-AUX-T20-EXCEL-009",
+              "JCCM-AUX-T20-EXCEL-010",
+              "JCCM-AUX-T20-EXCEL-011",
+              "JCCM-AUX-T20-EXCEL-012",
+              "JCCM-AUX-T20-EXCEL-013",
+              "JCCM-AUX-T20-EXCEL-014",
+              "JCCM-AUX-T20-EXCEL-015",
+              "JCCM-AUX-T20-EXCEL-016",
+              "JCCM-AUX-T20-EXCEL-017",
+              "JCCM-AUX-T20-EXCEL-018",
+              "JCCM-AUX-T20-EXCEL-019",
+              "JCCM-AUX-T20-EXCEL-020"
+            ],
+            "alternativasExplicadas": 80,
+            "supuesto": "caso"
+          },
+          {
+            "ruta": "content/jccm-2026/excel2019-administrativo.html",
+            "comprobacionesSinPuntuacion": 6
+          }
+        ],
+        "alcance": "El específico 24 de Administrativo reúne los temas 19 y 20 de Auxiliar. Preguntas compartidas."
+      }
     },
     {
       "numero": 35,
@@ -1276,6 +1548,6 @@
   "totales": {
     "epigrafes": 36,
     "conCandidatos": 0,
-    "coberturaAcreditada": 5
+    "coberturaAcreditada": 6
   }
 }

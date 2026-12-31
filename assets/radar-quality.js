@@ -120,7 +120,7 @@ export function normalizeOpportunity(o,asOf){
  const reviewedDeadline=reviewedPhase||reviewedMunicipalityConflict?null:iso;
  // Una OEP anuncia plazas futuras: no abre solicitudes. Ni una fecha importada,
  // ni un estado heredado del feed pueden convertirla en plazo abierto.
- const offersMention=/\bOEP\b|oferta\s+de\s+empleo\s+p[uú]blico/i.test(title);
+ const offersMention=/\bOEP\b|ofertas?\s+(?:de\s+)?empleo\s+p[uú]blico/i.test(title);
  const explicitCall=/\bconvocatori[ao]s?\s+(?:para\s+proveer|de\s+plazas|de\s+proceso|del\s+proceso)|\bse\s+convoca(?:n)?\b|\bconvocatoria\s+de\s+acceso\b/i.test(title);
  const isOffer=!reviewedPhase&&(o.tipoPublicacion==='OFERTA_EMPLEO_PUBLICO_NO_CONVOCATORIA' || (offersMention&&!explicitCall));
  // Valdemoro reports completed/archived recruitment in the official detail
