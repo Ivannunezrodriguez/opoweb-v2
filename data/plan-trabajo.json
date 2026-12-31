@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "policy": {
     "purpose": "Registro MAESTRO único, editable solo en repositorio privado opoweb-dev. opoweb-v2/data/plan-trabajo.json es copia filtrada y derivada para plan.html, nunca se edita directamente.",
     "states": [
@@ -512,7 +512,8 @@
             "content/jccm-2026/estatuto-organizacion-comun.html",
             "content/jccm-2026/region-auxiliar-t11.html",
             "content/jccm-2026/informatica-basica-administrativo.html",
-            "content/jccm-2026/windows11-escritorio-administrativo.html"
+            "content/jccm-2026/windows11-escritorio-administrativo.html",
+            "content/jccm-2026/windows11-explorador-administrativo.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -648,7 +649,9 @@
             "Auxiliar C2 T11. Cotejadas historia, geografía, cultura y economía, con 16 preguntas, 64 explicaciones, cuatro ejercicios previos y un supuesto. Etiquetas de fuentes corregidas y cálculo de respuestas netas. Tres temas acreditados de 24.",
             "Igualdad, Auxiliar T12 y tema común 8 de Administrativo e Informática. Dos apartados cotejados con el programa y tres leyes. Un solo test compartido de 20 preguntas y 80 opciones explicadas, seis casos y un supuesto. Auxiliar 4/24, Administrativo 1/36 e Informática 1/37.",
             "Informática básica. Cotejados los siete apartados de Auxiliar T13 y los cuatro del tema específico 20 de Administrativo. Ocho casos de oficina, un test común con 20 preguntas y 80 explicaciones y un supuesto. Auxiliar 5/24 y Administrativo 2/36. El visor usa el recuento de cada práctica auditada.",
-            "Windows 11. Cotejados los cinco apartados de Auxiliar T14 y tema específico 21 de Administrativo. Siete casos de oficina, un test común con 20 preguntas y 80 explicaciones y un supuesto. Auxiliar 6/24 y Administrativo 3/36."
+            "Windows 11. Cotejados los cinco apartados de Auxiliar T14 y tema específico 21 de Administrativo. Siete casos de oficina, un test común con 20 preguntas y 80 explicaciones y un supuesto. Auxiliar 6/24 y Administrativo 3/36.",
+            "31/12/2026 · Auxiliar T15 y Administrativo específico T22 (global 32), reserva #8245295931. Seis incisos literales coincidentes en los dos programas JSON. Documentación de Microsoft y cuadro de decisiones sobre navegación, búsqueda, Este equipo, impresoras y herramientas. Ocho casos comunes y supuesto conservados. Test ampliado a 20 preguntas con 80 alternativas explicadas. Claves, enlaces internos, 80 elecciones individuales y 231 combinaciones con reinicio en DOM simulado. Sin ejecución nativa de Windows ni acreditación nueva.",
+            "31/12/2026 · Auxiliar T15 y Administrativo específico T22 cotejados con los dos PDF corregidos. Seis apartados, un único test de 20 preguntas con 80 opciones explicadas, ocho casos y un supuesto. Auxiliar 7/24 y Administrativo 4/36."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -661,7 +664,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Revisar el tema 15 de Auxiliar C2 sobre Explorador de archivos e impresoras y comprobar el cruce con el tema 22 específico de Administrativo.",
+          "nextAction": "Revisar el tema 16 de Auxiliar y el específico 23 de Administrativo (Word 2019).",
           "priority": "ALTA"
         },
         {
@@ -12571,6 +12574,25 @@
         "content/jccm-2026/windows11-entorno-auxiliar.html",
         "content/jccm-2026/programas.html"
       ]
+    },
+    {
+      "id": "LOG-20261231-JCCM-T15-EXPLORADOR-COTEJO",
+      "at": "2026-12-31",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "summary": "31/12/2026 · Auxiliar T15 y Administrativo específico T22 cotejados con los dos PDF corregidos. Seis apartados, un único test de 20 preguntas con 80 opciones explicadas, ocho casos y un supuesto. Auxiliar 7/24 y Administrativo 4/36.",
+      "limit": "Una práctica común, cotejada con Microsoft. Sin prueba nativa de Windows 11.",
+      "evidence": [
+        "content/jccm-2026/windows11-explorador-administrativo.html",
+        "data/programa-jccm-auxiliar-c2-2025-2026.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "data/programa-jccm-administrativo-c1-2025-2026.json",
+        "data/matriz-jccm-administrativo-c1-2025-2026.json",
+        "content/jccm-2026/windows11-explorador-auxiliar.html",
+        "content/jccm-2026/programas.html"
+      ]
     }
   ],
   "decisions": [
@@ -13031,5 +13053,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-30T17:50:04.000Z"
+  "updatedAtUtc": "2026-12-31T08:53:11.000Z"
 }
