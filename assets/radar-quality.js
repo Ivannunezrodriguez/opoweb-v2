@@ -92,6 +92,7 @@ export function normalizeOpportunity(o,asOf){
  // Exact reviewed phase documents, not new applications. Keep the notice and
  // suppress registration dates: a publication/exposure period is not a deadline.
  const reviewedPhases=[
+  ['DIRECT','bff86b9b55f4d0128113','https://sede.escalona.es/eAdmin/Tablon.do?action=verAnuncio&id=43CE56B021599246',/^2 PLAZAS LIBRES POLICIA LOCAL - CONVOCATORIA/i,'Tablón de Escalona, anuncio 571997 de 30/12/2026: contenido «ANUNCIO RESOLUCIÓN NOMBRAMIENTO»; período de exposición, no inscripción.'],
   ['DIRECT','e9d1edc9ba962ccdeaf2','https://sede.comunidad.madrid/oferta-empleo/bupa-personal-auxiliar-servicios-b-i',/^Bolsa única permanentemente abierta Personal Auxiliar de Servicios Bloque I \(2021\)$/i,'E4717: primer bloque derivado de Orden 557/2021, exige 8 puntos en el primer ejercicio; acreditación cerrada el 12/08/2026, no nueva inscripción.'],
   ['DIRECT','3ac260822a8221b12017','https://www.diputoledo.es/global/50/1155/7171/opcion',/constituci[oó]n bolsa/i,'Decreto 37970 de constitución de bolsa tras proceso selectivo; no nueva inscripción.'],
   ['DIRECT','d2f9499a95810e1aa285','https://www.toledo.es/wp-content/uploads/2026/10/bolsa-informador-auxiliar-turistico.pdf',/Resoluci[oó]n n[ºo.]?\s*9762/i,'Relación de posición en bolsa ya constituida, firmada 12/11/2026; no nueva inscripción.'],

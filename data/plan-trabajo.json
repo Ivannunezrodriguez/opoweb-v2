@@ -513,7 +513,8 @@
             "content/jccm-2026/region-auxiliar-t11.html",
             "content/jccm-2026/informatica-basica-administrativo.html",
             "content/jccm-2026/windows11-escritorio-administrativo.html",
-            "content/jccm-2026/windows11-explorador-administrativo.html"
+            "content/jccm-2026/windows11-explorador-administrativo.html",
+            "content/jccm-2026/word2019-administrativo.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -651,7 +652,9 @@
             "Informática básica. Cotejados los siete apartados de Auxiliar T13 y los cuatro del tema específico 20 de Administrativo. Ocho casos de oficina, un test común con 20 preguntas y 80 explicaciones y un supuesto. Auxiliar 5/24 y Administrativo 2/36. El visor usa el recuento de cada práctica auditada.",
             "Windows 11. Cotejados los cinco apartados de Auxiliar T14 y tema específico 21 de Administrativo. Siete casos de oficina, un test común con 20 preguntas y 80 explicaciones y un supuesto. Auxiliar 6/24 y Administrativo 3/36.",
             "31/12/2026 · Auxiliar T15 y Administrativo específico T22 (global 32), reserva #8245295931. Seis incisos literales coincidentes en los dos programas JSON. Documentación de Microsoft y cuadro de decisiones sobre navegación, búsqueda, Este equipo, impresoras y herramientas. Ocho casos comunes y supuesto conservados. Test ampliado a 20 preguntas con 80 alternativas explicadas. Claves, enlaces internos, 80 elecciones individuales y 231 combinaciones con reinicio en DOM simulado. Sin ejecución nativa de Windows ni acreditación nueva.",
-            "31/12/2026 · Auxiliar T15 y Administrativo específico T22 cotejados con los dos PDF corregidos. Seis apartados, un único test de 20 preguntas con 80 opciones explicadas, ocho casos y un supuesto. Auxiliar 7/24 y Administrativo 4/36."
+            "31/12/2026 · Auxiliar T15 y Administrativo específico T22 cotejados con los dos PDF corregidos. Seis apartados, un único test de 20 preguntas con 80 opciones explicadas, ocho casos y un supuesto. Auxiliar 7/24 y Administrativo 4/36.",
+            "31/12/2026 · Word 2019 Auxiliar T16 y Administrativo específico T23 (global 33), reserva #8250217035. Siete incisos coincidentes en los programas JSON. Cuadro de decisiones y ocho preguntas adicionales sobre zoom, plantillas, navegación, secciones, búsqueda, diccionarios, impresión y formatos. Test común de 20 preguntas con 80 alternativas explicadas. Cotejo documental de Microsoft, enlaces nuevos, claves, 80 elecciones individuales y 231 combinaciones con reinicio en DOM simulado. Sin ejecución nativa de Word ni acreditación nueva.",
+            "31/12/2026 · Word 2019 · Auxiliar T16 y Administrativo específico T23 cotejados con ambos programas corregidos, siete apartados, 20 preguntas compartidas, 80 explicaciones y un supuesto. Auxiliar 8/24 y Administrativo 5/36."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -664,7 +667,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Revisar el tema 16 de Auxiliar y el específico 23 de Administrativo (Word 2019).",
+          "nextAction": "Revisar el tema 17 de Auxiliar y el específico 24 de Administrativo.",
           "priority": "ALTA"
         },
         {
@@ -1618,7 +1621,8 @@
             "15/12: Yuncler web 500 y /info.0 sin contenido en consulta directa; tablón oficial /board 200 y fue analizado localmente. Ruta principal y caché ajustadas al tablón con mismo ID/cupo; no hay 0 ofertas inferidas de 0 candidatos, ni avisos de primera lectura. Urda /board respondió localmente; sin cambio. Falta siguiente ciclo habitual.",
             "29/12/2026 · Regresión UCLM y reintento acotado del RSS BOCM ante fallos de transporte verificados en pruebas locales.",
             "2026-12-30 · Lectura del último ciclo de cinco ediciones de Madrid y cuatro de Castilla-La Mancha. Cuatro fichas con error 404 conservan revisión sin descarte ni aviso automático.",
-            "Ciclo 157. Filtrados por fuente y URL 16 avisos ajenos al empleo. La prueba sobre 1868 registros conserva 1852 y las dos novedades de Alcorcón y Pinto."
+            "Ciclo 157. Filtrados por fuente y URL 16 avisos ajenos al empleo. La prueba sobre 1868 registros conserva 1852 y las dos novedades de Alcorcón y Pinto.",
+            "31/12/2026 · #158 · 16 exclusiones anteriores confirmadas. Ensayo de exportación 1854 → 1853 al retirar solo el evento de Navalcán. Escalona pasa a seguimiento. Alcorcón y Pinto conservados. Griñón usa el tablón y separa dos exámenes por URL y título."
           ],
           "remainingSubsteps": [
             "Clasificar 40 ERROR por timeout, DNS/SSL, HTTP, bloqueo, URL y parseo; separar caída temporal de fallo persistente.",
@@ -1627,7 +1631,7 @@
             "Clasificar 123 PARTIAL por causa; mejorar extracción HTML/PDF, enlaces y texto cuando exista fuente oficial; no inventar datos.",
             "Validar muestra de expedientes y ofertas nuevas, sin confundir cobertura semanal con permanente; objetivo editorial: reducir errores y parciales con evidencia, no declarar cobertura total."
           ],
-          "nextAction": "Verificar en el siguiente ciclo natural la no reaparición de los 16 avisos y la evolución de las 203 incidencias de fuentes."
+          "nextAction": "Comprobar el tablón de Griñón y las incidencias por fuente en el siguiente ciclo natural."
         },
         {
           "id": "RAD-13",
@@ -12593,6 +12597,40 @@
         "content/jccm-2026/windows11-explorador-auxiliar.html",
         "content/jccm-2026/programas.html"
       ]
+    },
+    {
+      "id": "LOG-20261231-RAD-12-LOTE158-WORD",
+      "at": "2026-12-31",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "RAD-12"
+      ],
+      "summary": "#158 · 16 exclusiones anteriores confirmadas. Ensayo de exportación 1854 → 1853 al retirar solo el evento de Navalcán. Escalona pasa a seguimiento. Alcorcón y Pinto conservados. Griñón usa el tablón y separa dos exámenes por URL y título.",
+      "limit": "49 lecturas completas, 148 parciales y 13 errores sobre 210 registros, 207 incidencias. Griñón pendiente de comprobación en producción. Sin envíos.",
+      "evidence": [
+        "assets/radar-quality.js",
+        "assets/radar.js",
+        "radar.html"
+      ]
+    },
+    {
+      "id": "LOG-20261231-JCCM-2026-01-LOTE158-WORD",
+      "at": "2026-12-31",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "summary": "Word 2019 · Auxiliar T16 y Administrativo específico T23 cotejados con ambos programas corregidos, siete apartados, 20 preguntas compartidas, 80 explicaciones y un supuesto. Auxiliar 8/24 y Administrativo 5/36.",
+      "limit": "Cotejo documental de Word 2019, sin prueba nativa de escritorio.",
+      "evidence": [
+        "content/jccm-2026/word2019-administrativo.html",
+        "data/programa-jccm-auxiliar-c2-2025-2026.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "data/programa-jccm-administrativo-c1-2025-2026.json",
+        "data/matriz-jccm-administrativo-c1-2025-2026.json",
+        "content/jccm-2026/word2019-edicion-auxiliar.html",
+        "content/jccm-2026/programas.html"
+      ]
     }
   ],
   "decisions": [
@@ -13053,5 +13091,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-31T08:53:11.000Z"
+  "updatedAtUtc": "2026-12-31T09:39:39.000Z"
 }
