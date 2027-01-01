@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "policy": {
     "purpose": "Registro MAESTRO único, editable solo en repositorio privado opoweb-dev. opoweb-v2/data/plan-trabajo.json es copia filtrada y derivada para plan.html, nunca se edita directamente.",
     "states": [
@@ -670,7 +670,11 @@
             "31/12/2026 · Internet, Edge y Chrome. Auxiliar T22 y Administrativo específico T25, cinco incisos idénticos en el DOCM 235. Banco compartido de 20 preguntas (12 revisadas y 8 nuevas), 80 opciones explicadas, siete casos y un supuesto. Auxiliar 14/24 y Administrativo 7/36.",
             "31/12/2026 · Auxiliar T23 y T24 y Administrativo específico T26. Correo, Outlook 2019, OneDrive y Teams. 11 apartados, 40 preguntas compartidas (24 revisadas y 16 nuevas), 160 opciones explicadas, dos supuestos y siete casos comunes. Auxiliar 16/24, Ofimática 12/12 y Administrativo 8/36.",
             "31/12/2026 · Constitución compartida de Auxiliar T1 y C1 común T2. Índice de 169 artículos, plazos y mayorías. Se reutilizan 108 preguntas de test, 24 de repaso, nueve supuestos y ocho casos. Auxiliar 17/24, Administrativo 9/36 e Informática 2/37.",
-            "31/12/2026 · T4 común C1 Administrativo e Informática, reserva #8256845258. Cuatro apartados idénticos en los dos programas. Distinguido el alcance más amplio de Auxiliar T2. Se conservan seis casos y se añaden ficha, test de 12 preguntas con 48 explicaciones y supuesto de alzada con rúbrica. Ley 39/2015 consolidada BOE, arts. 35, 36, 39, 47, 51, 52, 71, 80, 95, 115, 117 y 121. Anclas, claves, 48 elecciones y 91 combinaciones con reinicio en DOM simulado. Sin incrementar acreditaciones."
+            "31/12/2026 · T4 común C1 Administrativo e Informática, reserva #8256845258. Cuatro apartados idénticos en los dos programas. Distinguido el alcance más amplio de Auxiliar T2. Se conservan seis casos y se añaden ficha, test de 12 preguntas con 48 explicaciones y supuesto de alzada con rúbrica. Ley 39/2015 consolidada BOE, arts. 35, 36, 39, 47, 51, 52, 71, 80, 95, 115, 117 y 121. Anclas, claves, 48 elecciones y 91 combinaciones con reinicio en DOM simulado. Sin incrementar acreditaciones.",
+            "01/01/2027 · Auxiliar T9, reserva #8273971430. Ley 11/2026, DOCM 248 de 29/12/2026, pp. 44578–44579, arts. 11 y 12 vigentes desde 01/01/2027. Ocho casos de presupuesto estimativo y créditos ampliables con 32 razones y ficha de cálculo. La práctica de presupuesto pasa de 38 a 46 comprobaciones sin nota. Validador focal T9, 24 claves y 96 opciones del test, cuatro cálculos y tres contrapruebas. Sin cambios en simulacros ni en el estado acreditado.",
+            "01/01/2027 · Auxiliar T9, reserva #8278015451. Ley 11/2026, DOCM 248, pp. 44579–44581. Ocho casos de los arts. 13–17 con 32 razones y cuadro de repaso. Presupuesto pasa de 46 a 54 comprobaciones sin nota. Cuatro referencias del art. 11 ajustadas a la página de resolución. Validador focal T9, 24 claves y 96 opciones puntuables preservadas, contrapruebas de clave, página y quinta opción. Sin cierre ni publicación acreditada.",
+            "01/01/2027 · Auxiliar T9, reserva #8283156585. Ley 11/2026, DOCM 248, pp. 44580–44581. Seis casos y 24 razones de generación de crédito (15.1.a.1.º, 3.º y 4.º, 15.2 y 16.1). Presupuesto pasa de 54 a 60 comprobaciones sin nota. Validador focal T9, dos cálculos y cinco contrapruebas. Las 24 preguntas puntuables se conservan. QA local de Dot #8278503317 limitada al lote anterior 09432158. Pendiente comprobar Pages.",
+            "01/01/2027 · Auxiliar T9, reserva #8283223801. Ley 11/2026, DOCM 248, pp. 44581–44582. Ocho casos y 32 razones de los arts. 18–20 sobre competencias, adaptaciones y anticipos. Presupuesto pasa de 60 a 68 comprobaciones sin nota. Validador focal T9, cálculo del límite y cinco contrapruebas. Sin cambios en las 24 preguntas puntuables. Pendiente verificar publicación."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -683,7 +687,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Verificar T4 común C1 en Pages, teclado y móvil. Completar el cotejo por apartados distinguiendo el alcance de Auxiliar T2, sin repetir sus prácticas ni asumir equivalencia íntegra.",
+          "nextAction": "Verificar #ampliaciones-2027, #operaciones-2027, #generacion-2027 y #competencias-2027 en Pages, teclado y móvil tras publicación ordinaria. Cotejar el art. 21 de la Ley 11/2026 en T9 sin trasladar automáticamente los umbrales de 2026. Verificar T4 común C1 en Pages, teclado y móvil. Completar el cotejo por apartados distinguiendo el alcance de Auxiliar T2, sin repetir sus prácticas ni asumir equivalencia íntegra.",
           "priority": "ALTA"
         },
         {
@@ -13250,5 +13254,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2026-12-31T14:36:23.000Z"
+  "updatedAtUtc": "2027-01-01T14:32:09.000Z"
 }
