@@ -85980,21 +85980,21 @@
     {
       "source": "DIRECT",
       "ok": true,
-      "checkedAt": "2027-01-01T13:44:17.589Z",
+      "checkedAt": "2027-01-01T21:46:32.018Z",
       "scope": "Sedes configuradas y directorio provincial; cobertura desigual y posibles bloqueos",
       "coverage": null
     },
     {
       "source": "BOE",
       "ok": true,
-      "checkedAt": "2027-01-01T13:44:17.589Z",
+      "checkedAt": "2027-01-01T21:46:32.018Z",
       "scope": "Sumarios de los últimos siete días",
       "coverage": null
     },
     {
       "source": "BOCM",
       "ok": true,
-      "checkedAt": "2027-01-01T13:44:17.589Z",
+      "checkedAt": "2027-01-01T21:46:32.018Z",
       "scope": "Sumarios XML de los últimos siete días localizados desde RSS oficial (algunos días pueden faltar)",
       "coverage": {
         "windowDays": 7,
@@ -86017,14 +86017,14 @@
     {
       "source": "BOP Toledo",
       "ok": true,
-      "checkedAt": "2027-01-01T13:44:17.589Z",
+      "checkedAt": "2027-01-01T21:46:32.018Z",
       "scope": "Sumarios de los últimos siete días",
       "coverage": null
     },
     {
       "source": "DOCM",
       "ok": true,
-      "checkedAt": "2027-01-01T13:44:17.589Z",
+      "checkedAt": "2027-01-01T21:46:32.018Z",
       "scope": "Sumarios de los últimos siete días por fecha oficial (sin número en días no publicados)",
       "coverage": {
         "windowDays": 7,
@@ -86056,7 +86056,7 @@
     {
       "source": "PAG",
       "ok": true,
-      "checkedAt": "2027-01-01T13:44:17.589Z",
+      "checkedAt": "2027-01-01T21:46:32.018Z",
       "scope": "Exportación de convocatorias con plazo indicado en la fuente",
       "coverage": null
     }
@@ -86113,6 +86113,20 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "Diputación de Toledo",
+      "id": "3a69691b4200f33b",
+      "url": "https://www.diputoledo.es/global/50/304/6699/destacados-rrhh",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 30,
+      "unvisitedListingLinks": 1,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "Móstoles",
       "id": "a86f35f2cb770538",
       "url": "https://mostoles.convoca.online/",
@@ -86128,20 +86142,6 @@
       ],
       "fallbackAttempted": true,
       "fallbackRead": true,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "Diputación de Toledo",
-      "id": "3a69691b4200f33b",
-      "url": "https://www.diputoledo.es/global/50/304/6699/destacados-rrhh",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 30,
-      "unvisitedListingLinks": 1,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
       "baseline": false,
       "browserRenderedPages": 0
     },
@@ -86226,25 +86226,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "Leganés",
-      "id": "48c29ca74373f308",
-      "url": "https://www.leganes.org/bolsas-vigentes",
-      "status": "PARTIAL",
-      "pagesRead": 4,
-      "candidateLinks": 73,
-      "unvisitedListingLinks": 6,
-      "errors": [
-        {
-          "url": "https://sede.leganes.org/sta/CarpetaPublic/Public?APP_CODE=STA&PAGE_CODE=PTS2_HOME",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "Parla",
       "id": "a0db7ffbac721751",
       "url": "https://sede.ayuntamientoparla.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&DETALLE=6269000116277475407756&PAGE_CODE=CATALOGO",
@@ -86278,6 +86259,25 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "Leganés",
+      "id": "48c29ca74373f308",
+      "url": "https://www.leganes.org/bolsas-vigentes",
+      "status": "PARTIAL",
+      "pagesRead": 4,
+      "candidateLinks": 73,
+      "unvisitedListingLinks": 6,
+      "errors": [
+        {
+          "url": "https://sede.leganes.org/sta/CarpetaPublic/Public?APP_CODE=STA&PAGE_CODE=PTS2_HOME",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "SESCAM extraordinarias",
       "id": "63110f68fb2bb436",
       "url": "https://sanidad.castillalamancha.es/profesionales/atencion-al-profesional/bolsas-constituidas",
@@ -86288,6 +86288,25 @@
       "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "Getafe · bolsas de empleo",
+      "id": "98bbed75221ab9ccc52ec820",
+      "url": "https://sede.getafe.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO_BOLSA",
+      "status": "PARTIAL",
+      "pagesRead": 4,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 1,
+      "errors": [
+        {
+          "url": "https://sede.getafe.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO_BOLSA",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": true,
+      "fallbackRead": true,
       "baseline": false,
       "browserRenderedPages": 0
     },
@@ -86315,61 +86334,16 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "JCCM bolsas",
-      "id": "e279ead3259e2dc6",
-      "url": "https://empleopublico.castillalamancha.es/bolsas/buscador-bolsas-trabajo",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 28,
-      "unvisitedListingLinks": 2,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "Navalcarnero",
-      "id": "7796db379399c6a2",
-      "url": "https://navalcarnero.es/navalcarnero/tablondeanuncios/",
-      "status": "PARTIAL",
-      "pagesRead": 4,
-      "candidateLinks": 18,
-      "unvisitedListingLinks": 2,
-      "errors": [
-        {
-          "url": "https://navalcarnero.es/navalcarnero/tablondeanuncios/feed//",
-          "error": "NON_HTML"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "Madrid bolsas abiertas",
-      "id": "4c93b5cc18a16956",
-      "url": "https://www.comunidad.madrid/empleo/bolsas-empleo-temporal-administracion-servicios",
+      "source": "SERMAS",
+      "id": "1b687b37f558575f",
+      "url": "https://sede.comunidad.madrid/oferta-empleo/auxiliar-administrativo-0?page=0",
       "status": "PARTIAL",
       "pagesRead": 1,
       "candidateLinks": 2,
-      "unvisitedListingLinks": 1,
+      "unvisitedListingLinks": 0,
       "errors": [
         {
-          "url": "https://www.comunidad.madrid/empleo",
-          "error": "HTTP Error 404: Not Found"
-        },
-        {
-          "url": "https://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid",
-          "error": "HTTP Error 404: Not Found"
-        },
-        {
-          "url": "https://www.comunidad.madrid/etiquetas/bolsas-trabajo",
-          "error": "HTTP Error 404: Not Found"
-        },
-        {
-          "url": "https://www.comunidad.madrid/etiquetas/empleo-publico",
+          "url": "https://sede.comunidad.madrid/oferta-empleo",
           "error": "HTTP Error 404: Not Found"
         }
       ],
@@ -86379,12 +86353,12 @@
       "browserRenderedPages": 1
     },
     {
-      "source": "SERMAS",
-      "id": "1b687b37f558575f",
-      "url": "https://sede.comunidad.madrid/oferta-empleo/auxiliar-administrativo-0?page=0",
+      "source": "Madrid bolsas",
+      "id": "e89d3df4d3544dc4",
+      "url": "https://sede.comunidad.madrid/bolsa-empleo",
       "status": "PARTIAL",
       "pagesRead": 1,
-      "candidateLinks": 2,
+      "candidateLinks": 10,
       "unvisitedListingLinks": 0,
       "errors": [
         {
@@ -86412,6 +86386,37 @@
         },
         {
           "url": "https://www.comunidad.madrid/servicios/empleo/bolsas-trabajo-personal-laboral-centros-docentes",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 1
+    },
+    {
+      "source": "Madrid bolsas abiertas",
+      "id": "4c93b5cc18a16956",
+      "url": "https://www.comunidad.madrid/empleo/bolsas-empleo-temporal-administracion-servicios",
+      "status": "PARTIAL",
+      "pagesRead": 1,
+      "candidateLinks": 2,
+      "unvisitedListingLinks": 1,
+      "errors": [
+        {
+          "url": "https://www.comunidad.madrid/empleo",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.comunidad.madrid/etiquetas/bolsas-trabajo",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.comunidad.madrid/etiquetas/empleo-publico",
           "error": "HTTP Error 404: Not Found"
         }
       ],
@@ -86452,40 +86457,35 @@
       "browserRenderedPages": 1
     },
     {
-      "source": "Madrid bolsas",
-      "id": "e89d3df4d3544dc4",
-      "url": "https://sede.comunidad.madrid/bolsa-empleo",
+      "source": "Navalcarnero",
+      "id": "7796db379399c6a2",
+      "url": "https://navalcarnero.es/navalcarnero/tablondeanuncios/",
       "status": "PARTIAL",
-      "pagesRead": 1,
-      "candidateLinks": 9,
-      "unvisitedListingLinks": 0,
+      "pagesRead": 4,
+      "candidateLinks": 18,
+      "unvisitedListingLinks": 2,
       "errors": [
         {
-          "url": "https://sede.comunidad.madrid/oferta-empleo",
-          "error": "HTTP Error 404: Not Found"
+          "url": "https://navalcarnero.es/navalcarnero/tablondeanuncios/feed//",
+          "error": "NON_HTML"
         }
       ],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
-      "browserRenderedPages": 1
+      "browserRenderedPages": 0
     },
     {
-      "source": "Getafe · bolsas de empleo",
-      "id": "98bbed75221ab9ccc52ec820",
-      "url": "https://sede.getafe.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO_BOLSA",
+      "source": "JCCM bolsas",
+      "id": "e279ead3259e2dc6",
+      "url": "https://empleopublico.castillalamancha.es/bolsas/buscador-bolsas-trabajo",
       "status": "PARTIAL",
-      "pagesRead": 4,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 1,
-      "errors": [
-        {
-          "url": "https://sede.getafe.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO_BOLSA",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": true,
-      "fallbackRead": true,
+      "pagesRead": 5,
+      "candidateLinks": 28,
+      "unvisitedListingLinks": 2,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
       "baseline": false,
       "browserRenderedPages": 0
     },
@@ -86518,20 +86518,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "UCLM tablón",
-      "id": "cb7f0ae6635ee861",
-      "url": "https://www.sede.uclm.es/eAdmin/Tablon.do?action=verAnuncios",
-      "status": "READABLE",
-      "pagesRead": 3,
-      "candidateLinks": 68,
-      "unvisitedListingLinks": 0,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "UCLM bolsas",
       "id": "283e9b483d86183e",
       "url": "https://convocatorias.rrhh.uclm.es/bolsas_trabajo.aspx",
@@ -86546,33 +86532,14 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "URJC empleo",
-      "id": "5dd2fb375be58f24",
-      "url": "https://www.urjc.es/empleo-publico",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 747,
-      "unvisitedListingLinks": 3,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "Ciempozuelos",
-      "id": "fe6eaee1d362165a",
-      "url": "https://ayto-ciempozuelos.org/index.php/convocatorias-de-empleo-publico/",
-      "status": "PARTIAL",
+      "source": "UCLM tablón",
+      "id": "cb7f0ae6635ee861",
+      "url": "https://www.sede.uclm.es/eAdmin/Tablon.do?action=verAnuncios",
+      "status": "READABLE",
       "pagesRead": 3,
-      "candidateLinks": 11,
+      "candidateLinks": 68,
       "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://ciempozuelos.sedelectronica.es",
-          "error": "<urlopen error timed out>"
-        }
-      ],
+      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -86608,6 +86575,39 @@
       "fallbackRead": false,
       "baseline": false,
       "browserRenderedPages": 1
+    },
+    {
+      "source": "URJC empleo",
+      "id": "5dd2fb375be58f24",
+      "url": "https://www.urjc.es/empleo-publico",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 747,
+      "unvisitedListingLinks": 3,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "Ciempozuelos",
+      "id": "fe6eaee1d362165a",
+      "url": "https://ayto-ciempozuelos.org/index.php/convocatorias-de-empleo-publico/",
+      "status": "PARTIAL",
+      "pagesRead": 3,
+      "candidateLinks": 11,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://ciempozuelos.sedelectronica.es",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
     },
     {
       "source": "ALAMEDA DE LA SAGRA",
@@ -86684,25 +86684,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "ALBARREAL DE TAJO",
-      "id": "398e1537b31e55762687f89b",
-      "url": "http://albarrealdetajo.es",
-      "status": "PARTIAL",
-      "pagesRead": 2,
-      "candidateLinks": 15,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://albarrealdetajo.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "GICAMAN",
       "id": "c5cbb3c84f5e5e86",
       "url": "https://gicaman.es/",
@@ -86722,6 +86703,25 @@
         {
           "url": "https://gicaman.es/download/4771/?tmstv=1739809191",
           "error": "NON_HTML"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "ALBARREAL DE TAJO",
+      "id": "398e1537b31e55762687f89b",
+      "url": "http://albarrealdetajo.es",
+      "status": "PARTIAL",
+      "pagesRead": 2,
+      "candidateLinks": 15,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://albarrealdetajo.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
         }
       ],
       "fallbackAttempted": false,
@@ -87184,20 +87184,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "CARRANQUE",
-      "id": "8587a45efb55564a8af40d15",
-      "url": "http://carranque.es",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 6,
-      "unvisitedListingLinks": 3,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "BURUJÓN",
       "id": "3ab85b990c2ba7a944e13525",
       "url": "http://burujon.es",
@@ -87211,6 +87197,20 @@
           "error": "<urlopen error timed out>"
         }
       ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "CARRANQUE",
+      "id": "8587a45efb55564a8af40d15",
+      "url": "http://carranque.es",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 6,
+      "unvisitedListingLinks": 3,
+      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -87297,7 +87297,7 @@
       "url": "http://ciruelos.es",
       "status": "READABLE",
       "pagesRead": 1,
-      "candidateLinks": 2,
+      "candidateLinks": 4,
       "unvisitedListingLinks": 0,
       "errors": [],
       "fallbackAttempted": false,
@@ -87484,33 +87484,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "CAMARENILLA",
-      "id": "460795f33acca67708eb484d",
-      "url": "http://aytocamarenilla.org",
-      "status": "PARTIAL",
-      "pagesRead": 1,
-      "candidateLinks": 4,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://aytocamarenilla.sedelectronica.es/dossier.2",
-          "error": "<urlopen error timed out>"
-        },
-        {
-          "url": "https://aytocamarenilla.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        },
-        {
-          "url": "https://aytocamarenilla.sedelectronica.es/",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "FUENSALIDA",
       "id": "953d74bcfc3df8ce9f908817",
       "url": "https://sede.fuensalida.es/eAdmin/Tablon.do?action=inicioTablon",
@@ -87535,6 +87508,33 @@
       "errors": [
         {
           "url": "https://cobisa.sedelectronica.es/info.1",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "CAMARENILLA",
+      "id": "460795f33acca67708eb484d",
+      "url": "http://aytocamarenilla.org",
+      "status": "PARTIAL",
+      "pagesRead": 1,
+      "candidateLinks": 4,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://aytocamarenilla.sedelectronica.es/dossier.2",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://aytocamarenilla.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://aytocamarenilla.sedelectronica.es/",
           "error": "<urlopen error timed out>"
         }
       ],
@@ -87935,14 +87935,19 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "MASCARAQUE",
-      "id": "7e996f2f318526462d35611a",
-      "url": "http://mascaraque.es",
-      "status": "READABLE",
-      "pagesRead": 3,
+      "source": "MALPICA DE TAJO",
+      "id": "957a41e7c6143cf6abcff8ef",
+      "url": "https://malpicadetajo.sedelectronica.es/info.0",
+      "status": "ERROR",
+      "pagesRead": 0,
       "candidateLinks": 0,
       "unvisitedListingLinks": 0,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://malpicadetajo.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -87968,32 +87973,13 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "MALPICA DE TAJO",
-      "id": "957a41e7c6143cf6abcff8ef",
-      "url": "https://malpicadetajo.sedelectronica.es/info.0",
-      "status": "ERROR",
-      "pagesRead": 0,
+      "source": "MASCARAQUE",
+      "id": "7e996f2f318526462d35611a",
+      "url": "http://mascaraque.es",
+      "status": "READABLE",
+      "pagesRead": 3,
       "candidateLinks": 0,
       "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://malpicadetajo.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "MAZARAMBROZ",
-      "id": "a8d9d621ab0cb0dbe228e045",
-      "url": "https://www.mazarambroz.net/ayuntamiento/administracion-y-gestion/tablon-de-anuncios",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 1,
-      "unvisitedListingLinks": 1,
       "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
@@ -88014,6 +88000,20 @@
           "error": "<urlopen error timed out>"
         }
       ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "MAZARAMBROZ",
+      "id": "a8d9d621ab0cb0dbe228e045",
+      "url": "https://www.mazarambroz.net/ayuntamiento/administracion-y-gestion/tablon-de-anuncios",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 1,
+      "unvisitedListingLinks": 1,
+      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -88400,6 +88400,20 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "PAREDES DE ESCALONA",
+      "id": "49f7d1211d6d3f14066b5c60",
+      "url": "http://www.paredesdeescalona.es",
+      "status": "READABLE",
+      "pagesRead": 1,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 0,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "NUMANCIA DE LA SAGRA",
       "id": "a998669df56b911ac58882de",
       "url": "http://ayuntamientonumanciadelasagra.com",
@@ -88419,20 +88433,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "PAREDES DE ESCALONA",
-      "id": "49f7d1211d6d3f14066b5c60",
-      "url": "http://www.paredesdeescalona.es",
-      "status": "READABLE",
-      "pagesRead": 1,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "PALOMEQUE",
       "id": "9a368e42ecae34391f180af2",
       "url": "https://www.ayuntamientodepalomeque.es/",
@@ -88442,25 +88442,6 @@
       "unvisitedListingLinks": 2,
       "errors": [],
       "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "OLÍAS DEL REY",
-      "id": "f2342e6bc6635e0465cac01f",
-      "url": "https://www.ayuntamientodeoliasdelrey.com/empleo-y-promocion-economica/",
-      "status": "PARTIAL",
-      "pagesRead": 4,
-      "candidateLinks": 66,
-      "unvisitedListingLinks": 2,
-      "errors": [
-        {
-          "url": "https://oliasdelrey.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": true,
       "fallbackRead": false,
       "baseline": false,
       "browserRenderedPages": 0
@@ -88484,6 +88465,25 @@
         }
       ],
       "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "OLÍAS DEL REY",
+      "id": "f2342e6bc6635e0465cac01f",
+      "url": "https://www.ayuntamientodeoliasdelrey.com/empleo-y-promocion-economica/",
+      "status": "PARTIAL",
+      "pagesRead": 4,
+      "candidateLinks": 66,
+      "unvisitedListingLinks": 2,
+      "errors": [
+        {
+          "url": "https://oliasdelrey.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": true,
       "fallbackRead": false,
       "baseline": false,
       "browserRenderedPages": 0
@@ -88565,25 +88565,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "PEPINO",
-      "id": "f86692d57dbddaaa9c265ca8",
-      "url": "http://ayto-pepino.com",
-      "status": "PARTIAL",
-      "pagesRead": 4,
-      "candidateLinks": 16,
-      "unvisitedListingLinks": 4,
-      "errors": [
-        {
-          "url": "https://pepino.sede-virtual.es/",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "PUEBLA DE ALMORADIEL, LA",
       "id": "cfd732890748928360ac2c8c",
       "url": "http://lapuebladealmoradiel.es",
@@ -88597,20 +88578,6 @@
           "error": "<urlopen error timed out>"
         }
       ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "RECAS",
-      "id": "71c97a3bad6b48d7fd063147",
-      "url": "http://recas.es",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 2,
-      "unvisitedListingLinks": 1,
-      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -88640,13 +88607,13 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "RINCONADA, LA (*)",
-      "id": "95a909c06a919b5caf7de051",
-      "url": "http://larinconadadetajo.es",
-      "status": "READABLE",
-      "pagesRead": 1,
-      "candidateLinks": 5,
-      "unvisitedListingLinks": 0,
+      "source": "RECAS",
+      "id": "71c97a3bad6b48d7fd063147",
+      "url": "http://recas.es",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 2,
+      "unvisitedListingLinks": 1,
       "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
@@ -88673,6 +88640,20 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "RINCONADA, LA (*)",
+      "id": "95a909c06a919b5caf7de051",
+      "url": "http://larinconadadetajo.es",
+      "status": "READABLE",
+      "pagesRead": 1,
+      "candidateLinks": 5,
+      "unvisitedListingLinks": 0,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "QUINTANAR DE LA ORDEN",
       "id": "b56bae584956c6f732369765",
       "url": "http://quintanardelaorden.es",
@@ -88686,34 +88667,6 @@
           "error": "<urlopen error timed out>"
         }
       ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "SAN MARTÍN DE MONTALBÁN",
-      "id": "b9a3c3614c5897b10c95e7a0",
-      "url": "http://sanmartindemontalban.com",
-      "status": "READABLE",
-      "pagesRead": 2,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "SAN MARTÍN DE PUSA",
-      "id": "bccd3758ff16b07da56ad1c8",
-      "url": "http://sanmartindepusa.com",
-      "status": "READABLE",
-      "pagesRead": 1,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -88774,19 +88727,14 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "ROMERAL, EL",
-      "id": "3e755a109ba1653d286c1b8b",
-      "url": "https://elromeral.sedelectronica.es/info.0",
-      "status": "ERROR",
-      "pagesRead": 0,
+      "source": "SAN MARTÍN DE MONTALBÁN",
+      "id": "b9a3c3614c5897b10c95e7a0",
+      "url": "http://sanmartindemontalban.com",
+      "status": "READABLE",
+      "pagesRead": 2,
       "candidateLinks": 0,
       "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://elromeral.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        }
-      ],
+      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -88812,6 +88760,20 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "SAN MARTÍN DE PUSA",
+      "id": "bccd3758ff16b07da56ad1c8",
+      "url": "http://sanmartindepusa.com",
+      "status": "READABLE",
+      "pagesRead": 1,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 0,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "SANTA ANA DE PUSA",
       "id": "70358346406c5e760d744383",
       "url": "https://santaanadepusa.es/",
@@ -88820,6 +88782,44 @@
       "candidateLinks": 16,
       "unvisitedListingLinks": 0,
       "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "PEPINO",
+      "id": "f86692d57dbddaaa9c265ca8",
+      "url": "http://ayto-pepino.com",
+      "status": "PARTIAL",
+      "pagesRead": 4,
+      "candidateLinks": 16,
+      "unvisitedListingLinks": 4,
+      "errors": [
+        {
+          "url": "https://pepino.sede-virtual.es/",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "ROMERAL, EL",
+      "id": "3e755a109ba1653d286c1b8b",
+      "url": "https://elromeral.sedelectronica.es/info.0",
+      "status": "ERROR",
+      "pagesRead": 0,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://elromeral.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -88868,6 +88868,25 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "SAN ROMÁN DE LOS MONTES",
+      "id": "e3c27376527f64f07116288d",
+      "url": "http://sanromandelosmontes.org",
+      "status": "PARTIAL",
+      "pagesRead": 1,
+      "candidateLinks": 1,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://sanromandelosmontes.sedelectronica.es/",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "SESEÑA",
       "id": "b454aa173fc3a1bcfa1bc0fe",
       "url": "http://ayto-sesena.org",
@@ -88901,25 +88920,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "SAN ROMÁN DE LOS MONTES",
-      "id": "e3c27376527f64f07116288d",
-      "url": "http://sanromandelosmontes.org",
-      "status": "PARTIAL",
-      "pagesRead": 1,
-      "candidateLinks": 1,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://sanromandelosmontes.sedelectronica.es/",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "TALAVERA DE LA REINA",
       "id": "21c4ae9af272f8e65ee4b3b7",
       "url": "https://talavera.es/empleo-publico/",
@@ -88939,44 +88939,11 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "SANTA CRUZ DEL RETAMAR",
-      "id": "5327167e56b049b905c6e0f4",
-      "url": "http://santacruzdelretamar.es",
-      "status": "PARTIAL",
-      "pagesRead": 2,
-      "candidateLinks": 12,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://santacruzdelretamar.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "TEMBLEQUE",
       "id": "d41ebbb14d74fc9d04d0ea0a",
       "url": "http://www.ayuntamientodetembleque.es",
       "status": "READABLE",
       "pagesRead": 2,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "TORRALBA DE OROPESA",
-      "id": "c6086d94f8c173f8d53a6178",
-      "url": "http://torralbadeoropesa.org",
-      "status": "READABLE",
-      "pagesRead": 1,
       "candidateLinks": 0,
       "unvisitedListingLinks": 0,
       "errors": [],
@@ -89001,6 +88968,39 @@
       ],
       "fallbackAttempted": true,
       "fallbackRead": true,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "TORRALBA DE OROPESA",
+      "id": "c6086d94f8c173f8d53a6178",
+      "url": "http://torralbadeoropesa.org",
+      "status": "READABLE",
+      "pagesRead": 1,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 0,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "SANTA CRUZ DEL RETAMAR",
+      "id": "5327167e56b049b905c6e0f4",
+      "url": "http://santacruzdelretamar.es",
+      "status": "PARTIAL",
+      "pagesRead": 2,
+      "candidateLinks": 12,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://santacruzdelretamar.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
       "baseline": false,
       "browserRenderedPages": 0
     },
@@ -89128,25 +89128,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "UGENA",
-      "id": "002231eb229ec367b3db9811",
-      "url": "https://www.ugena.es/",
-      "status": "PARTIAL",
-      "pagesRead": 2,
-      "candidateLinks": 1,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://ugena.sedelectronica.es/transparency",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "TORRICO",
       "id": "800766fe1431853493b2f717",
       "url": "http://eltorrico.com",
@@ -89166,14 +89147,19 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "VILLAFRANCA DE LOS CABALLEROS",
-      "id": "d6d8c10955fd9e0d942af142",
-      "url": "https://www.villafrancadeloscaballeros.es/ayuntamiento/tabl%C3%B3n-de-anuncios",
+      "source": "UGENA",
+      "id": "002231eb229ec367b3db9811",
+      "url": "https://www.ugena.es/",
       "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 6,
-      "unvisitedListingLinks": 3,
-      "errors": [],
+      "pagesRead": 2,
+      "candidateLinks": 1,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://ugena.sedelectronica.es/transparency",
+          "error": "<urlopen error timed out>"
+        }
+      ],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -89201,6 +89187,20 @@
       "pagesRead": 3,
       "candidateLinks": 4,
       "unvisitedListingLinks": 0,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "VILLAFRANCA DE LOS CABALLEROS",
+      "id": "d6d8c10955fd9e0d942af142",
+      "url": "https://www.villafrancadeloscaballeros.es/ayuntamiento/tabl%C3%B3n-de-anuncios",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 6,
+      "unvisitedListingLinks": 3,
       "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
@@ -89250,6 +89250,25 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "VILLA DE DON FADRIQUE, LA",
+      "id": "040172bf934e6f995013ceb7",
+      "url": "http://villadonfadrique.com",
+      "status": "PARTIAL",
+      "pagesRead": 4,
+      "candidateLinks": 53,
+      "unvisitedListingLinks": 3,
+      "errors": [
+        {
+          "url": "https://villadonfadrique.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "SAN BARTOLOMÉ DE LAS ABIERTAS",
       "id": "45fee7c06451123ab6b180ee",
       "url": "http://ayun-sanbartolomedelasabiertas.com",
@@ -89272,25 +89291,6 @@
         }
       ],
       "fallbackAttempted": true,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "VILLA DE DON FADRIQUE, LA",
-      "id": "040172bf934e6f995013ceb7",
-      "url": "http://villadonfadrique.com",
-      "status": "PARTIAL",
-      "pagesRead": 4,
-      "candidateLinks": 53,
-      "unvisitedListingLinks": 3,
-      "errors": [
-        {
-          "url": "https://villadonfadrique.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
       "browserRenderedPages": 0
@@ -89386,20 +89386,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "VILLASEQUILLA",
-      "id": "351c100a93d85083b66c606f",
-      "url": "http://villasequilla.com",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 10,
-      "unvisitedListingLinks": 1,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "VENTAS DE RETAMOSA, LAS",
       "id": "2bc49fc960c48d54540a473f",
       "url": "http://lasventasderetamosa.es",
@@ -89450,6 +89436,25 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "VILLASEQUILLA",
+      "id": "351c100a93d85083b66c606f",
+      "url": "http://villasequilla.com",
+      "status": "ERROR",
+      "pagesRead": 0,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "http://villasequilla.com",
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "YELES",
       "id": "bbca515428231c11dfb0c4fd",
       "url": "http://www.yeles.es",
@@ -89483,25 +89488,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "YUNCLER",
-      "id": "6af061239b73e5c3af2e4b76",
-      "url": "https://yuncler.sedelectronica.es/board",
-      "status": "ERROR",
-      "pagesRead": 0,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://yuncler.sedelectronica.es/board",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "VILLANUEVA DE ALCARDETE",
       "id": "1d6c2896d85d4f71562afb6c",
       "url": "http://villanuevadealcardete.es",
@@ -89521,14 +89507,42 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "Correos",
-      "id": "a4d44477d6d2ab92",
-      "url": "https://www.correos.com/personas-y-talento/",
-      "status": "READABLE",
+      "source": "VILLASECA DE LA SAGRA",
+      "id": "6e18b324e47637696513a807",
+      "url": "http://villasecadelasagra.es",
+      "status": "PARTIAL",
       "pagesRead": 1,
       "candidateLinks": 0,
       "unvisitedListingLinks": 0,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://villasecadelasagra.sedelectronica.es/board",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://villasecadelasagra.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "YUNCLER",
+      "id": "6af061239b73e5c3af2e4b76",
+      "url": "https://yuncler.sedelectronica.es/board",
+      "status": "ERROR",
+      "pagesRead": 0,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://yuncler.sedelectronica.es/board",
+          "error": "<urlopen error timed out>"
+        }
+      ],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -89548,6 +89562,20 @@
           "error": "<urlopen error timed out>"
         }
       ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "Correos",
+      "id": "a4d44477d6d2ab92",
+      "url": "https://www.correos.com/personas-y-talento/",
+      "status": "READABLE",
+      "pagesRead": 1,
+      "candidateLinks": 0,
+      "unvisitedListingLinks": 0,
+      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -89587,48 +89615,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "VILLASECA DE LA SAGRA",
-      "id": "6e18b324e47637696513a807",
-      "url": "http://villasecadelasagra.es",
-      "status": "PARTIAL",
-      "pagesRead": 1,
-      "candidateLinks": 0,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://villasecadelasagra.sedelectronica.es/board",
-          "error": "<urlopen error timed out>"
-        },
-        {
-          "url": "https://villasecadelasagra.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "YUNCOS",
-      "id": "3673845a3541c92ebe1d13e9",
-      "url": "http://yuncos.es",
-      "status": "PARTIAL",
-      "pagesRead": 3,
-      "candidateLinks": 73,
-      "unvisitedListingLinks": 0,
-      "errors": [
-        {
-          "url": "https://yuncos.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "YEPES",
       "id": "4741a045ea2ddffa0b6ca142",
       "url": "http://yepes.es",
@@ -89642,20 +89628,6 @@
           "error": "<urlopen error timed out>"
         }
       ],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "El Álamo",
-      "id": "c40bb7c0ffdd47d6",
-      "url": "https://ayuntamientoelalamo.org/tablon-anuncios/",
-      "status": "READABLE",
-      "pagesRead": 1,
-      "candidateLinks": 100,
-      "unvisitedListingLinks": 0,
-      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -89676,41 +89648,13 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "JCCM empleo público",
-      "id": "jccm-empleo-publico-portal",
-      "url": "https://empleopublico.castillalamancha.es/",
+      "source": "El Álamo",
+      "id": "c40bb7c0ffdd47d6",
+      "url": "https://ayuntamientoelalamo.org/tablon-anuncios/",
       "status": "READABLE",
       "pagesRead": 1,
-      "candidateLinks": 3,
+      "candidateLinks": 100,
       "unvisitedListingLinks": 0,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "Arroyomolinos",
-      "id": "f13693b6ca274586",
-      "url": "https://www.ayto-arroyomolinos.org/ayuntamiento/concejalias/comunicacion-tecnologia-de-la-informacion-transparencia-y-protocolo/personal-y-formacion",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 70,
-      "unvisitedListingLinks": 1,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "CPEIS Toledo empleo",
-      "id": "cpeis-toledo-empleo",
-      "url": "https://cpeistoledo.es/empleo-formacion/",
-      "status": "PARTIAL",
-      "pagesRead": 5,
-      "candidateLinks": 13,
-      "unvisitedListingLinks": 5,
       "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
@@ -89739,6 +89683,67 @@
           "error": "<urlopen error timed out>"
         }
       ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "JCCM empleo público",
+      "id": "jccm-empleo-publico-portal",
+      "url": "https://empleopublico.castillalamancha.es/",
+      "status": "READABLE",
+      "pagesRead": 1,
+      "candidateLinks": 3,
+      "unvisitedListingLinks": 0,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "YUNCOS",
+      "id": "3673845a3541c92ebe1d13e9",
+      "url": "http://yuncos.es",
+      "status": "PARTIAL",
+      "pagesRead": 3,
+      "candidateLinks": 73,
+      "unvisitedListingLinks": 0,
+      "errors": [
+        {
+          "url": "https://yuncos.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "Arroyomolinos",
+      "id": "f13693b6ca274586",
+      "url": "https://www.ayto-arroyomolinos.org/ayuntamiento/concejalias/comunicacion-tecnologia-de-la-informacion-transparencia-y-protocolo/personal-y-formacion",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 70,
+      "unvisitedListingLinks": 1,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
+      "source": "CPEIS Toledo empleo",
+      "id": "cpeis-toledo-empleo",
+      "url": "https://cpeistoledo.es/empleo-formacion/",
+      "status": "PARTIAL",
+      "pagesRead": 5,
+      "candidateLinks": 13,
+      "unvisitedListingLinks": 5,
+      "errors": [],
       "fallbackAttempted": false,
       "fallbackRead": false,
       "baseline": false,
@@ -89806,6 +89811,20 @@
       "browserRenderedPages": 0
     },
     {
+      "source": "Fundación Sociosanitaria CLM",
+      "id": "fsclm-empleo",
+      "url": "https://www.fsclm.com/web/index.php?Itemid=108&id=49&option=com_content&view=article",
+      "status": "READABLE",
+      "pagesRead": 3,
+      "candidateLinks": 20,
+      "unvisitedListingLinks": 0,
+      "errors": [],
+      "fallbackAttempted": false,
+      "fallbackRead": false,
+      "baseline": false,
+      "browserRenderedPages": 0
+    },
+    {
       "source": "Casarrubuelos",
       "id": "90a57074e7465416",
       "url": "https://casarrubuelos.sedelectronica.es/info.0",
@@ -89831,20 +89850,6 @@
       "status": "READABLE",
       "pagesRead": 2,
       "candidateLinks": 6,
-      "unvisitedListingLinks": 0,
-      "errors": [],
-      "fallbackAttempted": false,
-      "fallbackRead": false,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
-      "source": "Fundación Sociosanitaria CLM",
-      "id": "fsclm-empleo",
-      "url": "https://www.fsclm.com/web/index.php?Itemid=108&id=49&option=com_content&view=article",
-      "status": "READABLE",
-      "pagesRead": 3,
-      "candidateLinks": 20,
       "unvisitedListingLinks": 0,
       "errors": [],
       "fallbackAttempted": false,
@@ -89905,29 +89910,6 @@
       "browserRenderedPages": 0
     },
     {
-      "source": "Batres",
-      "id": "94b2d348727497a7",
-      "url": "https://batres.sedelectronica.es/info.0",
-      "status": "PARTIAL",
-      "pagesRead": 3,
-      "candidateLinks": 35,
-      "unvisitedListingLinks": 2,
-      "errors": [
-        {
-          "url": "https://batres.sedelectronica.es/info.0",
-          "error": "<urlopen error timed out>"
-        },
-        {
-          "url": "http://batres.sedelectronica.es/",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "fallbackAttempted": true,
-      "fallbackRead": true,
-      "baseline": false,
-      "browserRenderedPages": 0
-    },
-    {
       "source": "Cubas de la Sagra",
       "id": "fdd2d58dab8d58c6",
       "url": "https://cubasdelasagra.sedelectronica.es/info.0",
@@ -89949,120 +89931,47 @@
       "fallbackRead": true,
       "baseline": false,
       "browserRenderedPages": 0
+    },
+    {
+      "source": "Batres",
+      "id": "94b2d348727497a7",
+      "url": "https://batres.sedelectronica.es/info.0",
+      "status": "PARTIAL",
+      "pagesRead": 3,
+      "candidateLinks": 35,
+      "unvisitedListingLinks": 2,
+      "errors": [
+        {
+          "url": "https://batres.sedelectronica.es/info.0",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "http://batres.sedelectronica.es/",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "fallbackAttempted": true,
+      "fallbackRead": true,
+      "baseline": false,
+      "browserRenderedPages": 0
     }
   ],
   "enrichmentStatus": {
-    "attempted": 10,
+    "attempted": 0,
     "evidenceRefreshAttempted": 0,
     "read": 0,
     "withDetails": 0,
     "withCoreDetails": 0,
-    "failures": 10,
-    "failureReasons": {
-      "TEXTO_INSUFICIENTE": 1,
-      "HTTP 404": 9
-    },
-    "bySource": {
-      "DIRECT": {
-        "attempted": 10,
-        "read": 0,
-        "withDetails": 0,
-        "withCoreDetails": 0,
-        "failures": 10,
-        "failureReasons": {
-          "TEXTO_INSUFICIENTE": 1,
-          "HTTP 404": 9
-        }
-      }
-    },
-    "attempts": [
-      {
-        "id": "031535c60115c00b8afc",
-        "source": "DIRECT",
-        "status": "HTTP 404",
-        "hasDetails": false,
-        "hasCoreDetails": false,
-        "reason": "LECTURA_ORDINARIA"
-      },
-      {
-        "id": "307d5fbe55a2fddda8e9",
-        "source": "DIRECT",
-        "status": "HTTP 404",
-        "hasDetails": false,
-        "hasCoreDetails": false,
-        "reason": "LECTURA_ORDINARIA"
-      },
-      {
-        "id": "511d9efbc81bde73613a",
-        "source": "DIRECT",
-        "status": "HTTP 404",
-        "hasDetails": false,
-        "hasCoreDetails": false,
-        "reason": "LECTURA_ORDINARIA"
-      },
-      {
-        "id": "6e1aa20c15ec3df4b8d7",
-        "source": "DIRECT",
-        "status": "HTTP 404",
-        "hasDetails": false,
-        "hasCoreDetails": false,
-        "reason": "LECTURA_ORDINARIA"
-      },
-      {
-        "id": "ac955bb2f02fe23fdc75",
-        "source": "DIRECT",
-        "status": "HTTP 404",
-        "hasDetails": false,
-        "hasCoreDetails": false,
-        "reason": "LECTURA_ORDINARIA"
-      },
-      {
-        "id": "cd6a020b2001adfa3567",
-        "source": "DIRECT",
-        "status": "HTTP 404",
-        "hasDetails": false,
-        "hasCoreDetails": false,
-        "reason": "LECTURA_ORDINARIA"
-      },
-      {
-        "id": "e703daba9ef69f358190",
-        "source": "DIRECT",
-        "status": "TEXTO_INSUFICIENTE",
-        "hasDetails": false,
-        "hasCoreDetails": false,
-        "reason": "LECTURA_ORDINARIA"
-      },
-      {
-        "id": "f2154dfe9ab53d17f4b2",
-        "source": "DIRECT",
-        "status": "HTTP 404",
-        "hasDetails": false,
-        "hasCoreDetails": false,
-        "reason": "LECTURA_ORDINARIA"
-      },
-      {
-        "id": "fd1fe6bcf803a5901b6b",
-        "source": "DIRECT",
-        "status": "HTTP 404",
-        "hasDetails": false,
-        "hasCoreDetails": false,
-        "reason": "LECTURA_ORDINARIA"
-      },
-      {
-        "id": "ffe326166ed43223a982",
-        "source": "DIRECT",
-        "status": "HTTP 404",
-        "hasDetails": false,
-        "hasCoreDetails": false,
-        "reason": "LECTURA_ORDINARIA"
-      }
-    ],
+    "failures": 0,
+    "failureReasons": {},
+    "bySource": {},
+    "attempts": [],
     "asOf": "2027-01-01",
     "explanation": "Extracción automática orientativa: sólo el anuncio original y las bases son vinculantes."
   },
   "directCrawl": {
     "available": true,
-    "checkedAtUtc": "2027-01-01T13:58:41.570541+00:00",
+    "checkedAtUtc": "2027-01-01T22:01:17.048580+00:00",
     "configuredSources": 215,
     "uniqueSources": 209,
     "sharedSourceAliases": 6
