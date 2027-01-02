@@ -1,4 +1,9 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Test JCCM C2 · Tema 3</title><link rel="stylesheet" href="../../assets/styles.css"><style>main{width:min(850px,calc(100% - 2rem));margin:1rem auto}fieldset{margin:1rem 0;padding:1rem}label{display:block;padding:.5rem}button{margin:.5rem;padding:.7rem}</style></head><body><header class="site-header"><h1>Tema 3 · Régimen jurídico del sector público</h1><p>79 preguntas de práctica temática · Sin penalización en este test · No es un simulacro oficial</p></header><nav class="site-nav"><a href="programas.html">Temario</a><a href="tema-03-manual.md">Manual</a><a href="tema-03-ficha.md">Ficha rápida</a><a href="ley40-repaso.html">Repaso focal</a></nav><main><p id="status" role="status">Cargando preguntas…</p><form id="quiz" hidden><div id="questions"></div><button type="submit">Corregir</button><button type="reset">Reiniciar</button></form></main><script type="module">
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Test JCCM C2 · Tema 3</title><link rel="stylesheet" href="../../assets/styles.css"><style>main{width:min(850px,calc(100% - 2rem));margin:1rem auto}#bloques{border:1px solid #aebdcb;padding:.8rem;border-radius:.6rem}summary{cursor:pointer;font-weight:bold}#bloques li{padding:.35rem 0}main{overflow-wrap:anywhere;line-height:1.55}legend{max-width:100%}fieldset{min-width:0;margin:1rem 0;padding:1rem}label{display:block;padding:.5rem}button{margin:.5rem;padding:.7rem}</style></head><body><header class="site-header"><h1>Tema 3 · Régimen jurídico del sector público</h1><p>Banco de 79 preguntas · Sin penalización en este test · No es un simulacro oficial</p></header><nav class="site-nav"><a href="programas.html">Temario</a><a href="tema-03-manual.md">Manual</a><a href="tema-03-ficha.md">Ficha rápida</a><a href="ley40-repaso.html">Repaso focal</a></nav><main><details id="bloques"><summary>Practicar por apartado</summary><ul><li><a href="tema-03-test.html">Test completo (79)</a></li><li><a href="tema-03-test.html?bloque=1">Disposiciones generales (7)</a></li>
+<li><a href="tema-03-test.html?bloque=2">Los órganos de las Administraciones Públicas (27)</a></li>
+<li><a href="tema-03-test.html?bloque=3">Principios de la potestad sancionadora (13)</a></li>
+<li><a href="tema-03-test.html?bloque=4">Responsabilidad patrimonial de las Administraciones Públicas (12)</a></li>
+<li><a href="tema-03-test.html?bloque=5">Funcionamiento electrónico del sector público (10)</a></li>
+<li><a href="tema-03-test.html?bloque=6">Los convenios (10)</a></li></ul></details><h2 id="nombre">Test completo</h2><p id="status" tabindex="-1" role="status">Cargando preguntas…</p><form id="quiz" hidden><div id="questions"></div><button type="submit">Corregir</button><button type="reset">Reiniciar</button></form></main><script type="module">
 const form=document.querySelector('#quiz'),root=document.querySelector('#questions'),status=document.querySelector('#status');
 const lawUrl='https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#';
 function addSource(feedback,source){
@@ -13,11 +18,19 @@ function addSource(feedback,source){
 }
 try{
 const response=await fetch('tema-03-preguntas.json');if(!response.ok)throw Error('HTTP '+response.status);
-const bank=await response.json(),questions=bank.preguntas.filter(q=>q.activa!==false);
+const bank=await response.json();
+const blocks=[[1,4,"Disposiciones generales"],[5,24,"Los órganos de las Administraciones Públicas"],[25,31,"Principios de la potestad sancionadora"],[32,37,"Responsabilidad patrimonial de las Administraciones Públicas"],[38,46,"Funcionamiento electrónico del sector público"],[47,53,"Los convenios"]];
+const value=new URLSearchParams(location.search).get('bloque');
+const chosen=/^[1-6]$/.test(value)?blocks[Number(value)-1]:null;
+if(chosen)document.querySelector('#nombre').textContent=chosen[2];
+const questions=bank.preguntas.filter(q=>{
+ const n=parseInt(q.fuenteNormativa.article,10);
+ return q.activa!==false&&(!chosen||(n>=chosen[0]&&n<=chosen[1]));
+});
 if(!questions.length||new Set(questions.map(q=>q.id)).size!==questions.length||questions.some(q=>q.opciones.length!==4||!Number.isInteger(q.correcta)||q.correcta<0||q.correcta>3))throw Error('Banco inválido');
 questions.forEach((q,i)=>{const f=document.createElement('fieldset'),l=document.createElement('legend');l.textContent=(i+1)+'. '+q.pregunta;f.append(l);q.opciones.forEach((o,k)=>{const label=document.createElement('label'),radio=document.createElement('input');radio.type='radio';radio.name='q'+i;radio.value=k;label.append(radio,document.createTextNode(' '+o));f.append(label)});const feedback=document.createElement('p');feedback.hidden=true;feedback.id='feedback'+i;f.append(feedback);root.append(f)});
-form.hidden=false;status.textContent=questions.length+' preguntas disponibles · entrenamiento provisional';
-form.addEventListener('submit',e=>{e.preventDefault();const data=new FormData(form);let hits=0,blank=0;questions.forEach((q,i)=>{const answer=data.get('q'+i),ok=answer===String(q.correcta);if(ok)hits++;if(answer===null)blank++;const f=document.querySelector('#feedback'+i);f.hidden=false;f.textContent=(ok?'Correcta. ':answer===null?'En blanco. ':'Incorrecta. ')+q.opciones[q.correcta]+' · '+q.justificacion+' · '+q.referencia;addSource(f,q.fuenteNormativa)});status.textContent=hits+'/'+questions.length+' aciertos · '+(questions.length-hits-blank)+' errores · '+blank+' en blanco';status.scrollIntoView({block:'center'})});
-form.addEventListener('reset',()=>{status.textContent=questions.length+' preguntas disponibles · entrenamiento provisional';root.querySelectorAll('[id^=feedback]').forEach(f=>{f.hidden=true;f.textContent=''})});
+form.hidden=false;status.textContent=questions.length+' preguntas disponibles · práctica sin penalización';
+form.addEventListener('submit',e=>{e.preventDefault();const data=new FormData(form);let hits=0,blank=0;questions.forEach((q,i)=>{const answer=data.get('q'+i),ok=answer===String(q.correcta);if(ok)hits++;if(answer===null)blank++;const f=document.querySelector('#feedback'+i);f.hidden=false;f.textContent=(ok?'Correcta. ':answer===null?'En blanco. ':'Incorrecta. ')+q.opciones[q.correcta]+' · '+q.justificacion+(q.trampa?' · ¡Foco Examen! '+q.trampa:'')+' · '+q.referencia;addSource(f,q.fuenteNormativa)});status.textContent=hits+'/'+questions.length+' aciertos · '+(questions.length-hits-blank)+' errores · '+blank+' en blanco';status.focus();status.scrollIntoView({block:'center'})});
+form.addEventListener('reset',()=>{status.textContent=questions.length+' preguntas disponibles · práctica sin penalización';root.querySelectorAll('[id^=feedback]').forEach(f=>{f.hidden=true;f.textContent=''})});
 }catch(e){status.textContent='No se pudo cargar el banco. Vuelve a intentarlo.'}
 </script></body></html>

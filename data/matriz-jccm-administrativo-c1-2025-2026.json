@@ -675,9 +675,22 @@
       "bloque": "Parte común del Subgrupo C1",
       "epigrafeLiteral": "Los actos administrativos: requisitos y eficacia. Nulidad y anulabilidad. Los recursos administrativos. El procedimiento administrativo común y sus fases.",
       "manualesCandidatos": [],
-      "estado": "PENDIENTE_COTEJO_COBERTURA",
-      "coberturaAcreditada": false,
-      "preguntasVerificadas": [],
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
+      "preguntasVerificadas": [
+        "JCCM-C1-T04-LPAC-001",
+        "JCCM-C1-T04-LPAC-002",
+        "JCCM-C1-T04-LPAC-003",
+        "JCCM-C1-T04-LPAC-004",
+        "JCCM-C1-T04-LPAC-005",
+        "JCCM-C1-T04-LPAC-006",
+        "JCCM-C1-T04-LPAC-007",
+        "JCCM-C1-T04-LPAC-008",
+        "JCCM-C1-T04-LPAC-009",
+        "JCCM-C1-T04-LPAC-010",
+        "JCCM-C1-T04-LPAC-011",
+        "JCCM-C1-T04-LPAC-012"
+      ],
       "reutilizacion": {
         "programa": "informatica-c1",
         "temas": [
@@ -685,10 +698,119 @@
         ],
         "tipo": "LITERAL"
       },
-      "pendiente": "Los cuatro apartados del T4 común C1 coinciden en ambos programas registrados. Seis casos, test de 12 preguntas y supuesto. Pendiente cotejo integral por apartados y verificación publicada.",
+      "pendiente": null,
       "practicasRelacionadas": [
+        "content/jccm-2026/ley39-itinerarios.html",
         "content/jccm-2026/ley39-actos-recursos-comun.html"
-      ]
+      ],
+      "incisosAuditados": [
+        "Los actos administrativos: requisitos y eficacia",
+        "Nulidad y anulabilidad",
+        "Los recursos administrativos",
+        "El procedimiento administrativo común y sus fases"
+      ],
+      "manualesPropios": [
+        "content/jccm-2026/ley39-itinerarios.html",
+        "content/jccm-2026/ley39-actos-recursos-comun.html"
+      ],
+      "normasYArticulosVerificados": [
+        {
+          "norma": "Ley 39/2015",
+          "articulos": [
+            "34–46",
+            "47–52",
+            "112–126",
+            "53–105"
+          ],
+          "consulta": "2027-01-02",
+          "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+          "alcance": "Cotejo por incisos del programa y controles de plazos, efectos y órganos. Sin equivalencia íntegra de C2 y C1."
+        }
+      ],
+      "cotejoFocal": {
+        "fecha": "2027-01-02",
+        "fuente": "https://empleopublico.castillalamancha.es/sites/default/files/2026-12/DOCM%20Resolucion%20temarios%20funcionarios%20y%20laborales_2.pdf#page=44",
+        "incisos": [
+          {
+            "texto": "Los actos administrativos: requisitos y eficacia",
+            "seccion": "actos",
+            "articulos": "34–46",
+            "rutas": [
+              "content/jccm-2026/ley39-itinerarios.html",
+              "content/jccm-2026/ley39-actos-recursos-comun.html"
+            ],
+            "preguntas": [
+              "JCCM-C1-T04-LPAC-001",
+              "JCCM-C1-T04-LPAC-002",
+              "JCCM-C1-T04-LPAC-003"
+            ]
+          },
+          {
+            "texto": "Nulidad y anulabilidad",
+            "seccion": "invalidez",
+            "articulos": "47–52",
+            "rutas": [
+              "content/jccm-2026/ley39-itinerarios.html",
+              "content/jccm-2026/ley39-actos-recursos-comun.html"
+            ],
+            "preguntas": [
+              "JCCM-C1-T04-LPAC-004",
+              "JCCM-C1-T04-LPAC-005",
+              "JCCM-C1-T04-LPAC-006"
+            ]
+          },
+          {
+            "texto": "Los recursos administrativos",
+            "seccion": "recursos",
+            "articulos": "112–126",
+            "rutas": [
+              "content/jccm-2026/ley39-itinerarios.html",
+              "content/jccm-2026/ley39-actos-recursos-comun.html"
+            ],
+            "preguntas": [
+              "JCCM-C1-T04-LPAC-007",
+              "JCCM-C1-T04-LPAC-008",
+              "JCCM-C1-T04-LPAC-009"
+            ]
+          },
+          {
+            "texto": "El procedimiento administrativo común y sus fases",
+            "seccion": "fases",
+            "articulos": "53–105",
+            "rutas": [
+              "content/jccm-2026/ley39-itinerarios.html",
+              "content/jccm-2026/ley39-actos-recursos-comun.html"
+            ],
+            "preguntas": [
+              "JCCM-C1-T04-LPAC-010",
+              "JCCM-C1-T04-LPAC-011",
+              "JCCM-C1-T04-LPAC-012"
+            ]
+          }
+        ],
+        "practicas": [
+          {
+            "ruta": "content/jccm-2026/ley39-actos-recursos-comun.html",
+            "preguntas": [
+              "JCCM-C1-T04-LPAC-001",
+              "JCCM-C1-T04-LPAC-002",
+              "JCCM-C1-T04-LPAC-003",
+              "JCCM-C1-T04-LPAC-004",
+              "JCCM-C1-T04-LPAC-005",
+              "JCCM-C1-T04-LPAC-006",
+              "JCCM-C1-T04-LPAC-007",
+              "JCCM-C1-T04-LPAC-008",
+              "JCCM-C1-T04-LPAC-009",
+              "JCCM-C1-T04-LPAC-010",
+              "JCCM-C1-T04-LPAC-011",
+              "JCCM-C1-T04-LPAC-012"
+            ],
+            "alternativasExplicadas": 48,
+            "supuesto": "caso"
+          }
+        ],
+        "alcance": "Cuatro apartados comunes. La revisión de oficio queda como ampliación."
+      }
     },
     {
       "numero": 5,
@@ -2592,6 +2714,6 @@
   "totales": {
     "epigrafes": 36,
     "conCandidatos": 0,
-    "coberturaAcreditada": 9
+    "coberturaAcreditada": 10
   }
 }

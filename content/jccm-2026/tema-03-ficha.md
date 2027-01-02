@@ -1,6 +1,15 @@
 # Ficha rápida · JCCM C2 · Tema 3
 
-Repaso de los seis incisos del [programa oficial corregido de Auxiliar C2, turno libre](https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf#page=1). La práctica tiene 79 preguntas y funciona en móvil y escritorio; esta ficha no sustituye el manual ni acredita el cotejo de todos los apartados.
+Repaso de los seis incisos del [programa oficial corregido de Auxiliar C2, turno libre](https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf#page=1). Revisión del **02/01/2027**. Tras el repaso, elige un apartado o abre el [test completo de 79 preguntas](tema-03-test.html).
+
+| Apartado | Artículos | Preguntas |
+|---|---|---:|
+| [Disposiciones generales](tema-03-test.html?bloque=1) | 1–4 | 7 |
+| [Los órganos de las Administraciones Públicas](tema-03-test.html?bloque=2) | 5–24 | 27 |
+| [Principios de la potestad sancionadora](tema-03-test.html?bloque=3) | 25–31 | 13 |
+| [Responsabilidad patrimonial de las Administraciones Públicas](tema-03-test.html?bloque=4) | 32–37 | 12 |
+| [Funcionamiento electrónico del sector público](tema-03-test.html?bloque=5) | 38–46 bis | 10 |
+| [Los convenios](tema-03-test.html?bloque=6) | 47–53 | 10 |
 
 ## Disposiciones generales (arts. 1–4)
 

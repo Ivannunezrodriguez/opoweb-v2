@@ -1,6 +1,15 @@
 # Tema 3 · Ley 40/2015
 
-Auxiliar C2 JCCM, turno libre, convocatoria DOCM 238, anuncio 2026/8747. El [programa oficial corregido](https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf#page=1) fija seis incisos del tema 3. Este material prepara los artículos 1–53 (incluido el 46 bis) de la [Ley 40/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566). El banco temático tiene 79 preguntas; la revisión de todos los apartados no se da por cerrada.
+Auxiliar C2 JCCM, turno libre, convocatoria DOCM 238, anuncio 2026/8747. El [programa oficial corregido](https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf#page=1) fija seis incisos del tema 3. Este material prepara los artículos 1–53 (incluido el 46 bis) de la [Ley 40/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566). Revisión por apartados del **02/01/2027**. Puedes [resolver las 79 preguntas](tema-03-test.html) o practicar un apartado.
+
+| Apartado | Artículos | Preguntas |
+|---|---|---:|
+| [Disposiciones generales](tema-03-test.html?bloque=1) | 1–4 | 7 |
+| [Los órganos de las Administraciones Públicas](tema-03-test.html?bloque=2) | 5–24 | 27 |
+| [Principios de la potestad sancionadora](tema-03-test.html?bloque=3) | 25–31 | 13 |
+| [Responsabilidad patrimonial de las Administraciones Públicas](tema-03-test.html?bloque=4) | 32–37 | 12 |
+| [Funcionamiento electrónico del sector público](tema-03-test.html?bloque=5) | 38–46 bis | 10 |
+| [Los convenios](tema-03-test.html?bloque=6) | 47–53 | 10 |
 
 ## Disposiciones generales
 
@@ -145,7 +154,7 @@ Clasificación por composición (21): ministerial o interministerial. Posible pa
 
 Se exige norma específica publicada en BOE para órganos con decisión, propuestas o informes preceptivos que fundamenten decisiones, o seguimiento/control de otros órganos AGE. Modificación y supresión por la misma forma; extinción automática si se fijó fecha.
 
-> ⚠️ **¡Foco Examen!:** El rango de director general no es superior a director general. La convocatoria estatal de 2 días no es una regla general de todos los órganos colegiados.
+> ⚠️ **¡Foco Examen!:** El rango de director general no es superior a director general. La convocatoria estatal de **2 días** no es una regla general de todos los órganos colegiados.
 
 ### Artículos 23–24. Abstención y recusación
 
@@ -232,7 +241,7 @@ Los plazos de la ley sectorial prevalecen. Si no existen:
 
 Si el recurso de alzada contra la sanción se desestima presuntamente, la prescripción comienza el día siguiente a la expiración del plazo legal para resolverlo.
 
-> ⚠️ **¡Foco Examen!:** Exactamente un mes no cumple la condición de más de un mes. No intercambiar el procedimiento sancionador con el de ejecución.
+> ⚠️ **¡Foco Examen!:** Exactamente **1 mes** no cumple la condición de **más de 1 mes**. No intercambiar el procedimiento sancionador con el de ejecución.
 
 ### Artículo 31. Concurrencia de sanciones
 
@@ -469,7 +478,7 @@ Cumplimiento o resolución conducen a liquidación. Un convenio con compromisos 
 - **Lo ejecutado cuesta menos que los fondos recibidos:** quien los recibió devuelve a cada parte su exceso. Si no reintegra a tiempo, debe pagar el interés de demora.
 - **Lo ejecutado cuesta más que los fondos recibidos:** las demás partes abonan su parte de la diferencia, sin que ninguna supere su aportación comprometida.
 
-Cuando los plazos del precepto resulten aplicables, el mes para devolver el exceso o abonar la diferencia se cuenta desde la **aprobación de la liquidación**. Si no se devuelve el exceso, el mes para pagar el interés empieza cuando vence el primer plazo. No se cuenta desde la fecha de resolución del convenio.
+Cuando los plazos del precepto resulten aplicables, el plazo de **1 mes** para devolver el exceso o abonar la diferencia se cuenta desde la **aprobación de la liquidación**. Si no se devuelve el exceso, el plazo de **1 mes** para pagar el interés empieza cuando vence el primer plazo. No se cuenta desde la fecha de resolución del convenio.
 
 **Especialidad constitucional:** la [STC 132/2018, de 13/12/2018, FJ 8.b y fallo (BOE-A-2019-457)](https://www.boe.es/buscar/doc.php?id=BOE-A-2019-457) declaró contrarios al orden competencial los incisos que fijan esos plazos de **1 mes**, sin anularlos. No son aplicables como tales a convenios suscritos por Administraciones autonómicas, corporaciones locales y entidades vinculadas a unas y otras. La regla de compensación y los intereses no quedaron invalidados.
 
@@ -483,7 +492,7 @@ Remisión electrónica al **Tribunal de Cuentas** u **órgano autonómico de fis
 
 > ⚠️ **¡Foco Examen!:** Exactamente 600.000 euros no supera el umbral. No confundir suscripción con inscripción ni tres meses con los plazos del art. 48.8.
 
-**Ejemplo.** Un organismo público estatal formaliza un convenio con compromisos económicos de 600.001 euros. El consentimiento lo perfecciona; la inscripción le da eficacia en el supuesto del art. 48.8. Inscripción (5 días hábiles) y publicación en el BOE (10 días hábiles) se cuentan desde la formalización. Además procede la remisión electrónica para fiscalización externa (3 meses desde la suscripción). Son trámites distintos: cumplir uno no sustituye los demás.
+**Ejemplo.** Un organismo público estatal formaliza un convenio con compromisos económicos de **600.001 euros**. El consentimiento lo perfecciona; la inscripción le da eficacia en el supuesto del art. 48.8. Inscripción (**5 días hábiles**) y publicación en el **BOE** (**10 días hábiles**) se cuentan desde la formalización. Además procede la remisión electrónica para fiscalización externa (**3 meses** desde la suscripción). Son trámites distintos: cumplir uno no sustituye los demás.
 
 [Fuente del bloque](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a47)
 
@@ -492,11 +501,11 @@ Remisión electrónica al **Tribunal de Cuentas** u **órgano autonómico de fis
 | Conceptos | Distinción |
 |---|---|
 | Delegación / encomienda | Ejercicio de competencia / actividad material o técnica |
-| Infracción leve / sanción leve | Seis meses / un año en defecto de norma especial |
+| Infracción leve / sanción leve | **6 meses** / **1 año** en defecto de norma especial |
 | Sede / portal | Dirección con responsabilidad del titular / punto de acceso |
 | Convenio / protocolo | Compromisos jurídicos / declaración general |
 
-> ⚠️ **¡Foco Examen!:** El plazo de cuatro años de un convenio admite excepción normativa; no es un máximo absoluto.
+> ⚠️ **¡Foco Examen!:** El plazo de **4 años** de un convenio admite excepción normativa; no es un máximo absoluto.
 
 ## Autoevaluación
 
