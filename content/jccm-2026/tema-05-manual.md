@@ -1,5 +1,21 @@
 # Tema 5 · Calidad de los servicios públicos y simplificación administrativa
 
+## Práctica por apartado
+
+- [Calidad de los servicios públicos (9)](tema-05-test.html?bloque=1)
+- [Cartas de Servicio (11)](tema-05-test.html?bloque=2)
+- [Quejas y sugerencias (18)](tema-05-test.html?bloque=3)
+- [Información, atención y registro (17)](tema-05-test.html?bloque=4)
+- [Simplificación y reducción de cargas (33)](tema-05-test.html?bloque=5)
+- [Banco completo de 88 preguntas](tema-05-test.html) · [Supuesto de auditoría y catálogo](tema-05-test.html#supuesto)
+
+| Instrumento | Cuándo | Qué comprobar |
+|---|---|---|
+| Auditoría de simplificación | **Segundo semestre de cada año** | El **órgano competente en calidad de los servicios** evalúa las medidas de cada consejería. Se publica junto con el plan anual. |
+| Catálogo | Actualización **periódica** | El mismo **órgano de calidad** incluye los procedimientos simplificados durante el **ejercicio anterior**. |
+
+> ⚠️ **¡Foco Examen!:** El **ejercicio anterior** identifica los procedimientos que deben figurar en la relación del artículo 7.3.f. No fija la frecuencia de actualización del catálogo. [Ley 4/2025, arts. 6 y 7](https://www.boe.es/buscar/act.php?id=BOE-A-2025-18966#a6).
+
 Programa de referencia JCCM C2 2025–2026. **Desarrollo parcial**, consulta **03/12/2026**. No constituye temario definitivo de futura convocatoria. 
 
 **Programa literal:** Calidad de los servicios públicos de la Junta de Comunidades de Castilla-La Mancha. Cartas de Servicio. Quejas y sugerencias. Sistema corporativo de información, atención y registro. Simplificación de procedimientos y reducción de cargas administrativas.

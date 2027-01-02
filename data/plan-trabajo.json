@@ -523,7 +523,8 @@
             "content/jccm-2026/constitucion-indice.html",
             "content/jccm-2026/constitucion-comun.html",
             "content/jccm-2026/ley39-actos-recursos-comun.html",
-            "content/jccm-2026/ley39-itinerarios.html"
+            "content/jccm-2026/ley39-itinerarios.html",
+            "content/jccm-2026/tema-05-test.html"
           ],
           "completedSubsteps": [
             "Acuerdo DOCM 20/11/2026 cotejado para los tres objetivos elegidos: Auxiliar JCCM C2 143 (118 general), Auxiliar SESCAM C2 138 (125 general), Informática JCCM C1 25 (23 general)",
@@ -680,7 +681,8 @@
             "02/01/2027 · Auxiliar T9, reserva #8303866117. Ley 11/2026 art. 22 y art. 1.1.b–d, DOCM 248, pp. 44575 y 44583–44584. Ocho casos y 32 razones de repercusión futura con remisión a subvenciones. Presupuesto pasa de 78 a 86 comprobaciones sin nota. Validador focal, límites y seis contrapruebas. Las 24 preguntas puntuables siguen intactas. QA local de Dot #8300301540 sobre e4071c1c limitada al lote anterior. Pendiente verificar publicación de los arts. 21 y 22.",
             "02/01/2027 · Ley 39/2015. Seis apartados de Auxiliar T2 y cuatro de T4 común C1, con distinto alcance. 12 preguntas nuevas y supuesto de lesividad en C2, 36 preguntas previas de repaso y test C1 de 12 con alzada. 182 recuentos y reinicios en DOM simulado. Auxiliar 18/24, Administrativo 10/36 e Informática 3/37.",
             "02/01/2027 · Auxiliar T3 Ley 40/2015. Seis apartados y 54 artículos contando el 46 bis. Test completo de 79 preguntas y seis prácticas filtradas sin duplicación. Corrección con trampa y fuente oficial. Auxiliar 19/24.",
-            "02/01/2027 · Auxiliar T4. Ley 40/2015, arts. 140 a 158. Cuatro apartados con 45 preguntas existentes y un supuesto de cuatro decisiones sobre Conferencia Sectorial. Auxiliar 20/24."
+            "02/01/2027 · Auxiliar T4. Ley 40/2015, arts. 140 a 158. Cuatro apartados con 45 preguntas existentes y un supuesto de cuatro decisiones sobre Conferencia Sectorial. Auxiliar 20/24.",
+            "02/01/2027 · Auxiliar T5. Cerrada práctica por cinco apartados, 88 preguntas sin duplicar (9, 11, 18, 17 y 33) y supuesto de cuatro decisiones sobre arts. 6 y 7 de la Ley 4/2025. Auxiliar 20/24."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -693,7 +695,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Verificar #autorizacion-2027 y #repercusion-2027 en Pages, teclado y móvil tras publicación ordinaria. Cotejar el art. 23 de la Ley 11/2026 sobre control de sujetos con presupuesto estimativo sin duplicar la práctica del art. 11. Verificar T4 en Pages tras publicar y revisar T5 de Auxiliar.",
+          "nextAction": "Verificar #autorizacion-2027 y #repercusion-2027 en Pages, teclado y móvil tras publicación ordinaria. Cotejar el art. 23 de la Ley 11/2026 sobre control de sujetos con presupuesto estimativo sin duplicar la práctica del art. 11. T4 verificado en Pages. T5 pendiente de vigencia integral y desarrollo de la Comisión del art. 5. Continuar con T6.",
           "priority": "ALTA"
         },
         {
@@ -12894,6 +12896,23 @@
         "data/programa-jccm-auxiliar-c2-2025-2026.json",
         "data/matriz-jccm-auxiliar-c2-2025-2026.json"
       ]
+    },
+    {
+      "id": "LOG-20270102-JCCM-T05-BLOQUES",
+      "at": "2027-01-02",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "summary": "02/01/2027 · Auxiliar T5. Cerrada práctica por cinco apartados, 88 preguntas sin duplicar (9, 11, 18, 17 y 33) y supuesto de cuatro decisiones sobre arts. 6 y 7 de la Ley 4/2025. Auxiliar 20/24.",
+      "limit": "Prueba funcional local. Sin acreditar vigencia integral. El proyecto de decreto no acredita aprobación definitiva.",
+      "evidence": [
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+        "content/jccm-2026/tema-05-manual.md",
+        "content/jccm-2026/tema-05-ficha.md",
+        "content/jccm-2026/programas.html",
+        "content/jccm-2026/tema-05-test.html"
+      ]
     }
   ],
   "decisions": [
@@ -13354,5 +13373,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2027-01-02T10:22:52.000Z"
+  "updatedAtUtc": "2027-01-02T11:23:55.000Z"
 }
