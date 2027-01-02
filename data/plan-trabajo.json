@@ -12859,6 +12859,22 @@
       "summary": "Validación de salida de T3 y T4 alineada con el programa y la matriz. Comprueba los seis apartados de T3 frente al banco completo y mantiene T4 parcial.",
       "limit": "Prueba local del control. La ejecución 931 se detuvo antes de sincronizar.",
       "evidence": []
+    },
+    {
+      "id": "LOG-20270102-OPS-TABLAS-MOVIL",
+      "at": "2027-01-02",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "OPS-04",
+        "JCCM-2026-01"
+      ],
+      "summary": "Publicación 932 correcta. Test T3 comprobado en Pages, bloque sancionador 1/13, 12 blancos y reinicio. Detectado mínimo heredado de 620 px en las tablas de la guía LPAC a 390 px. Ajustado en las dos guías LPAC y el índice constitucional.",
+      "limit": "Comprobación de anchura de la corrección tras nueva publicación.",
+      "evidence": [
+        "content/jccm-2026/ley39-itinerarios.html",
+        "content/jccm-2026/ley39-actos-recursos-comun.html",
+        "content/jccm-2026/constitucion-indice.html"
+      ]
     }
   ],
   "decisions": [
@@ -13319,5 +13335,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2027-01-02T10:00:55.000Z"
+  "updatedAtUtc": "2027-01-02T10:04:16.000Z"
 }
