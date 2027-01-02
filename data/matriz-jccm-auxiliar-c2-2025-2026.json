@@ -7,7 +7,7 @@
   "totales": {
     "epigrafes": 24,
     "conCandidatos": 6,
-    "coberturaAcreditada": 19
+    "coberturaAcreditada": 20
   },
   "temas": [
     {
@@ -1551,8 +1551,8 @@
       "manualesCandidatos": [
         "content/diputacion-toledo/tema-04/manual.md"
       ],
-      "estado": "MAPEO_NORMATIVO_PARCIAL",
-      "coberturaAcreditada": false,
+      "estado": "COBERTURA_AUDITADA",
+      "coberturaAcreditada": true,
       "incisosAuditados": [
         "Principios generales",
         "Deber de colaboración",
@@ -1566,7 +1566,7 @@
             "140"
           ],
           "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a140",
-          "consulta": "2026-12-02",
+          "consulta": "2027-01-02",
           "alcance": "Manual, ficha y 4 preguntas de este inciso cotejados con el título III consolidado."
         },
         {
@@ -1576,7 +1576,7 @@
             "142"
           ],
           "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a141",
-          "consulta": "2026-12-02",
+          "consulta": "2027-01-02",
           "alcance": "Manual, ficha y 5 preguntas de este inciso cotejados con el título III consolidado."
         },
         {
@@ -1596,7 +1596,7 @@
             "154"
           ],
           "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a143",
-          "consulta": "2026-12-02",
+          "consulta": "2027-01-02",
           "alcance": "Manual, ficha y 26 preguntas de este inciso cotejados con el título III consolidado."
         },
         {
@@ -1608,7 +1608,7 @@
             "158"
           ],
           "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a155",
-          "consulta": "2026-12-02",
+          "consulta": "2027-01-02",
           "alcance": "Manual, ficha y 10 preguntas de este inciso cotejados con el título III consolidado."
         }
       ],
@@ -1659,7 +1659,7 @@
         "JCCM-C2-T04-44",
         "JCCM-C2-T04-45"
       ],
-      "pendiente": "Cuatro incisos, título III (19 artículos) y 45 preguntas ya cotejadas. E2E ordinario 49565570394 verificó corrección y reinicio en local y Pages. Revisado el alcance del art. 154.1 y enlazadas las 45 referencias BOE desde la corrección. La versión actualizada espera verificación en publicación ordinaria; no se acredita normativa complementaria ni todo el temario.",
+      "pendiente": null,
       "mapaNormativoPreliminar": [
         {
           "inciso": "Principios generales",
@@ -1689,7 +1689,112 @@
       "manualPropio": "content/jccm-2026/tema-04-manual.md",
       "fichaPropia": "content/jccm-2026/tema-04-ficha.md",
       "bancoProvisional": "content/jccm-2026/tema-04-preguntas.json",
-      "testProvisional": "content/jccm-2026/tema-04-test.html"
+      "testProvisional": "content/jccm-2026/tema-04-test.html",
+      "cotejoFocal": {
+        "fecha": "2027-01-02",
+        "fuente": "https://empleopublico.castillalamancha.es/system/files/2026-12/C2%20C%20Auxiliar%20-%20corregido.pdf#page=1",
+        "incisos": [
+          {
+            "texto": "Principios generales",
+            "articulos": "140",
+            "rutas": [
+              "content/jccm-2026/tema-04-manual.md",
+              "content/jccm-2026/tema-04-ficha.md",
+              "content/jccm-2026/tema-04-preguntas.json",
+              "content/jccm-2026/tema-04-test.html"
+            ],
+            "practica": "content/jccm-2026/tema-04-test.html?bloque=1",
+            "preguntas": [
+              "JCCM-C2-T04-01",
+              "JCCM-C2-T04-02",
+              "JCCM-C2-T04-03",
+              "JCCM-C2-T04-31"
+            ]
+          },
+          {
+            "texto": "Deber de colaboración",
+            "articulos": "141–142",
+            "rutas": [
+              "content/jccm-2026/tema-04-manual.md",
+              "content/jccm-2026/tema-04-ficha.md",
+              "content/jccm-2026/tema-04-preguntas.json",
+              "content/jccm-2026/tema-04-test.html"
+            ],
+            "practica": "content/jccm-2026/tema-04-test.html?bloque=2",
+            "preguntas": [
+              "JCCM-C2-T04-04",
+              "JCCM-C2-T04-05",
+              "JCCM-C2-T04-06",
+              "JCCM-C2-T04-07",
+              "JCCM-C2-T04-32"
+            ]
+          },
+          {
+            "texto": "Relaciones de cooperación",
+            "articulos": "143–154",
+            "rutas": [
+              "content/jccm-2026/tema-04-manual.md",
+              "content/jccm-2026/tema-04-ficha.md",
+              "content/jccm-2026/tema-04-preguntas.json",
+              "content/jccm-2026/tema-04-test.html"
+            ],
+            "practica": "content/jccm-2026/tema-04-test.html?bloque=3",
+            "preguntas": [
+              "JCCM-C2-T04-08",
+              "JCCM-C2-T04-09",
+              "JCCM-C2-T04-10",
+              "JCCM-C2-T04-11",
+              "JCCM-C2-T04-12",
+              "JCCM-C2-T04-13",
+              "JCCM-C2-T04-14",
+              "JCCM-C2-T04-15",
+              "JCCM-C2-T04-16",
+              "JCCM-C2-T04-17",
+              "JCCM-C2-T04-18",
+              "JCCM-C2-T04-19",
+              "JCCM-C2-T04-20",
+              "JCCM-C2-T04-21",
+              "JCCM-C2-T04-22",
+              "JCCM-C2-T04-33",
+              "JCCM-C2-T04-34",
+              "JCCM-C2-T04-35",
+              "JCCM-C2-T04-36",
+              "JCCM-C2-T04-37",
+              "JCCM-C2-T04-38",
+              "JCCM-C2-T04-39",
+              "JCCM-C2-T04-40",
+              "JCCM-C2-T04-41",
+              "JCCM-C2-T04-42",
+              "JCCM-C2-T04-43"
+            ]
+          },
+          {
+            "texto": "Relaciones electrónicas entre las Administraciones",
+            "articulos": "155–158",
+            "rutas": [
+              "content/jccm-2026/tema-04-manual.md",
+              "content/jccm-2026/tema-04-ficha.md",
+              "content/jccm-2026/tema-04-preguntas.json",
+              "content/jccm-2026/tema-04-test.html"
+            ],
+            "practica": "content/jccm-2026/tema-04-test.html?bloque=4",
+            "preguntas": [
+              "JCCM-C2-T04-23",
+              "JCCM-C2-T04-24",
+              "JCCM-C2-T04-25",
+              "JCCM-C2-T04-26",
+              "JCCM-C2-T04-27",
+              "JCCM-C2-T04-28",
+              "JCCM-C2-T04-29",
+              "JCCM-C2-T04-30",
+              "JCCM-C2-T04-44",
+              "JCCM-C2-T04-45"
+            ]
+          }
+        ],
+        "supuesto": "content/jccm-2026/tema-04-test.html#supuesto",
+        "alcance": "Cuatro apartados del título III. Las 45 preguntas existentes se reutilizan sin duplicación."
+      }
     },
     {
       "numero": 5,

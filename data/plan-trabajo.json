@@ -679,7 +679,8 @@
             "02/01/2027 · Auxiliar T9. Publicación anterior #928, ejecución 53162725151 correcta sobre 3eddb2bd. Dot documenta paridad HTTPS y teclado en la exportación a 390/1280 para los arts. 11–20 (#53, comentarios 8286246322 y 8287448789). Reserva #8299808572, Ley 11/2026 art. 21, DOCM 248, pp. 44582–44583. Diez casos y 40 explicaciones sobre autorización previa. Presupuesto pasa de 68 a 78 comprobaciones sin nota. Validador focal T9, cálculos, límites y cinco contrapruebas. Sin cambios en las 24 preguntas puntuables. Pendiente verificar la nueva publicación.",
             "02/01/2027 · Auxiliar T9, reserva #8303866117. Ley 11/2026 art. 22 y art. 1.1.b–d, DOCM 248, pp. 44575 y 44583–44584. Ocho casos y 32 razones de repercusión futura con remisión a subvenciones. Presupuesto pasa de 78 a 86 comprobaciones sin nota. Validador focal, límites y seis contrapruebas. Las 24 preguntas puntuables siguen intactas. QA local de Dot #8300301540 sobre e4071c1c limitada al lote anterior. Pendiente verificar publicación de los arts. 21 y 22.",
             "02/01/2027 · Ley 39/2015. Seis apartados de Auxiliar T2 y cuatro de T4 común C1, con distinto alcance. 12 preguntas nuevas y supuesto de lesividad en C2, 36 preguntas previas de repaso y test C1 de 12 con alzada. 182 recuentos y reinicios en DOM simulado. Auxiliar 18/24, Administrativo 10/36 e Informática 3/37.",
-            "02/01/2027 · Auxiliar T3 Ley 40/2015. Seis apartados y 54 artículos contando el 46 bis. Test completo de 79 preguntas y seis prácticas filtradas sin duplicación. Corrección con trampa y fuente oficial. Auxiliar 19/24."
+            "02/01/2027 · Auxiliar T3 Ley 40/2015. Seis apartados y 54 artículos contando el 46 bis. Test completo de 79 preguntas y seis prácticas filtradas sin duplicación. Corrección con trampa y fuente oficial. Auxiliar 19/24.",
+            "02/01/2027 · Auxiliar T4. Ley 40/2015, arts. 140 a 158. Cuatro apartados con 45 preguntas existentes y un supuesto de cuatro decisiones sobre Conferencia Sectorial. Auxiliar 20/24."
           ],
           "remainingSubsteps": [
             "T03: completar el cotejo por apartados, sin repetir la prueba funcional de las 79 preguntas si no cambia la lógica.",
@@ -692,7 +693,7 @@
             "Vigilar convocatorias JCCM/SESCAM, actualizar programa, plazos y formato solo con evidencia oficial.",
             "Administrativo C1: reutilizar los 10 epígrafes comunes y los cruces de ofimática; contrastar específicos y exámenes/plantillas oficiales, preparar práctica según Anexo II y verificar publicación."
           ],
-          "nextAction": "Verificar #autorizacion-2027 y #repercusion-2027 en Pages, teclado y móvil tras publicación ordinaria. Cotejar el art. 23 de la Ley 11/2026 sobre control de sujetos con presupuesto estimativo sin duplicar la práctica del art. 11. Verificar el visor de Ley 39/2015 y los dos tests tras la publicación. Comprobar el test por apartados de T3 y revisar Auxiliar T4, relaciones interadministrativas.",
+          "nextAction": "Verificar #autorizacion-2027 y #repercusion-2027 en Pages, teclado y móvil tras publicación ordinaria. Cotejar el art. 23 de la Ley 11/2026 sobre control de sujetos con presupuesto estimativo sin duplicar la práctica del art. 11. Verificar T4 en Pages tras publicar y revisar T5 de Auxiliar.",
           "priority": "ALTA"
         },
         {
@@ -12875,6 +12876,24 @@
         "content/jccm-2026/ley39-actos-recursos-comun.html",
         "content/jccm-2026/constitucion-indice.html"
       ]
+    },
+    {
+      "id": "LOG-20270102-JCCM-T04-BLOQUES",
+      "at": "2027-01-02",
+      "kind": "VERIFICADO",
+      "taskIds": [
+        "JCCM-2026-01"
+      ],
+      "summary": "02/01/2027 · Auxiliar T4. Ley 40/2015, arts. 140 a 158. Cuatro apartados con 45 preguntas existentes y un supuesto de cuatro decisiones sobre Conferencia Sectorial. Auxiliar 20/24.",
+      "limit": "Paridad de los cuatro recursos previos en site. Prueba funcional simulada. Despliegue posterior al cierre editorial.",
+      "evidence": [
+        "content/jccm-2026/tema-04-manual.md",
+        "content/jccm-2026/tema-04-ficha.md",
+        "content/jccm-2026/tema-04-test.html",
+        "content/jccm-2026/programas.html",
+        "data/programa-jccm-auxiliar-c2-2025-2026.json",
+        "data/matriz-jccm-auxiliar-c2-2025-2026.json"
+      ]
     }
   ],
   "decisions": [
@@ -13335,5 +13354,5 @@
     "legalIntegralCertified": false,
     "reason": "Falta cadena oficial OAPGT y cotejo manual de 3228 alternativas; 37 fichas estructuradas y segundo ejercicio aún no homologados."
   },
-  "updatedAtUtc": "2027-01-02T10:04:16.000Z"
+  "updatedAtUtc": "2027-01-02T10:22:52.000Z"
 }
