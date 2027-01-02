@@ -83,17 +83,27 @@
       "numeroEnBloque": 2,
       "bloque": "Organización Administrativa",
       "titulo": "La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas: Disposiciones generales. Los interesados en el procedimiento administrativo. La actividad de las Administraciones Públicas. Los actos administrativos. El procedimiento administrativo común. La revisión de los actos en vía administrativa.",
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "manual": null,
-      "matriz": null,
-      "preguntas": null
+      "estado": "COBERTURA_AUDITADA",
+      "manual": "content/jccm-2026/ley39-itinerarios.html",
+      "matriz": "data/matriz-jccm-auxiliar-c2-2025-2026.json",
+      "preguntas": null,
+      "manuales": [
+        "content/jccm-2026/ley39-itinerarios.html",
+        "content/jccm-2026/guia-temas-01-02.html"
+      ],
+      "preguntasIntegradas": [
+        "content/jccm-2026/ley39-itinerarios.html#preguntas",
+        "content/jccm-2026/guia-temas-01-02.html#repaso-firma",
+        "content/jccm-2026/guia-temas-01-02.html#repaso-actos",
+        "content/jccm-2026/guia-temas-01-02.html#repaso-procedimiento"
+      ]
     },
     {
       "numero": 3,
       "numeroEnBloque": 3,
       "bloque": "Organización Administrativa",
       "titulo": "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público: Disposiciones generales. Los órganos de las Administraciones Públicas. Principios de la potestad sancionadora. Responsabilidad patrimonial de las Administraciones Públicas. Funcionamiento electrónico del sector público. Los convenios.",
-      "estado": "MAPEO_NORMATIVO_PARCIAL",
+      "estado": "COBERTURA_AUDITADA",
       "manual": "content/jccm-2026/tema-03-manual.md",
       "matriz": "data/matriz-jccm-auxiliar-c2-2025-2026.json",
       "preguntas": "content/jccm-2026/tema-03-preguntas.json"

@@ -74,10 +74,17 @@
       "numeroEnBloque": 4,
       "bloque": "Parte común del Subgrupo C1",
       "titulo": "Los actos administrativos: requisitos y eficacia. Nulidad y anulabilidad. Los recursos administrativos. El procedimiento administrativo común y sus fases.",
-      "estado": "PENDIENTE_COTEJO_EDITORIAL",
-      "manual": null,
-      "matriz": null,
-      "preguntas": null
+      "estado": "COBERTURA_AUDITADA",
+      "manual": "content/jccm-2026/ley39-itinerarios.html",
+      "matriz": "data/matriz-jccm-administrativo-c1-2025-2026.json",
+      "preguntas": null,
+      "manuales": [
+        "content/jccm-2026/ley39-itinerarios.html",
+        "content/jccm-2026/ley39-actos-recursos-comun.html"
+      ],
+      "preguntasIntegradas": [
+        "content/jccm-2026/ley39-actos-recursos-comun.html#preguntas"
+      ]
     },
     {
       "numero": 5,
