@@ -1,5 +1,21 @@
 # Ficha rápida · JCCM C2 · Tema 5
 
+## Práctica por apartado
+
+- [Calidad de los servicios públicos (9)](tema-05-test.html?bloque=1)
+- [Cartas de Servicio (11)](tema-05-test.html?bloque=2)
+- [Quejas y sugerencias (18)](tema-05-test.html?bloque=3)
+- [Información, atención y registro (17)](tema-05-test.html?bloque=4)
+- [Simplificación y reducción de cargas (33)](tema-05-test.html?bloque=5)
+- [Banco completo de 88 preguntas](tema-05-test.html) · [Supuesto de auditoría y catálogo](tema-05-test.html#supuesto)
+
+| Instrumento | Cuándo | Qué comprobar |
+|---|---|---|
+| Auditoría de simplificación | **Segundo semestre de cada año** | El **órgano competente en calidad de los servicios** evalúa las medidas de cada consejería. Se publica junto con el plan anual. |
+| Catálogo | Actualización **periódica** | El mismo **órgano de calidad** incluye los procedimientos simplificados durante el **ejercicio anterior**. |
+
+> ⚠️ **¡Foco Examen!:** El **ejercicio anterior** identifica los procedimientos que deben figurar en la relación del artículo 7.3.f. No fija la frecuencia de actualización del catálogo. [Ley 4/2025, arts. 6 y 7](https://www.boe.es/buscar/act.php?id=BOE-A-2025-18966#a6).
+
 Consulta inicial **03/12/2026**; arts. 17–19 de la Ley 4/2025 cotejados con el BOE el **19/12/2026**. Material parcial; contrastadas 11 referencias del Decreto 69/2012 y 17 de la Orden de quejas en sus originales del DOCM el **20/12/2026**. El 28/12/2026 se contrastaron además cuatro preguntas de Registro Único y Cl@ve en los [originales DOCM 2013/12748](https://docm.jccm.es/portaldocm/descargarArchivo.do?ruta=2013%2F10%2F24%2Fpdf%2F2013_12748.pdf&tipo=rutaDocm) y [2017/14944](https://docm.jccm.es/portaldocm/descargarArchivo.do?ruta=2017%2F12%2F19%2Fpdf%2F2017_14944.pdf&tipo=rutaDocm). El cotejo del texto publicado no acredita vigencia integral ni el desarrollo reglamentario.
 
 | Bloque | Memorizar |
